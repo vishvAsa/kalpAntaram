@@ -2,6 +2,7 @@
 title = "18 Kaṇva and Kāṇva"
 +++
 
+[[P273]]
 From the Āp. Dh. S. it appears that Kaṇva and [[Kāụva|Kāṇva]] were two distinct writers on dharma. In I. 6. 19. 2 Āpastamba starts the question as to the persons, food at whose house was permitted. He states various views on that point and says that [[Kanya|Kaṇva]] was of opinion that food may be taken at anybody’s house provided the latter offered it with a request ( I. 6. 19. 3 ) and that the opinion of Eka, Kuṇika, Kāṇva, Kutsa and [[Puskarasāili|Puṣkarasādi]] ( [[1.|I.]] 6. 19. 7 ) was that only that food that was offered by a pure and religious man should be partaken. In another place ( [[L.|I.]] 10. 28. 1 ) [[Apastambé|Āpastamba]] gives it as the opinion of Kautsa, Hārīta, [[Kajıva|Kaṇva]] and Puṣkarasādi that a man became a thief if in any case whatever he appropriates another’s belongings. The Kumbhakoṇam edition of Pandit Halasyanatha reads Kāṇva for Kaṇva. 
 
 Kaṇva is quoted a few times in the [[Smyticandrika|Smṛticandrikā]] on Āhnika ( daily duties ) and śrāddha. One of these quotations is in prose ( I. p. 97 ).[^252] Haradatta in his commentary on Gautama cites verses of Kaṇva in several places ( e. g. [[Guu tama Dh. S,|Gautama Dh. S.]] 21. 3, 23. 3 and 11 ).[^253] The first verse bears [[&|a]] close resemblance to Manu XI. 180 and Baud. Dh. S. II. 1. 62. Kaṇva is quoted in the Ācāramayūkha and the Śrāddhamayūkha.
