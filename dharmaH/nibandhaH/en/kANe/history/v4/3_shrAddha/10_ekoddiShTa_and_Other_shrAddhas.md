@@ -20,11 +20,11 @@ The Viṣṇupurāṇa [[(1II.|(III.]] 13. 23-26) and Mārkaṇḍeya (28. 8-11)
 
 [^1150]:  अथेत्यनेनैकोद्दिष्टस्य पार्वणानन्तर्याभिधानं तयोः प्रकृतिविकृतित्वं सूचयति । श्राद्धतत्त्व p. 244.
 
-[^1151]: एक उद्दिष्टो यस्मिन् श्राद्धे तदेकोद्दिष्टमिति कर्मनामधेयम् । मिता. on या. I. 251; elsewhere it says 'तत्र त्रिपुरुषोद्देशेन यत् क्रियते तत्पार्वणम्, एकपुरुषोद्देशेन क्रियमाणमेकोद्दिष्टम्'। मिता. on या. I. 217. हलायुध (folio 32b) on श्राद्धसूत्र says 'एकोत्र संप्रदानत्वेनोद्दिष्ट इति'।
+[^1151]: एक उद्दिष्टो यस्मिन् श्राद्धे तदेकोद्दिष्टमिति कर्मनामधेयम् । मिता. on या. I. 251; elsewhere it says 'तत्र त्रिपुरुषोद्देशेन यत् क्रियते तत्पार्वणम्, एकपुरुषोद्देशेन क्रियमाणमेकोद्दिष्टम्'। मिता. on या. I. 217. हलायुध (folio 32b) on श्राद्धसूत्र says 'एकोत्र संप्रदानत्वेनोद्दिष्ट इति ।'
 
 [^1152]: अथैकोद्दिष्टेषु नाग्नौकरणं नाभिश्रावणं न पूर्वं निमन्त्रणं न दैवं न धूपं न दीपं न स्वधा न नमस्कारो नात्रापूपम् । बौ. गृ. सू. III. 12. 6.
 
-[^1153]: अथैकोद्दिष्टम् । एकोऽर्घ एकं पवित्रमेकः पिण्डो नावाहनं नाग्नौकरणं नात्र विश्वे देवाः स्वदितमिति तृप्तिप्रश्नः सुस्वदितमितीतरे ब्रूयुरुपतिष्ठतामित्यक्षय्यस्थानेऽभिरम्यतामिति विसर्गोऽभिरताः स्म इतीतरे । श्राद्धसूत्र 4 (कात्यायनीय). Almost the same words occur in कौषीतकिगृह्य 4. 2 (Benares S. Series). The यजुर्वेदिश्राद्धतत्त्व (Jiv. II p. 495) explains 'एकं एकदलरूपं पवित्रम्'।.
+[^1153]: अथैकोद्दिष्टम् । एकोऽर्घ एकं पवित्रमेकः पिण्डो नावाहनं नाग्नौकरणं नात्र विश्वे देवाः स्वदितमिति तृप्तिप्रश्नः सुस्वदितमितीतरे ब्रूयुरुपतिष्ठतामित्यक्षय्यस्थानेऽभिरम्यतामिति विसर्गोऽभिरताः स्म इतीतरे । श्राद्धसूत्र 4 (कात्यायनीय). Almost the same words occur in कौषीतकिगृह्य 4. 2 (Benares S. Series). The यजुर्वेदिश्राद्धतत्त्व (Jiv. II p. 495) explains 'एकं एकदलरूपं पवित्रम्'.
 
 ## ūhas
 
@@ -42,11 +42,11 @@ Aparārka quotes a verse from Vyāghra[^1156] that Ekoddiṣṭa-śrāddha is pe
 
 Aparārka explains 'Dhruvāṇi' as meaning those that are performed after three fortnights from death. About the navaśrāddha there is again a divergence of views. One meaning has already been given above on p. 262 note 593. The Skandapurāṇa VI (Nāgarakhaṇḍa) 205. 1-4 and Garuḍapurāṇa (pretakhaṇḍa 5. 67-69) state that navaśrāddhas are nine viz. the three performed where a man died, where the funeral procession rested on the way and where the burnt bones were collected and six more performed on the 5th, 7th, 8th, 9th, 10th, and 11th days after death.
 
-[^1154]: एकवन्मन्त्रानूहेतैकोद्दिष्टे । विष्णुध. सू. 21. 2. On this the दीपकलिका explains “अत्र पितरो मादयध्वमिति बहुवचनान्तेषु अत्र पितर्मादयस्व इति एकवचनेनोहः कार्यः".
+[^1154]: एकवन्मन्त्रानूहेतैकोद्दिष्टे । विष्णुध. सू. 21. 2. On this the दीपकलिका explains “अत्र पितरो मादयध्वमिति बहुवचनान्तेषु अत्र पितर्मादयस्व इति एकवचनेनूहः कार्यः".
 
 [^1155]: ये च त्वामनु इत्यादि मन्त्रो न युज्यते। पितृशब्दं न कुर्वीत नमो वः पितर इत्यादि मन्त्रं न पठेत् । कल्पतरु (श्रा.) p. 246.
 
-[^1156]: तत्र व्याघ्रः। एकादशे चतुर्थे च मासि मासि च वत्सरम् । प्रतिसंवत्सरं चैव मेकोद्दिष्टं मृताहनि॥ कात्यायनः । श्राद्धमग्निमतः कार्ये दाहादेकादशेऽहनि । ध्रुवाणि तु प्रकुर्वीत प्रमीताहनि सर्वदा ॥ अपरार्क p. 521. This last is गोभिलस्मृति III. 66 which reads प्रत्याब्दिकं प्रकुर्वीत.
+[^1156]: तत्र व्याघ्रः। एकादशे चतुर्थे च मासि मासि च वत्सरम् । प्रतिसंवत्सरं चैव मेकोद्दिष्टं मृताहनि॥ कात्यायनः । श्राद्धमग्निमतः कार्यं दाहादेकादशेऽहनि । ध्रुवाणि तु प्रकुर्वीत प्रमीताहनि सर्वदा ॥ अपरार्क p. 521. This last is गोभिलस्मृति III. 66 which reads प्रत्याब्दिकं प्रकुर्वीत.
 
 ## Sixteen śrāddhas
 [[P518]]Numerous works lay down that there are sixteen śrāddhas which must be performed for a deceased person and that if these are not performed then his spirit is not freed from the condition of being a _preta_ and a _piśāca_[^1157]. 
@@ -70,9 +70,9 @@ while the Padmapurāṇa[^1160] enumerates them as follows:
 the sixteen śrāddhas are those performed on the 4th day after death,  
 at the end of three fortnights, after six months, after a year and twelve śrāddhas performed each month (on the _tithi_ of death). The Kalpataru p. 25 and Brahmapurāṇa q. by Aparārka (p. 523) state that the 16 śrāddhas are those performed on 4th, 5th, 9th and 11th days after death and the twelve monthly śrāddhas (on the tithi of death[^1161]).
 
-[^1157]: यस्यैतानि न दीयन्ते प्रेतश्राद्धानि षोडश । पिशाचत्वं ध्रुवं तस्य दत्तैः श्राद्ध शतैरपि॥ यम q. by श्रा. क्रि. को. p. 362. The same verse occurs in गरुडपुराण (प्रेतखण्ड 5. 50-51), लिखितस्मृति 16 (reads यस्यैतानि न कुर्वीत एकोद्दिष्टानि), लघुशङ्ख 1.3 (with variations), पद्म (सृष्टिखण्ड 47.272 reads न सन्तीह यथाशक्त्या च श्रद्धया). The verse is quoted by the मिता. on या 1.254 (reading न दत्तानि and प्रेतत्वं सुस्थिरं तस्य). प्रेतलोके तु वसतिर्नृणां वर्षं प्रकीर्तिता। क्षुत्तृष्णे प्रत्यहं तत्र भवेतां भृगुनन्दन ॥ मार्कण्डेय q. by मिता. on या. I. 253.
+[^1157]: यस्यैतानि न दीयन्ते प्रेतश्राद्धानि षोडश । पिशाचत्वं ध्रुवं तस्य दत्तैः श्राद्धशतैरपि॥ यम q. by श्रा. क्रि. कौ. p. 362. The same verse occurs in गरुडपुराण (प्रेतखण्ड 5. 50-51), लिखितस्मृति 16 (reads यस्यैतानि न कुर्वीत एकोद्दिष्टानि), लघुशङ्ख 1.3 (with variations), पद्म (सृष्टिखण्ड 47.272 reads न सन्तीह यथाशक्त्या च श्रद्धया). The verse is quoted by the मिता. on या. I. 254 (reading न दत्तानि and प्रेतत्वं सुस्थिरं तस्य). प्रेतलोके तु वसतिर्नृणां वर्षं प्रकीर्तिता। क्षुत्तृष्णे प्रत्यहं तत्र भवेतां भृगुनन्दन ॥ मार्कण्डेय० q. by मिता. on या. I. 253.
 
-[^1158]: द्वादश प्रतिमास्यानि आद्यषाण्मासिके तथा । सपिण्डीकरणं चैव एतद्वै श्राद्धषोडशम्॥ गोभिलस्मृति III. 67. The word आद्य has been explained by या. I. 256 as मृतेहनि प्रकर्तव्यं प्रतिमासं तु वत्सरम्। प्रतिसंवत्सरं चैवमाद्यमेकादशेऽहनि ॥ on which the मिताः says 'आद्यं सर्वेकोद्दिष्टप्रकृतिभूतमेकोद्दिष्टमेकादशेहनि'. गरुड (प्रेत० 5.51) says: एकादशे द्वादशे वा दिने आद्यं प्रकीर्तितम्।. But अपरार्क p. 543 explains आद्य differently 'आद्यशब्देन नवश्राद्धान्युच्यन्ते. षाण्मासिके is explained by गोभिलस्मृति III. 68 as एकाहेन तु षण्मासा यदा स्युरपि वा त्रिभिः । न्यूनोः संवत्सराच्चैव स्यातां षाण्मासिके तथा ॥ q. by अपरार्क p. 522, श्रा. क्रि. कौ. p. 338 and explained as 'एकेनाह्ना त्रिभिर्वा अहोभिर्यदा षण्मासा न्यूनाः स्युः संवत्सरश्च तावत्संख्यया न्यूनास्ति तदा षाण्मासिके श्राद्धे कार्ये इत्यर्थः.
+[^1158]: द्वादश प्रतिमास्यानि आद्यषाण्मासिके तथा । सपिण्डीकरणं चैव एतद्वै श्राद्धषोडशम्॥ गोभिलस्मृति III. 67. The word आद्य has been explained by या. I. 256 as मृतेहनि प्रकर्तव्यं प्रतिमासं तु वत्सरम्। प्रतिसंवत्सरं चैवमाद्यमेकादशेऽहनि ॥ on which the मिताः says 'आद्यं सर्वेकोद्दिष्टप्रकृतिभूतमेकोद्दिष्टमेकादशेहनि'. गरुड (प्रेत० 5.51) says: एकादशे द्वादशे वा दिने आद्यं प्रकीर्तितम्।. But अपरार्क p. 543 explains आद्य differently 'आद्यशब्देन नवश्राद्धान्युच्यन्ते'. षाण्मासिके is explained by गोभिलस्मृति III. 68 as एकाहेन तु षण्मासा यदा स्युरपि वा त्रिभिः । न्यूनाः संवत्सराच्चैव स्यातां षाण्मासिके तथा ॥ q. by अपरार्क p. 522, श्रा. क्रि. कौ. p. 338 and explained as 'एकेनाह्ना त्रिभिर्वा अहोभिर्यदा षण्मासा न्यूनाः स्युः संवत्सरश्च तावत्संख्यया न्यूनोस्ति तदा षाण्मासिके श्राद्धे कार्ये इत्यर्थः'.
 
 [^1159]: द्वादशाहे त्रिपक्षे च षण्मासे मासिकेऽब्दिके। तृतीयां षोडशीमेतां वदन्ति मतभेदतः ॥ गरुड (प्रेतखण्ड 5.49-50); the other two groups are at chap. 35. 33-36 and in 37.
 
@@ -101,11 +101,11 @@ Pracetas quoted by Mit. on Yāj. I. 256 states that no ekoddiṣṭa is to be pe
 
 The Śivapurāṇa (Kailāsa-saṁhitā) chapters 22 and 23 deal with the rites to be performed on an ascetic's death on the 11th and 12th days.
 
-[^1162]: श्राद्धानि षोडशापाद्य विदधीत सपिण्डनम्। लौगाक्षि q. by मिता. on या. I, 255, निर्णयसिन्धु p. 599, भट्टोजि on चतुर्विशतिमतसंग्रह p. 168; ascribed to वायुपुराण by अपरार्क p. 532; सपिण्डीकरणादर्वाक् कुर्याछ्राद्धानि षोडश। एकोद्दिष्टविधानेन कुर्यात्सर्वाणि तानि तु ॥ q. by अपरार्क p. 522.
+[^1162]: श्राद्धानि षोडशापाद्य विदधीत सपिण्डनम्। लौगाक्षि q. by मिता. on या. I, 255, निर्णयसिन्धु p. 599, भट्टोजि on चतुर्विंशतिमतसंग्रह p. 168; ascribed to वायुपुराण by अपरार्क p. 532; सपिण्डीकरणादर्वाक् कुर्याच्छ्राद्धानि षोडश। एकोद्दिष्टविधानेन कुर्यात्सर्वाणि तानि तु ॥ q. by अपरार्क p. 522.
 
-[^1163]: एकोद्दिष्टं न कुर्वीत यतीनां चैव सर्वदा। अहन्यकादशे प्राप्ते पार्वणं तु विधीयते ॥ सपिण्डीकरणं तेषां न कर्तव्यं सुतादिभिः । त्रिदण्डग्रहणादेव प्रेतत्वं नैव जायते ॥ उशनस् q. by मिता. on या. I. 255, परा. मा. I. 2. p. 458, श्रा. क्रि. कौ. pp. 444-445.
+[^1163]: एकोद्दिष्टं न कुर्वीत यतीनां चैव सर्वदा। अहन्येकादशे प्राप्ते पार्वणं तु विधीयते ॥ सपिण्डीकरणं तेषां न कर्तव्यं सुतादिभिः । त्रिदण्डग्रहणादेव प्रेतत्वं नैव जायते ॥ उशनस् q. by मिता. on या. I. 255, परा. मा. I. 2. p. 458, श्रा. क्रि. कौ. pp. 444-445.
 
-[^1164]: एकोद्दिष्टं जलं पिण्डमाशौचं प्रेतसत्क्रियाम् । न कुर्याद्वार्षिकादन्यद् ब्रह्मभूता हि ते स्मृताः॥ शातातप q. by मद. पा. p. 627, श्रा क्रि. कौ. p. 445, अपरार्क p. 538(reads पार्वणादन्यद् ब्रह्मीभूताय भिक्षवे).
+[^1164]: एकोद्दिष्टं जलं पिण्डमाशौचं प्रेतसत्क्रियाम् । न कुर्याद्वार्षिकादन्यद् ब्रह्मभूता हि ते स्मृताः॥ शातातप q. by मद. पा. p. 627, श्रा. क्रि. कौ. p. 445, अपरार्क p. 538 (reads पार्वणादन्यद् ब्रह्मीभूताय भिक्षवे).
 
 ## Navaśrāddhas
 In the Navaśrāddhas no incense, no lamps are employed. All mantras having the words 'pitṛ' and 'svadhā namaḥ' are [[P520]]omitted and so is the word 'anu' omitted and there is no _japa_ and no recital of mantras in the hearing of the brāhmaṇas.  
@@ -137,7 +137,7 @@ The Viṣṇupurāṇa (III. 13. 26ff) makes similar provisions about sapiṇḍ
 Aparārka (p. 540) after a long discussion holds that there are three times for a performer who is an _āhitāgni_ viz. 12th day, some day between the end of _āśauca_ and the first amāvāsyā (after death) or the first amāvāsyā after āśauca ends  
 and prescribes four times for one who has not kept sacred fires, viz. a year, six months, three fortnights or when a lucky event occurs.
 
-[^1165]: संवत्सरे सपिण्डीकरणमेकादशे मासि षष्ठे चतुर्थे द्वादशेहनि। भारद्वाजगृह्य III 17.1; आनन्त्यात्कुलधर्माणां पुंसां चैवायुषः क्षयात् । अस्थिरत्वाच्छरीरस्य द्वादशाहः प्रशस्यते ॥ व्यास q. by मद. पा. p. 631, श्रा.क्रि. को. p. 350 (ascribes to व्याघ्र ), पृथ्वीच. folio 237 a (ascribes to व्याघ्र), भट्टोजि p. 176 of चतुर्विशति०, श्राद्धतत्त्व p. 301.
+[^1165]: संवत्सरे सपिण्डीकरणमेकादशे मासि षष्ठे चतुर्थे द्वादशेहनि। भारद्वाजगृह्य III. 17.1; आनन्त्यात्कुलधर्माणां पुंसां चैवायुषः क्षयात् । अस्थिरत्वाच्छरीरस्य द्वादशाहो प्रशस्यते ॥ व्यास q. by मद. पा. p. 631, श्रा. क्रि. कौ. p. 350 (ascribes to व्याघ्र ), पृथ्वीच. folio 237 a (ascribes to व्याघ्र), भट्टोजि p. 176 of चतुर्विंशति०, श्राद्धतत्त्व p. 301.
 
 
 The Madanapārijāta quotes a verse of Vyāsa that the 12th day is [[P521]]commended (for the sapiṇḍana śrāddha) because family usages are innumerable, because man's life is short and because the body is evanescent. 
@@ -158,13 +158,13 @@ Uśanas provides that even if the heirs of a deceased person are divided in weal
 ### Procedure
 The procedure of Sapiṇḍana or [[Sapiṇḍikaraṇa|sapiṇḍīkaraṇa]] is described in numerous works such as the Śāṅ. gṛ. V. 9, Kauṣītaki gṛ. IV. 2, Baud. Pitṛmedhasūtra III. 12.12, Śrāddha-sūtra of Kātyāyana (kaṇḍikā 5), Yāj. I. 253-254, Viṣṇupurāṇa III. 13.27 ff., Viṣṇu Dh. S. 21. 12-23, Padma (Sṛṣṭikhaṇḍa 10. 22-33), Mārkaṇḍeya-purāṇa 28. 12-18, Garuḍa-purāṇa I. 220, Viṣṇudharmottara II. 77, Smṛtyarthasāra pp. 57-58, Nirṇayasindhu ([[IIL, p. 614|III. p. 614]]). It is briefly set out here[^1169].
 
-[^1166]: यदा संवत्सरपूर्तेः प्रागेव सपिण्डीकरणं क्रियते तदा यद्यपि षोडश श्राद्धानि ततः प्रागेव कृतानि-श्राद्धानि षोडशादत्त्वा न कुर्यात्तु सपिण्डनम् इति वृद्धवसिष्ठोक्तेः, तथापि स्वस्वकाले पुनरपि मासिकादीन्यावर्तनीयानि। भट्ठोजि on चतुर्विंशतिमतसंग्रह p. 171.
+[^1166]: यदा संवत्सरपूर्तेः प्रागेव सपिण्डीकरणं क्रियते तदा यद्यपि षोडश श्राद्धानि ततः प्रागेव कृतानि-श्राद्धानि षोडशादत्त्वा न कुर्यात्तु सपिण्डनम् इति वृद्धवसिष्ठोक्तेः, तथापि स्वस्वकाले पुनरपि मासिकादीन्यावर्तनीयानि। भट्टोजि on चतुर्विंशतिमतसंग्रह p. 171.
 
-[^1167]: नवश्राद्धं सपिण्डत्वं श्राद्धान्यपि च षोडश। एकेनैव हि कार्याणि संविभक्तधनेष्वपि॥ उशनस् q. by अपरार्क p. 524, मिता. on या. I. 255 (without name). This verse is गरुडपुराण, प्रेत 34. 128-129.
+[^1167]: नवश्राद्धं सपिण्डत्वं श्राद्धान्यपि च षोडश। एकेनैव हि कार्याणि संविभक्तधनेष्वपि॥ उशनस् q. by अपरार्क p. 524, मिता. on या. I. 255 (without name). This verse is गरुडपुराण, प्रेत० 34. 128-129.
 
 [^1168]: अर्वाक् संवत्सरात्सर्वे कुर्युः श्राद्धं समेत्य वै। संवत्सरे व्यतीते तु कुर्युः श्राद्धं पृथक् पृथक्॥ प्रचेतस् q. by अपरार्क p. 524.
 
-[^1169]: The सङ्कल्प in सपिण्डन will be somewhat as follows: 'अमुकगोत्रस्यामुकशर्मणः प्रेतस्य प्रेतत्वनिवृत्त्या पितृलोकप्राप्त्यर्थममुकगोत्रैः अमुकशर्मभिर्वसुरुद्रादित्यस्वरूपैः प्रेतपितृपितामहप्रपितामहैः सह सपिण्डीकरणं मृताहाद् द्वादशेऽह्नि पार्वणैकोद्दिष्टविधिना करिष्ये'।
+[^1169]: The सङ्कल्प in सपिण्डन will be somewhat as follows: 'अमुकगोत्रस्यामुकशर्मणः प्रेतस्य प्रेतत्वनिवृत्त्या पितृलोकप्राप्त्यर्थममुकगोत्रैः अमुकशर्मभिर्वसुरुद्रादित्यस्वरूपैः प्रेतपितृपितामहप्रपितामहैः सह सपिण्डीकरणं मृताहाद् द्वादशेऽह्नि पार्वणैकोद्दिष्टविधिना करिष्ये ।'
 
 As said by Baud. [[P522]]Pitṛmedhasūtra III. 12.12, in this śrāddha there is  
 
@@ -197,7 +197,7 @@ and puts each third into each of the three piṇḍas with the same two mantras 
 The Garuḍapurāṇa (I. 220. 6) strikes a discordant note in that it states that the pretapiṇḍa is to be divided in two parts,  
 each of which is to be placed inside the piṇḍas for pitāmaha and prapitāmaha only.
 
-[^1169a]: The two mantras are: ये समानाः समनसः पितरो यमराज्ये । तेषां लोकः स्वधा नमो यज्ञो देवेषु कल्पताम्॥ ये समानाः समनसो जीवा जीवेषु मामकाः। तेषां श्रीर्मयि कल्पतामस्मिल्ँलोके शतं समाः॥ वाज. सं. 19.45-46, काठकसंहिता 38. 23-24. भारद्वाजगृह्य III. 17 sets out the following formula for तिलप्रदान 'ये समाना ये सजाता इति द्वाभ्यामसौ पितृभिः पितामहेभिः प्रपितामहेभिः सहैतत्ते तिलोदकं तस्मै ते स्वधा नम इति तिलोदकप्रदानम् ।'. In place of असौ one has to use the vocative 'अस्मत्पितरमुकगोत्रा मुकशर्मन् प्रेत'. पितामहेभिः and प्रपितामहेभिः are Vedic Instrumentals (plural).
+[^1169a]: The two mantras are: ये समानाः समनसः पितरो यमराज्ये । तेषां लोकः स्वधा नमो यज्ञो देवेषु कल्पताम्॥ ये समानाः समनसो जीवा जीवेषु मामकाः। तेषां श्रीर्मयि कल्पतामस्मिल्ँलोके शतं समाः॥ वाज. सं. 19.45-46, काठकसंहिता 38. 23-24. भारद्वाजगृह्य III. 17 sets out the following formula for तिलप्रदान 'ये समाना ये सजाता इति द्वाभ्यामसौ पितृभिः पितामहेभिः प्रपितामहेभिः सहैतत्ते तिलोदकं तस्मै ते स्वधा नम इति तिलोदकप्रदानम् ।'. In place of असौ one has to use the vocative 'अस्मत्पितरमुकगोत्रामुकशर्मन् प्रेत'. पितामहेभिः and प्रपितामहेभिः are Vedic Instrumentals (plural).
 
 ### Dual nature
 
@@ -247,9 +247,9 @@ The _Ābhyudayika-śrāddha_ is to be now described. Āśv. gṛ. IV. 7 mentions
 
 In this śrāddha which is to be performed in the morning (except on the birth of a son when it is to be done at once ) the Viśve-devas are called Satya and Vasu, it is performed in the forenoon, the brāhmaṇas to be invited must be even in number, the darbhas are to be straight (and not doublefolded) and are not to be with their roots; the performer wears his sacred thread in the usual form ( and not in the _prācīnāvīta_ form), all actions are to be done from left to right (pradakṣiṇam and not prasavyam); the word svadhā is not to be used; yava grains are to be employed instead of sesamum grains; he invites them with the words 'find time to attend Nāndīśrāddha'. The brāhmaṇas say 'be it so'. He says 'May you two come ( to my house )'; they reply 'we two shall come'. The performer faces the east or north (but never the south); the mantra about yavas is 'yavosi' (vide note 966 )[^1176] he requests 'I shall invoke the pitṛs called Nāndīmukha'.[^1177] When permitted by the brāhmaṇas in the words 'do invoke' he says 'may the Nāndimukha pitṛs be pleased'; he offers arghya only once with the words 'O Nāndīmukha pitṛs! this is the arghya for you'. Sandalwood paste, incense, lamp are to be given twice; the _homa_ is made on the hand of the brāhmaṇa, the two mantras being 'to Agni, the bearer of _kavya!_ svāhā' and 'to Soma accompanied by the pitṛs! svāhā.'
 
-[^1176]: The मन्त्र here repeated is 'यवोसि...प्रत्तः पुष्टया (in place of स्वधया) नान्दीमुखान् पितॄन्...नः स्वाहा नमः (instead of स्वधा नमः)'.
+[^1176]: The मन्त्र here repeated is 'यवोसि...प्रत्तः पुष्ट्या (in place of स्वधया) नान्दीमुखान् पितॄन्...नः स्वाहा नमः (instead of स्वधा नमः)'.
 
-[^1177]: The सङ्कल्प will be somewhat as follows: ओम्, अद्यामुकगोत्राणां मातृपितामहीप्रपितामहीनाममुकामुकामुकदेवीनां नान्दीमुखीनां तथामुकगोत्राणां पितृपितामहप्रपितामहानाममुकामुकामुकशर्मणां नान्दीमुखानां तथामुकगोत्राणां मातामहप्रमाता महवृद्धप्रमातामहानाममुकामुकामुकशर्मणां नान्दीमुखानाममुकगोत्रस्य कर्तव्यामुककर्मनिर्मित्तकमाभ्युदयिकश्राद्धमहं करिष्ये। श्राद्धविवेक of रुद्रधर p. 149. For देवीनां it is usual to put दानां.
+[^1177]: The सङ्कल्प will be somewhat as follows: ओम्, अद्यामुकगोत्राणां मातृपितामहीप्रपितामहीनाममुकामुकामुकदेवीनां नान्दीमुखीनां तथामुकगोत्राणां पितृपितामहप्रपितामहानाममुकामुकामुकशर्मणां नान्दीमुखानां तथामुकगोत्राणां मातामहप्रमातामहवृद्धप्रमातामहानाममुकामुकामुकशर्मणां नान्दीमुखानाममुकगोत्रस्य कर्तव्यामुककर्मनिमित्तकमाभ्युदयिकश्राद्धमहं करिष्ये। श्राद्धविवेक of रुद्रधर p. 149. For देवीनां it is usual to put दानां.
 
 While the [[P527]]brāhmaṇas are eating the dinner, the Rākṣoghna mantras and mantras addressed to Indra and propitiatory mantras may be recited but not the mantras addressed to pitřs (viz, Ṛg. X. 15. 1-13); when he sees that the brāhmaṇas are satiated, he recites the five verses (Ṛg. IX. 11.1-5) beginning with 'upāsmai gāyatā naraḥ' (O men! sing for this soma) instead of the Madhumatī verses (viz, Ṛg. I. 90. 6-8) and at the end he makes the brāhmaṇas hear the mantra 'the pitṛs have partaken ( of the food ), they have regaled themselves'. The performer should ask 'I shall request the nāndimukha pitṛs to utter benedictions' at the stage where (in Pārvaṇa) 'akṣayyodaka' is asked for, to which the brāhmaṇas respond with the words 'do request.' The performer employs the word 'sampannam' (was it perfect) in asking about the gratification of the brāhmaṇas, who reply with the word 'susampannam' (it was quite perfect). On the brāhmaṇas sipping water after their dinner, he cowdungs the places where the dinner was taken, strews darbha grass thereon with their tips turned towards the east and offers thereon two piṇḍas for (each of the ancestors) made with the food that remains after the brāhmaṇas have eaten mixed with curds, jujube fruit and _pṛṣadājya_[^1178] (mixture of curds and clarified butter). The piṇḍas are offered to the mātṛs, to the three paternal ancestors and the three maternal ancestors (viz. mother's father, mother's paternal grandfather and her paternal great-grandfather). Some do not offer piṇḍas in this śrāddha (as stated by Āśv. gṛ. pariśiṣṭa II. 19). The Pitṛdayitā and Śrāddha-tattva (Jiv. p. 297) say that no mātṛśrāddha is to be performed in Ābhyudayikaśrāddha by the followers of the Sāmaveda. It is possible that the śrāddha for the mother, paternal grandmother and paternal great-grandmother was inspired by the Anvaṣṭakya śrāddha, as the sūtras from Āśv. gṛ. quoted below will indicate[^1178a].
 
