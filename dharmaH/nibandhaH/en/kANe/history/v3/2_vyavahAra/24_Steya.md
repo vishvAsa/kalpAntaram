@@ -19,7 +19,7 @@ Steya is distinguished from *sāhasa* in Manu VIII. 332, Kauṭ. III. 17, Nār. 
 
 [^949]: प्रकाशाश्चाप्रकाशाश्च द्विविधास्तस्कराः स्मृताः। प्रज्ञासामर्थ्यमायाभिः प्रभिन्नास्ते सहस्रधा॥ बृह. q. by स्मृतिच. II. p. 317, व्य. प्र. p. 386.
 
-[^950]: उत्क्षेपकः सन्धिभेत्ता पान्थमुद्ग्रन्थिभेदकः। स्त्रीपुंगोश्वपशुस्तेयी चौरो नवविधः स्मृतः॥ व्यास q. by स्मृतिच. II. p. 318, व्य. प्र. p. 385.
+[^950]: उत्क्षेपकः सन्धिभेत्ता पान्थमुद्ग्रन्थिभेदकः। स्त्रीपुंगोश्वपशुस्तेयी चौरो नवविधः स्मृतः॥ व्यास q. by स्मृतिच. II. p. 318, व्य. प्र. p. 387.
 
 [^951]: अन्यहस्तात्परिभ्रष्टमकामादुद्धृतं भुवि। चौरेण वा परिक्षिप्तं लोप्त्रं यत्नात्परीक्षयेत्॥ कात्या. acc. to अपरार्क p. 841, वि. र. p. 337. मिता. on या. II. 268 and परा. मा. III. p. 437 ascribe it to नारद. The मिता. remarks: न पुनर्लिङ्गदर्शनमात्रेण चौरनिर्णयं कुर्यात्। अचौरस्यापि लोप्त्रादिचौर्यलिङ्गसम्बन्धसम्भवात्।
 
@@ -33,7 +33,7 @@ As regards the concealed thieves the texts lay down special rules. Nār. XVII. 2
 
 [^955]: अष्टापाद्यं स्तेयकिल्बिषं शूद्रस्य। द्विगुणोत्तराणीतरेषां प्रतिवर्णम्। विदुषोऽतिक्रमे दण्डभूयस्त्वम्। गौ. XII. 12–14.
 
-[^956]: मानवाः सद्य एवाहुः सहोढानां प्रव्राजनम्। गौतमानामानिष्टं तत्प्राण्युच्छेदाद्विगर्हितम्॥ सहोढमसहोढं वा तत्त्वावगमितसाहसम्। संगृह्य चिह्नमावेद्य सर्वस्वैर्विप्रयोजयेत्॥ अयःसन्दानगुप्ताश्च मन्दभक्ता बलान्विताः। कुर्युः कर्माणि नृपतेरा मृत्योरिति कौशिकः॥ कात्या. 823–825 q. by वि. र. p. 332, वि. चि. p. 92, अपरार्क p. 849 (last two verses). अत्र कात्यायनवाक्ये वृत्तस्वाध्यायवतः प्रवासनं, तच्छून्यस्य धनवतः सर्वस्वहरणं, निर्धनस्य तु तथाविधस्य बन्धनादिकमभिप्रेतं ब्राह्मणविषयं चैतत्। वि. र. p. 332; अपरार्क reads प्रगृह्याचिह्नमावेद्य, which seems to mean that his guilt and the signs whereby it was determined should be proclaimed to the public.
+[^956]: मानवाः सद्य एवाहुः सहोढानां प्रव्राजनम्। गौतमानामनिष्टं तत्प्राण्युच्छेदाद्विगर्हितम्। सहोढमसहोढं वा तत्त्वावगमितसाहसम्। संगृह्य चिह्नमावेद्य सर्वस्वैर्विप्रयोजयेत्। अयःसन्दानगुप्ताश्च मन्दभक्ता बलान्विताः। कुर्युः कर्माणि नृपतेरा मृत्योरिति कौशिकः॥ कात्या. 823–825 q. by वि. र. p. 332, वि. चि. p. 92, अपरार्क p. 849 (last two verses). अत्र कात्यायनवाक्ये वृत्तस्वाध्यायवतः प्रवासनं, तच्छून्यस्य धनवतः सर्वस्वहरणं, निर्धनस्य तु तथाविधस्य बन्धनादिकमभिप्रेतं ब्राह्मणविषयं चैतत्। वि. र. p. 332; अपरार्क reads प्रगृह्याचिह्नमावेद्य, which seems to mean that his guilt and the signs whereby it was determined should be proclaimed to the public.
 
 [^957]: Compare sec. 212 (about harbouring an offender) and 411 (on receiving stolen property) of the I. P. C.
 
@@ -43,9 +43,9 @@ In certain cases a person could take without being liable to be punished as a th
 
 [^959]: यथा कथा च परपरिग्रहमभिमन्यते स्तेनो ह भवतीति कौत्सहारीतौ तथा काण्वपुष्करसादी। सन्त्यपवादाः परपरिग्रहेष्विति वार्ष्यायणिः। शम्योषा युग्यघासो न स्वामिनः प्रतिषेधयन्ति। अतिव्यवहारी बद्धो भवति। सर्वत्रानुमतिपूर्वमिति हारीतः। आप. ध. सू. I. 10. 28. 1–5.
 
-[^960]: आपत्सु विहितं स्तैन्यं विशिष्टसमहीनतः। हीनादादेयमादौ स्यात्समान्ता तदनन्तरम्॥ व्यास q. by स्मृतिच. I. p. 175; शान्तिपर्व 141. 395 आपत्सु ...... विशिष्टं च महीयसः। विप्रेण प्राणरक्षार्थं कर्तव्यमिति निश्चयः।
+[^960]: आपत्सु विहितं स्तैन्यं विशिष्टसमहीनतः। हीनादादेयमादौ स्यात्समाद्वा तदनन्तरम्। व्यास q. by स्मृतिच. I. p. 175; शान्तिपर्व 141. 395 आपत्सु ...... विशिष्टं च महीयसः। विप्रेण प्राणरक्षार्थं कर्तव्यमिति निश्चयः।
 
-[^961]: तिलमुद्गमाषयवगोधूमादीनां सस्यमुष्टिग्रहणेषु न दोषः पथिकानाम्। शङ्ख q. by स्मृतिच. I. p. 176; त्रपुषेर्वारुके द्वे तु पञ्चाम्रं पञ्चदाडिमम्। खर्जूरबदरादीनां मुष्टिं गृह्णन्न दुष्यति॥ बृह. and कात्या. acc. to गृह. र. p. 520; चणकव्रीहिगोधूमयवानां मुद्गमाषयोः। अनिषिद्धैर्गृहीतव्यो मुष्टिरेकः पथि स्थितैः॥ q. by मिता. on या. II. 275.
+[^961]: तिलमुद्गमाषयवगोधूमादीनां सस्यमुष्टिग्रहणेषु न दोषः पथिकानाम्। शङ्ख q. by स्मृतिच. I. p. 176; त्रपुषेर्वारुके द्वे तु पञ्चाम्रं पञ्चदाडिमम्। खर्जूरबदरादीनां मुष्टिं गृह्णन्न दुष्यति। बृह. and कात्या. acc. to गृह. र. p. 520; चणकव्रीहिगोधूमयवानां मुद्गमाषयोः। अनिषिद्धैर्गृहीतव्यो मुष्टिरेकः पथि स्थितैः॥ q. by मिता. on या. II. 275.
 
 *Sāhasa* (crimes of violence). Manu VIII. 332, Kauṭ. III. 17, Nār. XVII. 1, Yāj. II. 230, Kāt. (795–796) define sāhasa[^962] as any act which is done with violence in defiance of or in spite of the presence of royal officers or guards or people. The word sāhasa is a derivative from 'sahas' meaning 'force' (Nār. XVII. 1). Sometimes it is distinguished from theft (as in Manu VIII. 332, Kauṭ. III. 17 and Nār. XVII. 12) by saying that theft consists in depriving a person of his wealth stealthily (without force), while in [[gāhasa|sāhasa]] there is the use of force or violence[^963]. Nār. XVII. 2 and Bṛ. (S. B. E. vol. 33 p. 359 verse 1) state that sāhasa[^964] is of four kinds viz. manslaughter, theft, violence to the wives of others, and the two kinds of *pāruṣya* (treated as one head). Although these topics can be comprehended under sāhasa, they are generally dealt with separately in the smṛtis and digests as a matter of convenience and in order to provide heavier punishment for crimes of violence[^965], since a man guilty of a crime of violence is a worse [[ginner|sinner]] than one guilty of abuse, theft or assault (Manu VIII. 345 and Mit. on Yāj. II. 230) and Manu VIII. 244 enjoins upon the king not to tolerate for a moment a man guilty of violence. The [[P526]] V. May. (text p. 2) says that in differentiating *steya* from *sāhasa* the maxim of ‘cows' and 'bulls' is applicable[^966].
 
