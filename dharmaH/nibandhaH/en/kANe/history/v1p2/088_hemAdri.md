@@ -8,7 +8,7 @@ title = "088 Hemādri"
 
 [^1103]: खण्डानि चास्मिन्व्रतदानतीर्थमोक्षाभिधानि क्रमशो भवन्ति । यत्पञ्चमं तत्परिशेषखण्डमखण्डितो यत्र विभाति धर्मः ॥ चतुर्वर्ग० vol. II. part I verse 16 ; खण्डैश्चतुर्भिर्व्रतदानतीर्थमोक्षाभिधैर्वर्गचतुष्कमुक्त्वा । विरच्यते तत्परिशिष्टवस्तुव्यावर्णनार्थं परिशेषखण्डम् ॥ vol III. part I verse 25.
 
-[^1104]: तत्रादौ देवताकाण्डं ततः कालविनिर्णयः । विपाकः कर्मणां पश्चाल्लक्षणानां समुच्चयः ॥ महाप्रकरणानीह चत्वार्येतान्यनुक्रमात् ॥ चतुर्वर्गो III. 2. verse 26.
+[^1104]: तत्रादौ देवताकाण्डं ततः कालविनिर्णयः । विपाकः कर्मणां पश्चाल्लक्षणानां समुच्चयः ॥ महाप्रकरणानीह चत्वार्येतान्यनुक्रमात् ॥ चतुर्वर्ग० III. 2. verse 26.
 
 [^1105]: It begins ‘अथेदानीं हेमाद्रिकारेण लोकोपकारार्थं &c.’.
 
@@ -32,9 +32,9 @@ Hemādri gives some account of himself in his work. The Mss. present great varia
 
 [^1113]: नैवासीच्च न वर्तते न भविता हेमाद्रिसूरेः परः । vol. I. verse 20, vol. III. 1. verse 22.
 
-[^1114]: अस्ति शस्तगुणस्तोमः सोमवंशविभूषणम् । महादेव इति ख्यातो राजराजेव भूतले॥ ...तस्यास्ति नाम हेमाद्रिः सर्वश्रीकरणप्रभुः। निजदारतया यश्च सर्वश्रीकरणप्रभुः ॥ vol. I. verses 6 and 13. करण means a document. श्रीकरण may also mean ‘writing the word श्री’ (on official documents).
+[^1114]: अस्ति शस्तगुणस्तोमः सोमवंशविभूषणम् । महादेव इति ख्यातो राजराजेव भूतले॥ ...तस्यास्ति नाम हेमाद्रिः सर्वश्रीकरणप्रभुः। निजोदारतया यश्च सर्वश्रीकरणप्रभुः ॥ vol. I. verses 6 and 13. करण means a document. श्रीकरण may also mean ‘writing the word श्री’ (on official documents).
 
-[^1115]: The colophon is श्रीमद्राजाधिराजश्रीमहादेवस्य समस्तकरणाधीश्वरः &c. महादेवमहीपालमान्यो हेमाद्रिरादरात् । करोति निपुणं पुण्यमयौकरणनिर्णयम् ॥ vol. III. 1. p. 1318.
+[^1115]: The colophon is श्रीमहाराजाधिराजश्रीमहादेवस्य समस्तकरणाधीश्वरः &c. महादेवमहीपालमान्यो हेमाद्रिरादरात् । करोति निपुणं पुण्यमग्नौकरणनिर्णयम् ॥ vol. III. 1. p. 1318.
 
 [^1116]: इत्यादिसमस्तबिरुदावलिविराजमाने सकलभूवलयमनुशासति यदुकुलकुमुदचन्द्रे श्रीरामचन्द्रनरेन्द्रे तथैतत्प्रसादावाप्तनिखिलराज्यधुरीणतां वहति समस्तहस्तिपकाध्यक्षे ... समस्तकरणाधिपत्यमङ्गीकुर्वाणे च निर्जितझाडिमण्डले मन्त्रिचूडामणौ गुणरत्नरोहणाद्रौ हेमाद्रौ &c. E. I. vol. XIII at p 202.
 
@@ -50,17 +50,17 @@ Hemādri is credited with a commentary on Śaunaka’s *Prana-vakalpa*.[^1117] H
 
 [^1119]: श्रीमद्भागवतस्कन्धाध्यायार्थादि निरूप्यते । विदुषा वोपदेवेन मन्त्रिहेमाद्रितुष्टये ॥ ms. in Bhadkamkar collection. the last verse is यस्य व्याकरणे वरेण्यघटनाः स्फीताः प्रबन्धा दश प्रख्याता नव वैद्यकेऽपि तिथिनिर्धारार्थमेकोद्भुतः । साहित्ये त्रय एव भागवततत्त्वोक्तौ त्रयस्तस्य च भूगीर्वाणशिरोमणेरिह गुणाः के के न लोकोत्तराः ॥ This verse occurs at the end of the मुक्ताफल also.
 
-[^1120]: सूर्यवर्त्मप्रदक्षिणः also has two senses viz. ‘round which (Meru) revolves the sun’ and also the author हेमाद्रि (to whom also the word सूर्यो applies viz सूरिषु विद्वत्सु आवर्तः आवृत्तिं गतः प्रकृष्टाः दक्षिणा यस्य ).
+[^1120]: सूर्यवर्त्मप्रदक्षिणः also has two senses viz. ‘round which (Meru) revolves the sun’ and also the author हेमाद्रि (to whom also the word सूर्या० applies viz सूरिषु विद्वत्सु आवर्तः आवृत्तिं गतः प्रकृष्टाः दक्षिणा यस्य ).
 
 There is a learned commentary on the *Raghuvamśa* by a Hemādri. Mr. P. K. Gode (in ABORI vol. XIV pp. 126–128) adduces arguments for establishing that the commentator is different from the author of the *Caturvarga-cintāmaṇi*. There is a commentary on this work called *Viveka* with which both [[P755]]Hemādri and Madhusūdana-Sarasvatī had something to do.[^1121] Hemādri also wrote a commentary called *Āyurvedarasāyana* on the *Aṣṭāṅgahṛdaya* of Vāgbhaṭa.
 
-[^1121]: The ms. in the Bhadkamkar collection folio 5 has ‘इति श्री हरिलीलायां मधुसूदनसरस्वतीनिर्मितं प्रथमस्कन्धविवरणम्’. A ms. in the Bombay Asiatic Society Library ascribes the com. to हेमाद्रि and says मधुसूदनसरस्वती saw it through ‘हरिलीलाविवेकोयं रामराजस्य वेश्मनि । कटके रचयाञ्चक्रे तुष्ट्यै हेमाद्रिणा सताम् ॥ सरस्वतीश्रीमधुसूदनेन निर्व्यूढमेतद्बुधमोदनेन । जनः समस्तोपि रसायनेन व्रजेशभक्तिं व्रजतादनेन ॥ (BBRAS cat. p. 320 No. 1157).
+[^1121]: The ms. in the Bhadkamkar collection folio 5 has ‘इति श्री हरिलीलायां मधुसूदनसरस्वतीनिर्मितं प्रथमस्कन्धविवरणम्’. A ms. in the Bombay Asiatic Society Library ascribes the com. to हेमाद्रि and says मधुसूदनसरस्वती saw it through ‘हरिलीलाविवेकोयं रामराजस्य वेश्मनि । कटके रचयांचक्रे तुष्ट्यै हेमाद्रिणा सताम् ॥ सरस्वतीश्रीमधुसूदनेन निर्व्यूढमेतद्बुधमोदनेन । जनः समस्तोपि रसायनेन व्रजेशभक्तिं व्रजतादनेन ॥ (BBRAS cat. p. 320 No. 1157).
 
 Altogether Hemādri was a towering personality. His name is associated throughout the Maratha Country with the construction of numerous temples having a peculiar style of architecture. He is also credited with having invented the Modi script. Within a few decades his *Caturvarga-cintāmaṇi*, particularly its *dāna* and *vrata* sections, came to be looked upon as the standard work in the whole of the Deccan and southern India. Mādhava in his *Kālanirṇaya* (p. 67) expressly mentions the *Vratakhaṇḍa* of Hemādri as an authority. This work was composed about 1340 A. D. In an inscription of Bhāskara alias Bhavadūra, son of Bukka I, dated śake 1291 (i. e. 1369 A. D.) the king is described as making various gifts following the composition of Hemādri.[^1122] This is obviously a reference to his *dānakhaṇḍa* and establishes that long before 1369 A. D. Hemādri had become a standard author in the Telugu country. The Vanapalli plate of Anna-Vema dated śake 1300 (about 1380 A. D.) describes Vema as giving the various gifts in Hemādri and his son as one who observed the [[rratas|vratas]] and dānas[^1123] described by Hemādri. Pedda-Komati-Vema is described in a grant of śake 1344 as eager in bestowing gifts described in the rules of Hemādri.[^1124] Hemādri is quoted in the *Madanapārijāta*,[^1125] the *Dvaitanirṇaya* of Śaṅkarabhaṭṭa, the *Nirṇayasindhu* and other works.
 
 [^1122]: हेमाद्रिकृतिमार्गेण कुर्वन्दानान्यनेकशः । E. I. vol. XIV p. 102.
 
-[^1123]: हेमाद्रिदानान्यकरोदशेषाण्यमुहूर्तं भूमिं द्विजन्मोत्तमशेषाम् । and हेमाद्रिदानव्रती । Vide E. I. vol. III. pp. 59 and 61.
+[^1123]: हेमाद्रिदानान्यकरोदशेषाण्यभुङ्क्त भूमिं द्विजभुक्तशेषाम् । and हेमाद्रिदानव्रती । Vide E. I. vol. III. pp. 59 and 61.
 
 [^1124]: हेमाद्रिकल्पोदितदानदक्षः । E. I. vol. XI. p. 325.
 

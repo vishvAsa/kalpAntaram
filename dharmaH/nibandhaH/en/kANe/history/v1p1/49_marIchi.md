@@ -24,6 +24,6 @@ This sage is relied upon as an authority by the Mit., Aparārka, Smṛticandrik�
 [^621]:
     अविज्ञातनिवेशत्वाद्यत्र मूल्यं न लभ्यते । हानिस्तत्र समा कल्प्या क्रेतृस्वामिकयोर्द्वयोः ॥ अपरार्क p. 775.
 
-Prose passage of Marīci is 'Kanyānām prāk-cūḍākaraṇāt sadyaḥ śaucam | Prāgdānād-ekāhaḥ | Dattānām prāk-pariṇayanāt-tryaham | Aparārka p. 938.
+Prose passage of Marīci is 'Kanyānām prāk-cūḍākaraṇāt sadyaḥ śaucam । Prāgdānād-ekāhaḥ । Dattānām prāk-pariṇayanāt-tryaham । Aparārka p. 938.
 
 It is to be noted that Aparārka (p. 908) quotes a prose passage of Marīci on āśauca.

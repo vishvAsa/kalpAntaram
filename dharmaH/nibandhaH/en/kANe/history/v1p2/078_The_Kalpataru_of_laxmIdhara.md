@@ -28,7 +28,7 @@ VII. It is difficult to say definitely what subject was dealt with in the 7th K�
 VIII. Tīrthavivecanakāṇḍa (pub. in 1942)--visiting holy places, the greatness of Vārāṇasī, Prayāga, the Ganges, Gayā, Kuruksetra, Pṛthūdaka, Puskara, Madhurā, Ujjayinī, Narmadā, Kubjāmraka, Śukara, Kokāmukha, Bādari-āśrama,
 
 [^915]:
-    The ms. of Pūjā begins ‘...... मर्त्य तथैवेन्द्रियसङ्गमम् । ज्ञापयेतं स्वयं ...समाहितः । This is an anuṣṭubh verse ; the ms. ends abruptly as follows: शर्मणीर्गर्भिणिः कार्या दैर्घ्याद्द्रुतप्रमाणतः । वितस्तिः परिणाहार्थं मध्यं वै पोत्राङ्गम् ॥ वृत्तं कर्दमोपेने दशाङ्गुल-प्रविस्तृतम् ॥
+    The ms. of Pūjā begins ‘...... मर्वस्य तथैवेन्द्रियसङ्गमम् । ज्ञापयेत्तं स्वयं ...समाहितः । This is an anuṣṭubh verse ; the ms. ends abruptly as follows: शमीगर्भारिणिः कार्या दैर्घ्याद्धस्तप्रमाणतः । वितस्तिः परिणाहार्धं मध्यं वै पोडशाङ्गुलम् ॥ वृत्तं करद्वयोपेतं दशाङ्गुल-प्रविस्तृतम् ॥
 
 [[P666]]
 
@@ -46,7 +46,7 @@ The Mitākṣarā deals with āśauca on Yāj. III. 1-34. This subject also is d
     The word कट occurs in Manu II. 204 where it is provided that a pupil may sit with his guru on the same ‘srastara or kaṭa or vessel’ ; मेधातिथि explains स्रस्तरः दर्भादितृणाकीर्णः आस्तरः ( स्रस्तरः ? ) कटस्तु शरवीरणादिकृतः प्रसिद्धः । Those in mourning were to sleep fourteen days on bare ground or on a bed of grass or on reeds. Manu V. 735 and Yāj. III. 16, बौधायनस्मृति ( Ānand. ed. ) I. 5. 129 (मरणे तु...... अक्षारलवणाशिनौ दशाहं कटमासीरन् ।).
 
 [^917]:
-    The Mit. explains : उदक्या रजस्वला, अशुचयः शवचण्डालपतितसूतिकायाः शावाशौचिनश्च एतैः संस्पृष्टः स्नायात् । तैः पुनरुदक्याशुचिसंस्पृष्टाभिः संस्पृष्टः उपस्पृशेत् आचामेत् । आचम्य अक्लिन्नानि ‘आपोहिष्ठा’ इत्येव-मादीनि त्रीणि मन्त्रवाक्यानि जपेत् । तथा गायत्रीं च सकृन्मनसि जपेत् । ... ‘उदक्याशुचिभिः स्नायात्’ इत्येतच्च दण्डाद्यचेतनव्यवधानस्पर्शे वेदितव्यम् । चेतनव्यवधाने तु मानवम् ( मनु. ५. ८५ ) ; The शुद्धिकाण्ड p. 126 has ‘तैः संस्पृष्टः’ तैः चाण्डाले दक्यादिभिः स्पृष्टैः दण्डादिना ‘संस्पृष्टः’, उपस्पृष्टः । उपस्पृशेत् आचामेत् । ‘अक्लिन्नानि’ आपोहिष्ठे-त्यादीनि त्रीणि । This is all the explanation of this verse. This is not so clear at first sight as the explanation in Mit. is दण्डादिना in Kalpataru is by itself obscure, while the words of the Mit. ( viz. दण्डाद्य-चेतनव्यवधानस्पर्शे ) are clear enough.
+    The Mit. explains : उदक्या रजस्वला, अशुचयः शवचण्डालपतितसूतिकायाः शावाशौचिनश्च एतैः संस्पृष्टः स्नायात् । तैः पुनरुदक्याशुचिसंस्पृष्टाभिः संस्पृष्टः उपस्पृशेत् आचामेत् । आचम्य अक्लिन्नानि ‘आपोहिष्ठा’ इत्येव-मादीनि त्रीणि मन्त्रवाक्यानि जपेत् । तथा गायत्रीं च सकृन्मनसि जपेत् । ... ‘उदक्याशुचिभिः स्नायात्’ इत्येतच्च दण्डाद्यचेतनव्यवधानस्पर्शे वेदितव्यम् । चेतनव्यवधाने तु मानवम् ( मनु. ५. ८५ ) ; The शुद्धिकाण्ड p. 126 has ‘तैः संस्पृष्टः’ तैः चाण्डालोदक्यादिभिः स्पृष्टैः दण्डादिना ‘संस्पृष्टः’, उपस्पृष्टः । उपस्पृशेत् आचामेत् । ‘अक्लिन्नानि’ आपोहिष्ठे-त्यादीनि त्रीणि । This is all the explanation of this verse. This is not so clear at first sight as the explanation in Mit. is दण्डादिना in Kalpataru is by itself obscure, while the words of the Mit. ( viz. दण्डाद्य-चेतनव्यवधानस्पर्शे ) are clear enough.
 
 [[P668]]
 
@@ -71,7 +71,7 @@ This Kāṇḍa was published at Lahore in 1942 by Mr. Jagadish Lal also.
 All the topics dealt with in this Kāṇḍa except Rājapraśasti, Abhiṣeka (pp. 9–17), Vāstukarmavidhi (pp. 55–78), Rājaputrābhirakṣā (2 pages) are specified by Yāj. (in I. 309–78) and the Mit. It may be noted that the Mit. avoids quoting Purāṇa passages on Rājadharma, while L. quotes Purāṇas profusely, viz. Matsya (about 285 verses), Devi (190 verses), Brahmapurāṇa (81 verses). He quotes only
 
 [^918]:
-    Lakṣmīdhara quotes long passages (pp. 143–177) from Manu, Mahābhārata, Matsyapurāṇa and other works with hardly ten lines of his own, while the Editor quotes as footnotes long passages from Vir. M. (as on pp. 142, 165, 169), from Maskaribhāṣya as on pp. 151, 164–65.
+    Lakṣmīdhara quotes long passages (pp. 143–177) from Manu, Mahābhārata, Matsyapurāṇa and other works with hardly ten lines of his own, while the Editor quotes as footnotes long passages from Vīr. M. (as on pp. 142, 165, 169), from Maskaribhāṣya as on pp. 151, 164–65.
     In H. of Dh. Vol. II pp. 825–6, are given references to the Kauśika-sūtra, Ādiparva and the Bṛhatsaṃhitā describing the details of the festival in honour of Indra, while Lakṣmīdhara quotes only Devīpurāṇa. Vide H. of Dh. Vol. III p. 234 and Vol. V p. 274 for ancient and medieval references to the festival of raising Indra's banner.
 
 [[P671]]
@@ -88,7 +88,7 @@ XII. Vyavahārakāṇḍa (pub. in 1958).[^919] The first verse states "Lakṣm�
 (com. of Nārada) is quoted dozens of times (extreme examples being on pp. 175 and 320, where more than half the page is occupied by a quotation from Asahāya); Medhātithi also is quoted dozens of times (e.g. on pp. 7–8, 20, 24, 27, 29, 37, 58, 80, 88 &c.). Authors and works later than Lakṣmīdhara's are also quoted in footnotes e.g. the Smṛticandrikā (on pp. 26, 56, 66, 438 &c.). The Vivādāratnākara is quoted on almost every page as the editor himself admits on p. 845. What is the object of these extensive and numerous quotations from authors later than Lakṣmīdhara? In the Introduction it could have been easily demonstrated how some works borrow extensively from the Kalpataru. The Viramitrodaya (which belongs to the first half of the 17th century) is cited about a hundred times. One does not know whether the editor had been commissioned to do all this or whether he did all this at his own sweet will. The text as printed is several times conjectural: for example, vide note 4 on p. 376 of Vy. I. 5. Certain other matters must also be pointed out here. Many verses of Yāj. are cited in the Vyavahāra-Kalpataru without a word of explanation or comment, while the Mitākṣarā explains them at length. A few striking examples may be cited here. (1) On Yāj. I. 52-53 the Mit. has a long note on the meaning of 'sapiṇḍa' and on limits of sapiṇḍa relationship. Kalpataru (Gṛ. kāṇḍa) has no discussion on this.[^920] (2) On Yāj. I. 81 (and 79) the Mit. holds a long discussion whether it is *vidhi*, *niyama* or *pariśaṅkhyā*. Kalpataru (on Gṛ.) has no such discussion; (3) On Yāj. II. 24 the Kalpataru (Vy. p. 186) has not a word of explanation or comment, while the Mit. devotes two printed pages to this verse; (4) On Yāj. II. 20 the Vy. p. 265 has four lines of explanation while Mit. devotes one page; (5) On Yāj. II. 52 the Mit. has one page of exegesis, while Kalpataru (Vy. p. 303) has not a word of comment of its own; (6) On Yāj. II. 152 (simanta vā &c.) the Vy. p. 442 has not a word of comment, while Mit. devotes more than one page of comment, (7) On Yāj. II. 265 (first half) the comment is almost the same in the Mit. and Kalpa° Vy. p. 361). There are many passages of
 
 [^920]:
-    In the Śuddhikāṇḍa (pp. 66 ff) sapiṇḍa relationship for āśauca is referred to by quotations from Manu (V. 6), Gautama Dh. S. (14,12) Vas. Dh. S. (IV), Matsya-purāṇa, Śaṅkha-Likhita, Sumantu and Brāhmapurāṇa, but there is no discussion.
+    In the Śuddhikāṇḍa (pp. 66 ff) sapiṇḍa relationship for āśauca is referred to by quotations from Manu (V. 6), Gautama Dh. S. (14, 12) Vas. Dh. S. (IV), Matsya-purāṇa, Śaṅkha-Likhita, Sumantu and Brāhmapurāṇa, but there is no discussion.
 
 [[P673]]
 
@@ -97,7 +97,7 @@ Yāj. on which the Mit. has elaborate note and Kalpa°. (Vy.) has not a word, th
 Scores of Yāj. verses occur on which Kalpataru is silent and Mit. has long notes and so references to the pages of the Kalpataru (on Vy.) and the verses of Yāj. (not mentioned immediately above) are given below in one place: p. 8 (I. 1, Mit. half a page), 17 (II. 19, Mit. ten lines), 45 (II. 2, pages in Mit.), 60 (II. 6, Mit. two pages), p. 68 (II. 7 half verse), (Mit. has two pages); 92 (II. 22, one page in Mit.), 105 (II. 63–69, mit. one page), 142 (II. 81–82), Mit. one page and a half), 147 (II. 83, Mit. nearly one page), 162 (II. 91, one page in Mit.), 180 (II. 27 half verse, 1½ pages in Mit.), 185 (II. 27 half, verse Mit, more than half a page), 204 (II. 98, nearly one page in Mit.), 218[^921] (II. 100–102 Kalpa° two lines, over hree pages in Mit.), 308 (II. 56, Mit. more than half a page), 318 (II. 49, Mit. 11 lines of comment), 350 (II. 169, Mit. has nine lines), and criticizes Śrīkara 374 (II. 175, Mit. more than half page), 376 (II. 176, Mit. has one page), 436 (II. 258, Mit. has half a page), 442 (II. 152, more than a page in Mit.), 537 (II. 275, Mit. has more than a page), 586 (II. 288, about a page in Mit.), 587 (III. 232-3, two thirds of a page), 598 (II. 290 more than a page in Mit.), 619 (I. 86, Mit. 1½ pages), 654 (II. 114–5, Mit. one page ), 671 (II. 124 Mit. one page), 676 (II. 118–119, Mit. two pages), 716 (II. 132, Mit. more than a page), 721 (II. 127, Mit. more than a page), 764 (II. 199–200, Mit. half a page), 825 (I. 96, Mit. one page).
 
 [^921]:
-    The two lines in Kalpa°. (Vy.) are : रेखां कृत्वा येन सन्निवेशेन प्रतीयमान-समीकरणदशायां (?) यत्र पादौ स्थितौ शिक्यरज्जवश्च तत्र पाण्डुलेखेनाङ्कयित्वा.
+    The two lines in Kalpa°. (Vy.) are : रेखां कृत्वा येन सन्निवेशेन प्रतीयमान-समीकरणदशायां (!) यत्र पादौ स्थितौ शिक्यरज्जवश्च तत्र पाण्डुलेखेनाङ्कयित्वा.
     Compare मिता० on Yāj. II. 100 ( प्रतिमानसमीभूतो रेखां कृत्वावतारितः .
     The Mit. says दिव्यकारी रेखां कृत्वा येन संनिवेशेन प्रतिमानसमीकरणदशायां शिक्यतलेऽवस्थितस्तस्मिन् पाण्डुलेखेनाङ्कयित्वा etc. Either Lakṣmīdhara himself borrowed or some later scribe introduced these words. The editor did not understand that प्रतीयमान should be प्रतिमान.
 
@@ -143,7 +143,7 @@ No epigraphic record directly mentioning Rāmānuja has been found so far.
 The results of modern research differ a great deal from the traditional accounts and among themselves. An important contribution is that of Mr. T. A. Gopinatha Rao who delivered the Sir Subrahmanya Aiyyar Lectures on 'the History of Śrī-Vaiṣṇavas' in 1917, which were published in 1923. He refers (pp. 14-15) to several Guruparamparās and monographs on individual ācāryas. The earliest extant work (according to him) is the Divyasūricarita of Garuḍavāhana Paṇḍita[^923] who claims to be a contemporary of Rāmānujācārya and it mentions no yugas and years but only the month, tithi and the nakṣatra at the time of the Āḷvārs and ācāryas. It appears to the present author that most of these traditional
 
 [^923]:
-    Vide E. I. Vol. 24 pp. 90-101 for Sriraṅgam Inscription of Garuḍa-vāhana Bhaṭṭa of Śaka 1415 (20th May 1493) for a grant by Garuḍavāhana, edited by Mr. A. S. Ramnath Aiyyar B. A. who states that Garuḍavāhana was like a title of the Superintendent of the temple and its hospital and that the author of the 'Divyasūri-caritam' was the same as the Garuḍavāhana of this inscription and the idea of the author of the Divyasūricaritam being a contemporary of Śrī Rāmānuja must be given up. For extracts from Divyasūricaritam about Rāmānuja vide I. A. vol. 41 pp. 221 ff with translation in English.
+    Vide E. I. Vol. 24 pp. 90-101 for Srirangam Inscription of Garuḍa-vāhana Bhaṭṭa of Śaka 1415 (20th May 1493) for a grant by Garuḍavāhana, edited by Mr. A. S. Ramnath Aiyyar B. A. who states that Garuḍavāhana was like a title of the Superintendent of the temple and its hospital and that the author of the 'Divyasūri-caritam' was the same as the Garuḍavāhana of this inscription and the idea of the author of the Divyasūricaritam being a contemporary of Śrī Rāmānuja must be given up. For extracts from Divyasūricaritam about Rāmānuja vide I. A. vol. 41 pp. 221 ff with translation in English.
 
 [[P680]]
 accounts (particularly the later ones) are altogether unreliable. For example, the dates of the birth and death of Śrī Rāmānuja are given in them as 1017 and 1137 A. D. But in some accounts about Āḷvāndār, the grandson of Nāthamuni and the Guru of Rāmānuja, it is stated that he (i. e., Āḷvāndār) was born after 1024 A. D. i. e. the traditional accounts lead to this that the teacher was born after the disciple (vide p. 31 of Gopinatha Rao's Lectures). It is not necessary for the present author to go into the different dates and events. Two-thirds of the Śrībhāṣya had been finished, according to the traditional sources, when the Cola persecution began and it was completed, according to the Rāmānujārya-divyacaritam, in Śaka 1077 (1155 A. D.) Vide p. 34 of Gopinath Rao's Lectures. The Gītābhāṣya of Rāmānuja was composed (as proved by internal evidence) after the Śrībhāṣya. If the word Gītābhāṣyam (on p. 99 of the Vy. Kāṇḍa) refers to Rāmānuja's bhāṣya as Prof. Aiyangar argues (vide above) then the Vy. Kāṇḍa must have been completed long after 1155 A. D. There is no doubt that the Mit. was completed before 1125-26 A. D. at the latest (as shown above). Therefore, it would follow that L. came several decades after it and borrowed from it. Mr. Gopinath Rao advances certain arguments and concludes (p. 34) 'it is extremely likely that the date of the completion of the work (Śrī-bhāṣya) was 1047 Śaka (1125 A. D.) and Śaka 1077 is a mistake for 1047'. On pp. 37-38 Mr. Gopinath Rao holds that the persecutor of Rāmānuja was the Cola king Kūlottunga I. On the other hand, Mr. T. N. Subramaniam in the long Introduction to South Indian temple Inscriptions Vol. III part 2 (Madras Govt. Oriental Series No. CLVI adds a note on the date of Rāmānuja (pp. 147-160), and holds that the Divyasūri-caritam and Yatirājavaibhavam are later compositions, that Tamil verses quoted in the Rāmānujārya-divyacaritai are perhaps the earliest of the available materials and draws the following conclusions (p. 160):
@@ -205,7 +205,7 @@ contained verses (of Nārada, Kātyāyana and others) and explained them; vide a
 The victorious Govindacandra mentioned in verse 4 (in Introd. to Br. Kāṇḍa) is the Gāhadwāla king of that name who ruled at Kānyakubja (modern Kanoj) and Kāśī. In verse 4 it is said 'Kings were paralysed through fear by hearing the trumpetings of the elephants of the Gauḍa king, who was easily (lit. sportively) threatened by Govindacandra (vijayi Govindacandrosti yaḥ krīḍātarjita-Gauḍa-garjita-bhaya-stambhībhavat-pārthivaḥ). In verse 7 of the Intro. Govindacandra is said to have killed in battle the heroic Hammīra,[^986] the acme among valorous men (śauryabhājām-avadhir-avadhi yuddhe yena Hammira-vīraḥ). From verse 8-9 of the Intro, it follows that L. rose to be chief minister of
 
 [^986]:
-    Hammira is an adaptation of the word 'Amir' or 'ameer' which is the title of moslem rulers or commanders under the moslem kings of Gazni and Lahore that invaded India in the 11th and following centuries.
+    Hammīra is an adaptation of the word 'Amir' or 'ameer' which is the title of moslem rulers or commanders under the moslem kings of Gazni and Lahore that invaded India in the 11th and following centuries.
 
 [[P688]]
 
@@ -268,7 +268,7 @@ Certain passages in the Kalpataru on Vy. are more or less identical with passage
     further gloss of his own. ( 2 ) On Yāj. II. 59, ( on गोप्य्याधिभोगे नो
     वृद्धिः सोपकारे च दर्शिते ), the Mit. explains in about half a page and
     begins : गोप्य्याधेस्ताम्रकटाहादेरुपभोगेन वृद्धिर्भवति । अल्पेप्युपभोगे महत्यपि
-    वृद्धिर्हातव्या समयातिक्रमात् । तथा सोपकारे उपकारकारिणि बलीवर्देताम्रकटाहादौ भोग्यार्थां सत्रृद्धिके दापिते हानि व्यवहाराक्षमित्वं गमिते नो वृद्धिरिति
+    वृद्धिर्हातव्या समयातिक्रमात् । तथा सोपकारे उपकारकारिणि बलीवर्दताम्रकटाहादौ भोग्याधौ सवृद्धिके दापिते हानि व्यवहाराक्षमत्वं गमिते नो वृद्धिरिति
     सम्बन्धः. On the first half कल्प० (Vy. p. 293) has only 'सोपकारे बलीव-
     र्दादौ हापिते व्यवहाराक्षमत्वमनुप्रणीते'; ( 3 ) On Yāj. II. 64. कल्प० ( व्यव.
     p. 296, has only this much 'एतदुत्पन्ने द्विगुणे धने प्रविष्टे त्वयाधिर्मोक्तव्या
@@ -286,10 +286,10 @@ Certain passages in the Kalpataru on Vy. are more or less identical with passage
     दर्पादिना and words षडुत्तरान्नवतिं पणान् are dropped by it ; ( 6 ) On Yāj.
     II. 265 first half ( जिह्मं त्यजेयुः &c. ) the Mit. explains : जिह्मो वञ्चकः
     तं निर्लाभं निर्गतलाभं लाभमाच्छिद्य त्यजेयुः बहिः कुर्युः । यश्च सम्भूय-
-    कारिणां मध्ये भाण्डप्रत्यवेक्षणादिकं कर्तुमसमर्थोऽसावन्येन स्वं कर्म भाण्डवाहने
+    कारिणां मध्ये भाण्डप्रत्यवेक्षणादिकं कर्तुमसमर्थोऽसावन्येन स्वं कर्म भाण्डवाहनं
     तदायव्ययपरीक्षणादिकं कारयेत् ; कल्प० ( व्यव. ) p. 361 explains 'जिह्मं
-    वञ्चकम् निर्लोभं लाभमाच्छिद्य त्यजेयुः सम्भूयकारिणः । अशक्त:
-    [असमर्थः] भाण्डपिण्डव्ययावेक्षणे ।; here असमर्थः is in brackets ( because
+    वञ्चकम् निर्लोभं लाभमाच्छिद्य त्यजेयुः सम्भूयकारिणः । अशक्तः
+    [असमर्थः] भाणुपिण्डव्ययाद्यवेक्षणे ।; here असमर्थः is in brackets ( because
     it is restored from the ( मिता. ) ' पिण्ड' does not make any good sense.
     The ms was probably bad enough. ( 7 ) On Yāj II. 180 ( kārmike
     romabaddhe ca &c.) the mit. explains 'कार्मिकं कर्मणा चित्रेण निर्मितम् ।
@@ -300,7 +300,7 @@ Certain passages in the Kalpataru on Vy. are more or less identical with passage
     half and the word नेपालकम्बलादिः, either L. or scribes of North
     India would, it may be said that, easily think of Nepālakambala and added that word after romabaddhaḥ'; ( 8 ) On Yāj. II.
     276, the Mit. has भक्तमशनम् । अवकाशो निवासस्थानम् । अग्निः
-    चोरस्य शीतस्यापनोदायार्थः । उदकं तृषितस्य । मन्त्रः चौर्यप्रकारोपदेशः ।
+    चोरस्य शीतस्यापनोदार्थः । उदकं तृषितस्य । मन्त्रः चौर्यप्रकारोपदेशः ।
     उपकरणं चौर्यसाधनम् । व्ययः अपहारार्थं देशान्तरं गच्छतः पाथेयम्
     and then explains the rest of the verse ; कल्प० ( व्यव. ) p. 548 has
     these very words and not a word more'; ( 9 ) On Yāj. II. 174

@@ -58,7 +58,7 @@ According to Bhṛgu in all sāhasas of the worst type the truth should be found
 
 [^561a]: दशस्थानानि वादानां पञ्च चैवाब्रवीन्मनुः । निर्णयं येन गच्छन्ति विवादं प्राप्य वादिनः ॥ आरण्यास्तु स्वकैः कुर्युः सार्थिकाः सार्थिकैस्तथा । सैनिकाः सैनिकैरेव ग्रामेषूभयवासिभिः ॥ ( and two more verses ) quoted by स्मृतिच० ( व्यव० ) p. 18. एकराशिस्थिते सूर्ये यदा दर्शद्वयं भवेत् । हव्यकव्यक्रियाहन्ता तदाज्ञेयोऽधिमासकः ॥ वृद्धिश्राद्धं तथा सोममग्न्याधेयं महालयम् । राजाभिषेकं काम्यं च न कुर्याद्भानुलङ्घिते ॥ स्मृतिच० on श्राद्ध p. 370. भृगुः । येषु पापेषु दिव्यानि प्रतिषिद्धानि यत्नतः । कारयेत्सजनैस्तानि नाभिशस्तं त्यजेन्मनुः ॥ भृगु q. by अपरार्क p. 666 reads प्रतिशुद्धानि ।
 
-[^562]: उत्तमेषु च सर्वेषु साहसेषु विचारयेत् । सद्भावं दिव्यदृष्टेन सत्स्वपि साक्षिषु भृगुः ॥ परा. मा. III. p. 90. 
+[^562]: उत्तमेषु च सर्वेषु साहसेषु विचारयेत् । सद्भावं दिव्यदृष्टेन सत्सु साक्षिषु भृगुः ॥ परा. मा. III. p. 90. 
 
 [[P499]] 
 
@@ -70,7 +70,7 @@ incurred popular censure, but in such cases there is no undertaking ( by the com
 
 [^565]: एषु वादेषु दिव्यानि प्रतिषिद्धानि यत्नतः । कारयेत्सजनैस्तानि नाभिशस्तं त्यजेन्मनुः ॥ अपरार्क p. 696 who ascribes it to भृगु. The तोडरानन्द reads त्यजेन्नरः .
 
-[^566]: या स्वपुत्रं तु जह्यात्स्त्री समर्थमपि पुत्रिणी । आहृत्य स्त्रीधनं तत्र पित्र्यमृणं शोधयेन्मनुः ॥ वि. र. p. 65.
+[^566]: या स्वपुत्रं तु जह्यात्स्त्री समर्थमपि पुत्रिणी । आहृत्य स्त्रीधनं तत्र पित्र्यर्णं शोधयेन्मनुः ॥ वि. र. p. 65.
 
 [^567]: अथ प्रागेव दत्ता स्यात्प्रतिदाप्यस्तथा बलात् । दण्डं चैकादशगुणमाहुर्गार्गीया मानवाः ॥ अपरार्क p. 782 ; वि. र. 626 ( which reads आम्भीयमानवाः). 
 
@@ -84,31 +84,13 @@ In the nibandhas several verses are ascribed to Kātyāyana along with Manu, [[Y
 
 Kātyāyana contains the same advanced views about law and rules of procedure as are found in Nārada and [[Bșhaspati|Bṛhaspati]]. 
 
-[^568]: मानवाः सद्य एवाहुः सहोढानां प्रवासनम् । गौतमानामनिष्टं यत्प्राण्युच्छेदाद्विगर्हितम् ॥ वि. र. 332. It is not unlikely that the correct reading is प्रमापणं for प्रवासनं, as the immediately following view गौतमानां suggests. The words of मनु are सहोढं सोपकरणं घातयेदविचारयन् . 
+[^568]: मानवाः सद्य एवाहुः सहोढानां प्रवासनम् । गौतमानामनिष्टं यत्प्राण्युच्छेदाद्विगर्हितम् ॥ वि. र. 332. It is not unlikely that the correct reading is प्रमापणं for प्रवासनं, as the immediately following view of गौतम suggests. The words of मनु are सहोढं सोपकरणं घातयेदविचारयन् . 
 
 [[P501]] 
 
 He is even in advance of these two writers in certain matters, such as [[detinitions|definitions]] in general and the elaboration of rules about strīdhana. He gives numerous definitions, such as those of vyavahāra, [[pridvivāka|prāḍvivāka]], stobhaka, dharmādhikaraṇa, [[tirita anii anusista|tīrita and anuśiṣṭa]], sāmanta &c. He seems to have been the first to invent some new [[terins|terms]]. For example, he defines paścātkāra as a judgment given in favour of the plaintiff after a hot [[coutest|contest]] between the plaintiff and the defendant, while the term [[jyapatra|jayapatra]] is restricted by him to the judgment given on admission by the defendant or a judgment dismissing the suit on various grounds.[^569] He lays down a stringent rule that if a man abandons a ground of defence or attack and puts forward a less cogent one, he would not be allowed to put forward again the stronger ground after a decisive judgment of the court.[^570] This resembles the 4th explanation to section 11 of the Indian Civil Procedure Code ( 1908 ) about [[res judicuta|res judicata]]. The verses about [[kārpapana|kārṣāpaṇa]] and dīnāra quoted above ( note 368 ) from Nārada ( pariśiṣṭa verses 58-60 ) are ascribed to Kātyāyana by the [[Smṛticaudrikā|Smṛticandrikā]]. 
 
 The date of Kātyāyana can be settled only approximately. He is certainly much later than Manu and Yājñavalkya. As shown above he presupposes Nārada and regarded [[Bșhaspati|Bṛhaspati]] as a very leading authority on [[vyavabāra|vyavahāra]]. Hence his upper limit is the 3rd or 4th century A. D. Viśvarūpa quotes eight verses as Kātyāyana's by [[naine|name]] ( vide on Yāj. II. 5, 6, 47, 63, 281 ) on such topics of Vyavahāra as the defects of the plaint, the contents of the plaint, the liability for the debts of a deceased person, payments of debts of honour ( satyamkāra ), punishment for abortion, grievous hurt and homicide of a brāhmaṇa woman. Medhātithi ( on Manu 7. 1 ) ascribes to Kātyāyana the rule that in case of conflict between the dictates of dharmaśāstra and arthaśāstra the king should prefer the [[forener|former]]. [[Medlātithi|Medhātithi]] on Manu ( VIII. 216 ) speaks of [[Kityāyana-sutra|Kātyāyana-sūtra]], appears to quote a portion 
-
-[[.-.-|]] 
-
-[[...------ |]] 
-
- 
-
- 
-
-
-
-
-
- [[-- -...|]] 
-
- 
-
-[[MS|]] 
 
 [^569]: निरस्तास्तु क्रिया यत्र प्रमाणेनैव वादिना । पश्चात्कारो भवेत्तत्र न सर्वासु विधीयते ॥ अन्यवाद्यादिहीनेभ्य इतरेषां प्रदीयते । वृत्तानुवादसंसिद्धं तच्च स्याज्जयपत्रकम् ॥ स्मृतिच०, तोडरानन्द, वीर०.
 
@@ -152,16 +134,6 @@ a-
 
 The question is:-what is the date of this Kātyāyana [[omști|smṛti]] ( Karmapradīpa ) and whether it is the work of Kātyāyana the great jurist. The Mit. (on Yāj. I. 254 ) quotes a verse as Kātyāyana's which occurs in Jivananda's text (P. 624 verse 20 ); similarly the Mit. quotes two verses as Kātyāyana's (on Yāj. III. 247) which have a place in the Karmapradīpa (Jivananda p. 634 verses 4-5). Scores of verses cited as Kātyāyana's by Aparārka (on ācāra and prāyaścitta ) are found in the Karmapradīpa. For example, vide Aparārka p. 43 (three verses ) and Karmapradīpa (1.605, 1110-12), Aparārka p. 51 ( three verses [[abont|about]] [[samull|samidh]]) and Karmapr. (p. 613, 8. 17-19), Aparārka p. 135 ( four verses about bathing in rivers ) and Karma. (p. 615, 10.5-7 and 14), Aparārka p. 532 ( [[fuur|four]] verses on śrāddha in which Kātyāyana himself is cited as an authority ) and Karma. (p. 624, 16. 16-19), Aparārka p. 872 ( six verses ) and Karma. (21. 2-7 p. 632 ), Aparārka p. 1066 (three verses about [[an nihutrin|an agnihotrin]] being guilty of mahāpātaka ) and Karma. (23. 4-6 p. 634 ). The Smṛticandrikā also quotes profusely from Kātyāyana on ācāra, śrāddha etc. and cites from the Karmapradīpa by name passages which occur in Jivananda's edition. The above references show that in the eyes of the Mitākṣarā and Aparārka the Karmapradīpa was an authoritative work. Therefore, it follows that it must have been composed long before the 11th century A. D. It is, however, remarkable that several quotations ascribed to Kātyāyana in the [[Mitūksarī|Mitākṣarā]], Aparārka and other works are not found in the [[Karmajiradipa|Karmapradīpa]]. For example, the Mitākṣarā (on [[Yñj|Yāj]]. III. 242 ) cites Kātyāyana's 
 
-[[POONA|]] 
-
-+ 
-
- 
-
-+ 
-
- 
-
 [^575]: सर्वे क्षयान्ता निचयाः पतनान्ताः समुच्छ्रयाः । संयोगा विप्रयोगान्ता मरणान्तं हि जीवितम् ॥
 
 [[P505]]
@@ -200,9 +172,7 @@ The verse 'strīṇām [[sākøyam|sākṣyam]] striyaḥ kuryuḥ' is ascribed 
 
 It is difficult to say why these differences arise. All that can be proposed as the rule to be followed is that the ascription to Bṛ. or Kāt. of a verse should be accepted on this basis that one should follow what the older and distinguished authors and works ( such as Viśvarūpa, Mitākṣarā, Aparārka, Kalpataru, [[Vyavahāramātṇkā|Vyavahāramātṛkā]], Smṛticandrikā and Parāśara-Mādhavīya ) say or a majority of them say. 
 
-Similarly, many verses on Vyavahāra are ascribed to both [[Bșhaspati|Bṛhaspati]] and Kātyāyana. A few examples may [[beated|be cited.]] Kāt. verses 382-384 are ascribed to different authors by different authorities. Verses 693-95 in my Kāt. [[collect|collection]] [[CALON are|are]] [[STITU)|]]
-
-[[FOUNDED|]] 
+Similarly, many verses on Vyavahāra are ascribed to both [[Bșhaspati|Bṛhaspati]] and Kātyāyana. A few examples may [[beated|be cited.]] Kāt. verses 382-384 are ascribed to different authors by different authorities. Verses 693-95 in my Kāt. [[collect|collection]] [[CALON are|are]] 
 
 [[P507]]
 

@@ -31,7 +31,7 @@ Nāgojibhaṭṭa was the son of Śivabhaṭṭa and Sati and was a Mahārāṣ�
     अधीत्य फणिभाष्याब्धिं सुधीन्द्रहरिदीक्षितात् ॥ at the end of the मञ्जूषा.
 
 [^1505]:
-    गूढोक्तिग्रथितां पितामहकृतां विद्वत्प्रमोदप्रदां भक्त्याधीत्य मनोरमां निरुपमां श्रीरामाश्रमात्सद्गुरोः । तत्त्वाज्ञानवशात्परेण कलितान्दोषान् समुन्मूलयन् व्याचष्टे हरिरेष तां फणिमतान्यालोच्य वैरेिश्वरिः ॥ 2nd Intro. verse to the शब्दरत्न, I. O. Cat. p. 174 Nos. 651–52.
+    गूढोक्तिग्रथितां पितामहकृतां विद्वत्प्रमोदप्रदां भक्त्याधीत्य मनोरमां निरुपमां श्रीरामाश्रमात्सद्गुरोः । तत्त्वाज्ञानवशात्परेण कलितान्दोषान् समुन्मूलयन् व्याचष्टे हरिरेष तां फणिमतान्यालोच्य वैरेश्वरिः ॥ 2nd Intro. verse to the शब्दरत्न, I. O. Cat. p. 174 Nos. 651–52.
 
 [^1506]:
     विस्तरस्तु अस्मत्कृते शब्दरत्ने मदन्तेवासिकृतशब्देन्दुशेखरादौ च द्रष्टव्यः । at end of D. C. ms. No. 520 of 1886–1892 and Tri. Cat. Madras Govt. mss. for 1919–22 p. 4913 (1st verse).
@@ -62,4 +62,4 @@ Bhaṭṭojidīkṣita was a pupil of the Mīmāṁsaka Śaṅkara-bhaṭṭa an
         कोण्डभट्ट (son)
 
 [^1508]:
-    इह केचित् ... शेषवंशावतंसानां श्रीकृष्णपण्डितानां चिरायाचितयोः पादुकयोः प्रसादासादितशब्दानुशासनाः तेषु च पारमेश्वरं पदं प्रयातेषु ... तत्रभवद्भिरुल्लासितं प्रक्रियाप्रकाशमाशयानवबोधनिबन्धनैर्दूषणैः स्वयं निर्मितायां मनोरमायामाकुल्यकार्षुः । सा च प्रक्रियाप्रकाशकृतां पौत्रैः ...अस्मद्गुरुपण्डितवीरेश्वराणां तनयैर्दूषितापि स्वमतिपरीक्षार्थं पुनरस्माभिर्निरीक्ष्यते ॥ p. 3 of the Intro. to the रसगङ्गाधर. If पादुका means 'pupil' here as Mr. Ranganath Svami contends (Ind. Ant. vol. 41 p. 251), why should the dual be necessary or be used and not the singular or plural? The प्रक्रियाप्रकाश is a com. on the प्रक्रियाकौमुदी of रामचन्द्राचार्य. Vide Journal of Oriental Research vol. III, part 2, p. 146 where it is said that Jagannātha was a pupil of वीरेश्वर, son of शेषकृष्ण, who lived under the patronage of Giridhāri, son of Ṭoḍarmal and that Bhattoji was pupil of शेषकृष्ण and later of अप्पयदीक्षित.
+    इह केचित् ... शेषवंशावतंसानां श्रीकृष्णपण्डितानां चिरायार्चितयोः पादुकयोः प्रसादासादितशब्दानुशासनाः तेषु च पारमेश्वरं पदं प्रयातेषु ... तत्रभवद्भिरुल्लासितं प्रक्रियाप्रकाशमाशयानवबोधनिबन्धनैर्दूषणैः स्वयं निर्मितायां मनोरमायामाकुल्यकार्षुः । सा च प्रक्रियाप्रकाशकृतां पौत्रैः ...अस्मद्गुरुपण्डितवीरेश्वराणां तनयैर्दूषितापि स्वमतिपरीक्षार्थं पुनरस्माभिर्निरीक्ष्यते ॥ p. 3 of the Intro. to the रसगङ्गाधर. If पादुका means 'pupil' here as Mr. Ranganath Svami contends (Ind. Ant. vol. 41 p. 251), why should the dual be necessary or be used and not the singular or plural? The प्रक्रियाप्रकाश is a com. on the प्रक्रियाकौमुदी of रामचन्द्राचार्य. Vide Journal of Oriental Research vol. III, part 2, p. 146 where it is said that Jagannātha was a pupil of वीरेश्वर, son of शेषकृष्ण, who lived under the patronage of Giridhāri, son of Ṭoḍarmal and that Bhaṭṭoji was pupil of शेषकृष्ण and later of अप्पयदीक्षित.

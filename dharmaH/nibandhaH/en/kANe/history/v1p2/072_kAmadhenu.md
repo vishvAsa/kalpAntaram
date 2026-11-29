@@ -16,10 +16,10 @@ Some later writers appear to ascribe the Kāmadhenu to Gopāla e. g. the Vyavah�
 Śrīdharācārya, author of Smṛtyarthasāra (verses 4 and 5), mentions Kāmadhenu among the authors and works on which he relies.[^839] The Hāralatā of Aniruddhabhaṭṭa, the Guru of king Ballālasena of Bengal, who composed his Dānasāgara in Śaka 1091 (1169 A. D.), mentions Kāmadhenu among the works he consulted and refers to its views several times.
 
 [^838]:
-    यस्योपायामृतसेचनात्सफलतां पुष्णाति कल्पद्रुमः सद्यः पल्लवमातनोति नितरां श्रीपारिजातोपि सः । गोपालस्य च कामधेनुरमणं काम्यार्थदुग्धं स्वयं सन्दुग्धे स्वयमेष कस्य भवने सेव्यो न रत्नाकरः ॥ व्यवहाररत्नाकर ( Mitra's Notices vol. VI, p. 66 ). The words underlined are paronomastic, one meaning referring to names of works ; ‘Gopāla is here indicated as author of Kāmadhenu. The other sense of Gopāla is : Kṛṣṇa who takes delight in cows ( as said in the Purāṇas and legends ).
+    यन्न्यायामृतसेचनात्सफलतां पुष्णाति कल्पद्रुमः सद्यः पल्लवमातनोति नितरां श्रीपारिजातोपि सः । गोपालस्य च कामधेनुरमणं काम्यार्थदुग्धं स्वयं सन्दुग्धे स्वयमेष कस्य भवने सेव्यो न रत्नाकरः ॥ व्यवहाररत्नाकर ( Mitra's Notices vol. VI, p. 66 ). The words underlined are paronomastic, one meaning referring to names of works ; ‘Gopāla is here indicated as author of Kāmadhenu. The other sense of Gopāla is : Kṛṣṇa who takes delight in cows ( as said in the Purāṇas and legends ).
 
 [^839]:
-    कामधेनौ प्रदीपे(प्रदर्शे)ऽब्धौ कल्पवृक्षलतासु च । शम्भुद्रविडेकेदार-लोल्लटाद्यैश्च भावितम् । मन्वाद्यनेकस्मृतिषु व्याख्यातृप्रतिपादितम् । स्मृत्यर्थसारं वक्ष्यामि सुखानुष्ठानसिद्धयोः(ये) ( Intro. verses 4-5 of स्मृत्यर्थसार, Ānandāśrama ed. ).
+    कामधेनौ प्रदीमे( प्रदीपे )ऽब्धौ कल्पवृक्षलतासु च । शम्भुद्रविडकेदार-लोल्लटाद्यैश्च भाषितम् । मन्वाद्यनेकस्मृतिषु व्याख्यातृप्रतिपादितम् । स्मृत्यर्थसारं वक्ष्यामि सुखानुष्ठानसिद्धयोः(ये) ( Intro. verses 4-5 of स्मृत्यर्थसार, Ānandāśrama ed. ).
 
 [[P618]]
 
@@ -51,7 +51,7 @@ In the edition of the 1st volume of this history, the present author had quoted 
     राजतुल्ययोगक्षेमेण कामधेनुकृता अन्यैरपि व्याघ्रादिमुनीनामादरात् । कृत्यरत्नाकर p. 30.
 
 [^843]:
-    Though the Vivādaratnākara and other Ratnākaras of Caṇḍeśvara generally refer to Prakāśa only, yet Caṇḍeśvara in his Kṛtyaratnākara ( p. 329 ) speaks of Smṛtimahārṇavaprakāśa in the words ‘जाबाल-मत्स्यपुराणवाक्यपरामर्शान्निरासकल्पवृक्षैः साग्निमिश्रैतरपुत्रैरकोद्दिष्टकार्यमिति स्मृतिमहार्णवप्रकाशकार इति कल्पतरौ लिखितमन्यैश्चानुमोदितं तल्लघु ’.
+    Though the Vivādaratnākara and other Ratnākaras of Caṇḍeśvara generally refer to Prakāśa only, yet Caṇḍeśvara in his Kṛtyaratnākara ( p. 329 ) speaks of Smṛtimahārṇavaprakāśa in the words ‘जाबाल-मत्स्यपुराणवाक्यपरामर्शान्निराग्निसकलपुत्रैः साग्निभिश्चेतरपुत्रैरेकोद्दिष्टकार्यमिति स्मृतिमहार्णवप्रकाशकार इति कल्पतरौ लिखितमन्यैश्चानुमोदितं तल्लघु ’.
 
 [[P620]]
 
@@ -64,10 +64,10 @@ The bad state of the mss. of the Kalpataru will be briefly indicated under the s
 Aniruddhabhaṭṭa was a *guru* of king Ballālasena of Bengal (as stated in verses 6 and 7 of the Dānasāgara,[^844] which he composed in Śake 1091 (i. e. 1169 A. D.) with the assistance of his *guru*. Aniruddha is the author of two works viz. Hāralatā and Pitṛdayitā. Therefore, these works[^845] must be
 
 [^844]:
-    वेदार्थस्मृतिसंख्यादिपुरुषः श्लाघ्यो वरेन्द्रीमले निस्तन्द्रोज्ज्वलधीविलासनयनः सारस्वतब्रह्मणि । षट्कर्माभवदार्यशीलनिलयः प्रख्यातसत्यव्रती वृत्रारेरिव गीष्पतिर्नरपतेरस्यामिरुद्धो गुरुः ॥ अधिगतसकलपुराणस्मृतिसारः श्रद्धया गुरोरस्मात् । कलिकल्मषावदानं दाननिबन्धं विधातुकामोपि ॥ ... श्रीबल्लाळनरेश्वरो विरचयत्येतं गुरोः शिक्षया । स्वप्रज्ञावधिदानसागरमयं श्रद्धावतां श्रेयसे ॥ दानसागर verses 6-7, 9.
+    वेदार्थस्मृतिसंकथादिपुरुषः श्लाघ्यो वरेन्द्रीतले निस्तन्द्रोज्ज्वलधीविलासनयनः सारस्वतब्रह्मणि । षट्कर्माभवदार्यशीलनिलयः प्रख्यातसत्यव्रती वृत्रारेरिव गीष्पतिर्नरपतेरस्यानिरुद्धो गुरुः ॥ अधिगतसकलपुराणस्मृतिसारः श्रद्धया गुरोरस्मात् । कलिकल्मषावसानं दाननिबन्धं विधातुकामोपि ॥ ... श्रीबल्लाळनरेश्वरो विरचयत्येतं गुरोः शिक्षया । स्वप्रज्ञावधिदानसागरमयं श्रद्धावतां श्रेयसे ॥ दानसागर verses 6-7, 9.
 
 [^845]:
-    ( 1 ) अत एव जातमृते मृतजाते वा कुलस्य त्रिरात्रमिति हारीतवचनं कामधेनुकृता गर्भस्रावादाशौचप्रकरणे लिखितम् । हारलता p. 41 ; यानि च जातुकर्ण्यादिनाम्ना वचनानि लिखितानि तानि भोजदेव-विश्वरूप-गोविन्दराज-कामधेनुकृद्भिरलिखितत्वान्मत्स्यपुराणविरोधाच्च निर्मूलान्येव समूलत्वेपि म्लेच्छप्रायदेशे व्यवस्थितानि । हारलता 117 ; vide also हारलता pp. 173-74.
+    ( 1 ) अत एव जातमृते मृतजाते वा कुलस्य त्रिरात्रमिति हारीतवचनं कामधेनुकृता गर्भस्रावादाशौचप्रकरणे लिखितम् । हारलता p. 41 ; यानि च जातुकर्णादिनाम्ना वचनानि लिखितानि तानि भोजदेव-विश्वरूप-गोविन्दराज-कामधेनुकृद्भिरलिखितत्वान्मत्स्यपुराणविरोधाच्च निर्मूलान्येव समूलत्वेपि म्लेच्छप्रायदेशे व्यवस्थितानि । हारलता 117 ; vide also हारलता pp. 173-74.
 
     कातीयकल्पं सहकर्कभाष्यं गोपालभूपालमतानि दृष्ट्वा । सतां च वाच्यानि निशम्य सम्यग्यजुर्विदां श्राद्धविधिं विधास्ये ॥ first verse of पितृभक्ति ; स्मृतीः पुराणानि विलोक्य गूढं भूपाल-गोपाल-निबन्धनं च । छन्दोगकृत्यानि दिनेन यानि नत्वा हरिं तत्र वदामि सारम् ॥ first verse of छन्दोगाह्निक.
 
@@ -82,7 +82,7 @@ The Ratnākaras of Caṇḍeśvara frequently quote the Kāmadhenu. The Kṛtyar
 But it seems to me that they are identical. Aufrecht in his great catalogue (I. 93) ascribes the authorship of the Kāmadhenu to Śambhu. Whence he derived this information is not clear. The authors and works cited by him do not, so far as I know, ascribe the Kāmadhenu to Śambhu. It is true that Śambhu is credited by the Smṛticandrikā with a digest on *dharmaśāstra* (vide note 503 above) and the Smṛtyarthasāra also names him as one of the authorities on which it
 
 [^846]:
-    अत एव कात्यायनीयः स्नानविधिः राजालिखितोपि शिष्टैरनुष्ठीयते कामधेनौ च लिखित इति राजालिखितोपि गोभिलादिलक्षणलिखित-कामधेनुसम्बन्धोद्योते लिखित इति सोऽप्यादेय इति । छन्दोगाह्निक p. 16 ( Nir. ed. ).
+    अत एव कात्यायनीयः स्नानविधौ राजालिखितोपि शिष्टैरनुष्ठीयते कामधेनौ च लिखित इति राजालिखितोपि गोभिलार्षतर्पणविधि-कामधेनुसन्ध्योद्योते लिखित इति सोऽप्यादेय इति । छन्दोगाह्निक p. 16 ( Nir. ed. ).
 
 [[P622]]
 
@@ -91,7 +91,7 @@ relies. Hemādri[^847] also tells us that Śambhu was a *nibandhakāra* and refu
 As the Kāmadhenu is named as an authority by the Kalpataru and the Hāralatā it is certainly not later than 1100 A. D. It cannot be very much earlier since it is not mentioned by Medhātithi and the Mitākṣarā. It may therefore be assigned to the period between 1000 and 1100 A. D.
 
 [^847]:
-    द्वौ दैवे...कमुभयत्र वा ॥ यद्यप्येकैकमुभयत्र वेत्ययं विधिरैव न भवतीति तेनैवोक्तं तत्तु शम्भुप्रभृतिभिर्निबन्धकारैः पराकृतमिति अस्माभिर्नाद्रियते । चतुर्वर्ग० III. 1. p. 1148 ; तदेवं तावद् दक्षिणाग्नौ होमस्तदभावे त्वासनाग्नाविति शम्भुशङ्खधरप्रभृतयः । चतुर्वर्ग० III. 1. p. 1331.
+    द्वौ दैवे...कमुभयत्र वा ॥ यदाप्येकैकमुभयत्र वेत्ययं विधिरेव न भवतीति तेनैवोक्तं तत्तु शम्भुप्रभृतिभिर्निबन्धकारैः पराकृतमिति अस्माभिर्नाद्रियते । चतुर्वर्ग० III. 1. p. 1148 ; तदेवं तावद् दक्षिणाग्नौ होमस्तदभावे तूपासनाग्नाविति शम्भुशङ्खधरप्रभृतयः । चतुर्वर्ग० III. 1. p. 1331.
 
 [^848]:
     यत्तूक्तं शम्भुना अव्यक्तधनत्वाद् दम्पत्योर्येन केनचिद्गृह्यमाणमुभयार्थमिति न विशेषो वक्तव्य इति तद्युक्तम् । स्मृतिच० II. p. 298.

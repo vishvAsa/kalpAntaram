@@ -8,23 +8,25 @@ ADDITIONS AND CORRECTIONS
 (A few misprints due to the loss or displacement of such loose parts as *anusvāras* have not been specified, since they can be easily detected). 
 
 Page | Line or note | 
+--- | --- | ---
 22 | n. 24 | read विष्णुधर्मसूत्र III. 95; 
-[[read|31 | n. 41 | read]] शान्ति 59 for शान्ति 9 
+31 | n. 41 | read शान्ति 59 for शान्ति 9 
 57 | n. 70 | The verse दुष्टस्य दण्डः &c. occurs also in [[वराहमिहिर' योगयात्रा 2,33|वराहमिहिर's योगयात्रा 2. 33]] 
-[[read|57 | n. 70 | read]] [[सर्वकल्मष|सर्वकल्मष०]] 
-[[l. 3|62 | l. 3]] | read 'Śāntiparva (56. 45–46). 
-[[l. 31|72 | l. 31]] | read 'option for' 
-[[n. 184|143 | n. 184]] | read 'Śabara' in line 3 
+57 | n. 70 | read [[सर्वकल्मष|सर्वकल्मष०]] 
+62 | l. 3 | read 'Śāntiparva (56. 45–46). 
+72 | l. 31 | read 'option for' 
+143 | n. 184 | read 'Śabara' in line 3 
 147 | l. 16 | Add 'Bṛ. Saṁ. 23. 2 is: हस्तविशालं [[कुण्डकमाधिकृत्याम्बुप्रमाणनिर्देशः । पञ्चाशत्पल माढकमनेन मिनुयाजले पतितम् ॥.|कुण्डकमधिकृत्याम्बुप्रमाणनिर्देशः। पञ्चाशत्पलमाढकमनेन मिनुयाज्जलं पतितम्॥']] उत्पल explains 'हस्तविशालं कुण्डकं वर्षति देवे संस्थाप्य तत्र यज्जलं पतति तन्मापयेत्। तद्यदि पलशतद्वयं भवति तदा द्रोणो वृष्टः'. On [[Br. Sarn.|Bṛ. Saṁ.]] 21. 32 उत्पल quotes a verse of पराशर 'समे [[विशाङ्गलानाहे द्विचतुष्कालोच्छिते। भाण्डे वर्षति संपूर्णे ज्ञेयमाढकवर्षणम् ॥'.|विंशाङ्गुलानाहे द्विचतुष्काङ्गुलोच्छ्रिते। भाण्डे वर्षति संपूर्णे ज्ञेयमाढकवर्षणम्॥'.]] This shows the dimensions of a vessel used as a rainguage.' 
 182 | n. 230 | read in line 3 [[राजधर्मको,|राजधर्मकौ.]] 
 183 | l. 34 | read 'Rājadharmakaustubha'. 
-183 | l. 38 | [[" "]] 
+183 | l. 38 | " " 
 193 | n. 250 | read संभृतानि कनककरितुरग० 
 227 | n. 306 | add at end 'Compare योगयात्रा 5. 15 "एकतश्च सकलानि निमित्तान्येकतश्च [[मनस परिशद्धिःचेतसोऽस्ति सहयानरणे भी स्तोऽपि विजयाजयहेतुः ॥|मनसः परिशुद्धिः। चेतसोऽस्ति सहयानरणे भीर्मारुतोऽपि विजयाजयहेतुः॥"']] 
 242 | [[, 1.14|l. 14]] | read 'Manu VIII. 1.' for 'Manu VIII. 1,' 
 
 [[Pxliv]]
 Page | Line or note | 
+--- | --- | ---
 258 | n. 335 | read in last line [[स्मृतिचं.|स्मृतिच.]] 
 265 | l. 20 | read '*padas*' 
 379 | n. 395 | read सभ्यैः 
@@ -52,10 +54,11 @@ Page | Line or note |
 
 [[Pxlv]]
 Page | Line or note | 
+--- | --- | ---
 751 | l. 30 | read after 'British rule' the words 'the widows of gotraja sapiṇḍas'. 
 776 | n. 1499 | read in l. 2 [[rapat|मूल्यत्वेन]] 
 781 | n. 1509 | read in last line स्वातन्त्र्येण 
 804 | n. 1561 | Add at the end 'Recently the Indian Legislature passed Act XIX of 1946 which confers on Hindu married women the rights to separate residence and maintenance as against the [[busbands in certain circumstances ',|husbands in certain circumstances'.]] 
 846 | l. 28 | read 'mother' 
-897 | n. 1762 | read in line [[✓ 'Institute for|'7 'Institute' for]] 'Society'. 
+897 | n. 1762 | read in line [[✓ 'Institute for|7 'Institute' for]] 'Society'. 
 936 | last line | read 'naugamanābhāve'.

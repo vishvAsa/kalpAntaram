@@ -28,7 +28,7 @@ There is no Vedic passage which can be cited as incontrovertibly referring to wi
     मृते भर्तरि ब्रह्मचर्यं तदन्वारोहणं वा । विष्णुधर्मसूत्र 25. 14 quoted by the मिताक्षरा on या. I. 86.
 
 [^1464]:
-    आदिपर्व 95. 65 'तत्रैनं चिताग्निस्थं माद्री समन्वारुरोह' ; आदि 125. 29 'राज्ञः शरीरेण सह ममापीदं कलेवरम् । दग्धव्यं सुप्रतिच्छन्नमेतदार्ये प्रियं कुरु ॥'
+    आदिपर्व 95. 65 'तत्रैनं चिताग्निस्थं माद्री समन्वारुरोह ।'; आदि 125. 29 'राज्ञः शरीरेण सह ममापीदं कलेवरम् । दग्धव्यं सुप्रतिच्छन्नमेतदार्ये प्रियं कुरु ॥'
 
 [^1465]:
     सैरन्ध्र्याः सूतपुत्रेण सह दाहं विशाम् पतिः । विराटपर्व 23. 8.
@@ -55,14 +55,14 @@ The burning of a widow on the death of her husband is called sahāmaraṇa or sa
     अपरार्क p. 112 refers to the रामायण 'अत एव रामायणादौ ब्राह्मण्यादीनां स्वभर्तृशरीरालिङ्गनपूर्वकं स्वशरीरदहनमुपाख्यायते ।'
 
 [^1471]:
-    तां पश्य रुदतीमार्तां मुक्तकेशीमधोमुखीम् । हतं पतिमुपासन्तीं द्रोणं शस्त्रभृतां वरम् ॥ बाणैर्निहतगात्राणं धृष्टद्युम्नेन केशव । उपास्ते वै मृधे द्रोणं जटिला ब्रह्मचारिणी ॥ स्त्रीपर्व 23.
+    तां पश्य रुदतीमार्तां मुक्तकेशीमधोमुखीम् । हतं पतिमुपासन्तीं द्रोणं शस्त्रभृतां वरम् ॥ बाणैर्भिन्नतनुत्राणं धृष्टद्युम्नेन केशव । उपास्ते वै मृधे द्रोणं जटिला ब्रह्मचारिणी ॥ स्त्रीपर्व 23.
 
 
 [[P628]]
 ascends the funeral pyre of her husband and is burnt along with his corpse ), but anumaraṇa occurs when, after her husband is cremated elsewhere and she learns of his death, the widow resolves upon death and is burnt with the husband's ashes or his [[pūdukūs ( Bandala )|pādukās (sandals)]] or even without any memento of his if none be available [^1472] (vide Aparārka p. 111 and Madanapārijāta p. 198). In the Kumārasambhava (IV. 34) of Kālidāsa, Rati, the wife of Kāma who was burnt by Śiva, speaks of throwing herself into fire, but is held back by [[&|a]] heavenly voice. In the [[Gātbāsaptasati|Gāthāsaptaśatī]] (VII. 33) there is a reference to a woman being decked for anumaraṇa ([[Nirṇ, ed.|Nirṇayasāgara ed.]]). The Kāmasūtra VI. 3.53 speaks of anumaraṇa. It has been shown (at p.579) how Varāhamihira admires women for their courage in being burnt with their husbands. The Harṣacarita (Ucchvāsa 5) describes how [[Yagomati|Yaśomatī]], the chief queen of king Prabhākaravardhana and mother of Harṣa, consigned herself to fire when the king was dying. But this is not a proper case of satī, as she burnt herself even before her husband died. In another passage of the Harṣacarita (V, in the description of night) the glory of moon-lotuses is said to be laughing like a woman intent on [[anumarapa|anumaraṇa]], who is decked with ear ornaments and wears garlands on her head. [^1473] Bāṇa in his Kādambarī in a most eloquent and well-reasoned passage condemns [[anumarapa|anumaraṇa]]. [^1474] The Bhāgavatapurāṇa [^1475] I. 13, 57 speaks of [[Gandhārl's|Gāndhārī's]] burning herself on the death of her husband, [[Dhftarāṣtra|Dhṛtarāṣṭra]]. The
 
 [^1472]:
-    देशान्तरमृते तस्मिन्साध्वी तत्पादुकाद्वयम् । निधायोरसि संगृह्य प्रविशेज्जातवेदसम् ॥ ऋग्वेदवादात्साध्वी स्त्री न भवेदात्मघातिनी । त्र्यहाच्छौचे तु निर्वृत्ते श्राद्धं प्राप्नोति शाश्वतम् ॥ ब्रह्मपुराण quoted by Aparārka p. 111., where Aparārka tells us that Vedic verses which render self-immolation free from the sin of suicide are verses like 'imā nārīr' (Rg. X. 18. 7) quoted in note 1450.
+    देशान्तरमृते तस्मिन्साध्वी तत्पादुकाद्वयम् । निधायोरसि संगृह्य प्रविशेज्जातवेदसम् ॥ ऋग्वेदवादात्साध्वी स्त्री न भवेदात्मघातिनी । त्र्यहाच्छौचे तु निर्वृत्ते श्राद्धं प्राप्नोति शाश्वतम् ॥ ब्रह्मपुराण quoted by अपरार्क p. 111., where अपरार्क tells us that Vedic verses which render self-immolation free from the sin of suicide are verses like 'imā nārīr' (Ṛg. X. 18. 7) quoted in note 1450.
 
 
 [^1473]:
@@ -97,11 +97,11 @@ The rewards promised to a satī were as follows: [[Saṅkba|Śaṅkha]] and Aṅ
 There were old commentators who were opposed to the [[practioe|practice]] of satī. [[Medbātithi|Medhātithi]] on Manu V. 157 (Kāmaṃ tu &c.) compares this practice to [[øyenayāga|śyenayāga]] which a man performed by
 
 [^1477]:
-    तिस्रः कोट्योऽर्धकोटी च यानि लोमानि मानुषे । तावत्कालं वसेत्स्वर्गे भर्तारं यानुगच्छति ॥ व्यालग्राही यथा सर्पं बलादुद्धरते बिलात् । तद्वदुद्धृत्य सा नारी सह तेनैव मोदते ॥ तत्र सा भर्तृपरमा स्तूयमानाप्सरोगणैः । क्रीडते पतिना सार्धं यावदिन्द्राश्चतुर्दश ॥ ब्रह्मघ्नो वा कृतघ्नो वा मित्रघ्नो वा भवेत्पतिः । पुनात्यविधवा नारी तमादाय मृता तु या ॥ मृते भर्तरि या नारी समारोहेद्धुताशनम् । सारुन्धतीसमाचारा स्वर्गलोके महीयते ॥ यावच्छामौ मृते पत्यौ स्त्री नात्मानं प्रदाहयेत् । तावन्न मुच्यते सा हि स्त्रीशरीरात्कथंचन ॥ quoted by the मिताक्षरा on या. I. 86, अपरार्क p. 110, शुद्धितत्त्व p. 234. The two verses तिस्रः कोट्यो &c. are also पराशर IV. 32 and 33 and ब्रह्मपुराण, गौतमीमाहात्म्य chap. 10. 76 and 74.
+    तिस्रः कोट्योऽर्धकोटी च यानि लोमानि मानुषे । तावत्कालं वसेत्स्वर्गे भर्तारं यानुगच्छति ॥ व्यालग्राही यथा सर्पं बलादुद्धरते बिलात् । तद्वदुद्धृत्य सा नारी सह तेनैव मोदते ॥ तत्र सा भर्तृपरमा स्तूयमानाप्सरोगणैः । क्रीडते पतिना सार्धं यावदिन्द्राश्चतुर्दश ॥ ब्रह्मघ्नो वा कृतघ्नो वा मित्रघ्नो वा भवेत्पतिः । पुनात्यविधवा नारी तमादाय मृता तु या ॥ मृते भर्तरि या नारी समारोहेद्धुताशनम् । सारुन्धतीसमाचारा स्वर्गलोके महीयते ॥ यावच्चाग्नौ मृते पत्यौ स्त्री नात्मानं प्रदाहयेत् । तावन्न मुच्यते सा हि स्त्रीशरीरात्कथंचन ॥ quoted by the मिताक्षरा on या. I. 86, अपरार्क p. 110, शुद्धितत्त्व p. 234. The two verses तिस्रः कोट्यो &c. are also पराशर IV. 32 and 33 and ब्रह्मपुराण, गौतमीमाहात्म्य chap. 10. 76 and 74.
 
 
 [^1478]:
-    अयं च सर्वासां स्त्रीणामगर्भिणीनामबालापत्यानामाचाण्डालं साधारणो धर्मः । भर्तारं यानुगच्छतीत्यविशेषोपादानात् । मिता० on या. I. 86; vide the same words in मद. पा. p. 196 and स्मृतिसं० (संस्कार p. 162), in which latter they are expressly quoted from विज्ञानेश्वर.
+    अयं च सर्वासां स्त्रीणामगर्भिणीनामबालापत्यानामाचाण्डालं साधारणो धर्मः । भर्तारं यानुगच्छतीत्यविशेषोपादानात् । मिता० on या. I. 86; vide the same words in मद. पा. p. 196 and स्मृतिमु० (संस्कार p. 162), in which latter they are expressly quoted from विज्ञानेश्वर.
 
 
 [[P632]]
@@ -133,7 +133,7 @@ The Śuddhitattva sets out the procedure of widow burning. [^1484] The widow bat
 
 
 [^1483]:
-    चितिभ्रष्टा तु या नारी मोहाद्विचलिता ततः । प्राजापत्येन शुद्ध्येत तस्माद्धि पापकर्मणः ॥ आपस्तम्ब quoted by अपरार्क p. 1193 and शुद्धितत्त्व p. 243.
+    चितिभ्रष्टा तु या नारी मोहाद्विचलिता ततः । प्राजापत्येन शुद्ध्येत्तु तस्माद्वै पापकर्मणः ॥ आपस्तम्ब quoted by अपरार्क p. 1193 and शुद्धितत्त्व p. 243.
 
 
 [^1484]:
@@ -148,7 +148,7 @@ tithi) and then makes the saṅkalpa (declaration of resolve) set out below. She
 
 
 [^1486]:
-    Vide निर्णयसिन्धु III, उत्तरार्ध p. 623 and धर्मसिन्धु pp. 483-484. The निर्णयसिन्धु expressly refers to the Gauḍa procedure as different from his "गौडास्तु 'इमा नारीरविधवाः' इति 'ओं इमाः पतिव्रताः ... विभावसुम्' इति च विप्रः पठेरित्याहुः ।".
+    Vide निर्णयसिन्धु III, उत्तरार्ध p. 623 and धर्मसिन्धु pp. 483-484. The निर्णयसिन्धु expressly refers to the Gauḍa procedure as different from his "गौडास्तु 'इमा नारीरविधवाः' इति 'ओं इमाः पतिव्रताः ... विभावसुम्' इति च विप्रः पठेदित्याहुः ।".
 
 
 [[P635]]
@@ -157,7 +157,7 @@ and who pays a very tender and touching reverence to her memory in his works, is
 It appears from all accounts of travellers and others that widow-burning prevailed more in Bengal during the centuries immediately preceding its abolition than anywhere else in India. [^1487] If that was so, there were certain good reasons for that state of things. In the whole of India, except Bengal, the widows of members in a joint Hindu family are only entitled to maintenance and have no other rights over the property of the family. In Bengal, wherever the [[Dāyabbāga|Dāyabhāga]] prevails, the widow of a sonless member even in a joint Hindu family is entitled to practically the same rights over joint family property which her deceased husband would have had. This must have frequently induced the surviving [^1488] members to get rid of the widow by appealing at a most distressing hour to her devotion to and love for her husband. This rule of the widow's right was not for the first time propounded by Jīmūtavāhana; he makes it clear that he followed a predecessor called Jitendriya. The figures given above lend support to the view expressed here, since Benares, where the rights of widows were insignificant, was responsible for a small number of satīs only. It is impossible, however, to believe that the number of widows in ordinary stations of life burning themselves was very large at any time or that most of the widows that did so were coerced into doing it. There is a good deal of epigraphic and other evidence particularly in other parts of India that relatives tried to dissuade the widow from taking the step. Even in Bengal the number of [[salis|satīs]] must never have been very
 
 [^1487]:
-    Thomson in his book on 'Suttee' (pp. 69, 72) gives the figures for satis reported from the Bengal Presidency (which then included Bihar and extended up to Benares) during 1815-1828. The lowest figure was 378 in 1815 and the highest 839 in 1818. Out of the total of 2366 cases during the four years 1815-1818, the Calcutta division alone contributed 1485, the Benares division, the seat of orthodoxy, contributed only 343. Vide H. H. Wilson's 'History of India' (ed. of 1858), vol. III (for 1805-1835 A.D.), pp. 185-192. At p. 189 a table of the number of satis for 1815-1828 is given, from which it appears that in 1828 there were 463 cases of satis out of whom 420 came from Bengal, Bihar and Orissa, out of which 287 were from the Calcutta division alone.
+    Thomson in his book on 'Suttee' (pp. 69, 72) gives the figures for satīs reported from the Bengal Presidency (which then included Bihar and extended up to Benares) during 1815-1828. The lowest figure was 378 in 1815 and the highest 839 in 1818. Out of the total of 2366 cases during the four years 1815-1818, the Calcutta division alone contributed 1485, the Benares division, the seat of orthodoxy, contributed only 343. Vide H. H. Wilson's 'History of India' (ed. of 1858), vol. III (for 1805-1835 A.D.), pp. 185-192. At p. 189 a table of the number of satīs for 1815-1828 is given, from which it appears that in 1828 there were 463 cases of satīs out of whom 420 came from Bengal, Bihar and Orissa, out of which 287 were from the Calcutta division alone.
 
 
 [^1488]:

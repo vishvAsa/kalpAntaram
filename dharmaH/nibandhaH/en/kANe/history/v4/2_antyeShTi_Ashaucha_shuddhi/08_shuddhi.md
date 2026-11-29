@@ -101,7 +101,7 @@ The Nirṇayasindhu (p. 517) remarks that what Vijñāneśvara said is not now (
 
 [^610]: यत्पुनः स्मृत्यन्तरवचनम्-चतुर्थे दशरात्रं स्यात्षण्निशाः पुंसि पञ्चमे। षष्ठे चतुरहाच्छुद्धिः सप्तमे त्वहरेव तु॥ इति तद्विगीतत्वान्नादरणीयम् । यद्यप्यविगीतं तथापि मधुपर्काङ्गपश्चालम्भनवल्लोकविद्विष्टत्वान्नानुष्ठेयम्। अस्वर्ग्ये लोकविद्विष्टं धर्म्यमप्याचरेन्न तु-इति मनुस्मरणात् । मिता. on या. III. 18. अस्वर्ग्ये० is the latter half of या. I. 156.
 
-[^611]: यत्तु विज्ञानेश्वरेणोक्तं ऊनद्विवर्ष उभयोः सूतकं मातुरेव हीति याज्ञवल्क्योक्तिः गर्भस्थे प्रेते मातुर्दशाहं जात उभयोः कृते नाम्नि सोदराणां च इति पैङ्गयोक्तेश्च पित्रोः सोदराणां च दशाहमस्पृश्यत्वमिति <u> तन्नेदानीं प्रचरति </u> । अत एव स्मृत्यर्थसारे तन्नादृतम्। निर्णयसिन्धु p. 517. The स्मृत्यर्थसार (p. 80 ) states 'अनुपनीतमरणे मातापित्रोर्दशाहाशौचपक्षोऽनादृतः ।'
+[^611]: यत्तु विज्ञानेश्वरेणोक्तं ऊनद्विवर्ष उभयोः सूतकं मातुरेव हीति याज्ञवल्क्योक्तिः गर्भस्थे प्रेते मातुर्दशाहं जात उभयोः कृते नाम्नि सोदराणां च इति पैङ्गयोक्तेश्च पित्रोः सोदराणां च दशाहमस्पृश्यत्वमिति *तन्नेदानीं प्रचरति* । अत एव स्मृत्यर्थसारे तन्नादृतम्। निर्णयसिन्धु p. 517. The स्मृत्यर्थसार (p. 80 ) states 'अनुपनीतमरणे मातापित्रोर्दशाहाशौचपक्षोऽनादृतः ।'
 
 ### Works on āśauca
 In view of the above-mentioned circumstances no useful purpose would be served by setting out in detail the varying dicta of the smṛtis, Purāṇas[^612] and the digests upon the several matters that fall to be treated under āśauca. Digests on this subject are too numerous to mention. The following printed ones and a few mss. have been made use of in preparing the following account. In the first place, there are several works that deal with this subject in verse. 
@@ -218,7 +218,7 @@ We should now turn to āśauca on death. Here again there is no unanimity and th
 - If death occurs between Cūdā (or three years) and _upanayana_ or marriage (in the case of girls) the sapiṇḍas including the father have to observe āśauca for three days and samānodakas become purified by a bath alone. 
 - After upanayana all sapiṇḍas have to observe āśauca (on death ) for ten days (Gaut. 14, 1, Manu V. 59, Aśaucadaśaka 2) and all samānodakas for three days.
 
-[^624]: प्रोषितश्चेतप्रेयात् <u> श्रवणप्रभृति </u> कृतोदकाः कालशेषमासीरत्नतीतश्चेदेकरात्रं त्रिरात्रं चा । पारस्करगृह्य III, 10.
+[^624]: प्रोषितश्चेत्प्रेयात् *श्रवणप्रभृति* कृतोदकाः कालशेषमासीरन्नतीतश्चेदेकरात्रं त्रिरात्रं वा । पारस्करगृह्य III, 10.
 
 - In the case of a śūdra dying [[P278]]after three and before marriage or 16 years the āśauca is three days for all sapiṇḍas. 
 - After sixteen years or marriage (in the case of a śūdra) it is the āśauca prescribed for his caste. 
@@ -674,7 +674,7 @@ The passage quoted by the Mit, makes it clear that Nārāyaṇabali is meant onl
 
 [^682]: The सङ्कल्प will be अमुकगोत्रस्यामुकस्य दुर्मरणात्मघातजदोषनाशार्थमौर्ध्वदेहिकसंप्रदानत्वयोग्यतासिद्धयर्थे नारायणबलिं करिष्य इति संकल्प्य । निर्णयसिन्धु p. 559
 
-[^683]: आत्मघातिन इत्यभिधानात् आत्मघातकमात्रस्यैवेदं विधानं न तु महापातक्यादी नामिति दर्शयति। विष्णुः। गोब्राह्मणहतानां च पतितानां तथैव च । ऊर्ध्वे संवत्सरात्कुर्यात् सर्वमेवोर्ध्वदेहिकम् ॥ एतच्च देशविशेषव्यवस्थितमिति आदिपुराणवचन एवोक्तं ना तु दास्या घटतोयदाननारायणबलिदानयोः प्रथमसंवत्सराभ्यन्तरविषयत्वं व्यवस्थाप्यम् । हारलता  p 212. A long passage is quoted from आदिपुराण in हारलता pp. 203-205, the last Verses of which are: क्रियते पतितानां तु गते संवत्सरे क्वचित् । <u> देशधर्मप्रमाणत्वात् </u> गयाकूपेषु बन्धुभिः । मार्तण्डपादमूले वा श्राद्धं हरिहरं स्मरन् ।
+[^683]: आत्मघातिन इत्यभिधानात् आत्मघातकमात्रस्यैवेदं विधानं न तु महापातक्यादी नामिति दर्शयति। विष्णुः। गोब्राह्मणहतानां च पतितानां तथैव च । ऊर्ध्वे संवत्सरात्कुर्यात् सर्वमेवोर्ध्वदेहिकम् ॥ एतच्च देशविशेषव्यवस्थितमिति आदिपुराणवचन एवोक्तं न तु दास्या घटतोयदाननारायणबलिदानयोः प्रथमसंवत्सराभ्यन्तरविषयत्वं व्यवस्थाप्यम् । हारलता  p 212. A long passage is quoted from आदिपुराण in हारलता pp. 203-205, the last Verses of which are: क्रियते पतितानां तु गते संवत्सरे क्वचित् । *देशधर्मप्रमाणत्वात्* गयाकूपेषु बन्धुभिः । मार्तण्डपादमूले वा श्राद्धं हरिहरं स्मरन् ।
 
 [^684]: Nārāyaṇabali is described in the Appendix B to the Sholapur District Gazetteer in Bom, Gaz, vol. XX. pp. 522-523.
 

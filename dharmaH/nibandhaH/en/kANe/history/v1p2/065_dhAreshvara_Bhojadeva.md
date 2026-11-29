@@ -14,20 +14,20 @@ The Mit. (on Yāj. II. 135) says that Dhāreśvara tries to reconcile the confli
 That Dhāreśvara is to be identified with Bhojadeva of Dhārā, perhaps the most famous Indian prince as a patron of learned men, follows from several considerations. The Dāyabhāga[^778] cites Bhojadeva and Dhāreśvara without making any distinction between the two. Some views that are ascribed to Dhāreśvara in one work are ascribed to Bhojadeva in another. The Vivādatāṇḍava of Kamalākara ascribes to Bhojadeva the same views as to the widow's rights as are ascribed to Dhāreśvara by the Mit. Mss. of the Rājamārtaṇḍa (commentary on the Yogasūtras) have colophons saying that the work was composed by Dhāreśvara Bhojarāja. Dhāreśvara is styled *ācārya* by the Mit. (on Yāj. III. 24) and *sūri* by the Smṛticandrikā (II p. 257). Works on numerous branches of knowledge were composed by (or in the name of or under) Bhoja of Dhārā. On Poetics we have two extensive works of his, viz. the Sarasvatīkaṇṭhābharaṇa and the [[Sṭngāraprakāśa|Śṛṅgāraprakāśa]].
 
 [^778]:
-    दायभाग ( p. 53, ed. of 1829 ) ‘ अयं वा धारेश्वरपुरस्कृतो वचनार्थः । इच्छया विभागदानप्रवृत्तस्य पितुः पैतामहधने सदृशं स्वाम्यं पुत्रैः सह न तत्र स्वोपार्जित-धन इव न्यूनाधिकविभागमिच्छातः कर्तुमर्हतीति । ’ ; दायभाग ( p. 280 ) ‘ अत एव भोजदेवेनापि कृताकृतदुहित्राधिकारे बृहस्पतिरित्यभिधाय यथा पितृधने स्वाम्यमिति वचनं लिखितम् । ’.
+    दायभाग ( p. 53, ed. of 1829 ) ‘ अयं वा धारेश्वरपुरस्कृतो वचनार्थः । इच्छया विभागदानप्रवृत्तस्य पितुः पैतामहधने सदृशं स्वाम्यं पुत्रैः सह न तत्र स्वोपार्जितधन इव न्यूनाधिकविभागमिच्छातः कर्तुमर्हतीति । ’ ; दायभाग ( p. 280 ) ‘ अत एव भोजदेवेनापि कृताकृतदुहित्राधिकारे बृहस्पतिरित्यभिधाय यथा पितृधने स्वाम्यमिति वचनं लिखितम् । ’.
 
 [[P586]]
 
 A verse at the[^779] beginning of the Rājamārtaṇḍa tells us that Bhoja composed a work on grammar, a commentary on the Yogasūtra and a work on medicine called Rājamṛgāṅka just as Patañjali wrote on these three subjects (vide Mitra's Notices of Mss, vol. I, p. 115 for the medical work of Bhoja called Rājamārtaṇḍa (alias Yogasāra). He composed a work on astronomy called Rājamṛgāṅka. A work of his on the Śaiva *āgama* called Tattvaprakāśa has been published in the Trivandrum Sanskrit Series. There are several other works ascribed to him, which need not be set out here. That he composed an extensive work on the principal subjects of Dharmaśāstra follows from the numerous references to him contained in the Mit., the Dāyabhāga, the Hāralatā and other works. The Śuddhi-kaumudī[^780] (B. I. edition) of Govindānanda frequently speaks of a work called Rājamārtaṇḍa of Bhoja on Śrāddha. The Jayasimha-kalpadruma (p. 26) quotes Rājamārtaṇḍa and Bhojarājiya on the same page. Whether Bhoja composed on Dharmaśāstra one work or two (as he composed two on Poetics), and whether his work was a commentary or an independent digest it is difficult to say. M. M. Haraprasādaśāstri in one of his reports threw out the suggestion that the [[Kāmadbenu|Kāmadhenu]] was the work of Bhoja, but this is entirely worng, as the words of Śrīdatta in his Pitṛbhakti[^781] will show.
 
 [^779]:
-    शब्दानामनुशासनं विदधता पातञ्जले कुर्वता वृत्तिं राजमृगाङ्कसंज्ञकमपि व्यातन्वता वैद्यके । वाक्चेतोवपुषां मलः फणभृतां भर्त्रेव यनोद्धृतस्तस्य श्रीरणरङ्गमल्लनृपतेर्वाचो जयन्त्युज्ज्वलाः ॥ Intro. 4th verse.
+    शब्दानामनुशासनं विदधता पातञ्जले कुर्वता वृत्तिं राजमृगाङ्कसंज्ञकमपि व्यातन्वता वैद्यके । वाक्चेतोवपुषां मलः फणभृतां भर्त्रेव येनोद्धृतस्तस्य श्रीरणरङ्गमल्लनृपतेर्वाचो जयन्त्युज्ज्वलाः ॥ Intro. 4th verse.
 
 [^780]:
-    अत एव राजमार्तण्डे भोजराज:-श्राद्धविघ्ने समुत्पन्ने मृतस्याविदिते दिने । अमावास्यां प्रकुर्वीत वदन्त्येके मनीषिणः ॥ p. 18. vide also the श्राद्धक्रिया-कौमुदी p. 480 for the same verse from the राजमार्तण्ड , which is perhaps more frequently quoted by गोविन्दानन्द than any other *nibandha*.
+    अत एव राजमार्तण्डे भोजराजः-श्राद्धविघ्ने समुत्पन्ने मृतस्याविदिते दिने । अमावास्यां प्रकुर्वीत वदन्त्येके मनीषिणः ॥ p. 18. Vide also the श्राद्धक्रियाकौमुदी p. 480 for the same verse from the राजमार्तण्ड , which is perhaps more frequently quoted by गोविन्दानन्द than any other *nibandha*.
 
 [^781]:
-    तदेतानि वाक्यानि राज्ञालिखितत्वान्नादेयानीति केचित् । तदयुक्तं कामधेनावपि राजनिबन्धवच्छिष्टपरिग्रहात्संशयं नार्हन्तीति चेत् , न राजालिखितत्वस्यादर्शने नाप्युपपत्तेः । न हि यावन्ति स्मृतिवाक्यानि तावन्ति सर्वाण्येव राज्ञा दृष्टानीति प्रमाणमस्ति । पितृभक्ति ( folio 38 of ms No. 152 of 1892-95 in the Govt. Mss. Library at the Bhandarkar O. R. Institute, Poona ).
+    तदेतानि वाक्यानि राज्ञालिखितत्वान्नादेयानीति केचित् । तदयुक्तं कामधेनावपि राजनिबन्धवच्छिष्टपरिग्रहात्संशयं नार्हन्तीति चेत् , न राजालिखितत्वस्यादर्शनेनाप्युपपत्तेः । न हि यावन्ति स्मृतिवाक्यानि तावन्ति सर्वाण्येव राज्ञा दृष्टानीति प्रमाणमस्ति । पितृभक्ति ( folio 38 of ms No. 152 of 1892-95 in the Govt. Mss. Library at the Bhandarkar O. R. Institute, Poona ).
 
 Besides the two points noted above (about widow's rights and about the grandmother, there are others on which the Mit. and Dhāreśvara disagreed: viz. Dhāreśvara held
 
@@ -42,7 +42,7 @@ ownership to be known only from śāstra, while the Mit. held it to be *laukika*
     पद्मासनगतांस्तद्वद् ब्रह्मविष्णुमहेश्वरान् । लोकपालान्सहैतांश्च स्ववाहनसमन्वितान् ॥ इति श्लोकार्धपादौ भूपालपद्धतियोगीश्वरयोर्दृष्टः । दानरत्नाकर ( Ms. No. 114 of 1884-86 ) in the Govt. Mss. Library at the B. O. R. Institute, Poona 4, folio 34 b ; *vide* folios 19 a, 28 a, 29 a, 50 b for भूपाल.
 
 [^784]:
-    तदेवं गौडीयवचनानि प्रमाणयतां तदनुसारेण व्यवस्थोक्ता । भूपालादिमते तु सप्तम्येकादश्योर्वाचनिकी व्यवस्था तिथ्यन्तरेषु प्रधानकालानुरूपन्यायादुदयकाल-व्यापिन्यादर इति । समयप्रदीप ( Ms No. 371 of 1875-76 ) in the Govt. Mss. Lib. at the B. O. R. Institute, Poona 4, folio 8b; केचित्तु राजाद्यलिखितवाक्यबलात् युगाद्येषु युगान्तेषु संक्रान्तिषु पिण्डं न मन्यन्ते । समयप्रदीप folio 54 a ; इदं च बौधायनवाक्यं राजाद्यलिखितमपि बहुजन-संमतत्वाल्लिखितम् । आचारादर्श ( Ms. No. 349 of 1875-76 in the Govt. Mss. Lib. at the B. O. R. Institute, Poona 4, folio 29 a ).
+    तदेवं गौडीयवचनानि प्रमाणयतां तदनुसारेण व्यवस्थोक्ता । भूपालादिमते तु सप्तम्येकादश्योर्वाचनिकी व्यवस्था तिथ्यन्तरेषु प्रधानकालानुरूपन्यायादुदयकालव्यापिन्यादर इति । समयप्रदीप ( Ms No. 371 of 1875-76 ) in the Govt. Mss. Lib. at the B. O. R. Institute, Poona 4, folio 8b; केचिच्च राजाद्यलिखितवाक्यबलात् युगाद्येषु युगान्तेषु संक्रान्तिषु पिण्डं न मन्यन्ते । समयप्रदीप folio 54 a ; इदं च बौधायनवाक्यं राजाद्यलिखितमपि बहुजनसंमतत्वाल्लिखितम् । आचारादर्श ( Ms. No. 349 of 1875-76 in the Govt. Mss. Lib. at the B. O. R. Institute, Poona 4, folio 29 a ).
 
 [^785]:
     राजा तु शृङ्गारमेकमेव शृङ्गारप्रकाशे रसमुरीचकार । एकावलि p. 98 ( B. S. series ).

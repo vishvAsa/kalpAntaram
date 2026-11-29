@@ -44,7 +44,7 @@ Ethical standards are the only criteria for the distinction between high and low
 
 The caste distinctions may have had their value in another context of society but we have out-grown it. 
 
-[^1a]: [[upakūriṣu yaḥ sidhuḥ sadhulve lasya ko gunaḥ|upakāriṣu yaḥ sādhuḥ sādhutve tasya ko guṇaḥ]] | [[apakūrigu yaḥ sūdhuli sa sudhuk saduhir ugyafe 11|apakāriṣu yaḥ sādhuḥ sa sādhuḥ sadbhir ucyate ||]]
+[^1a]: [[upakūriṣu yaḥ sidhuḥ sadhulve lasya ko gunaḥ|upakāriṣu yaḥ sādhuḥ sādhutve tasya ko guṇaḥ]] । [[apakūrigu yaḥ sūdhuli sa sudhuk saduhir ugyafe 11|apakāriṣu yaḥ sādhuḥ sa sādhuḥ sadbhir ucyate ॥]]
 [^2]: V. 10. 9.
 
 [[Pv]]
@@ -54,29 +54,29 @@ We are all unregenerate at birth and become [[re generate|regenerate]] by our ef
 
 janmanā jāyate [[sūdraḥ|śūdraḥ]] 
 
-saṁskārād dvija ucyate [[i||]]
+saṁskārād dvija ucyate [[i|।]]
 
 Some are advanced; others not. We should give equal facilities to all. The [[Mahābhūrata|Mahābhārata]] says that there was only one varṇa at the beginning and the four castes arose out of later developments. 
 
-ekavarṇam idaṁ pūrvaṁ viśvam [[āsid yudhisthira »|āsīd yudhiṣṭhira |]] 
+ekavarṇam idaṁ pūrvaṁ viśvam [[āsid yudhisthira »|āsīd yudhiṣṭhira ।]] 
 
-karma-kriyā-vibhedena [[cīturvarnyar pratișthitam 11|cāturvarṇyaṁ pratiṣṭhitam ||]]
+karma-kriyā-vibhedena [[cīturvarnyar pratișthitam 11|cāturvarṇyaṁ pratiṣṭhitam ॥]]
 
 But we have come to base caste on birth though some of our leading writers have held that it is not birth or learning but conduct alone that constitutes its basis ; for dvijatva, 
 
-[[vrttani cua tu kāranani i|vṛttam eva tu kāraṇam |]] [[vcdapāṭhcna vipras to brahmajñānīt tu brāhmanaḥ 11|vedapāṭhena vipras tu brahmajñānāt tu brāhmaṇaḥ ||]]
+[[vrttani cua tu kāranani i|vṛttam eva tu kāraṇam ।]] [[vcdapāṭhcna vipras to brahmajñānīt tu brāhmanaḥ 11|vedapāṭhena vipras tu brahmajñānāt tu brāhmaṇaḥ ॥]]
 
 It is not the colour of the skin but the conduct of the person that counts. The only way to progress is by means of good conduct. The [[Sarıcarta-Smrti|Saṁvarta-Smṛti]] says : 
 
-[[sadācārcna devatran rṣitvari vai tathaixa ca i|sadācāreṇa devatvam ṛṣitvaṁ vai tathaiva ca |]] 
+[[sadācārcna devatran rṣitvari vai tathaixa ca i|sadācāreṇa devatvam ṛṣitvaṁ vai tathaiva ca ।]] 
 
-prāpnuvanti [[kuyonitvani manııṣyās tadviparyaye il|kuyonitvaṁ manuṣyās tadviparyaye ||]]
+prāpnuvanti [[kuyonitvani manııṣyās tadviparyaye il|kuyonitvaṁ manuṣyās tadviparyaye ॥]]
 
 Great achievement is possible for each one of us. 
 
 Professor Kane brings out with great learning and lucidity the frequent changes our society has passed through. When Manu (I. 85 ) tells us that different customs prevailed in different ages he suggests that the social code is not a fixed but a [[Hexible one.'|flexible one.]][^1b] Social
 
-[^1b]: anye [[krlayuye|kṛtayuge]] dharmās [[tretāyun drare 'pore !|tretāyāṁ dvāpare 'pare |]] anye kaliyuge [[nrnam|nṛṇām]]
+[^1b]: anye [[krlayuye|kṛtayuge]] dharmās [[tretāyun drare 'pore !|tretāyāṁ dvāpare 'pare ।]] anye kaliyuge [[nrnam|nṛṇām]]
 
 [[Pvi]]
 customs and institutions are subject to change. [[Yājña valkya|Yājñavalkya]] tells us that “one should not practise that which, though ordained by the [[Smrti,|Smṛti,]] is condemned by the [[people.”?|people.”]][^1c] What appeals to one's conscience, ātmanas [[tuṣṭih,|tuṣṭiḥ,]] the conscience of the disciplined, not of the superficial, the forms which the elect praise,[^2a] should be our standard. 

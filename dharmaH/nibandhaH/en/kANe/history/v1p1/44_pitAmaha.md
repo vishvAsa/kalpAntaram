@@ -8,7 +8,7 @@ title = "44 Pitāmaha"
 
 [[Pitāmaba|Pitāmaha]] is enumerated among writers on dharma in a verse of Vṛddha-[[Yājsavalkya|Yājñavalkya]] quoted by Viśvarūpa. The Smṛti of Pitāmaha (part I p. 10) is drawn upon mostly on [[Vyavabāra|Vyavahāra]]. Viśvarūpa cites (on Yāj. I. 17) [[&|a]] verse from him on śauca.[^593] The Mitākṣarā and Aparārka respectively quote about 45 and 75 verses from [[Pitāmaba|Pitāmaha]] only on Vyavahāra and specially on ordeals and the Kalpataru on Vyavahāra quotes about 90 verses on the same topics from Pitāmaha. Some verses are ascribed to both Pitāmaha and Nārada (as in Kalpataru Vy. pp. 238, 239) and in a few cases to [[Bșhaspati|Bṛhaspati]] and [[Pitāmaba|Pitāmaha]] (as in Kalpataru, Vy. p. 251). The Smṛticandrikā quotes about ten verses (of [[Pito|Pit°]]) on āhnika, 130 on Vyavahāra and only a few on śrāddha. Pitāmaha regards the Vedas with the aṅgas, Mīmāṃsā, the
 
-[^593]: त्रिषु ये नोपनीयन्ते शूद्राः सौधन्वनाः स्त्रियः । गन्धलेपापक( र्षणं ? ) तेषां शौचं मृदाम्भसा ॥
+[^593]: त्रिषु ये नोपनीयन्ते शूद्राः सौधन्वनाः स्त्रियः । गन्धलेपापक( र्षणं ? ) नित्यं शौचं मृदाम्भसा ॥
 
 [[P515]]
 
@@ -18,9 +18,9 @@ Smṛtis, Purāṇa and Nyāya system as dharmaśāstras.[[^594]] Pitāmaha, lik
 [^595]: अष्टमं फालमित्युक्तं नवमं धर्मजं भवेत् । दिव्यान्येतानि सर्वाणि निर्दिष्टानि स्वयंभुवा ॥ quoted by अपरार्क p. 694.
 [^596]: छलानि चापराधांश्च पदानि नृपतेस्तथा । स्वयमेतानि गृह्णीयान्नृपस्त्वावेदकैर्विना ॥ स्मृतिच०.
 [^597]: Vide परा. मा. vol. III. p. 128 and स्मृतिच०.
-[^598]: रजकश्चर्मकारश्च नटो बुरुड एव च । कैवर्तकश्च विज्ञेया म्लेच्छभिल्लौ तथैव च ॥ वेमर स्थिरविव्याधहस्तलाक्षद्रुघटकाः । कौसेदकाभीरपदमाताण्डोपगोपकाः ॥ एताः प्रकृतयः प्रोक्ता अष्टादश मनीषिभिः । वर्णानामाश्रमाणां च सर्वदा तु बहिः स्थिताः ॥ स्मृतिच०.
+[^598]: रजकश्चर्मकारश्च नटो बुरुड एव च । कैवर्तकश्च विज्ञेया म्लेच्छभिल्लौ तथैव च ॥ वेमरस्थिरविव्याधहस्तलाक्षद्रुघट्टकाः । कौसेदकाभीरपदमातङ्गाण्डोपगोपकाः ॥ एताः प्रकृतयः प्रोक्ता अष्टादश मनीषिभिः । वर्णानामाश्रमाणां च सर्वदा तु बहिः स्थिताः ॥ स्मृतिच०.
 [^599]: लेखको गणकः शास्त्रं साध्यपालः सभासदः । हिरण्यमग्निरुदकमष्टाङ्गकरणं स्मृतम् ॥ स्मृतिच० (व्य.); compare नारद (Intro. chap. verse 15).
-[^600]: ग्रामे दृष्टः पुरे यायात्पुरे दृष्टस्तु राजनि । राज्ञा दृष्टः कुदृष्टो वा नास्ति तत्रैव पुनर्भवः ॥ स्मृतिच०; देशपत्तनगोष्ठेषु पुरग्रामेषु वासिनाम् । तेषां स्वसमयैर्धर्मः शास्त्रतोन्येषु तैः सह ॥ स्मृतिच०.
+[^600]: ग्रामे दृष्टः पुरे यायात्पुरे दृष्टस्तु राजनि । राज्ञा दृष्टः कुदृष्टो वा नास्ति तस्य पुनर्भवः ॥ स्मृतिच०; देशपत्तनगोष्ठेषु पुरग्रामेषु वासिनाम् । तेषां स्वसमयैर्धर्मः शास्त्रतोन्येषु तैः सह ॥ स्मृतिच०.
 
 [[P516]]
 

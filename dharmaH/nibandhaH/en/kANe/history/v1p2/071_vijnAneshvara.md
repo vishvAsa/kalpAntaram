@@ -9,7 +9,7 @@ The Mitākṣarā of Vijñāneśvara occupies a unique place in the Dharmaśāst
 
 The Mit. professes to be a commentary on the Yājñava-lkyasmṛti. In the colophons of several mss., it is described as Ṛjumitākṣarā, Pramitākṣarā or simply Mitākṣarā. These names are probably due to some of the verses appended at the end of the commentary.[^820] The Mit. is not only a commentary explaining the verses of Yājñavalkya, but it is in the
 
-[^820]: इति याज्ञवल्क्यमुनिशासनगता विवृतिर्न कस्य विहिता विदुषः । प्रमिताक्षरापि विपुलार्थवती परिविञ्चति श्रवणयोरमृतम् ॥ गम्भीराभिः प्रसन्नाभिर्वार्ग्भिर्न्यस्ता मिताक्षरा । अनल्पार्थाभिरल्पाभिर्विवृत्तिर्विहिता मया ॥
+[^820]: इति याज्ञवल्क्यमुनिशाखगता विवृतिर्न कस्य विहिता विदुषः । प्रमिताक्षरापि विपुलार्थवती परिषिञ्चति श्रवणयोरमृतम् ॥ गम्भीराभिः प्रसन्नाभिर्वाग्भिर्न्यस्ता मिताक्षरा । अनल्पार्थाभिरल्पाभिर्विवृतिर्विहिता मया ॥
 
 [[P600]]
 
@@ -60,7 +60,7 @@ The author of the Mit was a profound student of the Pūrvamīmāṁsā system. T
 A remarkable merit of the Mitākṣarā is that it relies on the Mīmāṁsā sūtras and maxims for solving difficult and doubtful points in the Dharmaśāstras. A few examples may
 
 [^823]:
-    नासीदस्ति भविष्यति क्षितितले कल्याणकल्पं पुरं नो दृष्टः श्रुत एव वा क्षितिपतिः श्रीविक्रमार्कोपमः । विज्ञानेश्वरपण्डितो न भजते किं चान्यदन्योपमश्चाकल्पं स्थिरमस्तु कल्पलतिकाकल्पं तदेतत्त्रयम् ॥ 4th verse at the end.
+    नासीदस्ति भविष्यति क्षितितले कल्याणकल्पं पुरं नो दृष्टः श्रुत एव वा क्षितिपतिः श्रीविक्रमार्कोपमः । विज्ञानेश्वरपण्डितो न भजते किं चान्यदन्योपमाकल्पं स्थिरमस्तु कल्पलतिकाकल्पं तदेतत्त्रयम् ॥ 4th verse at the end.
 
 [[P604]]
 
@@ -96,12 +96,12 @@ As the Mitākṣarā names Viśvarūpa, Medhātithi and Dhāreśvara, it must ha
 King Vikramāditya VI of the Cālukya dynasty with his capital at Kalyāṇa (or -ṇi) ruled for about fifty years, from about 1076 A. D. to 1126 A. D.[^826] Fleet pointed out on p. 446 of Bombay Gazetteer (vol. I, part 2) that the Vaḍageri Inscription proves that the coronation of Vikramāditya VI took place sometime before the 5th of the bright half of Phālguna in the year Nala, *śaka*, 998 i. e. before the end of Śaka 999 (current 1076-77 A. D.), and that the Cālukya Vikrama era started very probably from Caitra-śuddha 1 of
 
 [^825]:
-    यत्पुनर्विज्ञानेश्वरेणोक्तं सत्यमयं विषमो विभागः ... ष्ठ्यः । एतदपि वाङ्मात्रमैतदुद्धारविषमविभागादौ लोकविद्वेषोस्ति प्रत्युत विद्यागुणपुण्यकर्मसंपन्नज्येष्ठादौ भागाधिक्ये लोकानुरागो दृश्यत इति यत्किंचिदेतत् । स्मृतिच० II. p. 266 ; ‘न च दायशब्देन यद्धनं स्वामिसंबन्धादेव ... तदुच्यत इति दायादिशब्दनिरूपणार्थं मिताक्षरायामुक्तं युक्तम्’ स्मृतिच. II. p. 267 ; ‘पिता सपत्नीपुत्रेष्वपि साधारणो माता तु न साधारणीति प्रत्यासत्त्यतिशयोस्तीति विप्रलम्भसदृशमिदं न हि जननीजनकयोर्जन्यं प्रति संनिकर्षतारतम्यमस्ति ।’ स्मृतिच० II. p. 297.
+    यत्पुनर्विज्ञानेश्वरेणोक्तं सत्यमयं विषमो विभागः ... ष्टव्यः । एतदपि वाङ्मात्रमैतदुद्धारविषमविभागादौ लोकविद्वेषोस्ति प्रत्युत विद्यागुणपुण्यकर्मसंपन्नज्येष्ठादौ भागाधिक्ये लोकानुरागो दृश्यत इति यत्किंचिदेतत् । स्मृतिच० II. p. 266 ; ‘न च दायशब्देन यद्धनं स्वामिसंबन्धादेव ... तदुच्यत इति दायादिशब्दनिरूपणार्थं मिताक्षरायामुक्तं युक्तम्’ स्मृतिच. II. p. 267 ; ‘पिता सपत्नीपुत्रेष्वपि साधारणो माता तु न साधारणीति प्रत्यासत्त्यतिशयोस्तीति विप्रलम्भसदृशमिदं न हि जननीजनकयोर्जन्यं प्रति संनिकर्षतारतम्यमस्ति ।’ स्मृतिच० II. p. 297.
 
 [^826]:
     Vide Bombay Gazetteer vol. I part 2 pp. 446-47 & 455.
 
-    Chikkavaḍavaṭṭi is in the Mundargi Peṭha of the Dhārwār District. It is inscribed on a slab built into the wall of Kalameśvara temple. Vide ‘Indian Culture’, Vol. IV, for 1937 pp. 43-52 on Cālukyas and their political relations with the contemporary Northern States.
+    Chikkavaḍavatti is in the Mundargi Peṭha of the Dharwar District. It is inscribed on a slab built into the wall of Kalameśvara temple. Vide ‘Indian Culture’, Vol. IV, for 1937 pp. 43-52 on Cālukyas and their political relations with the contemporary Northern States.
 
 [[P608]]
 
@@ -158,7 +158,7 @@ Out of the numerous commentaries on the Mit. those of Viśveśvara, Nandapaṇ�
 Aufrecht in his great catalogue makes conflicting statements about a work called Āśaucadaśaka. On I. p. 55 he notes that Āśaucadaśaka is a work of Harihara with a commentary by Vijñāneśvara and again on I. p. 571 he ascribes Āśaucadaśaka-ṭīkā to Vijñāneśvara. On I. p. 762 he ascribes the Āśaucadaśaka and Daśaślokīvarana to Harihara and appears to distinguish him from that Harihara who composed a bhāṣya on Pāras karagṛhyasūtra. On I. p. 795 he corrects himself by saying that Harihara wrote only the commentary on the Āśaucadaśaka and that the latter is identical with the Daśaślokīvarana. On III. p. 121 he is doubtful whether the Āśaucadaśaka is a work of Vijñāneśvara. In the Govt. Mss. library at the B. O. R. I., Poona, there is an ancient Ms. (No. 196 of 1884-1887) of the Āśaucadaśaka.[^829] It was copied in *saṁvat*
 
 [^829]:
-    The Ms. begins : अथ विज्ञानेश्वरविरचितमुनिजनवाक्यैर्मिताक्षरामव्यात् । आशौचदशकवृत्तिं वदति हरिहरो हरिं नत्वा ॥ अत्र तावद्विज्ञानेश्वरयोगीन्द्रश्चतुर्वर्णात्मकस्य जन्मनि सूतौ भवं सूतकं मरणे शवे भवं शावं सूतकशावसिद्धयर्थं वृत्तदशकं शार्दूलविक्रीडितेन चकार तत्रायं वृत्तमाह मातुर्गर्भविपत्सवं &c. The colophon at the end is : इत्याशौचदशकभाष्यं श्रीहरिह(र)विरचितं समाप्तम् ।
+    The Ms. begins : अथ विज्ञानेश्वरविरचितमुनिजनवाक्यैर्मिताक्षरामव्यात् । आशौचदशकवृत्तिं वदति हरिहरो हरिं नत्वा ॥ अत्र तावद्विज्ञानेश्वरयोगीन्द्रश्चतुर्वर्णात्मकस्य जन्मनि सूतौ भवं सूतकं मरणे शवे भवं शावं सूतकशावसिद्धयर्थं वृत्तदशकं शार्दूलविक्रीडितेन चकार तत्राद्यं वृत्तमाह मातुर्गर्भविपत्स्वघं &c. The colophon at the end is : इत्याशौचदशकभाष्यं श्रीहरिह(र)विरचितं समाप्तम् ।
 
 [[P614]]
 
@@ -168,10 +168,10 @@ Aufrecht in his great catalogue makes conflicting statements about a work called
     रघुनाथ criticizes विज्ञानेश्वर ‘यत्तु विज्ञानेश्वरेण प्रतिलोमानां त्वाशौचाभाव एवेत्युक्तं तद्वचनविरोधादुपेक्षणीयम् । प्रतिलोमा धर्महीना इत्येतत्तु पाकयज्ञाद्यभिप्रायम्’ folio 19b.
 
 [^831]:
-    संप्रति विशेषो विश्वादर्शात् ‘प्रसस्त्रीणां त्रिरात्रं पितृविपदि भवेत्’.
+    संप्रति विशेषो विश्वादर्शात् ‘प्रत्तस्त्रीणां त्रिरात्रं पितृविपदि भवेत्’.
 
 [^832]:
-    यथा वै विज्ञानेश्वरविरचितायापि महतो महीभर्तुः कीर्तिस्त्रिजगति यथा पुण्यकृदिति । यथा (तथा ?) श्रीमन्नागार्जुनं तनुज-धन्यप्रतिगृहे स्फुरद्विश्वादर्शे स्फुरतु तव कीर्तिः सुकृतिनः ॥ IV. 52 ; श्रीरामस्य युधिष्ठिरस्य च यथा रामायणे भारते कीर्तिर्भाति यथा च मुञ्जनृपतेः सा कारिका भूषणम् । श्रीमद्धन्यमिताक्षरादिषु यथा श्रीवृद्धभर्तुस्तथा विश्वादर्शनिबन्धने तव शुभश्लोका जयन्त्यूर्जिताः ॥ ms. of विश्वादर्श (in Bhadkamkar collection).
+    यथा वै विज्ञानेश्वरविरचितेयापि महतो महीभर्तुः कीर्तिस्त्रिजगति यथा पुण्यकृदिति । यथा (तथा ?) श्रीमन्नागार्जुनं तनुज-धन्यप्रतिगृहे स्फुरद्विश्वादर्शे स्फुरतु तव कीर्तिः सुकृतिनः ॥ IV. 52 ; श्रीरामस्य युधिष्ठिरस्य च यथा रामायणे भारते कीर्तिर्भाति यथा च मुञ्जनृपतेः सा कारिका भूषणम् । श्रीमद्धन्यमिताक्षरादिषु यथा श्रीवृद्धभर्तुस्तथा विश्वादर्शनिबन्धने तव शुभश्लोका जयन्त्यूर्जिताः ॥ ms. of विश्वादर्श (in Bhadkamkar collection).
 
 [[P615]]
 
@@ -182,7 +182,7 @@ Aufrecht (II. p. 50 and I. p. 236) credits Vijñāneśvara with a *bhāṣya* on
 In the Madras Govt. mss. library there is a ms. of the Vyavahāraśiromaṇi of Nārāyaṇa, who says that he learnt dharmaśāstras under Vijñāneśvara (*adhītya dharmaśāstrāṇi Vijñāneśvara-sadguroḥ*). The work deals with the *vyavahāra* portion and was composed for the benefit of the un-initiated (*balabodhartham*). The ms. contains the portion dealing with the king's duty to look into the disputes of people, the
 
 [^833]:
-    मातुर्गर्भविपत्स्वयं त्रिदिवसं मासत्रयेतो यथा मासाहं त्रिषु सूतकावधिरतः स्नानं पितुः सर्वदा । ज्ञातीनां पतनादि जातमरणे पित्रोर्दशाहं सदा नाम्नः प्राक् तदपैति सूतकवशाद्धातुर्दशाहं परम् ॥
+    मातुर्गर्भविपत्स्वघं त्रिदिवसं मासत्रयेतो यथा मासाहं त्रिषु सूतकावधिरतः स्नानं पितुः सर्वदा । ज्ञातीनां पतनादि जातमरणे पित्रोर्दशाहं सदा नाम्नः प्राक् तदपैति सूतकवशाद्भ्रातुर्दशाहं परम् ॥
 
 [^834]:
     The colophon is इति विज्ञानेश्वरकृते त्रिंशच्छ्लोकीयभाष्यं संपूर्णम् ।
@@ -198,4 +198,4 @@ time for doing that, *sabhā*, definition of *prāḍ-vivāka* (judge), the plai
     अनया चातुर्विध्यमस्मद्गुरुचरणैर्मिताक्षरायां प्रतिपादितं पितुरिच्छायां पुत्रेच्छायां च विभागः संभवति नान्यथेति कालद्वयमेव विभागस्येति तु युक्तम् । न च पित्रनन्तरकाल एक इति त्रैविध्यमिति वाच्यं पित्रनन्तरकालेपि पुत्राणामिच्छाभावे विभागस्यैवाभावेन उक्तकालद्वय एवानन्तरकालस्याप्यन्तर्भावात् ।
 
 [^837]:
-    अत्र विशेषमाह कौटल्यः । अग्निष्टोमादिषु दीक्षणीयाया ऊर्ध्वं य आपन्नः पञ्चममंशं लभेत सोमविक्रयादूर्ध्वं चतुर्थं प्रयोगोद्वासनादूर्ध्वं तृतीयमग्निष्टोमीयादूर्ध्वं पादोनं माध्यंदिनादूर्ध्वं समग्रनीतासु दक्षिणासु भवतीति ।
+    अत्र विशेषमाह कौटल्यः । अग्निष्टोमादिषु दीक्षणीयाया ऊर्ध्वं य आपन्नः पञ्चममंशं लभेत सोमविक्रयादूर्ध्वं चतुर्थं प्रवर्ग्योद्वासनादूर्ध्वं तृतीयमग्निष्टोमीयादूर्ध्वं पादोनं माध्यंदिनादूर्ध्वं समग्रनीतासु दक्षिणासु भवतीति ।

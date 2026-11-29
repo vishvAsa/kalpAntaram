@@ -30,7 +30,7 @@ Medhātithi. It was probably compiled about the time when the latter two writers
 
 The Mit. on Yāj. III. 58 quotes the [[Caturo|Catur°]] for the proposition that a person resorting to the 4th āśrama (i.e. Sannyāsa) may be 'ekadaṇḍin' or 'tridaṇḍin'. The Mit. quotes several verses from the [[Caturo|Catur°]] on penances (prāyaścittas) for serious and light sins or offences. It suggests alternative penances for even very heinous sins, e. g. on Yāj. III. 308 it provides that if a person performs the Japa of Gāyatrī (Ṛg. III. 62. 10 tat-savitur-vareṇyam) a crore of times he atones for the sin of brāhmaṇa murder, becomes free from the sin of drinking liquor by japa of Gāyatrī 80 lakhs of times, from the sin of the theft of gold by repeating 70 lakhs of times the Gāyatrī. The Smṛti-candrikā quotes [[Caturo|Catur°]] many times on Āhnika and on Śrāddha. It quotes the opinion of Baudhāyana in a verse and goes so far as to say that a man becomes free from sins by the japa of Brāhmaṇa works, the six aṅgas, the ākhyānas (legends), Itihāsa, [[Purālas|Purāṇas]] and praises of gods and expositions on Dharma. Aparārka also quotes about 60 verses of Caturviṃśatimata and one [[proge|prose]] passage on p. 1121 (quoted below).
 
-[^588]: जप्त्वा पापैः प्रमुच्येत बोधायनवचो यथा । त्रिमधुस्त्रिसुपर्णं च नाचिकेतमथ यथा । नारायणं जपेत्सर्वं मुच्येत ब्रह्महत्यया । हंसः शुचिषदित्येकां जपेद्वा त्रियम्बकम् ॥ ब्राह्मणानि च कल्पांश्च देवतास्तवनानि च । जप्त्वा पापैः प्रमुच्येत धर्माख्यानैस्तथापरैः ॥ चतुर्विंशतिमत q. by स्मृतिच०, आह्निक pp. 187-188 ; हंसः शुचिषद्° is Ṛg. IV. 40. 5 ; त्रियम्बकं is त्र्यम्बकं यजामहे Ṛg. VII. 59. 12.
+[^588]: जप्त्वा पापैः प्रमुच्येत बोधायनवचो यथा । त्रिमधुस्त्रिसुपर्णं च नाचिकेतमथो यथा । नारायणं जपेत्सर्वं मुच्येत ब्रह्महत्यया । हंसः शुचिषदित्येकां जपेद्वापि त्रियम्बकम् ॥ ब्राह्मणानि च कल्पांश्च देवतास्तवनानि च । जप्त्वा पापैः प्रमुच्येत धर्माख्यानैस्तथापरैः ॥ चतुर्विंशतिमत q. by स्मृतिच०, आह्निक pp. 187-188 ; हंसः शुचिषद्° is Ṛg. IV. 40. 5 ; त्रियम्बकं is त्र्यम्बकं यजामहे Ṛg. VII. 59. 12.
 
 [[Anothor|Another]] somewhat remarkable point is that Aparārka in several cases places Caturviṃśatimata passages immediately near Ṣaṭ-triṃśatmata passages (vide Aparārka pp. 1081, 1172-74, 1182, 1248).
 
@@ -40,4 +40,4 @@ The portions of the works on [[saṇskāra|saṃskāra]] and śrāddha together 
 
 Series (Nos. 137 and 139). The commentary is a very learned one and refers to a host of writers. This commentary is in some mss. ascribed to Rāmacandra (vide I. O. Cat. No. 1554, p. 473).
 
-[^589]: चतुर्विंशतिमतात्-वृषल्यामभिजातस्त्रीणि वर्षाणि चतुर्थसमये नक्तं चरेत् । वृषल्यामभिजातो वृषल्यां जनितापत्यः । वृषली चात्र परिणीता शूद्रा । अपरार्के p. 1121.
+[^589]: चतुर्विंशतिमतात्-वृषल्यामभिजातस्त्रीणि वर्षाणि चतुर्थसमये नक्तं चरेत् । वृषल्यामभिजातो वृषल्यां जनितापत्यः । वृषली चात्र परिणीता शूद्रा । अपरार्क p. 1121.

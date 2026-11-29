@@ -13,7 +13,7 @@ Of the [[Bālambbaṭṭi|Bālambhaṭṭī]] ascribed to Lakṣmīdevī, West a
 
 [^1509]: Digest of Hindu Law, 3rd ed. p. 17.
 
-[^1510]: 'भ्रातृपुत्रौ इत्येकशेषेण प्रागुक्तसिद्धान्तरीत्या पूर्वं भ्राता तदभावे स्वसा ।' बालम्भट्टी p. 200 (Gharpure) on याज्ञ. II. 135; 'तत्पुत्रा इति भ्रातुः पुत्राः कन्याश्च स्वसुः पुत्राः कन्याश्चैवार्थः' p. 210.
+[^1510]: 'भ्रातृपुत्रौ इत्येकशेषेण प्रागुक्तसिद्धान्तरीत्या पूर्वं भ्राता तदभावे स्वसा ।' बालम्भट्टी p. 200 (Gharpure) on याज्ञ. II. 135; 'तत्पुत्रा इति भ्रातुः पुत्राः कन्याश्च स्वसुः पुत्राः कन्याश्चेत्यर्थः' p. 210.
 
 [^1511]: 9 Moo. I. A. 516 = 1 Bom. H. C. R. 117 at pp. 122–123; vide also Sakharam v. Sitabai I. L. R. 3 Bom. 353 at pp. 360 and 363.
 
@@ -35,7 +35,7 @@ The author of the *Bālambhaṭṭī* is somewhat of an enigma. Such women as Ś
     श्रीलक्ष्मीरमणं नत्वा लक्ष्मीर्लक्ष्मीं शिशुप्रसूः । खेरडामुद्गलापत्यगणेशापत्यकृष्णकः । महादेवः सुतस्तस्य वेदमूर्तिर्जटान्तवित् । श्रौतस्मार्तार्थनिपुणो दीक्षितो राजपूजितः ॥ पत्नी तस्य ह्युमारूपा साध्व्युमा तस्य कन्यका । पायगुण्डोपाख्यवैद्यनाथपत्नी पतिव्रता । मिताक्षराया विवृतिं तनुते सर्वसंविदे ॥ बालम्भट्टी, Intro. verses of आचारकाण्ड.
 
 [^1519]:
-    इति श्रीमन्मिताक्षराव्याख्याने महादेवभट्टात्मजोमाङ्गजवैद्यनाथार्धाङ्गभूतबालकजननीपायगुण्ड इत्युपाख्यश्रीलक्ष्मीदेवीविरचिते लक्ष्म्यभिधे आचारप्रकरणम् ।. Vide for an identical colophon at the end of the व्यवहार section, I. O. cat. pp. 369–370 No. 1282 and Aufrecht's Oxford cat. p. 262 b.
+    इति श्रीमन्मिताक्षराव्याख्याने महादेवभट्टात्मजोमाङ्गजवैद्यनाथार्धाङ्गभूतबालकजननीपायगुण्ड इत्युपाख्यश्रीलक्ष्मीदेवीविरचिते लक्ष्म्यभिधे आचारप्रकरणम् । Vide for an identical colophon at the end of the व्यवहार section, I. O. cat. pp. 369–370 No. 1282 and Aufrecht's Oxford cat. p. 262 b.
 
 [^1520]:
     e. g. आचार p. 448 'अत्र मनुवाक्ये नञोल्पार्थकत्वेन यागीयहिंसायामपि स्वल्पदोषोऽस्त्येवेति प्रतिपादितं गुरुचरणैर्मञ्जूषायाम् । विशदीकृतं चैतत् पाषण्ड-खण्डनेपि अष्टपशुप्रकरणेऽस्माभिरिति दिक्'; p. 314 'तथा उग्रादिरूपक्षत्रियसत्त्वेपि तेषां न क्षत्रियत्वं किं तु शूद्रत्वमेवेति गुरुचरणकृतव्रात्यप्रायश्चित्तनिर्णये स्पष्टम् । तत एव बोध्यम् । स्फुटीकृतं चैतत्पितृचरणैः कायस्थनिर्णये ।... तत्सर्वं गागाभट्टकृतकायस्थप्रदीपे पितृचरणकृततत्प्रदीपे च स्पष्टमिति नेह प्रपञ्च्यते ।'. The first passage is not properly arranged in Mr. Gharpure's edition; vide p. 415 for व्रात्यप्रायश्चित्तनिर्णय.
@@ -44,7 +44,7 @@ The author of the *Bālambhaṭṭī* is somewhat of an enigma. Such women as Ś
     वैद्यनाथः पायगुण्डो नत्वा नागेश्वरं गुरुम् । व्याख्यां प्रभाख्यां तनुते कौस्तुभस्य स्वबुद्धये ॥ Vide I. O. cat. p. 163 No. 610 for the प्रभा, a com. on भट्टोजि's शब्दकौस्तुभ.
 
 [^1522]:
-    Vide Stein's cat. p. 302 श्रीमहालसापतिं नत्वा खण्डेरायं कपर्दिनम् । पायगुण्डो बालकृष्णः प्राह तत्त्वमुपाकृतौ ॥
+    Vide Stein's cat. p. 302 श्रीम्हालसापतिं नत्वा खण्डेरायं कपर्दिनम् । पायगुण्डो बालकृष्णः प्राह तत्त्वमुपाकृतौ ॥
 
 [^1523]:
     बालम्भट्टाभिधं पायगुण्डोपाख्यं परं गुरुम् । गोपालदेवनामाऽसौ पण्डितो बालबुद्धये ॥ कृष्णदेवानुजो लोके मनुदेवापराभिधः । I. O. cat. p. 189 No. 717 and Prof. Velankar's Cat. of Iccharam S. Desai Collection of Mss. No. 1592, p. 294.
@@ -58,4 +58,4 @@ The foregoing shows that Bālakṛṣṇa Pāyaguṇḍa was a Deccani Brāhma�
 
 Mr. Govinda Das says that a ms. of the ācārakāṇḍa of the *Bālambhaṭṭī* in the Benares palace library is dated *saṁvat* 1831 (i. e. 1774–75 A. D.). The I. O. cat. (pp. 458–459) notices that Bālambhaṭṭa was about 80 years old when Colebrooke entrusted the *Dharmaśāstrasaṁgraha* to him about 1800 A. D. Besides both Bālambhaṭṭa and his father Vaidyanātha were the pupils of Nāgojibhaṭṭa. The ms. of the *Upākṛtitattva* (Stein's Jammu cat. p. 302) is dated *saṁvat* 1848 i. e. 1791–92 A. D. and the ms. of the *Laghubhūṣaṇakānti* of Bālambhaṭṭa's pupil is dated *saṁvat* 1856 (i. e. 1799–1800 A. D.). Hence it follows that Bālambhaṭṭa must have flourished between 1730 and 1820 A. D. Mr. Govinda Das says that Bālambhaṭṭa died at the age of 90 and gives his dates as 1740 to 1830 A. D. (p. 29 of Mr. Gharpure's ācāra section of *Bālambhaṭṭī* at the end).
 
-[^1525]: Vide I. O. cat. p. 329 No. 1151 for the उदाहरणचन्द्रिका and its date वियद्वेदमुनिक्ष्माभिर्भितेब्दे कार्तिके सिते । बुधाष्टम्यामिमं ग्रन्थं वैद्यनाथोऽभ्यपूरयत् ॥; vide Stein's cat. pp. 60, 61, 62, and 80 for commentaries on the काव्यप्रदीप, कुवलयानन्द, चन्द्रालोक and the कादम्बरी by वैद्यनाथ, son of रामचन्द्र.
+[^1525]: Vide I. O. cat. p. 329 No. 1151 for the उदाहरणचन्द्रिका and its date वियद्वेदमुनिक्ष्माभिर्मितेब्दे कार्तिके सिते । बुधाष्टम्यामिमं ग्रन्थं वैद्यनाथोऽभ्यपूरयत् ॥; vide Stein's cat. pp. 60, 61, 62, and 80 for commentaries on the काव्यप्रदीप, कुवलयानन्द, चन्द्रालोक and the कादम्बरी by वैद्यनाथ, son of रामचन्द्र.

@@ -13,7 +13,7 @@ title = "087 Haradatta"
 
 From various references Haradatta seems to have been an inhabitant of Southern India or was at least very familiar with its usages. On Gautama XI. 20 he instances several usages of the Colas. On Gautama XV. 18 he gives a synonym in the Drāviḍa language for[^1081] a skin disease called ‘Kilāsa.’ On Āp. Gr. S. VI. 6 (the sūtra ‘nadinirdeśaśca’ etc.) he gives Kāverī and Vegavatī as instances. On Āp. Dh. S. II. 11. 29. 15 (last sūtra) he refers to certain practices of the Drāviḍas observed when the Sun is in Aries or Virgo.[^1082] The *Viramitrodaya* classes Haradatta and the *Smṛticandrikākāra* among southern *nibandhakāras*.[^1083] From his remark on Āp. Dh. S. II. 7. 17. 25 (the sūtra ‘anyatra rāhudarśanāt’) that the northerners do not recite that sūtra it appears that he affirms that he was a southerner.
 
-[^1081]: किलासः त्वग्दोषो वल्लीति द्रविडानां प्रसिद्धः ।
+[^1081]: किलासः त्वग्दोषो वललीति द्रविडानां प्रसिद्धः ।
 
 [^1082]: तत्र द्रविडाः कन्यामेषस्थे सवितर्यादित्यपूजामाचरन्ति भूमौ मण्डलमालिख्येत्यादी-न्युदाहरणानि ।
 
@@ -69,6 +69,6 @@ In the *Padamañjarī* Haradatta is said to have been the son of Padma (Rudra)-k
 
 A work called *Hari-hara-tāratamya* and another called *Caturvedatātparya-saṁgraha* are ascribed to a Haradatta. Of the latter there is a ms. in the Deccan College collection (No. 109 of 1871–72), which contains 154 verses of fine penmanship. The first and last are given below.[^1101] Whether these two works were composed by Haradatta, the commentator of the Dharmasūtras, it is difficult to say. In the latter work the author sings a hymn of praise to Śiva as the supreme deity, points out how the Vedic mantras refer to him, how the various rites are meant for him, refers to the mythological representations of Śiva as *Kirāta*, or as wearing skin etc. All the verses upto 143 are in the *Vasantatilakā* metre, while towards the end there are a few verses in other metres such as *Śikhariṇī* and *Rathoddhatā*. He was a staunch Śaivite,[^1102] though the hymn breathes a spirit of tolerance and sympathy for different religious and philosophical [[P749]]systems. He refers to the Maitrāyaṇa Śruti, Tālavakāra Brāhmaṇa, Kātyāyana gṛhya, Bhagavadgītā, the Purāṇas as supplementing the Vedas (*vedopabṛṁhaka*), the Sāṁkhya and Yoga.
 
-[^1101]: यस्मै नमो भवति यस्य गुणाः समग्रा नारायणोपनिषदा यदुपासनोक्ता । यो नः प्रचोदयति बुद्धिमधिक्रतूनां यस्तं त्वामनन्यगतिरीश्वर संश्रयामि ॥ first verse; अघटितघटनापटवं प्रकटितकरुणाय सिन्धुभृते । वटतरुमूलस्थितये विघटिततमसे महेश्वराय नमः ॥ last verse.
+[^1101]: यस्मै नमो भवति यस्य गुणाः समग्रा नारायणोपनिषदा यदुपासनोक्ता । यो नः प्रचोदयति बुद्धिमधिक्रतूनां यस्तं त्वामनन्यगतिरीश्वर संश्रयामि ॥ first verse; अघटितघटनापटवे प्रकटितकरुणाय सिन्धुभृते । वटतरुमूलस्थितये विघटिततमसे महेश्वराय नमः ॥ last verse.
 
-[^1102]: Verses 144–145 are विधातारं कश्चिद्भजति भजते कश्चन हरिं सुरानन्यानन्ये जगति सफलाः सर्वविधयः । तथापि त्वद्भक्ते शिव ननु यदा चर्मवदिति श्रुतो मन्त्रो देवान्तरभजनदैन्यं न सहते ॥ शशः शृङ्गं पुष्पं नभसि मृगतृष्णासु सलिलं प्रसूतिं वन्ध्यायामनवधिकमायुस्तनुभृताम् । विमुक्तिर्वा देवान्तरभजनलभ्या पशुपते न शक्यं नः संभावयितुमाप सर्व विमृशताम् ॥
+[^1102]: Verses 144–145 are विधातारं कश्चिद्भजति भजते कश्चन हरिं सुरानन्यानन्ये जगति सफलाः सर्वविधयः । तथापि त्वद्भक्ते शिव ननु यदा चर्मवदिति श्रुतो मन्त्रो देवान्तरभजनदैन्यं न सहते ॥ शशः शृङ्गं पुष्पं नभसि मृगतृष्णासु सलिलं प्रसूतिं वन्ध्यायामनवधिकमायुस्तनुभृताम् । विमुक्तिर्वा देवान्तरभजनलभ्या पशुपते न शक्यं नः संभावयितुमपि सर्वं विमृशताम् ॥

@@ -27,7 +27,7 @@ Dakṣa (II. 56) says that in the 5th part of the day a householder has to allow
 All ancient smṛtis say that Vaiśvadeva is to be performed twice, once in the morning and then in the evening. Vide Āśv. gr. I. 2. 1, Vas. Dh. S. XI. 3, Manu III. 121, Viṣṇu Dh. S. 59. 13, Gobhila II. 34. But in later times it came to be performed only once in the morning and the saṃkalpa includes both in one statement.[^1767] The verses 'juṣṭo damūnā' (Ṛg. V. 4. 5) and 'ehyagna' (Ṛg. I. 76. 2) are used in invoking Agni, then the verse 'catvāri śṛṅgā' (Ṛg. IV. 58. 3) and several ordinary verses describing the characteristics of Agni are employed for the dhyāna (contemplation) of Agni. From the food cooked for one's meal, a portion is taken out in another vessel, and covered with clarified butter; it is then divided into three parts. Then one places one's left hand on one's heart and with the right hand takes up from one portion of the food morsels equal to a ripe myrobalan fruit, presses it with one's right thumb and offers it with the right hand to Sūrya, Prajāpati, Soma Vanaspati, Agni-soma, Indrāgni, Dyāvāpṛthivī, Dhanvantari, Indra, Viśve Devas, Brahmā. Then holy ashes are taken from the fire with the mantra 'mā nastoke' (Ṛg. I. 114. 8) and ashes are applied to the forehead, the throat, the navel, the right and left shoulders and the head with certain mantras and a concluding prayer is [[P743]] offered to Agni to bestow intelligence, memory, fame &c. as set out below.[^1768]
 
 [^1767]:
-    The संकल्प in modern times is ममोपात्तदुरितक्षयद्वारा श्रीपरमेश्वर-प्रीत्यर्थमात्मनःसंस्कार-पञ्चसूनाजनितदोषपरिहारार्थं प्रातर्वैश्वदेवं सायंवैश्वदेवं च सह तन्त्रेण करिष्ये ।
+    The संकल्प in modern times is ममोपात्तदुरितक्षयद्वारा श्रीपरमेश्वर-प्रीत्यर्थमात्माङ्गसंस्कार-पञ्चसूनाजनितदोषपरिहारार्थं प्रातर्वैश्वदेवं सायंवैश्वदेवं च सह मन्त्रेण करिष्ये ।
 
 [^1768]:
     त्र्यायुषं जमदग्नेरिति ललाटे । कश्यपस्य त्र्यायुषमिति कण्ठे । अगस्त्यस्य त्र्यायुषमिति नाभौ । यद्देवानां त्र्यायुषमिति दक्षिणस्कन्धे । तन्मे अस्तु त्र्यायुषमिति वामस्कन्धे । सर्वमस्तु शतायुषमिति शिरसि । ओं च मे स्वरश्च मे यज्ञोप च ते नमश्च । यत्ते न्यूनं तस्मै त उप यत्तेऽतिरिक्तं तस्मै ते नमः । अग्नये नमः । स्वस्ति । श्रद्धां मेधां यशः प्रज्ञां विद्यां बुद्धिं श्रियं बलम् । आयुष्यं तेज आरोग्यं देहि मे हव्यवाहन । The words ओं च मे ...... तस्मै ते नमः occur in आश्व. श्रौ. सू. I. 11. 15.
@@ -45,13 +45,13 @@ There was divergence of view on other questions viz. whether vaiśvadeva was to 
 The food to be offered should be sprinkled over with ghee or with curds or milk but not with oil or salt. Āp. Dh. S.[^1771] II. 6. 15. 12–14 prescribes that there is to be no homa of kṣāra and lavaṇa (vide note 723 above) and also of food that is mixed up with inferior food (like kulattha &c.); but if one is compelled to offer inferior food in vaiśvadeva (owing to poverty &c.) he should take some hot ashes from the gṛhya or ordinary fire towards the north of the fire and offer the food in the ashes. The [[Smstyarthasara|Smṛtyarthasāra]][^1772] p. 47 states that cereals like gram and māṣa beans are not to be used in vaiśvadeva food. Even when a man was not going to eat on a particular day he had to offer vaiśvadeva (Aparārka p. 145). If he could afford no food, he was to offer fruits, roots or even water.[^1773] He who has no gṛhya fire may offer vaiśvadeva food into the ordinary fire with only the vyāhṛtis and the rest may be left for crows.
 
 [^1771]:
-    न क्षारलवणहोमो विद्यते । तथावरात्रसंसृष्टस्य । अहविष्यस्य होम उदीचीनमुष्णं भस्मापोह्य तस्मिञ्जुहुयात्तद्धुतमहुतं चाग्नौ भवति । आप. ध. सू. II. 6. 15. 12-14.
+    न क्षारलवणहोमो विद्यते । तथावरान्नसंसृष्टस्य । अहविष्यस्य होम उदीचीनमुष्णं भस्मापोह्य तस्मिञ्जुहुयात्तद्धुतमहुतं चाग्नौ भवति । आप. ध. सू. II. 6. 15. 12-14.
 
 [^1772]:
     कोद्रवं चणकं माषं मसूरं च कुलित्थकम् । क्षारं च लवणं सर्वं वैश्वदेवे विवर्जयेत् । स्मृत्यर्थसार p. 47.
 
 [^1773]:
-    अलाभे येन केनापि फलशाकोदकादिभिः । चतुर्विंशन्मत quoted by स्मृतिच. I p. 212 and स्मृतिच. (आह्निक p. 398).
+    अलाभे येन केनापि फलशाकोदकादिभिः । चतुर्विंशन्मत quoted by स्मृतिच. I p. 212 and स्मृतिमु. (आह्निक p. 398).
 
 Āp. Dh. S. (II. 2. 3. 1 and 4) says that vaiśvadeva food should be cooked by āryas (persons of the twice-born classes) that are purified (by bathing &c.), or śūdras supervised by āryas may cook the food.[^1774] Medieval writers remarked, as usual, that the latter rule about śūdras being cooks applied only to another age.[^1775] Āp. Dh. S. (II. 2. 3. 10–11) further says
 
@@ -59,7 +59,7 @@ The food to be offered should be sprinkled over with ghee or with curds or milk 
     आर्याः प्रयता वैश्वदेवेऽन्नसंस्कर्तारः स्युः । आर्याधिष्ठिता वा शूद्राः संस्कर्तारः । आप. ध. सू. II. 2. 3. 1 and 4.
 
 [^1775]:
-    यत्तु तेनोक्तं-आर्याधिष्ठिता ...... संस्कर्तारः स्युः-इति तद्युगान्तरविषयम् । ब्राह्मणादिषु शूद्रस्य पचनादिक्रियापि च इति कलियुगनिषिद्धधर्मेषु मध्ये स्मरणात् । स्मृतिच. (आह्निक p. 399).
+    यत्तु तेनोक्तं-आर्याधिष्ठिता ...... संस्कर्तारः स्युः-इति तद्युगान्तरविषयम् । ब्राह्मणादिषु शूद्रस्य पचनादिक्रियापि च इति कलियुगनिषिद्धधर्मेषु मध्ये स्मरणात् । स्मृतिमु. (आह्निक p. 399).
 
 [[P745]] that when the food is ready i.e. cooked, the cook should announce while standing, to the owner of the house 'it is ready' and the owner should reply 'it (food) is auspiciously ready, it is food that gives supremacy; may it not be lost.' If no vaiśvadeva is performed on any day, the householder had to fast the day and night (Gobhila-smṛti III. 120). Dakṣa II. 62 and Yama condemn to hell him who takes his own meal without offering [[vaidvadeva|vaiśvadeva]], when he is not himself in distress or difficulty.[^1776]
 
@@ -83,7 +83,7 @@ In bhūtayajña, bali is to be[^1778] offered not into fire but on the ground, w
 The Āp. Dh. S. (II. 4. 9. 5–6) prescribes that one should make all including dogs and cāṇḍālas participators in the food cooked for vaiśvadeva and adds the view of some (which he disapproves) that one should not give food to the undeserving.[^1779] Manu III. 87–93 says that after performing vaiśvadeva one should offer balis in all directions to Indra, Yama, Varuṇa, Soma and their followers, a bali to Maruts on the door, to waters a bali in water, a bali to the trees in mortar and pestle, a bali to [[Srl|Śrī]] on the top of the house, to Bhadrakālī at the foot of the house, to Brahmā and Vāstospati in the midst of the house; a bali may be thrown up in the sky to Viśve Devas, to the day-walking beings (when baliharaṇa is done by day) and to night-walking beings (by night); a bali should be offered to the prosperity of all on the first floor[^1780] and all the remaining portion of the food for balis should be offered to the manes towards the south; the householder [[sbould|should]] lightly (so that no dust will get mixed with it) offer on the ground some food to dogs, to outcasts, to cāṇḍālas, to those suffering from loathsome diseases (such as leprosy), to crows and insects. Yāj. I. 103 calls upon the householder to throw food to dogs, cāṇḍālas and crows on the ground.[^1781]
 
 [^1779]:
-    सर्वान्वैश्वदेवे भागिनः कुर्याच्छ्वचण्डालेभ्यः । नानर्द्भ्यो दद्यादित्येके । आप. ध. सू. II. 4. 9. 5–6.
+    सर्वान्वैश्वदेवे भागिनः कुर्याच्छ्वचण्डालेभ्यः । नानर्ह्भ्यो दद्यादित्येके । आप. ध. सू. II. 4. 9. 5–6.
 
 [^1780]:
     Some hold that bali is to be offered on the ground at the top (where the head lies) of the bed of the house-holder and at the other end of the bed. पृष्ठवास्तु in Manu III. 91 is explained by the गृहस्थरत्नाकर p. 279 as the latrine and privy at the back of the house.
@@ -121,7 +121,7 @@ In modern times the way in which balis are offered and their number are set out 
     16 indrāya svāhā
     17 indrapuruṣebhyaḥ svāhā
     18 yamāya svāhā
-    19 yamapuruṣebhyaḥ svāhā
+    19 yamapuruṣāya svāhā
     20 varuṇāya svāhā
     21 varuṇapuruṣebhyaḥ svāhā
     22 somāya svāhā
@@ -129,12 +129,12 @@ In modern times the way in which balis are offered and their number are set out 
     24 brahmaṇe svāhā
     25 brahmapuruṣebhyaḥ svāhā
     26 viśvebhyo devebhyaḥ svāhā
-    27 sarvvebhyo bhūtebhyo divācāribhyaḥ svāhā
+    27 sarvebhyo bhūtebhyo divācāribhyaḥ svāhā
     28 rakṣobhyaḥ svāhā
     29 svadhā pitṛbhyaḥ
-    30 yamāya svāhā
-    31 rākṣasāya svāhā
-    32 sarvabhūtebhyaḥ svāhā
+    30 śyāmāya
+    31 śabalāya
+    32 sanakādimanuṣyebhyo hanta
 
 [[P748]] *Pitṛyajña*:—The word occurs in Ṛg. X. 16. 10, but its exact meaning is not certain. Pitṛyajña may be performed in either of three ways as stated above (on p. 700) viz. by tarpaṇa (Manu III. 70 and 283), or by performing baliharaṇa in which remnants of bali food are to be offered to the pitṛs (Manu III. 91 and [[Aśv. gp.|Āśv. gr.]] I. 2. 11) or by performing śrāddha daily with food on inviting at least one brāhmaṇa for dinner (Manu III. 82–83). Śrāddhas will be dealt with later and the other two (tarpaṇa and baliharaṇa) have already been dealt with. In this daily śrāddha[^1784] there is no offering of piṇḍas (balls of rice) and the several strict rules and procedure of the pārvana śrāddha do not apply.
 

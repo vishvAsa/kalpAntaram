@@ -76,7 +76,7 @@ jāta, Prāyaścittaviveka, Madanapārijāta, Śrīdatta (vide I. O. cat. p. 437
     इदं च विग्रहवाक्ये मातृशब्दस्य पूर्वनिपातात् पित्रपेक्षया वैमात्रेयजनकत्वेनासाधारणप्रत्यासत्तिसत्त्वाच्चेति मिताक्षरालिखितं चिन्त्यम् । vide व्यवहारप्रकाश of the Viramitrodaya ( Chow. S. Series, 1932, pp. 522–24 ) which strongly opposes the Mit. and ends with the words 'पितरावि-त्यत्र पितॄन् प्राह मातुः पुत्रवन्नधिकारं सिद्धान्तयतो महत्येव हृदयशून्यता प्रति-भाति ।' ( p. 524 ); vide p. 603 of the Ṭīkā of Mitramiśra on Yāj. II. 135; compare वीरमित्रोदय p. 666 ( Jivananda ) where Mitramiśra is apologetic about the same reasons of the Mit.
 
 [^1465]:
-    दासी पुरुषविशेषेण विवाहायपरिगृहीता । सा च त्रिविधा । एकेन पुरुषेण स्वभोगार्थं पुरुषान्तरभोगतो निरुद्धा भुजिष्या वेश्या चेति । भुजिष्या च स्वामिनियतपुरुषान्तरभोगविषया स्वपरिचर्याकारिणी । p. 738 of the edition of Yāj. with Mit. and Vīramitrodaya ( Chowkhamba S. Series, 1928 ).
+    दासी पुरुषविशेषेण विवाह्यापरिगृहीता । सा च त्रिविधा । एकेन पुरुषेण स्वभोगार्थं पुरुषान्तरभोगतो निरुद्धा भुजिष्या वेश्या चेति । भुजिष्या च स्वाभिन्ननियतपुरुषान्तरभोगविषया स्वपरिचर्याकारिणी । p. 738 of the edition of Yāj. with Mit. and Vīramitrodaya ( Chowkhamba S. Series, 1928 ).
 
 In the introductions to the several sections of his digest and also in the colophons therein Mitramiśra furnishes considerable information about himself, his family and the family of his patron. Mitramiśra was the son of Paraśurāmapaṇḍita and grandson of Haraśarmapaṇḍita. Haraśarmapaṇḍita seems to have been a native of Gopācala (Gwalior) and was endowed with the rare combination of wealth and learning. One Caṇḍeśvara of Kāśī was the *guru* of Paraśurāmapaṇḍita. Mitramiśra indulges in hyperbolic[^1466] descriptions of his own learning and naively tells his readers that they need study only his work and may neglect all other *nibandhas*. Mitramiśra was commanded by Virasiṁha to compose his great digest.[^1467] The introduction to the Āhnikaprakāśa starts with king Medinimalla who was a scion of the Kāśīrāja family. His son was Arjunadeva who became ruler of Bundelkhand. His son was Malakhāṇa, whose son was Pratāparudra (founder of the capital Orchha). In the commentary of Mitramiśra on the Vyavahāra section of Yāj. Smṛti the second verse begins 'अशेष विप्रप्रसृतानुवित्ति विदुषां...' i.e. the capital is called अवन्तिपुर (or उज्जयिनी). His son was Madhukaraśāha, whose son was Virasiṁha. Vide Dept. of Letters, Calcutta University, vol. XIII for a paper on Bir Singh Deo by Mr. Lala Sitaram, (pp. 1–34) and a paper on 'Nīlakaṇṭha and Mitramiśra' in Calcutta Review vol. LVI (for July–September) for 1935 pp. 147–56. Virasiṁha's son was[^1468]
 
@@ -86,7 +86,7 @@ Jujhāra who is described as 'young' (*yuvā* in verse 23). His son was Vikramā
 
 [^1466]:
     मा कुर्वन्तु मुधा बुधाः परिचयं ग्रन्थेषु नानाविधे-
-    ष्वल्यन्तं न हि तेषु सर्वविषयः कश्चित् क्वचिद्वर्तते ।
+    ष्वत्यन्तं न हि तेषु सर्वविषयः कश्चित् क्वचिद्वर्तते ।
     पश्यन्तु प्रणयादनन्यमनसो ग्रन्थं मदीयं त्विमं
     धर्माधर्मसमस्तनिर्णयविधिर्यस्मिन्दरीदृश्यते ॥ Verse 37 in परिभाषाप्रकाश; verse 39 of आह्निकप्रकाश.
 
@@ -94,13 +94,13 @@ Jujhāra who is described as 'young' (*yuvā* in verse 23). His son was Vikramā
     स्वस्ति श्रीयुतवीरसिंहनृपतेराज्ञावशादुत्सुकः
     श्रीमित्राभिधपण्डितः प्रतिदिशं कीर्त्यानिशं मण्डयन् ।
     नानानिर्णयवर्णनव्यसनिनां संख्यावतां प्रीतिदं
-    संप्राप्तव्यवहारसाधकमिमं कुर्वे प्रकाशं परम् ॥ and Intro. verse to व्यवहारप्रकाश ( Jivananda ).
+    संप्राप्तव्यवहारसाधकमिमं कुर्वे प्रकाशं परम् ॥ 2nd Intro. verse to व्यवहारप्रकाश ( Jivananda ).
 
 [^1468]:
     राज्यं प्राप्य जुझारसिंहनृपतिर्यस्याग्रतो भूपते-
     स्तत्पुत्रोपि गुणार्णवः समजनि श्रीविक्रमार्को नृपः ।
     तत्सूनुर्नरसिंहदेवनृपतिस्तं वीरसिंहं विना
-    लेभे राज्यपरम्परासुखमिदं मन्ये महेन्द्रोपि किम् ॥ verse 27 of आह्निकप्रकाश. The colophon at the end of the first part of व्यवहारप्रकाश is इति श्रीमत्सकलसामन्तचक्रचूडामणिमञ्जरीधिनिर्मञ्जरीनीराजितचरणकमलश्रीमहाराजाधिराजप्रतापरुद्रतनूज - श्रीमन्महाराजमधुकरसाहसूनु - श्रीमहाराजाधिराजचतुरुदधिवलयवसुन्धरा - हृदयपुण्डरीकविकासदिनकर श्रीवीरसिंहदेवोद्योजित-श्रीहंसपण्डितात्मज-श्रीपरशुराममिश्रसूनु सकलविद्यापारावारपारीणधुरीणजगद्दारिद्र्यमहागजपारीन्द्रविद्वज्जनजीवातु - श्रीमन्मित्रमिश्रकृते वीरमित्रोदयाभिधनिबन्धे व्यवहारप्रकाशे &c. Vide Pogson's 'History of Boondelas' pp. 10–11 for Arjuna-deva and his descendants.
+    लेभे राज्यपरम्परासुखमिदं मन्ये महेन्द्रोपि किम् ॥ verse 27 of आह्निकप्रकाश. The colophon at the end of the first part of व्यवहारप्रकाश is इति श्रीमत्सकलसामन्तचक्रचूडामणिमञ्जरीधिमञ्जरीनीराजितचरणकमलश्रीमहाराजाधिराजप्रतापरुद्रतनूज - श्रीमन्महाराजमधुकरसाहसूनु - श्रीमहाराजाधिराजचतुरुदधिवलयवसुन्धरा - हृदयपुण्डरीकविकासदिनकर श्रीवीरसिंहदेवोद्योजित-श्रीहंसपण्डितात्मज-श्रीपरशुराममिश्रसूनु सकलविद्यापारावारपारीणधुरीणजगद्दारिद्र्यमहागजपारीन्द्रविद्वज्जनजीवातु - श्रीमन्मित्रमिश्रकृते वीरमित्रोदयाभिधनिबन्धे व्यवहारप्रकाशे &c. Vide Pogson's 'History of Boondelas' pp. 10–11 for Arjunadeva and his descendants.
 
 [[P948]]
 
@@ -121,13 +121,13 @@ kāra, Āhnika, Pūjā, Lakṣaṇa, Rājanīti, Tīrtha, Vyavahāra, Śrāddha,
 The Paribhāṣāprakāśa (a small part extending to 116 printed pages) describes the genealogy of the family to which[^1471] Virasiṁha belonged. Then mentions Haraśarmapaṇḍita, who belonged to a brāhmaṇa family of Gopācala (i. e. modern Gwalior) whose son was Paraśurāma (verse 30, whose teacher was Caṇḍīśvara, verses 30–31), whose son was Mitramiśra (verse 32) who became a great favourite of king Virasiṁha (v. 35) by whose order the work (called Vīramitrodaya) was composed by Mitramiśra (v. 36); twenty-two parts e. g. *prakāśas* were composed by Mitramiśra. They are: Paribhāṣā, Saṁskāra, Āhnika, Pūjā, Pratiṣṭhā, Rājadharma, Vyavahāra, Śuddhi, Śrāddha, Tīrtha, Dāna, Vrata, Samaya, Jyotiṣ, Śānti, Karmavipāka, Cikitsā, Prāyaścitta, Prakīrṇaka, Lakṣaṇa, Bhakti, Mokṣa. Eleven (excluding Saṁskāra) cover about 4500 printed pages. The 22 parts must have covered about two lakhs of ślokas (each of 32 syllables) i. e. they came to double of the Mahābhārata in extent. Among those published in the Chowkhamba series, six cover about 500 or more printed pages each viz. those on Saṁskāra, Āhnika, Lakṣaṇa, Rājanīti, Tīrtha, Vyavahāra. The Vyavahāraprakāśa is a large work; it deals with legal procedure (viz. plaint, reply, evidence, witnesses, documents, possession; oaths and ordeals); the eighteen titles of law (from ṛṇādāna to Dāyabhāga) i. e. it deals with both substantive law and adjective law. In the Vyavahāraprakāśa he quotes and discusses numerous works
 
 [^1469]:
-    Chowkhamba Sk. Series, ed. of the Com. on p. 387 'वृत्तं मत्वाप्यसारं वितरदविरतं याज्ञवल्क्योक्तिमुक्त्वा वारं स्मृत्यर्थसारं रचयितुमथ स प्रादिशन्मित्रमिश्रम् । उत्तंसस्तीरभुक्तेरखिलबुधगुरुः श्रीसदानन्दधीमान् श्रीभाजो मित्रमिश्राज्जगदुपकृतये विप्रदादेशादीपम् ॥ ज्ञानानां दैन्यदोषापहमकलिमयं याज्ञवल्क्योक्तिकोशाद् दृष्ट्वा स्मृत्यर्थसारं समचिनुत यशो धर्मलक्ष्मीविहारम् ।' verses 15 and 16.
+    Chowkhamba Sk. Series, ed. of the Com. on p. 387 'वित्तं मत्वाप्यसारं वितरदविरतं याज्ञवल्क्योक्तिमुक्त्वा वारं स्मृत्यर्थसारं रचयितुमथ स प्रादिशन्मित्रमिश्रम् । उत्तंसस्तीरभुक्तेरखिलबुधगुरुः श्रीसदानन्दधीमान् श्रीभाजो मित्रमिश्राज्जगदुपकृतये बिभ्रदादेशदीपम् ॥ ज्ञानानां दैन्यदोषापहमकलिमयं याज्ञवल्क्योक्तिकोशाद् दृष्ट्वा स्मृत्यर्थसारं समचिनुत यशो धर्मलक्ष्मीविहारम् ।' verses 15 and 16.
 
 [^1470]:
-    शाके साष्टगजर्तुभूपरिमिते ह्यांनन्दकन्दाभिधां चम्पूं पूरितवान्सितसरतिथौ श्री-मित्रमिश्रः कृती । On p. 7 of the Sanskrit Introduction by the editor. The year called Śaka here comes to 1688. But here Śaka cannot be taken to be the Śālivāhana Śaka (as the year then would be 1766 A. D.) which is impossible to equate with Mitramiśra being a pandit patronized by Vīrasiṁhadeva. If we held it to be the Vikrama reckoning then only can he be the patron (Vikrama 1688 would be 1631–32 A. D.). In north India the era used for many centuries has been that of Vikrama alone, the Śālivāhana era called Śaka being confined to the Deccan and countries to the south.
+    शाके साष्टगजर्तुभूपरिमिते ह्यानन्दकन्दाभिधां चम्पूं पूरितवान्सितस्मरतिथौ श्री-मित्रमिश्रः कृती । On p. 7 of the Sanskrit Introduction by the editor. The year called Śaka here comes to 1688. But here Śaka cannot be taken to be the Śālivāhana Śaka (as the year then would be 1766 A. D.) which is impossible to equate with Mitramiśra being a pandit patronized by Vīrasiṁhadeva. If we held it to be the Vikrama reckoning then only can he be the patron (Vikrama 1688 would be 1631–32 A. D.). In north India the era used for many centuries has been that of Vikrama alone, the Śālivāhana era called Śaka being confined to the Deccan and countries to the south.
 
 [^1471]:
-    श्रीगोपाचलमौलिमण्डलमणिः श्रीदूरवासान्वये श्रीहंसोदयहंसपण्डित इति ख्यातो द्विजाधीश्वरः । यं लक्ष्मीश्च सरस्वती च विगतद्वन्द्वं चिरं भेजतुर्भोक्तारं रभसात्समानमुभयोः साम्राड्यमाढ्यं गुणैः ॥ 40 ॥ येनागत्य पुरा पुरारिनगरे विद्यानवद्यार्जिता । श्रीचण्डीश्वरमग्निहोत्रितिलकं लब्ध्वा गरीयो गुरुम् । ( Introductory verses to राजनीतिप्रकाश; verse 43 refers to परशुराममिश्र ). पुत्रस्तस्य विभाति सद्गुणनिधिर्दानाम्बुसृष्टाम्बुधिर्वीरः श्रीयुतमित्रमिश्रसुकृती कल्याणकल्पद्रुमः । कीर्तिर्दिग्षु विदिक्षु यस्य रजनीजानिप्रभाभास्वरा गायन्तिद्विजदारका हिमहरक्षीराब्धिशुभ्रा भुवि ॥ चातुर्यं चतुराननस्य निभृतं गाम्भीर्यमम्भोनिधेरौदार्यं विबुधद्रुमस्य मधुरां वाचं च वाचस्पतेः । धैर्यं धर्मसुतस्य शर्म सकलं देवाधिपस्याहरत् श्रीमान्ख्याततनयः सदा सविनयः श्रीमित्रसेनः सुधीः ॥ verses 32 and 33 of the Introduction to the तीर्थप्रकाश.
+    श्रीगोपाचलमौलिमण्डलमणिः श्रीदूरवारान्वये श्रीहंसोदयहंसपण्डित इति ख्यातो द्विजाधीश्वरः । यं लक्ष्मीश्च सरस्वती च विगतद्वन्द्वं चिरं भेजतुर्भोक्तारं रभसात्समानमुभयोः साम्राज्यमाढ्यं गुणैः ॥ 40 ॥ येनागत्य पुरा पुरारिनगरे विद्यानवद्यार्जिता । श्रीचण्डीश्वरमग्निहोत्रितिलकं लब्ध्वा गरीयो गुरुम् । ( Introductory verses to राजनीतिप्रकाश; verse 43 refers to परशुराममिश्र ). पुत्रस्तस्य विभाति सद्गुणनिधिर्दानाम्बुसृष्टाम्बुधिर्वीरः श्रीयुतमित्रमिश्रसुकृती कल्याणकल्पद्रुमः । कीर्तिर्दिक्षु विदिक्षु यस्य रजनीजानिप्रभाभास्वरा गायन्ति द्विजदारका हिमहरक्षीराब्धिशुभ्रा भुवि ॥ चातुर्यं चतुराननस्य निभृतं गाम्भीर्यमम्भोनिधेरौदार्यं विबुधद्रुमस्य मधुरां वाचं च वाचस्पतेः । धैर्यं धर्मसुतस्य शर्म सकलं देवाधिपस्याहरत् श्रीमान्ख्यातनयः सदा सविनयः श्रीमित्रसेनः सुधीः ॥ verses 32 and 33 of the Introduction to the तीर्थप्रकाश.
 
 [[P950]]
 
@@ -169,7 +169,7 @@ of 'bhakti' (the verse is quoted below)[^1479] and dilates on them in pp. 31–1
 In the Vyaṅgyārtha-kaumudī of Anantāśrama[^1480] of Puṇyastambha (Puṇṭāmbe) on the Godāvarī, a commentary on the Rāsamāñjarī of Bhanudatta, the author gives a pedigree of his patron. He describes the Kāśīrāja family at Benares, in which was born Pratāparudra whose son was Madhukaraśāha, whose son was Virasiṁhadeva. Ananta wrote the commentary for Candrabhānu, a son of Virasiṁhadeva, in 1635 A. D. This corroborates the dates above given by Mr. Lala Sitaram. Therefore it is almost beyond doubt that the literary activity of Mitramiśra lies between 1610 and 1640 A. D.
 
 [^1475]:
-    यावदस्थि मनुष्यस्य गङ्गातोयेषु तिष्ठति । तावद्वर्षसहस्राणि स्वर्गलोके महीयते ।। दर्शनात्स्पर्शनात् पानात् तथा गङ्गेति कीर्तनात् । पुनात्यपुण्यान् पुरुषान् शतशोऽथ सहस्रशः ।। अनुशासन 26, 32 and 61.
+    यावदस्थि मनुष्यस्य गङ्गातोयेषु तिष्ठति । तावद्वर्षसहस्राणि स्वर्गलोके महीयते ॥ दर्शनात्स्पर्शनात् पानात् तथा गङ्गेति कीर्तनात् । पुनात्यपुण्यान् पुरुषान् शतशोऽथ सहस्रशः ॥ अनुशासन 26, 32 and 61.
 
 [^1476]:
     दैवस्य नामान्तराण्याह व्यासः । विधिर्विधाता नियतिः स्वभावः कालो ग्रहा ईश्वरकर्म दैवम् । भाग्यानि पुण्यानि कृतान्यथान्याः पर्यायनामानि पुराकृतस्य ॥ इति । द्वयोः स्वरूपमाह स एव । दैवमात्मकृतं विद्यात्कर्म यत्पौर्वदेहिकम् । स्मृतः पुरुषकारस्तु क्रियते यदिहापरम् ॥ राजनीतिप्रकाश p. 315.
@@ -178,10 +178,10 @@ In the Vyaṅgyārtha-kaumudī of Anantāśrama[^1480] of Puṇyastambha (Puṇ�
     यस्य हस्तौ च पादौ च मनश्चैव सुसंयतम् । विद्यातपश्च कीर्तिश्च स तीर्थफलमश्नुते ॥ वनपर्व 82. 8, शङ्खस्मृति 9.15 ( quoted in स्मृतिच I. p. 133, Gharpure's ed. ). वनपर्व 82. 10 is प्रतिग्रहादपावृत्तः सन्तुष्टो येनकेनचित् । अहंकारनिवृत्तश्च स तीर्थफलमश्नुते ।
 
 [^1478]:
-    मोक्षस्वरूपप्रतिपादनं, वानप्रस्थविधि, वानप्रस्थधर्म, संन्यासाश्रम, यतिधर्माः, यतिसंस्काराः, वैराग्यहेतवः, तत्पदार्थनिरूपणं, जगत्सृष्टि, त्वंपदार्थनिरूपणं तत्-त्वं-पदार्थाभेदरूपमहावाक्यार्थः, प्रपञ्चमिथ्यात्वनिरूपणं, जगत्सृष्टित्वंपदार्थनिरूपणं, तत्-त्वं पदार्थाभेदरूपमहावाक्यार्थः, प्रपञ्चमिथ्यात्वनिरूपणे, मोक्षोपाय, योगप्रकरण, ज्ञानि ( स्थितप्रज्ञ ) लक्षण, जीवन्मुक्ति, चित्तवृत्तिधारणा, अचिरादिगति । It quotes at the beginning a passage from the Mārkaṇḍeyapurāṇa and winds up with two verses from the Gītā ( VIII. 26–27 ) and briefly explains them.
+    मोक्षस्वरूपप्रतिपादनं, वानप्रस्थविधि, वानप्रस्थधर्म, संन्यासाश्रम, यतिधर्माः, यतिसंस्काराः, वैराग्यहेतवः, तत्पदार्थनिरूपणं, जगत्सृष्टि, त्वंपदार्थनिरूपणं तत्-त्वं-पदार्थाभेदरूपमहावाक्यार्थः, प्रपञ्चमिथ्यात्वानिरूपणं, जगत्सृष्टित्वंपदार्थनिरूपणं, तत्-त्वं पदार्थाभेदरूपमहावाक्यार्थः, प्रपञ्चमिथ्यात्वानिरूपणे, मोक्षोपाय, योगप्रकरण, ज्ञानि ( स्थितप्रज्ञ ) लक्षण, जीवन्मुक्ति, चित्तवृत्तिधारणा, अचिरादिगति । It quotes at the beginning a passage from the Mārkaṇḍeyapurāṇa and winds up with two verses from the Gītā ( VIII. 26–27 ) and briefly explains them.
 
 [^1479]:
-    The Introductory verses of Bhaktiprakāśa are quoted here : एक एवेश्वरोऽनेकरूपास्तनूः संप्रगृह्यार्तियुक्त्यै मुक्तिसिद्धये भजे ॥ सकलभवनिवृत्तं चित्तमेतन्नयस्मात् । श्रवणमननकर्मानुष्ठितिः स्यान्न तस्मात् ॥ विषयकृतविषादो नापि सोढुमशक्यः । हरिपदभजनं तन्निवृत्त्यै कुर्मः ॥ साधनभक्तिस्तु नवधा विहिता । " श्रवणं कीर्तनं विष्णोः स्मरणं पादसेवनम् । अर्चनं वन्दनं दास्यं सख्यमात्मनिवेदनम् । इति पुंसार्पिता विष्णोर्भक्तिश्चेन्नवलक्षणा । क्रियते भगवत्यद्धा तन्मन्येऽधीतमुत्तमम् ॥ p. 30 of भक्तिप्रकाश.
+    The Introductory verses of Bhaktiprakāśa are quoted here : एक एवेश्वरोऽनेकरूपास्तनूः संप्रगृह्यातिर्त्यमुं मुक्तिसिद्धये भजे ॥ सकलभवनिवृत्तं चित्तमेतन्नयस्मात् । श्रवणमननकर्मानुष्ठितिः स्यान्न तस्मात् ॥ विषयकृतविषादो नापि सोढुमशक्यः । हरिपदभजनं तन्निवृत्त्यै कुर्मः ॥ साधनभक्तिस्तु नवधा विहिता । " श्रवणं कीर्तनं विष्णोः स्मरणं पादसेवनम् । अर्चनं वन्दनं दास्यं सख्यमात्मनिवेदनम् । इति पुंसार्पिता विष्णोर्भक्तिश्चेन्नवलक्षणा । क्रियते भगवत्यद्धा तन्मन्येऽधीतमुत्तमम् ॥ p. 30 of भक्तिप्रकाश.
 
 [^1480]:
     Vide I. O. cat. p. 356 No. 1224.

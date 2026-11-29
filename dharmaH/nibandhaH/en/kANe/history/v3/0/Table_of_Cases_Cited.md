@@ -80,7 +80,7 @@ Bhyah Ram [[singh v. Bhyab|Singh v. Bhyah]] Ugur Singh [[875o.|875n.]]
 Bai [[Monghibat|Monghibai]] v. Bai Nagubai 811. 
 Bai Nagubai v. Bai [[Moagbibai 8!1,|Monghibai 811,]] 814. 
 Birbhadra v. Kalpataru [[6910.“ " .|691n.]] 
-Bai [[Nam. v. Chunilal 684n. ... | |Nani v. Chunilal 684n.]] 
+Bai [[Nam. v. Chunilal 684n.|Nani v. Chunilal 684n.]] 
 Brij [[Mohao v. Kishua Lal 758A., :|Mohan v. Kishun Lal 758n.]] 
 
 [[Pxxxviii]]
@@ -163,7 +163,7 @@ Dular Koeri v. Dwarkanath 606n.
 Hargobind [[v.-Dhapako Singh 810n. .|v. Dharam Singh 810n.]] 
 
 [[Pxxxix]]
-Haridas [[v, Ranchordas 730D. | |v. Ranchordas 730n.]] 
+Haridas [[v, Ranchordas 730D.|v. Ranchordas 730n.]] 
 Kottapalli v. [[Kaouparti 4480,|Kanuparti 448n.]] 
 Harischandra v. Atir [[7650.|765n.]] 
 K. R. [[Śhaṅkaralingam v. Velocdami|Sankaralingam v. Veluchami]] 671. 

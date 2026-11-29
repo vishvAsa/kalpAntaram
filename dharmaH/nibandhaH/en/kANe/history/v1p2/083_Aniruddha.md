@@ -28,7 +28,7 @@ From the last verse[^1047] of the *Hāralatā* we know that Aniruddha was a resi
     सुरापगातीरविहारपाटके निवासिना भट्टनयार्थवेदिना । कृतानिरुद्धेन सतामुरःस्थले विराजतां हारलतेयमर्पिता ॥
 
 [^1048]:
-    इति चाम्पाहट्टीयमहोपाध्यायधर्माध्यक्षश्रीमदनिरुद्धभट्टविरचिताशौचव्यवस्था हारलता समाप्ता; इति चाप्पाहट्टीयमहामहोपाध्यायश्रीमदनिरुद्धभट्टविरचिता छन्दोगानां पद्धतिः पितृदयिता समाप्ता ॥
+    इति चाम्पाहट्टीयमहोपाध्यायधर्माध्यक्षश्रीमदनिरुद्धभट्टविरचिताशौचव्यवस्था हारलता समाप्ता; इति चाम्पाहट्टीयमहामहोपाध्यायश्रीमदनिरुद्धभट्टविरचिता छन्दोगानां पद्धतिः पितृदयिता समाप्ता ॥
 
 [^1049]:
     निखिलभूपचक्रतिलकश्रीमद्बल्लालसेननन्दनेन । पूर्णे शशिनवदशमितशकवर्षे दानसागरो रचितः॥ at the end of the दानसागर; vide I. O. Cat. p. 542 and Mitra's Notices I. p. 151. This very verse is quoted by श्रीनाथ आचार्यचूडामणि. Vide JASB 1915, p. 347 n. 1.
@@ -40,7 +40,7 @@ From the last verse[^1047] of the *Hāralatā* we know that Aniruddha was a resi
     किं तु अनिरुद्धादीनां प्राचामनुसारात् &c. श्राद्धक्रियाकौमुदी p. 388; vide p. 188 'अतो गोभिलगृह्यसूत्रविच्छेदमनाकल्याधुनिकेन गौडमैथिलसंग्रहकारानिरुद्धश्रीदत्तादीनां विरुद्धं भट्टभाष्यादीनामसंमतं चोक्तं हेयमेव'।
 
 [^1051a]:
-    द्विजदम्पती पूजयित्वा काञ्चनं प्रेतप्रतिकृतिरूपं पुरुषं कृत्वा फलवस्त्रयुतं शय्यायामारोप्य भूषितद्विजदम्पतीभ्यां शय्यां ददाति हारलताकृतः । (vol. II. Śuddhi p. 338).
+    द्विजदम्पती पूजयित्वा काञ्चनं प्रेतप्रतिकृतिरूपं पुरुषं कृत्वा फलवस्त्रयुतं शय्यायामारोप्य भूषितद्विजदम्पतीभ्यां शय्यां दद्यादिति हारलताकृतः । (vol. II. Śuddhi p. 338).
 
 Raghunandana in his *Ekādaśītattva*[^1052] (vol. II. p. 44) makes a casual but very striking remark. The question is about what [[P730]]day as Ekādaśī should be observed when the latter is mixed up with Daśamī (tithi) or 12th. Vācaspati-Miśra relying on a verse in *Viṣṇurahasya* held that Ekādaśī mixed up with tenth should be observed as fast by one who does so for securing some object, while Ekādaśī mixed with 12th should be observed as fast by one who is *niṣkāma* (who has no object in view). Raghunandana replies that *Viṣṇurahasya* has been declared as apocryphal by the *Dānasāgara* claimed to have been composed by Aniruddha Bhaṭṭa (as stated in the Dānasāgrara itself). Raghunandana probably held and wants to suggest that the *Dānasāgara* was really composed by Aniruddha and allowed to be put forward in the name of his patron, king [[Ballklasena|Ballālasena]]. This will be discussed under the heading 'Ballālasena and Lakṣmaṇasena'.
 

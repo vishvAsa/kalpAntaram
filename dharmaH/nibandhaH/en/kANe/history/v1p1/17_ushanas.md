@@ -12,7 +12,7 @@ That Uśanas wrote a work on politics follows from several circumstances. The Ka
 
 [^236]: श्लोकौ चोशनसा गीतौ पुरा तात महर्षिणा । तौ निबोध महाराज त्वमेकाग्रमना नृप ॥ उद्यम्य शस्त्रमायान्तमपि वेदान्तगं रणे । निगृह्णीयात्स्वधर्मेण धर्मापेक्षी नराधिपः ॥ विनश्यमानं धर्मं हि योभिरक्षेत्स धर्मवित् । न तेन धर्महा स स्यान्मन्युस्तं मन्युमृच्छति ॥ शान्तिपर्व 56. 28-30; भगवानुशना चाह श्लोकमत्र विशांपते । तदिहैकमना राजन् गदतस्तं निबोध मे ॥ द्वाविमौ ग्रसते भूमिः सर्पौ बिलशयानिव । राजानं चाविरोद्धारं ब्राह्मणं चाप्रवासिनम् ॥ शान्ति० 57. 2-3; श्लोकश्चायं पुरा गीतो भार्गवेण महात्मना । आख्याते रामचरिते नृपतिं प्रति भारत ॥ राजानं प्रथमं विन्देत् ततो भार्यां ततो धनम् । राजन्यसति लोकस्य कुतो भार्या कुतो धनम् ॥ शान्ति० 57. 40-41; निश्चयः स्वार्थशास्त्रेषु विश्वासः श्वासुखोदयः । उशना चैव गाथे द्वे प्रह्लादायाब्रवीत्पुरा ॥ शान्ति० 139. 70
 
-[^237]: The important gāthās of Uśanas are : शत्रुसाधारणे कृत्ये कृत्वा सन्धिं बलीयसा । समाहितश्चरेद्युक्त्या न चार्थं (?) विश्वसेत् ॥ न विश्वसेदविश्वस्ते विश्वस्ते नातिविश्वसेत् । नित्यं विश्वासयेदन्यान् परेषां तु न विश्वसेत् ॥ शान्ति 138. 193-94; ये वैरिणः श्रद्दधते सत्ये सत्येतरेऽपि वा । वध्यन्ते श्रद्दधानास्तु मधु शुष्कतृणैर्यथा ॥ शान्ति 139. 71 ( Ch.ed. ). These verses have application in these times also. 
+[^237]: The important gāthās of Uśanas are : शत्रुसाधारणे कृत्ये कृत्वा सन्धिं बलीयसा । समाहितश्चरेद्युक्त्या कृतार्थश्च न विश्वसेत् ॥ न विश्वसेदविश्वस्ते विश्वस्ते नातिविश्वसेत् । नित्यं विश्वासयेदन्यान् परेषां तु न विश्वसेत् ॥ शान्ति 138. 193-94; ये वैरिणः श्रद्दधते सत्ये सत्येतरेऽपि वा । वध्यन्ते श्रद्दधानास्तु मधु शुष्कतृणैर्यथा ॥ शान्ति 139. 71 ( Ch.ed. ). These verses have application in these times also. 
 
 [[P266]]
 
@@ -20,7 +20,7 @@ down to [[Janainejaya|Janamejaya]] and says that Śukra was one of those who abr
 
 [^238]: ब्रह्मा महेश्वरः स्कन्दश्चेन्द्रः प्राचेतसो मनुः । बृहस्पतिश्च शुक्रश्च भारद्वाजो महातपाः ॥ वेदव्यासश्च भगवान् तथा गौरशिरा मुनिः । एते हि राजशास्त्राणां प्रणेतारः परंतपाः ॥ लक्षाध्यायाञ्जगौ ब्रह्मा राजशास्त्रे महामतिः । पञ्चाशच्च सहस्राणि रुद्रः संक्षिप्य चाब्रवीत् ॥ It is further said that Skanda, Indra, Prācetasa Manu, Bṛhaspati, Śukra, Bhāradvāja, Gauraśiras and Veda-Vyāsa abridged respectively to 25000, 10000, 6000, 3000, 1000, 700, 500 and 300 adhyāyas and that Janamejaya abridged even the last.
 
-[^239]: आदाने च विसर्गे च तथा प्रैषनिषेधयोः । पञ्चमे चार्थवचने व्यवहारस्य रक्षणे ॥ दण्डशुद्ध्योः सदा युक्तस्तेनाष्टगतिको नृपः । अष्टकर्मा दिवं याति राजा लोकैरभिरक्षितः ॥ These are quoted also by कुल्लूक on Manu VII. 154,
+[^239]: आदाने च विसर्गे च तथा प्रैषनिषेधयोः । पञ्चमे चार्थवचने व्यवहारस्य चेक्षणे ॥ दण्डशुद्ध्योः सदा युक्तस्तेनाष्टगतिको नृपः । अष्टकर्मा दिवं याति राजा शक्राभिरचितः ॥ These are quoted also by कुल्लूक on Manu VII. 154,
 
 In the Deccan College collection there are two mss. of an Auśanasa-dharmaśāstra in prose with a few verses, viz. No. 644 of Viśrāmbāg ( i ) and No. 191 of A 1881-82. The first contains only two folios ( 2 and 4 ) and the available portion begins in the midst of the 2nd chapter. In the second ms. also the first folio is wanting and there are gaps in the fourth chapter. It is noteworthy that the second folio of the second ms. begins just at the beginning of the 2nd folio of the first. 
 
@@ -72,7 +72,7 @@ In Jivananda’s collection of smṛtis there is an Auśanasa-dharmaśāstra in 
 
 In the same collection ( part I. pp. 501-544 ) there is another smṛti ascribed to [[Usapas|Uśanas]] in 9 chapters and about 600 verses. It treats of Upanayana, daily observances like [[ācamuna|ācamana]], Vedic study, occasions of [[unadhyāya|anadhyāya]], the dharmas of [[snātuka|snātaka]] ; śrāddha, proper Brāhmaṇas for [[brāddha|śrāddha]], impurity on birth and death, rites after death, prāyaścittas for the mortal sins and lesser sins. 
 
-[^249]: The passages are ‘ तत्र गोमयोदकैर्भूमिभाजनभाण्डशौचं कुर्यात् ’ ( chap. V. about śrāddha ) and श्वविड्वराहमार्जारकुक्कुटनकुलशूद्ररजस्वलाशूद्राभर्तारश्च दूरमनपायितव्याः ( ० मपनेतव्याः ) . They occur in स्मृतिचन्द्रिका ( I. p. 409 and p. 411. )
+[^249]: The passages are ‘ तत्र गोमयोदकैर्भूमिभाजनभाण्डशौचं कुर्यात् ’ ( chap. V. about śrāddha ) and श्वविड्वराहमार्जारकुक्कुटनकुलशूद्ररजस्वलाशूद्राभर्तारश्च दूरमनपायितव्याः ( ० मपनेतव्याः ) . They occur in स्मृतिचन्द्रिका ( III. p. 409 and p. 411. )
 
 [^250]: एतेषां च वृत्तय औशनसे मानवे च द्रष्टव्याः । मिता.
 
@@ -98,7 +98,7 @@ a kṣatriya from a [[vaibya|vaiśya]] wife is a kṣatriya ( p. 814 on Vyavahā
 
 [^251]: दण्डो वा दण्डशेषो वा शुल्कं तच्छेषमेव वा । न दातव्यं तु पुत्रेण यच्च न व्यावहारिकम् ॥ मिता. and अपरार्क on याज्ञ. II. 42.
 
-The Maskaribhāṣya on Gautama Dh. S. quotes prose [[pag sages|passages]] from Uśanas in many cases e. g. on I. 64, 66, II. 17 ( long ), 18, 48 ; V. 9, X. 27 ( about principles of taxation ), 31, 36, 52 ; XII. 6, 10, 36, 42 ; XIX. 14 ( long prose followed by six verses ) and also some verses as on XII. 19 ‘ Māṣo viṃśatibhāgastu jñeyaḥ Kārṣāpaṇasya tu | Kākani tu caturbhāgo māsasyaiva [[prakirtitahtiSmṛticandrikā|prakīrtitaḥ || ’. Smṛticandrikā]] quotes Uśanas 45 times on āhnika, vyavahāra and śrāddha ; vide Mit. on Yāj. II. 159 quoting Nārada.
+The Maskaribhāṣya on Gautama Dh. S. quotes prose [[pag sages|passages]] from Uśanas in many cases e. g. on I. 64, 66, II. 17 ( long ), 18, 48 ; V. 9, X. 27 ( about principles of taxation ), 31, 36, 52 ; XII. 6, 10, 36, 42 ; XIX. 14 ( long prose followed by six verses ) and also some verses as on XII. 19 ‘ Māṣo viṃśatibhāgastu jñeyaḥ Kārṣāpaṇasya tu । Kākani tu caturbhāgo māsasyaiva [[prakirtitahtiSmṛticandrikā|prakīrtitaḥ ॥ ’. Smṛticandrikā]] quotes Uśanas 45 times on āhnika, vyavahāra and śrāddha ; vide Mit. on Yāj. II. 159 quoting Nārada.
 
 A work styled Śukranitisāra was edited by Oppert ( Madras 1882 ) and by Jivananda ( Cal. 1892 ) and translated by Benoy Kumar Sarkar in S. B. H. Series. That work is a very interesting one, but is comparatively of a late date.
 

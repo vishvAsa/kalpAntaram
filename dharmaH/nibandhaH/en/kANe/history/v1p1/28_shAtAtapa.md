@@ -24,7 +24,7 @@ contains a Vṛddha-Śātātapa smṛti in 68 verses (pp. 232-235) on prāyaści
 
 Hemādri mentions a Vṛddha-Śātātapa along with several other smṛtikāras (vide note 278 above). In the Vyavahāra-mātṛkā of Jimūtavāhana (p. 305) Vṛddha-Śātātapa is cited on the six kinds of [[uttura|uttara]] (defendant's reply).[^295] This shows that [[Vṭddha-Śatātapa|Vṛddha-Śātātapa]] wrote on Vyavahāra also.
 
-[^295]: वृद्धशातातपवचनं तु बहुश जीर्णकृतनिबन्धेष्वस्माभिर्दृष्टं न पुनर्भोजदेवे । 
+[^295]: वृद्धशातातपवचनं तु बहुज्ञजीर्णकृतनिबन्धेस्माभिर्दृष्टं न पुनर्भोजदेवे । 
 
 The Mit. (on Yāj. III. 290) cites a [[Bṛbat-Śatātapa|Bṛhat-Śātātapa]].
 

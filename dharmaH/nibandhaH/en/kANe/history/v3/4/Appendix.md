@@ -358,7 +358,7 @@ Long lists of high functionaries and other officers occur in several [[inscripti
 
 [[HIT-|भागिक—]]Meaning uncertain. The word has something to do with 'bhāga' and 'bhoga' which frequently occur in the Gupta Inscriptions (e. g. 'bhogabhāgam' in Gupta Ins. No. 40 at p. 194 and No. 41 at p. 198). Vide two Taleśvara plates (E. I. XIII, p. 109 at p. 115) and 'Antiquities of Chamba' (Ins. No. 15 p. 166) where both 'bhāgika' and 'bhogika' are found. Mr. Y. R. Gupte renders it as 'owner of land'. Vide Vogel p. 130.
 
-[[H|O5TTT77A-|भाण्डागारप्रथम—]]The chief of the royal store-house or treasury. The word occurs in the Ambarnath Ins. of [[Mamyāṇi|Māṁvāṇi]] in śake 782 (J B B R A S. vol. 9 p. 219).
+[[O5TTT77A-|भाण्डागारप्रथम—]]The chief of the royal store-house or treasury. The word occurs in the Ambarnath Ins. of [[Mamyāṇi|Māṁvāṇi]] in śake 782 (J B B R A S. vol. 9 p. 219).
 
 [[POSI1997-|भाण्डागारिक—]]A storekeeper or keeper of royal treasury. The word occurs as 'bhaṇḍākarikaya' ('bhāṇḍāgārikasya', of a store-keeper) in Nasik [[Ing.|Ins.]] No. 19 (E. I. VIII p. 91) and in the Candrāvatī plate of Candradeva of Kanoj dated [[saivat|saṁvat]] 1148 (E. I. IX p. 302 at p. 305).
 

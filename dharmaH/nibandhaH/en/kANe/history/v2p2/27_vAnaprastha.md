@@ -33,7 +33,7 @@ bhārata[^2119] (Śānti 20. 6 and 26. 6) states that the view of the Vaikhānas
 The word vānaprastha is according to the Mit. the same as vanaprastha, which means 'one who stays in a forest in a pre-eminent way' (by observing a strict code of life). Kṣīrasvāmi derives it differently.[^2120]
 
 [^2120]:
-    वने प्रकर्षेण नियमेन च तिष्ठति चरतीति वानप्रस्थः वनप्रस्थ एव वानप्रस्थः संज्ञायां वैर्घ्यम् । मिता० on या. III. 45. क्षीरस्वामी on वानप्रस्थ however says 'प्रतिष्ठन्ते अस्मिन् प्रस्थः वनप्रस्थे भवो वानप्रस्थः वैखानसाख्यः .'.
+    वने प्रकर्षेण नियमेन च तिष्ठति चरतीति वानप्रस्थः वनप्रस्थ एव वानप्रस्थः संज्ञायां दैर्घ्यम् । मिता० on या. III. 45. क्षीरस्वामी on वानप्रस्थ however says 'प्रतिष्ठन्ते अस्मिन् प्रस्थः वनप्रस्थे भवो वानप्रस्थः वैखानसाख्यः .'.
 
 The time for becoming a forest hermit arises in two ways. According to the Jābālopaniṣad quoted above (p. 421) a man may become a vānaprastha immediately after the period of studenthood or after passing some years as an householder. Manu (VI. 2) indicates the age by saying 'when a householder sees his skin wrinkled and his hair growing white and sees the sons of his sons he may betake himself to the forest'. The commentators were divided in their opinions, some holding that all three conditions (wrinkles, grey hair and seeing son's sons) must be fulfilled before one could become a forest hermit, others held that only one of them need be fulfilled and others again said that these conditions are only indicative of the age viz. that a man must be old or over 50. Kullūka on Manu III. 50 quotes a smṛti 'a man may resort to a forest after 50'.
 
@@ -52,7 +52,7 @@ Gaut. III. 25-34, Āp. Dh. S. II. 9. 21. 18—II. 9. 23. 2, Baud. Dh. S. III. 3,
     Medhātithi on Manu VI. 9 states that the Śrāmaṇaka fire is to be kindled by him only whose wife is dead or who becomes a forest hermit immediately after the close of the period of student-hood.
 
 [^2123]:
-    श्रावणकेनाग्निमाधाय । गौ. III. 26; श्रामणकेनाग्निमाधायाहिताग्निः ...... स्यात् । वसिष्ठ IX. 10. हरदत्त on गौ. explains 'श्रावणकं नाम वैखानसं शास्त्रम्'. These words occur also in Baud. Dh. S. II. 6. 20. मेधातिथि explains that he is to swallow holy ashes in order to deposit fires in his self, while Nārāyaṇa explains that he is to do so by repeating the mantra 'Ya te agne yajñiyā' (Tai. S. III. 4. 10. 5). The Baud. Dh. S. II. 10. 30–31 refers to this 'भवतं नः समनसाविति आत्मन्यग्नीन्समारोपयते । या ते अग्ने यज्ञिया तनू-रिति त्रिश्छिरेकैकं समाजिघ्रति ।'. The Vaik. IX. 1–5 details how a person on entering the order of vaikhānasas is to establish the śrāmaṇaka fire. At first it deals with the establishment of śrāmaṇaka fire by one whose wife accompanies him and then by one whose wife does not accom-pany him and winds up सभ्यस्य भेदः श्रामणकाग्निरित्याहुः । तस्मादेतद्विधानमेनमग्निं च श्रामणकमित्याह विखनाः । अपत्नीकश्च भिक्षुवदग्नौ होमं हुत्वा ...... वने निवसेत् तपसां श्रमणमेतन्मूलम् ।
+    श्रावणकेनाग्निमाधाय । गौ. III. 26; श्रामणकेनाग्निमाधायाहिताग्निः ...... स्यात् । वसिष्ठ IX. 10. हरदत्त on गौ. explains 'श्रावणकं नाम वैखानसं शास्त्रम्'. These words occur also in Baud. Dh. S. II. 6. 20. मेधातिथि explains that he is to swallow holy ashes in order to deposit fires in his self, while Nārāyaṇa explains that he is to do so by repeating the mantra 'Ya te agne yajñiyā' (Tai. S. III. 4. 10. 5). The Baud. Dh. S. II. 10. 30–31 refers to this 'भवतं नः समनसाविति आत्मन्यग्नीन्समारोपयते । या ते अग्ने यज्ञिया तनूरिति त्रिस्त्रिरेकैकं समाजिघ्रति ।'. The Vaik. IX. 1–5 details how a person on entering the order of vaikhānasas is to establish the śrāmaṇaka fire. At first it deals with the establishment of śrāmaṇaka fire by one whose wife accompanies him and then by one whose wife does not accompany him and winds up सभ्यस्य भेदः श्रामणकाग्निरित्याहुः । तस्मादेतद्विधानमेनमग्निं च श्रामणकमित्याह विखनाः । अपत्नीकश्च भिक्षुवदग्नौ होमं हुत्वा ...... वने निवसेत् तपसां श्रमणमेतन्मूलम् ।
 
 [[P920]]
 
@@ -75,7 +75,7 @@ Ultimately he is to leave the keeping of fires by depositing the sacred fires in
 wrong in holding that if a forest hermit takes his wife with him he may cohabit with her at the prescribed times.
 
 [^2124]:
-    वानप्रस्थो ब्रह्मचारी साग्निः सोपासनो व्रजेत् । या. III. 45; ऊर्ध्वरेताः । वसिष्ठ IX. 5.
+    वानप्रस्थो ब्रह्मचारी साग्निः सोपासनो व्रजेत् । या. III. 45; ऊर्ध्वरेताः । वासिष्ठ IX. 5.
 
 
 (9) He is not to use corn growing on ploughed land in the forest even if the owner neglects to garner it nor is he to eat fruits and roots growing in villages (Manu VI. 16 and Yāj. III. 46).
@@ -87,7 +87,7 @@ wrong in holding that if a forest hermit takes his wife with him he may cohabit 
 (12) He may accumulate food materials only for a day or a month or a year (but never for more than a year) and should throw away his stored food material every year in the month of Āśvina (Manu VI. 15, Yāj. III. 47, Āp. Dh. S. II. 9. 22. 24).[^2125]
 
 [^2125]:
-    नवे सस्ये प्राप्ते पुराणमवजानीयात् । आप. ध. सू. II. 9. 22. 24.
+    नवे सस्ये प्राप्ते पुराणमनुजानीयात् । आप. ध. सू. II. 9. 22. 24.
 
 (13) He should practise severe austerities by standing in the midst of five fires (4 fires in the four directions and the blazing sun overhead), by standing in the open in the rains, by wearing wet garments in winter (Manu VI. 23-34, Yāj. III. 52, Viṣṇu Dh. S. 95. 2-4) and thus habituate his body to privations and mortifications.
 
@@ -131,7 +131,7 @@ through two (brahmacarya and gārhasthya) and a śūdra could resort to only one
 The question whether ending one's life by starting on the Great Journey or by falling from a precipice is sinful exercised the minds of many writers on dharmaśāstra. The Dharmaśāstra writers generally condemn suicide or an attempt to commit suicide as a great sin. Parāśara (IV. 1-2) states that if a man or woman hangs himself or herself through extreme pride or extreme rage or through affliction or fear he or she falls into hell for sixty thousand years.[^2130] Manu V. 89 says that no water is to be offered for the benefit of the souls of those who kill themselves. The Ādiparva (179. 20) declares that one who commits suicide does not reach blissful worlds. Vas. Dh. S. (23. 14-16) ordains "whoever kills himself becomes abhiśasta (guilty of mortal sin) and his sapiṇḍas have to perform no death rites for him; a man becomes a killer of the self when he destroys himself by wood (i. e. by fire), water, clods and stones (i. e. by striking his head against a stone), weapon, poison, or ropes (i. e. by hanging). They also quote a verse 'that dvija who through affection performs the last rites of a man who commits suicide must undergo the penance of Cāndrāyaṇa with Tapta-kṛcchra'". Vas. Dh. S. 23. 18 prescribes a prāyaścitta for merely resolving to kill oneself (even when no attempt is made). Yama (20-21) prescribes that when a person tries to do away with himself by such methods as hanging, if he dies, his body should be smeared with impure things and if he lives he should be fined two hundred paṇas; his friends and sons should each be fined one paṇa and then they should undergo the penance laid down in the śāstra.[^2131]
 
 [^2130]:
-    अतिमानादतिक्रोधात्स्नेहाद्वा यदि वा भयात् । उद्वध्नीयात्स्त्री पुमान्वा गतिरेषा विधीयते ॥ पूयशोणितसं पूर्णे अन्धे तमसि मज्जति । षष्टिं वर्षसहस्राणि नरकं प्रतिपद्यते ॥ पराशर IV. 1–2.
+    अतिमानादतिक्रोधात्स्नेहाद्वा यदि वा भयात् । उद्बध्नीयात्स्त्री पुमान्वा गतिरेषा विधीयते ॥ पूयशोणितसंपूर्णे अन्धे तमसि मज्जति । षष्टिं वर्षसहस्राणि नरकं प्रतिपद्यते ॥ पराशर IV. 1–2.
 
 [^2131]:
     आत्मानं घातयेद्यस्तु रज्ज्वादिभिरुपक्रमैः । मृतोऽमेध्येन लेप्तव्यो जीवतो द्विशतं दमः ॥ दण्ड्यास्तत्पुत्रमित्राणि प्रत्येकं पणिकं दमम् । प्रायश्चित्तं ततः कुर्युर्यथाशास्त्रप्रचोदितम् ॥ यम 20–21.
@@ -143,7 +143,7 @@ In spite of this general attitude, exceptions were made in the smṛtis, the epi
 downwards in fire (Manu XI. 73, Yāj. III. 248). Similarly the drinker of spirituous liquor expiated his sin by taking boiling wine, water, ghee, cow's milk or urine and dying thereby (Manu XI. 90-91, Yāj. III. 253, Gaut. 23. 1, Vas. Dh. S. 20. 22). Vide also Vas. Dh. S. 13. 14, Gaut. 23. 1, Āp. Dh. S. I. 9. 25. 1-3 and 6 for similar deadly penances for incest and for drinking liquor and for theft. The Āp. Dh. S. (I. 10. 28. 15-17) quotes Hārīta who condemns such penances involving death.[^2132] At extremely holy places like Prayāga, the Sarasvatī and Benares persons were allowed to kill themselves by drowning with the desire of securing release from saṁsāra. The Śalyaparva (39. 33-34) states 'whoever abandons his body at Pṛthūdaka on the northern bank of the Sarasvatī after repeating Vedic prayers would not be troubled by death thereafter'.[^2133] The Anuśāsanaparva (25. 62-64) says that if a man knowing the Vedānta and understanding the ephemeral nature of life abandons life in the holy Himālayas by fasting, he would reach the world of brahma. Vide also Vanaparva 85. 83 (about suicides at Prayāga). The Matsya-purāṇa (186. 34-35) eulogises the peak of Amarakaṇṭaka by stating 'whoever dies at Amarakaṇṭaka by fire, poison, water or by fasting enjoys the pleasures (described in verses 28-33). He who throws himself down (from the peaks of Amarakaṇṭaka) never returns (to saṁsāra).'[^2134]
 
 [^2132]:
-    गुरुतल्पगामी तु सुषिरां सूर्मिं प्रविश्योभयत आदीप्याभिवहेदात्मानम् । मिथ्यैतदिति हारीतः । यो ह्यात्मानं परं वाभिमन्यतेऽभिशस्त एव स भवति । आप. ध. सू. I. 10. 28. 15–17.
+    गुरुतल्पगामी तु सुषिरां सूर्मिं प्रविश्योभयत आदीप्याभिदहेदात्मानम् । मिथ्यैतदिति हारीतः । यो ह्यात्मानं परं वाभिमन्यतेऽभिशस्त एव स भवति । आप. ध. सू. I. 10. 28. 15–17.
 
 [^2133]:
     सरस्वत्युत्तरे तीरे यस्त्यजेदात्मनस्तनुम् । पृथूदकेऽप्यपरो नैनं श्वो मरणं तपेत् ॥ शल्यपर्व 39. 33–34
@@ -176,7 +176,7 @@ prasthāna in the Himālayas or by abandoning life from the branch of the vaṭa
 Some put forward a Vedic passage 'one who desires heaven should not (seek to) die before the appointed span of life is at an end (of itself)' as opposed to the permission for suicide given by the smṛtis. Medhātithi on Manu VI. 32[^2138] quotes this Vedic text and explains it away by saying that if śruti intended to lay down an absolute prohibition against suicide in every case, it would have simply said 'one who desires heaven should not (seek to) die'. The Vāj. S. (40. 3) contains a verse saying 'whoever destroy their self reach after death Asura worlds that are shrouded in blinding darkness', which really refers to persons ignorant of the correct knowledge of the Self. But this has been interpreted by many as referring to those guilty of suicide (ātmahan). Vide Uttararāmacarita IV, after verse 3[^2139] and Bṛ. Up. IV. 4. 11 for a verse similar to that in the Vāj. S. The Rājataraṅgiṇī (VI. 1411) refers to officers appointed by the king to superintend prāyopaveśa (resolving on death by fasting).
 
 [^2138]:
-    ननु च तस्मादु ह न पुरायुषः स्वःकामी प्रेयादिति श्रुतिस्तत्र कुतो वानप्रस्थस्य शरीरत्यागः । उच्यते । जरसा विशीर्णस्यानिष्टसंवर्शनादिना वा विदिते प्रत्यासन्ने मृत्यौ मुमूर्षतो न श्रुतिविरोधः । एवं हि तत्र श्रूयते न पुरायुष इति । अवस्थाविशेषे ह्यनभिप्रेते मरणे एतावदेवावक्ष्यत् स्वःकामी प्रेयादिति । मेधा. on मनु VI 32. Vide कुल्लूक on मनु VI. 31 for an explanation of the same Vedic quotation.
+    ननु च तस्मादु ह न पुरायुषः स्वःकामी प्रेयादिति श्रुतिस्तत्र कुतो वानप्रस्थस्य शरीरत्यागः । उच्यते । जरसा विशीर्णस्यानिष्टसन्दर्शनादिना वा विदिते प्रत्यासन्ने मृत्यौ मुमूर्षतो न श्रुतिविरोधः । एवं हि तत्र श्रूयते न पुरायुष इति । अवस्थाविशेषे ह्यनभिप्रेते मरणे एतावदेवावक्ष्यत् स्वःकामी प्रेयादिति । मेधा. on मनु VI 32. Vide कुल्लूक on मनु VI. 31 for an explanation of the same Vedic quotation.
 
 [^2139]:
     अन्धतामिस्रा ह्यसूर्या नाम ते लोकास्तेभ्यः प्रतिविधीयन्ते य आत्मघातिन इत्येवमृषयो मन्यन्ते । उत्तररामचरित IV after verse 3.
@@ -195,7 +195,7 @@ From the account of the death of Kalanos the Indian gymnosophist at 73 given by 
 In the times of the purāṇas the method of starting on mahāprasthāna and suicide by entering fire or falling from a precipice came to be forbidden and was included in Kalivarjya.[^2141]
 
 [^2141]:
-    महाप्रस्थानगमनं गोमेधश्च तथा मखः । एतान् धर्मान् कलियुगे वर्ज्यानाहुर्मनीषिणः ॥ बृहन्नारदीयपुराण, पूर्वार्ध chap. 24. 16 ; vide also स्मृतितत्त्व I. p. 12.
+    महाप्रस्थानगमनं गोमेधश्च तथा मखः । एतान् धर्मान् कलियुगे वर्ज्यानाहुर्मनीषिणः ॥ बृहन्नारदीयपुराण, पूर्वार्ध chap. 24. 16 ; vide also स्मृतिच० I. p. 12.
 
 It will be noticed that some of the duties and regulations prescribed for vānaprasthas are practically the same as those for sannyāsins. For example, the rules laid down in Manu VI. 25-29 for forest hermits are almost the same as those for parivrājakas[^2142] (Manu VI. 38, 43, 44). The Āp. Dh. S. employs the same words twice in delineating the characteristics of both (II. 9. 21. 10 and 20). The order of hermits gradually leads on to or rather passes over into that of sannyāsins. Both have to observe celibacy and restraint of senses, both have to regulate the intake and quality of food, both have to contemplate on the passages of the Upaniṣads and strive for the knowledge of Brahman. There were no doubt some differences. The vānaprastha could be accompanied by his wife at least in the beginning, a sannyāsin could not be so. A vānaprastha had to keep fires, perform the daily and other yajñas at least in the beginning, the sannyāsin gave up his fires. The vānaprastha had to concentrate upon tapas, upon inuring himself to privations, severe austerities, and self-mortification, while the sannyāsin
 

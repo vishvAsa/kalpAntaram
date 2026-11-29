@@ -20,10 +20,10 @@ The name Halāyudha (an epithet of Balarāma, the brother of Kṛṣṇa) was a 
     याज्ञवल्क्येन पितरौ भ्रातर इति भ्रातृसद्भावेपि पित्रोरधिकार उक्तः स पितृपितामहार्जितधनविषयः । यत्पितृद्रव्यविरोधार्जितं तत्पित्रोः सद्भावेपि भ्रातॄणामेव । स्मृतिसार folio 140 b.
 
 [^851]:
-    अन्योन्यापहृतं...स्थितिः ॥ अत्राविभक्तावदेव विभागे प्राप्ते वचनारम्भोत्र चौर्यदोषाभावं ज्ञापयतीति हलायुधः । विवादचिन्तामणि p. 148. Vide दायतत्त्व ( p. 182 Jivananda, vol. II ) for the same view of हलायुध.
+    अन्योन्यापहृतं...स्थितिः ॥ अत्राविभक्तत्वादेव विभागे प्राप्ते वचनारम्भोत्र चौर्यदोषाभावं ज्ञापयतीति हलायुधः । विवादचिन्तामणि p. 143. Vide दायतत्त्व ( p. 182 Jivananda, vol. II ) for the same view of हलायुध.
 
 [^852]:
-    ‘अक्षः पादस्तम्भयोरुपरि निहितस्तुलाधारपट्ट इति मिताक्षरा । दार्ढ्यप्रयोजकः कीलक इति हलायुधः ।’ वीर० p. 254 ; वीर० p. 572 says हलायुध read in मनु 2. 207 स निर्वेषः for स निर्वाप्यः ( निर्भाज्यः ).
+    ‘अक्षः पादस्तम्भयोरुपरि निहितस्तुलाधारपट्ट इति मिताक्षरा । दार्ढ्यप्रयोजकः कीलक इति हलायुधः ।’ वीर० p. 254 ; वीर० p. 572 says हलायुध read in मनु 2. 207 स निर्वाल्यः for स निर्वास्यः ( निर्भाज्यः ).
 
 [[P624]]
 
@@ -51,7 +51,7 @@ For the genealogy of Halāyudha, vide J.A.S.B. (New Series) Vol. XI. p. 332 wher
 [^854]:
     मीमांसासर्वस्वं वैष्णवसर्वस्वमकृतशैवसर्वस्वम् । पण्डितसर्वस्वमसौ सर्वस्वं सर्व-धीराणाम् ॥ verse 19.
 
-    On p. 7 and p. 10 of the Brāhmaṇasarvasva Halāyudha clearly sets forth his object ( which is of a limited scope ) in composing the work as follows :— दन्तधावनमारभ्य यावदन्त्येष्टमीरिता । मन्त्राणां तावता-मस्मिन् व्याख्यानमुपदर्शितम् । ( p. 7 verse 44 ) ; तदेवं व्यवस्थिते शास्त्रार्थे कृत्स्नवेदाध्ययनासमर्थानां राढीय-वारेन्द्रकद्विजातीनां काण्वशाखिवाजिसनेयिनां कर्मानुष्ठानार्थं प्रातर्दन्तधावनादि शयनान्ताह्निक-गर्भाधानादि-विवाहान्त-संस्कार-आग्न्याधानान्त्येष्टिपर्यन्तगार्ह्यकर्मप्रयुक्त-मन्त्रव्याख्या प्रस्तोतव्या । p. 10.
+    On p. 7 and p. 10 of the Brāhmaṇasarvasva Halāyudha clearly sets forth his object ( which is of a limited scope ) in composing the work as follows :— दन्तधावनमारभ्य यावदन्त्येष्टिमीरिता । मन्त्राणां तावता-मस्मिन् व्याख्यानमुपदर्शितम् । ( p. 7 verse 44 ) ; तदेवं व्यवस्थिते शास्त्रार्थे कृत्स्नवेदाध्ययनासमर्थानां राढीय-वारेन्द्रकद्विजातीनां काण्वशाखिवाजसनेयिनां कर्मानुष्ठानार्थं प्रातर्दन्तधावनादि शयनान्ताह्निक-गर्भाधानादि-विवाहान्त-संस्कार-अग्न्याधानान्त्येष्टिपर्यन्तगार्ह्यकर्मोपयुक्त-मन्त्रव्याख्या प्रस्तोतव्या । p. 10.
 
 [[P627]]
 
@@ -62,10 +62,10 @@ The chief object[^855] of the Brāhmaṇasarvasva is to explain the meaning of t
 The text of the Mīmāṁsāsarvasva (dealing with Mīmāṁsā matters up to the end of the third *adhyāya* of the Mīmāṁsāsūtra of Jaimini) was published by M. M. Dr. Umesha Mishra in JBORS Vol. XVII pp. 227-308, 413-460 and Vol. XVIII pp. 129-200. Dr. Durgamohan Bhattacharya (in Introduction to Br. Sarvasva (p. XXXIX) questions Halāyudha's authorship of that work, but he sets out hardly any grounds for his
 
 [^855]:
-    दन्तधावनमारभ्य यावदन्त्येष्टिमीरिता । मन्त्राणां तावता तस्मिन् व्याख्यानमुप-दर्शितम् ॥
+    दन्तधावनमारभ्य यावदन्त्येष्टिमीरिता । मन्त्राणां तावता तस्मिन् व्याख्यानमुपदर्शितम् ॥
 
 [^856]:
-    व्याख्यातो मतिशालिनायमवटचार्येण वेदः परम् । अस्पष्टं तदपीत्यनेन विदुषा विश्वप्रसिद्धैः पदैः । सन्ध्यादिद्विजकर्ममन्त्रवचसां व्याख्यानमेतत् कृतम् &c. This is verse 30 of the Introduction to the Brāhmaṇasarvasva.
+    व्याख्यातो मतिशालिनायमुवटचार्येण वेदः परम् । अस्पष्टं तदपीत्यनेन विदुषा विश्वप्रसिद्धैः पदैः । सन्ध्यादिद्विजकर्ममन्त्रवचसां व्याख्यानमेतत् कृतम् &c. This is verse 30 of the Introduction to the Brāhmaṇasarvasva.
 
 [^857]:
     Compare पारस्करगृह्य I. 2. 1–2 ‘ आवसथ्याधानं दारकाले । दायाद्यकाल एकेषाम् ।’
@@ -79,7 +79,7 @@ The time when Halāyudha flourished depends to some extent on the time of Lakṣ
 Verse 14 of the Intro. to Br. Sarvasva contains the clear words ‘Dharmādhyakṣa-Halāyudhasya sadṛśo nāśyaḥ priyaḥ kopyabhūt’. On p. 132 of the Br. Sarvasva he describes himself as the officer entrusted with the moneys set apart by
 
 [^858]:
-    बाल्ये ख्यापितराजपण्डितपदः श्वेतांशुबिम्बोज्वलच्छत्रोत्सिक्तमहामहत्तकपदं दत्त्वा नवे यौवने । यस्मै यौवनेशेषयोग्यमखिलक्ष्मापालनारायणः श्रीमल्लक्ष्मणसेनदेवनृपतिर्धर्माधिकारं ददौ ॥ Intro. verse 12 of ब्राह्मणसर्वस्व. Vide E. I. vol. XIV p 156 at p. 160 of the Naihati grant of king Ballālasena, father of Lakṣmaṇasena, where a mahādharmādhyakṣa is mentioned among great functionaries of State.
+    बाल्ये ख्यापितराजपण्डितपदः श्वेतांशुबिम्बोज्वलच्छत्रोत्सिक्तमहामहत्तकपदं दत्त्वा नवे यौवने । यस्मै यौवनशेषयोग्यमखिलक्ष्मापालनारायणः श्रीमाँल्लक्ष्मणसेनदेवनृपतिर्धर्माधिकारं ददौ ॥ Intro. verse 12 of ब्राह्मणसर्वस्व. Vide E. I. vol. XIV p 156 at p. 160 of the Naihati grant of king Ballālasena, father of Lakṣmaṇasena, where a mahādharmādhyakṣa is mentioned among great functionaries of State.
 
 [[P629]]
 
@@ -92,13 +92,13 @@ King Ballālasena of Bengal began the composition of the Adbhutāsāgara in the 
 The passages quoted in the note establish that the Adbhutāsāgara was begun in 1168 A. D. by Ballālasena, who passed away before it was completed and that it was completed by Lakṣmaṇasena, son of Ballālasena (i. e. some time later than 1168-9 A. D.).[^861] This shows that Lakṣmaṇasena began to
 
 [^859]:
-    समः शत्रौ च मित्रे च धर्मशास्त्रविशारदः । विप्रो मुख्यः कुलीनश्च धर्माधिकरणी भवेत् ॥ मत्स्य० 215. 24.
+    समः शत्रौ च मित्रे च धर्मशास्त्रविशारदः । विप्रमुख्यः कुलीनश्च धर्माधिकरणी भवेत् ॥ मत्स्य० 215. 24.
 
 [^860]:
-    हलायुधेन गौडेन्द्रधर्मकोशाधिकारिणा । एतत्पुरुषसूक्तस्य व्याख्यानं प्रतिपद्यते ॥ ब्रा. स. p. 132.
+    हलायुधेन गौडेन्द्रधर्मकोशाधिकारिणा । एतत्पुरुषसूक्तस्य व्याख्यानं प्रतिपाद्यते ॥ ब्रा. स. p. 132.
 
 [^861]:
-    शाके नवाष्टखेन्द्वब्दे ( १०८९ ) आरेभेऽद्भुतसागरम् । गौडेन्द्रकुञ्जरालान-स्तम्भबाहुर्महीपतिः ॥ ग्रन्थेऽस्मिन्नसमाप्त एव तनये साम्राज्यरक्षामहा दीक्षापर्वणि दक्षिणे निजकृतेर्निष्पत्तिमस्थापयत् । नानादानतिलाम्बुसंवलनभं सूर्यात्मजासङ्गमं । गङ्गायां विरचय्य निर्जरपुरं भार्यानुयातो गतः ॥ श्रीमल्लक्ष्मणभूपतिरतिश्लाघ्यो यदुद्योगतो निष्पन्नोऽद्भुतसागरः कृतिरसौ बल्लालभूमिभुजः । ख्यातः etc. p. 4. ( Prabhakari Press 1905 ). In the Govt. Mss. Lib. at the B. O. R. Institute Poona, Ms. No. 231 of 1887–91 of this work gives the reading as ‘शाके खनवखेन्द्वब्दे’ ‘आरेभे’ (i e. in Śaka 1090). Vide अद्भुतसागर p. 125 अथाद्भुतारम्भशकाब्दा षट्चन्द्रयुगगणनम् । खनवदर्शनशकाब्दान् ( १०९० ) षड्गुणितान्पुनः कृताब्धिगुणान् ।. Vide I. H. Q. Vol. V pp. 133–135 where Prof. Chintaharan Cakravarti quotes this and other passages for the date of Ballālasena.
+    शाके नवाष्टखेन्द्वाख्ये ( १०८९ ) आरेभेऽद्भुतसागरम् । गौडेन्द्रकुञ्जरालान-स्तम्भबाहुर्महीपतिः ॥ ग्रन्थेऽस्मिन्नसमाप्त एव तनये साम्राज्यरक्षामहा दीक्षापर्वणि दक्षिणे निजकृतेर्निष्पत्तिमस्थापयत् । नानादानतिलाम्बुसंवलनभं सूर्यात्मजासङ्गमं । गङ्गायां विरचय्य निर्जरपुरं भार्यानुयातो गतः ॥ श्रीमल्लक्ष्मणभूपतिरतिश्लाघ्यो यदुद्योगतो निष्पन्नोऽद्भुतसागरः कृतिरसौ बल्लालभूमिभुजः । ख्यातः etc. p. 4. ( Prabhakari Press 1905 ). In the Govt. Mss. Lib. at the B. O. R. Institute Poona, Ms. No. 231 of 1887–91 of this work gives the reading as ‘शाके खनवखेन्द्वब्दे’ ‘आरेभे’ (i e. in Śaka 1090). Vide अद्भुतसागर p. 125 अथाद्भुतारम्भशकाब्दा षट्चब्दयुगगणनम् । खनवदशोनशकाब्दान् ( १०९० ) षड्गुणितान्पुनः कृताब्धिगुणान् ।. Vide I. H. Q. Vol. V pp. 133–135 where Prof. Chintaharan Cakravarti quotes this and other passages for the date of Ballālasena.
 
     अश्विनाद्यभिप्रायेण चाद्भुतसागरे भुजवसुदशमित ( 1082 ) शाके श्रीमद्वल्लालसेनराज्यादौ । वर्षैकषष्टिभोगा मुनयस्त्वासन् विशाखासु ॥ तस्य चाभिप्रायोयम् । folio 39b of टोडरानन्दसंहितासौख्य ( Ms. No. 519 of 1896–92 in the Govt. Mss. Lib. at the B. O. R. I. Poona ).
 
@@ -107,7 +107,7 @@ The passages quoted in the note establish that the Adbhutāsāgara was begun in 
 rule about 1169 A. D. The Saduktikarṇāmṛta[^862] of Śrīdharadāsa tells us that he completed the work in the Śaka year 1127 (1205-6 A. D.) in the 27th year of Lakṣmaṇasena's reign i. e. Lakṣmaṇasena began to reign about 1178-79 A. D. and ruled till 1205-6 (probably only in Bihar as he lost Bengal in 1200 A. D.). Thus there are two authenticated dates for the accession of Lakṣmaṇasena viz. 1168-69 A. D. and 1178-9 A. D. At the end of the Dānasāgara (edited by Dr. Bhabatosh Bhattacharya and published B. I. Series in 1953) a verse says the Dānasāgara was composed at the end of Śaka year 1091 (1169-70 A. D.).[^863] Therefore, the literary activity of Halāyudha would have to be assigned to the period 1160-1200 A. D. The Br. Sarvasva and the Pandita-sarvasva are quoted by Raghunandana in the Smṛtitattva as stated above.
 
 [^862]:
-    शाकेऽत्र सप्तविंशत्यधिकशतोपेतदशशते शरदाम् । श्रीमल्लक्ष्मणसेनक्षितिपस्य रसैकविंशेऽब्दे । सवितुर्गत्या फाल्गुनविंशेषु परार्थहेतवे कुतुकात् । श्रीधरदासेनेदं सदुक्तिकर्णामृतं चक्रे ॥ verses 3 and 4 at the end of the work. The clause ‘rasaikavimśe’bde’ in Saduktikarṇāmṛta is awkward. Scholars have held that it means ‘in the 27th year’. The usual rule ‘aṅkānām vāmato gatiḥ’ would yield the figure 216. In this case scholars take the words as equal to 6 plus 21, which is unusual.
+    शाकेऽत्र सप्तविंशत्यधिकशतोपेतदशशते शरदाम् । श्रीमल्लक्ष्मणसेनक्षितिपस्य रसैकविंशेऽब्दे । सवितुर्गत्या फाल्गुनविंशेषु परार्थहेतवे कुतुकात् । श्रीधरदासेनेदं सदुक्तिकर्णामृतं चक्रे ॥ verses 3 and 4 at the end of the work. The clause ‘rasaikaviṁśebde’ in Saduktikarṇāmṛta is awkward. Scholars have held that it means ‘in the 27th year’. The usual rule ‘aṅkānāṁ vāmato gatiḥ’ would yield the figure 216. In this case scholars take the words as equal to 6 plus 21, which is unusual.
 
 [^863]:
     निखिलभूपचक्रतिलक-श्रीमद्बल्लालसेनदेवेन । पूर्णे शशिनवदशमिते ( १०९१ ) शकवर्षे दानसागरो रचितः ॥ दानसागर p. 722.
@@ -145,7 +145,7 @@ In this connection it is necessary to say a few words on the two words ‘Vyavah
 In the Br. Up. V. 14, 4 we have the famous remark ‘cakṣur-vai satyam’ and it is added ‘therefore when two persons come disputing about a matter, one saying “I saw it” and another saying “I heard it”, we believe him alone who says “I saw it”.’ Here the word ‘vivāda’ is used in the
 
 [^864]:
-    Vide दायतत्त्व ( vol. II p. 182 ) अविभक्तत्वादेव विभागे प्राप्ते वचनारम्भ-श्चौर्यदोषाभावं ज्ञापयतीति विश्वरूपहलायुधप्रभृतयः स्तेयधात्वर्थानिष्पत्तिरिति अभिप्रायः ।
+    Vide दायतत्त्व ( vol. II p. 182 ) अविभक्तत्वादेव विभागे प्राप्ते वचनारम्भश्चौर्यदोषाभावं ज्ञापयतीति विश्वरूपहलायुधप्रभृतयः स्तेयधात्वर्थानिष्पत्तिरिति अभिप्रायः ।
 
 [[P634]]
 
@@ -183,11 +183,11 @@ For reasons of space it is impossible to illustrate Halāyudha's principles and 
 Ancient Vedic texts insist that one engaged in the performance of a sacrifice or the like must know in the case of a wavy mantra the sage, metre, the deity and the purpose (*viniyoga*) for which it is employed and state what undesirable consequences employing mantras without knowing these details will follow.
 
 [^866]:
-    Halāyudha's remarks on the Aghamarṣaṇa mantra are interesting : अस्याघमर्षणस्य व्याख्यानमाचरितुं 'हृदि प्रकम्पो जायते यतः सर्ववेदसारभूतोऽत्यन्तगुप्तश्चायं मन्त्रः । अस्य पदपाठमात्रं च नास्ति ब्राह्मणनिरुक्तादिकमप्यस्य नास्ति । इत्थमेतदीयव्याख्यानानुगुणं कमप्युपायमप्राप्य यदेतदस्य स्वकपोलमात्रेण व्याख्यानमाचरणीयं तदतिसाहसम् । ब्राह्मणसर्वस्व pp. 99–100. Still he makes an effort to give a meaning of the Aghamarṣaṇamantra viz. Ṛg. X. 190. 1–3 as follows : ( on pp. 99–101 ).
+    Halāyudha's remarks on the Aghamarṣaṇa mantra are interesting : अस्याघमर्षणस्य व्याख्यानमाचरितुं हृदि प्रकम्पो जायते यतः सर्ववेदसारभूतोऽत्यन्तगुप्तश्चायं मन्त्रः । अस्य पदपाठमात्रं च नास्ति ब्राह्मणनिरुक्तादिकमप्यस्य नास्ति । इत्थमेतदीयव्याख्यानानुगुणं कमप्युपायमप्राप्य यदेतदस्य स्वकपोलमात्रेण व्याख्यानमाचरणीयं तदतिसाहसम् । ब्राह्मणसर्वस्व pp. 99–100. Still he makes an effort to give a meaning of the Aghamarṣaṇamantra viz. Ṛg. X. 190. 1–3 as follows : ( on pp. 99–101 ).
 
-    ऋतं च सत्यं च परं ब्रह्म उच्यते । ...आसीदित्यध्याहार्यम् । तेनायमर्थः । ऋतं च सत्यं च परं ब्रह्मासीत् । एतेन महाप्रलयावस्था प्रतिपादिता । ततः तदनन्तरं ...रात्रिरजायत रात्रिः समुत्पन्ना । सकलमन्धकारमयमासीदित्यर्थः । ततः तदनन्तरं महाप्रलयावसाने सृष्ट्यारम्भसमये तपसः अदृष्टात् ...... अभीद्धात् सर्वतोगतवृत्ते्यद्भादित्यर्थः । एवंभूताददृष्टात् पुनः समुद्रोऽजायत । किंभूतः समुद्रः । अर्णः पानीयं तदस्यास्तीति अर्णवः पानीययुक्तः समुद्रः सञ्जात इत्यर्थः । ततः समुद्रादर्णवात् धाता स्रष्टा अजायत । किं भूतो धाता, मिषतः अप्रकटीभवतो विश्वस्य वशी । स धातो यथापूर्वं यथाक्रमं सूर्याचन्द्रमसौ अकल्पयत् निर्मितवान् । किंभूतौ सूर्याचन्द्रमसौ-अहोरात्राणि विदधत् दिवा रात्रिं च कुर्वाणौ । ततः सूर्यचन्द्रयोरुत्पत्त्यनन्तरं संवत्सरः अध्यजायत समुत्पन्नः । अथो अनन्तरं दिवं च पृथिवीं चान्तरिक्षं स्वश्च एतान् लोकान् स एव धाता अकल्पयत् । ... अत्र स्वःशब्देन नक्षत्रलोकोपरिकस्थः स्वर्गलोक उच्यते । दिवःशब्देन तु तदूर्ध्वस्थं महर्लोकादिलोकचतुष्टयम् । तदनेन मन्त्रेण सृष्टिस्थितिप्रलयाः प्रतिपादिताः ।
+    ऋतं च सत्यं च परं ब्रह्म उच्यते । ...आसीदित्यध्याहार्यम् । तेनायमर्थः । ऋतं च सत्यं च परं ब्रह्मासीत् । एतेन महाप्रलयावस्था प्रतिपादिता । ततः तदनन्तरं ...रात्रिरजायत रात्रिः समुत्पन्ना । सकलमन्धकारमयमासीदित्यर्थः । ततः तदनन्तरं महाप्रलयावसाने सृष्ट्यारम्भसमये तपसः अदृष्टात् ...... अभीद्धात् सर्वतोगतवृत्त्येद्धादित्यर्थः । एवंभूताददृष्टात् पुनः समुद्रोऽजायत । किंभूतः समुद्रः । अर्णः पानीयं तदस्यास्तीति अर्णवः पानीययुक्तः समुद्रः सञ्जात इत्यर्थः । ततः समुद्रादर्णवात् धाता स्रष्टा अजायत । किं भूतो धाता, मिषतः अप्रकटीभवतो विश्वस्य वशी । स धाता यथापूर्वं यथाक्रमं सूर्याचन्द्रमसौ अकल्पयत् निर्मितवान् । किंभूतौ सूर्याचन्द्रमसौ-अहोरात्राणि विदधत् दिवा रात्रिं च कुर्वाणौ । ततः सूर्यचन्द्रयोरुत्पत्त्यनन्तरं संवत्सरः अध्यजायत समुत्पन्नः । अथो अनन्तरं दिवं च पृथिवीं चान्तरिक्षं स्वश्च एतान् लोकान् स एव धाता अकल्पयत् । ... अत्र स्वःशब्देन नक्षत्रलोकोपरिकस्थः स्वर्गलोक उच्यते । दिवःशब्देन तु तदूर्ध्वस्थं महर्लोकादिलोकचतुष्टयम् । तदनेन मन्त्रेण सृष्टिस्थितिप्रलयाः प्रतिपादिताः ।
 
-    Compare निरुक्त I. 16 अर्थवन्तः शब्दसामान्यात् । एतद्वै यज्ञस्य समृद्धं यद्रूपसमृद्धं यत्कर्म क्रियमाणमृग्यजुर्वाभिवदतीति च ब्राह्मणम् । This is ऐतरेयब्राह्मण, which omits the two words यजुर्वा. शङ्कराचार्य in his bhāṣya on Brahmasūtra I. 3. 30 quotes a śruti ‘श्रुतिरपि...दर्शयति “यो ह वा अविदितार्षेयच्छन्दोदैवतब्राह्मणेन मन्त्रेण याजयति वाध्यापयति वा स्थाणुं वर्च्छति गर्तं वा ‘प्रतिपद्यते’ इत्युपक्रम्य ‘तस्मादेतानि मन्त्रे मन्त्रे विद्यात्’ इति । ”
+    Compare निरुक्त I. 16 अर्थवन्तः शब्दसामान्यात् । एतद्वै यज्ञस्य समृद्धं यद्रूपसमृद्धं यत्कर्म क्रियमाणमृग्यजुर्वाभिवदतीति च ब्राह्मणम् । This is ऐतरेयब्राह्मण, which omits the two words यजुर्वा. शङ्कराचार्य in his bhāṣya on Brahmasūtra I. 3. 30 quotes a śruti ‘श्रुतिरपि...दर्शयति “यो ह वा अविदितार्षेयच्छन्दोदैवतब्राह्मणेन मन्त्रेण याजयति वाध्यापयति वा स्थाणुं वर्च्छति गर्तं वा प्रतिपद्यते’ इत्युपक्रम्य ‘तस्मादेतानि मन्त्रे मन्त्रे विद्यात्’ इति । ”
 
 [[P639]]
 
@@ -198,4 +198,4 @@ There is a work called Karmopadeśinī (a manual on the daily religious rites) a
 Vide J. A. S. B. 1915 pp. 327-336 where M. M. Chakravarti brought together interesting information about Halāyudha.
 
 [^867]:
-    कर्कों व्याख्यदिदं गभीरवचनैः सूत्रं यतोस्मादभूद् दुर्बोधं च ततो हलायुध इति व्याख्यातृथा यत्स्फुटम् ॥
+    कर्को व्याख्यदिदं गभीरवचनैः सूत्रं यतोस्मादभूद् दुर्बोधं च ततो हलायुध इति व्याख्यत्तथाऽस्फुटम् ॥

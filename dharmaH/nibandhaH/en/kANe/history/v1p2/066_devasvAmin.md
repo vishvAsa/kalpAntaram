@@ -22,13 +22,13 @@ The Smṛticandrikā tells us that Devasvāmin composed like Śrīkara and Śamb
 and āśauca several times. For example, Devasvāmin[^791] explained the word Yautaka differently from the Nighaṇṭu (which explained it as the wealth that was given to a woman when she was seated on the same seat with her husband at the time of marriage). Devasvāmin explained that the word of the Saṅgraha[^792] that, when a son was born to one of several full brothers, he stood as a son to all and that the same rule applied to several co-wives when one of them had a son, meant that in both cases another son should not be adopted. Devasvāmin held the view (like Bhojadeva) that the word ‘duhitṛ’ in Yājñavalkya's verses on succession meant *putrikā*.[^793] Devasvāmin explained Manu[^794] 9. 141 as saying that the adopted son (in the particular case mentioned by Manu) took all the wealth and the *gotra* of his adoptive father. Vide Smṛticandrikā (Mysore ed.) on āśauca p. 22. The Vaijayantī of Nandapaṇḍita (on Viṣṇu 22. 32) quotes the view of Devasvāmin that on the death of unmarried daughters mourning was to be observed for ten days.[^795] The
 
 [^791]:
-    देवस्वा(मी) तु पितृगृहाल्लब्धं भर्तृगृहाल्लब्धापेक्षया पृथग्धनतया मातुर्यौतकं मातृधनं मातुरेवेत्याह तच्चिन्त्यम् । स्मृतिच० II. p. 285 ; *vide* वीर० p. 696 ‘ भर्तृगृहलब्धात्पृथग्धनतया पितृगृहलब्धं मातृधनं यौतुकम् । यौतकशब्दस्यामिश्रणमप्यर्थः । यु मिश्रणामिश्रणयोरिति धातुपाठात् । युतसिद्धाविति प्रयोगाच्चेति देवस्वाम्याह तदसत् । ’.
+    देवस्वा(मी) तु पितृगृहाल्लब्धं भर्तृगृहाल्लब्धापेक्षया पृथग्धनतया मातुर्यौतकं मातृधनं मातुरेवेत्याह तच्चिन्त्यम् । स्मृतिच० II. p. 285 ; *vide* वीर० p. 696 ‘ भर्तृगृहलब्धात्पृथग्धनतया पितृगृहलब्धं मातृधनं यौतुकम् । यौतशब्दस्यामिश्रणमप्यर्थः । यु मिश्रणामिश्रणयोरिति धातुपाठात् । युतसिद्धाविति प्रयोगाच्चेति देवस्वाम्याह तदसत् । ’.
 
 [^792]:
-    The verses of the संग्रह are : यद्येकजाता बहवो भ्रातरस्तु सहोदराः । एकस्यापि सुते जाते सर्वे ते पुत्रिणः स्मृताः ॥ बह्वीनामेकपत्नीनामेष एव विधिः स्मृतः । एका चेत्पुत्रिणी तासां पिण्डदस्तु स इष्यते ॥ The स्मृतिच० ( II, p. 289 ) says ‘ तस्य पूर्वोक्तेन सह विरोधाद्य देवस्वामिना तात्पर्यमुक्तः उभयत्र नान्यः प्रतिनिधिः कार्य इति ग्रन्थेन ’. The same words occur in the स. वि. ( para 392 and p. 305 ) and in the दत्तकमीमांसा ( p. 42 ).
+    The verses of the संग्रह are : यद्येकजाता बहवो भ्रातरस्तु सहोदराः । एकस्यापि सुते जाते सर्वे ते पुत्रिणः स्मृताः ॥ बह्वीनामेकपत्नीनामेष एव विधिः स्मृतः । एका चेत्पुत्रिणी तासां पिण्डदस्तु स इष्यते ॥ The स्मृतिच० ( II, p. 289 ) says ‘ तस्य पूर्वोक्तेन सहविरोधाय देवस्वामिना तात्पर्यार्थ उक्तः उभयत्र नान्यः प्रतिनिधिः कार्य इति ग्रन्थेन ’. The same words occur in the स. वि. ( para 392 and p. 305 ) and in the दत्तकमीमांसा ( p. 42 ).
 
 [^793]:
-    एवं सोपपत्तिकीं पत्न्यभावे दुहितृगामितां ब्रुवता बृहस्पतिनैव यद् दुहितृगामि-धनमिति विधायकं वचनजातं तत्पुत्रिकाविषयमेव न पुनः पुत्रिकादुहितृविषयमिति धारेश्वरदेवस्वामिदेवरातमतं स्मृतितन्त्रानभिज्ञत्वाभिमानोन्मादकल्पितं निरस्तं वेदितव्यम् । स्मृतिच० II. 295.
+    एवं सोपपत्तिकीं पत्न्यभावे दुहितृगामितां ब्रुवता बृहस्पतिनैव यद् दुहितृगामिधनमिति विधायकं वचनजातं तत्पुत्रिकाविषयमेव न पुनरपुत्रिकादुहितृविषयमिति धारेश्वरदेवस्वामिदेवरातमतं स्मृतितन्त्रानभिज्ञत्वाभिमानोन्मादकल्पितं निरस्तं वेदितव्यम् । स्मृतिच० II. 295.
 
 [^794]:
     अत्र तृतीयपादार्थो देवस्वामिना विवृतः तदीयं सर्वं रिक्थं गोत्रं च हरेतैवेति ।

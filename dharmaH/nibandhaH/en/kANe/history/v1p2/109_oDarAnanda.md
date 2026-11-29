@@ -41,12 +41,12 @@ The Jyotiḥsaukhya was composed in śake 1494[^1375] (i. e. 1572 A. D.). The ms
     ' तथा च सांप्रतिकः शकः १४९४ षड्द्विकपञ्चद्वियुतः ४०२० ' folio 38.
 
 [^1376]:
-    ' संवत् १६३८ समये कुरुसुदि २ शुक्रवार ' D. C. ms. No. 366 of 1875–76
+    ' संवत् १६३८ समये कुरसुदि २ शुक्रवार ' D. C. ms. No. 366 of 1875–76
 
 Dr. Vaidya's edition of the first two parts (on p. 6 verses 24–27) enumerates the twenty-two parts (called Saukhyas) in which the subjects were distributed (vide note below).[^1377]
 
 [^1377]:
-    सर्गोऽवताराः कालस्य गणनं कालनिर्णयः । देशा द्विजातिसंस्कारा आचारः शुद्धिनिर्णयः ॥ श्राद्धानि वर्षकृत्यानि व्रतानां विधयस्ततः । प्रतिष्ठाविधयः पूजा देवतानां ततः परम् ॥ दानानि ग्रहयागादिशान्तिकं तीर्थको विधिः । विवाहो व्यवहारश्च राजनीतिस्ततः परम् ॥ प्रायश्चित्तं कर्मपाक आयुर्वेदः प्रसङ्गतः । ग्रन्थेऽस्मिंस्तोडरानन्दे सर्वमेतन्निबध्यते ॥ verses 24–27 ( of the first हर्ष of first सौख्य called सर्ग ) . The colophon at the end of the printed text is इति श्री निरुपमसमर स्वीकार साहस-निरन्तरानन्त हयहस्ति हेमहीरादिदान-कृतार्थीकृतार्थिसार्थव चोतिष्ठाकनिष्ठीकृत प्रथमपार्थ—पारसीकाधिनाथश्रीमज्जलालदीनामाकबरशाहप्रथमामात्य-महाराजाधिराज-श्रीमट्टोडरमल्लविरचिते टोडरानन्दे अवतारसौख्ये दशमो हर्षः ।
+    सर्गोऽवताराः कालस्य गणनं कालनिर्णयः । देशा द्विजातिसंस्कारा आचारः शुद्धिनिर्णयः ॥ श्राद्धानि वर्षकृत्यानि व्रतानां विधयस्ततः । प्रतिष्ठाविधयः पूजा देवतानां ततः परम् ॥ दानानि ग्रहयागादिशान्तिकं तैर्थिको विधिः । विवाहो व्यवहारश्च राजनीतिस्ततः परम् ॥ प्रायश्चित्तं कर्मपाक आयुर्वेदः प्रसङ्गतः । ग्रन्थेऽस्मिंस्तोडरानन्दे सर्वमेतन्निबध्यते ॥ verses 24–27 ( of the first हर्ष of first सौख्य called सर्ग ) . The colophon at the end of the printed text is इति श्री निरुपमसमर स्वीकार साहस-निरन्तरानन्त हयहस्ति हेमहीरादिदान-कृतार्थीकृतार्थिसार्थवचोतिष्ठाकनिष्ठीकृत प्रथमपार्थ—पारसीकाधिनाथश्रीमज्जलालदीनामाकबरसाहप्रथमामात्य-महाराजाधिराज-श्रीमट्टोडरमल्लविरचिते टोडरानन्दे अवतारसौख्ये दशमो हर्षः ।
 
 Several parts of this huge work are described as *viracita* (composed) by Ṭoḍaramalla e. g. the printed text of Dr. Vaidya's edition of the first two Saukhyas (vide note below). Dr. Vaidya (in Intro. p. XXVI) argues that these words are not to be taken literally, that all that is meant is that Ṭoḍaramalla conceived the project and provided for all the expenses incurred in engaging learned Pandits for collecting the material, for arranging it under proper heads and making copies of the several parts of it. I agree with him in this matter. But Dr. Vaidya goes further and argues (Introduction pp. XXVII–VIII) that considering all the facts he would ascribe the authorship of the *Ṭoḍarānanda* to Nārāyaṇabhaṭṭa chiefly (p. XXVIII of Intro.). I demur to this conclusion. In verse 19 of the Introduction quoted above, it is expressly stated that Todarmal invited learned men of pure character and directed them to compose the work. There was nothing to prevent him from saying that he called 'Bhaṭṭa-Nārāyaṇa' among the Pandits to preside over the task of preparing a huge work on Dharmaśāstra.
 
@@ -60,11 +60,11 @@ It may be noted that the *Ṭoḍarānanda* came to be mentioned as an authorita
 
 The Vivāhasaukhya refers to the Rājanītisaukhya, to the Gaṇitasaukhya, Saṃskārasaukhya, Horāsukha (these last three said to be already composed).[^1379]
 
-[^1379]: अन्यान्यदभिषेकविधानं साङ्गोपाङ्गं राजनीतिसौख्ये द्रष्टव्यम्। folio 53 b; तदेतत्सर्वं स्पष्टतरं गणितसौख्येऽस्माभिर्निरूपितम्। folio 11 b, and अस्मदुक्त-गणितसौख्ये, स्पष्टतरं तत एवावधार्यम्। folio 26 a; अन्योपि विशेषः संस्कार-सौख्ये निरूपित इति। folio 5 a; होरासुखेऽप्येवं विशेष उक्तः स तत्रैव विलोकनीयः। folio p. 6 b. Dr. Vaidya describes at some length (in Appendix C pp. 395–414) the mss. material available for the several Saukhyas in addition to the Āgamasaukhya or Mantrasaukhya not enumerated among the 22 Saukhyas. Page 402 (of Dr. Vaidya's appendix) shows that the Vāstusaukhya (or Deśasaukhya) also appears to have been entrusted to Nīlakaṇṭha, son of Ananta.
+[^1379]: अत्रान्यदभिषेकविधानं साङ्गोपाङ्गं राजनीतिसौख्ये द्रष्टव्यम्। folio 53 b; तदेतत्सर्वं स्पष्टतरं गणितसौख्येऽस्माभिर्निरूपितम्। folio 11 b, and अस्मदुक्त-गणितसौख्ये, स्पष्टतरं तत एवावधार्यम्। folio 26 a; अन्योपि विशेषः संस्कारसौख्ये निरूपित इति। folio 5 a; होरासुखेऽन्योपि विशेष उक्तः स तत्रैव विलोकनीयः। folio p. 6 b. Dr. Vaidya describes at some length (in Appendix C pp. 395–414) the mss. material available for the several Saukhyas in addition to the Āgamasaukhya or Mantrasaukhya not enumerated among the 22 Saukhyas. Page 402 (of Dr. Vaidya's appendix) shows that the Vāstusaukhya (or Deśasaukhya) also appears to have been entrusted to Nīlakaṇṭha, son of Ananta.
 
 The Marathi magazine '[[Itibāsasamgraba|Itihāsasaṃgraha]]' publishes an inscription on a stone found in the Draupadīkuṇḍa at Benares wherein it is said that Ṭoḍara of the Ṭaṇḍana family construc-[[P914]]ted that beautiful reservoir in 1646 of the Vikrama era[^1380] (i. e. 1589 A. D.). Therefore it follows that literary works were compiled under the patronage of Todarmal between 1570–586 A. D.
 
-[^1380]: Vide इतिहाससंग्रह ed. by the late Rao Bahadur D. B. Parasnis, vol. I, part 4, p. 20. ऋतुनिगमरसात्मासंमिते (१६४६) वत्सरेऽशे सुकृतिकृतिहितैषी टोडरक्षोणिपालः। विहितविविधपूर्तोच्चीकरच्चारुवापीं विमलसलिलसारां बद्धसोपानपङ्क्तिम्॥
+[^1380]: Vide इतिहाससंग्रह ed. by the late Rao Bahadur D. B. Parasnis, vol. I, part 4, p. 20. ऋतुनिगमरसात्मासंमिते (१६४६) वत्सरेऽशे सुकृतिकृतिहितैषी टोडरक्षोणिपालः। विहितविविधपूर्तोचीकरच्चारुवापीं विमलसलिलसारां बद्धसोपानपङ्क्तिम्॥
 
 It is not possible for reasons of space to deal with all or most of the Saukhyas of *Ṭoḍarānanda* but it would be interesting for scholars to know something more of one or more of the other Saukhyas like the [[Vivāhasaukkya|Vivāhasaukhya]] of this large Saukhya called *Ṭoḍarānanda*.
 

@@ -14,7 +14,7 @@ In the Mit. there are several prose passages quoted from Devala, e. g. on Yāj. 
 
 [^266]: यथा हि देवलः । द्विविधो गृहस्थो यायावरः शालीनश्च । तयोर्यायावरः प्रवरः याजनाध्यापनप्रतिग्रहरिक्थसंचयवर्जनात् । षट्कर्माधिष्ठितः प्रेष्यचतुष्पदगृहग्रामधनधान्ययुक्तो लोकानुवर्ती शालीन इति ।
 
-[^267]: देवलः । देवमानुषयोर्द्विविधः पुरुषार्थः अभ्युदयो निःश्रेयसमिति । तयोरभ्युदयः पूर्वोक्तः । द्विविधं निःश्रेयसम्-सांख्ययोगाविति । पञ्चविंशतितत्त्वज्ञानं सांख्यम् । विषयेभ्यो निवर्त्याभिप्रेतेऽर्थे मनसोऽवस्थापनं योगः । उभयोः पथ्योः फलम् । जन्ममरणदुःखयोरत्यन्ताभावोऽपवर्गः । एतौ सांख्ययोगौ चाधिकृत्य यैर्मुक्तिः समयतश्च पूर्वप्रणीतानि विशालानि गम्भीराणि तन्त्राणीह संक्षिप्योद्देशतो । वक्ष्यन्ते । अपरार्क pp. 986-7 on या. III. 109. It may be noted that in the Sāṅkhyakārikā ( verse 70 ) the Sāṅkhya system is designated Tantra ( 'tena ca bahudhā kṛtam tantram ).
+[^267]: देवलः । देवमानुषयोर्द्विविधः पुरुषार्थः अभ्युदयो निःश्रेयसमिति । तयोरभ्युदयः पूर्वोक्तः । द्विविधं निःश्रेयसम्-सांख्ययोगाविति । पञ्चविंशतितत्त्वज्ञानं सांख्यम् । विषयेभ्यो निवर्त्याभिप्रेतेऽर्थे मनसोऽवस्थापनं योगः । उभयोरपवर्गः फलम् । जन्ममरणदुःखयोरत्यन्ताभावोऽपवर्गः । एतौ सांख्ययोगौ चाधिकृत्य यैर्मुक्तितः समयतश्च पूर्वप्रणीतानि विशालानि गम्भीराणि तन्त्राणीह संक्षिप्योद्देशतो । वक्ष्यन्ते । अपरार्क pp. 986-7 on या. III. 109. It may be noted that in the Sāṅkhyakārikā ( verse 70 ) the Sāṅkhya system is designated Tantra ( 'tena ca bahudhā kṛtam tantram ).
 
 [[P281]] 
 
@@ -29,7 +29,7 @@ a very long passage, in which [[Sārkhya|Sāṅkhya]] and Yoga are defined; refe
 
 [[P282]]
 
-nārīnām dāsānām svāmini sthite [[i||]] [[tadvan-niyatam--asvimyam|tadvan-niyatam-asvāmyam]] [[sarvārthes|sarvārtheṣu]][[vabravin|abravīn]] Manuḥ ’. Compare Ādiparva 83. 21, Udyogaparva 33. 64 and Manu VIII. 416. 
+nārīnām dāsānām svāmini sthite । [[tadvan-niyatam--asvimyam|tadvan-niyatam-asvāmyam]] [[sarvārthes|sarvārtheṣu]][[vabravin|abravīn]] Manuḥ ’. Compare Ādiparva 83. 21, Udyogaparva 33. 64 and Manu VIII. 416. 
 
 The Sm. C. quotes Devala 86 times on Āhnika, 71 times on Śrāddha, 26 times on Vyavahāra. On p. 22 of Kalpataru on Śrāddha occurs the verse ‘ [[Mānava! Srāidhakalpoyam|Mānavaḥ śrāddhakalpoyam]] Manunā samudāhṛtaḥ ’. On pp. 272-273 of the Brahmacārī-kāṇḍa there is a long prose passage on ‘ brahmacāridharma ’, while on pp. 208-210 of Śrāddha-kāṇḍa twenty-two verses are quoted from Devala on ‘ piṇḍavidhāna ’. On pp. 811-12 of Vyavahāra-kāṇḍa there is a prose passage on four *anulomas* and 6 *pratilomas* and four verses explaining them and stating that the son of a [[brābmana|brāhmaṇa]] from a kṣatriya wife and the son of a kṣatriya from a vaiśya wife are [[assimilataid|assimilated]] to the father ; on p. 7 of Mokṣakāṇḍa there is a blending of the [[Sārkhya|Sāṅkhya]] with *advaita* doctrines ; on p. 100-101 of the same *kāṇḍa* the Sāṅkhya doctrine of ‘ [[Mūlapraksti|Mūlaprakṛti]] ’, seven [[prakṛtivikṣtis|prakṛtivikṛtis]], 16 *vikāras* is set out at length, 
 

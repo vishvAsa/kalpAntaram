@@ -40,7 +40,7 @@ The *Śuddhicandrikā* of Nandapaṇḍita on the *Ṣaḍaśīti* of Ādityāc�
 
 Another work of Nandapaṇḍita is the *Smṛtisindhu*, which seems to have been an extensive digest of smṛti material. Portions of it have been recovered. In the Deccan College Collection there is a ms. of the *Saṃskāra-nirṇayataranga* of the *Smṛtisindhu*, which, according to a verse at the end, was composed by Nandapaṇḍita at the command of king Harivaṃśa-varman of the Māhendra family and son of king Māṅgo.[^1392]
 
-[^1392]: 'अस्ति श्रीहरिवंशवर्मनृपतिर्मङ्गोनृपस्यात्मजो माहेन्द्रान्वयमौलिभूषणमणिः सङ्कल्पचिन्तामणिः । निर्बन्धेन निबन्धराजमसृजत्तत्कीर्तिबन्धोज्ज्वलं तस्याज्ञामनु नन्दपण्डित इमं धर्माधिकारी सुधीः ॥ D. C. ms. No. 612 of 1883-84; vide Bhandarkar's Report for 1883-84 p. 353 for extract.
+[^1392]: 'अस्ति श्रीहरिवंशवर्मनृपतिर्मङ्गोनृपस्यात्मजो माहेन्द्रान्वयमौलिभूषणमणिः सङ्कल्पचिन्तामणिः । निर्बन्धेन निबन्धराजमसृजत्तत्कीर्तिबन्धोज्ज्वलं तस्याज्ञामनु नन्दपण्डित इमं धर्माधिकारी भुवः ॥ D. C. ms. No. 612 of 1883-84; vide Bhandarkar's Report for 1883-84 p. 353 for extract.
 
 It appears that he compiled a summary of the doctrines of his work *Smṛtisindhu*. That summary was called *Tattvamuktāvalī*.[^1393] It is almost certain that the fragment of the *Tattvamuktāvalī* noticed in the BBRAS Cat. at p. 217 is a part of this work. That fragment contains 8 verses on upākarma and three on holikā with commentary and the verses are numbered from [[P918]]557 to 564 and then 607-609. If the above surmise be correct, the work was a large one and contained over 610 verses. Two of the verses name Hemādri and Pārijāta.[^1394]
 
@@ -52,16 +52,16 @@ A few words may be said there about the edition of Nandapaṇḍita's commentary
 
 [^1395]: श्रीविश्वनाथेक्षणकाम्ययासौ पुत्रैश्च पौत्रैश्च युतः प्रपौत्रैः । गम्भीरवेदीव गजः स्वयूथ्यैः कदाचिदानन्दवनं विवेश ॥ (verse 65).
 
-[^1396]: धर्मार्थयद्यपि कोटिशोत्र विहिताः संतोषमन्तस्ततो नैव प्राप यदा तदा रचयितुं विष्णुस्मृतेर्व्याकृतिम्। ऐच्छत्तत्र च रामपण्डितसुतं श्रीकेशवः क्ष्मापतिर्विद्वत्संसदि नन्दपण्डितमतिप्रीत्या न्ययुङ्क्त स्वयम्॥ verse 94.
+[^1396]: धर्माद्यद्यपि कोटिशोत्र विहिताः संतोषमन्तस्ततो नैव प्राप यदा तदा रचयितुं विष्णुस्मृतेर्व्याकृतिम्। ऐच्छत्तत्र च रामपण्डितसुतं श्रीकेशवः क्ष्मापतिर्विद्वत्संसदि नन्दपण्डितमतिप्रीत्या न्ययुङ्क्त स्वयम्॥ verse 94.
 
 [[P919]]
 At the end of chapter 101, we are told that Keśavanāyaka, Nandapaṇḍita's patron, secured *mokṣa* by breathing his last on the Maṇikarṇikā in Benares.[^1397] There are six verses at the end one of which says that in the Kali age there is no one more liberal than Vāvarasa (a son of Keśavanāyaka) and no one more learned than Nandapaṇḍita.[^1398] As he wrote on the encouragement of Keśava, the commentary is also styled *Keśava-Vaijayantī*. Among the authors and works mentioned in this commentary are Devasvāmī, *Budhasmṛti*, Bhavadeva, Mādhavācārya, Vācaspati, Sarvajña, *Subodhinī* (com. on the *Mit.*), Haradatta, Hemādri. In the *Vaijayantī* he refers to no less than six of his works viz: the *Vidvan-manoharā*, the *Pramitākṣarā*, the *Śrāddhakalpalatā*, the *Śuddhicandrikā*, the *Dattaka-mīmāṃsā* (vide note 1382 above). But in the *Dattaka-mīmāṃsā* itself he refers to his *Keśava-Vaijayantī* as already composed.[^1399] Therefore it follows that both works were probably being composed at the same time. The *Vaijayantī* was held by the British Indian Courts as one of the leading authorities of the Benares School of modern Hindu Law.[^1400]
 
-[^1397]: कामो वावरसाक्षणप्रभृतिभिः पुत्रैः शुभैः ख्यापितो मोक्षः श्रीमणिकर्णिकासुवि तनुत्यागेन संपादितः॥ p. 89 of the printed edition.
+[^1397]: कामो वावरसाक्षणप्रभृतिभिः पुत्रैः शुभैः ख्यापितो मोक्षः श्रीमणिकर्णिकाभुवि तनुत्यागेन संपादितः॥ p. 89 of the printed edition.
 
-[^1398]: कलौ वावरसादन्यो वदान्यो न महीतले । श्रीनन्दपण्डितादन्यो विद्वानण्यो न जातुचित्॥ p. 900 of the printed edition.
+[^1398]: कलौ वावरसादन्यो वदान्यो न महीतले । श्रीनन्दपण्डितादन्यो विद्वानन्यो न जातुचित्॥ p. 900 of the printed edition.
 
-[^1399]: 'असत्कृतायां विष्णुस्मृतिटीकायां केशववैजयन्त्यामवधेयम्'। (on priority among the twelve kinds of sons) p. 112 of दत्तकमीमांसा.
+[^1399]: 'अस्मत्कृतायां विष्णुस्मृतिटीकायां केशववैजयन्त्यामवधेयम्'। (on priority among the twelve kinds of sons) p. 112 of दत्तकमीमांसा.
 
 [^1400]: Vide I. L. R. 16 Cal. 367 at p. 372.
 
@@ -71,7 +71,7 @@ Nandapaṇḍita, though he generally follows the *Mitākṣarā*, was not a sla
 
 [^1402]: पिण्डो देहो जनकः स समानो येषां ते सपिण्डास्तेषां भावः सपिण्डता । वैजयन्ती on विष्णु 22. 5 (folio 124 a). The Mit. on Yāj. I. 52 says :— सपिण्डता च एकशरीरावयवान्वयेन भवति।... एवं यत्र यत्र सपिण्डशब्दस्तत्र साक्षात्परम्परया वा एकशरीरान्वयो वेदितव्यः।
 
-[^1403]: Vide वैजयन्ती on विष्णु 17. 8 (folio 102 a). The important portion is 'तत्र प्रथमं समानमातापितृका भ्रातरो गृह्णीयुः । पित्रवयवाधिक्येन प्रत्यासन्नतरत्वात् । तदभावे समानमातापितृका भगिन्यो गृह्णीयुः । तासां भिन्नमातृकभ्रातृपेक्षया संनिहितत्वात् । भिन्नोदराणां मात्रा भिन्नबीजानां पित्रा विप्रकर्षात् । तदभावे तु तेपि गृह्णीयुः ।... तत्रापि प्रथमं समानपितृकाः पश्चात्समानमातृका बीजस्य प्राधान्यात्प्रत्यासत्तेश्च क्रमनियामकत्वात् । तद्यथा । एकस्य द्वे पत्न्यौ । तत्रैकस्यां द्वौ पुत्रावन्यस्यामेकः पुत्रस्तेन जनितोनन्तरं च द्विपुत्रान्यपतिमाश्रित्य पुत्रान्तरं जनयामासेति तस्यास्त्रयः पुत्रा बभूवुः । तत्र पूर्वयोरन्यतरस्मिन्प्रमीते तद्धनं समानमातापितृक एव प्रथमं गृह्णीयात् । तदभावे समानपितृको भिन्नोदरोपि गृह्णीयात् । बीजप्राधान्यात् । तदभावे समानमातृको भिन्नपितृकोपीति'.
+[^1403]: Vide वैजयन्ती on विष्णु 17. 8 (folio 102 a). The important portion is 'तत्र प्रथमं समानमातापितृका भ्रातरो गृह्णीयुः । पित्रवयवाधिक्येन प्रत्यासन्नतरत्वात् । तदभावे समानमातापितृका भगिन्यो गृह्णीयुः । तासां भिन्नमातृकभ्रातृपेक्षया संनिहितत्वात् । भिन्नोदराणां मात्रा भिन्नबीजानां पित्रा विप्रकर्षात् । तदभावे तु तेपि गृह्णीयुः ।... तत्रापि प्रथमं समानपितृकाः पश्चात्समानमातृका बीजस्य प्राधान्यात्प्रत्यासत्तेश्च क्रमनियामकत्वात् । तद्यथा । एकस्य द्वे पत्न्यौ । तत्रैकस्यां द्वौ पुत्रावन्यस्यामेकः पुत्रस्तेन जनितोनन्तरं च द्विपुत्रान्यपतिमाश्रित्य पुत्रान्तरं जनयामासेति तस्मात्त्रयः पुत्रा बभूवुः । तत्र पूर्वयोरन्यतरस्मिन्प्रमीते तद्धनं समानमातापितृक एव प्रथमं गृह्णीयात् । तदभावे समानपितृको भिन्नोदरोपि गृह्णीयात् । बीजप्राधान्यात् । तदभावे समानमातृको भिन्नपितृकोपीति'.
 
 [^1404]: वैजयन्ती on विष्णु 17. 4 (folio 100a) श्वशुरमरणे श्वश्रूस्नुषयोः स्वत्वसाम्येन श्वश्रूमरणे स्नुषाया एव साधारणसाम्यात् (?) । तदभावे क इत्याह । तदभावे दुहितृगामि । तेषां पुत्रादिस्नुषान्तानामभावे दुहितरो धनं गृह्णीयुः । Vide I. L. R. 16 Cal. 367 at p. 376 where this view is referred to.
 
@@ -117,4 +117,4 @@ Mandlik notes that Nandapaṇḍita is credited with the authorship of 13 works.
 
 Mandlik (*Hindu Law* LXXII, n. 3) notes that on a copy of the *Mādhavānanda-kāvya* composed by Nanda the year *saṃvat* 1655 (1599 A. D.) is given, probably in Nandapaṇḍita's own handwriting. The *Vaijayantī* was one of Nandapaṇḍita's latest works. That work, we are told, was composed at Kāśī in Vikrama *saṃvat* 1679 (Nov. 1623) on the Full moon of Kārtika [[P925]]when the sun was in Scorpio and the moon in Taurus.[^1418] Therefore the literary activity of Nandapaṇḍita must be placed between 1580 and 1630 A. D. Mandlik in his *Hindu Law* (p. 281) says that the *Vaijayantī* of Nandapaṇḍita is referred to in the *Vyavahāramayūkha* of Nīlakaṇṭha. I have not been able to find the reference in the latter work.
 
-[^1418]: वर्षे विक्रमभास्करस्य गणिते नन्दाद्रिषड्भूमिभिः पूर्णे कार्तिकमासि वृश्चिकगते भानौ वृषस्थे विधौ । काश्यां केशवनायकस्य नृपतेराज्ञामवाप्य स्मृते-र्विष्णोर्व्याकृतिमाचकार विमलां श्रीनन्दशर्मा सुधीः ॥ 7th verse at the end.
+[^1418]: वर्षे विक्रमभास्करस्य गणिते नन्दाद्रिषड्भूमिभिः पूर्णे कार्तिकमासि वृश्चिकगते भानौ वृषस्थे विधौ । काश्यां केशवनायकस्य नृपतेराज्ञामवाप्य स्मृतेर्विष्णोर्व्याकृतिमाचकार विमलां श्रीनन्दशर्मा सुधीः ॥ 7th verse at the end.

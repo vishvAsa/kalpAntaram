@@ -8,7 +8,7 @@ From Viśvarūpa, Haradatta and Aparārka it follows that Sumantu composed a sū
 
 [^296]: एवं सुमन्तुः 'स्त्रीरजतगोस्तैन्यं गोश्च गमनं नाशकं भूम्यनृतं क्षत्रियवैश्यगोध्नता परिवित्तितावकीर्णिता प्रतिरूपकवृत्तिश्चेत्युपपातकानि' इति । विश्वरूप on याज्ञ III. 229-236.
 
-[^297]: न ब्राह्मणस्य पतनमिच्छन्त्याचार्याः किल्बिषयुग्गतः पातव्य इत्याङ्गिरसः इति । विश्वरूप on याज्ञ. III. 237.
+[^297]: न ब्राह्मणस्य पतनमिच्छन्त्याचार्याः किल्बिष्युपगतः पातव्य इत्याङ्गिरसः इति । विश्वरूप on याज्ञ. III. 237.
 
 [[P297]] 
 
@@ -34,4 +34,4 @@ Numerous verses on dharma are also cited from Sumantu by Aparārka, the Smṛtic
 
 It is remarkable that the Mit. and Aparārka contain [[po|no]] verses of Sumantu on [[vyavalāra|vyavahāra]]. The Sarasvatī-vilāsa is rich in quotations from [[Sumuntu|Sumantu]] on vyavahāra. A compromise, exchange or partition, if [[lair|fair]], could be annulled up to the tenth day, but if unfair up to the 9th year (vide note 293 above). ‘If even as much as a [[mixit|māṣa]] went from the buyer to the seller, that would support the sale of the land (sold just as a small dose of poison permeates the whole [[boily|body]] and when no purchase-money is paid or only a portion is paid, then the purchase is called [[avukrıty6|avakraya]] and is liable to be set aside if the price is not paid in (good time)'.[^301] Sumantu prescribes a 
 
-[^301]: माषमात्रमपि द्रव्यं क्रेतुर्विक्रेतरि स्थितम् । व्याप्नोति सकलां भूमिं कायमल्यं विषं यथा ॥ अर्थं दत्तमदत्तं वा क्रयमाहुरवक्रयम् । अवक्रयो निवर्तेत यदि काले न दीयते ॥ सरस्वती° p. 321. 
+[^301]: माषमात्रमपि द्रव्यं क्रेतुर्विक्रेतरि स्थितम् । व्याप्नोति सकलां भूमिं कायमल्पं विषं यथा ॥ अर्धं दत्तमदत्तं तु क्रयमाहुरवक्रयम् । अवक्रयो निवर्तेत यदि काले न दीयते ॥ सरस्वती° p. 321. 

@@ -20,7 +20,7 @@ In several [[M88.|Mss.]] of the [[bhūsyu|bhāṣya]] at the end of several adhy
 
 Dr. Jolly ( Tagore Law Lectures p. 6 ) holds Medhātithi to be a southerner on account of the fact that his father's name was [[Virasvainin|Vīrasvāmin]] and on account of the attention paid to his [[blāsya|bhāṣya]] by southern writers. It cannot be said that names ending in 'svāmin' were a monopoly of the south. The [[Rājatara rigiṇi|Rājataraṅgiṇī]] gives literary celebrities whose names ended in [[‘svārniu’|‘svāmin’]] ( e. g. V. 34 mentions a Śivasvāmī ). Kṣīrasvāmin was a Kashmirian. The south has always been famed for preserving Mss. of valuable works from the north. [[M88.|Mss.]] of the Kāvyālaṃkāra of [[Bhimaha|Bhāmaha]], a [[Kāshmiriau|Kāshmirian]], are very rare and have been found only in the south. Būhler ( p. CXXIII ) 
 
-[^752]: मान्या कापि मनुस्मृतिस्तदुचिता व्याख्या हि मेधातिथेः सा लुप्तैव विधेर्वशात् क्वचिदपि प्राप्यं न यत्पुस्तकम् । क्षोणीन्द्रो मदनः सहारणसुतो देशान्तरादाहृतैर्जीर्णोद्धारमचीकरत्तत इतस्तत्पुस्तकैर्लिखितैः ॥ सहारण is a Prakrit form of साधारण.
+[^752]: मान्या कापि मनुस्मृतिस्तदुचिता व्याख्या हि मेधातिथेः सा लुप्तैव विधेर्वशात् क्वचिदपि प्राप्यं न यत्पुस्तकम् । क्षोणीन्द्रो मदनः सहारणसुतो देशान्तरादाहृतैर्जीर्णोद्धारमचीकरत्तत इतस्तत्पुस्तकैर्लेखितैः ॥ सहारण is a Prakrit form of साधारण.
 
 [[P575]]
 
@@ -124,7 +124,7 @@ Medhātithi quotes several verses from his own work called Smṛtiviveka on Manu
 
 [^769]: तत्र पालनात्पतिमन्यमाश्रयेत् सैरन्ध्रकर्मादिनाप्रवृत्त्यर्थम् । मेधा० on मनु 5. 156.
 
-[^770]: पुत्राभावे सपिण्डा मातृसपिण्डाः शिष्याश्च दद्युः, तदभावे ऋत्विगाचार्याविति मेधातिथिस्मरणात् । ( folio 4b of the ms. of श्राद्धप्रकरण by लोल्लटाचार्य in the आनन्दाश्रम library at Poona ) ; जाताशौचमृताशौचविषये त्वाह मेधातिथिः । पादप्रक्षालने श्राद्धे त्वनलस्थापनं ऋतौ । मधुपर्के विवाहे वै आशौचेप्यूर्ध्वमाचरेत् । ( ibid. folio 10a ).
+[^770]: पुत्राभावे सपिण्डा मातृसपिण्डाः शिष्याश्च दद्युः, तदभावे ऋत्विगाचार्याविति मेधातिथिस्मरणात् । ( folio 4b of the ms. of श्राद्धप्रकरण by लोल्लटाचार्य in the आनन्दाश्रम library at Poona ) ; जाताशौचमृताशौचविषये त्वाह मेधातिथिः । पादप्रक्षालने श्राद्धे त्वनलस्थापनं क्रतौ । मधुपर्के विवाहे वै आशौचेप्यूर्ध्वमाचरेत् । ( ibid. folio 10a ).
 
 [^771]: वधूवरार्थे घटिते सुनिश्चिते वरस्य गेहेप्यथ कन्यकायाः । मृत्युर्यदि स्यान्मनुजस्य चित्त( वित्त? )दानं कुर्यात्खलु जातमङ्गलम् ॥ ( folio 45b ) ; वाग्दानानन्तरं यत्र कुलयोः कस्यचिन्मृतिः । तदा संवत्सरादूर्ध्वं विवाहः शुभदो भवेत् ॥ ( folio 46a ) ; चौले च व्रतबन्धे च विवाहे व्रतकर्मणि । भार्या रजस्वला यस्य प्रायस्तस्य च ( न? ) शोभनम् ॥ ( folio 47a ) ; पृथग्मातृजयोः कार्यो विवाहस्त्वेकवासरे । एकस्मिन्मण्डपे चैव पृथग्वेदिकयोस्तथा ॥ ( folio 51a ). The first two verses occur in गदाधर's commentary on the पारस्करगृह्य and the last three are cited in the कृत्यचिन्तामणि of शिवराम । Ms. No. 221 of 1879-80, folios 54b, 55a, 56b. in the Govt. Mss. Lib. at the B. O. R. Institute, Poona 4.
 
