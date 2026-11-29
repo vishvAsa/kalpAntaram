@@ -3,16 +3,7 @@ title = "१५ अभ्युपेत्याशुश्रूषा"
 
 +++
 
-
-<details><summary>विश्वास-प्रस्तुतिः - १५।१</summary>
-
-अदेयादिकम् आख्यातं  
-भृतानाम् उच्यते विधिः।  
-शुश्रूषाम् अभ्यूपेत्यैतत्  
-पदम् आदौ निगद्यते  ॥ १५।१ ॥
-</details>
-
-<details><summary>मूलम् - १५।१</summary>
+<details open><summary>विश्वास-प्रस्तुतिः - १५.१ अदेयादिकम्</summary>
 
 अदेयादिकम् आख्यातं  
 भृतानाम् उच्यते विधिः।  
@@ -20,8 +11,18 @@ title = "१५ अभ्युपेत्याशुश्रूषा"
 पदम् आदौ निगद्यते  ॥ १५।१ ॥
 </details>
 
+<details><summary>सर्वाष् टीकाः</summary>
 
-<details><summary>विश्वास-प्रस्तुतिः - १५।२</summary>
+<details><summary>मूलम्</summary>
+
+अदेयादिकम् आख्यातं  
+भृतानाम् उच्यते विधिः।  
+शुश्रूषाम् अभ्यूपेत्यैतत्  
+पदम् आदौ निगद्यते  ॥ १५।१ ॥
+</details>
+</details>
+
+<details open><summary>विश्वास-प्रस्तुतिः - १५.२ अभ्युपेत्य तु</summary>
 
 अभ्युपेत्य तु शुश्रूषां  
 यस् तां न प्रतिपद्यते।  
@@ -29,16 +30,18 @@ title = "१५ अभ्युपेत्याशुश्रूषा"
 विवाद-पदम् उच्यते  ॥ १५।२ ॥
 </details>
 
-<details><summary>मूलम् - १५।२</summary>
+<details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>मूलम्</summary>
 
 अभ्युपेत्य तु शुश्रूषां  
 यस् तां न प्रतिपद्यते।  
 अशुश्रूषाभ्युपेत्यैतद्  
 विवाद-पदम् उच्यते  ॥ १५।२ ॥
 </details>
+</details>
 
-
-<details><summary>विश्वास-प्रस्तुतिः - १५।३</summary>
+<details open><summary>विश्वास-प्रस्तुतिः - १५.३ वेतनस्यानपाकर्म</summary>
 
 वेतनस्यानपाकर्म  
 तद्-अर्थं स्वामि-पालयोः।  
@@ -46,16 +49,25 @@ title = "१५ अभ्युपेत्याशुश्रूषा"
 भृत-भेद-त्रयं त्व् इदम्  ॥ १५।३ ॥
 </details>
 
-<details><summary>मूलम् - १५।३</summary>
+<details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Jolly</summary>
+
+He who has intercourse with another man's female slave, should be considered as a slave for the sake of his paramour; he must do work for her master, like another hired servant. [^jb_16_7_n1]
+
+[^jb_16_7_n1]: Viv. p. 87; Col. Dig. III, 1, 32.
+</details>
+
+<details><summary>मूलम्</summary>
 
 वेतनस्यानपाकर्म  
 तद्-अर्थं स्वामि-पालयोः।  
 क्रमशः कल्प्यते वादो  
 भृत-भेद-त्रयं त्व् इदम्  ॥ १५।३ ॥
 </details>
+</details>
 
-
-<details><summary>विश्वास-प्रस्तुतिः - १५।४</summary>
+<details open><summary>विश्वास-प्रस्तुतिः - १५.४ अनेकधा त्व्</summary>
 
 अनेकधा त्व् अभिहिता  
 जाति-कर्मानुरूपतः।  
@@ -63,29 +75,33 @@ title = "१५ अभ्युपेत्याशुश्रूषा"
 निमित्तेन चतुर्-विधा  ॥ १५।४ ॥
 </details>
 
-<details><summary>मूलम् - १५।४</summary>
+<details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>मूलम्</summary>
 
 अनेकधा त्व् अभिहिता  
 जाति-कर्मानुरूपतः।  
 विद्या-विज्ञान-कामार्थ-  
 निमित्तेन चतुर्-विधा  ॥ १५।४ ॥
 </details>
+</details>
 
-
-<details><summary>विश्वास-प्रस्तुतिः - १५।५</summary>
+<details open><summary>विश्वास-प्रस्तुतिः - १५.५ एकैकः पुनर्</summary>
 
 एकैकः पुनर् एतेषां  
 क्रिया-भेदात् प्रभिद्यते  ॥ १५।५ ॥
 </details>
 
-<details><summary>मूलम् - १५।५</summary>
+<details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>मूलम्</summary>
 
 एकैकः पुनर् एतेषां  
 क्रिया-भेदात् प्रभिद्यते  ॥ १५।५ ॥
 </details>
+</details>
 
-
-<details><summary>विश्वास-प्रस्तुतिः - १५।६</summary>
+<details open><summary>विश्वास-प्रस्तुतिः - १५.६ विद्या त्रयी</summary>
 
 विद्या त्रयी समाख्याता  
 ऋग्-यजुः-साम-लक्षणा।  
@@ -93,16 +109,18 @@ title = "१५ अभ्युपेत्याशुश्रूषा"
 प्रकुर्याच् च प्रचोदिताम्  ॥ १५।६ ॥
 </details>
 
-<details><summary>मूलम् - १५।६</summary>
+<details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>मूलम्</summary>
 
 विद्या त्रयी समाख्याता  
 ऋग्-यजुः-साम-लक्षणा।  
 तद्-अर्थं गुरु-शुश्रूषां  
 प्रकुर्याच् च प्रचोदिताम्  ॥ १५।६ ॥
 </details>
+</details>
 
-
-<details><summary>विश्वास-प्रस्तुतिः - १५।७</summary>
+<details open><summary>विश्वास-प्रस्तुतिः - १५.७ विज्ञानम्</summary>
 
 विज्ञानम् उच्यते शिल्पं  
 हेम-रूप्यादि-संस्कृतिः।  
@@ -110,16 +128,18 @@ title = "१५ अभ्युपेत्याशुश्रूषा"
 कुर्यात् कर्म गुरोर् गृहे  ॥ १५।७ ॥
 </details>
 
-<details><summary>मूलम् - १५।७</summary>
+<details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>मूलम्</summary>
 
 विज्ञानम् उच्यते शिल्पं  
 हेम-रूप्यादि-संस्कृतिः।  
 नृत्यादिकं च तत्-प्राप्तं  
 कुर्यात् कर्म गुरोर् गृहे  ॥ १५।७ ॥
 </details>
+</details>
 
-
-<details><summary>विश्वास-प्रस्तुतिः - १५।८</summary>
+<details open><summary>विश्वास-प्रस्तुतिः - १५.८ यो भुङ्क्ते</summary>
 
 यो भुङ्क्ते पर-दासीं तु  
 स ज्ञेयो वडबा-भृतः।  
@@ -127,16 +147,18 @@ title = "१५ अभ्युपेत्याशुश्रूषा"
 यथान्नेन भृतो नरः  ॥ १५।८ ॥
 </details>
 
-<details><summary>मूलम् - १५।८</summary>
+<details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>मूलम्</summary>
 
 यो भुङ्क्ते पर-दासीं तु  
 स ज्ञेयो वडबा-भृतः।  
 कर्म तत्-स्वामिनः कुर्याद्  
 यथान्नेन भृतो नरः  ॥ १५।८ ॥
 </details>
+</details>
 
-
-<details><summary>विश्वास-प्रस्तुतिः - १५।९</summary>
+<details open><summary>विश्वास-प्रस्तुतिः - १५.९ बहुधार्थभृतः</summary>
 
 बहुधार्थ-भृतः प्रोक्तस्  
 तथा भाग-भृतो ऽपरः।  
@@ -144,16 +166,18 @@ title = "१५ अभ्युपेत्याशुश्रूषा"
 सर्वेषाम् एव चोदितम्  ॥ १५।९ ॥
 </details>
 
-<details><summary>मूलम् - १५।९</summary>
+<details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>मूलम्</summary>
 
 बहुधार्थ-भृतः प्रोक्तस्  
 तथा भाग-भृतो ऽपरः।  
 हीन-मध्योत्तमत्वं च  
 सर्वेषाम् एव चोदितम्  ॥ १५।९ ॥
 </details>
+</details>
 
-
-<details><summary>विश्वास-प्रस्तुतिः - १५।१०</summary>
+<details open><summary>विश्वास-प्रस्तुतिः - १५.१० दिनमासार्धषण्मास</summary>
 
 दिन-मासार्ध-षण्-मास-  
 त्रि-मासाब्द-भृतस् तथा।  
@@ -161,16 +185,18 @@ title = "१५ अभ्युपेत्याशुश्रूषा"
 लभते परिभाषितम्  ॥ १५।१० ॥
 </details>
 
-<details><summary>मूलम् - १५।१०</summary>
+<details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>मूलम्</summary>
 
 दिन-मासार्ध-षण्-मास-  
 त्रि-मासाब्द-भृतस् तथा।  
 कर्म कुर्यात् प्रतिज्ञातं  
 लभते परिभाषितम्  ॥ १५।१० ॥
 </details>
+</details>
 
-
-<details><summary>विश्वास-प्रस्तुतिः - १५।११</summary>
+<details open><summary>विश्वास-प्रस्तुतिः - १५.११ भृतकस् त्रिविधो</summary>
 
 भृतकस् त्रिविधो ज्ञेय  
 उत्तमो मध्यमो ऽधमः।  
@@ -178,16 +204,18 @@ title = "१५ अभ्युपेत्याशुश्रूषा"
 एषां कर्माश्रया भृतिः  ॥ १५।११ ॥
 </details>
 
-<details><summary>मूलम् - १५।११</summary>
+<details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>मूलम्</summary>
 
 भृतकस् त्रिविधो ज्ञेय  
 उत्तमो मध्यमो ऽधमः।  
 शक्ति-भक्त्य्-अनुरूपैः स्याद्  
 एषां कर्माश्रया भृतिः  ॥ १५।११ ॥
 </details>
+</details>
 
-
-<details><summary>विश्वास-प्रस्तुतिः - १५।१२</summary>
+<details open><summary>विश्वास-प्रस्तुतिः - १५.१२ उत्तमस् त्व्</summary>
 
 उत्तमस् त्व् आयुधीयो ऽत्र  
 मध्यमस् तु कृषीवलः।  
@@ -195,16 +223,18 @@ title = "१५ अभ्युपेत्याशुश्रूषा"
 इत्य् एष त्रि-विधो भृतः  ॥ १५।१२ ॥
 </details>
 
-<details><summary>मूलम् - १५।१२</summary>
+<details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>मूलम्</summary>
 
 उत्तमस् त्व् आयुधीयो ऽत्र  
 मध्यमस् तु कृषीवलः।  
 अधमो भार-वाहः स्याद्  
 इत्य् एष त्रि-विधो भृतः  ॥ १५।१२ ॥
 </details>
+</details>
 
-
-<details><summary>विश्वास-प्रस्तुतिः - १५।१३</summary>
+<details open><summary>विश्वास-प्रस्तुतिः - १५.१३ आयुधी तूत्तमः</summary>
 
 आयुधी तूत्तमः प्रोक्तो  
 मध्यमस् तु कृषीवलः।  
@@ -212,16 +242,18 @@ title = "१५ अभ्युपेत्याशुश्रूषा"
 तथा च गृह-कर्म-कृत्  ॥ १५।१३ ॥
 </details>
 
-<details><summary>मूलम् - १५।१३</summary>
+<details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>मूलम्</summary>
 
 आयुधी तूत्तमः प्रोक्तो  
 मध्यमस् तु कृषीवलः।  
 भार-वाहो ऽधमः प्रोक्तस्  
 तथा च गृह-कर्म-कृत्  ॥ १५।१३ ॥
 </details>
+</details>
 
-
-<details><summary>विश्वास-प्रस्तुतिः - १५।१४</summary>
+<details open><summary>विश्वास-प्रस्तुतिः - १५.१४ द्विप्रकारो</summary>
 
 द्वि-प्रकारो भोग-भृतः  
 कृषि-गोजीविनां स्मृतः।  
@@ -229,22 +261,46 @@ title = "१५ अभ्युपेत्याशुश्रूषा"
 स लभेत न संशयः  ॥ १५।१४ ॥
 </details>
 
-<details><summary>मूलम् - १५।१४</summary>
+<details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Jolly</summary>
+
+A servant for a share of the gain is declared to be twofold, either serving a husbandman or an owner of cattle; he shall receive, no doubt, a share of the grain produced, or of the milk.
+</details>
+
+<details><summary>मूलम्</summary>
 
 द्वि-प्रकारो भोग-भृतः  
 कृषि-गोजीविनां स्मृतः।  
 जात-सस्यात् तथा क्षीरात्  
 स लभेत न संशयः  ॥ १५।१४ ॥
 </details>
+</details>
+
+<details open><summary>विश्वास-प्रस्तुतिः - १५.१५ शुभकर्मकरा ह्य्</summary>
 
 शुभ-कर्म-करा ह्य् एते  
 चत्वारः समुदाहृताः।  
 [चत्वारः शिष्यो ऽन्तेवासी  
-भृतकः कर्म-करश् च]  \  
-जधन्य-कर्म-भाजस् तु  # शेषा दासा-स्त्रि-पञ्चकाः  ॥ १५।१५ ॥
+भृतकः कर्म-करश् च]  
+जधन्य-कर्म-भाजस् तु  
+शेषा दासा-स्त्रि-पञ्चकाः  ॥ १५।१५ ॥
+</details>
 
+<details><summary>सर्वाष् टीकाः</summary>
 
-<details><summary>विश्वास-प्रस्तुतिः - १५।१६</summary>
+<details><summary>मूलम्</summary>
+
+शुभ-कर्म-करा ह्य् एते  
+चत्वारः समुदाहृताः।  
+[चत्वारः शिष्यो ऽन्तेवासी  
+भृतकः कर्म-करश् च]  
+जधन्य-कर्म-भाजस् तु  
+शेषा दासा-स्त्रि-पञ्चकाः  ॥ १५।१५ ॥
+</details>
+</details>
+
+<details open><summary>विश्वास-प्रस्तुतिः - १५.१६ कर्मापि</summary>
 
 कर्मापि द्वि-विधं प्रोक्तम्  
 अशुभं शुभम् एव च।  
@@ -252,16 +308,23 @@ title = "१५ अभ्युपेत्याशुश्रूषा"
 शुभं कर्म-करे स्मृतम्  ॥ १५।१६ ॥
 </details>
 
-<details><summary>मूलम् - १५।१६</summary>
+<details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Jolly</summary>
+
+A servant engaged for a day, a month, half a month, a sixmonth, two months, or a year, must do the work which he promised to do, and receives the stipulated fee.
+</details>
+
+<details><summary>मूलम्</summary>
 
 कर्मापि द्वि-विधं प्रोक्तम्  
 अशुभं शुभम् एव च।  
 अशुभं दास-कर्मोक्तं  
 शुभं कर्म-करे स्मृतम्  ॥ १५।१६ ॥
 </details>
+</details>
 
-
-<details><summary>विश्वास-प्रस्तुतिः - १५।१७</summary>
+<details open><summary>विश्वास-प्रस्तुतिः - १५.१७ गृहद्वाराशुचिस्थान</summary>
 
 गृह-द्वाराशुचि-स्थान-  
 रथ्यावस्कर-शोधनम्।  
@@ -269,16 +332,18 @@ title = "१५ अभ्युपेत्याशुश्रूषा"
 विण्मूत्र-ग्रहणोज्झनम्  ॥ १५।१७ ॥
 </details>
 
-<details><summary>मूलम् - १५।१७</summary>
+<details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>मूलम्</summary>
 
 गृह-द्वाराशुचि-स्थान-  
 रथ्यावस्कर-शोधनम्।  
 गृह्याङ्ग-स्पर्शनोच्छिष्ट-  
 विण्मूत्र-ग्रहणोज्झनम्  ॥ १५।१७ ॥
 </details>
+</details>
 
-
-<details><summary>विश्वास-प्रस्तुतिः - १५।१८</summary>
+<details open><summary>विश्वास-प्रस्तुतिः - १५.१८ गच्छतः स्वामिनः</summary>
 
 गच्छतः स्वामिनः स्वाङ्गैर्  
 उपस्थानम् अथान्ततः।  
@@ -286,16 +351,18 @@ title = "१५ अभ्युपेत्याशुश्रूषा"
 शुभम् अन्यद् अतः परम्  ॥ १५।१८ ॥
 </details>
 
-<details><summary>मूलम् - १५।१८</summary>
+<details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>मूलम्</summary>
 
 गच्छतः स्वामिनः स्वाङ्गैर्  
 उपस्थानम् अथान्ततः।  
 अशुभं कर्म विज्ञेयं  
 शुभम् अन्यद् अतः परम्  ॥ १५।१८ ॥
 </details>
+</details>
 
-
-<details><summary>विश्वास-प्रस्तुतिः - १५।१९</summary>
+<details open><summary>विश्वास-प्रस्तुतिः - १५.१९ ततः प्रभृति</summary>
 
 ततः प्रभृति वक्तव्यः  
 स्वाम्य्-अनुग्रह-पालितः।  
@@ -303,16 +370,18 @@ title = "१५ अभ्युपेत्याशुश्रूषा"
 भवत्य् अभिमतः सताम्  ॥ १५।१९ ॥
 </details>
 
-<details><summary>मूलम् - १५।१९</summary>
+<details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>मूलम्</summary>
 
 ततः प्रभृति वक्तव्यः  
 स्वाम्य्-अनुग्रह-पालितः।  
 भोज्यान्नो ऽथ प्रतिग्राह्यो  
 भवत्य् अभिमतः सताम्  ॥ १५।१९ ॥
 </details>
+</details>
 
-
-<details><summary>विश्वास-प्रस्तुतिः - १५।२०</summary>
+<details open><summary>विश्वास-प्रस्तुतिः - १५.२० आविद्याग्रहणाच्</summary>
 
 आविद्या-ग्रहणाच् शिष्यः  
 शुश्रूषेत् प्रयतो गुरुम्।  
@@ -320,16 +389,18 @@ title = "१५ अभ्युपेत्याशुश्रूषा"
 गुरु-पुत्रे तथैव च  ॥ १५।२० ॥
 </details>
 
-<details><summary>मूलम् - १५।२०</summary>
+<details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>मूलम्</summary>
 
 आविद्या-ग्रहणाच् शिष्यः  
 शुश्रूषेत् प्रयतो गुरुम्।  
 तद् वृत्तिर् गुरु-दारेषु  
 गुरु-पुत्रे तथैव च  ॥ १५।२० ॥
 </details>
+</details>
 
-
-<details><summary>विश्वास-प्रस्तुतिः - १५।२१</summary>
+<details open><summary>विश्वास-प्रस्तुतिः - १५.२१ समावृत्तश् च</summary>
 
 समावृत्तश् च गुरवे  
 प्रदाय गुरु-दक्षिणाम्।  
@@ -337,16 +408,18 @@ title = "१५ अभ्युपेत्याशुश्रूषा"
 शिष्य-वृत्तिर् उदाहृतः  ॥ १५।२१ ॥
 </details>
 
-<details><summary>मूलम् - १५।२१</summary>
+<details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>मूलम्</summary>
 
 समावृत्तश् च गुरवे  
 प्रदाय गुरु-दक्षिणाम्।  
 प्रतियाति गृहान् एषा  
 शिष्य-वृत्तिर् उदाहृतः  ॥ १५।२१ ॥
 </details>
+</details>
 
-
-<details><summary>विश्वास-प्रस्तुतिः - १५।२२</summary>
+<details open><summary>विश्वास-प्रस्तुतिः - १५.२२ अत्र पुर्वश्</summary>
 
 अत्र पुर्वश् चतुर्-वर्गो  
 दासत्वान् न विमुच्यते।  
@@ -354,16 +427,18 @@ title = "१५ अभ्युपेत्याशुश्रूषा"
 दास्यम् एषां क्रमागतम्  ॥ १५।२२ ॥
 </details>
 
-<details><summary>मूलम् - १५।२२</summary>
+<details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>मूलम्</summary>
 
 अत्र पुर्वश् चतुर्-वर्गो  
 दासत्वान् न विमुच्यते।  
 प्रसादात् स्वामिनो ऽन्यत्र  
 दास्यम् एषां क्रमागतम्  ॥ १५।२२ ॥
 </details>
+</details>
 
-
-<details><summary>विश्वास-प्रस्तुतिः - १५।२३</summary>
+<details open><summary>विश्वास-प्रस्तुतिः - १५.२३ विक्रीणीते</summary>
 
 विक्रीणीते स्वतन्त्रो यः  
 समात्मानं नराधमः।  
@@ -371,16 +446,18 @@ title = "१५ अभ्युपेत्याशुश्रूषा"
 सो ऽपि दास्यान् न मुच्यते  ॥ १५।२३ ॥
 </details>
 
-<details><summary>मूलम् - १५।२३</summary>
+<details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>मूलम्</summary>
 
 विक्रीणीते स्वतन्त्रो यः  
 समात्मानं नराधमः।  
 स जघन्यतमस् त्व् एषां  
 सो ऽपि दास्यान् न मुच्यते  ॥ १५।२३ ॥
 </details>
+</details>
 
-
-<details><summary>विश्वास-प्रस्तुतिः - १५।२४</summary>
+<details open><summary>विश्वास-प्रस्तुतिः - १५.२४ दासेनोढा</summary>
 
 दासेनोढा त्व[स्व]-दासी या  
 सो ऽपि दासीत्वम् आप्नुयात्।  
@@ -388,16 +465,18 @@ title = "१५ अभ्युपेत्याशुश्रूषा"
 स्वाम्य्-अधीन-प्रभुर् यतः  ॥ १५।२४ ॥
 </details>
 
-<details><summary>मूलम् - १५।२४</summary>
+<details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>मूलम्</summary>
 
 दासेनोढा त्व[स्व]-दासी या  
 सो ऽपि दासीत्वम् आप्नुयात्।  
 यस्माद् भर्ता प्रभुस् तस्याः  
 स्वाम्य्-अधीन-प्रभुर् यतः  ॥ १५।२४ ॥
 </details>
+</details>
 
-
-<details><summary>विश्वास-प्रस्तुतिः - १५।२५</summary>
+<details open><summary>विश्वास-प्रस्तुतिः - १५.२५ दासीसुताश् च</summary>
 
 दासी-सुताश् च ये जाताः  
 तस्याः पत्या परेण वा।  
@@ -405,12 +484,13 @@ title = "१५ अभ्युपेत्याशुश्रूषा"
 न दासीं कारयेत् प्रभुः  ॥ १५।२५ ॥
 </details>
 
-<details><summary>मूलम् - १५।२५</summary>
+<details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>मूलम्</summary>
 
 दासी-सुताश् च ये जाताः  
 तस्याः पत्या परेण वा।  
 उत्पादको यदि स्वामी  
 न दासीं कारयेत् प्रभुः  ॥ १५।२५ ॥
 </details>
-
-  
+</details>

@@ -22,3 +22,8 @@ Formatted for Maharishi University of Management Vedic Literature
 Collection
 
 </details>
+
+<details><summary>Jolly - विस्तारः (द्रष्टुं नोद्यम्)</summary>
+
+J. Jolly, The Institutes of Vishnu, Sacred Books of the East vol. 7, Oxford: Clarendon Press, 1880 ([Pramāṇa (`in.niti.dharma.visnu~en-jolly`)](https://indike.org/pramana/in.niti.dharma.visnu~en-jolly), Public domain (text); sacred-texts.com formatting).
+</details>
