@@ -16,7 +16,7 @@ The word _āśauca_ is formed from śuci (pure) according to Pāṇ. V. 1. 131 [
 
 [^596a]: इगन्ताच्च लघुपूर्वात्। पा. V. 1. 131 (अण् अनुवर्तते)-शुचेर्भावः कर्म वा शौचम् । न शौचमशौचम् ।. This is one way of explaining the word. We may also explain न शुचि अशुचि, अशुचेर्भावः कर्म च आशौचं or अशौचं according to मनः शुचीश्वरक्षेत्रजकुशलनिपुणानाम् । (पा. VII. 3. 30).
 
-[^596b]: जनने मरणे नित्यमाशुच्यमनुधावति। देवल q. by हारलता p. 2; आशुच्यं दशरात्रं तुं सर्वत्राप्यपरे विदुः । देवल q. by शुद्धिप्र. p. 41.
+[^596b]: जनने मरणे नित्यमाशुच्यमनुधावति। देवल q. by हारलता p. 2; आशुच्यं दशरात्रं तु सर्वत्राप्यपरे विदुः । देवल q. by शुद्धिप्र. p. 41.
 [^597]: नाघाहानि वर्धयेयुरिति ह स्माह कौषीतकिः । शां. श्रौ. IV. 15.11. The com. says 'अघशद्वेनात्र मरणमुच्यते। येष्वहःसु सपिण्डमरणं संवृत्तं तान्यघाहानि मरणादारभ्यै करात्रादीनि यानि व्रतैर्व्या॑प्तान्युक्तानि तानि न वर्धयेयुः नाभ्यधिकानि कुर्युः। कर्मानधिकारव्रतैर्न व्याप्नुयुः ।'.
 
 The Mit. on Yāj. III. 1 defines[^598] āśauca as an emergent attribute attaching to a person, which is got rid of by lapse of time or a bath and the like and which is the cause of the positive direction to offer (to a deceased person) piṇḍa, water and the like and of the cessation of Vedic study and other actions. The Mit. adds that āśauca is not merely the absence of the privilege or power to do religious acts, since even those who have incurred impurity (on death &c.) are enjoined to do certain religious acts such as offering water (to the deceased). This definition of the Mit. appears to be an echo of the Garuḍapurāṇa (pretakhaṇḍa) 5. 9 and is probably based on a verse of the work called Saṅgraha. Haradatta[^599] on Gautama 14. 1 states that āśauca may be defined as the absence of the privilege to perform religious acts, unfitness for being one whose food may be partaken of, untouchability and the loss of the privilege to make religious gifts. A comparatively early writer Bhaṭṭācārya[^600], appears to have defined 'śuddhi' as the 'removal of sin' or as 'being fit for performing religious acts'. This was accepted by the Smṛti-candrikā, but rejected by Nandapaṇḍita, commentator of Ṣaḍaśīti (pp. 2-3). Even the Mit. (on Yāj. III. 18) emphasizes that [[āśaucas|āśauca]] has two characteristics, viz. it takes away the privilege of performing [[P269]]religious acts and it renders a person untouchable. The Smṛtimuktāphala follows this.
@@ -43,18 +43,18 @@ In some of the modern vernaculars (such as Marathi) the word 'sūtaka' is used i
 
 [^602]: आशौचं द्विविधं कर्मानधिकारलक्षणं स्पृश्यत्वलक्षणं च । स्मृतिमु. (p. 477).
 
-[^603]: तदाहुर्य आहिताग्निर्यदि सूतकान्नं प्राश्नीयाका तत्र प्रायश्चित्तिरिति। सोऽग्नये तन्तुमतेऽष्टाकपालं पुरोडाशं निर्वपेत्तस्य याज्यानुवाक्ये तन्तुं तन्वन्रजसो भानुमान्वह्याक्षानहो नह्यतनोत सोम्या इति। आहुतिं वाहवनीये जुहुयादग्नये तन्तुमते स्वाहेति । ऐ. बा. 32. 8. तन्तुं तन्वन is Ṛg. x. 53 6 and अक्षानहा is Ṛg. x. 53. 7.
+[^603]: तदाहुर्य आहिताग्निर्यदि सूतकान्नं प्राश्नीयात्का तत्र प्रायश्चित्तिरिति। सोऽग्नये तन्तुमतेऽष्टाकपालं पुरोडाशं निर्वपेत्तस्य याज्यानुवाक्ये तन्तुं तन्वन् रजसो भानुमान्वह्याक्षानहो नह्यतनोत सोम्या इति। आहुतिं वाहवनीये जुहुयादग्नये तन्तुमते स्वाहेति । ऐ. ब्रा. 32. 8. तन्तुं तन्वन is Ṛg. X. 53. 6 and अक्षानहा is Ṛg. X. 53. 7.
 
-[^604]: सूतके कर्मणां त्यागः सन्ध्यादीनां विधीयते । होमः श्रौतस्तु कर्तव्यः शुष्कान्नेनापि वा फलैः॥ गोभिलस्मृति called छन्दोगपरिशिष्ट q. by हारलता p.6, शु, को. and श्राद्धप्र. p. 83.
+[^604]: सूतके कर्मणां त्यागः सन्ध्यादीनां विधीयते । होमः श्रौतस्तु कर्तव्यः शुष्कान्नेनापि वा फलैः॥ गोभिलस्मृति called छन्दोगपरिशिष्ट q. by हारलता p.6, शु. कौ. and श्राद्धप्र. p. 83.
 
-[^605]: सूतकं तु प्रवक्ष्यामि जन्ममृत्युनिमित्तकम् । यावज्जीवं तृतीयं तु यथावदनुपूर्वशः॥ दक्ष. VI. 1; अस्थ्नामलाभे पार्णानि शकलान्युक्तयावृता। भर्जयेदस्थिसंख्यानि ततः प्रभृति सूतकम् ॥ गोभिल III. 48. The 4th pada of the latter is q. by हारलता p.2.
+[^605]: सूतकं तु प्रवक्ष्यामि जन्ममृत्युनिमित्तकम् । यावज्जीवं तृतीयं तु यथावदनुपूर्वशः॥ दक्ष. VI. 1; अस्थ्नामलाभे पार्णानि शकलान्युक्तयावृता। भर्जयेदस्थिसंख्यानि ततः प्रभृति सूतकम् ॥ गोभिल III. 48. The 4th pada of the latter is q. by हारलता p. 2.
 
 A question arises why birth and death should cause impurity to the members of the family or to relatives. Only a [[P270]]few have to say anything on this question. Hārīta says: 
 
 > the family incurs death impurity because by death the family feels overwhelmed (or frustrated), while when a new life appears the family increases (and there is gratification or joy)[^606].
 
 
-[^606]: अस्य च कुलव्यापित्वे कारणमाह हारीतः । प्रेताभिभूतत्वाच् छावम् आशौचं, जीवे वृद्धि-योगेन कुलस्य भवति । इति । जायमान-म्रियमाण्योः सम्बन्धिनां सन्तोष-दाऽसन्तोषदाभ्यां वृद्धिक्षय-योगाद् वा कुल-व्याप्य् आशौचं भवतीत्यर्थः। शुद्धिचन्द्रिका on षडशीति p.4. The स्मृतिच. (आशौच) P.11 reads somewhat differently “नन्वघरूपाशौचं सपिण्डव्यतिरिक्तानां न भवति कारणाभावादित्याशङ्क्याह हारीतः 'प्रेताभिभूतत्वाच्छावाशौचं जाते वृद्धियोगेन केनेति मीमांसन्ते नाभ्यच्छिन्नकालानामुच्छेदभूयस्त्वाच्च कुलस्याशोचं भवति। इति । ."
+[^606]: अस्य च कुलव्यापित्वे कारणमाह हारीतः । प्रेताभिभूतत्वाच् छावम् आशौचं, जीवे वृद्धि-योगेन कुलस्य भवति । इति । जायमान-म्रियमाण्योः सम्बन्धिनां सन्तोष-दाऽसन्तोषदाभ्यां वृद्धिक्षय-योगाद् वा कुल-व्याप्य् आशौचं भवतीत्यर्थः। शुद्धिचन्द्रिका on षडशीति p. 4. The स्मृतिच. (आशौच) p. 11 reads somewhat differently “नन्वघरूपाशौचं सपिण्डव्यतिरिक्तानां न भवति कारणाभावादित्याशङ्क्याह हारीतः 'प्रेताभिभूतत्वाच्छावाशौचं जाते वृद्धियोगेन केनेति मीमांसन्ते नाभ्यच्छिन्नकालानामुच्छेदभूयस्त्वाच्च कुलस्याशोचं भवति। इति ।"
 
 
 ### Conflict of smṛtis on āśauca
@@ -82,9 +82,9 @@ Another example of the dependence of the days of impurity on the caste of the de
 
 
 
-[^607a]: त्रिरात्रेण विशुध्येत योऽग्निवेदसमन्वितः। पञ्चाहेनाग्निहीनस्तु दशाहाद् बाह्मणब्रुवः॥ बृहस्पति पू. by कल्प० (शुद्धि) p.4, हारलता p. 5 and शु को. p.7. अङ्गिरस defines ब्राह्मणब्रुव as 'गर्भाधानादिसंस्कारैर्युक्तश्च नियमव्रतैः । नाध्यापयति नाधीते विज्ञेयो ब्राह्मणब्रुवः॥'.
+[^607a]: त्रिरात्रेण विशुध्येत योऽग्निवेदसमन्वितः। पञ्चाहेनाग्निहीनस्तु दशाहाद् बाह्मणब्रुवः॥ बृहस्पति पू. by कल्प० (शुद्धि) p. 4, हारलता p. 5 and शु. कौ. p. 7. अङ्गिरस defines ब्राह्मणब्रुव as 'गर्भाधानादिसंस्कारैर्युक्तश्च नियमव्रतैः । नाध्यापयति नाधीते विज्ञेयो ब्राह्मणब्रुवः॥'.
 
-[^608]:  On न वर्धयेदघाहानि (मनु. V. 84) कुल्लूक comments: यस्य तु वृत्तस्त्राध्यायाद्यपेक्षया पूर्वमर्वाक्संचयनादस्थ्नाम्-इत्याद्याशौचसङ्कोच उक्तः स निष्कर्मा सुखमासिष्ये इति बुद्धया नाशौचदिनानि दशाहादिरूपतया वर्धयेत्संकुचिताशौचदिनेष्वपि ।
+[^608]:  On न वर्धयेदघाहानि (मनु. V. 84) कुल्लूक comments: यस्य तु वृत्तस्वाध्यायाद्यपेक्षया पूर्वमर्वाक्संचयनादस्थ्नाम्-इत्याद्याशौचसङ्कोच उक्तः स निष्कर्मा सुखमासिष्ये इति बुद्धया नाशौचदिनानि दशाहादिरूपतया वर्धयेत्संकुचिताशौचदिनेष्वपि ।
 
 [^609]: अङ्गिरास्त्वाह सर्वेषामेव वर्णानां सूतके मृतके तथा। दशाहाच्छुद्धिरेतेषमिति शातातपोऽब्रवीत् ॥ मिता. on या. III, 22.
 
@@ -101,12 +101,12 @@ The Nirṇayasindhu (p. 517) remarks that what Vijñāneśvara said is not now (
 
 [^610]: यत्पुनः स्मृत्यन्तरवचनम्-चतुर्थे दशरात्रं स्यात्षण्निशाः पुंसि पञ्चमे। षष्ठे चतुरहाच्छुद्धिः सप्तमे त्वहरेव तु॥ इति तद्विगीतत्वान्नादरणीयम् । यद्यप्यविगीतं तथापि मधुपर्काङ्गपश्चालम्भनवल्लोकविद्विष्टत्वान्नानुष्ठेयम्। अस्वर्ग्ये लोकविद्विष्टं धर्म्यमप्याचरेन्न तु-इति मनुस्मरणात् । मिता. on या. III. 18. अस्वर्ग्ये० is the latter half of या. I. 156.
 
-[^611]: यत्तु विज्ञानेश्वरेणोक्तं ऊनद्विवर्ष उभयोः सूतकं मातुरेव हीति याज्ञवल्क्योक्तिः गर्भस्थे प्रेते मातुर्दशाहं जात उभयोः कृते नाम्नि सोदराणां च इति पैङ्गयोक्तेश्च पित्रोः सोदराणां च दशाहमस्पृश्यत्वमिति *तन्नेदानीं प्रचरति* । अत एव स्मृत्यर्थसारे तन्नादृतम्। निर्णयसिन्धु p. 517. The स्मृत्यर्थसार (p. 80 ) states 'अनुपनीतमरणे मातापित्रोर्दशाहाशौचपक्षोऽनादृतः ।'
+[^611]: यत्तु विज्ञानेश्वरेणोक्तं ऊनद्विवर्ष उभयोः सूतकं मातुरेव हीति याज्ञवल्क्योक्तिः गर्भस्थे प्रेते मातुर्दशाहं जात उभयोः कृते नाम्नि सोदराणां च इति पैङ्गयोक्तेश्च पित्रोः सोदराणां च दशाहमस्पृश्यत्वमिति *तन्नेदानीं प्रचरति* । अत एव स्मृत्यर्थसारे तन्नादृतम्। निर्णयसिन्धु p. 517. The स्मृत्यर्थसार (p. 80) states 'अनुपनीतमरणे मातापित्रोर्दशाहाशौचपक्षोऽनादृतः ।'
 
 ### Works on āśauca
 In view of the above-mentioned circumstances no useful purpose would be served by setting out in detail the varying dicta of the smṛtis, Purāṇas[^612] and the digests upon the several matters that fall to be treated under āśauca. Digests on this subject are too numerous to mention. The following printed ones and a few mss. have been made use of in preparing the following account. In the first place, there are several works that deal with this subject in verse. 
 
-[^612]: Several among the Purāṇas devote considerable space to āśauca. For example, the Kūrma (Uttarārdha Chap. 23), Lingapurāṇa (Purvārdha Chapter 89. 77-92), Garuḍapurāṇa (Pretakhaṇḍa Chap. 5), Agnipurāṇa (Chapters 157-158), Vāmana (14.96-102) do so. In the Garuḍapurāṇa n (Pretakhaṇḍa 5) several verses are taken from Yājñavalkya, Manu and others smṛtis.
+[^612]: Several among the Purāṇas devote considerable space to āśauca. For example, the Kūrma (Uttarārdha Chap. 23), Lingapurāṇa (Purvārdha Chapter 89. 77-92), Garuḍapurāṇa (Pretakhaṇḍa Chap. 5), Agnipurāṇa (Chapters 157-158), Vāmana (14.96-102) do so. In the Garuḍapurāṇa (Pretakhaṇḍa 5) several verses are taken from Yājñavalkya, Manu and other smṛtis.
 
 The Aśaucāṣṭaka attributed to Vararuci (published in the Trivandrum series) with a [[P273]]commentary by an anonymous writer that names the bhāṣya of Maskarin on Gautama-dharmasūtra (on p. 35) deals with the subject in eight _sragdharā_ verses.
 
@@ -148,7 +148,7 @@ These words are not to be taken literally; what is meant is that such a man is t
 
 [^613]: सद्यःशौचं तथैकाहस्त्र्यहश्चतुरहस्तथा। षड्दशद्वादशाहाश्च पक्षो मासस्तथैव च ॥ मरणान्तं तथा चान्यद् दश पक्षास्तु सूतके। दक्ष VI. 2-3, referred to by विश्वरूप on या. III. 30 and q. by कल्प० (on शुद्धि) p. 5, अपरार्क p. 894, परा. मा. I, 2. p. 207.
 
-[^614]: अस्मात्वा चाप्यत्वा च ह्यदत्त्वा ये भुञ्जते । एवंविधानां सर्वेषां यावज्जीवं तु सूतकम् ॥ व्याधितस्य कदर्यस्य ऋणग्रस्तस्य सर्वदा। क्रियाहीनस्य मूर्खस्य स्त्रीजितस्य विशेषतः। ध्यसनासक्तचित्तस्य पराधीनस्य नित्यशः। श्रद्धात्यागविहीनस्य भस्मान्तं सूतकं भवेत्॥ दक्ष VI. 8-10 q. by विश्वरूप on या. III. 30, कल्प० (on शुद्धि) p. 15, हारलता p. 14, अपरार्क p. 895. The last verse of षडशीति is to the same effect as the first verse quotes above. The कूर्म (उत्त.) 23. 9 provides 'क्रियाहीनस्य मूर्खस्य महारोगिण एव च यथेष्टाचरणस्येह मरणान्तमशौचकम् ॥' q. by हारलता p. 15.
+[^614]: अस्मात्वा चाप्यत्वा च ह्यदत्त्वा ये भुञ्जते । एवंविधानां सर्वेषां यावज्जीवं तु सूतकम् ॥ व्याधितस्य कदर्यस्य ऋणग्रस्तस्य सर्वदा। क्रियाहीनस्य मूर्खस्य स्त्रीजितस्य विशेषतः। व्यसनासक्तचित्तस्य पराधीनस्य नित्यशः। श्रद्धात्यागविहीनस्य भस्मान्तं सूतकं भवेत्॥ दक्ष VI. 8-10 q. by विश्वरूप on या. III. 30, कल्प० (on शुद्धि) p. 15, हारलता p. 14, अपरार्क p. 895. The last verse of षडशीति is to the same effect as the first verse quoted above. The कूर्म (उत्त.) 23. 9 provides 'क्रियाहीनस्य मूर्खस्य महारोगिण एव च यथेष्टाचरणस्येह मरणान्तमशौचकम् ॥' q. by हारलता p. 15.
 
 ### Impurity on birth
 We shall now turn to the impurity on birth.
@@ -170,13 +170,13 @@ The mother is untouchable for ten days on birth, still-birth or abortion in 7th,
 
 [^615]: अजनि वै ते पुत्रो यजस्व माऽनेनेति । स होवाच यदा वै पशुनिर्दशो भवत्यथ स मेध्यो भवति । ऐ. बा 33.2; तस्माद्वत्सं जातं दशरात्रीर्म दुहन्ति । ते. बा. II. 1.1.3.
 
-[^616]: आचतुर्थाद्भवेत्स्रावः पातः पञ्चमषष्ठयोः। अत ऊर्ध्व प्रसूतिः स्याद् दशाहं सूतकं भवेत् ॥ स्रावे मातुस्त्रिरात्रं स्यात्सपिण्डाशौचवर्जनम्॥ पाते मातुर्यथामासं पित्रादीनां दिनत्रयम् ॥ मरीचि q. by मिता. on या. III. 20, हरदत्त on गौ. 14.15, स्मृतिच. (आशौच) p. 4. The first is पराशर III. 16 and is quoted as such in शुद्धिप्र. p. 16.
+[^616]: आचतुर्थाद्भवेत्स्रावः पातः पञ्चमषष्ठयोः। अत ऊर्ध्व प्रसूतिः स्याद् दशाहं सूतकं भवेत् ॥ स्रावे मातुस्त्रिरात्रं स्यात्सपिण्डाशौचवर्जनम्। पाते मातुर्यथामासं पित्रादीनां दिनत्रयम् ॥ मरीचि q. by मिता. on या. III. 20, हरदत्त on गौ. 14.15, स्मृतिच. (आशौच) p. 4. The first is पराशर III. 16 and is quoted as such in शुद्धिप्र. p. 16.
 
-[^617]: Vide H. of Dh. vol. II, pp. 452-455 for the meaning of sapiṇḍa and samānodaka (H. of Dh, vol. III. pp. 752-753). These words mean in this section generally (unless otherwise expressly stated) persons descended from a common male ancestor through unbroken male descents.
+[^617]: Vide H. of Dh. vol. II, pp. 452-455 for the meaning of sapiṇḍa and samānodaka (H. of Dh, vol. III. pp. 752-753). These words mean in this section generally (unless otherwise expressly stated) persons descended from a common male ancestor through unbroken male descent.
 
 In ancient times there were several differing views about _jananāśauca_ for the father as vouched for by Baud[^618] Dh. S. I. 5. 125-128.
 
-[^618]: जनने तावन् मातापित्रोर् दशाहम् आशौचम् । मातुर् इत्येके। तत्-परिहरणात् । पितुर् इत्य् अपरे - शुक्रप्राधान्यात् । अयोनिजा ह्य् अपि पुत्राः श्रूयन्ते मातापित्रोरेव तु संसर्ग-स्रामाभ्वात् । बौ.ध.सू. 1. 5. 125-128 q. by स्मृतिच. (आशौच) p. 9.
+[^618]: जनने तावन् मातापित्रोर् दशाहम् आशौचम् । मातुर् इत्येके। तत्परिहरणात् । पितुर् इत्य् अपरे - शुक्रप्राधान्यात् । अयोनिजा ह्य् अपि पुत्राः श्रूयन्ते मातापित्रोरेव तु संसर्गसामर्थ्यात् । बौ.ध.सू. I. 5. 125-128 q. by स्मृतिच. (आशौच) p. 9.
 
 
 Although a woman [[P276]]becomes touchable in ten days after delivery she is not fit to take part in religious rites for 20 days after she becomes touchable (i. e. 30 days from birth ) if she gave birth to a son but for 30 days (i.e. 40 days from birth) if a daughter was born[^619]. Women of all varṇas become pure (i.e. touchable) ten days after delivery--says Pracetas[^620]. Devala states that there is no āśauca on the ground of birth when the period of (ten or twelve ) days has expired[^621]. 
@@ -232,9 +232,9 @@ We should now turn to āśauca on death. Here again there is no unanimity and th
 - If the married daughter hears of the death of the parents or step-mother at a time more than ten days after the death or within one year she has to observe āśauca for a pakṣiṇī. 
 - If a brother whose upanayana has been performed dies at his married sister's house or _vice versa_, āśauca has to be observed for three days by them, but if they do not die at each other's house but in a different one [[P279]]then the āśauca is for a pakṣiṇī and if the death occurs in another village then there is āśauca only for one day.
 
-[^625]: Gaut, Dh. S. 14.17 (श्रुत्वा चोर्ध्वे दशम्याः पक्षिणीम् ), Manu. IV. 97 and V. 81 employ the word पक्षिणी. हरदत्त explains 'अहर्द्वयमध्यगता रात्रिः पक्षिणी रात्रिर्द्वयमध्यगतमहर्वा '. The अमरकोश gives only the first meaning 'आगामिवर्तमानाहर्युक्तायां निशि पक्षिणी'. The शद्धिप्रकाश p. 36 remarks 'द्वावह्नावेकरात्रिश्च पक्षिणीत्यभिधीयते इति भदृनारायणधृतवचनात् । पक्षतुल्यौ दिवसौ पार्श्वयोः स्त इति पक्षिणी रात्रिरिति '।
+[^625]: Gaut, Dh. S. 14.17 (श्रुत्वा चोर्ध्वे दशम्याः पक्षिणीम् ), Manu. IV. 97 and V. 81 employ the word पक्षिणी. हरदत्त explains 'अहर्द्वयमध्यगता रात्रिः पक्षिणी रात्रिर्द्वयमध्यगतमहर्वा '. The अमरकोश gives only the first meaning 'आगामिवर्तमानाहर्युक्तायां निशि पक्षिणी'. The शुद्धिप्रकाश p. 36 remarks 'द्वावह्नावेकरात्रिश्च पक्षिणीत्यभिधीयते इति भद्रनारायणधृतवचनात् । पक्षतुल्यौ दिवसौ पार्श्वयोः स्त इति पक्षिणी रात्रिरिति '।
 
-[^626]: स्त्रीणां विवाह संस्कारः। संस्कृतासु स्त्रीषु नाशौचं भवति पितृपक्षे। ततप्रसवमरणे चेत्पितृगृहे स्यातां तदैकरात्रं त्रिरात्रं च। विष्णुधर्मसूत्र 22. 32-34.
+[^626]: स्त्रीणां विवाहः संस्कारः। संस्कृतासु स्त्रीषु नाशौचं भवति पितृपक्षे। तत्प्रसवमरणे चेत्पितृगृहे स्यातां तदैकरात्रं त्रिरात्रं च। विष्णुधर्मसूत्र 22. 32-34.
 
 
 - The same rules apply to step-brothers and step-sisters and also among sisters. 
@@ -270,7 +270,7 @@ In all these matters the general rule is that a male whose upanayana had been pe
 
 These rules apply if the son adopted is not a sapiṇḍa or samānodaka of the adopter, when he was in his family of birth. But if a sagotra sapiṇḍa or a samānodaka be adopted, then the āśauca is for ten or three days respectively.
 
-[^627]: The bandhus are of three kinds, आत्मबन्धु, पितृबन्धु and मातृबन्धु, In three verses variously attributed to Baudhāyana or Śatātapa three illustrations of each of the three kinds of bandhus are given. आत्मपितृष्वसुः पुत्रा आत्ममातृष्वसुः सुताः। आत्ममातुलपुत्राश्च विज्ञेयां आत्मबान्धवाः ॥ पितुः पितृष्वसुः पुत्राः पितुर्मातृष्वसुः सुताः । पितृर्मातुलपुत्राश्च विज्ञेयाः पितृबान्धवाः। मातुः पितृष्वसुः पुत्रा मातुर्मातुष्वसुः सुताः । मातुर्मातुलपुत्राश्च विज्ञेयाः मातृबान्धवाः॥ q. by the मिता. on या. II. 135, व्यव.नि. p. 455, परा. मा. III. p. 528, मद. पा. p. 674. For further details, vide H. of Dh, vol. III. pp. 754-762.
+[^627]: The bandhus are of three kinds, आत्मबन्धु, पितृबन्धु and मातृबन्धु, In three verses variously attributed to Baudhāyana or Śatātapa three illustrations of each of the three kinds of bandhus are given. आत्मपितृष्वसुः पुत्रा आत्ममातृष्वसुः सुताः। आत्ममातुलपुत्राश्च विज्ञेयां आत्मबान्धवाः ॥ पितुः पितृष्वसुः पुत्राः पितुर्मातृष्वसुः सुताः । पितुर्मातुलपुत्राश्च विज्ञेयाः पितृबान्धवाः। मातुः पितृष्वसुः पुत्रा मातुर्मातुष्वसुः सुताः । मातुर्मातुलपुत्राश्च विज्ञेयाः मातृबान्धवाः॥ q. by the मिता. on या. II. 135, व्यव. नि. p. 455, परा. मा. III. p. 528, मद. पा. p. 674. For further details, vide H. of Dh. vol. III. pp. 754-762.
 
 - If one's _ācārya_[^628] dies, the pupil has to observe āśauca for three days, but only one day if he dies in another village (Gautama 14, 26, 52, Manu V. 80).
 - On the death of the _ācārya's_ wife or son the āśauca is for one day[^629]. 
@@ -284,7 +284,7 @@ These provisions about āśauca on the death of the ācārya and ṛtvik who wer
 - Conversely, a yati and brahmacārin have to observe no āśauca. Manu V. 82, Yāj. III. 25, Viṣṇu 22. 45, 
 - Śaṅkha 15. 15 provide that on the death of the ruler of the country in which one resides one has to observe āśauca up till [[P282]]the coming of the day or night next to that on which the king dies[^631].
 
-[^628]: An ācārya is defined by Manu II. 140 as one who performs the upanayapa of his pupil and teaches him the Veda together with the Kalpasūtra and Upaniṣads. Ṛtvik is defined by Manu II. 143 as one who is chosen for the performance of Agnyādheya, the _pākayajñas_ and the solemn sacrifices like Agniṣṭoma.
+[^628]: An ācārya is defined by Manu II. 140 as one who performs the upanayana of his pupil and teaches him the Veda together with the Kalpasūtra and Upaniṣads. Ṛtvik is defined by Manu II. 143 as one who is chosen for the performance of Agnyādheya, the _pākayajñas_ and the solemn sacrifices like Agniṣṭoma.
 
 [^629]: आचार्य-पत्नी-पुत्रोपाध्याय-मातुल-श्वशुर-श्वशुर्य-सहाध्यायि-शिष्येष्व् अतीतेष्व् एकरात्रेण । विष्णुधर्मसूत्र 22. 44. श्वशुर्य means wife's brother, Manu (V. 80-81 ) prescribes three days' āśauca on the death of the ācārya, his wife and son, and śrotriya. Gaut. 14.26 does the same.
 
@@ -321,7 +321,7 @@ Similarly, there is no atikrāntāśauca with reference to the āśauca for thre
 
 [^635]: जन्मन्यतिक्रान्ताशौचं सपिण्डानां नास्तीति गम्यते। पितुस्तु निदेशेऽपि जनने स्नानमस्त्येव श्रुत्वा पुत्रस्य जन्म च इति वचनात्। एतच्च पुत्रग्रहणं जन्मनि सपिण्डाना. मतिक्रान्ताशौचं नास्तीति ज्ञापकम्। अन्यथा 'निर्दशं ज्ञातिमरणं श्रुत्वा जन् च निदर्शम् । इत्येवावक्ष्यत्। न चोक्तम् । मिता. on या. III. 21 (latter half ).
 
-[^636]: तथा च वृद्धवसिष्ठः। मासत्रये त्रिरात्रं स्यात्षण्मासे पक्षिणी तथा। अहस्तु नवमादर्वागूर्ध्वे स्नानेन शुध्यति ॥ इति । एतच्च मातापितृव्यतिरिक्तविषयम् ।...संवत्सरादूर्ध्वमपि प्रेतकार्यमाशौचदानादिकं कार्ये न पुनः स्नानमात्राच्छुद्धिरित्यर्थे । मिता on या. III/21 (latter half). The परा. मा. I. 2. p. 232 quotes a similar verse of देवल 'आत्रिपक्षात् त्रिरात्रं स्यात्षण्मासात् पक्षिणी ततः । परमेकाहमा वर्षादूर्ध्वे स्नातो विशुध्यति ॥ इति । The षडशीति (34) includes the verse of वृद्धवसिष्ठ, The verse मासत्रये occurs in Laghu-Āśvalāyana--smṛti 20.86.
+[^636]: तथा च वृद्धवसिष्ठः। मासत्रये त्रिरात्रं स्यात्षण्मासे पक्षिणी तथा। अहस्तु नवमादर्वागूर्ध्वे स्नानेन शुध्यति ॥ इति । एतच्च मातापितृव्यतिरिक्तविषयम् ।...संवत्सरादूर्ध्वमपि प्रेतकार्यमाशौचदानादिकं कार्ये न पुनः स्नानमात्राच्छुद्धिरित्यर्थे । मिता. on या. III. 21 (latter half). The परा. मा. I. 2. p. 232 quotes a similar verse of देवल 'आत्रिपक्षात् त्रिरात्रं स्यात्षण्मासात् पक्षिणी ततः । परमेकाहमा वर्षादूर्ध्वे स्नातो विशुध्यति ॥ इति । The षडशीति (34) includes the verse of वृद्धवसिष्ठ, The verse मासत्रये occurs in Laghu-Āśvalāyana-smṛti 20.86.
 
 ### Aśauca if death in another country
 
@@ -334,9 +334,9 @@ In the latter case the sapiṇḍas coming to hear of the death after ten days b
 
 [^638]: ज्ञातिमृत्यौ यदाशौचं दशाहात्तु बहिः श्रुतौ। एकदेश इदं प्रोक्तं स्नात्वा देशान्तरे शुचिः ॥ षडशीति 35.
 
-[^639]: देशान्तरलक्षणं च बृहस्पतिनोक्तम् । महानद्यन्तरं यत्र गिरिर्वा व्यवधायकः । वाचो यत्र विभिद्यन्ते तद्देशान्तरमुच्यते॥ देशान्तरं वदन्त्येके षष्टियोजनमायतम् । चत्वारिंशद्धदन्त्यन्ये त्रिंशदन्ये तथैव च ॥ इति । मिता. on या. III. 21. The first verse is ascribed to वृद्धमनु by अपरार्क P. 905, स्मृतिच. (आशौच) p. 52 and to बृहन्मनु by शुद्धिप्र. p. 51. The स्मृतिच. p. 53 adds one more verse and शुद्धिप्र. p. 51 and the com. on षडशीति 37 add the same and another half verse from बृहन्मनु viz. देशनाम नदीभेदो निकटे यत्र वै भवेत्। तेन देशान्तरं प्रोक्तं स्वयमेव स्वयम्भुवा ॥ दशरात्रण या वार्ता यत्र न श्रूयतेऽर्थवा।; लध्वाश्वलायन 20.87 is पर्वतश्च (स्य?) महानद्या व्यवधानं भवेद्यदि । त्रिंशद्योजनदूरं वा सद्यःस्नानेन शुध्यति ॥
+[^639]: देशान्तरलक्षणं च बृहस्पतिनोक्तम् । महानद्यन्तरं यत्र गिरिर्वा व्यवधायकः । वाचो यत्र विभिद्यन्ते तद्देशान्तरमुच्यते॥ देशान्तरं वदन्त्येके षष्टियोजनमायतम् । चत्वारिंशद्धदन्त्यन्ये त्रिंशदन्ये तथैव च ॥ इति । मिता. on या. III. 21. The first verse is ascribed to वृद्धमनु by अपरार्क p. 905, स्मृतिच. (आशौच) p. 52 and to बृहन्मनु by शुद्धिप्र. p. 51. The स्मृतिच. p. 53 adds one more verse and शुद्धिप्र. p. 51 and the com. on षडशीति 37 add the same and another half verse from बृहन्मनु viz. देशनाम नदीभेदो निकटे यत्र वै भवेत्। तेन देशान्तरं प्रोक्तं स्वयमेव स्वयम्भुवा ॥ दशरात्रण या वार्ता यत्र न श्रूयतेऽर्थवा।; लध्वाश्वलायन 20.87 is पर्वतश्च (स्य?) महानद्या व्यवधानं भवेद्यदि । त्रिंशद्योजनदूरं वा सद्यःस्नानेन शुध्यति ॥
 
-[^640]: एतेषां च पक्षाणां देशपरिग्रहेण व्यवस्था। शुद्धिविवेके तु षष्टियोजनान्तरत्वं तदम्यन्तरेपि भाषाभेदगिरिमहानदीव्यवधानानि चेति लक्षणद्वयमेव निष्कर्षेणोक्तम् । रघुनाथ on त्रिशच्छोकी verse 6 p. 29.
+[^640]: एतेषां च पक्षाणां देशपरिग्रहेण व्यवस्था। शुद्धिविवेके तु षष्टियोजनान्तरत्वं तदभ्यन्तरेपि भाषाभेदगिरिमहानदीव्यवधानानि चेति लक्षणद्वयमेव निष्कर्षेणोक्तम् । रघुनाथ on त्रिशच्छोकी verse 6 p. 29.
 
 
 The Smṛtyarthasāra[^641] avers that deśāntara is differently described in the Smṛtis, Purāṇas and the works on tirthas. For yojana, vide H. of Dh. vol. III n. 185 pp. 145-146.
@@ -347,7 +347,7 @@ It is provided in the Gṛhya kārikas, the Smṛtyarthasāra (p. 94), Dharmasin
 
 [^641]: देशान्तरमनेकधा स्मृतं स्मृतिपुराणतीर्थकल्पेषु। स्मृत्यर्थसार p. 90.
 
-[^642]: देशान्तरगतस्य तु जीवद्वार्तानाकर्णने विशेषो गृह्यकारिकायाम् । दूरदेशान्तरगते जीवद्वार्तो पुनः पुनः । इतस्ततः समन्विच्छेत्पर्यालोच्य गतागतैः ॥ तस्यामश्रूयमाणायां वयःकालविशेषतः । तस्य पूर्ववयस्कस्य विंशत्यब्दोर्ध्वतः क्रिया॥ ऊर्ध्वे पञ्चदशाब्दात्तु मध्यमे वयसि स्मृता॥ चान्द्रायणत्रयं कृत्वा त्रिंशत्कृच्छ्राणि वा सुतैः। कुशैः प्रतिकृति तस्य दग्ध्वाशौचादिकाः क्रियाः॥ कार्या इति शेषः । रघुनाथ's com, on त्रिंशच्छ्लोकी verse 15 p. 97.
+[^642]: देशान्तरगतस्य तु जीवद्वार्तानाकर्णने विशेषो गृह्यकारिकायाम् । दूरदेशान्तरगते जीवद्वार्ता पुनः पुनः । इतस्ततः समन्विच्छेत्पर्यालोच्य गतागतैः ॥ तस्यामश्रूयमाणायां वयःकालविशेषतः । तस्य पूर्ववयस्कस्य विंशत्यब्दोर्ध्वतः क्रिया॥ ऊर्ध्वे पञ्चदशाब्दात्तु मध्यमे वयसि स्मृता॥ चान्द्रायणत्रयं कृत्वा त्रिंशत्कृच्छ्राणि वा सुतैः। कुशैः प्रतिकृतिं तस्य दग्ध्वाशौचादिकाः क्रियाः॥ कार्या इति शेषः । रघुनाथ's com. on त्रिंशच्छ्लोकी verse 15 p. 97.
 
 ### Summary of rules on āśauca
 
@@ -372,7 +372,7 @@ If a person is born or died at night or news thereof is received at night, a que
 
 [^643]: शिलोञ्छायाचितैर्जीवन सद्यः शुध्येद् द्विजोत्तमः। संग्रहकार q, by परा मा. I. 2. p. 216. For शिलोञ्छवृत्ति vide मनु X. 112 and या. I. 128.
 
-[^643a]: रात्रौ जननमरणे रात्रौ मरणज्ञाने वा रात्रिं त्रिभागां कृत्वा प्रथमभागद्वये पूर्वदिनं तृतीयभागे उत्तरदिनमारभ्याशौचम् । यद्वार्धरात्रात् प्राक् पूर्वदिनं परतः परादितम् । अत्र देशाचारादिना व्यवस्था। धर्मसिन्धु p. 435. This view is based on Verses of पारस्कर and काश्यप 'अर्धरात्रादस्ताच्चेत्सूतके मृतके तथा। पूर्वमेव दिनं ग्राह्यमूर्ध्वे चेदुत्तरेऽहनि॥ रात्रिं कुर्यात्त्रिभागां तु द्वौ भागौ पूर्ववासरः। उत्तरांशः परदिनं जातेषु च मृतेषु च॥ पारस्कर q. by स्मृतिच.(आशौच) pp. 118-119,
+[^643a]: रात्रौ जननमरणे रात्रौ मरणज्ञाने वा रात्रिं त्रिभागां कृत्वा प्रथमभागद्वये पूर्वदिनं तृतीयभागे उत्तरदिनमारभ्याशौचम् । यद्वार्धरात्रात् प्राक् पूर्वदिनं परतः परादितम् । अत्र देशाचारादिना व्यवस्था। धर्मसिन्धु p. 435. This view is based on verses of पारस्कर and काश्यप 'अर्धरात्रादस्ताच्चेत्सूतके मृतके तथा। पूर्वमेव दिनं ग्राह्यमूर्ध्वे चेदुत्तरेऽहनि॥ रात्रिं कुर्यात्त्रिभागां तु द्वौ भागौ पूर्ववासरः। उत्तरांशः परदिनं जातेषु च मृतेषु च॥ पारस्कर q. by स्मृतिच.(आशौच) pp. 118-119,
 
 #### Inter-caste cases
 Several rules are mentioned in the smṛtis about the periods of āśauca for the relatives of higher castes when they marry women of lower varṇas (i.e. when there are anuloma marriages). For example, Dakṣa VI. 12 says that if a brāhmaṇa has married wives of the four varṇas, then the impurity on the delivery or death of these women respectively lasts for 10, 6, 3 or 1 day. Viṣṇu Dh. S. (22. 22-24) provides that when a kśatriya has sapiṇḍas of the vaiśya or śūdra varṇa the āśauca on the birth and death of these lasts for six or three days, if a vaiśya has a śūdra as sapiṇḍa then impurity is removed after six days. But when people of lower varṇas have sapiṇḍas of higher varṇas then impurity on birth and death ceases when the impurity of the higher varṇa sapiṇḍas ceases. Laghu-Hārīta 84 (= Āpastambasmṛti IX verse 13) has similar provisions. Other smṛtis and purāṇas like the Kūrma (Uttarārdha 23. 30-36) mention differing views quoted in Hāralata pp. 54-60, Smr. M. pp. 495-496. The Madanapārijāta remarks (pp. 425-426 ) that some say that these varying provisions may be discarded or that they may be assigned their proper place according to the usages of the several countries or they should somehow be explained as based upon the person affected being possessed of virtues or not or they may be held to be appli cable to seasons of distress or otherwise.
@@ -391,7 +391,7 @@ If a person carried a dead body through greed (for money ), a brāhmaṇa, kśat
 [^646]: असपिण्डं द्विजं प्रेतं विप्रो निर्हृ्त्य बन्धुवत् । अशित्वा च सहोषित्वा दशरात्रेण
 शुध्यति । कूर्मपुराण (उत्तरार्ध 23.37); नाशौचे कस्यचिदन्नमश्नीयात् । ब्राह्मणादीनामाशोचे यः सकृदेवान्नमश्नाति तस्य तावदाशौचं यावत्तेषाम् । आशौचापगमे प्रायश्चित्तं कुर्यात् । विष्णुधर्मसूत्र 22.7-9.
 
-[^647]: निर्हारशब्दार्थः स्मृत्यन्तरे दर्शितः । प्रेतस्य वासःस्रग्गन्धभूषणाोरलंक्रिया । घहनं दहनं चेति निर्हारार्थो निरुच्यते। इति । q. by, स्मृतिमु. (आशौच) p.54
+[^647]: निर्हारशब्दार्थः स्मृत्यन्तरे दर्शितः । प्रेतस्य वासःस्रग्गन्धभूषणाद्यैरलंक्रिया । घहनं दहनं चेति निर्हारार्थो निरुच्यते। इति । q. by, स्मृतिमु. (आशौच) p.54
 
 [^648]: तथा सूतकन्नभोजनमपि न कार्यम् । उभयत्र दशाहानि कुलस्यान्नं न भुज्यतेइति यमस्मरणात् । उभयत्र जननमरणयोः...कुलस्य सूतकयुक्तस्य सम्बन्ध्यन्नमसकुल्यैर्न भोक्तव्यम्। सकुल्यानां पुनर्न दोषः। सूतके तु कुलस्यान्नमदोषं मनुरब्रवीत्-इति तेनेवोक्तत्त्वात् । मिता. on या. III. 17. कल्पतरु (on आशौच) p. 23 and अपरार्क ascribe (p.892) the verse उभयत्र to मनु, Vide Mit. on Yaj. III. 17.
 
@@ -407,9 +407,9 @@ Persons[^650] undergoing an āśauca on birth or death for one person were forbi
 #### Illicit relationship
 Even if a person's wife left him and lived in illicit relationship with a person of the same or higher caste he had to observe on her death āśauca for one day. But if she lived with one lower in varṇa than her husband, the latter had not, on her death, to observe any āśauca at all (Yāj. III. 6 ). Similarly, one had to observe one day's āśauca on the death of sons that were not _aurasa_ (such as kṣetraja). Vide Yāj. III.25 and Viṣṇu 22.42-43.
 
-[^649]: एकाहात्क्षत्रिये शुद्धिर्वैश्ये च स्याद् द्वयहेन तु । शूद्रे दिनत्रयं प्रोक्तं प्राणायामशतं पुनः ॥ कूर्मपुराण (उत्तरार्ध 23.45) q, in शुद्धितत्त्व p. 293, शुद्धिप्र. p. 63.
+[^649]: एकाहात्क्षत्रिये शुद्धिर्वैश्ये च स्याद् द्वयहेन तु । शूद्रे दिनत्रयं प्रोक्तं प्राणायामशतं पुनः ॥ कूर्मपुराण (उत्तरार्ध 23.45) q. in शुद्धितत्त्व p. 293, शुद्धिप्र. p. 63.
 
-[^650]: आशौचिनामन्योन्यसंस्पर्श निषेधति भृगुः। शावाशौचे समुत्पन्ने सूतके च द्विजातिभिः। अन्याशौचवतां स्पर्शो न कर्तव्यो द्विजन्मनाम् ॥ आशौचेप्यन्यदाशौचं स्पृशेद्यदिच कामतः। चरेत् सान्तपनं कृच्छ्रे प्राजापत्यमकामतः॥ स्मृतिमु. (आशौच) p. 502.
+[^650]: आशौचिनामन्योन्यसंस्पर्श निषेधति भृगुः। शावाशौचे समुत्पन्ने सूतके च द्विजातिभिः। अन्याशौचवतां स्पर्शो न कर्तव्यो द्विजन्मनाम् ॥ आशौचेप्यन्यदाशौचं स्पृशेद्यदि च कामतः। चरेत् सान्तपनं कृच्छ्रं प्राजापत्यमकामतः॥ स्मृतिमु. (आशौच) p. 502.
 
 ### Exceptions to Āśauca
 
@@ -436,15 +436,15 @@ Certain things could be taken from the house of one who was undergoing āśauca[
 
 Marīci (q. by Mit. on Yāj. III. 17) and Triṁśacchlokī verse 20 present [[oven|even]] longer lists of such things.
 
-[^651]: विवाहोत्सवयज्ञेषु त्वन्तरा मृतसूतके। पूर्वसङ्कल्पितं द्रव्यं दीयमानं न दुष्यति ॥ पराशर III. 27. The latter half is also ascribed to ऋतु by the मिता. on या.. III. 29.
+[^651]: विवाहोत्सवयज्ञेषु त्वन्तरा मृतसूतके। पूर्वसङ्कल्पितं द्रव्यं दीयमानं न दुष्यति ॥ पराशर III. 27. The latter half is also ascribed to ऋतु by the मिता. on या. III. 29.
 
 [^652]: विवाहोत्सवयज्ञादिष्वन्तरा मृतसूतके। शेषमन्नं परैर्देयं दातृन्भोक्तूंश्च न स्पृशेत्॥ q. by मिता. on या. III. 29 and परा. मा. I. 2. p. 262. हारलता (pp. 105-106) quotes a very similar verse from आदिपुराण 'विवाहयज्ञयोर्मध्ये सूतकमभि चान्तरा। शेष... स्पृशेत् '.
 
 [^653]: Vide स्मृतिच. (आशौच p. 70) for the verses of अङ्गिरस् and पैठीनसि; न देवप्रतिष्ठाविवाहयोः पूर्वसम्भृतयोः न देशविभ्रमे आपद्यपि च कष्टायाम्। विष्णुधर्मसूत्र 22 53-55 q. by मिता. on या III. 29 (with variants).
 
-[^654]: व्रतयज्ञविवाहेषु श्राद्धे होमार्चने जपे । प्रारब्धे सूतकं न स्यादनारब्धे तु सूतकम् ॥ प्रारम्भो वरणं यज्ञे संङ्कल्पो व्रतजापयोः। नान्दीश्राद्धं विवाहादौ श्राद्धे पाकपरिक्रिया ॥ लघुविष्णु q. by शुद्धिप्रकाश. p. 94, मद पा. p. 423. The स्मृत्यर्थसार-17 begins प्रारम्भादूर्ध्वमाशोचे विवाहः कार्य एव च, then has the verses प्रारम्भो वरणं ... परिक्रया and adds 'निमन्त्रणं वा श्राद्धे तु प्रारम्भः स्यादिति स्मृतिः।।
+[^654]: व्रतयज्ञविवाहेषु श्राद्धे होमार्चने जपे । प्रारब्धे सूतकं न स्यादनारब्धे तु सूतकम् ॥ प्रारम्भो वरणं यज्ञे संङ्कल्पो व्रतजापयोः। नान्दीश्राद्धं विवाहादौ श्राद्धे पाकपरिक्रिया ॥ लघुविष्णु q. by शुद्धिप्रकाश. p. 94, मद पा. p. 423. The स्मृत्यर्थसार p. 17 begins प्रारम्भादूर्ध्वमाशौचे विवाहः कार्य एव च, then has the verses प्रारम्भो वरणं ... परिक्रिया and adds 'निमन्त्रणं वा श्राद्धे तु प्रारम्भः स्यादिति स्मृतिः।।
 
-[^655]: फलानि पुष्पं शाकं च लवणं काष्ठमेव च । तक्रं दधि घृतं तैलमौषधं क्षीरमेव च । आशौंचिनां गृहादग्राह्यं शुष्कान्नं चैव नित्यशः । कूर्मपुराण, उत्तरार्ध 23.66q.in हारलता p:31.
+[^655]: फलानि पुष्पं शाकं च लवणं काष्ठमेव च । तक्रं दधि घृतं तैलमौषधं क्षीरमेव च । आशौंचिनां गृहादग्राह्यं शुष्कान्नं चैव नित्यशः । कूर्मपुराण, उत्तरार्ध 23.66q.in हारलता p. 31.
 
 ### Slaves
 Some smṛtis and commentators lay down rules about the aśauca to be observed by slaves when their masters are in āśauca. Vide Viṣṇu Dh. S. 22.19, Devalasmṛti verse 6, Bṛhaspati quoted by Haradatta on Gaut. 14.4. But as slavery has long been abolished this topic is passed over here.
@@ -465,7 +465,7 @@ On this topic there is a good deal of divergence between the views of the follow
 
 [^657]: अघानां योगपद्ये तु शुद्धिर्ज्ञेया गरीयसा। मरणोत्पत्तियोगे तु गरीयो मरणं भवेत्॥ देवल q. by शुद्धिकल्प. p. 31, स्मृतिच. (आशौच) p. 57, शुद्धिप्र. p. 74, and as from fooma कूर्मपुराण by परा. मा. I. 2. p. 265 ; सूतकाद् द्विगुणं शावं शावाद द्विगुणमार्तवम् । आर्तवाद द्विगुणा सूतिः सूतेश्च शवदाहकः॥ लध्वत्रि (Jiv. vol. I. p. 10.) chap. V. अङ्गिरस् according to हरदत्त on गौ. 14.5, वृद्धात्रि according to निर्णयसिन्धु p.539; शावाशौचे समुत्पन्ने सूतकं तु यदा भवेत्। शावेन शुध्यते सूतिर्न सूतिः शावशोधनी॥ लघुहारीत verse 80, षट्त्रिंशन्मत according to हरदत्त on गौ. 14.5 and परा. मा. I. 2 p. 264; यदि स्यात्सूतके सूतिर्मरणे वा मृतिर्भवेत्। शेषेणैव भवेच्छुद्धिरहःशेषे त्रिरात्रकम्। मरणोत्पत्तियोगे तु मरणेन समाप्यते। कूर्मपुराण (उत्तरार्ध 23. 18-19) q. by शाद्धप्र. p. 74 (reads द्विरात्रकम् ); सूतके मृतकं चेत्स्यान्मृतके त्वथ सूतकम्। तत्राधिकृत्य मृतकं शौचं कुर्यात्न सूतकम् ॥ अङ्गिरस q. by परा. मा I. 2 p. 264, मद. पा. p. 438. This occurs in अग्निपुराण 158.64.
 
-[^658]: समानं लघ्वशौचं तु प्रथमेन समापयेत् । असमानं द्वितीयेन धर्मराजचा यथा। अग्निपुराण 157. 11-12. This echoes शङ्ग (q. by हारलता p. 65) 'समानाशौचं प्रथमे प्रथमेन...यथा', while परा. मा. I. 2 p. 265 reads शङ्ख as समानाशौचसम्पाते प्रेथमेन and explains असमानं as दीर्घकालाशौचम् । The reading समानं खलु शौचं तु printed in शुद्धिकल्प. p. 31 makes no sense.
+[^658]: समानं लघ्वशौचं तु प्रथमेन समापयेत् । असमानं द्वितीयेन धर्मराजचा यथा। अग्निपुराण 157. 11-12. This echoes शङ्ख (q. by हारलता p. 65) 'समानाशौचं प्रथमे प्रथमेन...यथा', while परा. मा. I. 2 p. 265 reads शङ्ख as समानाशौचसम्पाते प्रथमेन and explains असमानं as दीर्घकालाशौचम् । The reading समानं खलु शौचं तु printed in शुद्धिकल्प. p. 31 makes no sense.
 
 [^659]: जातके नैव मृतकं क्षयं याति न संशयः । बृहद्यम IV. 20; जातके मृतकं वा स्यान्मृतके सूतकं तथा। सूतके मृतके शद्धिर्मते शद्धिस्तु सूतके ॥ लघुहारीत 58.
 
@@ -477,7 +477,7 @@ These are the views of many writers. A certain writer says that āśauca on birt
 
 The Mit. on Yāj. III. 20 (first half) states an exception to the above rules about āśauca-sannipāta. When a person's mother dies and then, while the period of āśauca for the mother's death is not over, the father dies, it does not follow that the āśauca for the father comes to an end with the end of the āśauca for the mother, but the son has to observe the full period of[^660] the āśauca for father's death. Similarly, if the father died first and then, while the period of āśauca for the father was not over, the mother died, it does not follow that the āśauca for the mother's death comes to an end with the end of the first period of āśauca for the father, but the son after observing the period of the father's āśauca has to observe āśauca for the mother for one pakṣiṇī in addition. It may be remarked that Aparārka construes this verse differently by stating that if the father dies during the period of āśauca for the death of the mother, then the general rule applies, viz, that purification follows at the end of the āśauca for the mother.
 
-[^660]: तथा सजातीयान्तःपातित्वेपि शावस्य क्वचित्पूर्वशेषेण शुद्धरभावः स्मृत्यन्तरे दर्शितः । मातर्थग्रे प्रमीतायामशुद्धौ म्रियते पिता । पितुःशेषेण शुद्धिः स्यान्मातुः कुर्यात पक्षिणीम् ॥ मित्ता. on या. III. 20. The verse is ascribed to शङ्ख by अपरार्क P.900, परा. मा. I. 2. p. 267, शद्धिप्रकाश p. 76. Verses 24-25 of the षडशीति contain the same idea; मद, पा. p. 438 ascribes it to अङ्गिरस् .
+[^660]: तथा सजातीयान्तःपातित्वेपि शावस्य क्वचित्पूर्वशेषेण शुद्धेरभावः स्मृत्यन्तरे दर्शितः । मातर्यग्रे प्रमीतायामशुद्धौ म्रियते पिता । पितुःशेषेण शुद्धिः स्यान्मातुः कुर्यात् पक्षिणीम् ॥ मिता. on या. III. 20. The verse is ascribed to शङ्ख by अपरार्क P.900, परा. मा. I. 2. p. 267, शुद्धिप्रकाश p. 76. Verses 24-25 of the षडशीति contain the same idea; मद. पा. p. 438 ascribes it to अङ्गिरस् .
 
 #### Special rules about āśauca
 
@@ -488,11 +488,11 @@ The Ṣaḍaśīti (verse 22) provides[^662] that the rule about purification on
 ### SADYAḤ-ŚAUCA. (purification on the same day) 
 It has already been seen (p. 274) that Dakṣa (VI. 2) speaks of ten kinds of impurity on birth or death, the first two of which are _sadyaḥśāuca_ and _ekāha_. Ekāha means day and night together (vide note 622 above). The ordinary meaning of 'sadyaḥ' is 'at once, immediately.' But when Yaj. III. 29, Parāśara III. 10, Atri 97 and other smṛtis employ the word 'sadyaḥ-śauca' what is meant is that there is no āśauca for a whole day or three days or ten days, but only up to the taking of a bath or up to the end of the day or the end of the night on which the event occurs. Pāṇini[^663] mentions 'sadyaḥ' and thirteen other words in one sutra as _nipātas_ (irregularly formed). From Yāj. III. 23 (ādantajanmanaḥ sadya [[ācūdānnaiśjki|ācūḍānnaiśikī]] smṛtā) it impliedly follows that _sadyaḥ_ has the meaning of a part of a day or a part of the night' (as the case may be) and 'naiśiki' means a whole day and night (as note 622 shows).
 
-[^661]: प्रेतक्रिया पुनः सूतकसंनिपातेऽपि न निवर्तत इति तेनैवोक्तम् (शातातपेन)। तथा शावाशौचयोः सन्निपातेपि प्रेतकृत्यं कार्यम् । तुल्यन्यायत्वात् । तथा जातकर्मादिकमपि पुत्रजन्मानिमित्तकमाशोचान्तरसन्निपातेऽपि कार्यमेव । तथाह प्रजापतिः। आशोचे तु समुत्पन्ने पुत्रजन्म यदा भवेत् । कर्तुस्तात्कालिकी शुद्धिः पूर्वाशौचेन शुध्यति । मिता. on या. III. 20, मद. पा. p. 439.
+[^661]: प्रेतक्रिया पुनः सूतकसंनिपातेऽपि न निवर्तत इति तेनैवोक्तम् (शातातपेन)। तथा शावाशौचयोः सन्निपातेपि प्रेतकृत्यं कार्यम् । तुल्यन्यायत्वात् । तथा जातकर्मादिकमपि पुत्रजन्मानिमित्तकमाशौचान्तरसन्निपातेऽपि कार्यमेव । तथाह प्रजापतिः। आशौचे तु समुत्पन्ने पुत्रजन्म यदा भवेत् । कर्तुस्तात्कालिकी शुद्धिः पूर्वाशौचेन शुध्यति । मिता. on या. III. 20, मद. पा. p. 439.
 
 [^662]: पूर्वशेषेण या शुद्धिः सूतिनां मृतिनां तथा। सूतिकामग्निदं हित्वा प्रेतस्य च सुतानपि ॥ षडशीति 22; this is made clear by the verses of देवल and शातातप quoted by शुद्धिचन्द्रिका on षडशीति 'सूतिकानां भवेच्छुद्धिः कालेनैव रजःक्षये । नाशौचान्तरपातेन सूतके मृतकेपि च । सपिण्डानां तु यः कश्चिद्वहेताथ दहेत वा । तस्याशौचं दशाहं तु नान्याशौचेन शुध्यति ॥'
 
-[^663]: सद्यःपरुत्परायैषमः परेद्यव्यद्यपूर्वेद्युरन्येद्युरन्यतरेद्युयरितरेद्युरपरेद्युरधरेद्युरुभयेद्युरुप्तरेद्युः। पा. V. 3,22. 'समानस्य सभावो द्यस् चाहनि' is वार्तिक on the सूत्र.  The महाभाष्य explains 'समानेऽहनि सद्यः'.
+[^663]: सद्यःपरुत्परायैषमः परेद्यव्यद्यपूर्वेद्युरन्येद्युरन्यतरेद्युरितरेद्युरपरेद्युरधरेद्युरुभयेद्युरुत्तरेद्युः। पा. V. 3,22. 'समानस्य सभावो द्यस् चाहनि' is वार्तिक on the सूत्र.  The महाभाष्य explains 'समानेऽहनि सद्यः'.
 
 
 The Śuddhitattva [[P296]](pp. 340-341 ) explains[^664] 'sadyaḥ' as meaning 'a portion of the day or of the night' and cites several authorities in support. 
@@ -511,11 +511,11 @@ The rules about āśauca for several days do not operate in five classes of case
 
 These five classes will briefly be dealt with in order. In the principal texts these five classes of cases are rather mixed up. 
 
-[^664]:  अत्र सद्यःपदमहोरात्रार्धपरम्।...द्वे सन्ध्ये सद्य इत्याहुस्त्रिसन्ध्यैकाहिकः स्मृतः।  द्वावह्नावेकरात्रिश्च पक्षिणीत्यभिधीयते ॥ इति भट्टनारायणवचनात् । द्वे सन्ध्ये सद्य इत्याहु स्त्रिन्ध्यैकाह उच्यते। दिनद्वयैकरात्रिस्तु पक्षिणीत्यभिधीयते इति नव्यवर्धमानधृतवचनाच्च। सद्य एकाहेनाशौचमिति पारिजाते सद्य एकाहेनेति स्मृतिसारे। एकमहः सद्य इति शुद्धिपञ्ज्यां दर्शनाच्चति । तच्चार्धे दिनमात्रं रात्रिमात्रं च। एतदेव क्वचित् सज्योतिःपदेन व्यपदिश्यते। शुद्धितत्व pp. 340-341. शुद्धिप्रकाश p. 93 states that the verse द्वे सन्ध्ये सद्य occurs in the गोभिलभाष्य of नारायणभट्ट.
+[^664]:  अत्र सद्यःपदमहोरात्रार्धपरम्।...द्वे सन्ध्ये सद्य इत्याहुस्त्रिसन्ध्यैकाहिकः स्मृतः।  द्वावह्नावेकरात्रिश्च पक्षिणीत्यभिधीयते ॥ इति भट्टनारायणवचनात् । द्वे सन्ध्ये सद्य इत्याहुस्त्रिसन्ध्यैकाह उच्यते। दिनद्वयैकरात्रिस्तु पक्षिणीत्यभिधीयते इति नव्यवर्धमानधृतवचनाच्च। सद्य एकाहेनाशौचमिति पारिजाते सद्य एकाहेनेति स्मृतिसारे। एकमहः सद्य इति शुद्धिपञ्ज्यां दर्शनाच्चेति । तच्चार्धे दिनमात्रं रात्रिमात्रं च। एतदेव क्वचित् सज्योतिःपदेन व्यपदिश्यते। शुद्धितत्व pp. 340-341. शुद्धिप्रकाश p. 93 states that the verse द्वे सन्ध्ये सद्य occurs in the गोभिलभाष्य of नारायणभट्ट.
 
 [^665]: सद्यःशौचं नाम स्नानान्तमघम् । सद्यःशौचे तु तावत्स्यादाशौचं संस्थितस्य तु। यावत्स्नानं न कुर्वन्ति सचैलं वान्धवा बहिः॥ इत्याङ्गिरःस्मरणात् । स्मृतिमु. p. 481.
 
-[^666]: दिवसे दिवसे पिण्डो देय एवं क्रमेण तु । सद्यःशौचेपि दातव्याः सर्वेपि युगपत्तथा । आदिपुराण q. by हारलता p. 165. The latter half is cited as from ब्रह्मपुराण by रघुनाथ on त्रिशच्छोकी verse 28 p. 249. It is not unlikely that the ब्रह्मपुराण which is mentioned in several works as the first of the 18 पुराणs was therefore and called आदिपुराण.
+[^666]: दिवसे दिवसे पिण्डो देय एवं क्रमेण तु । सद्यःशौचेपि दातव्याः सर्वेपि युगपत्तथा । आदिपुराण q. by हारलता p. 165. The latter half is cited as from ब्रह्मपुराण by रघुनाथ on त्रिशच्छोकी verse 28 p. 249. It is not unlikely that the ब्रह्मपुराण which is mentioned in several works as the first of the 18 पुराणs was therefore called आदिपुराण.
 
 #### Exempt people
 Cases of sadyah-śauca
@@ -548,7 +548,7 @@ Gaut. (14, 43-44) says that there is sadyaḥśauca in the case of kings as othe
 
 It is stated in Manu V. 93 that kings[^667] those engaged in _vratas_ and _sattras_ (like _Gavām-ayana_ ) are not liable to undergo the blemish of āśauca, because they (kings ) occupy the position of Indra (ruler) and are like Brahma (which is free from all taint) and Manu V. 94 clinches the matter further by observing 'sadyaḥśauca is ordained for the position of a king which can be obtained only by great merit (in past lives) for the sake of the protection of the subjects and the reason of this (rule) is the position that he occupies.'
 
-[^667]: न राज्ञामघदोषोस्ति व्रतिनां न च सत्रिणाम् । ऐन्द्रं स्थानमुपासीना ब्रह्मभूता हि ते सदा॥ राज्ञो माहात्मिके स्थाने सद्यःशौचं विधीयते । प्रजानां परिरक्षार्थमासनं चात्र कारणम्॥ मनु V. 93-94. The first verse is the same as Vasiṣṭha 19.48 (Furher's text is corrupt, which must be corrected into नाघदोषोस्ति) which cites it as Yama's. It is the position that he holds that renders the king (whether a kṣatriya brāhmaṇa or śūdra) free from āśauca. The विष्णुधर्मसूत्र (22.47-52) restricts the absence of āśauca by saying 'kings are free from āśauca when they are berek forming the duties of a king (such as administration of justice)': 'न राज्ञां राजकर्मणि न व्रतिनां व्रते न सत्रिणां सत्रे न कारूणां स्वकर्मणि न राजाज्ञाकारिणां तदिच्छ्या।'.
+[^667]: न राज्ञामघदोषोस्ति व्रतिनां न च सत्रिणाम् । ऐन्द्रं स्थानमुपासीना ब्रह्मभूता हि ते सदा॥ राज्ञो माहात्मिके स्थाने सद्यःशौचं विधीयते । प्रजानां परिरक्षार्थमासनं चात्र कारणम्॥ मनु V. 93-94. The first verse is the same as Vasiṣṭha 19.48 (Furher's text is corrupt, which must be corrected into नाघदोषोस्ति) which cites it as Yama's. It is the position that he holds that renders the king (whether a kṣatriya brāhmaṇa or śūdra) free from āśauca. The विष्णुधर्मसूत्र (22.47-52) restricts the absence of āśauca by saying 'kings are free from āśauca when they are performing the duties of a king (such as administration of justice)': 'न राज्ञां राजकर्मणि न व्रतिनां व्रते न सत्रिणां सत्रे न कारूणां स्वकर्मणि न राजाज्ञाकारिणां तदिच्छ्या।'.
 
 ##### brahmacārin, yati, vānaprastha, r̥tvik, 
 Similarly, Gobhilasmṛti[^668] [[P298]](III. 64-65, often quoted as Chandogapariśiṣṭa of Katyāyana ) states 
@@ -589,7 +589,7 @@ so also there is sadyaḥśauca
 
 The Śuddhiprakāśa (p. 93) remarks that though there is no āśauca ( as stated by Yāj. III. 28 ) yet a sacrificial priest and a dīkṣita had to bathe on the death of a sapiṇḍa, a brahmacārin also would have to take a bath if he followed the funeral procession of his father or mother &c., but an ascetic would not have even to bathe and that usage was the same in its day.
 
-[^668]: न त्यजेत्सूतके कर्म ब्रह्मचारी स्वकं क्वचित्। न दीक्षणात्परं यज्ञे न कृच्छादि तपश्चरन् ॥ पितर्यपि मृते नैषां दोषो भवति कर्हिचित् । गोभिलस्मृति III. 64-65 q. by हारलता p. 107, अपरार्क p. 919, शद्धिकल्प. p 64.
+[^668]: न त्यजेत्सूतके कर्म ब्रह्मचारी स्वकं क्वचित्। न दीक्षणात्परं यज्ञे न कृच्छादि तपश्चरन् ॥ पितर्यपि मृते नैषां दोषो भवति कर्हिचित् । गोभिलस्मृति III. 64-65 q. by हारलता p. 107, अपरार्क p. 919, शुद्धिकल्प. p. 64.
 
 [^669]: नैष्ठिकानां व्रतस्थानां यतीनां ब्रह्मचारिणाम्। नाशौचं कीर्तितं सद्भिः पतिते च तथा मृते ॥ कूर्मपुराण (उत्तरार्ध) 23.61 q. by हारलता p. 114, परा. मा. I. 2. p. 254. देवल has almost the same verse, नैष्ठिकानां...शौचं सूतके प्रोक्तं शावे वापि तथैव च ॥ q.by परा.मा. I. 2. p. 254, निर्णयसिन्धु p. 543. A similar verse occurs in लिङ्गपुराण (पूर्वार्ध) chap. 89.77.
 
@@ -607,7 +607,7 @@ The second class of exceptions refers to cases where certain persons, though the
 
 The Ādipurāṇa[^673] gives the reason why craftsmen, physicians and others were allowed not to observe āśauca when engaged in their peculiar tasks, viz. what these people do cannot be done by any one else at all or at least so well or so easily.
 
-[^673]: तथा चादिपुराणे। शिल्पिनश्चित्रकाराद्याः कर्म यत्साधयन्त्यलम् । तत्कर्म नान्यो जानाति तस्माच्छुद्धाः स्वकर्मणि। सूपकारेण यत्कर्म करणीयं नरेष्विह । तदन्यो नैव जानाति तस्माच्छुद्धः स सूपकृत्॥ चिकित्सको यत्कुरुते तदन्येन न शक्यते। तस्माञ्चिकित्सकः स्पर्श शुद्धो भवति नित्यशः॥ दास्यो दासाश्च यत्किंचित् कुर्वन्त्यपि च लीलया। तदन्यो न क्षमः कर्तुं तस्मात्ते शुचयः सदा ॥ राजा करोति यत्कर्म स्वमेप्यन्यस्य तत्कथम् । एवं सति नृपः शुद्धः संस्पर्शे मृतसूतके॥ यत्कर्म राजभृत्यानां हस्त्यश्वगमनादिकम् । तन्नास्ति यस्मादन्यस्य तस्मात्ते शुचयः स्मृताः॥q. by परा. मा. I. 2. pp. 255-256. Three of these from सूपकारेण are quoted as from बह्मपुराण by हारलता p. 110, as from आदिपुराण by शुद्धितत्त्व pp. 289-90 and all from सूपकारेण onwards are quoted from आदिपुराण by शुद्धिप्र. p. 95; the verse चिकित्सको० is q. by मिता. on या III 27.
+[^673]: तथा चादिपुराणे। शिल्पिनश्चित्रकाराद्याः कर्म यत्साधयन्त्यलम् । तत्कर्म नान्यो जानाति तस्माच्छुद्धाः स्वकर्मणि। सूपकारेण यत्कर्म करणीयं नरेष्विह । तदन्यो नैव जानाति तस्माच्छुद्धः स सूपकृत्॥ चिकित्सको यत्कुरुते तदन्येन न शक्यते। तस्माञ्चिकित्सकः स्पर्शे शुद्धो भवति नित्यशः॥ दास्यो दासाश्च यत्किंचित् कुर्वन्त्यपि च लीलया। तदन्यो न क्षमः कर्तुं तस्मात्ते शुचयः सदा ॥ राजा करोति यत्कर्म स्वप्नेप्यन्यस्य तत्कथम् । एवं सति नृपः शुद्धः संस्पर्शे मृतसूतके॥ यत्कर्म राजभृत्यानां हस्त्यश्वगमनादिकम् । तन्नास्ति यस्मादन्यस्य तस्मात्ते शुचयः स्मृताः॥q. by परा. मा. I. 2. pp. 255-256. Three of these from सूपकारेण are quoted as from ब्रह्मपुराण by हारलता p. 110, as from आदिपुराण by शुद्धितत्त्व pp. 289-90 and all from सूपकारेण onwards are quoted from आदिपुराण by शुद्धिप्र. p. 95; the verse चिकित्सको० is q. by मिता. on या. III. 27.
 
 [[P300]]It has[^674] to be noted that the absence of [[āśausa|āśauca]] in the case of craftsmen, physicians and the like has to be restricted to the peculiar activities of these and does not extend to all actions such as religious rites, śrāddhas and gifts. This is clear from the words of the Viṣṇudharmasūtra[^675] 22. 48-52. The Triṁśacchlokī (verse 18)[^676] gives a long list of such peculiar activities. The Kūrmapurāṇa (Uttarārdha 23. 57-64) has nine verses on this topic which are quoted by the Hāralatā (p. 114).
 
@@ -625,9 +625,9 @@ The fourth class of cases where rules of āśauca do not apply relate to persons
 
 [^674]: अयं चाशौचाभावस्तत्तदसाधारणकर्मण्यस्पृश्यत्वप्रतिषेधरूपो बोध्यः, न तु सर्वेषु दानश्राद्धादिधर्मकृत्येष्वाशौचाभावः । शुद्धिप्र. p. 95.
 
-[^675]: (आशौचं) न राज्ञां राजकर्मणि। न व्रतिनां व्रते। न सत्रिणां सत्रे। न [[कारुणां|कारूणां]] कारुकर्मणि। न राजाज्ञाकारिणां तदिच्छया। विष्णुधर्मसूत्र 22. 48-52.
+[^675]: (आशौचं) न राज्ञां राजकर्मणि। न व्रतिनां व्रते। न सत्रिणां सत्रे। न कारूणां कारुकर्मणि। न राजाज्ञाकारिणां तदिच्छया। विष्णुधर्मसूत्र 22. 48-52.
 
-[^676]: तत्तत्कार्येषु सत्रिव्रतिनृपनृपवद्दीक्षितर्त्विक्स्वदेशभ्रंशापत्स्वप्यनेकश्रुतिपठनभिषक्कारुशिल्प्यातुराणाम् । संप्रारब्धेषु दानोपनयनयजनश्राद्धयुद्धप्रतिष्ठाचूडातीर्थार्थयात्राजपप. रिणयनाद्युत्सवेध्वेतदर्थे ॥ [[त्रिंशच्छोकी|त्रिंशच्छ्लोकी]] 18. नृपवत् means नृपसेवक.
+[^676]: तत्तत्कार्येषु सत्रिव्रतिनृपनृपवद्दीक्षितर्त्विक्स्वदेशभ्रंशापत्स्वप्यनेकश्रुतिपठनभिषक्कारुशिल्प्यातुराणाम् । संप्रारब्धेषु दानोपनयनयजनश्राद्धयुद्धप्रतिष्ठाचूडातीर्थार्थयात्राजपप. रिणयनाद्युत्सवेध्वेतदर्थे ॥ त्रिंशच्छ्लोकी 18. नृपवत् means नृपसेवक.
 
 [^677]: For गौ. 14.11 vide note 522 above ; प्रायाग्निविषोदकोद्वन्धनप्रपंतनै-- श्वेच्छताम् । अथः शस्त्रानाशकाग्निरज्जु-भृगु-जल-विषप्रमापणेष्वेवमेव । शङ्खलिखितौ q. by हारलता p. 113; भृग्वाग्निपाशकाम्भोभिर्मूतानामात्मघातिनाम् । पतितान च नाशौचं विद्युच्छस्त्रहताश्च ये ॥ अग्निपुराण 157.32. Vide वामनपुराण 14. 99-100.
 
@@ -674,9 +674,9 @@ The passage quoted by the Mit, makes it clear that Nārāyaṇabali is meant onl
 
 [^682]: The सङ्कल्प will be अमुकगोत्रस्यामुकस्य दुर्मरणात्मघातजदोषनाशार्थमौर्ध्वदेहिकसंप्रदानत्वयोग्यतासिद्धयर्थे नारायणबलिं करिष्य इति संकल्प्य । निर्णयसिन्धु p. 559
 
-[^683]: आत्मघातिन इत्यभिधानात् आत्मघातकमात्रस्यैवेदं विधानं न तु महापातक्यादी नामिति दर्शयति। विष्णुः। गोब्राह्मणहतानां च पतितानां तथैव च । ऊर्ध्वे संवत्सरात्कुर्यात् सर्वमेवोर्ध्वदेहिकम् ॥ एतच्च देशविशेषव्यवस्थितमिति आदिपुराणवचन एवोक्तं न तु दास्या घटतोयदाननारायणबलिदानयोः प्रथमसंवत्सराभ्यन्तरविषयत्वं व्यवस्थाप्यम् । हारलता  p 212. A long passage is quoted from आदिपुराण in हारलता pp. 203-205, the last Verses of which are: क्रियते पतितानां तु गते संवत्सरे क्वचित् । *देशधर्मप्रमाणत्वात्* गयाकूपेषु बन्धुभिः । मार्तण्डपादमूले वा श्राद्धं हरिहरं स्मरन् ।
+[^683]: आत्मघातिन इत्यभिधानात् आत्मघातकमात्रस्यैवेदं विधानं न तु महापातक्यादी नामिति दर्शयति। विष्णुः। गोब्राह्मणहतानां च पतितानां तथैव च । ऊर्ध्वे संवत्सरात्कुर्यात् सर्वमेवौर्ध्वदेहिकम् ॥ एतच्च देशविशेषव्यवस्थितमिति आदिपुराणवचन एवोक्तं न तु दास्या घटतोयदाननारायणबलिदानयोः प्रथमसंवत्सराभ्यन्तरविषयत्वं व्यवस्थाप्यम् । हारलता p. 212. A long passage is quoted from आदिपुराण in हारलता pp. 203-205, the last Verses of which are: क्रियते पतितानां तु गते संवत्सरे क्वचित् । *देशधर्मप्रमाणत्वात्* गयाकूपेषु बन्धुभिः । मार्तण्डपादमूले वा श्राद्धं हरिहरं स्मरन् ।
 
-[^684]: Nārāyaṇabali is described in the Appendix B to the Sholapur District Gazetteer in Bom, Gaz, vol. XX. pp. 522-523.
+[^684]: Nārāyaṇabali is described in the Appendix B to the Sholapur District Gazetteer in Bom. Gaz. vol. XX. pp. 522-523.
 
 The Antyeṣṭipaddhati of Nārāyaṇabhatta describes (on folio 187) Nārāyaṇabali rite at greater length than in the Mitākṣarā. One or two details may be pointed out. 
 
@@ -729,7 +729,7 @@ On p. 276 it quotes a passage of the Vāmanapurāṇa to the same effect.
 
 It deserves to be noted that Dakṣa[^692] (VI. 15) states that all rules about āśauca apply when the times are easy and peaceful but when a man is overwhelmed by distress there is no (enforcement or application) of the (rules of) āśauca.
 
-[^691]: तथा च मरीचिः। येषु स्थानेषु यच्छौचं धर्माचारश्च यादृशः। तत्र तन्नावमन्येत धर्मस्तत्रैव तादृशः॥ रुद्रधर in शुद्धिविवेक (D.C. ms. No 309 of 1887-91, folio 77 b), शु. कौ. p. 360, शुद्धितत्व p. 275%; "तथा च वामनपुराणं 'देशानुशिष्टं कुलधर्ममग्न्यं स्वगोत्रधर्म न हि संत्यजेच्च" शुद्धितस्व P, 276.
+[^691]: तथा च मरीचिः। येषु स्थानेषु यच्छौचं धर्माचारश्च यादृशः। तत्र तन्नावमन्येत धर्मस्तत्रैव तादृशः॥ रुद्रधर in शुद्धिविवेक (D.C. ms. No 309 of 1887-91, folio 77 b), शु. कौ. p. 360, शुद्धितत्व p. 275; "तथा च वामनपुराणं 'देशानुशिष्टं कुलधर्ममग्न्यं स्वगोत्रधर्म न हि संत्यजेच्च" शुद्धितत्व p. 276.
 
 [^692]: स्वस्थकाले तथा सर्वे सूतकं परिकीर्तितम् । आपद्ग्रस्तस्य सर्वस्य सूतकेपि न सूतकम् ॥ दक्ष VI. 15.
 
@@ -737,7 +737,7 @@ It deserves to be noted that Dakṣa[^692] (VI. 15) states that all rules about 
 ### Purification
 Viṣṇu (19. 18-19) provides[^693] that at the end of the period of aśauca one should go out of the village, get himself shaved and take a bath after applying a thick paste of sesame or white mustard to the body, change garments and then re-enter the house. Then he should perform a _śānti_ (propitiatory rite) [[P307]]and honour brāhmaṇas.
 
-[^693]: ग्रामान्निष्क्रम्याशौचान्ते [[कृतश्श्रुुकर्माणस्तिलकल्कैः|कृतश्मश्रुकर्माणस्तिलकल्कैः]] सर्षपकल्कैर्वा स्नाता परिवर्तितवाससो गृहं प्रविशेयुः । तत्र शान्तिं कृत्वा ब्राह्मणानां च पूजनं कुर्युः । विष्णुधर्मसूत्र 19.18--19.
+[^693]: ग्रामान्निष्क्रम्याशौचान्ते कृतश्मश्रुकर्माणस्तिलकल्कैः सर्षपकल्कैर्वा स्नाता परिवर्तितवाससो गृहं प्रविशेयुः । तत्र शान्तिं कृत्वा ब्राह्मणानां च पूजनं कुर्युः । विष्णुधर्मसूत्र 19.18--19.
 
 Many medieval digests provide for a more elaborate procedure. For example, the Śuddhikaumudi (pp. 155-164) sets out the procedure of the 11th day separately for the followers of the three Vedas. A few salient points may be mentioned. 
 
@@ -802,11 +802,11 @@ Manu V. 106 provides that of all kinds of purity mental purity is the highest. H
 
 [^694]: द्रव्यस्य दोषापगमः शुद्धिः। तत्र द्विविधा शुद्धिः शरीरशुद्धिर्वाह्यद्रव्यशुद्धिश्र्व। अपरार्क pp. 252-253 ; तत्राशुद्धिर्नाम द्रव्यादेः स्पर्शनाद्यनर्हतापादको दोषविशेषः । शुद्विस्तु संस्कारविशेषोत्पादिता तन्निवृत्तिः। हेमाद्रि (on श्राद्ध p. 787).
 
-[^695]: अस्ति ज्योतिष्टोमः। तत्र श्रूयते दशापवित्रेण ग्रहं संमार्ष्टि इति। तत्रैषोर्थः समधिगतः सर्वे ग्रहाः संमार्जितव्या इति। इदमिदानीं सन्दिह्यते किं चमसा अपि संमार्ष्ट या उत नेति । शबर on S. III. 1. 16.
+[^695]: अस्ति ज्योतिष्टोमः। तत्र श्रूयते दशापवित्रेण ग्रहं संमार्ष्टि इति। तत्रैषोर्थः समधिगतः सर्वे ग्रहाः संमार्जितव्या इति। इदमिदानीं सन्दिह्यते किं चमसा अपि संमार्ष्टव्या उत नेति । शबर on जै. III. 1. 16.
 
-[^696]: अभक्ष्यपरिहारश्च संसर्गश्चाप्यनिन्दितैः । स्वधर्मे च व्यवस्थानं शौचमेतत्मकीर्तितम् ॥ बृहस्पति (q. by अपरार्क P 164). अत्रि verse 35 (reads आचारेषु व्यवस्थानं).
+[^696]: अभक्ष्यपरिहारश्च संसर्गश्चाप्यनिन्दितैः । स्वधर्मे च व्यवस्थानं शौचमेतत्प्रकीर्तितम् ॥ बृहस्पति (q. by अपरार्क P 164). अत्रि verse 35 (reads आचारेषु व्यवस्थानं).
 
-[^697]: अवगाह्यापि मलिनो ह्यन्तःशौचविवर्जितः । शैवला झषका मत्स्याः सत्त्वा मत्स्योपजीविनः॥ सदावगाह्य सलिले विशुद्धाः किं द्विजोत्तमाः। तस्मादाभ्यन्तरं शौचं सदा कार्ये विधानतः॥ आत्मज्ञानाम्भासि स्नात्वा सकृदालिप्य भावतः। सुवैराग्यमृदा शुद्धाः शौचम्पनं प्रकीर्तितम्॥ लिङ्गपुराण 8. 34-36; भावशुद्धिः परं शौचं प्रमाणं सर्वकर्मसु । अन्यथालिङ्गते कान्ता भावेन दुहितान्यथा...अन्यथैव ततः पुत्रं भावयत्यन्यथा पतिम् ॥ पद्म (भूमिखण्ड 66. 86-87).
+[^697]: अवगाह्यापि मलिनो ह्यन्तःशौचविवर्जितः । शैवला झषका मत्स्याः सत्त्वा मत्स्योपजीविनः॥ सदावगाह्य सलिले विशुद्धाः किं द्विजोत्तमाः। तस्मादाभ्यन्तरं शौचं सदा कार्ये विधानतः॥ आत्मज्ञानाम्भासि स्नात्वा सकृदालिप्य भावतः। सुवैराग्यमृदा शुद्धाः शौचमयनं प्रकीर्तितम्॥ लिङ्गपुराण 8. 34-36; भावशुद्धिः परं शौचं प्रमाणं सर्वकर्मसु । अन्यथालिङ्गते कान्ता भावेन दुहितान्यथा...अन्यथैव ततः पुत्रं भावयत्यन्यथा पतिम् ॥ पद्म (भूमिखण्ड 66. 86-87).
 
 ### Body purity
 External purity of the body by various means (rinsing the mouth, bath & c.) has already been described in detail in H. of Dh. vol. II pp. 648-668. The ancient and medieval Indians insisted on a daily bath for all, recommended two baths a day in certain cases and three baths to a hermit and did not subscribe to the view of some of the early Christians. St. Agnes was canonized primarily for her refusal to bathe and St. Francis of Assisi considered dirt as one of the proper insignia of holy poverty[^698].
@@ -870,17 +870,17 @@ Par. M. quotes a verse of Caturvimśatimata[^705] that raw meat, ghee, honey, oi
 
 [^700]: मुखवर्जे तु गौर्मेध्या मार्जारश्चङ्क्रमे (? श्चाक्रमे) शुचिः । बौधायन q. by अपरार्क p. 276; almost the same words occur in शङ्ख 16.14 (latter half).
 
-[^701]: [[बृृहस्पतिः।|बृहस्पतिः।]] पादौ शुची ब्राह्मणानामजाश्वस्य मुखं शुचि। गवां पृष्ठानि मेध्यानि सर्वगात्राणि योषिताम् ॥ यमः। पृष्ठतो गौर्गजः स्कन्धे सर्वतोऽश्वः शुचिस्तथा। गोः पुरीषं च मूत्रं च सर्व मेध्यमिति स्थितिः॥ पृष्ठशब्दोत्र मुखव्यतिरिक्तविषयः। अपरार्क p. 276.
+[^701]: बृहस्पतिः। पादौ शुची ब्राह्मणानामजाश्वस्य मुखं शुचि। गवां पृष्ठानि मेध्यानि सर्वगात्राणि योषिताम् ॥ यमः। पृष्ठतो गौर्गजः स्कन्धे सर्वतोऽश्वः शुचिस्तथा। गोः पुरीषं च मूत्रं च सर्वं मेध्यमिति स्थितिः॥ पृष्ठशब्दोत्र मुखव्यतिरिक्तविषयः। अपरार्क p. 276.
 
-[^702]: आकराहृतवस्तूनि नाशुचीनि कदाचन । आकराः शुचयः सर्वे वर्जयित्वा सुराकरम् ॥ भृष्टा भृष्टयवाश्चैव तथैव चणकाः स्मृताः। खर्जूरं चैव कर्पूरमन्यद् भृष्टतरं शुचि ॥ अत्रि 240 241. आकरा:...करम् occurs in बौ. ध. सू. I.5.58. The शु. कौ. (p.258) after quoting शङ्क 16.13 (शुद्धं नदीगतं तोयं सर्व एव तथाकराः) explains: सर्व एवाकरा धान्यादिमर्दनस्थानानि तथा अन्नलाजादिनिष्पत्तिस्थानानि चेत्यर्थः ।...
+[^702]: आकराहृतवस्तूनि नाशुचीनि कदाचन । आकराः शुचयः सर्वे वर्जयित्वा सुराकरम् ॥ भृष्टा भृष्टयवाश्चैव तथैव चणकाः स्मृताः। खर्जूरं चैव कर्पूरमन्यद् भृष्टतरं शुचि ॥ अत्रि 240–241. आकरा:...करम् occurs in बौ. ध. सू. I.5.58. The शु. कौ. (p.258) after quoting शङ्ख 16.13 (शुद्धं नदीगतं तोयं सर्व एव तथाकराः) explains: सर्व एवाकरा धान्यादिमर्दनस्थानानि तथा अन्नलाजादिनिष्पत्तिस्थानानि चेत्यर्थः ।
 
-[^703]: मक्षिका सन्ततिर्धारा भूमिस्तोयं हुताशनः। मार्जारश्चैव दर्वी च नकुलश्च सदा शुचिः ॥ अत्रि 1,13. विश्वरूप on या. I. 195 quotes it without name as मक्षिका विप्रुषो नार्यों भूमि...दर्वी च मारुतश्च etc. मार्जारश्च...मारुतश्च-occurs in लघुहारीत 43. शुद्धिकौमुदी p. 357 explains: सन्ततिः शिशुः पञ्चवर्षाभ्यन्तरवयस्कः धारा तु पतन्ती।
+[^703]: मक्षिका सन्ततिर्धारा भूमिस्तोयं हुताशनः। मार्जारश्चैव दर्वी च नकुलश्च सदा शुचिः ॥ अत्रि V, 13. विश्वरूप on या. I. 195 quotes it without name as मक्षिका विप्रुषो नार्यो भूमि...दर्वी च मारुतश्च etc. मार्जारश्च...मारुतश्च-occurs in लघुहारीत 43. शुद्धिकौमुदी p. 357 explains: सन्ततिः शिशुः पञ्चवर्षाभ्यन्तरवयस्कः धारा तु पतन्ती।
 
-[^704]: आकाशं वायुरग्निश्च मेध्यं भूमिगतं जलम् । न प्रदुष्यन्ति दर्भाश्च यज्ञेषु चमसा यथा॥ पराशर x.41.
+[^704]: आकाशं वायुरग्निश्च मेध्यं भूमिगतं जलम् । न प्रदुष्यन्ति दर्भाश्च यज्ञेषु चमसा यथा॥ पराशर X. 41.
 
-[^705]: आमं मांसं घृतं क्षौद्रं स्नेहाश्च फलसम्भवाः। अन्त्यभाण्डस्थिता ह्येते निष्क्रान्ताः शुचयः स्मृताः॥ चतुर्विशतिमत q. by परा. मा. II. 1.p. 115. प्राय. विवेक p. 328 quotern the verse as यम's reading म्लेच्छभाण्ड०. शु. कौ. p. 318 also ascribes it to यम.
+[^705]: आमं मांसं घृतं क्षौद्रं स्नेहाश्च फलसम्भवाः। अन्त्यभाण्डस्थिता ह्येते निष्क्रान्ताः शुचयः स्मृताः॥ चतुर्विशतिमत q. by परा. मा. II. 1. p. 115. प्राय. विवेक p. 328 quotes the verse as यम's reading म्लेच्छभाण्ड०. शु. कौ. p. 318 also ascribes it to यम.
 
-[^706]: द्राक्षेक्षु यन्त्राकरकारुहस्ता गोदोहनी यन्त्रविनिःसृतानि । बालैस्थ स्त्रीभिरनुष्ठितानि प्रत्यक्षदृष्टानि शुचीनि तानि ॥ बृहस्पति q. by शुद्धिप्रकाश p. 106.
+[^706]: द्राक्षेक्षु यन्त्राकरकारुहस्ता गोदोहनी यन्त्रविनिःसृतानि । बालैश्च स्त्रीभिरनुष्ठितानि प्रत्यक्षदृष्टानि शुचीनि तानि ॥ बृहस्पति q. by शुद्धिप्रकाश p. 106.
 
 [^707]: आत्मशय्या च वस्त्रं च जायापत्यं कमण्डलुः । आत्मनः शुचीन्येतानि परेषामशुचीनि तु॥ आपस्तम्बस्मृति II. 4, बौधायन I. 5.61 (reads शय्यासनं वस्त्रं); अपरार्क p. 257 quotes it as बौधायन's.
 
@@ -892,11 +892,11 @@ The general rule laid down by Gaut. I. 45–46, Manu V. 126 ( Viṣṇu 23, 39),
 
 Devala (q. by Aparārka p. 270) defines _śauca_ as the removal by means of clay, water, cowdung and the like of the besmearing, the oiliness and odour of a thing that cause impurity.
 
-[^708]: मलं संयोगजं तज्जं यस्य येनोपहन्यते । तस्य तच्छोधनं प्रोक्तं सामान्यं द्रव्यशुद्धिकृत् ॥  शङ्क q. by अपरार्क p. 256, दीपकालका on या. I. 191. मद. पा. p. 451 reads मलसंयोगजम्.
+[^708]: मलं संयोगजं तज्जं यस्य येनोपहन्यते । तस्य तच्छोधनं प्रोक्तं सामान्यं द्रव्यशुद्धिकृत् ॥  शङ्ख q. by अपरार्क p. 256, दीपकालिका on या. I. 191. मद. पा. p. 451 reads मलसंयोगजम्.
 
 [^709]: सर्वेषामापो मृदरिष्टकेङ्गुदबिल्वतण्डुलसर्षपकल्कक्षारगोमूत्रगोमयादीनि शौचद्रव्याणि संहतानां प्रोक्षणमित्येके । शङ्खलिखितौ q. by चतुर्वर्ग• vol. III. part 1 p. 817
 
-[^710]: लेपगन्धापकर्षणं शौचममेध्याक्तस्य । तदद्भिः पूर्व मृदा च । गौ. ध. सू. I. 49-6.2 Almost the same words occur in वसिष्ठ III.48; यावन्नापैत्यमेध्याक्ताद्गन्धो लेपश्च तत्कृतः। तावन्मृद्वारि चादेयं सर्वासु द्रव्यशुद्धिषु॥ मनु V. 126=विष्णु 23.39.
+[^710]: लेपगन्धापकर्षणं शौचममेध्याक्तस्य । तदद्भिः पूर्वं मृदा च । गौ. ध. सू. I. 45–46. Almost the same words occur in वसिष्ठ III.48; यावन्नापैत्यमेध्याक्ताद्गन्धो लेपश्च तत्कृतः। तावन्मृद्वारि चादेयं सर्वासु द्रव्यशुद्धिषु॥ मनु V. 126=विष्णु 23.39.
 
 [[P315]]Gaut. Dh. S. (I. 28-33 ) briefly deals[^710a] with the purification of things as follows: Purification of metallic substances (like bell-metal), earthenware, substances manufactured from wood, cloth made of threads or yarn is brought about respectively by rubbing (or scouring) them, by baking in fire, by chiselling or planing, by washing in water; objects made of stones, jewels, shells and pearls are purified by the same means as metalli substances; bones (ivory and the like) and mud (floor of houses) are purified in the same way as wooden substances; and earth (when polluted) is also purified by adding to it earth (brought from another pure spot); ropes, chips of bamboos and reeds, leather are purified by the same means as cloth or they may be abandoned when they are extremely polluted (as by the spilling of wine or urine or ordure). 
 
@@ -910,9 +910,9 @@ Yāj. (III. 31-34) states; time (lapse of ten days or a year as to āśauca), fi
 
 Manu V. 107-109 (= Vispu 22.90-92 ) contain almost the same idea in almost the same words.
 
-[^710a]: द्रव्यशुद्धिः परिमार्जनप्रदाहतक्षणनिणेजनानि तैजसमातिकदारवतान्तवानाम् । तैजसवटुपलमणिशङ्खमुक्तानाम् । दारुवदस्थिभूम्योः। आवपनं च भूमेः। चैलवद्वज्जुविदलधर्मणाम् । उत्सगों पात्यन्तोपहतानाम् । गौ. 1.28-33. अत्यन्तोपहत is explained by विष्णुधर्मसूत्र 23.1 as 'शारीरैमलेः सुराभिर्मद्यैर्वा यदुपहतं तदत्यन्तोपहतम् ।'.
+[^710a]: द्रव्यशुद्धिः परिमार्जनप्रदाहतक्षणनिणेजनानि तैजसमार्तिकदारवतान्तवानाम् । तैजसवदुपलमणिशङ्खमुक्तानाम् । दारुवदस्थिभूम्योः। आवपनं च भूमेः। चैलवद्रज्जुविदलचर्मणाम् । उत्सर्गो वात्यन्तोपहतानाम् । गौ. 1.28-33. अत्यन्तोपहत is explained by विष्णुधर्मसूत्र 23.1 as 'शारीरैर्मलैः सुराभिर्मद्यैर्वा यदुपहतं तदत्यन्तोपहतम् ।'.
 
-[^711]: अनाप्रीते मृण्मये भोक्तव्यम् । आप्रीतं चेदभिदग्धे। परिमृष्टं लौहं प्रयतम् निर्लिखितं दारुमयम्। यथागमं यज्ञे। आप.ध. सू. I. 5. 17.9-13. हरदत्त xplainst 'आप्रीतं क्वचित्कार्ये पाकादावुपयुक्तम् ..अग्निहोत्रहवणी दभैरद्भिः प्रक्षालिता सोमपात्राणि मार्जालीये प्रक्षालितानि आज्यपात्राण्युष्णेन वारिणा ।'.
+[^711]: अनाप्रीते मृण्मये भोक्तव्यम् । आप्रीतं चेदभिदग्धे। परिमृष्टं लौहं प्रयतम् निर्लिखितं दारुमयम्। यथागमं यज्ञे। आप.ध. सू. I. 5. 17.9-13. हरदत्त explains 'आप्रीतं क्वचित्कार्ये पाकादावुपयुक्तम् ..अग्निहोत्रहवणी दर्भैरद्भिः प्रक्षालिता सोमपात्राणि मार्जालीये प्रक्षालितानि आज्यपात्राण्युष्णेन वारिणा ।'.
 
 In prescribing the methods of cleaning polluted objects certain matters have to be considered according to a verse ascribed to Baudhāyana[^712] by the Mit. (on Yāj. I. 190) which states: 
 
@@ -926,14 +926,14 @@ Certain foul things were said by the Smṛtyarthasāra p. 70 to be the causes of
 
 Baud. Dh. S, I. 5,66 provides[^713] that the purification of the ground is brought about by means of sweeping with a (fault less) broom, by sprinkling (cow's milk, urine or water), by smearing with cowdung, by scattering (pure clay on it) and by scrubbing away (or scraping) some of the soil, when these are employed according to the situation of the ground and the particular impurity (of which it is to be purified).
 
-[^712]: देशं कालं तथात्मानं द्रव्यं द्रव्यप्रयोजनम् । उपपत्तिमवस्थां च ज्ञात्वा शौचं प्रकल्पयेत्॥ बौधायन q. also by विश्वरूप on या. I. 195 and मेधातिथि on मनु v. 118. बोधायनधर्मसत्र I. 5.55 reads देशं...वस्थां च विज्ञाय शौचं शौचजः कुशलो धर्मेप्सुः समाचरेत।. The verse is लघुहारीत 55 which reads कालं देशं. The मिता. reads तथा मानं which means 'the bulk' (or extent of the thing to be purified ).
+[^712]: देशं कालं तथात्मानं द्रव्यं द्रव्यप्रयोजनम् । उपपत्तिमवस्थां च ज्ञात्वा शौचं प्रकल्पयेत्॥ बौधायन q. also by विश्वरूप on या. I. 195 and मेधातिथि on मनु V. 118. बौधायनधर्मसूत्र I. 5.55 reads देशं...वस्थां च विज्ञाय शौचं शौचजः कुशलो धर्मेप्सुः समाचरेत् ।. The verse is लघुहारीत 55 which reads कालं देशं. The मिता. reads तथा मानं which means 'the bulk' (or extent of the thing to be purified ).
 
 [^713]: भूमेस्तु संमार्जनप्रोक्षणोपलेपनावस्तरणोल्लेखनैर्यथास्थानं दोषविशेषात्प्रायत्यम् । बौ. ध. सू. I. 5 66. वसिष्ठ III, 56 is almost the same.
 
 
 Baud, Dh. [[P317]]S. in another place states:[^714] when firm soil is polluted it is purified by smearing it with cow dung, hollow ground (one having holes) is purified by ploughing, ground wet (with impurity ) by covering it (with pure clay brought from elsewhere ) after removing the impure thing. Land is purified by means of four viz., being trodden under the foot of cows, by digging it up, by burning (firewood or grass thereon), by pouring over it (water, cow's urine or milk &c.) and fifthly, by smearing it (with cowdung) and sixthly, by the lapse of time. Vasiṣṭha III. 57 quotes a verse which mentions five means of purification almost in the same words as those of Baudhāyana (except the sixth viz. time). Manu V. 124 mentions five means of purification, viz, sweeping with a broom, smearing with cowdung, sprinkling, digging (and removing), the stay of cows thereon (for one day and night). Viṣṇu Dh. S. 23.57 adds _dāha_ (burning) to the five of Manu. Yāj. I. 188 mentions seven means of the purification of the ground by adding _dāha_ (burning) and kāla (lapse of time) to the five mentioned by Manu. According to[^715] the Vāmanapurāṇa the ground is purified by digging, burning, sweeping, treading by cows, smearing of cowdung, scrubbing and by sprinkling water. Devala quoted by the Mit. and Aparārka on Yāj. I. 188 gives a more elaborate treatment. According to him polluted ground (_bhūmi_) is of three kinds, viz. _amedhyā_ (impure), _duṣṭā_ (soiled), and _malinā_ (dirty). Where a woman is delivered of a child or dies or is cremated or where a spot has been inhabited by cāṇḍālas or where there are heaps of ordure and the like, ground that is full of foul things in this way is declared to be _amedhyā_[^716]. That ground which is polluted by the contact of dogs, pigs, asses, camels and the like becomes _duṣṭā_ (soiled) and it becomes _malinā_ (dirty) by charcoal, husk, hair, bones or ashes.
 
-[^714]: घनाया भूमेरुपधात उपलेपनम्। सुषिरायाः कर्षणम् । क्लिन्नाया मेध्यमाहृत्य प्रच्छादनम्। चतुर्भिः शुध्यते भूमिर्गोभिराक्रमणात्खननाद् दहनादभिवर्षणात्। पञ्चमाञ्चोपलेपनात्षष्ठात्कालात् । पौ. ध. सू. 1. 6.17-21 quoted and explained by शु. कौ. p. 100.
+[^714]: घनाया भूमेरुपघात उपलेपनम्। सुषिरायाः कर्षणम् । क्लिन्नाया मेध्यमाहृत्य प्रच्छादनम्। चतुर्भिः शुध्यते भूमिर्गोभिराक्रमणात्खननाद् दहनादभिवर्षणात्। पञ्चमाच्चोपलेपनात्षष्ठात्कालात् । बौ. ध. सू. I. 6.17-21 quoted and explained by शु. कौ. p. 100.
 
 [^715]: भूमिर्विशुध्यते खातदाहमार्जनगोक्रमैः। लेपादुल्लेखनात्सेकाद्वेश्मसंमार्जनार्चनात् ॥ वामनपुराण 14.68.
 
@@ -949,7 +949,7 @@ Questions about the pollution of temples by the entry of the so-called untouchab
 
 In _S. K. Wodeyar V. Ganapati_ (37 Bom. L. R. 584) the point arose whether, when a custom was alleged that in a temple at Banavasi in the Canara district none could enter the inner sanctum except persons belonging to the ten sub-divisions of brāhmaṇas and a Lingayat entered it in spite of the protests of the worshippers in charge of the temple, his entry polluted the temple and whether he was liable to pay for the sum spent over the purification of the temple, the High Court of Bombay held that the custom alleged viz, of excluding from the inner sanctum all that were not brāhmaṇas was proved and that the Lingayat gentleman who entered it in spite of protests was liable to pay damages for the wrongful entry.
 
-[^717]: दहनं खननं भूमेश्यलेपनवापने । पर्जन्यवर्षणं चेति शौचं पञ्चविधं स्मृतम्॥ पञ्चधा वा चतुर्धा वा भूरमेध्या विशुध्यति । द्विधा त्रिधा वा दुष्टा तु शुध्यते मलिनकधा। देवल q. by शु. कौ. p. 101 which explains वापनं as मृदन्तरेण पूरणम् .
+[^717]: दहनं खननं भूमेरवलेपनवापने । पर्जन्यवर्षणं चेति शौचं पञ्चविधं स्मृतम्॥ पञ्चधा वा चतुर्धा वा भूरमेध्या विशुध्यति । द्विधा त्रिधा वा दुष्टा तु शुध्यते मलिनैकधा। देवल q. by शु. कौ. p. 101 which explains वापनं as मृदन्तरेण पूरणम् .
 
 In the Nirṇayasindhu (III [[P319]]pūrvārdha pp. 351-52), the Dharmasindhu (III p. 324) and other medieval digests provision is made for the re-consecration (punaḥ-pratiṣṭhā) of an idol in a temple when the idol is polluted by the touch of cāṇḍālas or wine or is burnt by fire or is defiled by the touch of sinners or the blood of a brāhmaṇa[^718]. If the idol be broken in two or more pieces or if it becomes broken (irregularly), if it be burnt or falls from its pedestal or be insulted, is without worship or is touched by an ass or the like animal, or falls on foul ground or is worshipped with the mantras of other gods,-in these ten circumstances Godhood ceases to indwell in the idol. If an idol be touched by robbers, cāṇdālas, _patita_ people, by a dog or a woman in her courses or if it be polluted by the touch of a corpse re-consecration is necessary.
 
@@ -996,7 +996,7 @@ A great deal is said in the smṛtis and digests about the purification of water
 
 [^725]: भूमिगतास्वप्स्वाचम्य प्रयतो भवति । आप. ध. सू. I. 5.15.2.
 
-[^726]: भूमिष्ठमुदकं शुद्धं शुचि तोयं शिलागतम्। वर्णगन्धरसैर्दुष्टैर्वर्जितं यदि तद्भवेत् ॥ शङ्ख 16.12-13 q. by [[शु. को.|शु. कौ.]] p. 297, शु. प्र. p. 102.
+[^726]: भूमिष्ठमुदकं शुद्धं शुचि तोयं शिलागतम्। वर्णगन्धरसैर्दुष्टैर्वर्जितं यदि तद्भवेत् ॥ शङ्ख 16.12-13 q. by शु. कौ. p. 297, शु. प्र. p. 102.
 
 [^727]: उदधृताश्चापि शुध्यन्ति शुद्धैः पात्रैः समुद्धृताः। एकरात्रोषिता आपस्त्याज्याः शुद्धा अपि स्वयम् ॥ देवल q. by मिता and अपरार्क on या. I. 192.
 
@@ -1008,9 +1008,9 @@ Bṛhaspati provides that if in a well the dead body of an animal with five nail
 
 Yāj. I. 197 ( =Viṣṇu Dh, S. 23. 41) provides that mud and water on roads which come in contact with lowest castes (like caṇḍālas), dogs and crows and buildings (like _maṭhas_) constructed with burnt bricks are purified by the wind alone [[P324]]( blowing on them ).
 
-[^728]: अक्षोभ्यानि तडागानि नदीवापीसरीसि च । चण्डालाद्यशुचिस्पर्शे तीर्थतः परिवर्जयेत् । अक्षोभ्याणामपां नास्ति प्रस्रुतानां च दूषणम् । देवल q. by अपरार्क p. 272. शु. प्र. p 102 (reads कश्मलाशुचियुक्तानि) and explains कश्मलं as शवादि and' अशुचि as विण्मूत्रम्.
+[^728]: अक्षोभ्यानि तडागानि नदीवापीसरांसि च । चण्डालाद्यशुचिस्पर्शे तीर्थतः परिवर्जयेत् । अक्षोभ्याणामपां नास्ति प्रस्रुतानां च दूषणम् । देवल q. by अपरार्क p. 272. शु. प्र. p 102 (reads कश्मलाशुचियुक्तानि) and explains कश्मलं as शवादि and' अशुचि as विण्मूत्रम्.
 
-[^729]: मृतपञ्चनखात्कूपादत्यन्तोपहतात्तथा। अपः समुद्धरेत्सर्वाः शेषं वस्त्रेण शोधयेत् ॥ वह्निप्रज्वालनं कृत्वा कूपे पक्केष्टकाचिते । पञ्चगव्यं न्यसेत् पश्चान्नवतोयसमुद्भवे ॥ बृहस्पति q. by अपरार्क p. 272. The first is quoted as a text of USanas by शु.कौ.p.298 and reads शास्त्रेण (शास्त्रविधिना) for वस्त्रेण. The two verses are विष्णुधर्मसूत्र 23.44-45.
+[^729]: मृतपञ्चनखात्कूपादत्यन्तोपहतात्तथा। अपः समुद्धरेत्सर्वाः शेषं वस्त्रेण शोधयेत् ॥ वह्निप्रज्वालनं कृत्वा कूपे पक्वेष्टकाचिते । पञ्चगव्यं न्यसेत् पश्चान्नवतोयसमुद्भवे ॥ बृहस्पति q. by अपरार्क p. 272. The first is quoted as a text of Uśanas by शु. कौ. p. 298 and reads शास्त्रेण (शास्त्रविधिना) for वस्त्रेण. The two verses are विष्णुधर्मसूत्र 23.44-45.
 
 Parāśara VII. 34 states[^730] that mud and water on roads, boats, paths, grass and whatever is constructed with burnt bricks are rendered pure by the wind and the sun.
 
@@ -1022,7 +1022,7 @@ A verse q. by Aparārka p. 273 provides[^734] that even the water at a _prapā_ 
 
 [^730]: रथ्याकर्दमतोयानि नावः पन्थास्तृणानि च। मरुतार्केण शुध्यन्ति पक्वेष्टकचितानि च॥ पराशर VII. 34. दीपकलिका on या. I. 197 and शु. कौ. p. 304 quote it but read स्पर्शनान्न प्रदुष्यन्ति पक्के० and the latter explains 'स्पर्शनादन्त्यजातीनामित्यर्थः। विश्वरूप does not comment on या. I, 197 saying that it is superfluous; for the verse रथ्याकर्दमतोयानि गावः पथि तृणानि च मारुतेनैव शुध्यन्ति vide वामनपुराण 14, 73.
 
-[^731]: अजा गावो महिष्यश्च ब्राह्मणी च प्रसूतिका । दशरात्रेण शुध्यन्ति भूमिष्ठं च नवोदकम् ॥ यम q. by [[शु. को.|शु. कौ.]] p. 297, while अपरार्क p. 293 ascribes it to मनु.
+[^731]: अजा गावो महिष्यश्च ब्राह्मणी च प्रसूतिका । दशरात्रेण शुध्यन्ति भूमिष्ठं च नवोदकम् ॥ यम q. by शु. कौ. p. 297, while अपरार्क p. 293 ascribes it to मनु.
 
 [^732]: अन्त्यैरपि कृते कूपे सेतौ वाप्यादिके तथा। तत्र स्नात्वा च पीत्वा च प्रायश्चित्तं न विद्यते ॥ शातातप q. by मिता. and अपरार्क on या. I. 192. शुद्धिप्रकाश p. 106 remarks 'इति त्वत्यन्तापद्विषयमिति शूलपाणिः'।
 
@@ -1041,7 +1041,7 @@ Elaborate rules are laid down about the purification of polluted pots and vessel
 
 [[P327]]woman freshly delivered or by intoxicants or liquors becomes pure after being heated in fire; but if it is polluted several times then it becomes pure by being again manufactured. A vessel of bell-metal that is polluted by being frequently used for holding the water expelled from the mouth after rinsing it or the water in which the feet are washed should be buried in the ground for six months, then heated in fire and then it becomes pure (compare Parāśara VII. 24-25); but if it is polluted thus only once it becomes pure after (being buried in the ground) for ten days. All metal vessels polluted for a short time by the bodily dirts such as urine, excrement, semen become pure after being placed for seven nights in cow's urine or in a great river; but if they are polluted as above many times or are polluted by the contact of a corpse, a freshly delivered woman or a woman in her monthly course they become pure after being thrice washed with salts, acids and water and after being heated in fire till they can bear it, but if these are polluted by urine and for a long time and frequently they become pure by being beaten into shape (manufactured) again.
 
-[^735]: गवाघ्रातानि कांस्यानि शूद्रोच्छिष्टानि यानि च। शुध्यन्ति दशभिः क्षारैः श्वकाकोपहतानि च॥ q. by मेधा. on मनु V. 113 and मिता. on या. I. 190. This is लघुशातातप 141. This verse is ascribed to अङ्गिरस् by शु.को. p. 307 and to शातातप by शु.प्र. 116. This occurs in पराशर VII. 23, where the words शूद्रोच्छिष्टानि and श्वकाकोपहतानि are transposed.
+[^735]: गवाघ्रातानि कांस्यानि शूद्रोच्छिष्टानि यानि च। शुध्यन्ति दशभिः क्षारैः श्वकाकोपहतानि च॥ q. by मेधा. on मनु V. 113 and मिता. on या. I. 190. This is लघुशातातप 141. This verse is ascribed to अङ्गिरस् by शु. कौ. p. 307 and to शातातप by शु.प्र. 116. This occurs in पराशर VII. 23, where the words शूद्रोच्छिष्टानि and श्वकाकोपहतानि are transposed.
 
 
 ### Purification of metallic pots
@@ -1050,13 +1050,13 @@ Viṣṇu ( 23, 2 and 5 ) provides that all metal vessels when extremely pollute
 
 Special rules are provided for the purification of vessels and implements used in Vedic sacrifices. Baud. Dh, S. (I. 5. 51-52 )[^739] remarks that the _camasa_ vessels used in sacrifices [[P328]]are purified according to the special Vedic texts, since the Veda says that _camasa_ vessels do not incur the fault of being _ucchiṣṭa_ when it is soma liquid that is drunk from them.
 
-[^736]: काष्ठानां तक्षणाच्छुद्धिर्मद्गोमयजलैरपि । मृण्मयानां तु पात्राणां दहनाच्छाद्धरिष्यते॥ देवल q. by शुद्धिप्र. p. 118, Vide मनु. V. 115 for the same rule about wooden vessels.
+[^736]: काष्ठानां तक्षणाच्छुद्धिर्मृद्गोमयजलैरपि । मृण्मयानां तु पात्राणां दहनाच्छुद्धिरिष्यते॥ देवल q. by शुद्धिप्र. p. 118, Vide मनु. V. 115 for the same rule about wooden vessels.
 
 [^737]: Vide Leviticus 11. 32-33 about unclean vessels of wood and earthenware and their purification.
 
 [^738]: “मद्यैर्मूत्रैः पुरीषैर्वा श्लेष्मपूयाश्रुशोणितैः। संस्पृष्टं नैव शुध्येत पुनःपाकेन मृन्मयम् ॥ वसिष्ठ III. 59 = मनु V. 123. It may be noted that मेधातिथि does not comment on this verse and quotes it on मनु V. 122 without naming the source.
 
-[^739]: वचनाद्यज्ञे चमसपात्राणाम् । न सोमेनोच्छिष्टा भवन्तीति श्रुतिः । बो .ध. सू. 1.5.51-52. Vide H. of Dh. vol. II. p. 1177 n. 2598, for the drinking of soma from _camasas_ by the priests one after another.
+[^739]: वचनाद्यज्ञे चमसपात्राणाम् । न सोमेनोच्छिष्टा भवन्तीति श्रुतिः । बौ. ध. सू. I. 5. 51-52. Vide H. of Dh. vol. II. p. 1177 n. 2598, for the drinking of soma from _camasas_ by the priests one after another.
 
  Manu V. 116-117, Yāj. I. 183-185, Viṣṇu Dh. S, 23. 8-11, Śaṅkha 16.6, Parāśara VII. 2-3 and others lay down rules about the purification of sacrificial implements. For example, Manu (V. 116-117 ) provides sacrificial vessels should be first rubbed with the right hand (or with darbhas or strainer) and then _camasas_ and cups are to be washed with water before using them in the sacrifice; the _carusthāli_ (the vessel in which the oblation of boiled rice is prepared), _sruc_ (a wooden vessel used for pouring clarified butter on sacrificial fire), and _sruva_ (wooden ladle of a semicircular shape) are purified by being washed with hot water; the _sphya_ (wooden sword), the winnowing basket, the cart (for bringing the soma plant), wooden mortar and pestle, are purified with water (or sprinkling water according to Yāj. I, 184).
 
@@ -1073,7 +1073,7 @@ Vide Baud. Dh. S. I. 6. 44-48.
 
 Gaut. 17. 9-10 provide[^741] that one should not partake of food that was cooked along with hair and insects (like ants), nor food that is polluted by the contact of a woman in her monthly illness, by a crow or by being struck with the foot (of someone ). But where food is already cooked and then it is smelt by a cow or it is polluted by the falling into it of hair, insects, flies, then Yāj. I. 189 and Parāśara VI. 64-65 provide that in order to purify it water, ashes (with water) or loose earth ( with water) should be cast over it. Āp. Dh. S, I. 5.16. 24-29 provide that one should not partake of food in which hair exists (i. e. it was there from the beginning) or anything else (like nails) that is impure or of food that is touched with an unclean substance or in which an insect that subsists on impure things exists or food which is struck by the feet of any person or in which the excrement or the tail (or limb) of a rat is found.
 
-[^740]: असिद्धस्यान्नस्य यावन्मात्रमुपहतं तन्मात्रं परित्यज्य शेषस्य कण्डनप्रक्षालने कुर्यात्। द्रोणाधिकं सिद्धमन्नमुपहतं न दुष्यति । तस्योपहतमात्रमपास्य गायत्र्याभिमन्त्रितं सुवर्णाम्भः प्रक्षिपेद् बस्तस्य च प्रदर्शयेदृग्नेश्च । विष्णु० 23.11. The शुद्धिको. p. 317 reads 'सूर्यस्य दर्शयेदग्नेश्व'
+[^740]: असिद्धस्यान्नस्य यावन्मात्रमुपहतं तन्मात्रं परित्यज्य शेषस्य कण्डनप्रक्षालने कुर्यात्। द्रोणाधिकं सिद्धमन्नमुपहतं न दुष्यति । तस्योपहतमात्रमपास्य गायत्र्याभिमन्त्रितं सुवर्णाम्भः प्रक्षिपेद् बस्तस्य च प्रदर्शयेदृग्नेश्च । विष्णु० 23.11. The शुद्धिको. p. 317 reads 'सूर्यस्य दर्शयेदग्नेश्च'
 
 [^741]: नित्यमभोज्यम् । केशकीटावपन्नम् । रजस्वलाकृष्णशकुनिपदोपहतम् । गौ. 17. 8-10.
 
@@ -1081,7 +1081,7 @@ The general rule is stated by Manu V. 118 which applies not only to corn and clo
 
 > "food licked by dogs and crows or smelt by a cow or ass, if little in quantity, should be thrown away by a brāhmaṇa, but purification should be resorted to if it is a droṇa or āḍhaka in quantity. That portion which is defiled by the saliva of a dog or crow should be thrown away and water in which gold is put should be sprinkled over the remaining portion, then flames of fire should lick the remaining [[P330]]food and brāhmaṇas should loudly recite Vedic hymns (like the Pavamānasūkta) over it and then the food becomes fit for eating".
 
-[^742]: काकश्वानावलीढं तु गवाघ्रातं खरेण वा । स्वल्पमन्नं त्यजेद्विपः शुद्धिर्द्रोणाढके भवेत्॥ अन्नस्योद्धृत्य तन्मात्रं यच्च लालाहतं भवेत् । सुवर्णोदकमभ्युक्ष्य हुताशेनैव तापयेत् । हुताशमेन संस्पृष्टं सुवर्णसलिलेन च। विप्राणां ब्रह्मघोषेण भोज्यं भवति तत्क्षणात् ॥ पराशर VI 71-74, q. by शुद्धिप्रकाश pp. 128-129 (which reads यच्च लालाकृतिर्भवेत्  in the 2nd verse).
+[^742]: काकश्वानावलीढं तु गवाघ्रातं खरेण वा । स्वल्पमन्नं त्यजेद्विपः शुद्धिर्द्रोणाढके भवेत्॥ अन्नस्योद्धृत्य तन्मात्रं यच्च लालाहतं भवेत् । सुवर्णोदकमभ्युक्ष्य हुताशेनैव तापयेत् । हुताशनेन संस्पृष्टं सुवर्णसलिलेन च। विप्राणां ब्रह्मघोषेण भोज्यं भवति तत्क्षणात् ॥ पराशर VI 71-74, q. by शुद्धिप्रकाश pp. 128-129 (which reads यच्च लालाकृतिर्भवेत्  in the 2nd verse).
 
 The Śuddhiprakāśa explains that the wealthy should not throw away food if it is more than a droṇa in quantity and a poor man if it is more than an āḍhaka[^743].
 
@@ -1095,7 +1095,7 @@ A few words may be said about the purification of different kinds of cloth and g
 
 [^744]: द्रवाणां चैव सर्वेषां शुद्धिरुत्पवनं स्मृतम्। प्रोक्षणं संहतानां च दारवाणां च तक्षणम् ॥ मनु V. 115. कुल्लूक explains 'प्रादेशप्रमाणकुशपत्रद्वयाभ्यामुत्पवनेन शुद्धिः '।।, while the शुद्धिप्र. p. 133 remarks उत्पवनं वस्त्रान्तरितपात्रप्रक्षेपेण कीटाद्यपनयनमित्युक्तम्.'
 
-[^745]: निर्यासानां गुडानां च लवणानां तथैव च । कुसुम्भकुङ्कुमानां च ऊर्णाकापर्णसयोस्तथा । प्रोक्षणात्काथिता शुद्धिरित्याह भगवान्यमः ॥ शङ्ख 16. 11-12.
+[^745]: निर्यासानां गुडानां च लवणानां तथैव च । कुसुम्भकुङ्कुमानां च ऊर्णाकार्पासयोस्तथा । प्रोक्षणात्कथिता शुद्धिरित्याह भगवान्यमः ॥ शङ्ख 16. 11-12.
 
 [^746]: अत्यन्तोपहतस्य वस्त्रस्य यत्प्रक्षालितं विरज्येत तच्छिन्द्यात्। विष्णुधर्मसूत्र. 23.6.
 
@@ -1114,9 +1114,9 @@ In Manu the purification of substances follows (V. 110) the means of purifying o
 The ancient and medieval Indians put very great emphasis on purity of mind, of body, of the place where they resided or performed religious rites, of the vessels used by them and of the ingredients of their food and worship. Many of the rules about purification of substances may appear to modern minds as very stringent; but it should not be forgotten that the ancient Indians were imbued with the thought that purity of the mind followed from purity of food [[P333]](as stated in the Chāndogyopaniṣad VII. 26.2 'āhāraśuddhau sattvaśuddhiḥ' and by Hārita). It would be conceded that some of their rules about purification (such as about large quantities of corn or heaps of cooked food) are based on common sense and convenience. We are probably going to the other extreme in taking our food anywhere and in any surroundings.
 
 
-[^748]: [[वेेदविक्रयिणं|वेदविक्रयिणं]] यूपं पतितं चितिमेव च। [[स्पृष्टवा|स्पृष्ट्वा]] समाचरेत्स्नानं श्वानं चण्डालमेव च ॥ बौ. ध.सू 1.5.140.
+[^748]: वेदविक्रयिणं यूपं पतितं चितिमेव च। स्पृष्ट्वा समाचरेत्स्नानं श्वानं चण्डालमेव च ॥ बौ. ध.सू 1.5.140.
 
 [^749]: चैत्यवृक्षश्चितिर्यूपश्चाण्डालः सोमविक्रयी। एतांस्तु ब्राह्मणः स्पृष्ट्वा सचेलो जलमाविशेत् ॥ पराशर q. by शु. कौ. p. 327, which explains 'चैत्यवृक्षो ग्राममध्ये देवपूजावृक्षः, यूपोन्त्योष्टिकर्मयूपश्चितिसंनिधानात् .'
 
-[^750]: तीर्थे विवाहे यात्रायां संग्रामे देशविप्लवे । नगरग्रामदाहे च स्पृष्टास्पृष्टिर्न दुष्यति । बृहस्पति q. by [[शु. को.|शु. कौ.]] p. 323, शु. प्र. p. 130. [[शु. को.|शु. कौ.]] explains 'स्पृष्टः अस्पृष्टिः अस्पृश्यो येन स तथा' and शु. प्र. remarks अस्पृष्टिरस्पृश्यं स्पृष्टमस्पृष्टिर्येनेति च [[बहुवीहिः|बहुव्रीहिः]]। तेन तीर्थादौ अस्पृश्यस्पर्शने नाचमनस्नानादि।'.  The स्मृतिच. I. pp. 121-122 quotes this verse and two others 'ग्रामे तु यत्र संस्पृष्टिर्यात्रायां कलहादिषु। ग्रामसंदूषणे चैव [[स्पष्टिदोषो|स्पृष्टिदोषो]] न विद्यते' and 'देवयात्राविवाहेषु यज्ञेषु प्रकृतेषु च । उत्सवेषु च सर्वेषु स्पृष्टास्पृष्टिर्न विद्यते॥' from शातातप and षट्त्रिंशन्मत respectively and explains ग्रामे राजमार्गादौ ।......एतच्च वाक्यत्रयं यत्राहमनेन स्पृष्ट इति ज्ञानं नास्ति [[तद्विषयामिति|तद्विषयमिति]] केचित। अनुच्छिष्टाशुचिस्पर्शविषयमित्यन्ये ।.
+[^750]: तीर्थे विवाहे यात्रायां संग्रामे देशविप्लवे । नगरग्रामदाहे च स्पृष्टास्पृष्टिर्न दुष्यति । बृहस्पति q. by शु. कौ. p. 323, शु. प्र. p. 130. शु. कौ. explains 'स्पृष्टः अस्पृष्टिः अस्पृश्यो येन स तथा' and शु. प्र. remarks अस्पृष्टिरस्पृश्यं स्पृष्टमस्पृष्टिर्येनेति च बहुव्रीहिः। तेन तीर्थादौ अस्पृश्यस्पर्शने नाचमनस्नानादि।'.  The स्मृतिच. I. pp. 121-122 quotes this verse and two others 'ग्रामे तु यत्र संस्पृष्टिर्यात्रायां कलहादिषु। ग्रामसंदूषणे चैव स्पृष्टिदोषो न विद्यते' and 'देवयात्राविवाहेषु यज्ञेषु प्रकृतेषु च । उत्सवेषु च सर्वेषु स्पृष्टास्पृष्टिर्न विद्यते॥' from शातातप and षट्त्रिंशन्मत respectively and explains ग्रामे राजमार्गादौ ।......एतच्च वाक्यत्रयं यत्राहमनेन स्पृष्ट इति ज्ञानं नास्ति तद्विषयमिति केचित। अनुच्छिष्टाशुचिस्पर्शविषयमित्यन्ये ।.
 

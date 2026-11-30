@@ -49,7 +49,7 @@ It may be noted that there were a [[low raro toxts|few rare texts]] that referre
 
 [^467]: अत्र बृहस्पतिर्विशेषमाह। त्रिवर्षं भुज्यते येन समग्रं भूरवारिता। तस्य सा नापहर्तव्या क्षमालिङ्गं न चेद्वदेत्॥ चतुष्पाद्धनधान्यादि वर्षाद्धानिमवाप्नुयात्॥ एतद्वचनं भुक्तेरादरार्थं यथाश्रुतं (न?) व्याख्येयं बहुप्रतिपक्षत्वादिति वरदराजः। स. वि. p. 135. Vide व्यव. नि. p. 132 from which this is taken, which introduces these verses with the words 'अत्र पञ्चाध्याय्यां बृहस्पतिः'. It is probable that the work of Bṛ. on vyavahāra had five adhyāyas.
 
-[^468]: धेनुवाह्यालङ्कृतं याचितं प्रीतिकर्मणा। चतुःपञ्चाब्दिकं देयमन्यथा हानिमाप्नुयात्। मरीचि in स्मृतिच० II. 69, परा. मा. III. p. 148 (reads धनवाह्या०).
+[^468]: धेनुवाह्यालङ्करणं याचितं प्रीतिकर्मणा। चतुःपञ्चाब्दिकं देयमन्यथा हानिमाप्नुयात्। मरीचि in स्मृतिच० II. 69, परा. मा. III. p. 148 (reads धनवाह्या०).
 
 [^469]: Vide Sandar's Introduction to the Institutes of Justinian, sec. 72.
 
