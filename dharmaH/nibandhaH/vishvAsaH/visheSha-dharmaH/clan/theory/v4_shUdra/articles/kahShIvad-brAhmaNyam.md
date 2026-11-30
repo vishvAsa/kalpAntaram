@@ -1,7 +1,13 @@
 +++
-title = "कक्षीवद्-ब्राह्मणत्व-निर्णयः सह्याद्रिखण्डादि-कल्पितश्लोकाक्षेप-निरासश्च"
+title = "कक्षीवद्-ब्राह्मणत्व-निर्णयः "
 +++
 Source: [TW](https://drive.google.com/file/d/116h59f08kwPe0UDYJQq-dy8WJ8imRVM9/view)
+
+<details><summary>विश्वास-टिप्पनी</summary>
+
+अस्य खण्डनम् अत्र - Source: [TW](/kalpAntaram/dharmaH/nibandhaH/vishvAsaH/visheSha-dharmaH/clan/theory/v4_shUdra/articles/kushAgraH/kakShIval-lekhA-prati-khaNDanam)
+</details>
+
 
 ॥ श्रीहरिः ॥
 
