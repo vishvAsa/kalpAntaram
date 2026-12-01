@@ -48,3 +48,25 @@ This verse is quoted in *Aparārka* (p. 943), which explains ‘*dīkṣā*’ a
 
 029	These and other observances must a Brahmana who dwells in the forest diligently practise, and in order to attain complete (union with) the (supreme) Soul, (he must study) the various sacred texts contained in the Upanishads,
 </details>
+
+<details><summary>सर्वज्ञानारायणः (मन्वर्थनिबन्धः)</summary>
+
+अन्याःस्मृत्यन्तरोक्तामासोपवासाद्याः दीक्षाः नियमानुपनिष्ण्णायोच्यतैत्युपनिषद्रहस्यं तादगर्थाऔपनिषदीःश्रुतीःसेवेतेत्यनुषङ्गः । आत्मनःसंसिद्धिर्विवेकः ।
+</details>
+
+<details><summary>राघवानन्दः (मन्वर्थचन्द्रिका)</summary>
+
+किंच एताश्चेति । दीक्षाशब्दोनियमवचनः । औपनिषदीःरहस्याधिकारपठिताः परीक्ष्य लोकान्कर्मचितान्ब्राह्मणोनिर्वेदमायादित्यादिकाः । आत्मसंशुद्धये मोक्षाय साह्येवात्मनोवास्तवी शुद्धिः ।
+</details>
+
+<details><summary>नन्दनः (नन्दिनी)</summary>
+
+एताश्चेत्यादिश्लोकद्वयमेकान्वयम् । दीक्षानियमान् ।
+
+सेविताइतिदीक्षाणांचश्रुतीनांचविशेषणम् । विद्या ज्ञानम् ।
+</details>
+
+<details><summary>रामचन्द्रः (मनुभावार्थचन्द्रिका)</summary>
+
+युग्मं एतानिति । एतान्पूर्वोक्तान्व्रतान् । च पुनः अन्यान् मासोपवासव्रतादीन् विप्रःवने वसन् सेवेत । च पुनः दीक्षांवानप्रस्थदीक्षां सेवेत् ।
+</details>

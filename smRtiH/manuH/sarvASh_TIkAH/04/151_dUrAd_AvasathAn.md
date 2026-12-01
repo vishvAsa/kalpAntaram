@@ -69,3 +69,18 @@ second line as ‘*Ucchiṣṭotsarjanañ caivadūre kāryam hitaiṣiṇā*.’
 
 प्रसिद्धार्थः श्लोकः ।
 </details>
+
+<details><summary>सर्वज्ञानारायणः (मन्वर्थनिबन्धः)</summary>
+
+उच्छिष्टान्नस्य निषेकंत्यागम् ।
+</details>
+
+<details><summary>राघवानन्दः (मन्वर्थचन्द्रिका)</summary>
+
+( ४ ) राघवन्दः । किंच दूरादिति । निषेकरेतः समाचरेद्दूरे कुर्यात् ।
+</details>
+
+<details><summary>रामचन्द्रः (मनुभावार्थचन्द्रिका)</summary>
+
+उच्छिष्टान्नं निषेकं रेतः दूरादेव समाचरेत् ।
+</details>

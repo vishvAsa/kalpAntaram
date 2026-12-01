@@ -62,3 +62,23 @@ See Comparative notes for [Verse 6.23].
 
 024	When he bathes at the three Savanas (sunrise, midday, and sunset), let him offer libations of water to the manes and the gods, and practising harsher and harsher austerities, let him dry up his bodily frame.
 </details>
+
+<details><summary>सर्वज्ञानारायणः (मन्वर्थनिबन्धः)</summary>
+
+उग्रंतपोयदा चरति तदोपस्पृशन् स्नानंकुर्वन् त्रिषवणं देहंशोषयेत् आयासेन ।
+</details>
+
+<details><summary>राघवानन्दः (मन्वर्थचन्द्रिका)</summary>
+
+स्नानतर्पणयोरावश्यकत्वमाह उपेति । देहं बाह्याभ्यन्तरद्वयम् ।
+</details>
+
+<details><summary>नन्दनः (नन्दिनी)</summary>
+
+त्रिषवणस्य स्नानस्य पुनर्वचनमादरार्थम् ।
+</details>
+
+<details><summary>रामचन्द्रः (मनुभावार्थचन्द्रिका)</summary>
+
+त्रिषवणे त्रिषु सवनेषु त्रिकालेषु उपस्पृशेत् ।
+</details>

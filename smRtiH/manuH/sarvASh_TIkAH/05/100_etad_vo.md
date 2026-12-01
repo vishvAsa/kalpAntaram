@@ -36,3 +36,8 @@ The two halves of this verse are meant to serve respectively the purpose of reca
 
 उपसंहारोपन्यासार्थः श्लोकः ।
 </details>
+
+<details><summary>सर्वज्ञानारायणः (मन्वर्थनिबन्धः)</summary>
+
+सपिण्डेषु मृतेषु तन्मरणनिमित्तकाशौचे सति शौचं । असपिण्डेषु प्रेतशुद्धिं प्रेतवहनादिनिमित्ताशौचशुद्धिम् ।
+</details>

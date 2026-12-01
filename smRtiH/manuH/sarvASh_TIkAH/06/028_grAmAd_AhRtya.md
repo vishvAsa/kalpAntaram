@@ -54,3 +54,23 @@ speech controlled, shall eat eight mouthfuls.’
 
 028	Or (the hermit) who dwells in the forest may bring (food) from a village, receiving it either in a hollow dish (of leaves), in (his naked) hand, or in a broken earthen dish, and may eat eight mouthfuls.
 </details>
+
+<details><summary>सर्वज्ञानारायणः (मन्वर्थनिबन्धः)</summary>
+
+ग्रामादाहृत्येतिर्विधिना तन्मात्रार्थंयामंविशेत् । पुटेन पर्णपुटेन । पाणिनेतिदक्षिणपाणिना । वनंप्रतिभैक्ष्यानयनविधानादष्टौग्रासानितिपुटशकलाहरणपक्षयोरेवान्वितम् । शकलेन स्थालीकर्परेण ।
+</details>
+
+<details><summary>राघवानन्दः (मन्वर्थचन्द्रिका)</summary>
+
+तदलाभे प्रकारान्तरमाह ग्रामादिति । तादृशस्यभिक्षापात्रमपि नास्तीत्याह । पुटेनेति । पत्रस्यानियतत्वादञ्जलिनावा पाणिपात्रमिति श्रुतेश्च । शकलेन अर्धेन पाणिना ।
+</details>
+
+<details><summary>नन्दनः (नन्दिनी)</summary>
+
+तदलाभे किंकर्तव्यमित्यपेक्षायामाह ग्रामादिति । पुटेन पत्रघटितेन पात्रेण । शकलेन भिन्नभाण्डखण्डेन ।
+</details>
+
+<details><summary>रामचन्द्रः (मनुभावार्थचन्द्रिका)</summary>
+
+पाणिना दक्षिणेन प्रतिगृह्य अष्टौ ग्रासानश्नीयात् । शकलेन शरावखण्डेनवा ।
+</details>

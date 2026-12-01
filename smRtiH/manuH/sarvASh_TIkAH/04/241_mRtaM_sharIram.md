@@ -56,3 +56,18 @@ log of wood or a clod of earth; having used it for a while, they turn their back
 
 यतश् च । अतो न मात्राद्यर्थं –
 </details>
+
+<details><summary>सर्वज्ञानारायणः (मन्वर्थनिबन्धः)</summary>
+
+काष्ठसमं दाहपक्षे । लोष्ठसमं भूमिप्रापणपक्षे ।
+</details>
+
+<details><summary>राघवानन्दः (मन्वर्थचन्द्रिका)</summary>
+
+क्षितौ प्रक्षेपाधारे । यान्ति स्वगृहंप्रति । तत्रापि विमुखाःअहोकष्टंवर्तते ।
+</details>
+
+<details><summary>रामचन्द्रः (मनुभावार्थचन्द्रिका)</summary>
+
+तं मृतं धर्मः अनुगच्छति ।
+</details>

@@ -51,3 +51,23 @@ what is agreeable and beneficial to them;—he should do nothing without their p
 
 किं चान्यत् ।
 </details>
+
+<details><summary>सर्वज्ञानारायणः (मन्वर्थनिबन्धः)</summary>
+
+नान्यत् तच्छुश्रूषाविरोधिनाचरेत् । हितमप्रियमप्युदर्क शुद्धं ।
+</details>
+
+<details><summary>राघवानन्दः (मन्वर्थचन्द्रिका)</summary>
+
+प्रियहिते इहप्रीतिसाधनंप्रियं । आयत्यामिष्टसाधनंहितमिति ।
+</details>
+
+<details><summary>नन्दनः (नन्दिनी)</summary>
+
+नित्यं यावज्जीवम् ।
+</details>
+
+<details><summary>रामचन्द्रः (मनुभावार्थचन्द्रिका)</summary>
+
+त्रयः यावज्जीवेयुस्तावदन्यधर्मान्न समाचरेत् ।
+</details>

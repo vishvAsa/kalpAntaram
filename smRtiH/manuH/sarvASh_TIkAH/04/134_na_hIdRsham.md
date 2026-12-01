@@ -53,3 +53,18 @@ Any such thing as the eating of indigestible food, the stealing of gold, etc., �
 
 प्रतीतार्थाः श्लोकाः । **कामत** इति व्याख्यातम् ।
 </details>
+
+<details><summary>सर्वज्ञानारायणः (मन्वर्थनिबन्धः)</summary>
+
+अनायुष्यं । लोके इहलोके ।
+</details>
+
+<details><summary>राघवानन्दः (मन्वर्थचन्द्रिका)</summary>
+
+तेषु परस्त्रीगमनमत्यर्थंनिराकर्तव्यमित्याह नहीति । सेवनं संभोगः ।
+</details>
+
+<details><summary>रामचन्द्रः (मनुभावार्थचन्द्रिका)</summary>
+
+परदारोपसेवनं यादृशंअनायुष्यकरं ततो न्यतरम् ।
+</details>

@@ -64,3 +64,18 @@ his life... Rice must be used for those sacrifices for which cakes mixed with me
 
 वैखानसोक्ता एवैते चरुपुरोडाशाः स्मार्ता वेदितव्याः ॥ ६.११॥
 </details>
+
+<details><summary>सर्वज्ञानारायणः (मन्वर्थनिबन्धः)</summary>
+
+शारदपदंवार्षिकश्यामाकादेरप्युपलक्षणम ।
+</details>
+
+<details><summary>नन्दनः (नन्दिनी)</summary>
+
+पृथकूनवे सस्ये प्राप्ते पुराणस्य त्यागेनेत्यर्थः ।
+</details>
+
+<details><summary>रामचन्द्रः (मनुभावार्थचन्द्रिका)</summary>
+
+वासन्तादिशारदैर्वार्षिकश्यामाकाद्युपलक्षकैः ।
+</details>

@@ -49,3 +49,20 @@ reward either in this world or in the other; by study on those days, I here is d
 
 विशेषवचनाद् अविकल्पो ऽनध्ययस्य चतुर्दश्यादिषु गम्यते । तथा शखलिखितौ नित्यानधायं पर्वस्व् आहतुः (?) ।
 </details>
+
+<details><summary>सर्वज्ञानारायणः (मन्वर्थनिबन्धः)</summary>
+
+अमावास्या तत्र पाठेन ब्रह्म वेदं घ्नन्ति ।
+</details>
+
+<details><summary>नन्दनः (नन्दिनी)</summary>
+
+ब्रह्म वेदवीर्यंहन्ति ।
+
+ब्रह्मेतिशेषः ।
+</details>
+
+<details><summary>रामचन्द्रः (मनुभावार्थचन्द्रिका)</summary>
+
+वेदंहन्ति विस्मरणं प्रापयति ।
+</details>

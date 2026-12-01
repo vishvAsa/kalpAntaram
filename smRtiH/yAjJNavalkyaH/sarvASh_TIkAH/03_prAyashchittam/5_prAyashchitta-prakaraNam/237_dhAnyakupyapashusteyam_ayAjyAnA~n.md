@@ -15,3 +15,8 @@ abandoning father, mother, or son, sale of a pond or a garden,
 पितृ-मातृ-सुत-त्यागस्  
 तडागाराम-विक्रयः  ॥ ३.२३७ ॥
 </details>
+
+<details><summary>शूलपाणिः (दीपकलिका)</summary>
+
+॥ [ २३७ श्लो. ] धान्येत्यादि । कुप्यं ताम्रकांस्यादि । अयाज्याः पातकिशूद्रादयः । आरामस्य सर्वार्थं कृतस्य ।
+</details>

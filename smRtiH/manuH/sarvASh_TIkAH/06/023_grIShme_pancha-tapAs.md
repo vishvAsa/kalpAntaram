@@ -66,3 +66,18 @@ his frame by the practice of restrictions, observances, *mantras* and fastings, 
 
 023	In summer let him expose himself to the heat of five fires, during the rainy season live under the open sky, and in winter be dressed in wet clothes, (thus) gradually increasing (the rigour of) his austerities.
 </details>
+
+<details><summary>सर्वज्ञानारायणः (मन्वर्थनिबन्धः)</summary>
+
+शक्तावपि तीव्रतपःप्रकारानाह ग्रीष्मैति । चतुर्दिक्कस्थवह्निचतुष्टयेन सूर्येण चेति पञ्चभिस्तापनात्तपञ्चतपाः । अभ्रावकाशको मेघप्रेक्षकोऽनावृतदेशस्थैत्यर्थः । ग्रीष्मादिपदानि चतुर्मासर्तुपराणि ।
+</details>
+
+<details><summary>राघवानन्दः (मन्वर्थचन्द्रिका)</summary>
+
+(४) राघवआनन्दः । तेषांतपोविशेषानाह ग्रीष्मेति द्वाभ्यां । चतुर्दिक्ष्वग्निर्मध्येसूर्यैतिपञ्चातपाः यस्य सपञ्चातपः अभ्रेषु वर्षसु अवकाशेनानावरणतया चरतीत्यभ्रावकाशिकः । हेमन्तैति शीतोपलक्षकम् ।
+</details>
+
+<details><summary>नन्दनः (नन्दिनी)</summary>
+
+अभ्रमाकाशम् ।
+</details>

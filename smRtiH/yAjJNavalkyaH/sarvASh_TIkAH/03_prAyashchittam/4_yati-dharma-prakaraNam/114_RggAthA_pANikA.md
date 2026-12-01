@@ -15,3 +15,8 @@ by practicing the singing of these, known as [instruments of] liberation,
 गेयम् एतत् तद्-अभ्यास-  
 करणान् मोक्ष-सञ्ज्ञितम्  ॥ ३.११४ ॥
 </details>
+
+<details><summary>शूलपाणिः (दीपकलिका)</summary>
+
+[ ११६ श्लो. ] गीतिक्ष इत्यादि । यदि नाप्नोति विन्नाभिभूतयोगेनेत्यर्थः । व्यक्तमपरम् ।
+</details>

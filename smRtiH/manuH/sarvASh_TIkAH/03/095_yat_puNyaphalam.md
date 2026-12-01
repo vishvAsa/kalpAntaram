@@ -64,3 +64,13 @@ highest reward: by worshipping him, he attains heaven; neither by Vedic Study, n
 
 श्लोकद्वयम् ऋज्वर्थम् \
 </details>
+
+<details><summary>सर्वज्ञानारायणः (मन्वर्थनिबन्धः)</summary>
+
+पूण्यरूपफलंपुण्यफलम् ।
+</details>
+
+<details><summary>राघवानन्दः (मन्वर्थचन्द्रिका)</summary>
+
+भिक्षादाने अतिशयफलमाह यदिति । द्विजैति त्रैवर्णिकः । तेषां पक्वान्नस्य ग्राह्यत्वात्
+</details>

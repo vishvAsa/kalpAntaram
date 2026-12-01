@@ -73,3 +73,23 @@ under a tree, eating measuredly, he shall beg alms only from the houses of hermi
 
 025	Having reposited the three sacred fires in himself, according to the prescribed rule, let him live without a fire, without a house, wholly silent, subsisting on roots and fruit,
 </details>
+
+<details><summary>सर्वज्ञानारायणः (मन्वर्थनिबन्धः)</summary>
+
+अत्रैवाश्रमे धर्मकाष्ठांदर्शयति अग्नीनिति । वैतानान् श्रौतान् । यथाविधि यातेअग्नेयज्ञियेतिमन्त्रेण । अनग्निस्त्यक्तपाकसाधनाग्निः । अनिकेतोगृहेष्ववसन् । मुनिर्मननपरः ।
+</details>
+
+<details><summary>राघवानन्दः (मन्वर्थचन्द्रिका)</summary>
+
+तत्राप्यपरितुष्यन्तंविरक्तंप्रत्याह । अग्नीनित्यष्टभिः । अग्नीन् भस्मात्मकान् पीत्वा भैक्ष्यमाहरेदितितृतीयेनान्वयः । ऊर्ध्वंषण्मासेभ्योऽनग्निरनिकेतैति वसिष्ठोक्तेः षण्मासंवानप्रस्थं कृत्वा यथाविधि वैश्वानसशास्त्रविधानेन ।
+</details>
+
+<details><summary>नन्दनः (नन्दिनी)</summary>
+
+एवंगृहस्थसमस्य वानप्रस्थस्य धर्माउक्ताः अथ भिक्षुकस्य धर्मानह अग्नीनिति । अनग्निः त्यक्तपञ्चाग्निः । मुनिर्मौनी ।
+</details>
+
+<details><summary>रामचन्द्रः (मनुभावार्थचन्द्रिका)</summary>
+
+वैतानानग्नीनात्मनि समारोप्य अनग्निः पाकादिरहितः अनिकेतःस्यात् गृहरहितःस्यात् ।
+</details>

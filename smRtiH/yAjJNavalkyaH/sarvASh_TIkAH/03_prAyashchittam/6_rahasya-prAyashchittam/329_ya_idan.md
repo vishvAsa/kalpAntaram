@@ -29,3 +29,8 @@ having attained fame in this world, shall go to heaven.
 
 इत्थम् ऋज्वर्थैः श्लोकैः सामश्रवःप्रभृतयो ऽनेकधा प्रार्थयन्ते स्म ॥ ३.३२९ – ३.३३२ ॥
 </details>
+
+<details><summary>शूलपाणिः (दीपकलिका)</summary>
+
+॥ विष्टपमित्यादि । ऋज्वर्थम् ।
+</details>

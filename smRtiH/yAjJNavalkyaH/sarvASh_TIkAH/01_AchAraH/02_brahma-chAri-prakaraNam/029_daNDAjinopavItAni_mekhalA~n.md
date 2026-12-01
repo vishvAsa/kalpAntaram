@@ -141,3 +141,8 @@ _उपनीतं प्रत्य् आह ।_
 
 [^७]: The edition reads _apūrvam_, which I think is a typo.
 </details>
+
+<details><summary>शूलपाणिः (दीपकलिका)</summary>
+
+२८ ॥ [ २९-३० श्लो. ] दण्डाजिनेत्यादि । विशेषमाह मनुः ( २ । ४५, ४१ )-
+</details>

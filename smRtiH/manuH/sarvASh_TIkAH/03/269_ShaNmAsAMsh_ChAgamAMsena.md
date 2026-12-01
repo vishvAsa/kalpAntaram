@@ -52,3 +52,13 @@ buffalo.’
 *Viṣṇu* (80.10-12).—‘For ten months, with the meat of the buffalo; for
 eleven months, with the meat of the Tapara goat; for one year, with cow’s milk and with preparations of milk.’
 </details>
+
+<details><summary>राघवानन्दः (मन्वर्थचन्द्रिका)</summary>
+
+पार्षतेन चित्रमृगमांसेन एणोरुरुश्च मृगजातिविशेषौ ।
+</details>
+
+<details><summary>रामचन्द्रः (मनुभावार्थचन्द्रिका)</summary>
+
+पार्षतेन चित्रकेन मृगेण पृषत्संज्ञस्य मृगस्य मांसेन एणसंज्ञस्य मांसेन । रौरवेण रुरुमांसेन २६९
+</details>

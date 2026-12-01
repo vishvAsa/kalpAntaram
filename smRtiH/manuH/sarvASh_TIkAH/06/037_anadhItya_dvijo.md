@@ -45,3 +45,13 @@ See Comparative notes for [Verse 6.36].
 
 037	A twice-born man who seeks final liberation, without having studied the Vedas, without having begotten sons, and without having offered sacrifices, sinks downwards.
 </details>
+
+<details><summary>सर्वज्ञानारायणः (मन्वर्थनिबन्धः)</summary>
+
+अस्यव्यतिरेकमाह अनधीत्येति । मोक्षगार्हस्थ्ये तिष्ठन्नेव स्वाध्याये यज्ञादिषुचर्णत्रयापाकरणबुद्ध्याऽप्रवर्तमानोब्रह्मचर्यान्मोक्षैत्यभिमानादृत्तुगमनादिगार्हस्थ्यनियतधर्मेभ्योनिवृत्तः प्राणायामादियोगाङ्गान्यनुतिष्ठन्नित्यर्थः ।
+</details>
+
+<details><summary>राघवानन्दः (मन्वर्थचन्द्रिका)</summary>
+
+विपक्षेत्वाह अनधीत्येति । उक्तानननुष्ठायाधोव्रजतीत्यन्वयः । अर्थवादात्मकश्लोकद्वयम् ।
+</details>

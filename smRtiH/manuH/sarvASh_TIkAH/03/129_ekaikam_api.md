@@ -65,3 +65,13 @@ householders, old men, persons devoted to good acts, those learned in the Veda, 
 
 विद्वज्जनस्तुतिपरम् एतन् न विध्यर्थम् । तथा च कृतव्याख्यानो ऽयं श्लोकः ।
 </details>
+
+<details><summary>सर्वज्ञानारायणः (मन्वर्थनिबन्धः)</summary>
+
+विद्वांसंवेदज्ञम् ।
+</details>
+
+<details><summary>रामचन्द्रः (मनुभावार्थचन्द्रिका)</summary>
+
+बहूनपि । अमन्त्रज्ञान् वेदाध्ययनरहितानित्यर्थः ।
+</details>

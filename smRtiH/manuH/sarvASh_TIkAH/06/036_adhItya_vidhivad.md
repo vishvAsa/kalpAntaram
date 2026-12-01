@@ -102,3 +102,8 @@ activity, to live on begging, to dwell under trees, to refuse all gifts, to avoi
 
 036	Having studied the Vedas in accordance with the rule, having begat sons according to the sacred law, and having offered sacrifices according to his ability, he may direct his mind to (the attainment of) final liberation.
 </details>
+
+<details><summary>सर्वज्ञानारायणः (मन्वर्थनिबन्धः)</summary>
+
+ऋणत्रयापाकरणस्वरूपमाह अधीत्येति । धर्मतोयथोक्तकन्याविवाहादृत्तुगमनादित्यर्थ ।
+</details>

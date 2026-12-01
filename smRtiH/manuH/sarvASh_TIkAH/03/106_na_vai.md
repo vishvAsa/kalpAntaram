@@ -65,3 +65,13 @@ vegetables,—these he shall not eat if they have not been offered to the guest.
 
 यथोक्तविशेषणम् । एवम् ।
 </details>
+
+<details><summary>सर्वज्ञानारायणः (मन्वर्थनिबन्धः)</summary>
+
+धन्यंधनहेतुः ।
+</details>
+
+<details><summary>नन्दनः (नन्दिनी)</summary>
+
+नियमान्तरमाह वाइति । अतिथिपूजनंस्वभोज्येन कृतम् ।
+</details>

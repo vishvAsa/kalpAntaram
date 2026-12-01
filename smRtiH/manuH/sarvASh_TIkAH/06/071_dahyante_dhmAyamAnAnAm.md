@@ -54,3 +54,23 @@ through air is produced fire; then through heat water is formed; hence one becom
 
 एवं च सति ।
 </details>
+
+<details><summary>सर्वज्ञानारायणः (मन्वर्थनिबन्धः)</summary>
+
+धातूनां लोहादीनां इन्द्रियाणांदोषाः स्वस्वविषयाभिषङ्गाः ।
+</details>
+
+<details><summary>राघवानन्दः (मन्वर्थचन्द्रिका)</summary>
+
+प्राणायामेन पापक्षये दृष्टान्तमाह दह्यन्तैति । ध्मायमानानां वह्निनेति शेषः ।
+</details>
+
+<details><summary>नन्दनः (नन्दिनी)</summary>
+
+प्राणस्य निग्रहात्प्राणायामात् ।
+</details>
+
+<details><summary>रामचन्द्रः (मनुभावार्थचन्द्रिका)</summary>
+
+तथा दोषाः विषयाभिषङ्गाः प्राणस्य वायोर्निग्रहाद्दह्यन्ते ।
+</details>

@@ -69,3 +69,18 @@ which is full of living beings, very dry, burnt by fire, where disagreeable and 
 
 यस्मात्,
 </details>
+
+<details><summary>सर्वज्ञानारायणः (मन्वर्थनिबन्धः)</summary>
+
+विविक्तमेकान्तम् । उपलेपयेत् मृद्गोमयादिना दक्षिणाप्रवणमुपपादयेत् संपादयेत् ।
+</details>
+
+<details><summary>नन्दनः (नन्दिनी)</summary>
+
+अथ श्राद्धस्य देशमाह शुचिमिति । विविक्तं विजनम् ।
+</details>
+
+<details><summary>रामचन्द्रः (मनुभावार्थचन्द्रिका)</summary>
+
+भूमिशुद्धिमाह शुचिमिति तत्रगोमयादिना लिप्ते दक्षिणाप्रवणे दक्षिणतोऽवनते निम्नप्रदेशे आव्हानंकार्यम् ।
+</details>

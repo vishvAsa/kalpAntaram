@@ -148,3 +148,23 @@ See Comparative notes for [Verse 6.31].
 
 032	A Brahmana, having got rid of his body by one of those modes practised by the great sages, is exalted in the world of Brahman, free from sorrow and fear.
 </details>
+
+<details><summary>सर्वज्ञानारायणः (मन्वर्थनिबन्धः)</summary>
+
+आसां पञ्चतपःप्रभृतीनां महर्षयःप्रथमसर्गजाऋषयस्तेषां चर्या आचारः । शोकोदुःखं ततोभयं शोकभयम् ।
+</details>
+
+<details><summary>राघवानन्दः (मन्वर्थचन्द्रिका)</summary>
+
+आसामुक्तानां । दीक्षाणांमध्येऽन्यतमया तनुंत्यक्त्वेत्यन्वयः । महीयते पूजामाप्नोति ।
+</details>
+
+<details><summary>नन्दनः (नन्दिनी)</summary>
+
+आसां महर्षिचर्याणामुक्तानांनियम्यानाम् ।
+</details>
+
+<details><summary>रामचन्द्रः (मनुभावार्थचन्द्रिका)</summary>
+
+आसां महर्षिचर्याणां पञ्चतपःप्रभृतीनांमध्ये अन्यतमया वा चर्यया तनुंत्यक्त्वा विप्रोब्रह्मलोके महीयते । कीदृशोविप्रः वीतशोकभयोऽपारलौकिकभयः ।
+</details>

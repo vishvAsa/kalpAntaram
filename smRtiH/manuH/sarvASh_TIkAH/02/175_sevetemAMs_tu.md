@@ -110,3 +110,23 @@ attend diligently on his Teacher; the same conduct has to be observed by him tow
 
 **नियम**ग्रहण(ं)? प्रदर्शनार्थम् । तथा च तान् अपि वक्ष्यति । नियमास् तावद् इमे तस्य भवन्ति ।
 </details>
+
+<details><summary>सर्वज्ञानारायणः (मन्वर्थनिबन्धः)</summary>
+
+इमान्वक्ष्यमाणान् ।
+</details>
+
+<details><summary>राघवानन्दः (मन्वर्थचन्द्रिका)</summary>
+
+इमान्वक्ष्यमाणान् ।
+</details>
+
+<details><summary>नन्दनः (नन्दिनी)</summary>
+
+इमान्वक्ष्यमाणान् ।
+</details>
+
+<details><summary>रामचन्द्रः (मनुभावार्थचन्द्रिका)</summary>
+
+ब्रह्मचारी गुरौ वसन्गुरोःसमीपे वसन् इमान्नियमान्सेवेत कुर्यात् ।
+</details>

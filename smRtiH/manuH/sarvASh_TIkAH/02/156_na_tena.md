@@ -43,3 +43,13 @@ He who, ‘*though young*’—is of young age—and yet carries on his study,�
 
 एवं च सति –
 </details>
+
+<details><summary>सर्वज्ञानारायणः (मन्वर्थनिबन्धः)</summary>
+
+स्थविरंस्थविरपदवाच्यम् । येन वयोबाहुल्यादिना हेतुना ।
+</details>
+
+<details><summary>रामचन्द्रः (मनुभावार्थचन्द्रिका)</summary>
+
+अस्य शिरःयेन वयसा पलितंभवेत्तेनवयसा वृद्धोन भवतीत्यर्थः ।
+</details>

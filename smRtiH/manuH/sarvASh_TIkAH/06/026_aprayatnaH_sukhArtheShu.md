@@ -68,3 +68,23 @@ roots of a tree.’
 
 026	Making no effort (to procure) things that give pleasure, chaste, sleeping on the bare ground, not caring for any shelter, dwelling at the roots of trees.
 </details>
+
+<details><summary>सर्वज्ञानारायणः (मन्वर्थनिबन्धः)</summary>
+
+सुखार्थेषु सुखसाधनेषु । ब्रह्मचारी त्यक्तस्त्रीसंगः । एवंच सपत्नीकस्य ऋतुगमनानुमतिर्गम्यते । धराशयः क्षितिशायी । शरणेषु वृष्ट्यादिवारकेषु वृक्षादिष्वसमर्थः ।
+</details>
+
+<details><summary>राघवानन्दः (मन्वर्थचन्द्रिका)</summary>
+
+सुखार्थेषु सुखजनकीभूतेषु स्रक्चन्दनादिषु । धराशयोभूमिशायः । शरणेषु विवासेषु । वृक्षमूलमेवनिकेतनं गृहंयस्य सवृक्षमूलनिकेतनः ।
+</details>
+
+<details><summary>नन्दनः (नन्दिनी)</summary>
+
+सुखार्थेषु सुखहेतुषु । धराशयः स्थलशायी ।
+</details>
+
+<details><summary>रामचन्द्रः (मनुभावार्थचन्द्रिका)</summary>
+
+शरणेषु वृष्ट्यादिनिवारककुटीवृक्षादिषु अममः निर्ममः भवेत् ।
+</details>

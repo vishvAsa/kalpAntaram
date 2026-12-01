@@ -15,3 +15,8 @@ the unborn Self assumes all this; then in the third month it stirs.
 आत्मा गृह्णात्य् अजः सर्वं  
 तृतीये स्पन्दते ततः  ॥ ३.७८ ॥
 </details>
+
+<details><summary>शूलपाणिः (दीपकलिका)</summary>
+
+१४ । १-२)—"पुंसवनं परात्स्पन्दनात्" इति द्वितीये तृतीये वा कर्तव्यतोक्ता ॥ ७६-७८ ॥
+</details>

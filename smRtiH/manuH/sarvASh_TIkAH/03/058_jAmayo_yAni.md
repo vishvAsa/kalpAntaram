@@ -52,3 +52,18 @@ down by malignant spirits; such houses neither shine nor prosper; and they are d
 
 तद् असंस्कारवर्धनेन ।
 </details>
+
+<details><summary>सर्वज्ञानारायणः (मन्वर्थनिबन्धः)</summary>
+
+गेहानि स्थानानि ।
+</details>
+
+<details><summary>राघवानन्दः (मन्वर्थचन्द्रिका)</summary>
+
+किंच जामयदि कृत्याअभिचारास्ताभिर्हतानीव ।
+</details>
+
+<details><summary>नन्दनः (नन्दिनी)</summary>
+
+कृत्याऽभिचारक्रिया ।
+</details>

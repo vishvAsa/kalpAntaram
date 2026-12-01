@@ -49,3 +49,23 @@ live separate from her father, mother, son, brother, father-in-law, mother-in-la
 
 अयं चापरस् तद्धर्मः –
 </details>
+
+<details><summary>सर्वज्ञानारायणः (मन्वर्थनिबन्धः)</summary>
+
+गर्ह्यंकुर्यात् व्यभिचारेण उभे कुले पितुर्भर्तुश्च ।
+</details>
+
+<details><summary>राघवानन्दः (मन्वर्थचन्द्रिका)</summary>
+
+किंवा न्यत् पित्रेपि । विरहं वियोगं विरहेदण्डमाह तेषामिति गर्ह्यं गर्हायो गये ।
+</details>
+
+<details><summary>नन्दनः (नन्दिनी)</summary>
+
+उभे कुले पितृभर्तृकुले ।
+</details>
+
+<details><summary>रामचन्द्रः (मनुभावार्थचन्द्रिका)</summary>
+
+पित्रादीनामेषांविरहेण स्त्री उभेकुले गर्ह्यं कुर्यात् ।
+</details>

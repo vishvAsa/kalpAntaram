@@ -43,3 +43,18 @@ This verse describee the reward following from true knowledge and from the prope
 
 अयं श्लोकः परव्रज्याधिकारस्तुत्यर्थः, आश्रमसमुच्चयस्तुत्यर्थो वा ॥ ६.८५ ॥
 </details>
+
+<details><summary>सर्वज्ञानारायणः (मन्वर्थनिबन्धः)</summary>
+
+क्रमयोगेन ऋणत्रयापाकरणपूर्वकम् ।
+</details>
+
+<details><summary>नन्दनः (नन्दिनी)</summary>
+
+एवं प्रतिपादितस्य यत्याश्रमस्य फलमाह अनेनेति अनेनोक्तेन यत्याश्रमधर्मकर्मानुष्ठानेन चातुराश्रम्यक्रमयोगेनेति ।
+</details>
+
+<details><summary>रामचन्द्रः (मनुभावार्थचन्द्रिका)</summary>
+
+इह शरीरं विधूय परंब्रह्माधिगच्छति ।
+</details>
