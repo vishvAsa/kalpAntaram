@@ -45,6 +45,11 @@ The master of the gaming-house shall arrange the game and pay the stakes which h
 सभिकः कारयेद् द्यूतं देयं दद्याच् च तत्कृतम् ।  
 दशकं तु शतं वृद्धिस् तस्य स्याद् द्यूतकारिता ॥ १७।२ ॥
 </details>
+
+<details><summary>असहायः (नारदभाष्यम्)</summary>
+
+अनियुक्तद्यूतकारिणो दण्डमाह नारदः ॥ व्îरमित्रोदय, इबिद्. ।
+</details>
 </details>
 
 <details open><summary>विश्वास-प्रस्तुतिः - १७.३ द्विरभ्यस्ताः</summary>

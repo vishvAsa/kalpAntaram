@@ -34,3 +34,8 @@ T. Gaṇapati Śāstrī (ed.) 1912. *The Nītisāra of Kāmandaka*. Trivandrum S
 कामन्दकि 
 
 नीतिसार
+
+<details><summary>उपाध्यायनिरपेक्षा - विस्तारः (द्रष्टुं नोद्यम्)</summary>
+
+Kamandakiya Niti Sara; ed. Rājendralāla Mitra, Rām Nārāyaṇa Vidyāratna, Jaganmohana Tarkālaṅkāra, Kāmākhyānātha Tarkavāgīśa; Bibliotheca Indica; Asiatic Society of Bengal; 1884 ([Pramāṇa (`in.niti.artha.kamandaka_nitisara!upadhyayanirapeksa`)](https://indike.org/pramana/in.niti.artha.kamandaka_nitisara!upadhyayanirapeksa), Scan of a printed edition hosted by the Internet Archive (archive.org); the ancient text is in the public domain; the edition's own matter (introduction, notes) may be under copyright — shown with attribution).
+</details>
