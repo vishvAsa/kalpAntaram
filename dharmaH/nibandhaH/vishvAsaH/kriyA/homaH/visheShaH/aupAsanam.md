@@ -10,7 +10,7 @@ unicode_script: devanagari
 - स्रोतांसि
   - धर्मसिन्धाव् [अत्र](https://archive.org/details/DHARMASINDHU/page/n253) ।
 
-<div class="js_include" includetitle="true" newlevelforh1="2" unfilled url="../../angAni/agni-raxA/"></div>  
+<div class="js_include" includetitle="true" newlevelforh1="3" unfilled url="../../angAni/agni-raxA/"></div>  
 
 ## अधिकारः
 साधारणतया गृहस्थस्यैवाधिकारः। यथा हिरण्यकेशी –
