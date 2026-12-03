@@ -1,0 +1,10 @@
++++
+title = "+सर्व-प्रस्तुतिः"
+unicode_script = "devanagari"
++++
+
+
+<details><summary>चतुरङ्गविवेक - विस्तारः (द्रष्टुं नोद्यम्)</summary>
+
+Chaturanga Dipika Of Shulapani Ed By Narendra Chandra Vedant Tirtha Comp By Manomohan Ghosh ( Calcutta Sanskrit Series 21) Dinesh Chandra Guha; ed. Manomohan Ghosh; Calcutta Sanskrit Series; Metropolitan Printing & Publishing House; 1936 ([Pramāṇa (`in.art.kala.caturanga-krida.caturangaviveka`)](https://indike.org/pramana/in.art.kala.caturanga-krida.caturangaviveka), Scan of a printed edition hosted by the Internet Archive (archive.org); the ancient text is in the public domain; the edition's own matter (introduction, notes) may be under copyright — shown with attribution).
+</details>

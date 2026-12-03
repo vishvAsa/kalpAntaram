@@ -1,0 +1,4 @@
++++
+title = "+लघुनिघण्ट"
+unicode_script = "devanagari"
++++
