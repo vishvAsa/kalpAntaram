@@ -1,0 +1,10 @@
++++
+title = "+सर्व-प्रस्तुतिः"
+unicode_script = "devanagari"
++++
+
+
+<details><summary>यल्लाजीय - विस्तारः (द्रष्टुं नोद्यम्)</summary>
+
+Yallajiyam Saprayoga  Darmashastram; ed. Kāvūri Raṅgayya Śāstri; 1934 ([Pramāṇa (`in.niti.dharma.sraddha.antyesti.sakhiya.yallajiya`)](https://indike.org/pramana/in.niti.dharma.sraddha.antyesti.sakhiya.yallajiya), Scan of a printed edition hosted by the Internet Archive (archive.org); the ancient text is in the public domain; the edition's own matter (introduction, notes) may be under copyright — shown with attribution).
+</details>
