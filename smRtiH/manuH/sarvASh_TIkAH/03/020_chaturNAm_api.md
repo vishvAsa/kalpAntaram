@@ -109,3 +109,8 @@ elders, in accordance with the custom of her country, becomes forcibly united wi
 
 चतुर्णांवर्णानांप्रेत्य इहलोकेचहिताहितानिमांस्त्रीविवाहानष्टौ निबोधत ।
 </details>
+
+<details><summary>मानवार्यभाष्यम्</summary>
+
+पदा०—(एषां) इन पांच महाभूतों के (अद्याद्यस्य) आदि२ के (गुणं) गुणों को (परः, परः) उत्तरोत्तर (अवाप्नोति) प्राप्त
+</details>

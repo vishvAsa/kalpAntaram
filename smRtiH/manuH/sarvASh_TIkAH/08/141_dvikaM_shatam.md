@@ -70,3 +70,8 @@ See Comparative notes for [Verse 8.140].
 
 पञ्चाशद्भागो ऽनुकल्पः ॥ ८.१४० ॥
 </details>
+
+<details><summary>मानवार्यभाष्यम्</summary>
+
+सं०-अब सुख दुःख का लक्षण कथन करते हैं:-
+</details>

@@ -132,3 +132,8 @@ purified by water; metal things are cleansed by washing with water and scrubbing
 
 अब्जं मुक्ताफलशङ्खशुक्त्यादि रजतंच अनुपस्कृतंरेखादिरहितं अन्नादिना असंस्पृष्टं अद्भिः प्रक्षालनेन शुध्यति ।
 </details>
+
+<details><summary>मानवार्यभाष्यम्</summary>
+
+सं०-अब वृद्ध तथा ऐश्वर्यसम्पन्न पुरुष के प्रति अभिवादन कथन करते हैं :-
+</details>

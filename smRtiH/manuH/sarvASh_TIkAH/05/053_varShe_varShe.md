@@ -83,3 +83,8 @@ after month, and if one eats not. meat, the two are equal. If one were to perfor
 
 मांसवर्जनादधिकंपुण्यंसंभाव्यमित्याह वर्षेइति । तयोर्मासाभक्षकाश्वमेधयाजिनोःप्राणिवधाकरणात्समम् ।
 </details>
+
+<details><summary>मानवार्यभाष्यम्</summary>
+
+सं०-अब आचमन करने का विधान कथन करते हैं :-
+</details>

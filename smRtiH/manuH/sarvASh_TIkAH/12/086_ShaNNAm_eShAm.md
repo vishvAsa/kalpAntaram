@@ -228,3 +228,8 @@ This has been answered by the remark that there would be no difference in the de
 
 पूर्वोपदिष्टानां वैदिकानां नित्यानां कर्मणां प्रशंसा । अत्र स्तुतौ कारणं वक्ति ॥ १२.८६ ॥
 </details>
+
+<details><summary>मानवार्यभाष्यम्</summary>
+
+सं०-अब पापकर्म के देखने वाले देवताओं का कथन करते हैं:-
+</details>

@@ -56,3 +56,8 @@ Such a question should not be raised. Since the right and lawful course in the c
 
 उपसंहारोपन्यासार्थः श्लोकः ॥ ८.२१४ ॥
 </details>
+
+<details><summary>मानवार्यभाष्यम्</summary>
+
+पदा०-(राजान्नं, तेजः) राजा का तेज को (शूद्रान्नं, ब्रह्मवर्च-
+</details>

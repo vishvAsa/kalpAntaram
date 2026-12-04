@@ -88,3 +88,8 @@ or cremating a dead body; one who carries it, and applies fire to it, becomes pu
 
 मातुर्बान्धवान् मातृष्वस्त्रीयादीन् चकारात्पितुःष्वसुःपुत्रादीन् तथा आप्तान् स्यालादीन् निर्हत्य दग्ध्वा त्रिरात्रेण विशुध्यति ।
 </details>
+
+<details><summary>मानवार्यभाष्यम्</summary>
+
+पदाओ-(यः, अब्दं) जो पुरुष एकवर्ष पर्यन्त (नियतः)
+</details>

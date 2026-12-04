@@ -127,3 +127,8 @@ by the wind; women, old persons and children are never impure.’
 
 स्त्रीणां आस्यं मुखं संभोगकाले चुम्बनादिविषये शुचि ।
 </details>
+
+<details><summary>मानवार्यभाष्यम्</summary>
+
+पदा०-(त्रिषु, वर्णेषु) ब्राह्मणादि तीनों वर्णों में (पञ्चानां)
+</details>

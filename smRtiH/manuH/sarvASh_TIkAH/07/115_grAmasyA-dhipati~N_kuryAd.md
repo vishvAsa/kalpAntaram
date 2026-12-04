@@ -58,3 +58,8 @@ of one *kroṣa* and whose yield is 1,000 silver *karṣas*.’
 
 **ग्रामस्येति** । ग्रामदशग्रामाध्यक्षं कुर्यात् ॥ ७.११५ ॥
 </details>
+
+<details><summary>मानवार्यभाष्यम्</summary>
+
+इति मानवार्यर्यभाष्ये तृतीयोऽध्यायः समाप्तः
+</details>

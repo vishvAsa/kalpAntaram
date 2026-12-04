@@ -77,3 +77,8 @@ inclemencies of weather, well supplied with provisions and money and an abundant
 
 आत्मतन्त्रानुरूपम् असंबाधं यथर्तुस्थानं सुरुङ्गादियुक्तं च **गृहं कारयेत्** ॥ ७.७६ ॥
 </details>
+
+<details><summary>मानवार्यभाष्यम्</summary>
+
+पदा०-( विश्वेभ्यः, देवेभ्यः ) "विश्वेभ्यो देवेभ्यो नमः"
+</details>

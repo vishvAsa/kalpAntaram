@@ -77,3 +77,8 @@ leeks, onion, exudation from trees, the property of gods, mushrooms, milk of the
 
 भक्षणे प्रत्यवायमाह छत्राकमिति । मत्या ज्ञात्वा जग्ध्वा भक्षयित्वा द्विजः पतति पतितो भवेत् । पुनर्लशुनादिग्रहणं प्रायश्चित्तातिशयार्थम ।
 </details>
+
+<details><summary>मानवार्यभाष्यम्</summary>
+
+सं०--अब मध्य देश का वर्णन करते हैं :--
+</details>

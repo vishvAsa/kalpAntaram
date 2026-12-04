@@ -71,3 +71,8 @@ line reading as ‘*Nāradaḥ prāha dharmātmā niyatam sovasīdati* under 14;
 
 तत्तस्मात्पूरुषात् अपुण्यकृत् पापकर्ता नास्ति ।
 </details>
+
+<details><summary>मानवार्यभाष्यम्</summary>
+
+सं०-अब अति भोजन करने का निषेध करते हैं :-
+</details>

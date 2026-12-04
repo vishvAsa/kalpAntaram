@@ -110,3 +110,9 @@ grass or wood or leaves or split bamboo or earthen vessels.’
 
 सन्ध्ययोर्यथा दिवा उदङ्मुखः कुर्यात् ।
 </details>
+
+<details><summary>मानवार्यभाष्यम्</summary>
+
+(सूर्यः, अहोरात्रे) सूर्य्य दिन रात का (विभजते) त्रिभाग करता (अहः) दिन है ॥  
+सं०–अब काल की संख्या का सुखपूर्वक निरूपण करने
+</details>

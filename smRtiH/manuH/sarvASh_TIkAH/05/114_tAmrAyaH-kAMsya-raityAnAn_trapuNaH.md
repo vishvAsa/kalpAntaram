@@ -104,3 +104,8 @@ heating; for milk, flooding; curd and thickened milk are purified by throwing ou
 
 रैत्यं पैत्तलं । त्रपुणः रङ्गस्य च पुनः सीसकस्य पात्रस्य ताम्रादेः क्षाराम्लोदकेन शुद्धिः ।
 </details>
+
+<details><summary>मानवार्यभाष्यम्</summary>
+
+पदा०-(स्थविरे, आयति) ज्येष्ठ पुरुषों को आता देखकर (यूनः, प्राणाः) छोटे पुरुष के प्राण (हि) निश्चयकरके (ऊर्ध्वं,
+</details>

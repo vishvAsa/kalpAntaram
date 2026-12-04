@@ -131,3 +131,8 @@ uncovered place; nor with his lower garment on, nor naked.’
 
 एकवासा अन्नं नाद्यात् नभक्षयेत् ।
 </details>
+
+<details><summary>मानवार्यभाष्यम्</summary>
+
+पदा०-(यदा, तस्मिन्) जब उस (महात्मनि) परमात्मा
+</details>

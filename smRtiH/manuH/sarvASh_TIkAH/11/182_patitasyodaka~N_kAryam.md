@@ -76,3 +76,8 @@ must upset a jar with water with her feet.’
 
 जीवत एवेत्य् अर्थः । तस्यायं विधिर् उच्यते ॥ ११.१८१ ॥
 </details>
+
+<details><summary>मानवार्यभाष्यम्</summary>
+
+सं०-अब शत्रु पर चढ़ाई करने का प्रकार कथन करते हैं:-
+</details>

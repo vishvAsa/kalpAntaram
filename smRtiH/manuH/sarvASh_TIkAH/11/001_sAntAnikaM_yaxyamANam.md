@@ -7,3 +7,8 @@ title = "001 सान्तानिकं यक्ष्यमाणम्"
 
 001	Him who wishes (to marry for the sake of having) offspring, him who wishes to perform a sacrifice, a traveller, him who has given away all his property, him who begs for the sake of his teacher, his father, or his mother, a student of the Veda, and a sick man,
 </details>
+
+<details><summary>मानवार्यभाष्यम्</summary>
+
+सं०-अब राजा का कर्तव्य कथन करते हैं :—
+</details>

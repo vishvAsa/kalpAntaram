@@ -77,3 +77,8 @@ the Kṣatriya shall fight and even give up his life.’
 
 आहूतस्य [येन] केनापि संग्रामाद् अनिवृत्तिः स्यात्, यत्कारणम् एष हि राज्ञां विशिष्टो धर्मः ॥ ७.८७ ॥
 </details>
+
+<details><summary>मानवार्यभाष्यम्</summary>
+
+सं०-अत्र "अतिथि" का लक्षण कथन करते हैं :—
+</details>

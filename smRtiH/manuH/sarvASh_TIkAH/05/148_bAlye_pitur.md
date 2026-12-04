@@ -99,3 +99,8 @@ side, the king is the supporter and master of the woman; he shall support her an
 
 पाणिग्राहस्यभर्तुर्वशेयौवने तिष्ठेत् । भर्तरि प्रेते पुत्राणांवशे तिष्ठेत् ।
 </details>
+
+<details><summary>मानवार्यभाष्यम्</summary>
+
+मनु जी ने यह स्पष्ट कर दिया कि ब्राह्मणादि वर्ण ब्राह्मणत्वादि
+</details>

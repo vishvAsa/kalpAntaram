@@ -133,3 +133,8 @@ slain for the fulfilment of the sacred law.’
 
 योयस्य जीवस्य मांसमश्नाति सतन्मांसादौच्यते मत्स्यान्वर्जयेत् ।
 </details>
+
+<details><summary>मानवार्यभाष्यम्</summary>
+
+सं०-अब यज्ञीय देशों का निरूपण करते हैं :-
+</details>

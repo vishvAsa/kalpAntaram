@@ -59,3 +59,8 @@ rules the entire earth, even though his strength may not be great.’
 
 **अनादेयम्** इति । क्षीणकोशो ऽपि राजा अग्राह्यं न गृह्णीयात् । समृद्धो ऽपि अल्पम् अपि ग्राह्यम् अर्थं न परित्यजेत् ॥ ८.१७० ॥
 </details>
+
+<details><summary>मानवार्यभाष्यम्</summary>
+
+पदा०-( येन, अस्य, पितरः, याता, येन,याता, पितामहाः)
+</details>

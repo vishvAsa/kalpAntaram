@@ -77,3 +77,8 @@ in cow-pens, at sacrifices, near Brāhmaṇas, during the twilights, at meeting 
 
 अग्न्यागारादिस्थाने दक्षिणपाणिं उत्तरीयाद्वहिः उद्धरेत् ।
 </details>
+
+<details><summary>मानवार्यभाष्यम्</summary>
+
+सं०-अब सृष्टि की उत्पत्ति तथा प्रलय का उपसंहार कथन करते हैः-
+</details>
