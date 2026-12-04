@@ -28,3 +28,8 @@ Manavarya Bhashya By Pandit Arya Muni Publisher Devadutt Sharma Lahore 1913 Bomb
 
 With The ’manubhasya’ Of Medhatithi; ed. Ganganatha Jha; Bibliotheca Indica; Royal Asiatic Society of Bengal; 1939 ([Pramāṇa (`in.niti.dharma.manu!medhatithi`)](https://indike.org/pramana/in.niti.dharma.manu!medhatithi), Scan of a printed edition hosted by the Internet Archive (archive.org); the ancient text is in the public domain; the edition's own matter (introduction, notes) may be under copyright — shown with attribution).
 </details>
+
+<details><summary>Bühler - विस्तारः (द्रष्टुं नोद्यम्)</summary>
+
+G. Bühler, The Laws of Manu, Sacred Books of the East vol. 25, Oxford: Clarendon Press, 1886 ([Pramāṇa (`in.niti.dharma.manu~en-buhler`)](https://indike.org/pramana/in.niti.dharma.manu~en-buhler), Public domain (text); sacred-texts.com formatting).
+</details>
