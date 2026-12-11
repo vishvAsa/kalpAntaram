@@ -13,6 +13,12 @@ title = "040 सङ्करे जातयस्"
 These castes, proceeding from mixtures, have been described in relation to their fathers and mothers; and whether manifest or unmanifest, they may be known by their occupations.—(40)
 </details>
 
+<details><summary>विश्वास-टिप्पनी</summary>
+
+जनसमूदायस्य जातिर् वेदितव्या, न व्यक्तेः। 
+</details>
+
+
 <details><summary>मेधातिथिः</summary>
 
 यान्य् एतान्य् अनन्तरम् उद्दिष्टानि त्वक्-सार-व्यवहारादीनि कर्माणि  
@@ -44,7 +50,9 @@ See Comparative notes for [Verse 10.6].
 
 <details><summary>कुल्लूकः</summary>
 
-वर्णसङ्करविषये एता जातयो, यस्येयं जनयित्री, अयं जनकः, स एवं जातीय इत्येवं पितृमातृकथनपूर्वकं दर्शिताः। तथा गुढाः प्रकटा वा तज्जात्युचितकर्मानुष्ठानेन ज्ञातव्याः॥ ४०॥
+वर्णसङ्करविषये एता जातयो,  
+यस्येयं जनयित्री, अयं जनकः, स एवं-जातीय इत्य् एवं पितृमातृकथनपूर्वकं दर्शिताः।  
+तथा गुढाः प्रकटा वा तज्जात्युचितकर्मानुष्ठानेन ज्ञातव्याः॥ ४०॥
 </details>
 
 <details><summary>गोविन्दराजः</summary>
