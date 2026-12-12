@@ -2,7 +2,7 @@
 title = "Jammalamadaka shrInivAsa objections"
 +++
 
-Source: [TW](https://x.com/jamvasu/status/2092291281775145011)
+Source: [TW](https://x.com/jamvasu/status/2092291281775145011) ([Rattibha](https://en.rattibha.com/thread/2092291284207841438))
 
 
 ## Objections
