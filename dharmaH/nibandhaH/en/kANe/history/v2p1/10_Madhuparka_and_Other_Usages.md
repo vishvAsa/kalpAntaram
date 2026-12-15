@@ -58,7 +58,7 @@ The ideas about the wrong committed by a younger brother or sister marrying befo
 there is a succession of persons who are all guilty of blame or sin and each preceding one among whom is said to have passed it on to each succeeding one viz. *sūryābhyudita*, *sūryābhinimrukta*, *kunakhin*, *śyāvadat*, *agredidhiṣū*, *parivitta*, *vīrahan*, *brahmahan*. The *Vās. Dh.*[^1270] S. I. 18 arranges persons called sinners (*enasvin*) almost in the same order as in the *Tai. Br.* Here (in *Tai. Br.*) we have *parivitta* and *agredidhiṣū*. In another passage of the *Tai. Br.* (III. 4. 4) while speaking of *Puruṣamedha*, it is said that the *parivitta* is consigned as a victim to ill-luck (*niraṣṭi*), the *parivividāna* to distress (*ārti*) and the *didhiṣūpati* to non-success (*aruddhi*).
 
 [^1253]:
-    तं होवाच किं विद्वान्नो दाल्भ्यानामन्य मधुपर्कं पिबसीति । जै. उ. ब्रा. 18. 4 ; जानते मधुपर्कं प्राह । निरुक्त I. 16.
+    तं होवाच किं विद्वान्नो दाल्भ्यानामन्त्र्य मधुपर्कं पिबसीति । जै. उ. ब्रा. 18. 4 ; जानते मधुपर्कं प्राह । निरुक्त I. 16.
 
 [^1254]:
     तद्यथैवादो मनुष्यराज आगतेऽन्यस्मिन्वार्हति उक्षाणं वा वेहतं वा क्षदन्ते । ऐ. ब्रा. III. 4. This is quoted by मेधा० on मनु III. 119 and by हरदत्त on गौतम 17. 30.

@@ -41,7 +41,7 @@ This ceremony of tying an amulet on the right wrist is still in vogue and priest
 On the Full Moon day of Śrāvaṇa it is usual on the sea coast of western India (particularly in [[Konkan|Koṅkaṇ]] and Malabar) not only for Hindus, but also for Moslems and Parsis of the merchant class to go to the sea and offer flowers and a cocoanut to the sea. The sea becomes less rough and the violence of the monsoon winds abates after the Full Moon of Śrāvaṇa and the cocoanut is offered to the sea god (Varuṇa) in order that he may make sea voyage for vessels of merchandise safe.
 
 
-[^325]: नागयज्ञोपवीती च नागचर्मोत्तरच्छदः। अनुशासन 14. 55. Rudra is so described. सहस्रशीर्षा पुरुषः [[स्वप्तुकामस्वतीन्द्रियः|स्वप्तुकामस्त्वतीन्द्रियः]]। [[फटासहस्रविकटं|फणासहस्रविकटं]] शेषं [[पर्यङ्कभाजनम् ।|पर्यङ्कभाजनम्॥]] वनपर्व 272. 38.
+[^325]: नागयज्ञोपवीती च नागचर्मोत्तरच्छदः। अनुशासन 14. 55. Rudra is so described. सहस्रशीर्षा पुरुषः [[स्वप्तुकामस्वतीन्द्रियः|स्वप्तुकामस्त्वतीन्द्रियः]]। फटासहस्रविकटं शेषं [[पर्यङ्कभाजनम् ।|पर्यङ्कभाजनम्॥]] वनपर्व 272. 38.
 
 ## Antiquity of Krṣṇa worship
 
@@ -71,7 +71,7 @@ In the Bhaviṣyottara (44.1-69) [[Kr̥ṣṇa|Kṛṣṇa]] himself is represen
 
 [^332]: For Besnagara Inscription, vide JRAS 1909 pp. 1053-56, [[1087 1092|1087-1092]], and JBBRAS vol. 23 pp. 104-106.
 
-[^333]: अथ सर्वगुणोपेतः कालः परमशोभनः। यर्ह्येवाजनजन्मर्क्षे शान्तर्क्षग्रहतारकम् ॥ दिशः प्रसेदुर्गगनं निर्मलोडुगणोदयम्। ... [[वधौ|ववौ]] वायुः सुखस्पर्शः पुण्यगन्धवहः शुचिः। ...निशीथे तम उद्भूते जायमाने जनार्दने । देवक्यां देवरूपिण्यां विष्णुः सर्वगुहाशयः॥ भागवत [[x.|X.]] 3. 1-2, 4, 8. अजनजन्मर्क्षे is rather unusual; न विद्यते जनः जन्म यस्य स अजनः (प्रजापति, who is also called [[आत्मभू:|आत्मभूः]] or स्वयंभूः) and अजनजन्मर्क्षे seems to be taken to mean whose जन्मनक्षत्र is रोहिणी of which प्रजापति (अजन) is the presiding deity. Verses 2 and 4 appear to echo the words of रघुवंश III. 14 'दिशः प्रसेदुर्मरुतो [[वदुः|ववुः]] सुखाः '.
+[^333]: अथ सर्वगुणोपेतः कालः परमशोभनः। यर्ह्येवाजनजन्मर्क्षे शान्तर्क्षग्रहतारकम् ॥ दिशः प्रसेदुर्गगनं निर्मलोडुगणोदयम्। ... [[वधौ|ववौ]] वायुः सुखस्पर्शः पुण्यगन्धवहः शुचिः। ...निशीथे तम उद्भूते जायमाने जनार्दने । देवक्यां देवरूपिण्यां विष्णुः सर्वगुहाशयः॥ भागवत [[x.|X.]] 3. 1-2, 4, 8. अजनजन्मर्क्षं is rather unusual; न विद्यते जनः जन्म यस्य स अजनः (प्रजापति, who is also called [[आत्मभू:|आत्मभूः]] or स्वयंभूः) and अजनजन्मर्क्षं seems to be taken to mean whose जन्मनक्षत्र is रोहिणी of which प्रजापति (अजन) is the presiding deity. Verses 2 and 4 appear to echo the words of रघुवंश III. 14 'दिशः प्रसेदुर्मरुतो [[वदुः|ववुः]] सुखाः '.
 
 [^334]: रोहिण्यृक्षं यदा कृष्णे पक्षेऽष्टम्यां द्विजोत्तम । जयन्ती नाम सा प्रोक्ता सर्वपापहरा तिथिः। यद् बाल्ये यच्च [[कोमारे|कौमारे]] यौवने वार्धके तथा । बहुजन्मकृतं पापं हन्ति सोपोषिता [[तिथिः।|तिथिः॥]] विष्णुधर्मोत्तर [[१.|q.]] by हे. (on काल p. 129) and हे. (on व्रत vol. I. p. 911). प्राजापत्येन संयुक्ता अष्टमी तु यदा भवेत् । श्रावणे बहुले सा तु सर्वपापप्रणाशिनी । जयं पुण्यं च कुरुते जयन्ती तेन तां विदुः॥ [[स्कन्द,|स्कन्द०,]] q. by हे. on काल p. 130; ब्रह्मवैवर्त IV. 8.52 is जयं पुण्यं च कुरुते जयन्ती तेन संस्मृता। अष्टमी कृष्णपक्षस्य रोहिणी-ऋक्षसंयुता। भवेत्प्रोष्ठपदे मासि जयन्ती नाम सा स्मृता। जयन्त्यामुपवासं तु कृत्वा भक्त्यार्चयेद्धरिम्। तस्य जन्मशतोद्भूतं पापं नाशयतेऽच्युतः॥ राजमार्तण्ड folio 74b verses 1231-32 (vide ABORI vol. 30 at p. 320). These are quoted as from भविष्य by व. क्रि. [[को.|कौ.]] p. 299.
 
@@ -168,7 +168,7 @@ The 2nd point made much of by Weber was that Nārada is represented as having br
 
 The third important point according to Weber was that certain incidents in Kṛṣṇa's life such as Kāliya-mardana are similar to those in Christianity. Weber himself says that victory over Kāliya is a travesty of the christian tradition of the serpent. It appears to me that there is nothing common between the two except the word serpent.
 
-[^358]: ततश्च 'मां चापि बालकं सुप्तं पर्यङ्के स्तनपायिनम् । श्रीवत्सवक्षःपूर्णाङ्गं [[नीलोत्पलङ्लच्छविम्|नीलोत्पलदलच्छविम्]]'॥ इति भविष्योत्तरीयध्यानं कृत्वा। तिथितत्त्व p. 46; the half verse मां... पायिनम् occurs in नि. सि. p. 131; धर्मसिन्धु [[P. 68|p. 68]] says 'पर्यङ्के प्रसुप्तदेवक्याः स्तनं पिबन्तीं श्रीकृष्णप्रतिमां निधाय.' The व. क्रि. [[को.|कौ.]] p. 308 quoting from भविष्योत्तर [[reads मां|reads 'मां]] चापि बालकं सुप्तं [[प्रसूता|प्रसूतां]] स्तनपायिनम्.' This verse is भविष्योत्तर 55. 30.
+[^358]: ततश्च 'मां चापि बालकं सुप्तं पर्यङ्के स्तनपायिनम् । श्रीवत्सवक्षःपूर्णाङ्गं [[नीलोत्पलङ्लच्छविम्|नीलोत्पलदलच्छविम्]]'॥ इति भविष्योत्तरीयध्यानं कृत्वा। तिथितत्त्व p. 46; the half verse मां... पायिनम् occurs in नि. सि. p. 131; धर्मसिन्धु [[P. 68|p. 68]] says 'पर्यङ्के प्रसुप्तदेवक्याः स्तनं पिबन्तीं श्रीकृष्णप्रतिमां निधाय.' The व. क्रि. [[को.|कौ.]] p. 308 quoting from भविष्योत्तर [[reads मां|reads 'मां]] चापि बालकं सुप्तं प्रसूता स्तनपायिनम्.' This verse is भविष्योत्तर 55. 30.
 
 [^359]: मातुरङ्कगतं राममिन्द्रनीलसमप्रभम्। [[पञ्चामृतस्नानपूर्वे|पञ्चामृतस्नानपूर्वं]] संपूज्य [[विधिवत्ततः । नि.सि.|विधिवत्ततः॥ नि. सि.]] p. 85.
 

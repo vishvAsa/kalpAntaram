@@ -21,7 +21,7 @@ Kauṭ. (II. 1) states that a king whose treasury is depleted preys upon the cit
     यथा मधुसमादत्ते रक्षन् पुष्पाणि षट्पदः। तद्वदर्थान्मनुष्येभ्य आदद्यादविहिंसया॥ पुष्पं पुष्पं विचिन्वीत मूलच्छेदं न कारयेत् । मालाकार इवारामे न यथाङ्गारकारकः ॥ उद्योग 34. 17-18. पराशर I. 62 is the same as the last of the two. Compare धम्मपद 49 'यथापि भमरो पुष्फं वण्णगन्धं अहेठयं । पलेति रसमादाय एवं गामे मुनी चरे ।'
 
 [^234]:
-    यथा राजा च कर्ता च स्यातां कर्मणि भागिनौ । संवेक्ष्य तु तथा राज्ञा प्रणेयाः सततं कराः ॥ नोच्छिन्द्यादात्मनो मूलं परेषां चापि तृष्णया । ईहाहाराणि संधाय राजा संप्रतिदर्शिनः ॥ शान्ति 87. 17-18; मनु. VII. 139 has the half नोच्छिन्द्यात् &c.
+    यथा राजा च कर्ता च स्यातां कर्मणि भागिनौ । संवेक्ष्य तु तथा राज्ञा प्रणेयाः सततं कराः ॥ नोच्छिन्द्यादात्मनो मूलं परेषां चापि तृष्णया । ईहाहाराणि संधाय राजा संप्रीतदर्शनः ॥ शान्ति 87. 17-18; मनु. VII. 139 has the half नोच्छिन्द्यात् &c.
 
 [[P186]] 4-6 ) states that the king should draw (taxes ) from the realm lightly in the way the bee draws honey from the trees, he should do so in the way of the calf and should not bruise the udders (as the calf does not ). Those verses also refer to the action of the leech, of the tigress carrying her [[cuba|cubs]] between her jaws and the rat gnawing at the feet of sleeping men. These ideas pervaded society so much that the same figure of the bee is instanced as regards the Buddhist bhikkhu's importunity for alms in the Dhammapada (verse 49). The king should act like a gardener who prepares garlands without harming the trees and their leaves and should not act like one who prepares coals from trees (Śānti 71. 20)[^235]. Manu VII. 139 requires that the king should not through greed tax the subjects heavily, as he would thereby cut off the roots (i. e. prosperity and contentment) of the people, nor should he cut off his own roots (i. e. reduce himself to bankruptcy) by levying no taxes. A third principle of taxation was that when increasing taxes the rise should be gradual and a little at a time ( Śānti 88. 7-8). Taxes were to be recovered at a proper time and proper place (Śānti 88. 12 and Kām. V. 83-84)[^236]. When taxing traders the king should make allowance for the price they had to pay, for the chances of selling the commodity (in his kingdom ), the distance over which the merchandise was brought, what they must have spent for their food and condiments and the cost of guard-
 
@@ -70,7 +70,7 @@ The word 'śulka' generally means the tolls or customs duties levied from vendor
 The principal and perennial sources of income to the state were three viz. the king's share of the produce of land, tolls and customs duties, fines levied from wrongdoers or defeated litigants (vide Śānti 71. 10 and Śukra IV. 2. 13). From this and from Manu X. 119-120 it appears that the principal tax-payers
 
 [^244]:
-    स निरुद्ध्या नहुषो यह्वो अग्निर्विशश्चक्रे बलिहृतः सहोभिः ॥ ऋ. VII. 6. 5 ; अथो त इन्द्रः केवलीर्विशो बलिहृतस्करत् ॥ ऋ. X. 173. 6; हरन्त्यस्मै विशो बलिम् । तै. ब्रा. II. 7. 18. 3.
+    स निरुध्या नहुषो यह्वो अग्निर्विशश्चक्रे बलिहृतः सहोभिः ॥ ऋ. VII. 6. 5 ; अथो त इन्द्रः केवलीर्विशो बलिहृतस्करत् ॥ ऋ. X. 173. 6; हरन्त्यस्मै विशो बलिम् । तै. ब्रा. II. 7. 18. 3.
 
 [^245]:
     लुमिनिगामे उबलिके (उद्वलिकः) कटे अठभागिये ( अष्टभागिकः ) च । Corpus I. I. vol. I. p. 164.
@@ -111,7 +111,7 @@ Kauṭ. in II. 15 mentions numerous kinds of taxes or dues that were levied by t
     यत्करोति परं धर्मं मुनिर्मूलफलाशनः । तत्र राज्ञश्चतुर्भागः प्रजा धर्मेण रक्षतः ॥ रामायण, अरण्य 6. 14.
 
 [^252]:
-    The passage in the plate of Śivaskandavarman (E. I. vol. I. pp. 8–9) is rendered by Dr. Bühler as 'this garden ...... is to be free from taxes, free from the taking of sweet and sour milk, free from troubles about salt and sugar (aloṇagulacchobhaṁ = alavaṇa-guḍa-kṣobham), free from taxes, forced labour, ... free from the taking of the oxen in succession, free from the taking of grass and wood, free from the taking of vegetables and flowers; with these and other immunities of eighteen kinds it must be exempted &c.' (evamādikehi aṭṭhārasajātiparihārehi). Vide Vilavatti grant of Pallava king Simhavarman for a long enumeration of taxes collected from villages in South India in E. I. vol. 24 p. 296 and a copperplate grant of the Śilāhāra king Aparājita dated śake 915, where in granting a garden to a brāhmaṇa occur the following words 'साबङ्गः सदण्डदशापराधः प्रधाननिधानेकदोषवर्ज्यः इतरसमस्तापुत्रालीयक-कुमारीसाहसप्रभृतिदण्डदोषसमन्वितः पूर्वदत्तदेवदायब्रह्मदेयवर्जितः समस्तायस्थानसहितः ...... दत्तः in 'Important Inscriptions from Baroda' vol. 1 edited by Mr. A. S. Gadre (p. 55 at p. 61). कुमारीसाहस appears to mean the 'fine levied for violating a virgin or her modesty'.
+    The passage in the plate of Śivaskandavarman (E. I. vol. I. pp. 8–9) is rendered by Dr. Bühler as 'this garden ...... is to be free from taxes, free from the taking of sweet and sour milk, free from troubles about salt and sugar (aloṇagulacchobhaṁ = alavaṇa-guḍa-kṣobham), free from taxes, forced labour, ... free from the taking of the oxen in succession, free from the taking of grass and wood, free from the taking of vegetables and flowers; with these and other immunities of eighteen kinds it must be exempted &c.' (evamādikehi aṭṭhārasajātiparihārehi). Vide Vilavatti grant of Pallava king Simhavarman for a long enumeration of taxes collected from villages in South India in E. I. vol. 24 p. 296 and a copperplate grant of the Śilāhāra king Aparājita dated śake 915, where in granting a garden to a brāhmaṇa occur the following words 'साद्रङ्गः सदण्डदशापराधः प्रधाननिधानेकदोषवर्ज्यः इतरसमस्तापुत्रालीयक-कुमारीसाहसप्रभृतिदण्डदोषसमन्वितः पूर्वदत्तदेवदायब्रह्मदेयवर्जितः समस्तायस्थानसहितः ...... दत्तः in 'Important Inscriptions from Baroda' vol. 1 edited by Mr. A. S. Gadre (p. 55 at p. 61). कुमारीसाहस appears to mean the 'fine levied for violating a virgin or her modesty'.
 
 [[P196]] (E. I. 15 p. 250 ). Vide H. Dh. vol. II. pp. 864-865 and notes thereon for grants containing names of numerous taxes that were remitted to the grantees and 'Pandyan kingdom' by Prof. Nilkanta Śāstri p. 217 on the same subject.
 
@@ -134,7 +134,7 @@ The Rājātaraṅgiṇī (VII. 1008 ) notices that a tax was levied on Kashmiria
 A question may be asked: what were the means of preventing a king from being over-exacting and tyrannical in his taxes? Kauṭ. (VII. 5. pp. 276–277) cites at great length the causes that lead to the impoverishment of the subjects, to their being greedy and disaffected. Among these he mentions[^256] 'not paying what ought to be paid and exacting what ought not to be exacted, not punishing the guilty and severely punishing the guilty, not protecting the people against thieves and robbing them of their wealth'. He then states that when the subjects become impoverished they become greedy and when greedy they become disaffected and voluntarily go over to the side of the king's enemy or destroy their own king. In another
 
 [^254]:
-    नृपस्य यदि जातानि देवद्रव्याणि कोशवत् । आदाय रक्ष्य चात्मानं ततस्तत्र च तत् क्षिपेत् । वित्तं वार्धुषिकाणां तु कदर्यस्यापि यद्भवेत् । पाषण्डिगणिकावित्तं हरञ्जातो न किल्बिषी । देवब्राह्मणपाषण्डिगणका गणिकादयः । वणिग्वार्धुषिकाः सर्वे स्वस्थे राजनि सुस्थिताः ॥ बृहत्पराशर X. p. 282.
+    नृपस्य यदि जातानि देवद्रव्याणि कोशवत् । आदाय रक्ष्य चात्मानं ततस्तत्र च तत् क्षिपेत् । वित्तं वार्धुषिकाणां तु कदर्यस्यापि यद्भवेत् । पाषण्डिगणिकावित्तं हरन्नातो न किल्बिषी । देवब्राह्मणपाषण्डिगणका गणिकादयः । वणिग्वार्धुषिकाः सर्वे स्वस्थे राजनि सुस्थिताः ॥ बृहत्पराशर X. p. 282.
 
 [^255]:
     धातुवादप्रयोगैश्च विविधैर्वर्धयेद्धनम् । ताम्रेण साधयेत् स्वर्णं रौप्यं वङ्गेन साधयेत् ॥ मानसोल्लास II. 4, verse 327 p. 63. Vide n. 240 above.
@@ -154,7 +154,7 @@ A question may be asked: what were the means of preventing a king from being ove
     अन्यायेन हि यो राष्ट्रात्करं दण्डं च पार्थिवः । सस्यभागं च शुल्कं चाप्याददीत स पापभाक् ॥ कात्यायन q. in राजनीतिप्र. p. 276.
 
 [^259]:
-    वत्सरे वत्सरे वापि मासि मासि दिने दिने । हिरण्यपशुधान्यादि स्वाधीनं त्वायसंज्ञकम् ॥ पराधीनं कृतं यत्तु व्ययसंज्ञं धनं च तत् । ... आयमादौ लिखेत्सम्यग् व्ययं पश्चात् तथागतम् । वामे चायं व्ययं दक्षे पत्रभागे च लेखयेत् ॥ शुक्रनीतिसार II. 321, 370.
+    वत्सरे वत्सरे वापि मासि मासि दिने दिने । हिरण्यपशुधान्यादि स्वाधीनं त्वायसंज्ञकम् ॥ पराधीनं कृतं यत्तु व्ययसंज्ञं धनं च तत् । ... आयमादौ लिखेत्सम्यग् व्ययं पश्चात् तथागतम् । वामे वायं व्ययं दक्षे पत्रभागे च लेखयेत् ॥ शुक्रनीतिसार II. 321, 370.
 
 [^259a]:
     आयव्ययविप्रतिपत्तौ कुशलकरणकार्यपुरुषेभ्यस्तद्विनिश्चयः । नीतिवाक्यामृत p. 189 (अमात्यसमुद्देश).

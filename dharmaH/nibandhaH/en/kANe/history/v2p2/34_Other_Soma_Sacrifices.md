@@ -98,7 +98,7 @@ There are five offerings commencing the next day after the Pavitra sacrifice, on
     As an example may be given this. अयमभिमन्युरर्जुनस्य पितेत्येवं पितृशब्दो पुत्रे कृतो भवति यथायथं पश्चादिति अर्जुनोऽभिमन्योः पितेत्येवम् । com. on Kāt. Vāj. S. X. 20 refers to this प्रजापते न त्वदेतान्यन्यो ... ... तन्नोस्त्वयममुष्य पितासावस्य पिता वयं स्याम पतयो रयीणां स्वाहा ।
 
 [^2655]:
-    कृतादि वा निर्वप्याद्राजप्रभृतिभ्यः । सजाताय कलिम् । Kāt. XV. 7. 18-19. कृत and कलि are throws of dice. It is difficult to find out how exactly dice-play took place. Vide Eggeling's note in S.B.E. vol. 41 pp. 106-107.
+    कृतादि वा निदध्याद्राजप्रभृतिभ्यः । सजाताय कलिम् । Kāt. XV. 7. 18-19. कृत and कलि are throws of dice. It is difficult to find out how exactly dice-play took place. Vide Eggeling's note in S.B.E. vol. 41 pp. 106-107.
 
 [^2656]:
     Vide note 574 for the passage of Āśv. According to Āp. XVIII. 21. 3-4 and Kāt. XV. 8. 16 the ten ancestors on the father's side only should have been drinkers of Soma. Vide Lāt. IX. 2. 5-7. The वाराहश्रौत III. 3. 4. 18 says येषां दशासु न मीमांसेरंस्त ऋत्विजो यसर्पिणश्च (प्रसर्पिणश्च ?) पिबा (पिब ?) किं ब्राह्मणस्येत्युक्त्वा प्रसर्पति (प्रसर्पन्ति ?). The editor, Dr. Raghu Vira, was puzzled by this sūtra. It means (when corrected as shown) that the priests and others who came to drink soma and could not trace ten generations of soma-drinkers entered after reciting a verse out of the verses that begin with the words 'pibā somam' (like Ṛg. VI. 17. 1 or VII. 22. 1) and the verse 'why do you ask the brāhmaṇa about his father or mother' (Kāṭhaka Saṃ. 30. 1 or Maitrāyaṇī S. IV. 8. 1). The verse is: किं ब्राह्मणस्य पितरं किमु पृच्छसि मातरम् । श्रुतं चेदस्मिन्वेद्यं स पिता स पितामहः ॥

@@ -150,7 +150,7 @@ Some people took it into their heads to decide that agricultural land should bel
 
 [^2642]: A survey carried on by the Police authorities for some months in Greater Bombay (population 41 lakhs) this year disclosed that motor accidents on an average caused one death every day, 13 people were injured and several dozens of accidents occurred every day in which motor cars were involved but no man was killed or injured.
 
-[^2643]: Quoted in Prof. [[V. K R.|V. K. R.]] Rao's paper in 'Changing India' p. 241 in the Volume of papers presented to Prof. D. R. Gadgil on his 61st birth-day.
+[^2643]: Quoted in Prof. [[V. K R.|V. K. R.]] V. Rao's paper in 'Changing India' p. 241 in the Volume of papers presented to Prof. D. R. Gadgil on his 61st birth-day.
 
 [[P1679]]am quite convinced it would not be India, then it would be something else. I do not want that to happen, even though I want India to take up modern scientific techniques, scientific theories, economic theories, economic organizations. I accept all that to the extent it is good for India. It is for us to choose, I do not rule out any-thing but I rule out being uprooted from India'.
 

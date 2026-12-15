@@ -28,7 +28,7 @@ same [^1274] time'. The *Tai. Br.* (III. 8. 4.) when speaking of the *Aśvamedha
 In the times of the *sūtras*, some sages wanted to hold up a high ideal. The *Ap. Dh. S.* (II. 5.11.12-13) declares that when a man has a wife who is endowed with *dharma* and progeny, he shall not marry another wife; but if any one of the two (*dharma* and progeny) is wanting (in the case of the wife), he may marry another before he has consecrated the sacred *śrauta* fires. In another place *Ap.* (I. 10. 28. 19) prescribes that one who abandons his (faultless ) wife should put on the skin of an ass with the hair outside and should beg for alms at seven houses for six months. *Nārada* (*strīpuṃsa* 95) [^1277]
 
 [^1274]:
-    यदेकस्मिन्यूपे द्वे रशने परिव्ययति तस्मादेको द्वे जाये विन्दते यन्नैकां रशनां द्वयोर्यूपयोः परिव्ययति तस्मादेका द्वौ पती विन्दते । तै. सं. VI. 6. 4. 3; vide also तै. सं. VI. 5. 1. 4 'तस्मादेको बह्वीर्जाया विन्दते'; 'तस्मादेकस्य बहव्यो जाया भवन्ति नैकस्यै बहवः सहपतयः । ऐ. ब्रा. 12. 11.
+    यदेकस्मिन्यूपे द्वे रशने परिव्ययति तस्मादेको द्वे जाये विन्दते यन्नैकां रशनां द्वयोर्यूपयोः परिव्ययति तस्मान्नैका द्वौ पती विन्दते । तै. सं. VI. 6. 4. 3; vide also तै. सं. VI. 5. 1. 4 'तस्मादेको बह्वीर्जाया विन्दते'; 'तस्मादेकस्य बहव्यो जाया भवन्ति नैकस्यै बहवः सहपतयः । ऐ. ब्रा. 12. 11.
 
 [^1275]:
     पत्नयोऽभ्यञ्जन्ति । श्रिया वा एतद्रूपं यत्पत्नयः । श्रियमेवास्मिंस्तद्दधति । तै. ब्रा. III. 8. 4; vide शतपथब्रा. XIII. 2. 6. 7 for the same words.
@@ -338,10 +338,10 @@ Under the *English law*, if the wife commits adultery the husband's obligation t
 The following propositions can be deduced from the texts cited above. (1) There is no absolute right of abandonment of wife in the husband on the ground of adultery ;(2) Adultery is ordinarily an *upapātaka* (a minor sin ) and can be atoned for by appropriate penance undergone by the wife; (3) the wife who has committed adultery but has undergone penance is to be restored to all the ordinary rights of wives (vide *Vas.* XXI. 12, *Yāj.* I. 72, *Mit.* thereon and *Aparārka* p. 98);(4) as long as the adulteress has not undergone penance, she is to be given in the house itself starving maintenance and to be deprived of all her rights as wife (*Yāj.* I. 70, *Śāntiparva* 165, 63 );
 
 [^1329]:
-    व्यभिचारे स्त्रिया मौण्ड्यमधः शयनमेव च । कदून्नं वा कुवासश्च कर्म चावस्करोज्झनम् ॥ नारद (स्त्रीपुंस v. 91).
+    व्यभिचारे स्त्रिया मौण्ड्यमधः शयनमेव च । कदन्नं वा कुवासश्च कर्म चावस्करोज्झनम् ॥ नारद (स्त्रीपुंस v. 91).
 
 [^1330]:
-    व्यभिचारेण दुष्टां तां पत्नीमा दर्शनावृतः । हतत्रिवर्गकरणां धिक्कृतां च वसेत्पतिः ॥ पुनस्तामार्तवस्नातां पूर्ववद् व्यवहारयेत् ॥ वेदव्यास II. 49–50.
+    व्यभिचारेण दुष्टां तां पत्नीमा दर्शनादृतोः । हतत्रिवर्गकरणां धिक्कृतां च वसेत्पतिः ॥ पुनस्तामार्तवस्नातां पूर्ववद् व्यवहारयेत् ॥ वेदव्यास II. 49–50.
 
 [^1331]:
     Penance will be lighter or heavier according to the caste of the adulterer. According to मनु XI. 60 adultery is an उपपातक and the ordinary penance for it is गोव्रत or चान्द्रायण (मनु XI. 118).
@@ -391,7 +391,7 @@ We must now turn to the position of women in general and wives in particular and
 even in the Vedic times there was an under-current of opinion which was hostile to women, sneered at them and treated them with scorn. Some of the passages from Vedic and classical Sanskrit literature eulogising women and the wife have been set out above (pp. 428ff). The passages noted below may be read in this connection. [^1339] Vide *Baud. Dh. S.* II. 2. 63-64, *Manu* III. 55-62, *Yāj.* I. 71, 74, 78, 82, *Vas. Dh. S.* 28. 1-9, *Atri* vv. [[140 141|140-141]] and 193-198, *Adiparva* 74. [[140-15%|140-152]], *Śāntiparva* 144. 6 and 12-17, *Anuśāsana* 46, *Mārkaṇḍeyapurāṇa* 21. 69-76. The *Kāmasūtra* III. 2 says that women are like flowers ('*kusuma-sadharmāṇo hi yoṣitaḥ*'). It has been seen (pp. 146–147) how way was to be made by all for the bride and the pregnant woman and it will be shown that the general opinion was that no woman was to be killed on any account (with one or two exceptions [^1340] in ancient writers). Some of the *smṛtikāras* like *Atri* and *Devala* were so liberal as to say that women who had intercourse with one not of the same caste or who had conceived by such intercourse did not become outcasts, but only impure till delivery or next period when they became pure again and could be associated with, the child born of the adulterous connection being handed over to some one else for being brought up. [^1341] If a woman was raped she was not to be abandoned, but she became impure only till her next period ( *Atri* 197-198 ) and *Devala* ( 48-49) prescribes purifications for a woman raped by *mlecchas* and conceiving thereby. In the *Śāntiparva* 267. 38 it is said that it is not the woman who is at fault, but it is the man who is at fault ( when the woman goes astray). In the *Varuṇapraghāsa* [^1342]
 
 [^1339]:
-    न गृहं गृहमित्याहुर्गृहिणी गृहमुच्यते । गृहं तु गृहिणीहीनमरण्यसदृशं मतम् ॥ शान्ति 144. 6; नास्ति भार्यासमो बन्धुः नास्ति भार्यासमा गतिः । नास्ति भार्यासमो लोके सहायो धर्मसंग्रहे । शान्ति 144. 16; यदा भार्या च भर्ता च परस्परवशानुगौ । तदा धर्मार्थकामानां त्रयाणामपि संगतः ॥ कथं भार्यामृते धर्ममर्थं वा पुरुषः प्रभो । प्राप्नोति काममथवा तस्यां त्रितयमाहितम् ॥ तथैव भर्तारमृते भार्या धर्मादिसाधने । न समर्था त्रिवर्गोयं दाम्पत्यं समुदाश्रितः ॥ मार्कण्डेयपुराण 21. 69–71.
+    न गृहं गृहमित्याहुर्गृहिणी गृहमुच्यते । गृहं तु गृहिणीहीनमरण्यसदृशं मतम् ॥ शान्ति 144. 6; नास्ति भार्यासमो बन्धुः नास्ति भार्यासमा गतिः । नास्ति भार्यासमो लोके सहायो धर्मसंग्रहे । शान्ति 144. 16; यदा भार्या च भर्ता च परस्परवशानुगौ । तदा धर्मार्थकामानां त्रयाणामपि संगतम् ॥ कथं भार्यामृते धर्ममर्थं वा पुरुषः प्रभो । प्राप्नोति काममथवा तस्यां त्रितयमाहितम् ॥ तथैव भर्तारमृते भार्या धर्मादिसाधने । न समर्था त्रिवर्गोयं दाम्पत्यं समुदाश्रितः ॥ मार्कण्डेयपुराण 21. 69–71.
 
 [^1340]:
     Vide Gaut. 23. 14 and Manu VIII. 371 (both prescribe that a woman should be devoured by dogs if she had intercourse with a male of a lower varṇa), Vas. Dh. S. 21. 1–5. Even this was modified later and only परित्याग was allowed; vide Vas. 21. 10, Yāj. I. 72.
@@ -416,7 +416,7 @@ As against the high eulogy and considerate treatment of women a few passages unf
     निरिन्द्रिया अदायाश्च स्त्रियो मता इति श्रुतिः । बौ. ध. सू. II. 2. 53; नास्ति स्त्रीणां क्रिया मन्त्रैरिति धर्मे व्यवस्थितिः । निरिन्द्रिया ह्यमन्त्राश्च स्त्रियोऽनृतमिति स्थितिः ॥ मनु IX. 18.
 
 [^1345]:
-    वज्रो वा आज्यमेतेन वै देवा वज्रेणाज्येनाघ्नंस्तेव पत्नीर्निराक्ष्णुवंस्ता हता निरष्टा नात्मनश्च नैशत न दायस्य च नैशत । शतपथ IV. 4. 2. 13.
+    वज्रो वा आज्यमेतेन वै देवा वज्रेणाज्येनाघ्नन्नेव पत्नीर्निराक्ष्णुवंस्ता हता निरष्टा नात्मनश्च नैशत न दायस्य च नैशत । शतपथ IV. 4. 2. 13.
 
 
 [[P577]]
