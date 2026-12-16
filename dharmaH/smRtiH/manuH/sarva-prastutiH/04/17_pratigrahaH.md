@@ -66,6 +66,11 @@ not accept them, he obtains those spacious regions which are meant for the extre
 "यात्रामात्रप्रसिद्ध्यर्थम्" (म्ध् ४.३) इत्य् अत्रोक्तम् अपि तद् एतत् पुनर् उच्यते । कृतकरणीयस्य विशेषप्रतिषेधार्थं विशेषतो वक्ष्ये । दास्य (?) इत्य् एवं च सति सत्प्रतिग्रहाद् अपि वृत्तिनियमस्याभ्युदयविशेषार्था उत्तरार्थं वा प्रतिग्रहविशेषाभिधित्सया । तथा च दर्शयति ।
 </details>
 
+<details><summary>भारुचिः (En - GPT 6.2 Sol.)</summary>
+
+Although it has been said in “for the sake of securing mere maintenance” (4.3), this is stated again for the sake of a particular prohibition in the case of one who has accomplished what is to be done. “I shall give” [text damaged]. Thus the restriction of livelihood even from proper gifts is for the sake of particular prosperity, or this is for the sake of what follows, with the intention of stating a particular kind of gift. Accordingly he shows it.
+</details>
+
 <details><summary>सर्वज्ञानारायणः (मन्वर्थनिबन्धः)</summary>
 
 प्रसङ्गं पुनःपुनःकरणम् । ब्राह्मंवेदाध्ययनकृतम् ।
@@ -153,6 +158,11 @@ method of receiving them, he falls along with the giver.’
 <details><summary>भारुचिः</summary>
 
 **धर्म्यो विधिर्** यज्ञार्थत्वम् । धनस्य एतद् विज्ञाय द्रव्यदेवताम् वा "वरुणायाश्वं रुद्राय गाम्" इत्य् एवम् आरभ्य **द्रव्याणां** देवताभिहिता शास्त्रान्तरे । **प्रतिग्रहम्** अन्तं वा सामान्यं विनष्टं वा । "**अवसीदन्न् अपि क्षुदा**" इत्य् अर्थवादो ऽयं प्रतिग्रहविधिस्तुत्यर्थः । एवं च क्षुधावसादे अबुद्ध्यापि गृह्यमाणो (?) न प्रत्यवायाय । एतद् अपि शब्दात् । तद् इदानीं प्रतिग्रहद्रव्यं दर्शयति ।
+</details>
+
+<details><summary>भारुचिः (En - GPT 6.2 Sol.)</summary>
+
+The rule of dharma is that the wealth is for sacrifice. Having understood this, or the deity of the object—“a horse to Varuṇa, a cow to Rudra,” and so on, the deities of the objects have been stated in another treatise. Or [one should know] the general rule concerning acceptance and its fault [reading uncertain]. “Even when suffering from hunger” is an explanatory statement intended to praise the rule of accepting gifts. Thus, when suffering from hunger, taking a gift even without knowledge does not produce a fault, also from the word “even.” Now he shows the objects of gifts.
 </details>
 
 <details><summary>सर्वज्ञानारायणः (मन्वर्थनिबन्धः)</summary>
@@ -245,6 +255,11 @@ an unbaked vessel becomes destroyed through the weakness of the vessel, and the 
 एतद् द्रव्यविषयो वा । अयं विधिर् उत्पाते तेषां द्रव्याणां निदर्शनार्थत्वाद् वै तेषां ग्रहणस्य सामान्येनेव स्तुत्यर्थः । प्रकृतस्य प्रतिग्रहविधेः । तथा च हिरण्यादिग्रहणं विवक्षितम् अस्य विशेषप्रतिषेधार्थाद् आदरार्थम् अयम् उच्यते ।
 </details>
 
+<details><summary>भारुचिः (En - GPT 6.2 Sol.)</summary>
+
+This may be a rule concerning these objects. Or because mentioning these objects is for the purpose of illustration in the matter of acceptance, it is intended for praising in general the rule of acceptance under consideration. Accordingly, the mention of gold and the rest is intended for particular prohibition and is stated for emphasis.
+</details>
+
 <details><summary>सर्वज्ञानारायणः (मन्वर्थनिबन्धः)</summary>
 
 अनंन्पक्कान्नम् । अविद्वान्धर्म्यविधिमजानन् । भस्मीभवति फलशून्योभवति ।
@@ -321,6 +336,11 @@ This verse is quoted in *Prāyaścittaviveka* (p. 405), which has the same note 
 <details><summary>भारुचिः</summary>
 
 यतश् चैतद् एवम् ।
+</details>
+
+<details><summary>भारुचिः (En - GPT 6.2 Sol.)</summary>
+
+And because this is so:
 </details>
 
 <details><summary>सर्वज्ञानारायणः (मन्वर्थनिबन्धः)</summary>
@@ -408,6 +428,11 @@ learning and austerities; if he does accept it, he drags down himself as well as
 एवं च सति तपोविज्ञानसहायम् अत्रोपदेशाद् विज्ञेयम् । पूर्वविधिवद् अध्यनग्रहणं च विज्ञानाधिकारसामर्थ्यात् । तदर्थं विज्ञेयं स्वार्थं वा तपसो विशेषणार्थं वा । अतपस्वी यो **ऽनधीयान** इति प्रकृतार्थोपसंहारम् इदानीं करोति ।
 </details>
 
+<details><summary>भारुचिः (En - GPT 6.2 Sol.)</summary>
+
+Thus austerity and knowledge are to be understood here as cooperating means from the teaching. And the mention of study, as in the previous rule, is from the implication of the topic of knowledge. It is to be understood as having that purpose, or its own purpose, or as a qualification of austerity. “One without austerity who does not study”: now he concludes the subject in hand.
+</details>
+
 <details><summary>सर्वज्ञानारायणः (मन्वर्थनिबन्धः)</summary>
 
 अनधीयानोपि अतिशयिततया न मज्जतीत्येतदर्थमतपस्वीति । प्लवोभेडः तेनदात्रासह मज्जति । दातुरपि तादृक्फलाभावान्मज्जनोक्तिः ।
@@ -492,6 +517,11 @@ See Comparative notes for [Verse 4.190].
 <details><summary>भारुचिः</summary>
 
 न केवलम् अभतो (?) ऽश्वादिप्रतिग्रहाद् **अल्पके नाप्य् अविद्वान्** इति च । ब्रुवन्न् अधीतवेदश् च विदुषश् च तपस्विनश् च गुरुद्रव्यप्रतिग्रहम् अपि तस्य (?) प्रतिषेधयति । वेदार्थविञाने सत्य् अपि च ।
+</details>
+
+<details><summary>भारुचिः (En - GPT 6.2 Sol.)</summary>
+
+Not merely through accepting a horse and the rest, but even a small one. And in saying “ignorant,” he [the statement is difficult] prohibits acceptance even of an important object in the case of one [not] learned and [not] endowed with austerity, while one who has studied the Veda and knows it and practices austerity [is distinguished]. Even when there is knowledge of the meaning of the Veda:
 </details>
 
 <details><summary>सर्वज्ञानारायणः (मन्वर्थनिबन्धः)</summary>
@@ -651,6 +681,11 @@ is neither here nor there.’
 "बैडालव्रतिकान् विप्रान् वाङ्मात्रेणापि नार्चयेत्" (म्ध् ४.३०) इत्य् अत्र सिद्धम् अप्य् एतत् पुनर् उच्यते यदर्थं तद् वक्ष्यामः । **न वार्य् अपीत्य्** अत्रापिशब्दाद् वारिणः सर्वार्थत्वं दर्शयति । तथा चोक्तम् "तृणानि भूमिर् उदकम्" (म्ध् ३.१०१) इत्य् अत्र । एवं च प्रतिप्रसिद्धस्य सर्वार्थस्य वारिणो दानप्रतिषेधेनान्यद्रव्यदानप्रतिषेधं करोतिना वारिणो ऽप्य् उक्तन्यायसामर्थ्यात् बैडालव्रतिकबकव्रतिकौलक्षतोता (?) वक्ष्यति । "**नवेदविदि**" इत्य् अनेनानधिगतवेदवेदार्थम् आह । नाधीते वेदम् अनधिगतवेदार्थम् । येनाविदुषो ऽपि श्रोत्रियस्य दानम् उक्तम् । शास्त्रेण चाधीतवेदस्य सतः अश्रुतशास्त्राथस्य । ताभ्यां साम्यम् अयुक्तम् । शास्त्रन्यायविरोधात् तदश्रुतम् [१ अक्ष् उन्च्लेअर्] त्वासामर्थ्यात् यथोक्त एवार्थो ग्रहीतव्यः । धर्मविच् चात्र प्रतिषेधशास्त्रज्ञो नेतरो ऽस्य प्रतिषेधस्य विद्वेषणार्थवादो निवृत्त्यर्थः ।
 </details>
 
+<details><summary>भारुचिः (En - GPT 6.2 Sol.)</summary>
+
+Although this is established by “he should not honor even with mere speech Brāhmaṇas observing the cat's vow” (4.30), it is stated again for a purpose that we shall explain. In “not even water,” from the word “even” he shows that water is meant for all. Accordingly it has been said in “grass, ground and water” (3.101). Thus by prohibiting the giving of water, familiar as intended for all, he prohibits the giving of another object as well [reading uncertain]. From the force of the principle already stated, he will speak of the characteristics of those observing the cat's and heron's vows. By “one who does not know the Veda” he means one who has not acquired knowledge of the Veda and its meaning, not [merely] one who has not understood the meaning of the Veda that he has studied. For giving to even an unlearned śrotriya is taught, that is, to one who has studied the Veda but not heard the meaning of the treatise. It is improper to equate him with those two, because it contradicts the principles of the treatise. Thus because [the alternative reading is unclear] is not admissible, the meaning as stated is to be adopted. “One who knows dharma” here means one who knows the prohibitory rule, not another. The explanatory statement censuring [the violation] of this prohibition is intended to produce abstention.
+</details>
+
 <details><summary>सर्वज्ञानारायणः (मन्वर्थनिबन्धः)</summary>
 
 वार्यपि प्रतिग्रहशूपेण न देयम् । करुणयातु देयमित्यर्थः ।
@@ -726,6 +761,11 @@ This verse is quoted in *Aparārka*, (p. 285), which explains ‘*anarthe*’ as
 न केवलं निन्दितेभ्यो तान् धर्मेणोत्पादयति तेभ्यो धर्मम् अपरं प्रतिषिद्धाचरणात् करोतीति एवं च धनवचनाद् अत्र बैडाल (?) उद्व्रतिकादिभ्यो न पूर्वाभ्यनुज्ञातस्य प्रतिषेधः । पाषण्डिश्लोकोक्तश् च विशेषप्रतिषेधन्यायः । इतरथा ह्य् अत्र सर्वप्रतिषेधे पूर्वोक्तन्यायोपरोधाद् इत्य् अथ वा विहितप्रतिषिद्धानां विकल्पे सति नियमदानं पूर्वोक्तस्य भोजनस्य नास्त्य् अतिथिवद् इत्य् एतद् दर्शयति । <u>अन्यस्</u> त्व् आह – तत्रोक्तं बैडालव्रतिकादिभ्यो न देयम् इतीह तु बैडालव्रतिकादिभ्यः प्रतिग्रहो न कर्तव्य इत्य् एवम्पर आरम्भः । यत एतद् विधिस् तयोक्तो ऽर्थः पुनर् अनूद्यते । न पुनर् (?) एषणार्थवादे हि प्रच्छन्नपापता दुर्विज्ञानायतस् तल्लक्षणविवक्षयेदं पुनर् उक्तं पूर्वश्लोके इदम् अभिहितम् । "**विधिनाप्य् अर्जितं धनम्**" एभ्यो दीयमानं नाभ्युदयाय, अनर्थाय भवतीत्य् अत्र दृष्टार्थं तदर्थं विभावमान (?)
 </details>
 
+<details><summary>भारुचिः (En - GPT 6.2 Sol.)</summary>
+
+Not only does [wealth] produce for him dharma by giving to those not censured, but, by the performance of what is forbidden, he produces the opposite of dharma in regard to these [reading uncertain]. Thus, because wealth is mentioned, the previously permitted [giving of food] to those observing the cat's vow and the rest is not here prohibited. This is the principle of a particular prohibition stated in connection with the verse about pāṣaṇḍins. Otherwise, if all giving were prohibited here, it would obstruct the principle previously stated. Or, when there is an option between the prescribed and forbidden, the giving that is regulated [as obligatory] is not [the same as] the previously stated feeding, as in the case of a guest. This is what he shows. Another says: there it was said that nothing is to be given to those observing the cat's vow and so forth; here the undertaking is intended to mean that one should not accept gifts from such persons. Hence the meaning previously stated by that injunction is repeated. But [the next clause is damaged] their hidden sinfulness is difficult to recognize; hence with the desire to state their characteristics this was said again. In the preceding verse it was stated that even wealth acquired according to rule, when given to them, does not conduce to prosperity but to harm. In order to make this visible by illustration:
+</details>
+
 <details><summary>सर्वज्ञानारायणः (मन्वर्थनिबन्धः)</summary>
 
 अनर्थाय । दोषाय ।
@@ -796,6 +836,11 @@ The term, ‘*pratīcchaka*’ is to be explained as ‘*pratīcchām karoti*’
 <details><summary>भारुचिः</summary>
 
 कः अत्र (?) उपमानार्थः । यथा प्लव आत्मना निमज्जति तदारूढं धारयितुम् अशक्तः न्यायागतम् एभ्या (?) दीयमानं स नमन्नधो (?) गच्छति दातारं धारयितुम् असमर्थम् इत्य् अधुना प्रच्छन्नभावदोषतयैषा दुर्विज्ञानत्वात् तद्विभावम् इदं लक्षणम् आरभ्यते परिहारार्थम् ।
+</details>
+
+<details><summary>भारुचिः (En - GPT 6.2 Sol.)</summary>
+
+What is the meaning of the comparison? Just as the raft itself sinks and is incapable of supporting one who has mounted it, so what is lawfully acquired and given to them goes down [corrupt wording], being incapable of supporting the giver. Now because of the defect of their concealed disposition, they are difficult to recognize; the following definition is undertaken to make them known for the sake of avoiding them.
 </details>
 
 <details><summary>राघवानन्दः (मन्वर्थचन्द्रिका)</summary>
@@ -917,6 +962,18 @@ This verse is quoted in *Aparārka* (p. 170);—in *Mitākṣarā* (on 1.130);�
 <u>तद् अयुक्तं</u> पूर्वश्लोकेनैवार्थस्योक्तत्वात् । पुनस् तदर्थेन श्लोकेन नार्थः । न च समाम्नाये ऽपि श्रूयत इति ।
 </details>
 
+<details><summary>भारुचिः (En - GPT 6.2 Sol.)</summary>
+
+Because of his association with that act or quality, or because of some common mode of behavior, he is thus spoken of for the sake of censure. Others read a second verse at this place for the very same purpose:
+
+यस्य धर्मध्वजो नित्यं शक्रध्वज इवोच्छ्रितः ।  
+प्रच्छन्नानि च पापानि बैडालं नाम तद् व्रतम् ॥ इति ।
+
+One whose banner of dharma is always raised like the banner of Śakra, and whose sins are concealed—this is the vow called that of the cat.
+
+That is improper because the meaning has already been stated by the preceding verse. There is no purpose in another verse having that meaning, and it is not heard in the transmitted text either.
+</details>
+
 <details><summary>सर्वज्ञानारायणः (मन्वर्थनिबन्धः)</summary>
 
 धर्मध्वजी धर्मप्रकाशनशीलः । सदाअतिधनत्वेपि लुब्धः । लोकानांदम्भकोहिंस्रोधनग्रहणेन हिंस्रोवधादिहिंसारतिः । सर्वाभिसंधकः सर्वेषु पित्रादिष्वपि स्वोपकाराभिसंधिनैवोपकर्ता ।
@@ -1017,6 +1074,11 @@ See Comparative notes for [Verse 4.195].
 असद्ब्राह्मणनिन्दार्थम् अस्योपाना (?) यद्य् अपि किञ्चिद् अत्र पूर्वश्लोकेन पुनर् उक्तं स्यात् तथापि तद् अविवक्षितं विज्ञेयम् । यस्मान् न ह्य् अनेन किञ्चिद् विधीयते प्रतिषिध्यते वेत्य् एवं च सति ।
 </details>
 
+<details><summary>भारुचिः (En - GPT 6.2 Sol.)</summary>
+
+This is stated for the sake of censuring a bad Brāhmaṇa. Even if something here is repeated from the preceding verse, it is to be understood that [the repetition] is not intended in its own right; for by it nothing is prescribed or forbidden. This being so:
+</details>
+
 <details><summary>सर्वज्ञानारायणः (मन्वर्थनिबन्धः)</summary>
 
 अधोदृष्टिरुपरोधभयान्मुखानिरीक्षकः । नैकृतिकश्छद्मवृत्तिः । शठोवक्रमतिः । मिथ्याविनीतोवाचादेहे नचविनयंकुर्वन् मनसाविपरीतैः । बकव्रतधरोबकवृत्तिः ।
@@ -1092,6 +1154,11 @@ See Comparative notes for [Verse 4.195].
 <details><summary>भारुचिः</summary>
 
 परातिसन्धानफलार्थेन पातश् चैतद् एवम् अतस् तत्समम् अन्यद् अपि सोपधं कर्म परिहारार्थं निद्यते ।
+</details>
+
+<details><summary>भारुचिः (En - GPT 6.2 Sol.)</summary>
+
+Their fall is owing to the fruit of deceiving others. Thus another act of the same kind involving deception is censured for the sake of avoiding it.
 </details>
 
 <details><summary>राघवानन्दः (मन्वर्थचन्द्रिका)</summary>

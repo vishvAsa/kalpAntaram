@@ -71,6 +71,11 @@ offered;—in *Smrtisāroddhāra* (p. 283);—in *Hemādri* (Śrāddha, pp. 208 
 तद् एवं कृतवैश्वदेवो गृहस्थः –
 </details>
 
+<details><summary>भारुचिः (En - GPT 6.2 Sol.)</summary>
+
+Thus the householder who has performed the Vaiśvadeva:
+</details>
+
 <details><summary>सर्वज्ञानारायणः (मन्वर्थनिबन्धः)</summary>
 
 श्राद्धंश्रद्धयापितृकर्म अन्नाद्येन श्रद्धयोत्सृष्टेन तथोदकेनअन्नाद्यवदुद्दिष्टेनेति मुख्यकल्पानुकल्पौ । परत्वनुकल्पाः पयसा जलेन तर्पणकाले दत्तेन संपादनं । तथा अन्नाभावे मूलैः फलैर्वा श्राद्धंदैऐऐऐऐऐऐऐऐऐऐऐऐऐऐऐऐऐरिति । केचित्तु अन्नाद्याभावे उदकफलमूलक्षीराणामन्यत्मेन नित्यश्राद्धंकर्तव्यमित्यस्यार्थमाहुः । पितृभ्यः प्रीति मिति तत्प्रीतिहेतोर्विहितस्यैव मूलस्य फलस्य वायहणार्थम् ।
@@ -202,6 +207,11 @@ making them sit facing the east......... he shall offer him water and seat; and 
 <details><summary>भारुचिः</summary>
 
 वैश्वदेवाद् अधिकम् इदं श्राद्धकर्मश्लोकद्वयेनाभिधीयते । अस्य विकल्पेन क्रियाम् अपि वक्ष्यति ।
+</details>
+
+<details><summary>भारुचिः (En - GPT 6.2 Sol.)</summary>
+
+A śrāddha rite in addition to the Vaiśvadeva is described by these two verses. He will also state an alternative act for this.
 </details>
 </details>
 </div>

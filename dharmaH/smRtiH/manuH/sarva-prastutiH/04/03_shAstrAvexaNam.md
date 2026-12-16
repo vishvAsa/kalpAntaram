@@ -95,6 +95,11 @@ even after settling down in the house, the man shall reside for two months in th
 **शास्त्राण्य्** अङ्गानि गृह्यन्ते । वेदशास्त्राविरोधीनि च । तदुपसर्जनानि न्यायशास्त्राणि । **निगमास्** तु प्रसिद्धा एवानवगतशब्दार्थपर्यायोपदेशार्थाः । अथ वा निगम्यत एभिर् वेदार्थ इति निगमाः तदङ्गानि शास्त्राणि न त्व् अङ्गव्यतिरिक्तानि वेदशेषाण्य् एव गृह्यन्ते न्यायशास्त्रादीनि ।
 </details>
 
+<details><summary>भारुचिः (En - GPT 6.2 Sol.)</summary>
+
+By “treatises” are meant the ancillary sciences, and those not opposed to the Vedic treatise, the works on reasoning that are subordinate to it. The nigamas are well known as having the purpose of teaching the synonyms of words whose meaning is not understood. Alternatively, because the Vedic meaning is ascertained by them, they are nigamas, its ancillary sciences. By the “treatises,” then, are meant only the subsidiaries of the Veda other than its ancillary sciences, such as the treatises on reasoning.
+</details>
+
 <details><summary>सर्वज्ञानारायणः (मन्वर्थनिबन्धः)</summary>
 
 धन्यानि धनकारणानि हितानि दुःखनिवर्तकानि शास्त्राणि विद्यास्थानानि निगमान्व्याख्यानानि निगम्यतेएभिरर्थैति व्युत्पत्त्या । वैदिकान्वेदस्य सम्बन्धिनः ।
@@ -183,6 +188,11 @@ See Comparative notes for [Verse 4.19].
 <details><summary>भारुचिः</summary>
 
 "बुद्धिवृद्धिकराण्य् आशु धन्यानि च हितानि च" (म्ध् ४.१९) इति पूर्वशोकोतार्थवादस्यास्योपचयपक्षेणेयम् अपरा शास्त्राधिगमस्तुतिः, "नित्यं शास्त्राण्य् अवेकेत" (म्ध् ४.१९) इत्य् अस्य पूर्वश्लोकोक्तस्य विधेः ।
+</details>
+
+<details><summary>भारुचिः (En - GPT 6.2 Sol.)</summary>
+
+This is a further praise of acquiring the treatises, increasing the explanatory praise “that quickly increase understanding, are beneficial and wholesome” (4.19) in the preceding verse, in support of its injunction “he should constantly examine the treatises.”
 </details>
 
 <details><summary>सर्वज्ञानारायणः (मन्वर्थनिबन्धः)</summary>

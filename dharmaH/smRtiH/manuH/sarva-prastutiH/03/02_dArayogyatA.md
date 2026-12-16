@@ -365,6 +365,15 @@ one may marry the girl who is in the third grade on the mother’s side and in t
 "सपिण्डता तु पुरुषे सप्तमे विनिवर्तते" (म्ध् ५.६०) इति वक्ष्यति । पुरुषग्रहणं च त्र्यर्थम् अपि विज्ञेयम् । ज्ञातिनिर्देशाच् छ्रुतौ च प्राप्तिप्रतिषेधात् । अग्निचित्यां हि पुरुषराशिर् उपदधातीत्य् उत्पदम् आह न वैश्यस्य न स्त्रियाः ।(?) मातुर् ग्रहणं चात्र मातृसम्बन्धमात्रग्राहकं विज्ञेयम् । एवं पितृग्रहणम् अपि । तथा च गौतमः- "ऊर्ध्वं सप्तमात् पितृबन्धुभ्यः, बीजिनश् च, मातृबन्धुभ्यः पञ्चमात्" (ग्ध् ४.३–५) इति । तद् एवं विज्ञायते यथावोचामेति सपिण्डता च मातृबन्धूनां भूतपूर्वगत्या विज्ञेयम् । असगोत्रायाः पितुः असपिण्डा चेत्य् एक इति वर्तते । असगोत्रग्रहणेन पितृव्यादिसगोत्रस्त्रीमात्र(तृ?)पर्युदासम् असिद्दा ? (पर्युदासो ऽसिद्धो) भवति । पितृष्वसुर् अग्नय[ः] <u>स्त्रीणास् तु (न्तु) यथोक्ताद् अवधेः परतः प्राप्तये च शब्दः</u> (??) प्रवर्तते (?) । **असगोत्रा या च पितुर् असपिण्डा या च मातुः** । भगिन्या इत्य् अर्थः । यद्य् अपि मातुर् अन्यस्त्रीणां यदा न समकालम् एव तद् असपिण्डत्वं भवति । तथा पिण्डग्रहणं तदन्वयस्त्रीणाम् उपलक्षणं भूतपूर्वगत्या विज्ञेयं सामर्थ्यात् । तथा च गौतमीयोदाहरणम् उक्तम् । एवं च सति येयम् ईदृशी सा हि **प्रशस्ता स्त्रीति** नियमस् तदन्तरीयकः (?) । पुनर् **दारकर्मणी** कीदृशे प्रजासङ्गत्व (सन्तति?) **[१०८]** कर्मोपलक्षणे एवं चासौ शास्वतो गृह्यमाणा **अमैथुनी** इव सम्पद्यते । नियमस्तुतिमात्रम् इदम् । ततश् च सर्वम् अपि गृह्यमाणा अमैथुनीति शक्यं वक्तुम् । मिथुनप्रयोजना तत्र भवा मैथुनी । अन्यस् त्व् आह विधवानियोगे जातिमात्रत्वा वेति वचनात् पित्रादिभिर् उत्पन्ना असपिण्डा अपि सती मातुर् असगोत्रा च पितुर् वर्ज्यैव, **अमैथुनीति** वचनात् । सा हि पित्रादीनां मिथुनसम्भवाम् अपरः दारकमण्य् **अमैथुने** विग्रहार्थौ च पूर्वच् च । अपरो दारकर्मणि मैथुने च श(ग?)वाध्याहारेणैवमर्थं दर्शयति । अन्ये पुनर् **दारकर्मणि मैथुनीत्य्** एवं मन्यन्ते । सर्वपारे त्व् अविरोधः स्मृत्यर्थस्य । इदानीं प्रतिषिद्धविषयो ऽयम् अपरो नियम आरभ्यते ।
 </details>
 
+<details><summary>भारुचिः (En - GPT 6.2 Sol.)</summary>
+
+He will say, “सपिण्डता तु पुरुषे सप्तमे विनिवर्तते” — “The relation of sapiṇḍa ceases with the seventh person” (5.60). The mention of a person is also to be understood as including the two sexes [the reading tryartham is uncertain], because kinship is specified and because in Śruti there is a prohibition of applicability [in a different context]. For in building the fire altar he says that a human head [or collection of human remains] is placed, and specifies that it should not be that of a Vaiśya or of a woman [the precise quotation is damaged]. The mention of the mother here is to be understood as including the maternal relationship generally; likewise the mention of the father. Gautama accordingly says, “ऊर्ध्वं सप्तमात् पितृबन्धुभ्यः बीजिनश् च मातृबन्धुभ्यः पञ्चमात्” — “Beyond the seventh among paternal relatives and those of the begetter, and the fifth among maternal relatives” (4.3–5). Thus it is understood as we said. And the sapiṇḍa relationship of maternal relatives is to be understood with reference to their former status.
+
+One interpretation is that the words “not of the same gotra as the father” and “not a sapiṇḍa” both apply [to the paternal side also]. The exclusion of a woman merely of the same gotra as the paternal uncle and others would be incompletely established by the mention of a different gotra [construction damaged]. The particle ca serves to include [or regulate marriage with] women such as the paternal aunt's descendants beyond the boundary previously stated [this clause is corrupt]. A woman who is not of the same gotra as the father and not a sapiṇḍa of the mother — that is, not a sister [the expression is probably figurative for a woman within the forbidden relationship]. Although in the case of other women [maternal relations] the absence of the sapiṇḍa relationship may not occur at the same time, the mention of piṇḍa should be understood as indicative of the women of their lineage also, through reference to their former status, by the force of the words. Accordingly the example from Gautama has been stated.
+
+Thus such a woman is commended, and the restriction follows from this. “In the act of taking a wife”: of what kind? In the act characterized by the production of offspring [conjecturally santati for saṃgatva]. Thus, when taken [as a wife] according to the rule, she becomes as though amaithunī. This is merely praise of the restriction. In that case it would be possible to call every woman being taken [as a wife] amaithunī. A woman whose purpose is marital union, and who belongs to it, is maithunī. Another says, with reference to the rule regarding appointing a widow or women of the same jāti, that even if a woman born through the father or others is not a sapiṇḍa of the mother and is not of the same gotra as the father, she must be avoided, because of the word amaithunī. For she originated from the marital union of the father or others. Another explains the words by construing “in the act of taking a wife not involving marital union” [wording damaged]. Another, by supplying ca, gives the meaning “in the act of taking a wife and in marital union.” Others, again, understand the reading “in the act of taking a wife, maithunī.” With all the readings there is no contradiction in the meaning of the Smṛti. Now another restrictive rule concerning what is prohibited is undertaken:
+</details>
+
 <details><summary>सर्वज्ञानारायणः (मन्वर्थनिबन्धः)</summary>
 
 समानएकःपिण्डोजनकोयेषांते सपिण्डशब्देनात्र ग्राह्याः । तथाच साक्षात्परंपरया वा योमातृजन कपिण्डोदेहस्ततोयेषांजन्म ते मातुःसपिण्डा इति । मातुःपञ्चमात् परतोर्वाक्प्रष्ठादिष्वपि विवाहनिषेधप्रसक्तौ स्मृत्यन्तरान्नियमः । यथा याज्ञवल्क्यः । पञ्चमात्सप्तमादूर्ध्वंमातृतःपितृतस्तथेति । अस्यार्थः । मातृतः परस्यामवरस्यांच मातृसहिततत्सपिण्डधारायां पञ्चमादूर्ध्वपरतः स्त्रियमुद्वहेदिति । एवं च मातुःपूर्वे ये चत्वारौत्तरोत्तरक्रमेण सपिण्डास्तथा तत्सन्तानेष्वर्वाचीनाः प्रत्येकंचत्वारश्चत्वारस्तथा मातृगोर्वागपि चत्वारस्तत्सन्तानभूताश्च प्रत्येकंचत्वारः सपिण्डास्तदन्तर्भूता कन्या न विवाह्येति सिद्ध्यति । एवं पितुतः सप्तमादित्यत्रापि व्याख्येयम् । मनुना ह्यसगोत्रा च यापितुरिति चकारान् असपिण्डाचेत्यनुकृष्टम् । तथा च तत्रापि अवध्यपेक्षायां याज्ञवल्क्यवचनादेव नियमः । तेन यथा मातृसपिण्डेषु पञ्चमसंख्यावधेस्तथा पितृसपिण्डेषु सप्तसङ्ख्येति । यत्तु स्मृत्यन्तरे मातृतःपञ्चमींपितुतःसप्तमीमुद्वहेदित्युक्तं तन्मातापितरौ विहाय गणनेयेति ग्राह्यम् । एतच्च याज्ञवल्क्यवचनार्थेन मातुःपञ्चमादूर्ध्वंपितुश्चसप्तमादूर्ध्वंविवाह्यत्वं मातृसगोत्रत्वाभावएवेत्यसगोत्रेत्यनेन दर्शितम् । अतएव च सपिण्डपदस्यैकपिण्डप्रभवपरतानतुज्ञातिपरता ज्ञातीनांसगोत्रपदेननैवलाभात् तथाचसपिण्डपदेन मातापित्रोर्येमातुलद्वयस्तेपिलभ्यन्ते । अत्र च पितृसगोत्रमात्रे विवाहनिषेधार्थमसगोत्रा च या पितुरिति श्रुतितः पित्रासहगोत्रपदस्य पितुरन्वयोदर्शितः । मातृपक्षे तु यद्यप्यसपिण्डाच यामातुरिति चकारेणासगोत्रत्वाकर्षणात्पितृपक्षैव सामान्यतो मातुःसगोत्रमात्रे विवाहनिषेधः प्राप्तस्तथापि स्मृत्यन्तरे । मातुःसगोत्रामप्येक नेच्छन्त्युद्वाहकर्मणि । जन्मनाम्नोरविज्ञानौद्वहेदविशङ्कित इत्यभिधानात् ॥ यावदस्मिन्मातृकुलजादेस्तन्नाम्नोस्यां जन्मेति ज्ञायते । तावन्मातृसगोत्राणामविवाह्यत्वम् । तदूर्ध्वंतु न दोषैति । अत्र हि स्मृतिवाक्ये पूर्वार्धेन सामान्यतो मातृसगोत्राया अविवाह्यत्वंमतान्तरमाशङ्क्य जन्मनाम्नोरित्युत्तरार्धेस्वमतमुक्तमिति मातुःकन्यात्वसमये सगोत्रांमातामहसगोत्रामित्यर्थः । दारकर्मणि भार्यासाध्ययज्ञादिकर्मणिनिमित्ते विवाहंकर्तुमशस्ता । अनिन्दिता तथा मैथुने स्त्रीपुंससाधारणसाध्ये सुरतकर्मण्यपि सैव प्रशस्ताऽनिन्दिता । यद्यप्येतदपि दारकंमैव तथा पृथक्ग्रहण विधिलङ्घनेन परदारप्रवृत्तस्यापि मातृसपिण्डादिगमने ऽधिकप्रायश्चित्तार्थं । द्विजातीनामिति तत्रप्राधान्यादुक्तं शूद्रस्यापि तत्परित्यागेनैवोद्वाहः । वरस्य कन्यकायाश्च यस्मात्सन्तानभेदस्तेन सह यत्र न सपिण्डता तत्रैव विवाह्यमिति दर्शयितुं मातापित्रोगोत्रसपिण्डवर्णनमिति नैकत्र निवृत्तौ विवोढुमाशङ्केत्येवं दर्शयितुम् ।
@@ -478,6 +487,11 @@ for sacrificial performances; and one in which the Veda is unknown is to be avoi
 <details><summary>भारुचिः</summary>
 
 पर्युपसर्गपाठसामर्थ्याच् च न केवलं **स्त्रीसम्बन्धे**, भोजनादिष्व् अपि वर्जयेद् इति । तानि पुनः।
+</details>
+
+<details><summary>भारुचिः (En - GPT 6.2 Sol.)</summary>
+
+From the force of the prefix pari, they should be avoided not merely in marital connections but also in matters such as eating. These are:
 </details>
 
 <details><summary>राघवानन्दः (मन्वर्थचन्द्रिका)</summary>
@@ -595,6 +609,11 @@ See Comparative notes for [Verse 3.6].
 <details><summary>भारुचिः</summary>
 
 **हीनक्रिया**दीनां यद्य् अप्य् अदृष्टं प्रधानतः प्रयोजनं वर्जने । तथापि दृष्टम् उपवर्ण्यते । स्वभावानुषक्तं हीनक्रियकुलसम्पर्के मातुलप्रीत्या प्रजावतीच्छच्छिला (?) स्यात् । एतेन **निश्छन्दो** व्याख्यातः । **निष्पुरुषं** च सन्तत्यभावदोषाद् **रोमशं** ताकृशस्य दोषश्रवणात् । एवं हि श्रुतिः- "निरृतये विकृत देहं रोमशम् आलभेत । सा ह्य् अस्य स्वका तनुः" इति । अर्शसादिकुलानां तु सङ्क्रान्तिभयाद् वर्जनम् । एवं तु ह्य् आयुर्वेदकृत् "सर्वे सङ्क्रमिणो रोगा वर्जयित्वा प्रवाहिकाम्" इति । वक्ष्यति च । "एवं कर्मावशेषेण जायन्ते सद्विगर्हिताः" (म्ध् ११.५३) इति । ततः कर्मदोषशेषेणापि वर्ज्यः । अयं चान्यो नियमः । अप्रतिषिद्धकुलरोगाम् अपि च सकुलतया ।
+</details>
+
+<details><summary>भारुचिः (En - GPT 6.2 Sol.)</summary>
+
+Although the primary purpose in avoiding the families deficient in rites and the others is unseen, an observable purpose is nevertheless described. In association with a family deficient in rites, [the children], owing to affection for the maternal uncle, might be inclined to its practices, which are naturally associated with that family [the wording is damaged]. This explains the family without Vedic recitation also. A family without male descendants is avoided because of the fault of absence of continuation of the lineage; one characterized by excessive hair because fault is heard concerning such a person. For Śruti says: “निरृतये विकृतदेहं रोमशम् आलभेत सा ह्य् अस्य स्वका तनुः” — “One should immolate to Nirṛti one of abnormal body and excessive hair, for that is her own form” [source wording and pronoun reference uncertain]. Families afflicted by haemorrhoids and the other diseases are to be avoided for fear of transmission. For the author of Āyurveda says, “सर्वे संक्रमिणो रोगा वर्जयित्वा प्रवाहिकाम्” — “All diseases are transmissible except dysentery.” And he will say, “एवं कर्मावशेषेण जायन्ते सद्विगर्हिताः” — “Thus, owing to the residue of karma, those condemned by the good are born” (11.53). Therefore such a family is to be avoided also because of the residue of the fault of karma. And the following is another restriction, even when the family has no prohibited disease [the final phrase is uncertain]:
 </details>
 
 <details><summary>सर्वज्ञानारायणः (मन्वर्थनिबन्धः)</summary>
@@ -732,6 +751,11 @@ one named after a Veda, or a river, or a mountain or a Gandharva, or an asterism
 **कपिलां** केशतः, **पिङ्गलाम्** अक्षितः । ऋज्व् अन्यत् ।
 </details>
 
+<details><summary>भारुचिः (En - GPT 6.2 Sol.)</summary>
+
+Tawny in respect of the hair, and tawny in respect of the eyes, respectively. The remainder is straightforward.
+</details>
+
 <details><summary>सर्वज्ञानारायणः (मन्वर्थनिबन्धः)</summary>
 
 न रोगिणींत्वितःक्षयादिव्याधिमतीं । पूर्वकुले तेषांप्रायिकत्वेन कन्यानांसंभावनामात्रेणाविवाह्योक्ता । अत्र तु तस्यांतन्निश्चयेनेति विशेषः । पिङ्गलाभामरक्तगौरवर्णाम् ।
@@ -843,6 +867,11 @@ See Comparative notes for [Verse 3.8].
 <details><summary>भारुचिः</summary>
 
 **ऋक्षनाम्नी** कृत्तिकारोहिणी । **वृक्षनाम्नी** शिंशपा क्षीरिका । **नदिनाम्नी** यमुना नर्मदा । **अन्त्यनाम्नी** ह(श?)बरिका कैवर्तिका लुब्धका । **पर्वतनाम्नी** विन्ध्या मलया । **पक्षिनाम्नी** शेय्ना कोकिला शारिका । **अहिनाम्नी** व्याला सर्पिणी । **प्रेषनाम्नी** दासी चेटी **[१०९]** किङ्करी । **भीषणनाम्नी** राक्षसी पिशाची डाकिनी ।
+</details>
+
+<details><summary>भारुचिः (En - GPT 6.2 Sol.)</summary>
+
+Names of constellations: Kṛttikā and Rohiṇī. Names of trees: Śiṃśapā and Kṣīrikā. Names of rivers: Yamunā and Narmadā. Names of those of the lowest standing: Śabarikā [conjectural reading], Kaivartikā and Lubdhakā. Names of mountains: Vindhyā and Malayā. Names of birds: Śyenā, Kokilā and Śārikā. Names of snakes: Vyālā and Sarpiṇī. Names of servants: Dāsī, Ceṭī and Kiṃkarī. Terrifying names: Rākṣasī, Piśācī and Ḍākinī.
 </details>
 
 <details><summary>सर्वज्ञानारायणः (मन्वर्थनिबन्धः)</summary>
@@ -994,6 +1023,11 @@ relations, good character, and auspicious marks, and who is free from disease.�
 विधिप्रतिषेधयोर् विधानाद् उभयत्राभ्युदयः अनुवादो वान्यतरस्य विकल्पः । उभयवर्जितानाम् –
 </details>
 
+<details><summary>भारुचिः (En - GPT 6.2 Sol.)</summary>
+
+Because both injunction and prohibition have been prescribed, there is prosperity in both [observing the positive qualities and avoiding the negative ones]. Alternatively, the repetition of one of the two gives an option. Even among those free from both [the sets of faults]:
+</details>
+
 <details><summary>सर्वज्ञानारायणः (मन्वर्थनिबन्धः)</summary>
 
 अव्यङ्गाङ्गीं अङ्गेष्वपि यस्यानाव्यङ्गत्वं अङ्गाङ्गेष्वपि नखादिषु यस्यावैकल्यं नास्तीत्यर्थः । तथा विभीषणनाम्त्वाभावेपि सौम्यंशांतंनाम यस्याःसाविवाह्याः । तथा विभीषणानामनियेधःप्रत्यवायाधिक्यार्थः । तनवःसूक्ष्माः केशाःशिरोरुहाः । अत्र येषु दृष्टविरोधित्वंदोषाणांतेषु सत्स्वपि विवाहे भार्यात्वसिद्धिर्यत्र दृष्ट विरोधा दर्शनं तद्दोषवत्याविवाहे भार्यात्वमेव न सिद्ध्यतीति कश्चित् तन्नु प्रमाणाभावात् नक्षत्रनामत्वादार्वाप भार्यात्वासिद्धि प्रसंगेन व्यवहारविरोधाच्चायुक्तम् । केवलंनिषेधादृष्टे विरोधशून्ये दोषेषु परिणेतुः पापोत्पत्तिमात्रमनुमन्तुंयुक्तमिति ।
@@ -1122,6 +1156,11 @@ who has her father, mother and brother and is endowed with all suitable qualitie
 <details><summary>भारुचिः</summary>
 
 ययोर्जन्यजनकभावेन **पिता न ज्ञायते भ्राता वा** ताम् अपि लोकवचनात् केवलाद् उपेयात् । अथ वा पितृग्रहणं कुलसंविज्ञानार्थम् । **पुत्रिकाधर्मश्** च तदा नोभयशेषः । भार्योपसङ्ग्रहप्रकरणात् । इदानीम् अर्थप्राप्तस्य सवर्णाग्रहणस्य क्रमविधिर् अयं शिष्यत् –
+</details>
+
+<details><summary>भारुचिः (En - GPT 6.2 Sol.)</summary>
+
+Where the father is not known in his relationship as begetter, or the brother is not known, even such a woman may be married on the basis of ordinary testimony alone [uncertain]. Alternatively, the mention of the father is for knowledge of the family. In that case the duty of an appointed daughter is not supplementary to both cases. The context concerns the taking of a wife. Now the rule concerning the order of taking a woman of the same varṇa, which has already been established by implication, is taught:
 </details>
 
 <details><summary>सर्वज्ञानारायणः (मन्वर्थनिबन्धः)</summary>
@@ -1277,6 +1316,11 @@ wife, there are three wives, in the descending order of the castes; for the Śū
 सिद्धापि सती सवर्णेतरविप्रक्षय उच्यते । अर्थाच् च **सवर्णा**ग्रहणं शास्त्रात् । क विधिः (?) । एवं च द्वितीयैषा स्मृतिः । पूर्वस्या अस्य स्तुत्यर्थम् अर्थवादः प्रक्रियते ।
 </details>
 
+<details><summary>भारुचिः (En - GPT 6.2 Sol.)</summary>
+
+Although established, the rule regarding the woman of the same varṇa is stated with reference to the distinction between her and other women. Taking a woman of the same varṇa follows by implication from the śāstra. [The question concerning an injunction is damaged.] This is therefore a second Smṛti. The following explanatory statement is introduced to commend the former:
+</details>
+
 <details><summary>सर्वज्ञानारायणः (मन्वर्थनिबन्धः)</summary>
 
 अग्रे प्रथमं सवर्णैवदारकर्मणि प्रशस्ता श्रेयोहेतुः । नासवर्णा तादृक् श्रेयोर्थित्वाभावेन तु कामतःप्रवृत्तौ क्रमशोयथा पूर्वं इमाःवराः श्रेष्ठाः ।
@@ -1374,6 +1418,11 @@ See Comparative notes for [Verse 3.12].
 <details><summary>भारुचिः</summary>
 
 कथं पुनर् अयं श्लोकः क्रमविधिस्तुत्यै भवति येनासवर्णा सवर्णया समानी करोति तथा च सङ्ख्यानिर्देशः । "**ताश् च स्वा चाग्रजन्मनः**" इत्य् एवमाद्या एवं च दृष्टान्तार्थं शूद्रेपादानम् । **शूदैव भार्या शूद्रस्य** यथा तथा द्विजातीनाम् अप्य् एता यथोक्ता भवन्ति एवं सवर्णासामेनेतरास्तुता भवन्ति । एवं च स्वार्थं प्रवृत्ताव् अप्रत्यवायः निवृत्तौ वाभ्युदयः । "निवृत्तिस् तु महाफला" (म्ध् ५.५६) इति वचनात् । प्रथमकल्पासम्भवे चानुकल्प इदानीम्म् भार्याग्रहणस्योच्यते ।
+</details>
+
+<details><summary>भारुचिः (En - GPT 6.2 Sol.)</summary>
+
+How does this verse serve to praise the injunction concerning order, when it places a woman of a different varṇa on an equality with a woman of the same varṇa, and specifies their number, as in “those and a woman of his own varṇa are wives of a Brāhmaṇa”? The mention of the Śūdra is for illustration. Just as a woman of Śūdra varṇa alone is the wife of a Śūdra, so for the twice-born also these wives are such as have been stated. Thus the others are commended by comparison with the wife of the same varṇa [uncertain]. And when the action is pursued for one's own purpose there is no fault, or from abstaining from it there is prosperity, in accordance with the statement “निवृत्तिस् तु महाफला” — “Abstention, however, has great fruit” (5.56). Now, in the absence of the primary procedure, a secondary procedure for taking a wife is stated:
 </details>
 
 <details><summary>सर्वज्ञानारायणः (मन्वर्थनिबन्धः)</summary>
@@ -1540,6 +1589,17 @@ See Comparative notes for [Verse 3.13].
 इयं तृतीया स्मृतिः । का पुनर् आपद् अनयोः । प्रकरणात् सवर्णासम्भवः । अस्याम् **आपदि** वर्तमानः यो **ब्राह्मणक्षत्रिययोः** **कस्मिंश् चिद् अपि वृत्तान्ते** अनुकल्पपक्षे ऽपीत्य् अर्थः । **शूद्रा भार्योपदिश्यत** इत्य् अस्य न ज्ञातिसम्बन्धः । एवं च सवर्णाभावे ब्राह्मणस्यानन्तर्यास् आपत्कल्पः क्षत्रियोद्वाहनं [१ अक्ष् उन्च्लेअर्] वैश्ययोस् तद्व्यवधानम् । तथा चानन्तर्यं कारणम् अन्यस्मिन्न् अपि आपत्कल्पे **[११०]** दृष्टम् । वक्ष्यति हि "क्षत्रवृत्त्या तु जीवेत सा ह्य् अस्य प्रत्यनन्तरा" (जीवेत् क्षत्रियधर्मण स ह्य् अस्य प्रत्यनन्तरः) (म्ध् १०.८१) इति । एवं क्षत्रियस्यापि वैश्योद्वाहः अस्याम् अवस्थायां वेदितव्यः, न तु शूद्रयोः । उक्तत्वात् । अयं जीवत्व(तः?) तस्याज्ञया अपि वैश्या ब्राह्मणस्य उक्तस्य तया सामर्थ्यात् प्रतिषिद्धास्मिन् पक्षे । तथा च शुद्राग्रहणम् इदं ब्राह्मणस्य वैश्याप्रतिशेषे निदर्शनार्थं द्रष्टव्यम् । एवं च यथा शूद्रा क्षत्रियस्य प्रतिषिद्धा, एवं वैश्या ब्राह्मणस्येति । ब्राह्मणस्य तर्हि शूद्राप्रतिषेध एवं न प्राप्नोति प्राप्नोत्य् एव (?) । कथम् । दण्डापूपिकया । यत्र क्षत्रियः शूद्रां न लभते तया सहाविकाराभावात् तत्र ब्राह्मणस्य सा कथं स्यात् । समानत्वाद् धेतोः । अथ वा यत्र वैश्यां न लभते ब्राह्मणीम् एकान्तरां यज्ञियां च सतीम् । तत्र कथम् । शूद्रां ह्य् एतदन्तरं (?) अयज्ञियां चेति । वैश्यग्रहणं चात्र न कृतं येनास्य नास्य् एवापत्कल्पः । आनन्तर्ये ऽपि शूद्रया अयज्ञियत्वाद् (?) अधिकाराभावे सत्य् अतस् त्रयाणाम् अपि ब्राह्मणादीनां शूद्राप्रतिषेधस् तथा चानन्तरश्लोके वक्ष्यति "हीनजातिं स्त्रियं मोहाद् उद्वहन्तो द्विजातयः" (म्ध् ३.१५) इति । अथ वास्तु ब्राह्मणस्य क्षत्रियाभावे वैश्या, अन्त्यजापि, सहाधिकाराद् उद्वाहाद् गृहस्थस्य । निदर्शनं च यथान्यस्मिन् आपत्कल्पे अब्राह्मणाद् विद्योपयोगे क्षत्रियाभावे वैश्याद् अपि भवति, एवम् इहापि बहव्ति । यथा ब्राहंअस्यापत्कल्पे क्षत्रियवृत्त्या ह्य् आजीवतो वैश्यवृत्तिर् अप्रतिषिद्धा, एवम् इहाप्य् आनन्तर्यस्याकरणत्वाद् ब्राह्मणो यज्ञार्हां वैश्यां क्षत्रियां [१ अक्ष् उन्च्लेअर्] व उद्वहेत् आपत्कल्पे(काले) ऽधिकारार्थम् । अथ वा "न ब्राह्मणक्षत्रिययोः" इत्य् अस्यान्यो ऽर्थ उच्यते । विद्यमान एतस्मिन् प्रतिषेध ऊढयोर् अपि सावर्ण्याभ्यतिक्रमेण क्षत्रियावैश्ययोः शूद्रानिवृत्ताव् अभ्युदयो ऽस्तीति गम्यते इति । अथ (?) ह्य् असत्य् अस्मिन् प्रतिषेध ऊढयोर् अपि क्षत्रियावैश्ययोः त्रया (?) सर्वा स्मृतिर् अतिक्रान्तेति । सत्याम् अपि शूद्रानिवृत्ताव् अभ्युदयो ऽस्तीति गम्यते । इतरथा ह्य् असत्य् अस्मिन् प्रतिषेधे यथातिक्रमेणो(च्छा)च्छायां क्षत्रियायां वैश्यानिवृत्तौ पुनः स्त्रियम् आह । आसां (?) नास्त्य् अभ्युदय एवम् इहापि स्यात् । एवं च कृत्वा वैश्यग्रहणं स करोति । ब्राह्मणक्षत्रिययोर् एव सवर्णास्मृत्यतिक्रमे शूद्रानिवृत्तौ स्मृतिः सम्भवति । न तु वैश्यस्य । सवर्णातिक्रमे शूद्रैश् चानन्तरा । सा च सवर्णाग्रहणम् इत्य् अनेनैव प्रतिषिद्धा न प्रतिषेध्याभावाद् वैश्यग्रहणं न करोति । अस्येदानीम् अर्थवादार्थम् प्रक्रियते ।
 </details>
 
+<details><summary>भारुचिः (En - GPT 6.2 Sol.)</summary>
+
+This is a third Smṛti. What is the distress of these two? From the context, the unavailability of a woman of the same varṇa. When the Brāhmaṇa or Kṣatriya is in this distress, “under any circumstances” means even under the secondary procedure. [The phrase following “a Śūdra woman is prescribed as a wife” is corrupt; it denies its applicability.] Thus in the absence of a woman of his own varṇa the marriage of a Brāhmaṇa with a Kṣatriya woman is the secondary procedure in distress because of immediate succession [of the varṇas], whereas a Vaiśya woman is separated by an intervening varṇa. Immediate succession is observed as a ground in another procedure for distress also; for he will say, “क्षत्रवृत्त्या तु जीवेत सा ह्य् अस्य प्रत्यनन्तरा” — “But he may live by the occupation of the Kṣatriya, for it is immediately next to his own” (10.81; the transcript gives the variant jīvet kṣatriyadharmeṇa sa hy asya pratyanantaraḥ). Similarly marriage of a Kṣatriya with a Vaiśya woman is to be understood in this situation, not with a Śūdra woman, because of the statement. By the force of what has been stated the Vaiśya woman is also excluded for the Brāhmaṇa on this interpretation [intervening wording damaged]. The mention of the Śūdra woman is understood as illustrative of the prohibition concerning the Vaiśya woman for the Brāhmaṇa. Thus, just as a Śūdra woman is prohibited for the Kṣatriya, so a Vaiśya woman for the Brāhmaṇa.
+
+Would prohibition of a Śūdra woman for the Brāhmaṇa then not follow? It does indeed follow. How? A fortiori. If the Kṣatriya cannot obtain a Śūdra woman, owing to lack of joint eligibility with her, how could she be a wife of the Brāhmaṇa, since the reason is the same? Alternatively, if a Brāhmaṇa cannot obtain a Vaiśya woman, who is separated from him by one varṇa and is eligible for sacrifice, how could he take a Śūdra woman, who is separated still further and is ineligible for sacrifice? The Vaiśya is not mentioned here because there is no secondary procedure in distress for him: although the Śūdra woman is immediately next, there is no eligibility for sacrifice with her. Hence prohibition of a Śūdra woman applies to all three, beginning with the Brāhmaṇa. Accordingly in the next verse he will say, “हीनजातिं स्त्रियं मोहाद् उद्वहन्तो द्विजातयः” — “Twice-born men marrying a woman of lower birth through delusion” (3.15).
+
+Alternatively, let a Vaiśya woman be available to a Brāhmaṇa in the absence of a Kṣatriya woman, even though she is further removed [the reading antyajāpi is uncertain], because by marriage with her the householder has joint eligibility [for ritual]. There is an example: in another procedure for distress, when acquiring knowledge from a non-Brāhmaṇa, in the absence of a Kṣatriya it is available also from a Vaiśya. So it is here. Just as the Vaiśya's occupation is not prohibited for a Brāhmaṇa who is living by a Kṣatriya's occupation under the procedure for distress, so here, since immediate succession is not itself the decisive ground, the Brāhmaṇa may marry a Vaiśya or Kṣatriya woman who is eligible for sacrifice, in a time of distress, for the sake of eligibility.
+
+Alternatively, another meaning of “Not for a Brāhmaṇa or Kṣatriya” is stated. Because this prohibition exists, it is understood that even when they have married Kṣatriya or Vaiśya women in violation of the rule of the same varṇa, there is prosperity for them in abstaining from a Śūdra woman. Without this prohibition [the intervening reasoning is corrupt], the rule regarding the first wife would simply have been violated, and one could not establish this prosperity from abstention. With this prohibition it is understood. Otherwise, in the absence of the prohibition, just as one says [of a man who has violated the order by marrying a Kṣatriya woman] that there is no prosperity in abstaining from a Vaiśya woman [uncertain], it would be so in this case also. Accordingly the mention of the Vaiśya is [to be understood as excluded]. Only in the case of the Brāhmaṇa and Kṣatriya, on transgressing the Smṛti concerning the same varṇa, can there be a further Smṛti concerning abstention from a Śūdra woman, not in the case of the Vaiśya. In the event of his transgressing the rule of the same varṇa, the Śūdra woman is immediately next to him; she has already been prohibited by the rule requiring the taking of a wife of the same varṇa. Because there is nothing further to prohibit, the Vaiśya is not mentioned. The following explanatory statement is now undertaken for this:
+</details>
+
 <details><summary>सर्वज्ञानारायणः (मन्वर्थनिबन्धः)</summary>
 
 अत्र शूद्राविवाहेन केवलमसवर्णविवाहदोषः । किंतु दोषान्तरमपीत्याह न ब्राह्मणेति । आपद्यपि दुर्भिक्षादौ शूद्राविवाहेन धनलाभान्निस्तारसंभवेपीत्यर्थः । वृत्तान्ते प्रस्तावे यथा भार्यान्तरोद्वाहासंभवेनसंतानविच्छेदस्तदापीत्यर्थः । उपदिश्यते अनुज्ञायते ।
@@ -1624,6 +1684,11 @@ See Comparative notes for [Verse 3.13].
 <details><summary>भारुचिः</summary>
 
 अनन्तरप्रतिषेधशेषो (?) ऽयं निन्दार्थवादः । क्रमभेदशेषो वा । शूद्रायाम् अत्यन्तप्रतिषेधः । तथा च गृह्यकारः- "शूद्राम् एके मन्त्रवर्जम्" इत्य् उचाव । द्विजातिग्रहणसामर्थ्यात् **[१११]** सर्वेषाम् एव निवृत्तिर् इष्यते न ब्राह्मणक्षत्रिययोर् एव श्रुतत्वाद् धेतोः । तथा च व्याख्यातम् । एवं च –
+</details>
+
+<details><summary>भारुचिः (En - GPT 6.2 Sol.)</summary>
+
+This condemnation is supplementary to the immediately preceding prohibition, or to the rule concerning violation of the order. In the case of a Śūdra woman there is an absolute prohibition. The Gṛhya author accordingly says, “शूद्राम् एके मन्त्रवर्जम्” — “Some [permit] a Śūdra woman without mantras.” From the force of the mention of the twice-born it is desired that there should be abstention on the part of all of them, not of the Brāhmaṇa and Kṣatriya alone, on the ground of the express mention of those two. This has been explained. Thus:
 </details>
 
 <details><summary>सर्वज्ञानारायणः (मन्वर्थनिबन्धः)</summary>
@@ -1726,6 +1791,11 @@ See Comparative notes for [Verse 3.13].
 एतद् एव श्लोकार्धं पूर्वविधित्रयशेषतयैव व्याख्येयम् । **शयनारोहणं** च विवाहः सम्प्रयोगो वा सामर्थाद् विज्ञेयः ।
 </details>
 
+<details><summary>भारुचिः (En - GPT 6.2 Sol.)</summary>
+
+According to Atri: first, the opinion of Gautama is explained as supplementary to the prohibition of a Śūdra woman, as in the previous verse [the source has Gautama here, apparently in reference to the son of Utathya]. “According to Śaunaka, when a son is born”: this too is another Smṛti. What is its meaning? According to Śaunaka, even if he has married a Śūdra woman he should not approach her, for fear of a son's birth. If he approaches during the fertile period also, [he may approach] the other women after offspring has been born, in accordance with the order of marriage [uncertain]. Alternatively, [the falling occurs] through the offspring of the offspring of the Śūdra woman herself. He will say, “शूद्रापत्यैश् च केवलैः” — “And through offspring exclusively by Śūdra women” (3.68). These Smṛtis are not inconsistent with the Smṛti permitting a Śūdra woman [the construction is uncertain], since in this manner a Śūdra woman is permitted by Manu and others. And further:
+</details>
+
 <details><summary>सर्वज्ञानारायणः (मन्वर्थनिबन्धः)</summary>
 
 अथ गोत्रविशेषनियतं दोषमाह शूद्रावेदीति । शूद्रावेदी शूद्रापरिणेता अत्रेःसंज्ञकस्य मुनेर्मते सन्तत्यनुत्पत्त्यापि पतति द्विजातिकर्मभ्योहानिःपतनमिति । गौतमौक्पातिश्ययोगी भवति । उतथ्यतनयोगौतमस्तद्रोत्रजस्येति सुतोत्पत्त्येत्यनेन व्यवहितेनान्वितम् । शौनकस्येत्यपि तदपत्यतयेत्यनेनान्वितम् । तेन गौतमगोत्रस्य पुत्रोत्पत्त्या शौनकभृग्वादीनांतु पौत्रोत्पत्त्या शूद्रतुल्यत्वहेतुर्द्विजातिधर्महानिरूपंपात्यमित्यर्थः । एतच्च तत्तद्गोत्रकर्तॄणांतेन तेन प्रकारेण पूर्वपात्यित्यस्योत्पन्नतयात्तैरेव नियमितम् । एतत्व भविष्ये शूद्रामारोप्यशय्यायांतुपातितोन्निभंब्भूवह । उतथ्यःपुत्रजननात्पतितत्वमवाप्तवान् ॥ पुत्रस्य पुत्रमासाद्य शौनकःशूद्रतां गतः । भृग्वादयोप्येवमेव पतितत्वमवाप्मुयुः ॥ अत्र च भृग्वादयैत्यादिपदादत्रिगौतमव्यतिरिक्तानांसर्वेषांग्रहणं केचिच्चात्रेस्तनयस्येति षष्ठ्यर्थेव्याचक्षते । एवमुत्तरेष्वपि तत्तु व्याख्यानंव्यवस्थितार्थानभिधानेन शूद्रावेदनस्यादोषत्वमापादयन्निषेधविधानार्थक्यस्य प्रसंजकतया हेयमेव ।
@@ -1812,6 +1882,17 @@ See Comparative notes for [Verse 3.13].
 <details><summary>भारुचिः</summary>
 
 एष शौनकस्मृतिशेषो निन्दार्थवादः । ब्राह्मणग्रहणार्थव्त्त्वाय (?) च । सर्वा शौनकस्मृतिर् ब्राह्मणविषयैव कल्पनीया । क्रमोद्वाहे च सति –
+</details>
+
+<details><summary>भारुचिः (En - GPT 6.2 Sol.)</summary>
+
+This half-verse is to be explained as supplementary to the three preceding rules. “Placing upon the bed” is understood from the force of the context as marriage or union.
+
+जनयित्वा सुतं तस्यां ब्राह्मण्याद् एव हीयते ॥ ३.१७ ॥
+
+Having begotten a son in her, he is deprived of his Brāhmaṇa condition.
+
+This is a condemnation supplementary to the Smṛti of Śaunaka. In order for the mention of the Brāhmaṇa to be meaningful, the whole Smṛti of Śaunaka is to be construed as concerning a Brāhmaṇa alone. And when marriage has taken place in the stated order:
 </details>
 
 <details><summary>सर्वज्ञानारायणः (मन्वर्थनिबन्धः)</summary>
@@ -1930,6 +2011,11 @@ See Comparative notes for [Verse 3.13].
 अयम् अपि पूर्ववद् विभज्य वचनीयः । इदं चान्यत् प्रतिषिद्धसेवनात् ।
 </details>
 
+<details><summary>भारुचिः (En - GPT 6.2 Sol.)</summary>
+
+This too is to be stated with the same distinctions as before. And another consequence of engaging in what is prohibited:
+</details>
+
 <details><summary>सर्वज्ञानारायणः (मन्वर्थनिबन्धः)</summary>
 
 यदुक्तंकस्मिंश्चिदपि वृत्तान्तैतिदोषकथनेन स्पष्टयितुमाह दैवेति । तत्प्रधानानि भार्यान्तराभावात् । न च स्वर्गमित्यातिथेयविषये दोषौक्तः । तत्र नाश्नन्त्यतिथिभ्यैत्यभिधानयोगात् ।
@@ -2039,6 +2125,11 @@ See Comparative notes for [Verse 3.13].
 <details><summary>भारुचिः</summary>
 
 फेनः पीतो येनासौ **फेनपीतः** । वृषल्याः फेनपीतो **वृषलीफेनपीतः** । स्त्रीपुंसयोर् विशिष्टसंयोगोपलक्षणम् एव **निःश्वासोपहतस्य** चैकशयनादिभिः । तस्यां चैव प्रसूतस्येति शौनकस्मृतिशेषो ऽर्थवादः । **निष्कृतिर् न विधीयते** कुतश्चिद् व्यतिक्रमे निष्कृतिर् नास्ति । इदं चेदृशं कर्म यत्र निष्कृतिर् नास्ति । निन्दातिशयेनैष निष्कृतिप्रतिषेधः । पूर्वच् छ्लोको ऽयं विभज्य वचनीयः । उक्तं सवर्णास्त्री नियमोपदेशद्वारेण स्त्रीग्रहणगतः बह्व् इति चेति च (?) । अधुना तु तद्विवक्षयेदम् उच्यते –
+</details>
+
+<details><summary>भारुचिः (En - GPT 6.2 Sol.)</summary>
+
+One by whom foam has been drunk is phenapīta; one by whom the foam of a vṛṣalī has been drunk is vṛṣalīphenapīta. This is indicative of the particular intimacy of the man and woman, and “touched by her breath” indicates sharing one bed and the like. “And begotten offspring in her” is an explanatory statement supplementary to the Smṛti of Śaunaka. No expiation is prescribed: for some transgressions there is no expiation; this is an act of such a kind that no expiation is said to exist for it. The prohibition of expiation is an emphatic condemnation. Like the preceding verse, this should be explained by making the relevant distinctions. The matter of taking a wife of the same varṇa has been stated through the instruction of a restrictive rule. [The remaining transition concerning the taking of a wife is corrupt.] Now, intending to specify it, he says:
 </details>
 
 <details><summary>सर्वज्ञानारायणः (मन्वर्थनिबन्धः)</summary>

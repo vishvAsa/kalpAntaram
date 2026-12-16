@@ -69,6 +69,11 @@ This verse is quoted in *Hemādri* (Vrata, p. 27),—in the *Vīramitrodaya* (Pa
 देवसम्परिग्रहाद् देवनिर्मितत्वं च देशस्तुत्यर्थं ब्रह्म चोत्पन्नं (?) महर्षीणाम् अत्र किल प्रतिभातम् इति ब्रह्मावर्तो देशः अर्थसञ्ज्ञया स्तूयते ।
 </details>
 
+<details><summary>भारुचिः (En - GPT 6.2 Sol.)</summary>
+
+Its having been fashioned by the gods is due to its having been accepted by the gods, and is for the praise of the region. The Veda is said to have manifested itself to the great seers here [reading uncertain]. Thus the region Brahmāvarta is praised by a significant name.
+</details>
+
 <details><summary>सर्वज्ञानारायणः (मन्वर्थनिबन्धः)</summary>
 
 उक्तंशिष्टाचारं व्यवस्थापयितुं शिष्टस्य निमित्तान्निवासदेशविशेषानाह सरस्वतीति । दननद्योर्देवैरपि सेव्ययोर्नद्योः देवनिर्मितं देवैरुत्तमदेशतया विहितम् । ब्रह्मावर्तंतेऽनुवर्तते यत्र स ब्रह्मावर्तः ।
@@ -226,6 +231,11 @@ four castes should be known as the *mleccha deśa*; other than this is Āryāvar
 अयम् अपि देशस्तुत्यर्थः श्लोकः । <u>एवं च नान्यत्र देशे असदाचारतोक्ता न भवति</u> (?) ।
 </details>
 
+<details><summary>भारुचिः (En - GPT 6.2 Sol.)</summary>
+
+This verse also is for the praise of the region. It does not state that conduct in another region is bad conduct [conjectural resolution of the double negative].
+</details>
+
 <details><summary>सर्वज्ञानारायणः (मन्वर्थनिबन्धः)</summary>
 
 आचार आचर्यमाणोधर्मः पारंपर्येपित्रादिपरंपराक्रमेणागतोन त्वधुनातनेन केनचिदनुष्ठितः । अन्तरालाः संकरजाताः । सदाचारः सद्दिराचीर्णोधर्मैत्युच्यते ।
@@ -334,6 +344,11 @@ See Comparative notes for [Verse 2.18 (The Practice of Good Men)].
 **ब्रह्मावर्ताद् अनन्तरो ब्रह्मर्षिदेश** इतीयम् अपि देशसञ्ज्ञा देशस्तुत्यर्थैव । **ब्रह्मावर्ताद् अनन्तरः** ईषदूनस्तुत्यर्थः । एतच् चानन्तरग्रहणं सर्वस्मिन् देशे ऽनुवर्तते । पूर्वस्मात् पूर्वस्माद् देशाद् अनन्तर उत्तरोत्तर ईषदूनो भवति । एवं च देशक्रमाभिधानम् अनुगृहीतं भवति ।
 </details>
 
+<details><summary>भारुचिः (En - GPT 6.2 Sol.)</summary>
+
+The designation Brahmarṣideśa, the region next after Brahmāvarta, is likewise for the praise of the region. “Next after Brahmāvarta” is a praise indicating a slightly lesser excellence. This expression “next after” continues to apply to all the regions. Each subsequent region is slightly inferior to the preceding one. Thus the statement of the order of the regions is justified.
+</details>
+
 <details><summary>सर्वज्ञानारायणः (मन्वर्थनिबन्धः)</summary>
 
 सूरसेनकाःसूरसेनाख्यनृपतिना निवासत्वेननिर्मिता नामसुरोपलक्षितदेशाः अनन्तरोनिर्विशेषः ।
@@ -416,6 +431,11 @@ See Comparative notes for [Verse 2.18 (The Practice of Good Men)].
 <details><summary>भारुचिः</summary>
 
 अयम् अपि ब्रह्मर्षिदेशार्थवादः । एवं च नान्यत्राग्रजन्मनः **सकाशाच्** चरित्रशिक्षणप्रतिषेधः ।
+</details>
+
+<details><summary>भारुचिः (En - GPT 6.2 Sol.)</summary>
+
+This also is an explanatory statement in praise of the region of the Brahmarṣis. There is thus no prohibition on learning one's conduct from a man of the foremost birth in another region.
 </details>
 
 <details><summary>सर्वज्ञानारायणः (मन्वर्थनिबन्धः)</summary>
@@ -519,6 +539,11 @@ See Comparative notes for [Verse 2.18 (The Practice of Good Men)].
 अत्र देशस्तुत्यर्थवादेनोक्तः प्रकरणात् तु द्रष्टव्यः । एवम् उत्तरेष्व् अपि श्लोकेष्व् एतद् बोद्धव्यम् उत्कृष्टदेशोपवर्णनप्रकरणमध्याभिधानाच् चास्य मध्यदेशं द्रष्टव्यम् अन्वर्थम् ।
 </details>
 
+<details><summary>भारुचिः (En - GPT 6.2 Sol.)</summary>
+
+This is to be understood from the context as said by way of an explanatory statement praising the region. The same is to be understood in the following verses. Since this is named in the middle of the section describing excellent regions, the designation Madhyadeśa, Middle Country, is to be regarded as significant.
+</details>
+
 <details><summary>सर्वज्ञानारायणः (मन्वर्थनिबन्धः)</summary>
 
 धर्मप्रसंगेन ततोपकृप्तान्यपि देशान्तराणि निवासार्थंदर्शयति । हिमवदिति । विनशनं यत्र सरस्वती विनष्टा मध्यः पृथिव्याजघनस्थानीयोदेशः ।
@@ -610,6 +635,11 @@ See Comparative notes for [Verse 2.18 (The Practice of Good Men)].
 <details><summary>भारुचिः</summary>
 
 आर्या वर्तन्ते ऽस्मिन्न् इत्य् आर्यसञ्ज्ञयैवं देशस्तुतिः ।
+</details>
+
+<details><summary>भारुचिः (En - GPT 6.2 Sol.)</summary>
+
+Since the Āryas live in it, the region is praised by the very designation Ārya.
 </details>
 
 <details><summary>नन्दनः (नन्दिनी)</summary>
@@ -747,6 +777,11 @@ See Comparative notes for [Verse 2.18 (The Practice of Good Men)].
 <details><summary>भारुचिः</summary>
 
 **म्लेच्छदेश** इत्य् अनधिकृतपुरुषदेशो न यज्ञानाम् अधिकरणत्वम् अर्हतीत्य् अर्थः । एवं च तत्र निवासप्रतिषेधो ऽव्यर्थम् उक्त एव द्रष्टव्यः ।
+</details>
+
+<details><summary>भारुचिः (En - GPT 6.2 Sol.)</summary>
+
+The land of the Mlecchas means the land of persons not eligible for sacrifice. It is not fit to be the locus of sacrifices. Thus the prohibition of residence there, which is already implied, is not to be regarded as purposeless.
 </details>
 
 <details><summary>सर्वज्ञानारायणः (मन्वर्थनिबन्धः)</summary>
@@ -1043,6 +1078,11 @@ Upāvṛt, Sindhu, Sauvīra, these countries are of *mixed origin*.’
 <details><summary>भारुचिः</summary>
 
 देशविदेशविशेषोपवर्णनात् पूर्वस्मिन् पूर्वस्मिन् नियमेन वसेत् । प्रयत्नविशेषात् फलविशेषो दर्शितो यथा स्यात्, अशिष्टदेशत्यागश् च । शूद्रस्यापि द्विजातिशुश्रूषोर् एतद् देशं च निवासनियमः तत्साहचर्याद् अर्थसिद्धः, सत्य् अपि द्विजातिग्रहणे । अयं चास्य तेभ्यो विशेषः । **शूद्रो** **वृत्त्य्**असम्भव**कर्शितो** **यस्मिन् कस्मिन् वा निवसेज्** जीवतश् च शिल्पैर् द्विजातयश् च क्षीणवृत्तयो ऽपि नान्यत्र निवसेयुर् असत्याम् आपदि निवासप्रतिषेधाच् च । वृत्त्यर्थं तेषाम् अन्यदेशगमनं कदाचित् तन् न प्रतिषिध्यते । निवासस् तु नास्ति ।
+</details>
+
+<details><summary>भारुचिः (En - GPT 6.2 Sol.)</summary>
+
+Because of the description of the distinctions between regions and foreign regions, one should reside by rule in each of the earlier regions in preference to the later, so that a distinction of fruit according to the distinction of effort may be shown, and so that uncultivated regions may be abandoned. For a Śūdra who serves the twice-born, the restriction of residence to these regions follows by implication from his association with them, in spite of the explicit mention of the twice-born. The following is his distinction from them: a Śūdra oppressed by the impossibility of obtaining a livelihood may reside in any place and live by crafts. But twice-born men, even when their means of livelihood have failed, should not reside elsewhere when there is no emergency, because residence there is prohibited. Their going to another region at some time for the sake of livelihood is not prohibited. Residence, however, is not permitted.
 </details>
 
 <details><summary>सर्वज्ञानारायणः (मन्वर्थनिबन्धः)</summary>

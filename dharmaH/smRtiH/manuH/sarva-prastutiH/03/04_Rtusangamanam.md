@@ -300,6 +300,29 @@ progeny female, excess of man’s seed makes the progeny male; therefore for inc
 इति । गौतमश् चैवम् एव "प्रसूतिरक्षणम् असङ्करो धर्मः" (ग्ध् ८.३) इत्य् आह । अथ वा पाठान्तरं "**तद्व्रतो रतिकाम्यया**" तस्य एव नात्मनः । अथ वोभयसम्बन्धी । **तच्**छब्दो वचनीयः । तद्व्रतस् तद्रतिकाम्यया । त्रिष्व् अपि पाठेषु भार्याप्रयुक्तस्य प्रवृत्तिर् अनृताव् अपि स्यान् नात्मोपभोगेन, इच्छया । एवम् उत्तरत्रानियमः । ऋतौ त्व् अवश्यं गन्तव्यम् । यावत्प्रजाधर्मसम्पदे पश्चाद् अजातपुत्रः पुत्रार्थनियमतः प्रवर्तेत । जातपुत्रस्य तु द्वितीयादिपुत्रजनने प्रत्यवायः । "कामजान् इतरान् विदुः" (म्ध् ९.१०७) इति लिङ्गाद् अजनने ऽभ्युदयः । "निवृत्तिस् तु महाफला" (म्ध् ५.५६) इति वचनाद् अर्थतो ऽयम् अर्थवादः । "कामजान् इतरान् विदुः" (म्ध् ९.१०७) इति । ततः सर्वदायं नियमो विज्ञेयः । तथा च स्मृत्यन्त्रम् "धर्मप्रजासम्पन्ने दारेनान्यां कुर्वीत" इति ।
 </details>
 
+<details><summary>भारुचिः (En - GPT 6.2 Sol.)</summary>
+
+The fertile period, to be stated subsequently, is the time capable of producing conception, designated as ten nights after the exceptions have been made [the wording is uncertain]. Approaching during the fertile period is his habitual course [uncertain]; one who is so disposed is an ṛtukālābhigāmin, just as one is termed a person who habitually sleeps on the ground [the analogy is damaged]. “He should be” means he should become such. Is this an exclusionary enumeration, intended to prohibit [approaching at other times than] the fertile period? No, he says. What then? A restrictive rule. What is the difference between these two? An exclusionary enumeration (parisaṃkhyā) is intended to exclude another alternative. An injunction (vidhi) establishes what is not already established. A restrictive rule (niyama), however, prescribes an act already available by implication. In consequence it also produces exclusion of another alternative; in the event of transgression there is a fault, because of the Smṛti prescribing expiation, as in the case of due observance of appointment [niyoga]. For he will say, “नियुक्तस् तु यथान्यायम्” — “But one who has been duly appointed” (5.35, as cited), and the like.
+
+“And he may approach her except on the sacred days”: this is another sentence, properly undertaken, because of the difference in meaning. If “He should approach except on the sacred days” were one sentence, there would be no such difference in meaning. Consequently the restrictive rule concerning what is already available by implication is appropriate, and abstention [at other times] is understood here. Again, “He should remain devoted to his own wife”: this prohibits approaching another's wife, which would otherwise be available by implication. Thus, because of the difference in meaning, this is another sentence. “Always” applies to both. How? Even if, for a man whose son has been born, there is the explanatory condemnation of the birth of a second and subsequent sons, “कामजान् इतरान् विदुः” — “They know the others to be born of desire” (9.107), nevertheless even one to whom a son has been born should be devoted to his own wife. So the mantra says, “दशास्यां पुत्रान् आधेहि पतिम् एकादशं कृधि” — “Place ten sons in her; make her husband the eleventh.” One should always abstain from another's wife, even with reference to the alternative of appointment of a widow [the next quoted expression is damaged]. Another says that approaching during the fertile period is proper only with the wife of the same jāti, the same varṇa, because the intended purpose is possible with her. With the others it is as appropriate. Whether this is reasonable is to be considered.
+
+Now he excludes, by “except on the sacred days,” the times of approaching which would be included within the ten nights of the fertile period by the preceding rule [the number or term saptakāla in the transcript is uncertain]. He will say:
+
+अमावास्याम् अष्टमीं च पौर्णमासीं चतुर्दशीम् ।  
+ब्रह्मचारी भवेन् नित्यम् अप्य् ऋतौ स्नातको द्विजः॥
+
+On the new moon, the eighth day, the full moon and the fourteenth day, the twice-born snātaka should always observe continence, even during the fertile period. (4.128)
+
+Would there not then be the fault of repetition? We shall show there how the two are not repetitions of each other. And it is repeated here with a view to the latter statement. “And he may approach her except on the sacred days,” even outside the fertile period, as is understood from the purpose of undertaking this statement. Objection: since this has an observable purpose, and since such a purpose is possible, why undertake the statement? In the absence of a separate undertaking, let “And he may approach her except on the sacred days” be a single sentence with the previous words; there is no purpose in two sentences. [The following argument concerning the two undertakings, despite their connection with the purpose of offspring, is damaged.] The words to be supplied are “having become one who observes that vow, he may approach her.” What is the vow? The intention not directed toward another person is that vow. He whose vow is that vow is tadvrata. By the analogy of uṣṭramukha [a compound in which a constituent is elided], one occurrence of the word vrata is elided. Or he whose vow relates to her is tadvrata, one whose vow is to protect her. He becomes such if he approaches her at will out of the desire [to satisfy her], not out of desire for his own enjoyment, but in conformity with his wife's wishes. The vowel a here is to be understood as due to the continuous text [the reading aratikāmyayā is uncertain]. Thus by restraining his mind so as not to obstruct her pleasure he becomes one who observes that vow. Accordingly he will say:
+
+स्वां प्रसूतिं चरित्रं च कुलम् आत्मानम् एव च ।  
+स्वं च धर्मं प्रयत्नेन जायां रक्षण् हि रक्षति ॥
+
+By carefully protecting his wife he protects his offspring, his conduct, his family, himself and his own dharma. (9.7)
+
+Gautama likewise says, “प्रसूतिरक्षणम् असंकरो धर्मः” — “Protection of offspring, the prevention of intermixture, is dharma” (8.3, as cited). Alternatively the variant is “तद्व्रतो रतिकाम्यया,” meaning for her pleasure alone, not his own. Or the pronoun relating to both should be expressed: tadvratas tadratikāmyayā [observing the vow relating to her, out of desire for her pleasure]. In all three readings it is when impelled by his wife that he may proceed even outside the fertile period, not out of desire for his own enjoyment. Thus in the latter case there is no obligation; during the fertile period, however, he must approach her until the attainment of offspring and dharma. [The subsequent words about the man who has not yet begotten a son are uncertain.] The man who has no son should proceed under the restriction that it is for a son. But for the man to whom a son has been born, there is fault in the birth of a second or later son [on one interpretation], as indicated by “They know the others to be born of desire” (9.107); from not begetting further offspring there is prosperity, in accordance with “Abstention, however, has great fruit” (5.56). In this sense “They know the others to be born of desire” is an explanatory statement. Therefore this restriction is to be understood at all times. Another Smṛti likewise says, “धर्मप्रजासंपन्ने दारे नान्यां कुर्वीत” — “When dharma and offspring have been attained with his wife, he should not take another.” [Restored the negative and word division from context.]
+</details>
+
 <details><summary>सर्वज्ञानारायणः (मन्वर्थनिबन्धः)</summary>
 
 ऋतुकालमात्राभिगमने चेत्यसंपत्तौ स्वदारनिरतैति पक्षान्तरम् । तत्र च पर्ववर्जमिति विशेषौक्तः । तद्व्रतः पर्ववर्जंस्वदारगमनमात्रगृहीतव्रतः रतिकाम्यया स्वस्य भोगाथितया नतु तद्धर्मलाभस्तत्रेत्यर्थः ।
@@ -395,6 +418,11 @@ See Comparative notes for [Verse 3.45].
 <details><summary>भारुचिः</summary>
 
 **स्वाभाविको** नाम **ऋतुः स्त्रीणां** यो न द्रव्यरागरोगैः (?) प्रवर्तते चतुर्भिर् इतरैः प्रथमैर् अशुचिभिः सार्धं सद्विगर्हितैर् इति निन्दार्थवादो निवृत्त्यर्थः ।
+</details>
+
+<details><summary>भारुचिः (En - GPT 6.2 Sol.)</summary>
+
+The natural fertile period of women is that which is not brought about by substances, passion or disease [the compound is uncertain]. Together with the other four, the first ones which are impure and condemned by the good [the missing or displaced portion of the verse is presupposed here], this is an explanatory condemnation for the purpose of abstention.
 </details>
 
 <details><summary>सर्वज्ञानारायणः (मन्वर्थनिबन्धः)</summary>
@@ -493,6 +521,11 @@ See Comparative notes for [Verse 3.45].
 तासां <u>षण्णितद</u> (?) षोषश प्रशस्ताः ऋतुदर्शनात् प्रभृति । एकादशीत्रयोदश्यौ विज्ञेयौ । न चन्द्रतिथयस् तु **दश प्रशस्तास्** **तासाम्** ।
 </details>
 
+<details><summary>भारुचिः (En - GPT 6.2 Sol.)</summary>
+
+Of those sixteen [the first words are corrupt], the reckoning begins from the appearance of menstruation. The eleventh and thirteenth should be understood on that basis, not as lunar dates. Ten of them are commended.
+</details>
+
 <details><summary>सर्वज्ञानारायणः (मन्वर्थनिबन्धः)</summary>
 
 एकादशीत्रयोदशीति षोडशदिनसमुदायापेक्षया । प्रशस्ताअनिन्दिताः ।
@@ -587,6 +620,11 @@ See Comparative notes for [Verse 3.45].
 <details><summary>भारुचिः</summary>
 
 जातपुत्रः श्रौतधर्माधिकारार्थम् आत्मसंस्कारार्थं चायं तावत् सर्गः (?) । परस्य त्व् अपवादार्थः ।
+</details>
+
+<details><summary>भारुचिः (En - GPT 6.2 Sol.)</summary>
+
+This provision [concerning the birth of a son] is first for eligibility in the duties of Śruti and for the consecration of oneself [the expression sarga is uncertain]. The following is meant as an exception to it:
 </details>
 
 <details><summary>सर्वज्ञानारायणः (मन्वर्थनिबन्धः)</summary>
@@ -706,6 +744,11 @@ See Comparative notes for [Verse 3.45].
 **पुमान् भवति** कदाचित् स्त्री काले ऽपि यदा पुंसः शुक्लं पुंसः स्त्रीबीजात् । एवं **स्त्री** कदाचित् **भवति** पुरुषकाले ऽपि युग्माच् **चाधिके** स्त्रीबीजं पुरुषबीजात् । कथम् एतद् गम्यते । स्त्रीपुरुषजन्मकालो वायम् आरम्भसामर्थ्ये स्याद् अस्य **समे** **ऽपुमान्**, भिन्ने स्त्रीपुरुषबीजे **[११८]** वायुना यदि युग्मा यद्य् अयुग्मा तिथिः पुंस्त्रियो[र्] वा विषमभेदे युगपत् समबीजभेदे वा स्त्रियौ पुरुषौ वा भवतो दैवनिपातसामर्थ्यात् । **क्षीणे ऽल्प** इत्य् उभयस्मिन् अल्प इत्यर्थः । अयं चेद् ऋशो (?) निर्देशो ऽनुष्टुप्छन्दोऽनुविधानेन **विपर्ययो** नपुंसकजन्मोक्तानुवादः अभावो वा । गर्भस्य विपर्यायो ऽथ वा क्षीणे परिमाणतो ऽल्पसारत इति । इदानीं द्वितीयस्मृत्युपन्यासः "प्रशस्ता दश रात्रयः" (म्ध् ३.४७) इत्य् अस्याः क्रियते ।
 </details>
 
+<details><summary>भारुचिः (En - GPT 6.2 Sol.)</summary>
+
+Sometimes a male is born even at the time for a female, when the man's seed exceeds the woman's seed. Similarly a female sometimes is born even at the time for a male, on an even night, when the woman's seed exceeds the man's seed. How is this understood? From the purpose of undertaking this rule relating to the time of the birth of a female or male. “When equal, one who is not male”: if the male and female seeds are divided by wind, whether the date be even or odd, through an unequal division there are a male and female together, or through an equal division of the seed there may be two females or two males, by the force of an occurrence due to destiny. “Diminished and scanty” means that both are scanty. Such an expression is employed in conformity with the anuṣṭubh metre [uncertain]. “The contrary result” is a restatement of the birth of one who is not male, or it means absence of conception. Alternatively, the reverse condition of the embryo occurs when the seed is diminished in quantity and scanty in essence. Now a second Smṛti is introduced in relation to “The ten nights are commended” (3.47):
+</details>
+
 <details><summary>सर्वज्ञानारायणः (मन्वर्थनिबन्धः)</summary>
 
 अत्र व्यभिचारोदृश्यतेतेन तत्र कारणमाह पुमानिति । स्त्रियाः शुक्रे शोणितांगते । समे ऽपुमान्नपुंसकम् । पुंस्त्रियौ यमौ । एतच्चोभयोरतितिव्रद्वह्वशुक्रत्वेपि तदपेक्षया पुंसोधिकाशुक्रत्वेपुमांसौ । स्त्रियाअधिकशुक्रत्वे स्त्रियावित्यपि ग्राह्यम् । क्षीणेनयोः शुक्ररोगादिना क्षीणे स्वभावतोवाल्पे विपर्ययोऽपत्यानुपत्तिः ।
@@ -800,6 +843,22 @@ See Comparative notes for [Verse 3.45].
 > ब्रह्मचार्य् एव भवति यत्र तत्राश्रमे वसन् ॥ इति ।
 
 अर्थं चान्यतैवाचक्षते । याप्य् अन्या शवजननादिरात्रयस् ताः सर्वग्रहणेन गृह्यन्ते (?) । निगमनं चैतत् । षण्णां प्रतिषेधार्थम् । इदं न्याय्यम् वेति (?) विचारणीयम् । विवाहसम्बन्धेनेदम् अधुनोच्यते तद्गतम् ।
+</details>
+
+<details><summary>भारुचिः (En - GPT 6.2 Sol.)</summary>
+
+On the six condemned nights and on eight nights of those not condemned, whichever they may be, [either in sequence or otherwise — uncertain], his eligibility to approach on all the nights is prohibited by this rule. It follows by implication that even approaching on the remaining two nights, he is indeed a brahmacārin. “In whatever āśrama he dwells”: even a husband who has attained a state other than that of the householder. An objection: in the event of the fault of interruption of the lineage of a qualified son already born [lacuna of eleven syllables], or in the case of one who has a son, owing to the absence of an observed act, or under the alternative of appointment of a widow, by the śāstra [the citation is damaged, possibly 8.170 according to the editor], at the direction of an elder, one who has restrained himself like Vyāsa, approaching her for the sake of a son, is indeed a brahmacārin, even if he dwells in another āśrama: so some say. But both these interpretations are wrong, because complete brahmacarya is prescribed in those āśramas, as in “एवं युक्तो ब्रह्मलोकम् अवाप्नोति जितेन्द्रियः” — “Thus disciplined and having conquered his senses, he attains the world of Brahman,” and because a particular expiation is prescribed for deviation from it. Consequently this is intended as praise of approaching on two nights. How? This time of approaching is so highly commended that even the brahmacarya of a man observing absolute continence, dwelling in another āśrama, is said not to be broken by approaching at that time. Thus the statement concerning brahmacarya is construed consistently with the topic, and the contradiction with another śāstra is [only apparent]. Some explain “in whatever āśrama he dwells” as “being situated in whichever varṇa, while dwelling in the householder's āśrama,” and say that he is always such. This is an explanation of persons who do not know how to construe the sentence; it should [not] be regarded as authoritative [read anādaraṇīyam for andaraṇīyam in context]. The variant “निन्द्यास्व् अष्टासु वान्यासु” — “On the condemned nights or eight others” — is not that of the seers, because it would have the fault of setting aside the teaching of continence on the sacred days.
+
+Thus, of the ten nights, eight may be given up as desired and two retained. Even of those two, one is for one desiring a son, and the other for one desiring a daughter, [the following words regarding the implied intention are damaged]. The instruction is proper for one desiring a daughter also, since the śāstra prescribes the giving of her and the like, and there is a great fruit in giving a daughter, [compared with a sacrifice such as the Viśvajit; uncertain]. As in the words, “नाग्निचिन् नरके याति न सत्पुत्रो न कन्यदः” — “Neither one who has built up the fire, nor one who has a good son, nor one who gives a daughter goes to hell.” And in the Upaniṣads of the Vājasaneyins a rite is taught for one desiring a daughter. An objection: the rite would not have been taught if there were a statement that the birth of a daughter is undesirable. When there is no contradiction, the statement is proper. Otherwise in this śāstra he would not mention ten nights, but would state merely those intended for one desiring a son. In the absence of a son, men will cross over [from the lower destination] through a daughter. Accordingly he will praise the son of an appointed daughter: even the daughter's son delivers him hereafter, as he would [be delivered through his own son; the exact citation is damaged]. Thus the rule regarding giving a daughter and the like would otherwise be merely occasional. Therefore proceeding for the sake of a daughter also is for dharma. Accordingly the two nights are permitted also for the purpose of offspring. It is not only one night that is permitted for the sake of a son, since both are heard [in the text; the distinction is uncertain]. There is, however, this difference: by reason of the competence for dharma of one to whom a son has been born, and the capacity for his own eligibility [in ritual], and because the birth of a son is connected in many ways with these matters, it is proper that first he should proceed obligatorily for the sake of a son. Though there is a restriction regarding a son, proceeding for the sake of a daughter also is accepted, as has been said.
+
+Some say that this is not a distinct Smṛti, but means “ten or two nights,” and accordingly construe it as one sentence, one of the ten, whichever it be [the wording is damaged]. This is incorrect. In the absence of a difference of sentences the commendation “Ten nights are commended” (3.47) would be inappropriate. Therefore these are two Smṛtis. How? Because of a distinction of sentences: either ten are commended, or two are more highly commended, owing to the force of self-restraint. Thus the first Smṛti is for a man whose purpose is not accomplished; the repeated statement should be understood for a man whose purpose has been accomplished. Others read this verse differently:
+
+निन्द्यास्व् एव तु सर्वासु स्त्रियो रात्रिषु वर्जयन् ।  
+ब्रह्मचार्य् एव भवति यत्र तत्राश्रमे वसन् ॥ इति ।
+
+Abstaining from women on all the condemned nights alone, one indeed becomes a brahmacārin in whatever āśrama one dwells.
+
+And they explain the meaning differently: whatever other nights there are, such as nights following death or birth, are included by the word “all.” This is a conclusion intended to prohibit the six nights. Whether this is reasonable should be considered. The following matter connected with marriage is now stated:
 </details>
 
 <details><summary>नन्दनः (नन्दिनी)</summary>

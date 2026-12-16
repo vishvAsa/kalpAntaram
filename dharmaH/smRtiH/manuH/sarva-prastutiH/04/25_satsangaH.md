@@ -89,6 +89,11 @@ It is quoted in *Saṃskāramayūkha* (p. 75);—and in *Smṛticandrikā* (Sa�
 न केवलं विशिष्टप्रतिग्रहीतृभिर् एव पुरुषैः स्नातकस्य सम्बन्धो ऽपेक्षितव्यः । किं तर्हि । सर्वसम्बन्धा यौनादयः सर्वेषाम् एवैतेषाम् उत्कर्षानिमित्तत्वाद् अविशेषवचनेष्व् एह (?) एकजातेन चैतद् अभिजनादिगुणसम्पदोत्तमार्थं विज्ञेयम् । तदभावे तु समैर् अपि स्यान् न त्व् आपद्य् अपि हीनैः । तथा च सतीदं युक्तम् अत्र प्रशंसावचनम् ।
 </details>
 
+<details><summary>भारुचिः (En - GPT 6.2 Sol.)</summary>
+
+It is not merely a connection with men who are particularly worthy recipients of gifts that is to be sought by a snātaka. Rather, all connections, those through marriage and the rest; since all of these are causes of excellence, where the statement is general [the following words are uncertain], and within the same birth-group, this is to be understood as referring to superiority in the possession of qualities such as lineage. In the absence of such persons, connections may be formed even with equals, but not with inferior persons even in distress. Thus the following statement of praise is appropriate here.
+</details>
+
 <details><summary>सर्वज्ञानारायणः (मन्वर्थनिबन्धः)</summary>
 
 सबन्धान्विवाहायाजनमैत्र्यादीन् ।
@@ -159,6 +164,11 @@ Having recourse to superior kinds of people, and avoiding the inferior kinds, th
 <details><summary>भारुचिः</summary>
 
 एवं च संसर्गाश्रिततया –
+</details>
+
+<details><summary>भारुचिः (En - GPT 6.2 Sol.)</summary>
+
+Thus, on account of dependence upon association:
 </details>
 
 <details><summary>सर्वज्ञानारायणः (मन्वर्थनिबन्धः)</summary>
@@ -243,6 +253,18 @@ He who acts resolutely, is gentle and tolerant, who does not associate with pers
 > तस्य न्यासो (?) भरत्य् एनं तस्मात् कल्याणम् आचरेत् ॥
 
 शिष्टकरणशीलो वा दिष्टकारीति पाठान्तरव्याख्या । इदानीं सद्भिः सह सर्वसम्बन्धोपदेशाद् अनापद्य् असत्प्रतिग्रहो न प्राप्तः इष्यते । यः (?) स्याद् इत्य् आरम्भः ।
+</details>
+
+<details><summary>भारुचिः (En - GPT 6.2 Sol.)</summary>
+
+Through [good] association, the firmness in action of the snātaka is stated as connected with a particular fruit. Accordingly Vyāsa:
+
+कर्मणा मनसा वाचा यद् अभीक्ष्णं विषेवते ।  
+तस्य न्यासो भरत्य् एनं तस्मात् कल्याणम् आचरेत् ॥
+
+Whatever one constantly practices by action, mind and speech, the impression of it supports him [reading corrupt]; therefore he should practice what is good.
+
+Or, according to the alternative reading, diṣṭakārī means one who habitually does the acts of the cultivated. Now, from the teaching of all connections with good men, acceptance of improper gifts in the absence of distress would not be established, although it is desired [in certain cases]. Hence the undertaking of the following.
 </details>
 
 <details><summary>सर्वज्ञानारायणः (मन्वर्थनिबन्धः)</summary>

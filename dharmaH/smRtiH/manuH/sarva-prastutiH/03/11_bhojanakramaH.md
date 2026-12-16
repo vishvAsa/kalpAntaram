@@ -76,6 +76,11 @@ may arrive at the time.’
 सम्प्रीत्या कारणेनापि ज्ञातीनां भार्याभोजनकालोपदेशस् तद् अपि विद्यागुरोस् तु नोच्यते । भोजनकालस्वातन्त्र्यात् तस्योत्तमत्वाच् च उत्तमस्य । यथोक्तम् (?) "उत्तमेषूत्तमं कुर्यात्" (म्ध् ३.१०७) इति ।
 </details>
 
+<details><summary>भारुचिः (En - GPT 6.2 Sol.)</summary>
+
+Even when affection is the cause [of their coming], for kinsmen also the time of the meal of his wife is prescribed. But the time is not stated for the teacher of knowledge, because he has independence concerning the time of his meal and because the most excellent person is superior, as stated: “He should provide the best for those of superior standing” (3.107).
+</details>
+
 <details><summary>सर्वज्ञानारायणः (मन्वर्थनिबन्धः)</summary>
 
 सख्यादीन्पूर्वोंक्तांत्सत्कृत्य संस्कृत्य भार्यया परिवेषणकर्च्या ।
@@ -200,6 +205,11 @@ relations, paternal and maternal, and also persons seeking for food, he shall fe
 तस्यायं नियमव्यतिक्रमदोषः स्मर्यते । तथा च निन्दावचनम् इदम् ।
 </details>
 
+<details><summary>भारुचिः (En - GPT 6.2 Sol.)</summary>
+
+When those newly married women and the others desire food, they are fed immediately afterwards. When they do not desire it, or in their absence, the boys and the others may eat as they wish.
+</details>
+
 <details><summary>सर्वज्ञानारायणः (मन्वर्थनिबन्धः)</summary>
 
 स्ववासिनी दत्ता वा स्त्री पितृगृहस्थास्वेषु ज्ञातिषु वसतीति । कुमाराः पञ्चवर्षन्यूनाः । अन्वगये । याज्ञवल्क्ये बालादीन्भोजयित्वातिथिभोजनोक्तेः । क्वचिदयद्वेत्येव पाठः ।
@@ -291,6 +301,17 @@ been fed, he eats sin, and after death, he goes to hell and is born as a feeder 
 <details><summary>भारुचिः</summary>
 
 यथा कथञ्चित् प्रतिषिद्धार्थं निन्देयम्, न निवृत्त्यर्था । स च पुरुषार्थ इत्य् अतो युक्तो ऽयम् उपदेशस् तत्सिद्धये ।
+</details>
+
+<details><summary>भारुचिः (En - GPT 6.2 Sol.)</summary>
+
+The following fault due to transgression of the rule is declared for him. Accordingly this is a statement of condemnation:
+
+स भुञ्जानो न जानाति श्वगृध्रैर् जग्धिम् आत्मनः ॥ ३.११५ ॥
+
+While eating, he does not know that he himself will be eaten by dogs and vultures.
+
+In some manner this condemnation is for the sake of the matter prohibited [the distinction regarding abstention is unclear]. And that is a human purpose; therefore the instruction is appropriate for its accomplishment.
 </details>
 
 <details><summary>सर्वज्ञानारायणः (मन्वर्थनिबन्धः)</summary>
@@ -385,6 +406,11 @@ rest.’
 <details><summary>भारुचिः</summary>
 
 स्वे गर्भदासादयः । भृत्यवेतनिनः चोद्यन्ते । कस्य पुनर् हेतोः । गृहस्थस्य इयान् आत्मसंयमोपदेशो महता प्रकरणेन क्रियत इत्य् उच्यते । कथम् । नायम् एवात्मसंयमज्ञः प्रयत्नेन ।
+</details>
+
+<details><summary>भारुचिः (En - GPT 6.2 Sol.)</summary>
+
+“His own people” are those born in his household, such as slaves by birth; dependants are those receiving wages [the following word codyante is uncertain]. For what reason is so great an instruction in the self-restraint of the householder given by means of an extensive section? It is stated: how? [The next words are damaged, referring to knowledge of self-restraint and effort.]
 </details>
 
 <details><summary>सर्वज्ञानारायणः (मन्वर्थनिबन्धः)</summary>
@@ -499,6 +525,11 @@ gods, the dependents, the parents and the teacher; such is the prescribed law.�
 <details><summary>भारुचिः</summary>
 
 पूवश्लोकोक्तम् अप्य् एतत् गृहस्थस्य पश्चाद् भोजनं पुनर् उच्यते । कथं नामायं प्रोषितो ऽपि सन् तस्मिन् काले भुञ्जानो लुप्तपञ्चमहायज्ञः स्यात् । अथ वा प्रकरणोपसंहारार्थो ऽयं श्लोकः । पूर्वस् त्व् अवशिष्टभोजनार्थः । एवं च सत्य् एतं निन्दावचनम् अशेषं प्रकरणोपसंहारापेक्षं न्याय्यम् ।
+</details>
+
+<details><summary>भारुचिः (En - GPT 6.2 Sol.)</summary>
+
+Although the householder's eating afterwards has been stated in the previous verse, it is stated again. How may it be that, even when away from home and eating at that time, he is one whose five great sacrifices have lapsed? [The rhetorical question is uncertain.] Or this verse is intended to conclude the section, whereas the previous verse was intended to prescribe eating the remainder. Thus the following statement of condemnation is appropriate in relation to the conclusion of the entire section:
 </details>
 
 <details><summary>सर्वज्ञानारायणः (मन्वर्थनिबन्धः)</summary>
@@ -622,6 +653,11 @@ without having repeated mantras, eats pus and blood; he who eats without having 
 <details><summary>भारुचिः</summary>
 
 अतिथिपक्षप्रकरणे चेदम् अत्यन्तविशिष्टपूजासाधनं केषाञ्चिद् अपूज्यानाम् अभिधीयते ।
+</details>
+
+<details><summary>भारुचिः (En - GPT 6.2 Sol.)</summary>
+
+In the section concerning the treatment of guests, the following means of exceptionally distinguished honour for some persons not [technically] treated as guests is stated:
 </details>
 
 <details><summary>सर्वज्ञानारायणः (मन्वर्थनिबन्धः)</summary>

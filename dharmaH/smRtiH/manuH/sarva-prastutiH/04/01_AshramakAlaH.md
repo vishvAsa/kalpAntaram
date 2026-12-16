@@ -14,6 +14,11 @@ title = "०१ आश्रमकालः"
 
 चतुर्थमायुषो भागमाद्यमित्युक्तं ब्रह्मचर्यकालोपलक्षणार्थम्, अनियतपरिमाणत्वादायुषश्चतुर्थभागस्य दुर्ज्ञानत्वात् । न च **“शतायुर्वैपुरुषः”**इति श्रुतेः पञ्चविंशतिवर्षपरत्वम्, षट्त्रिंशदाब्दिकं ब्रह्मचर्यमित्यादिविरोधात् तस्मात् आश्रमसमुच्चयपक्षमाश्रितो ब्राह्मण उक्तब्रह्मचर्यकालं जन्मापेक्षाद्यं यथाशक्ति गुरुकुले स्थित्वा द्वितीयमायुषश्चतुर्थभागं गृहस्थाश्रममनुतिष्ठेत् । **“गृहस्थस्तु यदा पश्येत्”** (म. स्मृ. ६-२) इत्यनियतत्वाद् द्वितीयमायुषो भागमित्यपि गार्हस्थ्यकालपरमेव ॥१॥
 </details>
+
+<details><summary>भारुचिः - अवतारिका (En - GPT 6.2 Sol.)</summary>
+
+Adopting the view that the stages of life are to be combined successively, he divides the lifespan of a man who follows the stages of life into four parts and states the following.
+</details>
 </details>
 
 <details open><summary>विश्वास-प्रस्तुतिः - ४.१ चतुर्थम् आयुषो</summary>
@@ -81,6 +86,11 @@ Do. (12.243.1).—‘During the second quarter of his life, the householder shal
 <details><summary>भारुचिः</summary>
 
 ब्रह्मचर्यकालस्य विहितत्वात् "**चतुर्थम् आयुषो भागम्**" इत्य् एतद् उत्तरविवक्षार्थम् उद्दिष्टसङ्कीर्तनम् । एतेन द्वितीयभागो व्याख्यातः । "गृहे वसेद् द्विजः" इत्य् अनेन तृतीयाध्यायविहितस्य पञ्चमहायज्ञादेः कर्मणो ऽनुष्ठानम् उच्यते । तच् च पुनर् अनुष्ठानं कर्मणो वित्तसाधनं यस्माद् अर्थवृत्तिनियमशास्त्रम् इदं प्रक्रियते ।
+</details>
+
+<details><summary>भारुचिः (En - GPT 6.2 Sol.)</summary>
+
+Since the period of studentship has already been prescribed, the statement “a fourth part of his lifespan” repeats what has been specified for the sake of what is intended subsequently. By this the second part is explained. The expression “the twice-born man should live at home” signifies the performance of rites such as the five great sacrifices prescribed in the third chapter. Since the performance of that rite in turn has wealth as its means, this teaching on the regulation of livelihood is undertaken.
 </details>
 
 <details><summary>सर्वज्ञानारायणः (मन्वर्थनिबन्धः)</summary>

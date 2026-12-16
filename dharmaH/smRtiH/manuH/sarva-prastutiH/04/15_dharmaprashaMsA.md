@@ -65,6 +65,11 @@ Such a man does not obtain happiness in this world.—(170).
 शास्त्रव्यवस्थाभङ्गरूपे । कस्य हेतोः –
 </details>
 
+<details><summary>भारुचिः (En - GPT 6.2 Sol.)</summary>
+
+This being so:
+</details>
+
 <details><summary>राघवानन्दः (मन्वर्थचन्द्रिका)</summary>
 
 ( ४ ) राघववानन्दः । हिंसाप्रकरणमुपसंहरति नेति । असृगिति द्वितीयान्तम् ।
@@ -148,6 +153,11 @@ This verse is quoted in *Vīramitrodaya* (Paribhāṣā, p. 68), which adds the 
 > **कर्तुर् मूलानि कृन्तति ॥ ४.१७२ ॥[१९४]**  
 
 मूलकर्तनं गुणवादो ऽतिशयार्थः । कर्तारम् अपुनर्भावं नयति । एवं च सति –
+</details>
+
+<details><summary>भारुचिः (En - GPT 6.2 Sol.)</summary>
+
+“By dharma,” in the form of the established rule, known as restraint of oneself. “Upon adharma,” which consists in violating the established rule of the treatise. For what reason? “Seeing the downfall of sinful men devoid of dharma.” This is visible, and [what is] unseen is known from the treatise. What is the cause? Because:
 </details>
 
 <details><summary>सर्वज्ञानारायणः (मन्वर्थनिबन्धः)</summary>
@@ -252,6 +262,11 @@ taken as an example *per* similarity, then it means ‘earth’,—the earth doe
 शास्त्रेणानियमितकालपरिपाकत्वाच्छुभाशुभकर्मणां नाधर्मोऽनुतिष्ठतः तत्काल एवं फलति । गौरिवेह भूमिपक्षे साधर्म्यदृष्टान्तः । यथा भूमिरुप्तबीजमात्रा तदैव प्रचुरपचेलिमफलव्रीहिस्तबकसंव-लिता न भवति किंतु नियमफलपाकसमयमासाद्य ।पशुपक्षे वैधर्म्यदृष्टान्तः । यथा गौः पशुर्वाहदोह्नाभ्यां सद्यः फलति नैवमधर्मः, किंतु क्रमेणावर्तमानः फलोन्मुखीभवन्नधर्मकर्तुर्मूलानि छिनत्ति ।मूलच्छेदेन सर्वनाशो लक्ष्यते । देहधनाद्यन्वितो नश्यति ॥१७२॥
 </details>
 
+<details><summary>भारुचिः (En - GPT 6.2 Sol.)</summary>
+
+A cow, or [the earth] like a horned cow [the phrase is corrupt]. The illustration is to be expressed through similarity and dissimilarity, for the establishment of the matter at hand. “Gradually recurring”: its effect comes into being with regard to place, time and the other causes [read kāraṇādi]. “Cuts the roots of its performer”: cutting the roots is a figurative expression to indicate the extremity of the result. It leads its performer to a state from which there is no return. This being so:
+</details>
+
 <details><summary>सर्वज्ञानारायणः (मन्वर्थनिबन्धः)</summary>
 
 सद्यस्तत्क्षणादेव यथागौर्दुग्धंफलति न तथा अधर्मः आवर्त्यमानः पुनः पुनः क्रियमाणः मूलानिभोगस्य साधनानि कर्माणि कृन्तति छिनत्ति तच्छेदानन्तरंतु स्वफलंदुःखंकरोतीत्यपि द्रष्टव्यम् ।
@@ -347,6 +362,11 @@ This verse is quoted in *Vīramitrodaya* (Paribhāṣā, p. 68)—which adds ‘
 धर्माधर्मव्यवस्थाप्रामाण्यवच्छास्त्रस्य तत्प्रामाण्यात् । तथा च लोकवादः – अनुमानं चायुर्वेदशास्त्रतः लोकतश् च वचनीयः । मूलविनाशश् च व्याख्यातः पूर्वश्लोके ।
 </details>
 
+<details><summary>भारुचिः (En - GPT 6.2 Sol.)</summary>
+
+From not observing the result here, the undesirable act is not to be regarded as fruitless [conjectural reading]. Rather, through the enjoyment of undesirable fruits in his sons and grandsons the undesirable act gradually ripens. This is an explanatory statement, because otherwise there would follow the fault of obtaining what one has not done and destruction of what one has done, and contradiction with the treatise. By showing the connection of sons and the rest with undesirable fruit, this is a deterrent for the sake of abstaining from what should not be done. Accordingly one should not act, disregarding the treatise, by violating its established rule. For the violation of the established rule, which inheres principally in the self of the performer [the following statement concerning growth and impossibility of its effect is corrupt]. The word tāvat is to be explained with the expectancy indicated by a movement of the head [uncertain].
+</details>
+
 <details><summary>राघवानन्दः (मन्वर्थचन्द्रिका)</summary>
 
 कर्तर्यदृश्यमानमपि कृतं पुत्रादिषु फलतीत्याह यदीति अवश्यमेव भोक्तव्यंकृतंकर्म शुभाशुभमितिसमरणात्नात्मनि तच्छरीरावच्छेदेन फलति चेत्पुत्रपौत्रादिरूपशरीरप्राप्तावपि फलति । वाचनिकातिरिक्तफलस्यान्यत्रासंभवात् । न चैतद्वचनंव्यर्थमर्थवादेनाप्युपपत्तेः अतएव प्रियेषुस्वेषु सुकृतमप्रियेषु तु दुष्कृतमित्याद्यपि स्तुतिवादोहानौतूपायनमित्यादिसूत्रेणिरर्टङ्कः ।
@@ -418,6 +438,11 @@ For these reasons, righteousness should not be forsaken.—(1 74).
 <details><summary>गोविन्दराजः</summary>
 
 **अधर्मेनेति । अधर्मेण **परस्वहरणादिना सम्प्रति धनवृद्ध्यादियुक्तो भवति । तदनन्तरं तद्धनाद्युपभोगद्वारेण सुखान्य् अनुभवति, तदनुभावाच् च सुखित्वादिना शत्रून् अभिभवति, ततो ऽस्मिन्न् एव जन्मनि सर्वनाशं नश्यति मृतो वा अपुनर्भवं नरकम् उपैति ॥ ४.१७४ ॥
+</details>
+
+<details><summary>भारुचिः (En - GPT 6.2 Sol.)</summary>
+
+“Then sees good things”: his personal activity not being obstructed, according to the purpose, by the nature of things. “Then conquers his rivals”: he attains the second human end, cessation of evil arising from his prosperity, from the direct perception of that inherent nature. After the time of his death [the following occurs]. “But perishes together with his roots”: just as the distinction of dharma and adharma is authoritative, so is that [result] because of the authority of the treatise. Accordingly an everyday saying and an inference from the treatise on medicine and from the world are to be stated. The destruction of the roots was explained in the preceding verse.
 </details>
 
 <details><summary>सर्वज्ञानारायणः (मन्वर्थनिबन्धः)</summary>
@@ -524,6 +549,11 @@ generative organ, the stomach, the hands, the feet, speech and eyes. He shall be
 <details><summary>भारुचिः</summary>
 
 सर्वस्नातककर्मणाम् उपहारार्थ उक्तानुवादः । "न सीदन्न् अपि धर्मेण मनो ऽधर्मे निवेशयेत्" (म्ध् ४.१७१) इत्य् अत्र श्लोकोपदिष्टः "त्रिवर्ग इति तु स्थित्ः" (म्ध् २.२२४) इति यतस् तदपेक्षय्येदम् उच्यते ।
+</details>
+
+<details><summary>भारुचिः (En - GPT 6.2 Sol.)</summary>
+
+This is a restatement for bringing together all the acts of the snātaka. With reference to what was taught in the verse “even when suffering in the practice of dharma he should not set his mind upon adharma” (4.171), and since “the established view is that it is the three ends” (2.224), the following is said with reference to that.
 </details>
 
 <details><summary>सर्वज्ञानारायणः (मन्वर्थनिबन्धः)</summary>
@@ -641,6 +671,11 @@ trying to attain the other three purposes, and he shall follow the path of liber
 **अर्थकामौ** धर्मानुबन्धिनौ स्याताम् । तेन (तौ?) सत्य् अपि त्रिवर्गपरिग्रहधर्मं चाप्य् असुखोदर्कं वर्जयेद् असुखोदर्कम् असमर्थस्य स्वशरीरोपरोधिनी नेष्यते येन **[१९५]** त्रियात्मयोग्यस्य धनम् अपेक्ष्यते । दृष्टार्थवद् अदृष्टार्थे ऽपि शास्त्रशिष्टत्वाच् च आत्मसंरक्षणस्य लोकसङ्क्रुष्टो धर्मस् तत्सादृश्यवादार्थं यज्ञ[आ]चर्यते ऽथ वा सर्वम् अप्य् एतत् सिद्धम् । लोकसङ्क्रुष्टार्थं तु पुनर् आरभ्यते । स चेद् ज्यायान् गोवधो यथा यज्ञाङ्गप्रतिरोधे वा सोमविक्रयिणं ब्रह्मचर्यपुंश्चल्याक्रोशस् तु प्रतिषिध्यते । विधानसामर्थ्यात् तस्य शुक्ल(?)वचनप्रतिषेधाद् वा न कर्तव्यः । अपरे तु परदारम् उदाहरन्ति सत्यवचने वा प्राणिविनाशं प्रायश्चित्तोपदेशाद् "वाग्देवत्यैस् तु चरुभिः" (म्ध् ८.१०५) इत्येवमादि । एवं च सति –
 </details>
 
+<details><summary>भारुचिः (En - GPT 6.2 Sol.)</summary>
+
+Wealth and desire should be connected with dharma. Thus even though the three ends are accepted, he should abandon dharma that ends in unhappiness. Dharma that impedes his own body when he is incapable is not intended, because wealth appropriate to the three [ends] is required; because self-preservation is taught in the treatise, even in an unseen matter, as it is in a visible matter. Dharma censured by the world [the clause concerning its similarity to dharma and sacrifice is corrupt]. Or all this is already established; the undertaking again is for the sake of the rule concerning what is censured by the world. Is the more serious case the killing of a cow, as when it is an impediment to the accessories of the sacrifice? Or reviling the seller of Soma, and [an expression in the sacrifice concerning] a student and a promiscuous woman, is prohibited. By the implication of the rule, or by the prohibition of [the relevant] speech, it is not to be done. Others cite another man's wife as an example [context uncertain], or the destruction of a living being by speaking the truth, from the teaching of expiation, “with cooked offerings belonging to the deity of speech” (8.105), and the like. This being so:
+</details>
+
 <details><summary>सर्वज्ञानारायणः (मन्वर्थनिबन्धः)</summary>
 
 धर्मवर्जितौ धर्मविरोधिनौ । असुखोदर्कंयावान्धर्मस्तदधिकप्रत्यवायाविनाकृतं यथावातरोगिणौपवासादि तीक्ष्णव्रतानुष्ठानमित्यादि । लोकविक्रुष्टंलोकनिन्दितं । कलियुगेसुराग्रहादि ।
@@ -722,6 +757,11 @@ with his eyes, nor with his limbs; such should be the conduct of the cultured.�
 <details><summary>भारुचिः</summary>
 
 निगदव्याख्यातः श्लोकः । इदम् अन्यत् सद्धर्मप्रतिपत्तये कारणम् अन्धुनोच्यते ।
+</details>
+
+<details><summary>भारुचिः (En - GPT 6.2 Sol.)</summary>
+
+The verse is explained by its wording. Another means for acquiring good dharma is now stated.
 </details>
 
 <details><summary>सर्वज्ञानारायणः (मन्वर्थनिबन्धः)</summary>

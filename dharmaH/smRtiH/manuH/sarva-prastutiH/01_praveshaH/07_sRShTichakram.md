@@ -90,6 +90,11 @@ Of the second half of the verse, two explanations have been mentioned by Medhāt
 परमात्मनः सिसृक्षया ।
 </details>
 
+<details><summary>भारुचिः (En - GPT 6.2 Sol.)</summary>
+
+This statement concerns the creation of composite bodies by Hiraṇyagarbha, awakened after an intermediate dissolution. Or, alternatively, it concerns the Supreme Self immediately after the completion of the period of the great dissolution. Thus he will say, “इत्येषा सृष्टिरादितः — Such is the creation from the beginning” (1.78).
+</details>
+
 <details><summary>राघवानन्दः (मन्वर्थचन्द्रिका)</summary>
 
 अहोरात्रादिपरिमाणफलमाह तस्येति । अहर्निशस्य अहश्चनिशाचेति अहर्निशंतस्य निशायाअन्तैत्यर्थः । प्रतिबुद्धः किंचकारेत्याह प्रतिबुद्धश्चेति । मनोलिङ्गशरीरंतत्तत्प्राण्यदृष्टसंयुक्तं सृजति प्रेरयति पुनर्भोगाय तन्मनोऽकुरुतामन्वीस्यांततआपोजायन्तैति श्रुतेः ।
@@ -166,6 +171,24 @@ about creation in a particular manner;—from out of the ‘Mind’ (*i.e*., the
 <details><summary>गोविन्दराजः</summary>
 
 **मन** इति । तन् **मनः** प्रजापतिसम्बन्धि तदैव स्रष्टुम् इच्छया प्रेर्यमाणं **सृष्टिं कुरुते** ॥ १.७५ ॥
+</details>
+
+<details><summary>भारुचिः (En - GPT 6.2 Sol.)</summary>
+
+**Bhāruci's commentary on the first half**
+
+According to the interpretation referring to Hiraṇyagarbha, mind is his internal organ, which brings about the modification constituting the creation of composite bodies. According to the interpretation referring to the Supreme Self, mind is the first principle, mahat. Thus the Purāṇic authorities say:
+
+बुद्धिर् मनो ऽथ विज्ञानं विकारः प्रथमं तथा ।  
+पर्यायवाचकाः शब्दाः महतः परिकीर्तिताः ॥
+
+“Intellect, mind, consciousness and the first modification are declared to be synonymous expressions for mahat.”
+
+The mind, thus expanded in meaning, modifies the creation of mahat. It is impelled towards its own modification, ahaṃkāra. By what? By the Supreme Self's desire to create.
+
+आकाशं जायते तस्मात् तस्य शब्दं गुणं विदुः ॥ १.७५ ॥
+
+From it arises space; they know sound to be its quality.
 </details>
 
 <details><summary>सर्वज्ञानारायणः (मन्वर्थनिबन्धः)</summary>
@@ -413,6 +436,13 @@ See Comparative notes for [Verse 1.75 (Ākāśa produced out of ‘Mind’)].
 एभिः श्लोकैर् इमां महाभूतसृष्टिं सामान्यत उक्त्वा विशेषतो व्याचष्टे । एकप्रकरणार्थं च त्वन्यन् (?)महदादि तत् सर्वं पुनस् तथैवोत्पद्यत इति द्रष्टव्यम् एवमाद्यं न त्व् असृष्टिप्रक्रियाशेषम् अभिधायेदं प्रक्रिय्[आ]म् अधिकृत्योच्यते ।
 </details>
 
+<details><summary>भारुचिः (En - GPT 6.2 Sol.)</summary>
+
+**Bhāruci's commentary on 1.75–78**
+
+Having spoken in general terms of the creation of the great elements, he explains it in detail by these verses. For the sake of treating the subject as a single section, it is to be understood that everything else, beginning with mahat, arises again in the same way. This is said with reference to the present process of creation, not as an account of the remainder of another process of creation [uncertain closing construction].
+</details>
+
 <details><summary>सर्वज्ञानारायणः (मन्वर्थनिबन्धः)</summary>
 
 ज्योतिषस्त्विति । रसगुणत्वमात्मा स्वभावोवा यासांतारसगुणात्मिकाः । आदितोवा न्तरसृष्ट्यादौ । जलबूम्योरर्थक्रियायाःप्रसिद्धत्वेनानभिधानम् ।
@@ -481,6 +511,11 @@ The period of time named ‘*manvantara*’ consists of seventy-one ‘Time-cycl
 <details><summary>भारुचिः</summary>
 
 मन्वन्त्रकालपरिणामावधारणार्थः श्लोकः । एवम्,
+</details>
+
+<details><summary>भारुचिः (En - GPT 6.2 Sol.)</summary>
+
+The verse serves to determine the measure of the duration of a manvantara. Thus:
 </details>
 
 <details><summary>सर्वज्ञानारायणः (मन्वर्थनिबन्धः)</summary>
@@ -567,6 +602,11 @@ It is in view of this fact that the author has added the qualifying term ‘*as 
 <details><summary>भारुचिः</summary>
 
 कृतयुगादिस्वभावः इदानीं निर्दिश्यते प्रकरणप्राप्तः ।
+</details>
+
+<details><summary>भारुचिः (En - GPT 6.2 Sol.)</summary>
+
+The nature of the Kṛta age and the others, now called for by the context, is stated.
 </details>
 
 <details><summary>सर्वज्ञानारायणः (मन्वर्थनिबन्धः)</summary>

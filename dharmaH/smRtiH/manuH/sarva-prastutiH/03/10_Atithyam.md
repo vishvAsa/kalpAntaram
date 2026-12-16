@@ -108,6 +108,11 @@ that person who comes to one’s house, whose family or name is not known,—who
 इदम् अतिथीनां निर्वचनम् एकाहोरात्रप्रतिवासिनो ब्राह्मणस्येयं नियमस्मृतिर् वेदितव्या । एवं च सति द्वितीयादिष्व् अहःस्व् अनुवृत्तिम् अकुर्वतो यथोक्तप्रत्यवायाभावः । अनुवृत्तेन तु सत्याम् अयम् अभ्युदयो यथा प्रदर्शितः स्याद् इत्य् एवमर्थम् इदं तन्निर्वचनम् उक्तम् ।
 </details>
 
+<details><summary>भारुचिः (En - GPT 6.2 Sol.)</summary>
+
+This is the explanation of the name of guests. This restrictive Smṛti should be understood in relation to a Brāhmaṇa who stays for one day and night. Thus when a man does not continue the observance on the second and subsequent days, the stated fault does not arise. If he continues the observance, however, there is the prosperity that has been described. It is for this purpose that the explanation of the term has been given.
+</details>
+
 <details><summary>सर्वज्ञानारायणः (मन्वर्थनिबन्धः)</summary>
 
 ( २ ) सर्वज्ञानारायणः । तन्नाम द्वितीयदिनवासे तस्य नातिथित्वमित्यर्थः । अनित्यंस्थितैत्यत्रार्थेऽतिथिपदंनिपात्यतैत्यर्थः ।
@@ -205,6 +210,13 @@ See Comparative notes for [Verse 3.102].
 एकग्रामप्रतिवासिनं गुणवन्तम् अपि विप्रं देशान्तराद् आगत्याकले ऽपि स्वगृहम् अतिक्रम्यावस्थितं गृहे न विद्याद् अतिथि(ं?) शास्त्रात् । प्राप्तस्यायं प्रतिषेधो नियमदानस्य नान्यस्य साङ्गतिकं तथा असमानग्रामम् अपि साङ्गतिकम् । सहाध्यायी सङ्गत्यावलोकयात्रायागच्छति स साक्गतिकः । विचित्रकथापरिहासजीवी येन स्नातकस्य सो ऽप्रतिषिद्धा वृत्तिः "न लोकवृत्तं वर्तेत वृत्तिहेतोः कथञ्चन" (म्ध् ४.११) इति । सखात्र साङ्गतिको न भवति तस्योत्तरत्र प्रतिषेधाद् "वैश्यशूद्रौ सखा च" म्ध् ३.११०) इति । न गृहस्थस्य ग्रामान्तरगतस्याह्यन्योन्या (?) प्रतीतिर् भवति तत्र येनाह "**भार्या यत्रागनयो ऽपि वा**" तत्र स्याद् आतिथ्यम् । अपरस् त्व् आह "**भार्या पुत्राग्नयो ऽपि वा**" इति । अस्मिन् पाठे ऽर्थः – अस्य श्लोकपादस्य न केवलम् एकग्रामवास्य् एवानतिथिर् भवति यत्र भार्यापुत्रा नयत्य् अस्मिन् ग्रामे प्रथमागता अन्यग्रामवासिनो ऽप्य् अवतिष्ठन्ते स चानतिथिर् वेदितव्यः । तत्रैतत् पुनरुक्तम् "**नैकग्रामीणम् अतिथिम्**" इत्य् अनेन । इदानीं परपाकभोजनोद्देशेनातिथीनां प्रवास प्रतिषेधर्थम् अयं निन्दार्थवादो ऽभिधीयते ।
 </details>
 
+<details><summary>भारुचिः (En - GPT 6.2 Sol.)</summary>
+
+Even a Brāhmaṇa of good qualities who resides in the same village, who comes from another place and, even at an unsuitable time, passes beyond his own house and stays at the house [of another], is not to be regarded as a guest according to the śāstra. This is a prohibition of the obligatory gift which would otherwise be prescribed, not of another kind of gift. “Likewise one who comes for companionship”: even a man not from the same village who comes for companionship. A fellow student who comes to see him on account of their association is such a person. Or one who lives by varied stories and jokes [the connection of the following words is uncertain]; this is a mode of livelihood prohibited for a snātaka, as in “न लोकवृत्तं वर्तेत वृत्तिहेतोः कथंचन” — “He should not engage in worldly conduct for the sake of livelihood in any manner” (4.11). A friend is not the person meant here by sāṅgatika, because a friend is prohibited subsequently, in “The Vaiśya, the Śūdra, and a friend” (3.110).
+
+[The clause concerning a householder gone to another village is damaged.] He says, “Where his wife or his fires are situated,” indicating where guest status [is in question]. Another reads “भार्या पुत्राग्नयो ऽपि वा” — “Where his wife, sons or fires are situated.” On this reading, the meaning of this quarter of the verse is: not only the resident of the same village is not a guest, but one who resides in another village, whose wife and sons have previously arrived in this village and stay there, is also to be understood as not a guest. In that case this would repeat what is meant by “not a resident of the same village.” Now the following explanatory condemnation is stated to prohibit travelling as a guest with the intention of eating what has been cooked by others:
+</details>
+
 <details><summary>सर्वज्ञानारायणः (मन्वर्थनिबन्धः)</summary>
 
 ( २ ) सर्वज्ञानारायणः । एकग्रामीणमेकग्रामे चिरनिवासिनम् । सांगतिकं संगतिः संबन्धः तत्पुरस्कारेणागतम् । तथा यत्र यस्य प्रवासिनोपि भार्या अग्नयोवा सह गच्छन्ति तदन्यतमं स्वे गृहौपस्थितमागतमप्यातथिं न विद्यान्नातिथिधर्मैणार्चयेत् । अग्नयोपिवेति वचनाद्भार्यास्याप्यग्नयः संभवन्तीति गम्यते । श्रूयते च श्रुतावपनीकोप्यग्निहोत्रमाहरेदिति ।
@@ -290,6 +302,11 @@ the house of others, except when one has been invited; he should avoid ficklenes
 <details><summary>भारुचिः</summary>
 
 अयं (?) फलविधिः फलार्थवादो वा । अधुना तु विशेषार्थम् इदम् अस्योच्यते ।
+</details>
+
+<details><summary>भारुचिः (En - GPT 6.2 Sol.)</summary>
+
+This is an injunction specifying the fruit, or an explanatory statement about the fruit. A particular matter concerning this is now stated:
 </details>
 
 <details><summary>सर्वज्ञानारायणः (मन्वर्थनिबन्धः)</summary>
@@ -409,6 +426,11 @@ master and mistress of the house shall not refuse him; if there is no food, they
 अस्यार्थस्यानुष्ठानप्ररोचनाय दृष्टादृष्टोपकारसम्बन्धेनायं स्तुत्यर्थवादः पदार्थस्वाभाव्यात् क्रियते ।
 </details>
 
+<details><summary>भारुचिः (En - GPT 6.2 Sol.)</summary>
+
+The undertaking of this rule concerns one who was previously excluded. How is this understood? From the purpose of instituting the rule. Otherwise, as in the morning, the rule giving a guest of the characteristics already stated the qualification of not being turned away would be established in the evening also, because the householder has the obligation of performing Vaiśvadeva twice. This rule would therefore be unnecessary. It is nevertheless stated [as necessary]. Consequently the meaning of the verse is precisely as stated. Now it is elucidated: “A guest should not be turned away in the evening,” even a resident of the same village, or one who has come for companionship, owing to his destitution. For he is sūryoḍha, brought there by the sun as it sets, caused to arrive at that time. Therefore in the evening, because of the sequence of the rules and the prohibition, he should not be driven away by the gṛhamedhin. He who has the domestic observances, the five great sacrifices, is a gṛhamedhin, a householder. Arriving at the time of eating, or at an unsuitable time, after eating or while the sun has not yet set, whether deficient in qualities, endowed with some qualities or with all of them, whether a resident of the same village or one who comes for companionship — even such a guest should not stay in his house without having eaten, although previously excluded. Again [this is supported] by the Śruti relating to Vaiśvānara: the guest coming in the evening when the household is at rest becomes Vaiśvānara; therefore without his permission [lacuna of two syllables] he should not offer the oblation, for he is the highest deity for him. Now, even when a gift has been made to the guest, this rule is undertaken to prohibit the householder from eating differently from the guest at either of the two times:
+</details>
+
 <details><summary>सर्वज्ञानारायणः (मन्वर्थनिबन्धः)</summary>
 
 अप्रणोद्योऽनिराकार्यः । सूर्योढोयद्देहमधिष्ठाय सूर्यश्वरति ससूर्योढः । सच सायंयदागच्छति सभवति । अतएव श्रुतावेषहवै सएकातिथिरित्येकशब्देन सूर्येपरामृष्टैकातिथित्वं तस्योक्ता तस्मादाहुर्न
@@ -503,6 +525,17 @@ vegetables,—these he shall not eat if they have not been offered to the guest.
 <details><summary>भारुचिः</summary>
 
 यथोक्तविशेषणम् । एवम् ।
+</details>
+
+<details><summary>भारुचिः (En - GPT 6.2 Sol.)</summary>
+
+To induce performance of this matter, the following explanatory praise is made in connection with an observable and an unseen benefit, on the basis of the natural character of the things concerned:
+
+धन्यं यशस्यम् आयुष्यं स्वर्ग्यं चातिथिभोजनम् ॥ ३.१०६ ॥
+
+Feeding a guest is conducive to wealth, fame, long life and heaven.
+
+The qualifications are as stated. Thus:
 </details>
 
 <details><summary>सर्वज्ञानारायणः (मन्वर्थनिबन्धः)</summary>
@@ -607,6 +640,11 @@ warm welcome and honour him with the offering of water and seat and also with wa
 प्रकरणाद् अतिथीनाम् एव हीनोत्तमानाम् आत्मनः स्याद् अनुवृत्तिगुणानुरूपम् उच्यते भोजनातिरेकिणः ।
 </details>
 
+<details><summary>भारुचिः (En - GPT 6.2 Sol.)</summary>
+
+From the context, the matter concerns guests alone, inferior or superior in relation to oneself. These observances in addition to feeding are stated in conformity with the qualities of the persons concerned.
+</details>
+
 <details><summary>राघवानन्दः (मन्वर्थचन्द्रिका)</summary>
 
 आतिथ्यस्य फलवादमनुवदंस्तत्कर्तुन्नियमंसार्थवादमाह नेति । तन्मधुरादि । धन्यं धनाय हितं । एवमुत्तरत्र धन्यादि चतुष्टयस्य महाफलत्वेनाव्याजेनातिथ्यंकार्यमिति भावः ।
@@ -680,6 +718,11 @@ either *Vrīhi* or *Yava* cooked for him.’
 <details><summary>भारुचिः</summary>
 
 एवं च बलिहरणं वैश्वदेवाख्यं न पाकसंस्काराः । किं तर्हि । आत्मसंस्कारार्थः । इतरथा हि प्रतिवादे कम् आवर्तेत (?) शास्त्रप्राप्तस्य प्रतिषेधः । अधुना भोजनप्रतिग्रहार्थम् अतिथेः स्वगुणसङ्कीर्तनम् अस्य निवार्यते ।
+</details>
+
+<details><summary>भारुचिः (En - GPT 6.2 Sol.)</summary>
+
+Thus the bali offering called Vaiśvadeva is not a consecration of the cooked food. What then? It is for the consecration of oneself. Otherwise [the rite] would recur with each occasion [the exact wording is corrupt]. This is a prohibition concerning what would be established by the śāstra. Now he prohibits the guest from recounting his own qualities for the purpose of receiving food:
 </details>
 </details>
 </div>
@@ -756,6 +799,11 @@ Hiraṇyagarbha, not asking him about his study, *gotra*, Vedic text or family.�
 <details><summary>भारुचिः</summary>
 
 एवं च भोजनग्रहणं सर्वप्रतिग्रहप्रदर्शनार्थम्, कुलगोत्रग्रहणं च सर्वात्मगुणानां न कुर्याद् इति सामान्याद् अवगन्तव्यम् ।
+</details>
+
+<details><summary>भारुचिः (En - GPT 6.2 Sol.)</summary>
+
+Thus the mention of a meal illustrates every acceptance of gifts, and the mention of family and gotra illustrates all one's own qualities. From the general character of the expression it is understood that he should not do so.
 </details>
 </details>
 </div>
@@ -841,6 +889,11 @@ be, out of that he shall make the Vaiśvadeva offerings, and then entertain, to 
 **तु**शब्दो ऽवधारणार्थः । ब्राह्मणस्यानतिथयो राजन्यवैश्यशूद्राः । क्षत्रियादीनां तु सवर्णोत्कृष्टवर्णाभावं (?) ते वातिथयः । सखा चात्र ब्राह्मण एवास्यारम्भसामर्थ्याद् विज्ञेयः । एवं क्षत्रियादिष्व् अपि ज्ञातिगुरूणां च यत्नसिद्धं ब्राह्मण्यं त्व् अनतिथित्ववचनात् । न च तुल्यकारणम् एषाम् अनतिथित्वम्, राजन्यादीनां तावद् धीनजातित्वात्, सखिज्ञात्योर् आप्तत्वात्, पुत्रादिवत् । गुरौ च गृहिणः परसक्तयानतिथित्वम् (?) । तस्य –
 </details>
 
+<details><summary>भारुचिः (En - GPT 6.2 Sol.)</summary>
+
+The particle tu is restrictive. The Rājanya, Vaiśya and Śūdra are not guests of a Brāhmaṇa [in the technical ritual sense]. But for the Kṣatriya and others, those of their own varṇa or a superior varṇa are guests [the word abhāvaṃ in the source is uncertain]. A friend here should be understood to be a Brāhmaṇa himself, from the purpose of undertaking the rule; similarly in the case of the Kṣatriya and others. The status of kinsmen and teachers [of the relevant varṇa] is established, because their non-guest status is stated [construction uncertain]. The ground of their non-guest status is not the same in each case. For the Rājanya and others it is lower birth; for a friend and a kinsman it is their close relationship, like a son and the like. In the case of the teacher it is the householder's subordination to him [uncertain]. With respect to him [the following is stated]:
+</details>
+
 <details><summary>सर्वज्ञानारायणः (मन्वर्थनिबन्धः)</summary>
 
 ( २ ) सर्वज्ञा नारायणः । अतिथिधर्मेण वैश्वदेवान्ते । काममिच्छया न त्ववश्यम् ।
@@ -923,6 +976,11 @@ See Comparative notes for [Verse 3.110].
 <details><summary>भारुचिः</summary>
 
 **अतिथिधर्मेण** त्व् एवम् आगतो भवति यदि दूराद् अपरिज्ञातः अपत्यधनः (?) कालोपगतश् च तथा **भुक्तवत्सु ब्राह्मणेषु तं भोजयेत्** । पूर्वापवादो ऽयम् ।
+</details>
+
+<details><summary>भारुचिः (En - GPT 6.2 Sol.)</summary>
+
+He arrives in the manner of a guest if he has come from a distance, is not known, is [without means; the expression apatyadhanaḥ is corrupt], and has come at the proper time. He should feed him after the Brāhmaṇas have eaten. This is an exception to the previous rule.
 </details>
 
 <details><summary>राघवानन्दः (मन्वर्थचन्द्रिका)</summary>
@@ -1015,6 +1073,11 @@ See Comparative notes for [Verse 3.110].
 <details><summary>भारुचिः</summary>
 
 अतिथिकर्मणातिथिधर्मेण । स च व्याख्यातः । ऋज्व् अन्यत् । ब्राह्मणस्यैव दातुर् इतरवर्णानां भोजनकालः आनृशंस्यकारणोपदेशत्वाद् अयम् अपि पर्वापवाद एव कारणतः ।
+</details>
+
+<details><summary>भारुचिः (En - GPT 6.2 Sol.)</summary>
+
+“In the manner of guests,” that is, with the duty or character of a guest. This has been explained. The rest is straightforward. The time of feeding persons of other varṇas is stated for a Brāhmaṇa donor alone. Because kindness is taught as its reason, this is also an exception to the preceding rule, on the basis of that reason.
 </details>
 
 <details><summary>राघवानन्दः (मन्वर्थचन्द्रिका)</summary>

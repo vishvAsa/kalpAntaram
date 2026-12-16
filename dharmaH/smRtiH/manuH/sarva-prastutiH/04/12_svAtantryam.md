@@ -67,6 +67,11 @@ This verse is quoted in *Aparārka* (p. 224);—and in *Madanapārijāta* (p. 14
 लोके ऽपि चैतद् दृष्टम् ।
 </details>
 
+<details><summary>भारुचिः (En - GPT 6.2 Sol.)</summary>
+
+Who, having accomplished what is to be done, would especially intend, “I shall sacrifice, I shall give,” [and so forth] and engage in accepting gifts and the like? [The first sentence is corrupt.] This too is observed in the world.
+</details>
+
 <details><summary>सर्वज्ञानारायणः (मन्वर्थनिबन्धः)</summary>
 
 परवशं नित्यं पराधीनं कर्म दृष्टार्थम् ।
@@ -147,6 +152,11 @@ This verse is quoted in *Madanapārijāta* (p. 14);—and in *Aparārka* (p. 224
 उपर्य् एव स्वविषयोपभोगार्थं द्रव्यादानं प्रतिग्रहादिभिर् आत्मवशम् इन्द्रियसंयमः (?) सन्तोषपरतया सो ऽयम् अपरेण प्रकारेणेन्द्रियसंयम उक्तो ऽपि पुनः श्लोकद्वयेनानूद्यते । अधिकृताचारानुष्ठानसुतिसम्बन्धेनाचारबहुत्वे ऽपि सति –
 </details>
 
+<details><summary>भारुचिः (En - GPT 6.2 Sol.)</summary>
+
+The taking of objects for the enjoyment of one's sense-objects by means of accepting gifts and the like has been dealt with above; dependence on oneself is restraint of the senses through contentment. Thus this restraint of the senses, although stated, is reiterated in two verses in another manner. In connection with the commendation of the conduct prescribed for the eligible man, even when conduct is manifold:
+</details>
+
 <details><summary>सर्वज्ञानारायणः (मन्वर्थनिबन्धः)</summary>
 
 लक्षणंकारणम् ।
@@ -221,6 +231,11 @@ This verse is quoted in *Aparārka* (p. 224), which explains ‘*Karma*’ as �
 <details><summary>भारुचिः</summary>
 
 विहितकर्मविशेषम् एतद् विपरीतवन् मनश् चानुष्ठीयमानं यद् अप्रत्यवायाय । तद्विषयस्तुत्यर्थं भावप्रसादस्य ।
+</details>
+
+<details><summary>भारुचिः (En - GPT 6.2 Sol.)</summary>
+
+This specifies acts already prescribed. Whatever [prescribed act] is being performed with a contrary state of mind [does not lead to the desired end; the wording is uncertain], and whatever is not productive of fault [is to be done]. This is for the sake of commending purity of disposition in respect of those acts.
 </details>
 
 <details><summary>सर्वज्ञानारायणः (मन्वर्थनिबन्धः)</summary>

@@ -97,6 +97,11 @@ moonless day, full moon day, the day on which the sun passes from one sign to th
 
 पर्वकालेन तु कालातिक्रमाद् युक्तः पर्वसु परिहारार्थः । पाठो यम् अपि – "**ऋतौ स्नातको द्विजः**" इति । तथा चोक्तम् – "पर्ववजं व्रजेच् चैनाम्" (म्ध् ३.४५) इत्य् अतश् च । "**अनृतौ**" इत्य् अयम् अन्यः पाठः उत्सृज्यते, व्यर्थानर्थसमानार्थम्, आर्षं न वचो यत इति ।
 </details>
+
+<details><summary>भारुचिः (En - GPT 6.2 Sol.)</summary>
+
+Because the appropriate time [of the season] passes owing to the time of a parvan, the rule for avoidance on the parvans is appropriate. This too is the reading, “a twice-born snātaka, even in the season.” Accordingly it has been said, पर्ववजं व्रजेच् चैनाम्, “He should approach her except on the parvans” (3.45; read parvavarjaṃ). The other reading “out of season” is thus to be abandoned, because it has a superfluous and pointless meaning, and is not the statement of the seer.
+</details>
 </details>
 </div>
 
@@ -231,6 +236,11 @@ taking food, nor at midnight.’
 अदृष्टार्थस्य स्नातस्यायं विधिः । शौचार्थस्य स्नानस्य नैमित्तिकत्वान् निमित्तानां च नियतकालत्वात् सर्वदा प्रतिषेधः । **आतुर**वचनम् अप्रायश्चित्तार्थम् एतस्माद् एव यतो ऽन्यत्रातुरस्यासति वचने नियमातिक्रमात् । प्रायश्चित्तीय्[ते?]र् सिद्धा (?) न महान् इत्य् अर्धरात्रे नैमित्तिकम् अपि निवासो (निर्वासाः?) हि नित्यं तुर्वास (बहुवासाः?) <u>स्मृतीयं स्नातकस्य नित्यागगत पश्यन् प्रतिशेधति</u> (?) ।
 </details>
 
+<details><summary>भारुचिः (En - GPT 6.2 Sol.)</summary>
+
+This is a rule concerning bathing for an unseen purpose. Since the bath for the sake of purification is occasioned by particular causes, and those causes have a determined time, the prohibition is general. The mention of illness is for the sake of absence of expiation, since otherwise, in the absence of this statement, violation of the restriction by an ill person would entail expiation [uncertain ending]. “Not at midnight”: even a bath occasioned by a particular cause [is prohibited]. The remaining words concerning bathing with or without garments, and the constant rule for the snātaka, are very corrupt.
+</details>
+
 <details><summary>सर्वज्ञानारायणः (मन्वर्थनिबन्धः)</summary>
 
 आतुरोरोगी । महानिशात्तुविज्ञेया मध्यमंप्रहरद्वयमितिसमृतिः । न वासोभिर्बहुभिः सह सचैलस्नानादन्यत्र । नाजस्रंपुनःपुनरेकस्मिन्दिने निमित्तान्तरपातंविना । अविज्ञातेविशेषतोंऽत्यजाद्यखातत्वादिनाऽज्ञाते ।
@@ -333,6 +343,11 @@ shadow of a deity, the twice-born, the teacher, the wise man, the accomplished s
 <details><summary>भारुचिः</summary>
 
 अमूर्तत्वाद् देवतानां तत्प्रकृतये दृढं ते ऽनेनैव दर्शनेन च्छत(?)प्रकृतीः शिष्टाः पूजयति बभ्रुर् इति यतः सोमस्य कर्माङ्गभूतस्येयम् आख्या तदाप्य् अयं बभ्रुशब्दो न श्रूयते । कपिला वा गौर् बभ्रुशब्देनोच्यते । "सा बभुं लिङ्गाक्षी" इति श्रुतेः । ब्रह्मचारिणम् अपरे बभ्रुशब्दार्थम् आहुः । कपिलशिरोरुहत्वाद् इति कामत इति च । अकामतः प्रायश्चित्तनिवृत्त्यर्थम् इदं वचनं सामर्थात् गम्यते ।
+</details>
+
+<details><summary>भारुचिः (En - GPT 6.2 Sol.)</summary>
+
+Because the deities have no material form [the rule concerns their representations; the text is damaged]; by this very view the cultivated honor their representations. As for babhru, it is an appellation of Soma as an accessory of a sacrifice; even then this word babhru is not heard [in the relevant text]. Or a tawny cow is denoted by babhru, from the revelation सा बभुं लिङ्गाक्षी [very corrupt citation, concerning a tawny cow]. Others say that the word babhru means a Vedic student, because the hair of his head is tawny. “Intentionally”: this statement is understood by implication to exclude expiation when the act is unintentional.
 </details>
 
 <details><summary>सर्वज्ञानारायणः (मन्वर्थनिबन्धः)</summary>
@@ -681,6 +696,11 @@ Any such thing as the eating of indigestible food, the stealing of gold, etc., �
 प्रतीतार्थाः श्लोकाः । **कामत** इति व्याख्यातम् ।
 </details>
 
+<details><summary>भारुचिः (En - GPT 6.2 Sol.)</summary>
+
+These verses have meanings that are readily understood. “Intentionally” has been explained.
+</details>
+
 <details><summary>सर्वज्ञानारायणः (मन्वर्थनिबन्धः)</summary>
 
 अनायुष्यं । लोके इहलोके ।
@@ -767,6 +787,11 @@ shall never despise the following three, even though they be very much reduced�
 **एतत् त्रयं हि पुरुषं निर्दहेद् अवमानितम् ।**
 
 दृष्टादृष्टसम्बन्धे नेदम् उच्यते ।
+</details>
+
+<details><summary>भारुचिः (En - GPT 6.2 Sol.)</summary>
+
+The mention of the Kṣatriya and the serpent is for the sake of illustration, in respect of [the avoidance of offense to] a Brāhmaṇa possessed of excellent qualities. [The ending is uncertain.]
 </details>
 
 <details><summary>सर्वज्ञानारायणः (मन्वर्थनिबन्धः)</summary>
@@ -859,6 +884,11 @@ See Comparative notes for [Verse 4.135].
 <details><summary>भारुचिः</summary>
 
 <u>अन्ये</u> ऽप्य् आहुः । त्रयाणाम् अप्य् अदृष्टार्थं सति क्षत्रियसर्पयोः सामर्थ्याद् व्यवस्थितानाम् अबहुश्रुतानाम् अप्य् अयं प्रतिषेधो गम्यते । हीनाङ्गादीनाम् आक्षेपप्रतिषेधाद् उत्तरत्र दण्डापूपिकया क्षत्रियादीनाम् अनाक्षेपः सिद्धः । उत्कृष्टत्वात् तु विशेषप्रतिषेधो ऽयं प्रायश्चित्तविशेषनार्थो वा क्षत्रियादीनां प्रतिषेधः ।
+</details>
+
+<details><summary>भारुचिः (En - GPT 6.2 Sol.)</summary>
+
+This is stated in connection with visible and unseen consequences. Others too say: even if the unseen purpose applies to all three, by implication of the Kṣatriya and serpent this prohibition is understood to apply even to Brāhmaṇas who have not much learning. From the prohibition below of reproaching those deficient in limbs and the rest, by the principle of the stick and the cakes [inference of the stronger case from the weaker], the avoidance of reproaching Kṣatriyas and the rest is established. But because of their excellence, this particular prohibition is for the sake of a particular expiation, or for the particular prohibition concerning Kṣatriyas and the rest.
 </details>
 
 <details><summary>राघवानन्दः (मन्वर्थचन्द्रिका)</summary>
@@ -956,6 +986,11 @@ not touch any one in his vitals.’
 <details><summary>भारुचिः</summary>
 
 आत्मा नावमन्तव्य इत्य् अदृष्टार्थो ऽयं नियमः । आत्मावमानाच् च कदाचिद् अप्य् अयं विषभक्षणादिष्व् अप्य् आकार्येषु प्रवर्तते ।
+</details>
+
+<details><summary>भारुचिः (En - GPT 6.2 Sol.)</summary>
+
+The self should not be despised: this is a restriction having an unseen purpose. For from despising himself a man may on occasion proceed even to things that should not be done, such as taking poison.
 </details>
 
 <details><summary>सर्वज्ञानारायणः (मन्वर्थनिबन्धः)</summary>
@@ -1069,6 +1104,11 @@ words, specially in regard to Brāhmaṇas.’
 तत्र **सत्यं ब्रूयाद्** इत्य् एतद् उक्तम् । सत्यवच् चेदम् अन्यपदार्थान्तरवक्तव्यतया तद्विशेषार्थं विधीयते, "**प्रियं ब्रूयात्**" इति । सो ऽयम् अधुनोच्यते विसेषः । **न ब्रूयात् सत्यम् अप्रियम्** । यथा "ब्राह्मण, कन्या ते गर्भिणी" इति । अयं तावत् सत्यवचनापवादाद् अप्रियवचनम् इदानीम् अपोह्यते । "**प्रियं च नानृतं ब्रूयात्**" यथा कन्यायां जातायाम् "ब्राह्मण, पुत्रस् ते जातः" इति । तत्रानेन सत्यां गतौ अज्ञानम् आश्रयितव्यम् । असत्यं तु परपीडातः । अत्र वीद्धः (?) परम् इति यतः कारुण्यात् परदुःखोत्पत्तिपरिहारार्थम् अनृतम् आश्रयितव्यम् । एवं सर्वाप्रियेषु बन्धुमरणादिषु वेदितव्यम् । साक्षिवचने तु व्यवहारत एकस्य पीडापरम् इति स्याद् (?) अनुग्रहो ऽवश्यं भाव्यम् उभयत्रापि । तत्र युक्तं शक्यम् एव वक्तुं नानृतम् अत्र दोषाद् वदनानुषङ्गाद् इति विषयविवेकात्मकम् एवं चेदं सत्यम् प्रिययोर् उक्तम् । नापूर्वविप्यत्मिः (नानृतम् इत्यादिभिः?) सत्यस्य (?) ।
 </details>
 
+<details><summary>भारुचिः (En - GPT 6.2 Sol.)</summary>
+
+The rule “he should speak the truth” has been stated. As another matter is to be stated, it is prescribed in order to specify that truthfulness: “he should speak what is pleasant.” This particular qualification is now stated. “He should not speak an unpleasant truth,” such as, “Brāhmaṇa, your maiden daughter is pregnant.” In the first place unpleasant speech is excluded by way of an exception to speaking the truth. Now the following is excluded: “nor speak a pleasant falsehood,” such as, when a daughter has been born, saying, “Brāhmaṇa, a son has been born to you.” Here, when there is a way of acting [without falsehood], he should have recourse to professing ignorance. But falsehood [may be resorted to] on account of the pain to another [the following words are damaged], because out of compassion, to avoid producing suffering in another, one should resort to untruth. This is to be understood concerning all unpleasant things, such as the death of a relative. In the statement of a witness, in a judicial proceeding, one of the parties would be hurt [uncertain]; a benefit must necessarily accrue in either case [the reading is unclear]. There it is proper to speak the truth, not falsehood, because of the fault entailed by speaking falsely. Thus what is said about truth and pleasantness involves discrimination as to their respective scopes, not [an unconditional new restriction] on truth [last words corrupt].
+</details>
+
 <details><summary>सर्वज्ञानारायणः (मन्वर्थनिबन्धः)</summary>
 
 सत्यंब्रूयात् प्रियंब्रूयादिति समुच्चितंवाक्यमिति स्फुटयितुम् न ब्रूयादिति व्यतिरेकोपदर्शनम् ।
@@ -1169,6 +1209,11 @@ not needed. He shall say *well*.’
 <details><summary>भारुचिः</summary>
 
 अभद्रं भद्रम् इत्य् उक्तम् आदरार्थम् । तथा च गौतमः- "अभद्रं भद्रम् इत्य् आहुः" (ग्ध् ९.२०) । एवं च सत्य् अत्र न शब्दनियमः भद्रम् इति चेद् द्वितीयं भद्रशब्दग्रहणं शब्दनियमार्थं तथा त्व् **एव**कारग्रहणम् । **भद्रम् इत्य् एव वा वदेद्** इत्य् अत्र इदम् अशब्द एवं नियम्यते ।
+</details>
+
+<details><summary>भारुचिः (En - GPT 6.2 Sol.)</summary>
+
+“[Call] what is inauspicious auspicious” is stated for the sake of emphasis. Accordingly Gautama: अभद्रं भद्रम् इत्य् आहुः, “They call what is inauspicious auspicious” (9.20). Thus there would be no restriction of the particular word here. If so, the second mention of the word bhadra is for the sake of restricting the word, and so too the mention of eva, “only.” Thus in “or he should say only 'auspicious,'” that very word is restricted in this manner.
 </details>
 
 <details><summary>सर्वज्ञानारायणः (मन्वर्थनिबन्धः)</summary>
@@ -1535,6 +1580,11 @@ touching a horse, or blood or hairs, or fire or cows or Brāhmaṇas or a woman;
 एवं दृष्ट्वा ज्योतींष्य् अशुचिर् एतद् एव कुर्याद् उभयस्य प्रतिषिद्धत्वात् तुल्यव्यतिक्रमप्रायश्चित्तम् अधिकारसामर्थात् ।
 </details>
 
+<details><summary>भारुचिः (En - GPT 6.2 Sol.)</summary>
+
+Similarly, having looked at the heavenly lights while impure, he should do this very thing. Because both have been prohibited, the same expiation for their transgression follows from the governing topic.
+</details>
+
 <details><summary>राघवानन्दः (मन्वर्थचन्द्रिका)</summary>
 
 दैवाच्चेत्तत्राहस्पृष्ट्वेति । प्राणान्चक्षुरादीन्द्रियाणिजलपूर्वमुपस्पृशेदिति । नाभिंचपाणितलेनकरणेण ।
@@ -1608,6 +1658,11 @@ Unless he be in trouble, he shall not, without cause, touch his cavities. He sha
 <details><summary>भारुचिः</summary>
 
 स्वनिगदव्याख्यातः श्लोकः ।
+</details>
+
+<details><summary>भारुचिः (En - GPT 6.2 Sol.)</summary>
+
+The verse is explained by its own wording.
 </details>
 
 <details><summary>सर्वज्ञानारायणः (मन्वर्थनिबन्धः)</summary>
@@ -1724,6 +1779,11 @@ Do. (3. 220).—‘By omitting what has been enjoined, by doing what has been fo
 दुःखस्वप्नदर्शनादिषु यत् क्रियते तदुपघाताय तन्मङ्गलम् अथ वा क्रियमाणम् अभ्युदयाय रोचताम् इति । संस्पर्शः शिरआदीनाम् अक्रियमाणो वा क्रियमाणो वा प्रत्यवाय । यथा तद् एव मङ्गलाचारः सत्यवचनादिः । यदि उक्तौ मङ्गलाचारस् ततो ऽस्य पुनःश्रुतिर् अर्थवादार्था । अथ युक्तस् ततो युक्तम् एवास्य वचनम् अपूर्वविध्यर्थम् । तथा च वक्ष्यति । अथ वा सादनाभावपक्षम् आश्रित्य गृहस्थस्यैतद् उच्यते । आत्मैकसाधनसाध्यम् अपराधीनं क्रमेत्य् अस्य स्तुतिः (?) ।
 </details>
 
+<details><summary>भारुचिः (En - GPT 6.2 Sol.)</summary>
+
+What is performed when one has had a bad dream and the like, in order to destroy its effect, is a maṅgala; or what, when performed, conduces to prosperity. [The following clause is difficult:] touching the head and the rest, when not performed or when performed, [causes or removes] a fault. Such too is auspicious conduct, such as speaking the truth. If auspicious conduct has already been stated, its mention again has the purpose of explanatory praise; if it has not, the statement is appropriate for the purpose of a new injunction. Accordingly he will say [below]. Alternatively, adopting the alternative of the absence of the means [of sacrifice] for the householder, this is stated. It is praise of this procedure, achievable by oneself as the sole means, not dependent upon another [uncertain ending].
+</details>
+
 <details><summary>सर्वज्ञानारायणः (मन्वर्थनिबन्धः)</summary>
 
 मङ्गलाचारः । पापलक्ष्मीनाशे हेतुराचारः । नियतात्मा शुचिः । जितेन्द्रियो नियतेन्द्रियः । जपेत्गायत्र्यादि जुहुयात्तेनैव पापशान्त्यर्थम् ।
@@ -1800,6 +1860,11 @@ This verse is quoted in *Nityācārapradīpa* (p. 492).
 <details><summary>भारुचिः</summary>
 
 तद् इदम् आचारमुख्यत्वप्रदर्शनायोच्यते तस्य ।
+</details>
+
+<details><summary>भारुचिः (En - GPT 6.2 Sol.)</summary>
+
+This is stated to show the predominance of conduct.
 </details>
 
 <details><summary>सर्वज्ञानारायणः (मन्वर्थनिबन्धः)</summary>
@@ -1902,6 +1967,11 @@ elder superior to the mother; there is no friend superior to charity,—either h
 <details><summary>भारुचिः</summary>
 
 अन्याचारनिन्दा वेदाध्ययनस्तुत्यर्था ।
+</details>
+
+<details><summary>भारुचिः (En - GPT 6.2 Sol.)</summary>
+
+The censure of other conduct is for the sake of commending Vedic study.
 </details>
 
 <details><summary>सर्वज्ञानारायणः (मन्वर्थनिबन्धः)</summary>
@@ -2070,6 +2140,11 @@ This verse is quoted in *Aparārka* (p. 229);—and in *Vīramitrodaya* (Āhnika
 वेदाभ्यासस्य् पुनर्वचनं स्तुत्यर्थम् ।
 </details>
 
+<details><summary>भारुचिः (En - GPT 6.2 Sol.)</summary>
+
+The repetition of the statement concerning Vedic repetition is for the sake of praise.
+</details>
+
 <details><summary>सर्वज्ञानारायणः (मन्वर्थनिबन्धः)</summary>
 
 अजस्रंसर्वदा ब्रह्मणोवेदस्याभ्यासेन आनन्त्यमनन्तकालस्थायि ।
@@ -2178,6 +2253,11 @@ should offer balls of food, which is conducive to endless satisfaction.’
 होमसाधनस्य ।
 </details>
 
+<details><summary>भारुचिः (En - GPT 6.2 Sol.)</summary>
+
+From the statement concerning the offerings with the Sāvitrī and the offerings for pacification, [the rule concerning] another, secondary means of offering as distinguished from the principal means, clarified butter, [is understood; the sentence breaks off].
+</details>
+
 <details><summary>राघवानन्दः (मन्वर्थचन्द्रिका)</summary>
 
 ( ४ ) राघवन्दनः । सावित्रान् सवितृदेवताकान् । शान्त्यर्थंहोमान् शान्तिहोमान् । सूर्योज्योतिर्ज्योतिःसूर्य्यायस्वाहेति मन्त्रलिङ्गादाज्यद्रव्यकान् । सर्वस्मैवातद्यज्ञायगृह्यतेयतध्रुवायामाज्यमिति । अतस्तेषांरूपसमर्पणमात्रमनेन । पर्वस्विति दर्शोदिकालविधिस्तेषां अष्टकान्वष्टकासु च पितृंश्चार्चयेदित्यन्वयः । आग्रहायण्याऊर्द्ध्वंचतसृष्वष्टकासु अष्टकाख्येन कर्मणाअन्वष्टकास्वन्वष्टकाख्येनच ।
@@ -2271,6 +2351,11 @@ second line as ‘*Ucchiṣṭotsarjanañ caivadūre kāryam hitaiṣiṇā*.’
 <details><summary>भारुचिः</summary>
 
 प्रसिद्धार्थः श्लोकः ।
+</details>
+
+<details><summary>भारुचिः (En - GPT 6.2 Sol.)</summary>
+
+The verse has a familiar meaning.
 </details>
 
 <details><summary>सर्वज्ञानारायणः (मन्वर्थनिबन्धः)</summary>
@@ -2373,6 +2458,11 @@ Do. (Do., 161.25).—(Same as Manu.)
 नियमार्थः शास्त्रारम्भः ।
 </details>
 
+<details><summary>भारुचिः (En - GPT 6.2 Sol.)</summary>
+
+The undertaking of this rule is for the sake of restriction.
+</details>
+
 <details><summary>सर्वज्ञानारायणः (मन्वर्थनिबन्धः)</summary>
 
 मैत्रं विष्ठोत्सर्गं मित्रदैवततया प्रसाध्यत्वात् । वक्ष्यतिच मित्रमुत्सर्गत्विति । प्रसाधनपदेनैव चक्षूरंजनस्य प्राप्तत्वात् । अञ्जनं तैलाभ्यङ्गम् । पूर्वाह्णएव संभवे असं भवेत्वन्यदापि ।
@@ -2471,6 +2561,11 @@ Do. (Do., 161.25).—(Same as Manu.)
 <details><summary>भारुचिः</summary>
 
 उत्तरार्थम् आचारस्य पुनर्वचनम् ।
+</details>
+
+<details><summary>भारुचिः (En - GPT 6.2 Sol.)</summary>
+
+Conduct is stated again for the sake of what follows.
 </details>
 
 <details><summary>सर्वज्ञानारायणः (मन्वर्थनिबन्धः)</summary>

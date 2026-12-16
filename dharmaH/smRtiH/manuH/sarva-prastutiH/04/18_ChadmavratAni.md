@@ -64,6 +64,11 @@ See Comparative notes for [Verse 4.195].
 यस्मात्
 </details>
 
+<details><summary>भारुचिः (En - GPT 6.2 Sol.)</summary>
+
+Because:
+</details>
+
 <details><summary>सर्वज्ञानारायणः (मन्वर्थनिबन्धः)</summary>
 
 धर्मध्वजित्वं केवलमपि दुष्टमित्याह नधर्मस्येति । अपदेशेन धर्मसाधयितुमेतत्करोमीति व्यपदेशेन व्रतं चान्द्रायणादिप्रायश्चित्तं न चरेत् । पापंकृतंप्रच्छाद्य निन्हुतांकृत्वा तदपगमार्थंकुर्वन्नपि । व्रतेन स्त्रीशूद्रदम्भनं स्त्रीशूद्रायज्ञानाद्दम्भनं विप्रलम्भनं कुर्वन् ।
@@ -150,6 +155,11 @@ See Comparative notes for [Verse 4.195].
 तस्मान् न धर्मचरणापदेशेन प्रायश्चित्तं चरितव्यम् इतीदं चान्यत् तत्समम् ।
 </details>
 
+<details><summary>भारुचिः (En - GPT 6.2 Sol.)</summary>
+
+Therefore one should not perform expiation under the pretext of performing dharma. And this is another thing of the same kind:
+</details>
+
 <details><summary>सर्वज्ञानारायणः (मन्वर्थनिबन्धः)</summary>
 
 प्रेत्य पारलौकिककर्मणि । इहैव लौकिककर्मणि । तच्च व्रतंधर्मध्वजिनाम ।
@@ -225,6 +235,11 @@ jāyate*.’\]
 <details><summary>भारुचिः</summary>
 
 एतद् अपि तादृग् एव यतस् तथैव व्याख्येयम् अत्र प्रतिषेधाभावादिनार्थवादे विप्रतिषेध उत्प्रेक्ष्यः । साहचर्याद् एतयोः पूर्वं स्नानम् उक्तम् । "मैत्रं प्रसाधनं स्नानम्" (म्ध् ४.१५२) इत्य् अत्र श्लोके यतस् तत्साधननियमार्थम् अधुना चारभ्यते ।
+</details>
+
+<details><summary>भारुचिः (En - GPT 6.2 Sol.)</summary>
+
+This too is of just that kind, hence is to be explained in the same manner. Here one should not imagine contradiction in an explanatory statement on account of the absence of a prohibition and the like [uncertain construction]. Through their association, bathing was previously mentioned in the verse मैत्रं प्रसाधनं स्नानम्, “the act relating to Mitra, the toilet, and bathing” (4.152); hence now a rule concerning its means is undertaken.
 </details>
 
 <details><summary>सर्वज्ञानारायणः (मन्वर्थनिबन्धः)</summary>

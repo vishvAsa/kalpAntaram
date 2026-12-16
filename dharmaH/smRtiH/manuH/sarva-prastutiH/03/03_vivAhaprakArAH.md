@@ -99,6 +99,11 @@ elders, in accordance with the custom of her country, becomes forcibly united wi
 सङ्ख्ययोपदिश्यैतान् स्वरूपत इदानीम् आह ।
 </details>
 
+<details><summary>भारुचिः (En - GPT 6.2 Sol.)</summary>
+
+Having taught their number, he now states their nature:
+</details>
+
 <details><summary>सर्वज्ञानारायणः (मन्वर्थनिबन्धः)</summary>
 
 हिताहितान् हितानहितांश्च । तत्र केचित्सर्वेभ्यो वर्णेभ्योहिताः केचिदहिताः । केचित् कस्मैचिदेव तादृशाइनिवक्ष्यति ।
@@ -190,6 +195,11 @@ See Comparative notes for [Verse 3.20].
 ब्राह्मादयो विवाहा देवतासम्बन्धेनैवम् उच्यन्ते, असत्य् अपि वा देवतासम्बन्धे स्तुत्यर्थम् एषाम् एतद् एवं ग्रहणम् । अधुना त्व् एतद् एवम् –
 </details>
 
+<details><summary>भारुचिः (En - GPT 6.2 Sol.)</summary>
+
+The marriages beginning with Brāhma are so called because of a connection with the corresponding deities, or even when there is no such connection, they are mentioned in this manner for the purpose of commendation. Now:
+</details>
+
 <details><summary>राघवानन्दः (मन्वर्थचन्द्रिका)</summary>
 
 ( ४ ) राघवन्न्दः । तेषांसंज्ञामाह ब्राह्मैत्यादि ।
@@ -279,6 +289,11 @@ keeping with the form of marriage.’
 <details><summary>भारुचिः</summary>
 
 विवक्षितधर्मोपन्यासार्थः श्लोकः । **ये यस्य धर्मास्** ते उच्यन्ते ।
+</details>
+
+<details><summary>भारुचिः (En - GPT 6.2 Sol.)</summary>
+
+The verse introduces the dharmas intended to be stated. Those which are the dharmas of each are stated:
 </details>
 
 <details><summary>नन्दनः (नन्दिनी)</summary>
@@ -414,6 +429,11 @@ as authorised by the Father; the remaining (which are unrighteous) may be author
 इयं च ऋत्विका(ज्वर्था) स्मृतिः । तेषाम् अपि षण्णाम् ।
 </details>
 
+<details><summary>भारुचिः (En - GPT 6.2 Sol.)</summary>
+
+This is a Smṛti for [a particular purpose; the expression ṛtvikā(jvarthā) is corrupt]. Of those six also:
+</details>
+
 <details><summary>सर्वज्ञानारायणः (मन्वर्थनिबन्धः)</summary>
 
 धर्म्याः धर्मादनपेताः । गुणदोषौविवाहमात्रेण प्रसूतिंविनापि तच्च प्रशस्तत्वाप्रशस्तवांभिधानार्थमभिहितमिति विशेषतोनोक्तम् । प्रसवे सन्ततौ ।
@@ -512,6 +532,11 @@ See Comparative notes for [Verse 3.23].
 <details><summary>भारुचिः</summary>
 
 इयम् अपरा पुनर् अभ्युदयप्रदर्शनार्था ।
+</details>
+
+<details><summary>भारुचिः (En - GPT 6.2 Sol.)</summary>
+
+This is another [Smṛti], intended to show the resulting prosperity.
 </details>
 
 <details><summary>सर्वज्ञानारायणः (मन्वर्थनिबन्धः)</summary>
@@ -663,6 +688,11 @@ conducive to spiritual merit and help also in the water-offerings; that is, thos
 प्राजापत्यादयः पञ्च गृह्यन्ते । पैशाचग्रहणात् ज्ञपकात् तेषां प्राजापत्यगान्धर्वराक्षसा धर्म्या आसुरपैषाचाव् अधर्म्यौ । क्षत्रियादीनां चान्तराधिकाराद् एषा स्मृतिः क्षत्रियादीनां त्रयाणाम् इष्यते । न तु ब्राह्मणस्य । षड्भिर् एवेति च ब्राह्मणस्य नियमात् । तत्र "क्षत्रस्य चतुरो ऽवरान्" (म्ध् ३.२३) इत् क्षत्रस्य गान्धर्वराक्षसयोर् इह पुनर् विधिर् वैश्यशूद्रयोर् अपि तान्य् एव । वैश्यशुद्रभ्याम् इति प्राजापत्यराक्षसयोर् अपरो विधिर् गान्धर्वस्य पुनर् विधिर् उभे उच्येते स्मृती । वैश्यशूद्रयोः स्त्रीविषययोर् विशेषाभावात् नेमे वैश्यशूद्रविषये इत्य् एके मन्यन्ते । यद् इति विवाहेषु स्वगतो विशेषो ऽस्ति ततस् तन्निमित्तो ऽभ्युदयविशेषः कल्पयितव्यः । अस्ति च विशेषः । पूर्वे त्रयः आसुरगान्धर्वपैशाचाः । इमे त्रयः प्राजापत्यगान्धर्वराक्षसास् तेषां पैशाचाद् राक्षसो विशिष्यते । आसुरात् प्राजापत्यः । गान्धर्वस्योभयत्र विशेषः । अत एषा स्मृतिः पूर्वस्याः स्मृतेर् ज्यायसी अभ्युदयविशेषाद् द्रष्टव्या ।
 </details>
 
+<details><summary>भारुचिः (En - GPT 6.2 Sol.)</summary>
+
+The five beginning with Prājāpatya are taken, because of the indication afforded by the mention of Paiśāca. Of them the Prājāpatya, Gāndharva and Rākṣasa are consonant with dharma, and the Āsura and Paiśāca are contrary to dharma. From the immediate subject concerning the Kṣatriya and the others, this Smṛti is held to apply to the three beginning with the Kṣatriya, not to the Brāhmaṇa, since the Brāhmaṇa is restricted to the six alone. There, in “The four later forms for the Kṣatriya” (3.23), the Gāndharva and Rākṣasa are prescribed for the Kṣatriya again here; and the same forms [subject to the stated exception] for the Vaiśya and Śūdra. [The next passage about the Prājāpatya, Rākṣasa and Gāndharva and the two Smṛtis is syntactically damaged.] Some consider that these do not concern the Vaiśya and Śūdra because of the absence of a distinction in respect of their wives. If there is a distinction inherent in the forms of marriage, then a difference in the resulting prosperity based on that distinction is to be construed. And there is a distinction: the preceding three were Āsura, Gāndharva and Paiśāca; the present three are Prājāpatya, Gāndharva and Rākṣasa. Of these, Rākṣasa excels Paiśāca and Prājāpatya excels Āsura. The Gāndharva is common to both [the wording about distinction is uncertain]. Consequently this Smṛti should be understood to be superior to the preceding Smṛti because of the greater prosperity [resulting from it].
+</details>
+
 <details><summary>राघवानन्दः (मन्वर्थचन्द्रिका)</summary>
 
 पञ्चानांप्राजापत्यादीनांमध्ये त्रयोधर्म्याधर्मादनपेताः । प्राजापत्यगान्धर्वराक्षसा यथोक्तकालाभे विप्रक्षत्रिययोरपि द्वावधर्म्यौ धर्मादपेतौ पैशाचासुरौ न कार्याविति तात्पर्यम् । तत्र क्षत्रियवृत्तिस्थस्य विप्रस्य राक्षसः । आसुरपैशाचौ शूद्रविशोर्विकल्पितौ । ब्राह्मस्तुब्राह्मणस्यैवेति भावः ।
@@ -767,6 +797,11 @@ all,—since it is accompanied by love.’
 <details><summary>भारुचिः</summary>
 
 पुनः क्षत्रियस्य गन्धर्वराक्षसाव् उच्येते । तयोः **पृथग् वा** समस्त्योर् वा क्षत्रियस्य प्रवृत्तिर् यथा स्याद् इति राक्षसस्य चोक्तस्याप्य् एकाकिनो गान्धर्वविधित्सया पुनर् विधानम् । तत्र कल्पना । षट् चत्वारो वा ब्राह्मणस्य । चत्वारस् त्रयो द्वाव् एक इति वैश्यशूद्रयोः । त्रयस् त्रय एको वाथ् चतुर्थकल्पेषु क्षत्रियस्य । राक्षसाम्नाने को विशेषः । चतुर्थावस्थितस्य चतुरः करोति राक्षसे प्रवृत्तिस् तथेतरेष्व् अपि कल्पेषु द्रष्टव्यम् [४ अक्ष् लचुल] स्यानेन प्रपञ्चेन सर्वत्रार्थकल्पना योज्या । सर्वत्रापापविषयता (?) ज्यायस्यम् । यथा **पृथक् पृथग् वा मिश्रौ** **वा**न्याभ्यां सह, न तु गान्धर्वराक्षसयोः समुच्चितयोः **मिश्र**शब्देन ग्रहणम् । इदानीं तद्विधिर् अयं प्रदर्श्यते –
+</details>
+
+<details><summary>भारुचिः (En - GPT 6.2 Sol.)</summary>
+
+The Gāndharva and Rākṣasa are stated again for the Kṣatriya so that the Kṣatriya may undertake either separately or both together. Though the Rākṣasa by itself has been stated, it is prescribed again with the intention of prescribing the Gāndharva. Here the constructions are: six or four for the Brāhmaṇa; four, three, two or one for the Vaiśya and Śūdra; three, three, or one for the Kṣatriya under the alternative procedures [the exact distribution in the transcript is uncertain]. What distinction is there in mentioning the Rākṣasa? [The clause regarding the fourth alternative and undertaking the Rākṣasa is damaged.] As in this case, so in the other procedures it should be understood. [Lacuna of four syllables.] By this elaboration the construction of the meaning should be applied everywhere. In every case what is least associated with sin is superior [uncertain]. Another interpretation is that “separately or combined” means combined with other forms, and not that the word “combined” denotes the Gāndharva and Rākṣasa together. Now the rule defining these is shown:
 </details>
 
 <details><summary>राघवानन्दः (मन्वर्थचन्द्रिका)</summary>
@@ -1074,6 +1109,11 @@ the altar, to the bridegroom after having presented to him a pair (of cow and bu
 <details><summary>भारुचिः</summary>
 
 **आच्छाद्येत्य्** एवम् अनुवर्तते सर्वविवाहेषु ।
+</details>
+
+<details><summary>भारुचिः (En - GPT 6.2 Sol.)</summary>
+
+The words beginning “having clothed” continue to apply in all the forms of marriage.
 </details>
 
 <details><summary>राघवानन्दः (मन्वर्थचन्द्रिका)</summary>
@@ -1792,6 +1832,18 @@ the girl is won by the employment of women, drinks, wine, and presents.’
 अर्थलक्षणत्वाच् च पैशाचस्य एवं तदुपदेशः शास्त्रेण प्राप्तः एष दोषो मा भूद् इति । यत उपगमनशब्दो यथोक्तन्यायसामर्थ्याद् आलिङ्गनचुम्बनोपगूहनादिषूपगमनार्थेषु गेऽनृणोऽयं (?) विज्ञेयः । एवं चागमश् च शास्त्रे ऽर्थवान् भवति, न च संस्कारपरिलोपः तन्निन्दा च । अत्राण्डयाम् (?) ईषदुपभोगाद् युक्ता येनैव च सा ईषद् एवं भुक्ता तस्मा एव देया । अक्षतयोन्याश् च संस्कारप्रतिषेधो नास्ति । एतेन गान्धर्वो व्याख्यातः । अष्टानां च विवाहानाम् अष्टभिः श्लोकैर् उक्तानि लक्षणानि ऋज्वर्थत्वा(न्?) न व्याख्यायन्ते ।
 </details>
 
+<details><summary>भारुचिः (En - GPT 6.2 Sol.)</summary>
+
+Here if the term upagamana has its primary meaning, the marriage consecration would be lost, because there is no consecration of taking the hand for a woman whose sexual integrity has been violated [this is the commentator's historical ritual argument]. For he will say:
+
+पाणिग्रहणिका मन्त्राः कन्यास्व् एव प्रतिष्ठिताः ।  
+नाकन्यासु क्वचिन् नॄणां लुप्तधर्मा विगर्हिताः ॥
+
+The mantras for taking the hand are established for maidens alone, never for those who are not maidens; the men whose dharma is thereby lost are censured. (8.226)
+
+And because the Paiśāca is characterized by its meaning, its teaching would thus be established by the śāstra [construction uncertain]. So that this fault should not occur, the term upagamana is to be understood, by the force of the reasoning stated, in the figurative sense of embracing, kissing, holding close and similar approaches. Thus the scriptural instruction is meaningful, and neither the loss of the consecration nor the blame connected with it follows. [The first word of the next clause is corrupt.] Because she has been enjoyed to a limited degree, she is held to be suitable [for the man concerned]; she is to be given to the very man by whom she was thus enjoyed to a limited degree. And in the case of women whose sexual integrity has not been violated there is no prohibition of consecration. By this the Gāndharva also has been explained. The characteristics of the eight forms of marriage have been stated by eight verses; because their meaning is straightforward they are not further explained. [Translator's note: The passage reports the commentator's attempt to reconcile ancient ritual rules with the classification of coercive unions. It does not establish consent to the acts described.]
+</details>
+
 <details><summary>सर्वज्ञानारायणः (मन्वर्थनिबन्धः)</summary>
 
 सुप्तामित्यादिकन्यानिच्छोपलक्षणम् । मत्तांमद्येन । प्रमत्तां अन्यचित्तांक्रीडादिना । उपच्छति नयति वा प्रथितः पापिष्ठः पापिष्ठतया प्रसिद्धः । अत्र च पुत्रिकाविधिविवाहोनावमोन्यएव । एष्वनन्तर्भावात् । अत्र तु तदपरिगणनं तत्सं वोढुः प्रयोजनाभावात् एकापत्यादौ नियमेन तु दाने द्वितीयाद्यपत्यं वोढुरेव भवति । तदाच तस्य धर्माभिसन्धिकृतत्वसाम्यादार्षत्वमेवेति ।
@@ -1896,6 +1948,11 @@ This verse is quoted in *Smṛtitattva* (II, p. 138), where it is explained as m
 एवं च प्राग् विवाहात् स्त्रीवाग्दानं सोदकं ब्राह्मणानाम् । इतरेषां निरुदकम् । तथा च वक्ष्यति "यस्या म्रियेत कन्याया वाचा सत्ये कृते पतिः" (म्ध् ९.६९) इति ।
 </details>
 
+<details><summary>भारुचिः (En - GPT 6.2 Sol.)</summary>
+
+Thus, before marriage, the verbal giving of the woman is accompanied by water for Brāhmaṇas; for the others it is without water. He will likewise say, “यस्या म्रियेत कन्याया वाचा सत्ये कृते पतिः” — “A girl whose husband dies after the promise has been solemnly made by word” (9.69).
+</details>
+
 <details><summary>सर्वज्ञानारायणः (मन्वर्थनिबन्धः)</summary>
 
 प्रदानं स्वाम्यकारकमितिवचनात् क्षत्रियादिभ्योपि दानप्रसक्तौविशेषमाह अद्भिरेवेति । अद्भिर्युक्तंकन्यादानंतत् द्विजाग्र्याणांविप्राणामेव तेषामेव प्रतिग्रहसंभवात् इतरेषांत्वप्रतिग्राहकत्वात् । कन्याज्ञातिभिः कन्ययावा सहान्योन्येच्छामात्रेण विनापिदानाद्विवाहसिद्धिरित्यर्थः । काम्या काममा एतच्च लक्षणं यथोक्तविध्यर्थनिष्पत्तिमात्रेणेति तु ग्राह्यम् । राक्षसेऽन्योन्येच्छाभावात् ।
@@ -1976,6 +2033,11 @@ This verse is quoted in *Vīramitrodaya* (Saṃskāra, p. 862);—and in
 <details><summary>भारुचिः</summary>
 
 विवाहार्थवादोपन्यासार्थः श्लोकः ।
+</details>
+
+<details><summary>भारुचिः (En - GPT 6.2 Sol.)</summary>
+
+The verse introduces the explanatory statements concerning marriage.
 </details>
 
 <details><summary>सर्वज्ञानारायणः (मन्वर्थनिबन्धः)</summary>
@@ -2078,6 +2140,11 @@ away in the Brāhma form of marriage, the son born of her purifies twelve past a
 
 इतीदम् अयुक्तम् । आर्षाद् गुणवत्तरस्यैव सतः पश्चाद् अभिधानम् । एवं दैवाद् अनन्तरं प्राजाप्त्यो वक्तव्यः । तथा च षट्त्वं मनुगृहीतं भवति । सत्यम् एवम् । एतद् एव वक्तव्यम् आसीत् । **[११५]** उत्तरार्थस् एव्म् अस्योपदेशः "पञ्चानां तु त्रयो धर्म्याः" (म्ध् ३.२५) इत्यादिः । क्षत्रियादीनां तदपेकया अस्य प्राजापत्यस्यार्षात् पश्चाद् अभिधानम् । एवम् एतत् प्रत्येकं स्तुत्वापत्यतः समुदायेन पुनः स्तौति –
 </details>
+
+<details><summary>भारुचिः (En - GPT 6.2 Sol.)</summary>
+
+Born here and doing good deeds, he delivers the ancestors from sin, those before and those after. How does he deliver those who are [subsequently] born, just as he delivers those in the past? Whether he delivers them in every respect or does not deliver them, this is praise of the son of a Brāhma marriage. Otherwise for a person taking the text exactly as heard there would follow the obtaining of the fruit of deeds not done and the destruction of the fruit of deeds already done, contrary to the Veda and Smṛtiśāstra.
+</details>
 </div>
 
 <details open><summary>विश्वास-प्रस्तुतिः - ३.३८ दैवोढाजः सुतश्</summary>
@@ -2159,6 +2226,17 @@ purifies seven generations below and seven above, and also oneself; the Ārṣa-
 <details><summary>गोविन्दराजः</summary>
 
 **दैवोढाज **इति । दैवविवाहोत्पन्नः पुत्रः **सप्त परान् **पित्रादीन् **सप्त अवरान्** पुत्रादीन् पापान् मोचयति । आर्षविवाहोत्पन्नश् च **त्रीन् **पुत्रादीन् **त्रींश् **च पुत्रादीन् । तथा प्राजापत्यविवाहोढाजोत्पन्नश् च **षट् **पुत्रादीन् **षट्** पित्रादींश् च ॥ ३.३८ ॥
+</details>
+
+<details><summary>भारुचिः (En - GPT 6.2 Sol.)</summary>
+
+And likewise this one:
+
+षट् षट् कायोढजः सुतः ॥ ३.३८ ॥
+
+A son born to one married by the Kāya [Prājāpatya] procedure, six each.
+
+An objection: this is improper, the mention after the Ārṣa of something which is actually more meritorious than it. Thus the Prājāpatya ought to be stated immediately after the Daiva, and the number six has been approved by Manu. It is true that this is so. This indeed should be stated [in that order], but the instruction is in this form with reference to the later or relevant rule beginning “Of five, three are consonant with dharma” (3.25). With reference to that rule for the Kṣatriyas and others, the Prājāpatya is mentioned after the Ārṣa. Having thus praised each in respect of offspring separately, he praises them again collectively:
 </details>
 
 <details><summary>सर्वज्ञानारायणः (मन्वर्थनिबन्धः)</summary>
@@ -2371,6 +2449,11 @@ See Comparative notes for [Verse 3.39].
 पदार्थस्वाभाव्यम् एतद् विवाहस्तुतये ऽनूद्यते तच् च शास्त्रं प्रत्यक्षं धर्म्याधर्म्यव्यवस्थाम् अनुवदतो नातिशङ्क्यम् ।
 </details>
 
+<details><summary>भारुचिः (En - GPT 6.2 Sol.)</summary>
+
+This natural character of the things concerned is restated for the praise of the marriages. And when the śāstra thus restates the division between what is in accordance with dharma and what is contrary to it as something directly established, it should not be doubted excessively.
+</details>
+
 <details><summary>सर्वज्ञानारायणः (मन्वर्थनिबन्धः)</summary>
 
 सत्त्वगुणाः सात्त्विकाधर्माज्ञानादयः । पर्याप्तभोगाः प्राप्तकृत्स्नभोगाः ।
@@ -2450,6 +2533,11 @@ See Comparative notes for [Verse 3.39].
 <details><summary>भारुचिः</summary>
 
 **ब्रह्मद्विषो** वेदाध्ययनद्विषः ब्राह्मणद्विषो वा ब्रह्मब्राह्मणयोर् एकार्थत्वात् । **धर्मस्** तु विहितार्थानुष्ठानदिषः ब्राह्मादिषु स्तुत्यपेक्षम् इदम् औपरिष्टेषु विवाहेषु निन्दावचनम् । इतरथा हि क्षत्रियादिधर्मापेक्षया तद्विधानम् अनर्थकं स्याद् आसुरगान्धर्वयोस् तु ब्राह्मणस्य विकल्पः । उभयशास्त्रानुग्रहाय क्षत्रादीनां च विवाहप्रशंसैषा । एवम् एव शास्त्रचोदना सामर्याद् विज्ञेया । यतश् चैतद् एवम् अतः –
+</details>
+
+<details><summary>भारुचिः (En - GPT 6.2 Sol.)</summary>
+
+Those who hate Brahman are those who hate Vedic study, or those who hate Brāhmaṇas, because Brahman and Brāhmaṇa can have a common meaning. Those who hate dharma are those who hate performing the prescribed matters. This expression of blame concerning the latter forms of marriage is relative to the praise of the forms beginning with Brāhma. Otherwise their prescription with reference to the duties of the Kṣatriya and others would be meaningless. In the case of a Brāhmaṇa there is an option concerning the Āsura and Gāndharva. This also commends the forms of marriage for the Kṣatriya and others, so as to sustain both śāstric statements. It should be understood precisely thus, from the force of the śāstric injunction. Since this is so:
 </details>
 
 <details><summary>सर्वज्ञानारायणः (मन्वर्थनिबन्धः)</summary>
@@ -2543,6 +2631,11 @@ See Comparative notes for [Verse 3.39].
 ब्राह्मणीपाणिपरिगृहीतः पाणिग्रहणस्थाने । एवं प्रतोदो वैश्यकन्या । ब्राह्मणक्षत्रियपाणिपरिगृहीतः पाणिग्रहणस्थाने ग्राह्य इति वर्तते ।
 </details>
 
+<details><summary>भारुचिः (En - GPT 6.2 Sol.)</summary>
+
+This is intended to praise what has been prescribed for all varṇas. Now the śāstra concerning eligibility is prescribed [the word praiṣidhyate is damaged]:
+</details>
+
 <details><summary>सर्वज्ञानारायणः (मन्वर्थनिबन्धः)</summary>
 
 यद्वर्णस्य योविवाहोविहितःसोनिन्दितः । निन्दितोन्यः । एवंसवर्णाविहितविवाहे केवलंप्रजानिन्द्याभवति । भार्यात्वंतु सिध्यत्येवेति कथितम् ।
@@ -2621,6 +2714,15 @@ bridegroom, the hand is to be held.’
 <details><summary>गोविन्दराजः</summary>
 
 **पाणिग्रहणसंस्कार** इति । हस्तग्रहणात्मकसंस्कारः गृह्योक्तः समानजातिषु गृह्यमाणासु शास्त्रेणोच्यते असजातिषु पुनः उह्यमानासु विवाहकर्मणि अयं वक्ष्यमाणो विधिः पाणिग्रहणस्थाने विज्ञेयः ॥ ३.४३ ॥
+</details>
+
+<details><summary>भारुचिः (En - GPT 6.2 Sol.)</summary>
+
+शरः क्षत्रियया ग्राह्यः प्रतोदो वैश्यकन्यया ।
+
+An arrow is to be taken by a Kṣatriya woman, and a goad by a Vaiśya girl.
+
+[The arrow] held by the hand of the Brāhmaṇa is in the place of taking the hand. Likewise a goad is to be taken by the Vaiśya girl, held by the hand of a Brāhmaṇa or Kṣatriya, in the place of taking the hand.
 </details>
 
 <details><summary>सर्वज्ञानारायणः (मन्वर्थनिबन्धः)</summary>
@@ -2713,6 +2815,11 @@ hand including the thumb; the Kṣatriya girl should hold an arrow, the Vaiśya 
 <details><summary>भारुचिः</summary>
 
 कस्यचिद् द्विजातेर् उद्वोढुः पूर्ववद् **उत्कृष्टवेदन** इति चेदं सर्वविवाहशेषः । कृतोद्वाहस्येदानीम् अर्थप्राप्त उपगमे तन्नियमार्थम् आरभ्यते –
+</details>
+
+<details><summary>भारुचिः (En - GPT 6.2 Sol.)</summary>
+
+When marrying a man of some twice-born varṇa, as before. This is supplementary to the rule of all the forms of marriage. Now, when approaching his wife would otherwise be available to a man who has married, the following is undertaken to regulate it:
 </details>
 
 <details><summary>सर्वज्ञानारायणः (मन्वर्थनिबन्धः)</summary>

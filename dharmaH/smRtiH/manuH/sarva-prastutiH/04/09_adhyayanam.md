@@ -118,6 +118,11 @@ the fullmoon day of Bhādra, under the asterism of Hastā.’
 अयम् उपकरणविधिर् युक्तः । प्रयत्नवान् **विप्र**ग्रहणाच् च क्षत्रियवैश्ययोर् निवृत्तिमात्रं दर्शयत्य् **अर्धपञ्चमान्** इति चोभयत्र ज्ञेयम् । व्यवस्थितविकल्पश् चायम् अध्वर्यूनां **श्रावण्याम्** उपाकर्म **प्रौष्ठपद्यां** छन्दोगानाम् ।
 </details>
 
+<details><summary>भारुचिः (En - GPT 6.2 Sol.)</summary>
+
+This rule of commencing study is proper. The term “Brāhmaṇa” indicates merely the exclusion of the Kṣatriya and Vaiśya [uncertain connection], and the four and a half months are to be understood in both cases. This is an option distributed according to eligibility: the commencement of study for the Adhvaryus is on the full moon of Śrāvaṇa, and for the singers of the Sāmaveda on the full moon of Prauṣṭhapada.
+</details>
+
 <details><summary>सर्वज्ञानारायणः (मन्वर्थनिबन्धः)</summary>
 
 श्रावणस्य पूर्णिमा श्रावणी । भाद्रपदस्य प्रौष्ठपदी उपाकृत्य वेदमारेभ्य यथाविधि गृह्योक्तविधिना युक्तः सर्वदा युक्तः । अध्यापयेदितिवाच्ये अधीयीतेति अध्येतृब्रह्मचारिणोप्ययमेवाध्ययनकालैतिदर्शयितुमुक्तम् । अध्ययनपदेन वाच्याध्यापनमपिगृह्यते न त्वध्यापनपदेनाध्ययनमिति स्नातकप्रकरणे त्वस्याभिधानं । उपाकर्मोत्सर्गहोमयोराचार्यस्यौपासने करणार्थम् । अर्धपञ्चमान् पञ्चमस्यार्धेन सहितांश्चतुरोमासान् । श्रावण्यांचेत् ।
@@ -216,6 +221,11 @@ Rohiṇī, or on the middlemost Aṣtakā day, he shall perform the suspension (
 उत्सर्गविध्यर्थो निगदार्थः श्लोकः ।
 </details>
 
+<details><summary>भारुचिः (En - GPT 6.2 Sol.)</summary>
+
+The verse is intended to prescribe the utsarga and its meaning is explicit.
+</details>
+
 <details><summary>सर्वज्ञानारायणः (मन्वर्थनिबन्धः)</summary>
 
 तिष्ये पौषमासे पुष्यर्क्षे भाद्रयांचेन्माघस्य शुक्लप्रतिपदिशुक्लः शुक्लःपक्षः । प्रथमेऽहनि प्रतिपदि एवंषद्वर्शान्तोमासोनोरपेक्षितैतिगम्यते । उत्सर्जनंनिरन्तरवेदाध्ययनत्यागार्थंकर्म ।
@@ -302,6 +312,11 @@ fullmoon day of Śrāvaṇa, one should not read at night, for one month.’
 उभयत्राहः पक्षापक्षिणी अहोरात्रं च (?) ।
 </details>
 
+<details><summary>भारुचिः (En - GPT 6.2 Sol.)</summary>
+
+In both cases a day [is involved]; a pakṣiṇī is a night with the adjacent days, and an ahorātra a day and night. [The explanation is very brief and corrupt.]
+</details>
+
 <details><summary>सर्वज्ञानारायणः (मन्वर्थनिबन्धः)</summary>
 
 आगामिवर्तमानाहर्युक्तायांनिशिपक्षिणीत्यमरः ॥ पक्षिणींरात्रिमुत्तरदिवसास्तपर्यन्तं विरमेद्ध्यापनात् । तदेकमहर्निशंयस्मिन्नहनि उत्सर्गकृतः तिष्यमाघोन्सर्गयोः क्रमादध्ययनपक्षद्वयान्वयः ।
@@ -378,6 +393,11 @@ carry on the study of the Subsidiary Sciences.’
 <details><summary>भारुचिः</summary>
 
 उत्सर्गाद् ऊर्ध्वम् अयं प्रविभागः पृथक् ब्राह्मणस्यावचनात् छन्दोग्रहणं ब्राह्मणार्थम् अपि स्यात् । तस्मिन् श्लोकत्रये ऽपि विभक्तमन्त्रब्राह्मणसामर्थात् । क्वचिद् वेदे ।
+</details>
+
+<details><summary>भारुचिः (En - GPT 6.2 Sol.)</summary>
+
+This division is after the utsarga. Because the Brāhmaṇa portion is not mentioned separately, the mention of chandas may include the Brāhmaṇa also, since in those three verses the force of the distinction of mantra and Brāhmaṇa [is not present]. In some Veda [the sentence is incomplete].
 </details>
 
 <details><summary>सर्वज्ञानारायणः (मन्वर्थनिबन्धः)</summary>
@@ -474,6 +494,11 @@ obtaining gifts, leads one to hell.’
 <details><summary>भारुचिः</summary>
 
 वृषलसन्निधौ प्रतिषेधाद् उत्तरत्र, इह "**स्त्रीजनसन्निधौ**" इति युक्तः पाठः । अथ वा त्व् अधार्मिकस् तत्र गृह्यते वृषलव्युत्पत्त्या न जातिवृषलः । ततो ऽयम् एव ज्यायान् पाठः ।
+</details>
+
+<details><summary>भारुचिः (En - GPT 6.2 Sol.)</summary>
+
+Because prohibition in the presence of a Vṛṣala is stated below, the reading स्त्रीजनसंनिधौ, “in the presence of women,” is appropriate here. Alternatively, there the term Vṛṣala, by its derivation, denotes a man who does not practice dharma, not a Vṛṣala by birth. Therefore this very reading [in the verse above] is superior.
 </details>
 
 <details><summary>सर्वज्ञानारायणः (मन्वर्थनिबन्धः)</summary>
@@ -576,6 +601,11 @@ stopping of reading for that reading which has been laid down as to be done ever
 उपसंहारार्थः श्लोकः । ब्रह्मब्राह्मणछन्दस्कृतं मन्त्रा गायत्रछन्दोऽनुगतः उभयत्र छन्दसि ब्राह्मणे च ।
 </details>
 
+<details><summary>भारुचिः (En - GPT 6.2 Sol.)</summary>
+
+The verse is intended as a conclusion. Brahman is the Brāhmaṇa portion; what is composed in metres consists of mantras conforming to the Gāyatrī and other metres. [The rule applies] in both, the mantra and the Brāhmaṇa.
+</details>
+
 <details><summary>सर्वज्ञानारायणः (मन्वर्थनिबन्धः)</summary>
 
 ब्रह्म ब्राह्मणं तत्र वेद्त्वाविशेषेऽप्यापत्कालएकदेशमात्राध्ययने कर्तव्ये छन्दस्कृतमेव विधिना गुरुकुलवासादिपूर्वकंपठेत् । न तु ब्राह्मणभागं । मन्त्राणांसाक्षात्कर्माङ्गतयान्तरङ्गत्वात् । यथा विधिगृहीतानामेव च विनियोगार्हत्वात् । ब्राह्मणंतूपदेशमात्रार्थत्वाद्वहिरङ्गम् । अतोनियमेनाधीतादप्यर्थप्रतिपत्तिविरोधः । अनापदितुक्तत्स्नस्यवेदस्य नियमेनाध्येतव्यत्वात् । ब्रह्मच्छन्दस्कृतंयुक्तौद्युक्तोनियमेनैव पठेहित्यर्थः । यदप्यनध्ययनादिकमध्ये तु ब्रह्मचारिणःप्रकरणे वक्तुंयुक्तं । कथंचित्सन्ध्यादिवत्स्नातकव्रतत्वमप्याविष्कर्तुंमत्रसंक्षेपतःपुनरुच्यते । तथापि गहनत्वादस्यार्थस्य ब्रह्मचारिणश्चाव्युत्पन्नत्वात्स्नातकएव ज्ञातुमेतच्छक्नोतीतिदर्शयितुमत्रैवोक्तं । सन्ध्याशौचादिकंत्वस्यापि तत्कालएव वेद्यमित्याशयेन तत्रोक्तम् ।
@@ -661,6 +691,11 @@ knowledge in the fertile soil of the true pupil, except on the days unfit for st
 आदरार्थं नित्यग्रहणम् । अनध्यायाध्ययनवर्जनः प्रयत्नतो यथा स्याद् इति । अथ वा नित्यग्रहणं वारिषिकाद् अध्ययनाद् अन्यत्रापि वक्ष्यमाणः अनध्यायप्रकरणार्थं तत्रैव –
 </details>
 
+<details><summary>भारुचिः (En - GPT 6.2 Sol.)</summary>
+
+The mention of “always” is for emphasis, so that the avoidance of study on forbidden occasions may be done carefully. Alternatively, the mention of “always” is for the sake of the section on prohibited occasions to follow, also outside the annual period of study. In that very connection:
+</details>
+
 <details><summary>सर्वज्ञानारायणः (मन्वर्थनिबन्धः)</summary>
 
 अधीयानोगुरोः । स्वतोवा पठन् ।
@@ -739,6 +774,11 @@ are fiery, during the twilights, during fogs, and when there is danger.’
 <details><summary>भारुचिः</summary>
 
 एतेन या (?) यन्निमित्तम् अनध्यायौ वर्षास्व् एव ।
+</details>
+
+<details><summary>भारुचिः (En - GPT 6.2 Sol.)</summary>
+
+The two suspensions caused by these conditions are in the rainy season alone.
 </details>
 
 <details><summary>सर्वज्ञानारायणः (मन्वर्थनिबन्धः)</summary>
@@ -848,6 +888,11 @@ appearance of lightning, thunder and rain, out of season, three days shall he re
 न सर्वस्मिन् काले । अशनिसन्निपाते ।
 </details>
 
+<details><summary>भारुचिः (En - GPT 6.2 Sol.)</summary>
+
+Not at all times [indefinitely]. When a thunderbolt falls [the sentence is incomplete].
+</details>
+
 <details><summary>सर्वज्ञानारायणः (मन्वर्थनिबन्धः)</summary>
 
 विद्युदादित्रयस्य सन्ध्याकालादन्यदासंप्लवे मिलितानांत्रयाणामुत्पत्तौ तथा महोल्कानांसंप्लवे विद्युदाद्यन्यतरेण सह युगपत्पाते आकालिकं यत्र काले निमित्तमुत्पन्नं दिनान्तरेतत्कालोत्पत्तिपर्यन्तम् । एतच्च वर्षाव्यतिरिक्तकालएव ।
@@ -929,6 +974,11 @@ See Comparative notes for [Verse 4.103].
 <details><summary>भारुचिः</summary>
 
 **एतांस् तु** विदुः दादन् (?) । सन्ध्याकाले यदा पश्येत् तदानध्यायः । अधिकाराद् आकालिकम् एवानर्थक्याच् चान्यत्र । वर्षाभ्यो ऽयम् अनध्यायो गम्यते । तेषु विद्यादिषु (?) सन्ध्याकाले वर्षास्व् अन्यत्र वाकालिक उक्तः । अतः सम्ध्याकाले पुनर् विधीयमानो ऽनर्थकः स्यात् तस्मात् वर्षास्व् अनधिकारो निवर्तते । आकालिकाधिकार एष्व् (?) अनुवर्तते इत्य् उच्यते । अथ वास्त्य् एवात्रानृताव् इति ग्रहणाद् उभयार्थं करिष्यामस् तथा च सति । चकार उपरिपरिकल्पः । अनृताप्रदर्शने चेति केचित् । वयं पुनः पूर्वश्लोकशेषतया मकं(?) कल्पयामः अनुवादादिष्टकालविशेषणार्थम् (?) ।
+</details>
+
+<details><summary>भारुचिः (En - GPT 6.2 Sol.)</summary>
+
+These are to be understood [corrupt words]. When he sees them at twilight, there is suspension of study. From the governing subject it is the suspension for the appropriate period alone, and because otherwise it would be useless. This suspension is understood to apply beyond the rainy season [uncertain reading]. On the occasion of these phenomena, lightning and the rest, at twilight, in the rains or otherwise, the suspension for the appropriate period has been stated. Thus if it were prescribed again at twilight, it would be useless. Therefore the restriction to the rainy season ceases. The governing subject of suspension for the appropriate period continues here; this is stated. Or from the very mention of “out of season” we shall make it refer to both. Thus the conjunction is to be supplied in the latter clause. Some read “and on the appearance [of clouds] out of season.” We, however, construe it as a continuation of the previous verse, by way of reiteration, to specify the intended time [uncertain wording].
 </details>
 
 <details><summary>सर्वज्ञानारायणः (मन्वर्थनिबन्धः)</summary>
@@ -1037,6 +1087,11 @@ fall of meteors and earthquake, there shall be no study for three days.’
 <details><summary>भारुचिः</summary>
 
 निर्घातादीनां वर्षासु प्रायेण दर्शनाद् **ऋताव् अपीत्य्** उच्यते । **अपि**शब्दाद् अनृताव् अपि ।
+</details>
+
+<details><summary>भारुचिः (En - GPT 6.2 Sol.)</summary>
+
+Because violent crashes and the rest are generally observed in the rains, “even in the season” is said; by the word “even,” also out of season.
 </details>
 
 <details><summary>सर्वज्ञानारायणः (मन्वर्थनिबन्धः)</summary>
@@ -1156,6 +1211,11 @@ not study during the night: if it thunders in the morning they shall not study d
 <details><summary>भारुचिः</summary>
 
 अपरस् तु कल्पः । उद्यतेष्व् अग्निषु जुहुयाद् अपि विद्युत्स्तनितशब्दयोर् अन्यतरनिमित्तोपनिपाते ऽपि **सज्योतिः स्याद् अनध्यायः** । दिवैवेत्य् अर्थः । शेषं त्रयस्य प्रकृतस्य **[१८४]** विद्युत्स्तनितवर्षेषु । अत्र श्लोके विद्युत्स्तनितयोर् वर्षं तस्मिन् उपजाते **रात्राव्** अपि **दिवा**नध्यायः स्याद् अथ वा शेषे दृश्यमाने रात्राव् अपीति पूर्वसन्ध्यातो वा पश्चिमसन्ध्याशेषं तत्र भवत्वाद् विद्युत्स्तनितयोर् अपि शेषशब्द एवं च कृत्वा तच्छेषम् अपि गृह्यमाणं रात्राव् अनध्यायं करोति यथा दिवा पूर्वसन्ध्याभवं विद्युत्स्तनितम् इदं च विध्यन्तरक्रमाणाम् इत्य् अयं विकल्पः सर्वस्मिन् अध्यायप्रकरणे ऽनधिकृतो वेदितव्यः । विकल्पलिङ्गानि चात्रैव प्रतिश्लोकं दर्शयिष्यामः ।
+</details>
+
+<details><summary>भारुचिः (En - GPT 6.2 Sol.)</summary>
+
+This is another alternative. When the fires have been raised up, even though he may offer the sacrifice, upon the occurrence of either lightning or the sound of thunder as the occasion, there is suspension of study during the period of light, that is, by day. “The remainder” of the three under consideration, lightning, thunder and rain, in this verse apart from lightning and thunder is rain. When it occurs even at night, there is suspension as by day. Or “the remainder being observed, even at night”; or it is the remainder of the morning twilight or the evening twilight, and because they occur at that time the word “remainder” refers also to lightning and thunder. Thus even when the remainder of them is perceived, it causes suspension of study by night, just as lightning and thunder occurring in the morning twilight cause it by day. This option, concerning the order of the alternative rules [uncertain], is to be understood as applying throughout the section on suspension of study. We shall show the indications of optionality in this very section, in the respective verses.
 </details>
 
 <details><summary>सर्वज्ञानारायणः (मन्वर्थनिबन्धः)</summary>
@@ -1480,6 +1540,11 @@ meteors, on earthquake, at fiery portents, at the junction of two seasons,—the
 अशूद्राणाम् अपि । [एद्. अत्र ग्रन्थपात इव] वृषलश् च व्याख्यातः पूर्वत्र । **उदके मध्यरात्रौ** **च** विसर्जयन्न् **उच्छिष्टः** (?) **श्राद्धं** भुक्त्वैव **मनसापि न चिन्तयेत्** । अविकल्पार्थम् इदम् आदरवचनम् । न त्व् अनेनान्येष्व् अनध्यायेषु मनोवृत्त्याध्ययनम् अनुज्ञायते ।
 </details>
 
+<details><summary>भारुचिः (En - GPT 6.2 Sol.)</summary>
+
+Even those who are not Śūdras [the editor notes a lacuna in the text]. Vṛṣala has been explained earlier. In water, at midnight, while discharging [excrement and urine], while impure from eating, and having eaten at a śrāddha, he should not even think of it in his mind. This statement of emphasis is intended to exclude an option. But by this, mental recitation is not permitted on other occasions of suspension of study.
+</details>
+
 <details><summary>सर्वज्ञानारायणः (मन्वर्थनिबन्धः)</summary>
 
 उदके जलमध्ये मध्यरात्रे रात्रेर्मध्यमदण्डदशकंमध्ये विण्मूत्रे विष्ठायांमूत्रे वा विषये विसर्जने त्यागे चकाराद्वेतसि उच्छिष्टभक्षणात् श्राद्धभुक्तदन्नभुक् । अत्र मनसा चिन्तनस्य निषेधात् अन्यत्र मानसोच्चारणे दोषाभावोऽगम्यते ।
@@ -1567,6 +1632,11 @@ things connected with Śrāddhas,—on accepting the gift of these, it is unfit 
 एकोद्दिष्टं नवश्राद्धं यत्रैकवन् मन्त्राणाम् ऊहस् तदा मन्त्रणं **प्रतिगृह्य** **विद्वान्** अपीति शब्दलोपः । <u>केचित्</u> त्व् आहुः- न त्र्यहम् । किं तर्हि ।
 </details>
 
+<details><summary>भारुचिः (En - GPT 6.2 Sol.)</summary>
+
+The ekoddiṣṭa is a śrāddha for one recently deceased, in which there is modification of the mantras into the singular. Having accepted an invitation to it, even a learned man [should desist]; there is omission of the word “even.” Some, however, say, not for three days; how then?
+</details>
+
 <details><summary>सर्वज्ञानारायणः (मन्वर्थनिबन्धः)</summary>
 
 एकोद्दिष्टनिकेतनंप्रेतश्राद्धामन्त्रणंप्रतिगृह्य तदा मन्त्रणादि त्र्यहंराज्ञश्चन्द्रस्य राहोःसकाशात् । सूतके प्रसवेराहुच्छायाभिभूतस्य पुनरुद्भवे राहोश्चेति चकारोभिन्नक्रमोराज्ञश्चेत्यर्थः । तेन यदितरराहुसूतक-
@@ -1649,6 +1719,11 @@ etc. (see under 109). According to some only on eating at Śrāddha.’
 <details><summary>भारुचिः</summary>
 
 एकानुद्दिष्टस्य त्र्यहं वानध्यायः । स्नेहावगमो वा तावत् ।
+</details>
+
+<details><summary>भारुचिः (En - GPT 6.2 Sol.)</summary>
+
+For the ekoddiṣṭa, either suspension of study for three days, or until the disappearance of the oiliness.
 </details>
 
 <details><summary>सर्वज्ञानारायणः (मन्वर्थनिबन्धः)</summary>
@@ -1741,6 +1816,11 @@ and other such things spreading, seated on a tree, on the boat, in the army, aft
 <details><summary>भारुचिः</summary>
 
 अश्राद्धार्थम् अमिषस्य ग्रहणम् । सूतकान्नादनेनानध्यायवचनाद् अन्येष्व् अभोज्यभोजनेषु नास्त्य् अनाध्यायः ।
+</details>
+
+<details><summary>भारुचिः (En - GPT 6.2 Sol.)</summary>
+
+Meat is mentioned with reference to meat other than that of a śrāddha. Because suspension of study is stated upon eating the food of one in impurity, there is no suspension of study on eating other forbidden foods [on this ground].
 </details>
 
 <details><summary>सर्वज्ञानारायणः (मन्वर्थनिबन्धः)</summary>
@@ -1852,6 +1932,11 @@ days of the months of Kārtika, Phālguna and Āṣāḍha.’
 **बाणो** वीणा, "बाणं वितन्वति (वादयति?)" इति प्रयोगदर्शनाच् छास्त्रान्तरे ऽपि चान्यातोद्यसाहचर्याद् **बाणो** विणा । भेरीमृदङ्गगर्त्तार्त्तशब्देष्व् (??) इति वचनाद् आतोद्यशब्दोपलक्षणपरं वैतद् बाणग्रहणम् । न स्वार्थम् एतत् तृचाष्टकाग्रहणम् अष्टमीनवम्यर्थम् अमावास्यादिसाहचर्यात् । एवं च सत्य् अष्टकादिष्व् अहोरात्रम् इत्य् एतद् अर्थवद् भवति ।
 </details>
 
+<details><summary>भारुचिः (En - GPT 6.2 Sol.)</summary>
+
+A bāṇa is a lute, because the expression “they stretch [or play] the bāṇa” is observed, and because of its association with other musical instruments in another treatise too. Or, from the statement concerning the sound of kettledrums, drums and [the rest of the list is corrupt], the mention of a bāṇa indicates the sound of musical instruments generally. The mention of aṣṭakā in this verse is not for its own sake alone, but for the eighth and ninth lunar days, because of its association with the new moon and the rest. Thus the statement concerning a day and night on the aṣṭakās and the rest becomes meaningful.
+</details>
+
 <details><summary>सर्वज्ञानारायणः (मन्वर्थनिबन्धः)</summary>
 
 नीहारे सर्वतोधूम्रिकावृते । बाणशब्दे बाणमोक्षशिक्षादेशाद्युत्पन्ने अमावास्यादिशब्दास्तत्तिथिकालमात्रपराः । तत्र शुक्लकृष्णप्रतिपद्दोरपि दर्शपूर्णमासमेकत्वाच्चान्द्रस्यामावास्यापौर्णमासी पदाभ्यांग्रहणम् । अष्टकाष्टमी ।
@@ -1925,6 +2010,11 @@ reward either in this world or in the other; by study on those days, I here is d
 <details><summary>भारुचिः</summary>
 
 विशेषवचनाद् अविकल्पो ऽनध्ययस्य चतुर्दश्यादिषु गम्यते । तथा शखलिखितौ नित्यानधायं पर्वस्व् आहतुः (?) ।
+</details>
+
+<details><summary>भारुचिः (En - GPT 6.2 Sol.)</summary>
+
+From the particular statement it is understood that there is no option concerning suspension of study on the fourteenth and the other days. Accordingly Śaṅkha and Likhita too state an obligatory suspension of study on the parvans [uncertain reading].
 </details>
 
 <details><summary>सर्वज्ञानारायणः (मन्वर्थनिबन्धः)</summary>
@@ -2264,6 +2354,11 @@ meteor-shower, or earthquake, or fire-calamity till the same time next day;—du
 अद्भुतानि दिव्यन्तरिक्षभौमान्य् अथर्ववेदाद् उपलब्धव्यानि यजुर्वेदे च केषाञ्चिद् एतानि सूत्रकारैर् उपदिष्टानि ।
 </details>
 
+<details><summary>भारुचिः (En - GPT 6.2 Sol.)</summary>
+
+The extraordinary phenomena, celestial, atmospheric and terrestrial, are to be ascertained from the Atharvaveda; in the Yajurveda too these have been taught by the authors of Sūtras for certain [schools].
+</details>
+
 <details><summary>सर्वज्ञानारायणः (मन्वर्थनिबन्धः)</summary>
 
 उपप्लुते आकुलिते अग्निकारितेग्निदाहशङ्कया । संभ्रमे भये एषु श्राद्धिकप्रतिग्रहादिषु पञ्चस्वाकालिकं यावद्दिनान्तरीयतत्कालप्राप्तिः । सर्वाद्भुतेषु तन्दुलोत्पतनाद्युत्पातेषु दण्डलोष्टताडनाद्युत्पातेषु ।
@@ -2362,6 +2457,11 @@ and Āṣāḍha.’
 अष्टकास् तु चतस्रश् "चतुरष्टको हेमन्तः" इति वचनात् । यत्यष्टक इत्य् <u>अपरे</u> । **ऋत्वन्त्यासु च रात्रिष्व्** अनध्यायः ।
 </details>
 
+<details><summary>भारुचिः (En - GPT 6.2 Sol.)</summary>
+
+There are four aṣṭakās, from the statement चतुरष्टको हेमन्तः, “the cold season has four aṣṭakās.” Others [give another number; reading corrupt]. On the nights that mark the end of the seasons too there is suspension of study.
+</details>
+
 <details><summary>सर्वज्ञानारायणः (मन्वर्थनिबन्धः)</summary>
 
 त्रिरात्रंक्षेपणमिति मुख्यः कल्पः । तावद्विलम्बेनाध्ययनविरोधासंभवे चोत्सर्गेविरमेत्पक्षि-
@@ -2457,6 +2557,11 @@ boat,—while seated on these, or on a barren plot of land,...... these are occa
 <details><summary>भारुचिः</summary>
 
 अश्वादियानोपदेशात् तेभ्यो ऽन्यद् यानं गन्त्र्याद्य् उपदिश्यते सामर्थ्यात् ।
+</details>
+
+<details><summary>भारुचिः (En - GPT 6.2 Sol.)</summary>
+
+Because vehicles such as horses have been taught, a cart and the like, other than those, are indicated by the word “vehicle.”
 </details>
 
 <details><summary>सर्वज्ञानारायणः (मन्वर्थनिबन्धः)</summary>
@@ -2578,6 +2683,11 @@ arrive, he shall not proceed with his study; but he may go on, on being permitte
 <details><summary>भारुचिः</summary>
 
 **विवादकलहयोर्** आत्मगतयोर् अनध्यायः । असैनिको ऽपि **सेनायाम्** अलक्षितो (?) नाधीयीत । तथा **सङ्गरे** । कः पुनर् अनयोर् विशेषः । अप्रवृत्तयुद्धा **सेना** । प्रवृत्तयुद्धाह् **सङ्गरः** । गोबलीवर्दन्यायेन व्याख्येयौ ।
+</details>
+
+<details><summary>भारुचिः (En - GPT 6.2 Sol.)</summary>
+
+The dispute and quarrel are occasions of suspension of study when they concern oneself. Even one who is not a soldier should not study in an army [a qualification in the source is unclear]. So also in battle. What is the distinction between the two? An army is one in which battle has not begun; battle is one in which fighting has begun. They are to be explained by the principle of the cow and the bull [the specific case is distinguished from the general].
 </details>
 
 <details><summary>सर्वज्ञानारायणः (मन्वर्थनिबन्धः)</summary>
@@ -2780,6 +2890,11 @@ shall not be read while there is sound of Sāma-singing; or when there is very h
 कदाचिद् अप्य् अनध्यायापेषुर् विद्वान् नैव च "वर्जयेन् नित्यम्" (म्ध् ४.१२७) इत्य् एवमादि । **आरण्यकं** चैकाकिनाप्य् **अधीत्या**नारब्धवेदाध्यय्नो ऽप्य् अत्र कद(?) कारणाभासम् अर्थवादम् आह ।
 </details>
 
+<details><summary>भारुचिः (En - GPT 6.2 Sol.)</summary>
+
+The learned man who observes the occasions of suspension of study [should do so] never [at such times], as in “he should always avoid” (4.127) and the like. And having studied an Āraṇyaka even alone, even one who has not commenced Vedic study [should desist; the sentence is corrupt]. Here he states an explanatory passage in the form of a reason.
+</details>
+
 <details><summary>सर्वज्ञानारायणः (मन्वर्थनिबन्धः)</summary>
 
 सामध्वनौ श्रूयमाणे । वेदस्यान्तंषडाक्यमधीत्य सर्ववेदानध्यायः आरण्यकमरण्येऽध्येतव्यं वेदभागमधीत्यायतोऽन्यत्राध्येतव्येऽनध्यायः ।
@@ -2869,6 +2984,11 @@ This verse is quoted in *Vīramitrodaya* (Saṃskāra, p. 534), which adds that 
 अर्थवादेभ्यः केनचित् सामान्येनेदम् उच्यते । तुल्यबलानां विरोधः । यतो ऽत्र स्मृतिः श्रुत्या बाध्यते, बलीयस्त्वाच् छ्रुतेः । इत्य् एवं च सति –
 </details>
 
+<details><summary>भारुचिः (En - GPT 6.2 Sol.)</summary>
+
+This is stated on the basis of some common feature derived from explanatory passages. Contradiction is between things of equal authority; hence here Smṛti is set aside by Śruti, because Śruti is stronger. This being so:
+</details>
+
 <details><summary>सर्वज्ञानारायणः (मन्वर्थनिबन्धः)</summary>
 
 सामध्वनावित्युक्तस्यास्योपादनमृग्वेदोदेवदैवत्यैति । देवाअधिष्ठात्री देवता अस्येतिदेवदैवत्यः । तस्मात्पितृसंबन्धिनां देवसंबन्धिनांचापेक्षया अशुचित्वस्यकर्मादिषु दृष्टत्वात् ।
@@ -2924,6 +3044,11 @@ Though this matter has already been asserted in Discourse II, yet it is repeated
 <details><summary>भारुचिः</summary>
 
 **एतद्** एव पितृमनुष्यात्मकत्वन्तर्या (?) एवं **विदित्वा त्रयीनिष्कर्षं** प्रणवव्याहृतिसावित्र्याख्यम् **अन्वहं** **क्रमशः पूर्वं** वेदाध्ययनं त्रिर् **अभ्यस्य** ततो यं कञ्चिद् **वेदम् अधीयते** । विद्यासंशयकारणम् एवाधिक्रियमाणे देवपितृमानुष्यात्मकं ब्रह्मलोकत्रयावजयाय (?) तस्याध्ययनेनैवं गुणवतः कल्पितं भवति । अन्या सम्पादशिष्यवौ (?) । आचार्यप्रकरणे एवायम् अर्थो वक्तव्यः सन्न् अर्थवादोपजिजीविषया पूर्वस्य प्रतिषेधो ऽपीहोक्त इति ।
+</details>
+
+<details><summary>भारुचिः (En - GPT 6.2 Sol.)</summary>
+
+Knowing thus this very character of [the Vedas] as relating to ancestors and men and so forth, they first repeat three times, in order, every day, the essence of the three Vedas, known as the Praṇava, the Vyāhṛtis and the Sāvitrī, before the study of the Veda; thereafter they study whichever Veda [is theirs]. In the subject under consideration it is a cause of knowledge [the following term is corrupt], consisting of the divine, ancestral and human elements, for the conquest of the three worlds. Through its recitation, the recitation of the Veda is thus made to possess this quality. [The next expression is corrupt.] Although this matter should be stated in the section on the teacher, it is stated here, in dependence on the explanatory statement, together with the preceding prohibition.
 </details>
 </details>
 </div>
@@ -2995,6 +3120,11 @@ or a mongoose or a dog or a serpent or a cat or a rat,—it will be unfit for st
 > [एद्. भारुचिव्याख्यातमनुस्मृतिपाठमात्रगोचरः श्लोकः]
 
 <u>अपरे</u> तु पशुयागम् एव "पशुना यजेत" इत्य् अत्र सामान्यचोदनायाः विभागस्य च <u>पायामेसो ऽनुब्रूहि</u> (?) इत्य् अस्मान् मन्त्रवणाद् यथा छागः प्रतीयते, एवम् इहापि कुतस्चित् सामर्थ्यात् छागस् तावत् प्रतिपादनीय इति । पूर्वस् त्व् अविशेषचोदनार्थो ज्यायान् अत्र दृश्यते नेतरः सामर्थदर्शनाभावात् । सर्वानध्यायविकल्पार्थं त्व् इदम् अधुनोच्यते ।
+</details>
+
+<details><summary>भारुचिः (En - GPT 6.2 Sol.)</summary>
+
+Some understand by “animal” the seven domestic animals, specifying the cow, sheep, goat, horse, mule, ass and man, and the seven wild animals [the list is damaged]. Others, however, say that just as from the general injunction in the animal sacrifice, “he should sacrifice with an animal,” and from the differentiation [of the victim], the goat is understood from the wording of the mantra [the mantra itself is corrupt], so here too by some implication the goat in particular is to be understood. But the former interpretation, that the injunction is without such specification, appears superior here, not the latter, because there is no such implication to be observed. [An editorial note mentions a verse peculiar to Bhāruci's recension; no separate verse is supplied here.] Now the following is stated for the sake of optionality of all suspensions of study.
 </details>
 </details>
 </div>
@@ -3073,6 +3203,11 @@ note;—and in *Gadādharapaddhati* (Kāla, p. 196).
 <details><summary>भारुचिः</summary>
 
 **नित्य**ग्रहणाद् अत्र सर्वाय पूर्वानध्याये विधिः विकल्पेनेति गम्यते । सति हि प्रोयोजने आदरार्थं नित्यग्रहणम् नोपपद्यते । किं तर्हि । पूर्वानध्यायान् नित्यार्थम् एव तथा चोक्तानि तत्र तत्रानित्यत्वलिङ्गानीति कृतार्थत्वापेक्षया चायम् अध्येतॄणां विकल्पानध्यायानां द्रष्टव्यः । नात्मेच्छया तु वेदाध्ययननियमः, स्मृत्युपदेशसामर्थ्याद् इति । श्रुतेश् च "तस्य ह वा ये त्व् अन्यब्रह्मसत्रस्य द्वावेसान स्याद् (?) येन यद् आत्माशुचिर् यद्देश" इति । यदि ब्रह्मसत्रविषयम् एतत् कल्प्यते स्मृतिवचनम् अनध्यायार्थं ततः पूर्वैर् लिङ्गैर् एवानध्यायानिन्द्यता बोद्धव्या । नानेन "**द्वाव् एव वर्जयेन् नित्यम्**" इत्य् एवमादिनाचारप्रसङ्गात् तम् अनध्यायप्रकरणं परिसमाप्य तदुपदेश एव भूयो ऽयम् उच्यते ।
+</details>
+
+<details><summary>भारुचिः (En - GPT 6.2 Sol.)</summary>
+
+From the mention of “always” here, the rule for all the preceding occasions of suspension of study is understood to be optional. For when there is a [distinct] purpose, the mention of “always” for the sake of mere emphasis is not appropriate. Rather, it is for the absolute character of these as distinct from the preceding suspensions. And in the respective places indications of the non-obligatory character have been stated. This optionality of the occasions of suspension of study is to be understood with reference to the state of the students as having accomplished what is to be done [i.e. having acquired their Veda]. But the restriction of Vedic study does not rest upon one's own desire, because of the force of the instruction of Smṛti. And from revelation: [the citation is corrupt] “For that sacrifice of Brahman there are two [occasions of suspension]: when the self is impure and when the place is [impure].” If this Smṛti statement concerning suspension of study is construed as referring to the sacrifice of Brahman, then the preceding indications themselves are to be understood as showing the optionality [the source reads censurability, uncertain] of the other suspensions, not this statement “he should always avoid just two.” In connection with the rules of conduct, having concluded that section on suspension of study, he again states instruction in conduct.
 </details>
 </details>
 </div>

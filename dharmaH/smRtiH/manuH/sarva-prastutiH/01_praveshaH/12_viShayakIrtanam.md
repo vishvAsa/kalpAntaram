@@ -62,6 +62,11 @@ results.—‘*Having seen that virtue is got at*,’—acquired—‘*from Righ
 उत्तरत्राचारस्तुतिस् तद्विध्यनुष्ठान् (?) प्ररोचनार्था । इह तु शास्त्रस्तुत्यर्थत्वेन उक्तानुवादः प्रकरणसामर्थाद् विज्ञेयम्(यः) । एवम् इमां ब्राह्मणस्तुतिद्वारेण व्यवहितां शास्त्रस्तुतिम् उक्त्वा साक्षाच् चेदानीम् अनुक्रमणीस् तत्स्तु(त्य)र्थम् एवारभते —
 </details>
 
+<details><summary>भारुचिः (En - GPT 6.2 Sol.)</summary>
+
+The praise of conduct in the subsequent part of the treatise is intended to encourage the performance of the injunction concerning it. Here, however, this restatement of what has been said is to be understood from the force of the section as serving the praise of the treatise. Thus, having praised the treatise indirectly through praise of the Brāhmaṇa, he now commences its table of contents, likewise for the very purpose of praising it directly.
+</details>
+
 <details><summary>सर्वज्ञानारायणः (मन्वर्थनिबन्धः)</summary>
 
 गतिंप्राप्तिं तपसः प्रधानस्य धर्मसाधनस्य मूलंवृक्षस्येवमूलं प्रधानमङ्गमम् ।
@@ -640,6 +645,18 @@ One fails to see the logic of the argument that, because the first lecture conta
 > इष्टं हि विदुषां लोके समासव्यासधारणम् ॥ इति ।
 </details>
 
+<details><summary>भारुचिः (En - GPT 6.2 Sol.)</summary>
+
+**Bhāruci's commentary on 1.111–118**
+
+From “The origination of the world” onward these are the verses constituting the table of contents. They have the purpose of demonstrating the value of the treatise: this treatise, which contains so many matters, is therefore to be studied. Or they have the purpose of ensuring that a hearer, to whom the nature of the treatise has been shown, understands it without confusion through a brief statement first, known as the table of contents, and a detailed statement afterwards. This serves the human purpose. Therefore the teaching by both brief and detailed exposition is appropriate for that very purpose. Thus a verse of Vyāsa says:
+
+विस्तीर्य हि महाग्रन्थम् ऋषिः संक्षेपम् अब्रवीत् ।  
+इष्टं हि विदुषां लोके समासव्यासधारणम् ॥ इति ।
+
+“Having expounded the great text in detail, the sage gave a brief account; for the learned in the world desire to retain both the brief and the detailed expositions.”
+</details>
+
 <details><summary>सर्वज्ञानारायणः (मन्वर्थनिबन्धः)</summary>
 
 देशधर्मानिस्तद्देशासाधारणधर्मानिस्तत्र प्रसङ्गेन न तु कण्ठरवेण । एवंजातिधर्मान् ब्राह्मणादिजातिधर्मान् । कुलधर्मान् तत्तदसाधारणगोत्रधर्मान् । पाषण्डधर्मानुपषण्डान् प्रतियेन्यैःकार्याधर्माः तेपाषण्डधर्मानिस्तागणधर्मानैगमादिगणधर्मानिस्तान्प्रति तैर्वा कर्तव्यस्तान् ।
@@ -732,6 +749,15 @@ In the *Bhāṣya* by Bhatta Medhātithi.
 **इति श्लाघ्यस्मृतिसायुज्याचार्यगुरोर् आनिर्नीयस्य ऋजुविमलकृतौ  
 मनुशास्त्रविवरणस्मृतिमीमांसायां प्रथमो ऽध्यायः  
 श्रीः ।**
+</details>
+
+<details><summary>भारुचिः (En - GPT 6.2 Sol.)</summary>
+
+The verse serves to establish the connection with the second chapter. Śrīḥ, Śrīḥ, Śrīḥ.
+
+Thus ends the first chapter of the Manuśāstravivaraṇa, an inquiry into Smṛti, in the clear and straightforward composition of the revered teacher [the titles and name in the colophon are damaged and cannot be securely resolved].
+
+May there be auspiciousness.
 </details>
 </details>
 </div>

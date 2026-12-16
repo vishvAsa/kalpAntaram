@@ -107,6 +107,11 @@ from whom he acquires any knowledge, temporal or scriptural or spiritual...... o
 सर्वत्रानपकारिषु हिंसा नेष्यते । आचार्यादीन् ह्य् अन्यापकारिणो ऽपि सतो न हिंस्यात् । प्रतिकूलाचरणं चाचार्यादीनां हिंसेत्य् उच्यते न वधः । तथा चोक्तम् "प्रतिरोद्धा गुरोश् चैव" (म्ध् ३.१५३) इत्यर्थः (इत्यादिना?) प्राप्तस्य प्रतिषेधः । तथा च भारते- प्रतिकूलाचरणम् एवार्जुनेन युधिष्ठिरस्य हन्ति (??) ।
 </details>
 
+<details><summary>भारुचिः (En - GPT 6.2 Sol.)</summary>
+
+Injury to those who cause no harm is not permitted anywhere. One should not injure the ācārya and the rest even though they cause harm [to him; source reads anyāpakāriṇaḥ]. Acting contrary to the ācārya and the rest is called injury, not [merely] killing. Accordingly it has been said प्रतिरोद्धा गुरोश् चैव, “one who opposes his guru” (3.153). This is a prohibition of what might otherwise follow. And in the Bhārata, Arjuna's acting adversely to Yudhiṣṭhira itself is spoken of as killing him [the citation is corrupt].
+</details>
+
 <details><summary>सर्वज्ञानारायणः (मन्वर्थनिबन्धः)</summary>
 
 आचार्यमुपनीयाध्यापकम् । प्रवक्तारंउपाध्यायं व्याख्यातारंच । गुरुमुपनयनकारिणमन्नदंच । तपस्विनस्तपःशीलाः । नहिंस्यात् प्रतिकूलंतेषांनाचरेत् ।
@@ -212,6 +217,11 @@ scriptures and great men.’
 <details><summary>भारुचिः</summary>
 
 **द्वेष**विशेषप्रदर्शनार्थं तत् । परिवर्जनार्थम् आचार्यादिभ्यश् चान्यत्रापि ।
+</details>
+
+<details><summary>भारुचिः (En - GPT 6.2 Sol.)</summary>
+
+This is intended to show a particular form of hatred, for the sake of its avoidance, also towards persons other than the ācārya and the rest.
 </details>
 
 <details><summary>सर्वज्ञानारायणः (मन्वर्थनिबन्धः)</summary>

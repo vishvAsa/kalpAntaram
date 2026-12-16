@@ -84,6 +84,11 @@ perform the five sacrifices.’
 वैश्वदेवादिकानां महायज्ञानाम् अभ्यासार्थ आरम्भ इति <u>केचित्</u> । तत् पुनर् युक्तम् अयुक्तं वेति विचारणीयम् । <u>वयं</u> पुनर् ब्रूमः । शेषविध्यर्थ एषां पुनर् उपन्यासस्तुत्यर्थो वा । तथा च प्रदर्शयिष्यामः ।
 </details>
 
+<details><summary>भारुचिः (En - GPT 6.2 Sol.)</summary>
+
+Some say this undertaking is for the repetition of the great sacrifices, the Vaiśvadeva and the rest. Whether this is proper or improper must be examined. We say, however, that they are mentioned again for the sake of injunctions concerning their remaining details, or for the sake of praise. We shall show this.
+</details>
+
 <details><summary>सर्वज्ञानारायणः (मन्वर्थनिबन्धः)</summary>
 
 ऋषियज्ञंब्रह्मयज्ञम् । एषांवेदोदितत्वेन प्राप्तावपि पुनर्वचनमवतारणार्थं । तच्चोत्तरश्लोकैः प्रकारान्तरेणापि तत्संपादनकथनार्थम् ।
@@ -203,6 +208,11 @@ Prāṇas, to be made by the Śālīna, the Yāyāvara and the Ātmayājin.’
 ये सर्वप्रकारस्य यज्ञस्य शास्त्रजाश् ते नाधिकृतत्वाद् अनीहमानास् तान् । महायज्ञात् सततं यावज्जीवम् "**इन्द्रियाग्निषु (?) जुह्वति**" । किं पुनस् तदास्तिक्यश्राद्धाभिनिवेशो वा ग्रहेण तन्मयाम् आहुतिमयं चास्य प्रपञ्चो वृत्तिस्थाने भवति \
 </details>
 
+<details><summary>भारुचिः (En - GPT 6.2 Sol.)</summary>
+
+Those who know the treatise concerning sacrifice in all its forms, being ineligible [for external sacrifice], do not engage in those great sacrifices. They offer them continually, throughout life, in the fires of the senses [wording in the commentary uncertain]. What is that? Absorption in faith and trust, or apprehension [corrupt], and the offering consisting of that; an exposition of this takes the place of external activity.
+</details>
+
 <details><summary>सर्वज्ञानारायणः (मन्वर्थनिबन्धः)</summary>
 
 यज्ञशास्त्रविद्वैति प्रशस्तमहायज्ञेभ्यः एषामुत्कर्ष कथनार्थम् । अनीहमाना अचेष्टमानाः । इन्द्रियेष्विति पञ्चानांबुद्धीन्द्रियाणां विषयेभ्यः प्रत्याहारान्कुर्वन्तोविषयाणामिन्द्रियेषु प्रवेशनात्पञ्चमहायज्ञांत्संपादयन्तीत्यर्थः ।
@@ -313,6 +323,19 @@ different sacrifice, the Daiva sacrifice; other Yogins have recourse to another 
 तस्माद् एवम् उपपन्नम् उक्तम् । **ज्ञानमूलां क्रियाम्** इत्य् अस्योदाहरणम् ।
 </details>
 
+<details><summary>भारुचिः (En - GPT 6.2 Sol.)</summary>
+
+The functions of the vital air and the organ of speech are characterized by mutual opposition. He shows this. When speech is active in recitation and the like, the employment of breath in it is observed. Because it is subordinate, it is called an offering. An offering involving [literal] destruction of oneself or entry into fire is not observed [uncertain]. Hence this is stated in a figurative sense: “some offer breath in speech.” The reverse, “and speech in breath constantly,” is to be explained in the same manner. He states the reason: “seeing in speech and breath.” By this scriptural meditation [they see] the imperishable accomplishment of the sacrifices for which they are eligible. Because the authority of the treatise cannot be doubted, this is the teaching of a rule of meditation, or it is intended as praise. It is an illustration of the preceding verse, “they offer in the fires of the senses,” and is to be understood in reference to the activities of all the senses and the vital airs, on either interpretation.
+
+Thus the Kauṣītaki Brāhmaṇa says [the source's first negative is inconsistent with the sense; restored]:
+
+यावद् वै पुरुषो भाष्यते न तावत् प्राणितुं शक्नोति, प्राणं तदा वाचि जुहोति; यावद् वै पुरुषः प्राणिति न तावद् भाषितुं शक्नोति, वाचं तदा प्राणेषु जुहोति; एते अनन्ते अमृते जुहोति जाग्रच् च स्वपंश् च सततं जुहोति; अथ या अन्या आहुतयो ऽन्तवत्यस् ताः कर्मयो भवन्ति; एवं ह स्मैतत् पूर्वे विद्वांसो ऽग्निहोत्रं न जुहुवां चक्रुः.
+
+“As long as a man speaks he cannot breathe; then he offers breath in speech. As long as he breathes he cannot speak; then he offers speech in the vital breaths. He offers these two limitless, immortal offerings, offering continually, waking and sleeping. But the other offerings have an end and belong to action [last expression uncertain]. Knowing this, the knowers of old did not offer the Agnihotra.”
+
+This is founded on revelation. How, indeed, are these rites so constant that even those not eligible for them worship in another manner, thinking that there is no cessation of them? This is praise of their performance. Or it is a rule of meditation concerning persons not eligible for those rites. Such an interpretation of Smṛti is proper, because in Śruti too [this is found].
+</details>
+
 <details><summary>सर्वज्ञानारायणः (मन्वर्थनिबन्धः)</summary>
 
 एकेतु प्राणायामंस्वाध्यायं च कुर्वन्तस्तान्संपादयन्तीत्याह वाच्येकेइति । वाचि प्राणं जुह्वतीतिस्वाध्यायोदर्शितः । स्वाध्यायकाले प्राणवृत्तेर्वाचि विलयात् । प्राणे वाचमिति प्राणायामः । तत्रवाग्वृत्तेः प्राणे विलयात् तथा तैत्तिरीयोपनिषत् । तद्यत्रैतदधीते वा भाषतेवावाचि तदा प्राणोभवतीति तथाच अथ यत्तूष्णींवा भवति स्वपिति वा प्राणे तदा वाग्भवतीति तथाएतद्धस्मवै तद्विद्वांस आहुरृषयः कावयेषाकिमर्थावयमध्येण्यामहे किमर्थावयंवेवक्ष्यामहे वाचिहि प्राणं जुहुमः प्राणे वाचमिति । अध्येष्यामहे यज्ञसंबन्धिशस्त्रस्तोत्रपाठान्करिष्यामैत्यर्थः । तथा कौषीतकिब्राह्मणम् । यावद्वै पुरुषःप्राणिति न तदाभाषते वाचं तदा प्राणे जुहोति यदा भाषते न तदा प्राणिति प्राणं तदा वाचि जुहोति तएते अनन्ते आहुती जाग्रत्स्वपंश्चजुहोत्यथवा अन्याआहुतयोन्वत्व्यस्ताः कर्ममय्योहि भवन्ति एवंहस्मवैसन्ततः पूर्वेविद्वांसोऽग्निहोत्रंजुहवाञ्चक्रुरिति । वाचि प्राणे चान्योन्यं होमाभ्यांपञ्चयज्ञनिर्वृत्तिंपश्यन्तः । अक्षयामनाशिफलाम् ।
@@ -412,6 +435,18 @@ See Comparative notes for [Verse 4.23].
 <details><summary>गोविन्दराजः</summary>
 
 **ज्ञानेनेति** । **अपरे **पुनर् **विप्राः एषां** यज्ञानां विद्वान् यजते विद्वान् याजयतीत्य् एवं अवबोधंउलम् अनुष्ठानं **ज्ञानचक्षुषा ** शास्त्रेण **पश्यन्तः** विज्ञानबलाद् एतान् यज्ञान् एतद्विषयसम्यगवबोधेनैव यावज्जीवं सम्पादयन्ति । तथा च “यो ह्य् एवं द्विजान् एतत् कर्म कुरुते यो वै तद् एवं वेद” इति ब्राह्मणम् ॥ ४.२४ ॥
+</details>
+
+<details><summary>भारुचिः (En - GPT 6.2 Sol.)</summary>
+
+“Other” means those ineligible, distinct from those eligible for them. “Through those sacrifices”: those we shall mention in the next verse, always, throughout life. He states the reason: “seeing this act rooted in knowledge.” In what manner? “With the eye of knowledge.” That by which something is known is knowledge, the treatise; the suffix lyuṭ is used in the instrumental sense. That itself is the eye: with the eye of knowledge, with the treatise. Thus what is stated is that a man who knows sacrifices. Whether this is a revelation concerning eligibility or has a particular fruit as its purpose, in either case it is connected with the knowledge of revelation. Other examples are to be given similarly, such as यो वा एतद् अक्षरं गार्ग्य् अविदित्वा यजते, “Whoever, O Gārgī, sacrifices without knowing this imperishable,” and the like; यं यं क्रतुम् अधीते तेन तेन हास्य क्रतुनेष्टं भवति, “Whatever sacrifice he studies, he thereby has sacrificed with that sacrifice”; and य एवं विद्वान् स्वाध्यायम् अधीते, “He who, knowing thus, studies his Veda.” These are cited on the ground that commendation does not arise without a reason. Knowledge is also taught as though optional in “he who, knowing thus, performs this act, or he who knows thus” [uncertain subsequent reading]; and again, यद् एव विद्यया करोति श्रद्धयोपनिषदा तद् एव वीर्यवत्तरं भवति, “What one performs with knowledge, faith and the secret teaching becomes more potent.” Accordingly the venerable Vyāsa says in the Gītā:
+
+श्रेयान् द्रव्यमयाद् यज्ञाद् ज्ञानयज्ञः पर्ंतप ।  
+सर्वं कर्माखिलं पार्थ ज्ञाने परिसमाप्यते ॥
+
+The sacrifice of knowledge is superior to the sacrifice consisting of material objects, O scorcher of foes. All action in its entirety, O Pārtha, culminates in knowledge (Bhagavadgītā 4.33).
+
+Therefore what was stated is proper. This illustrates the expression “action rooted in knowledge.”
 </details>
 
 <details><summary>सर्वज्ञानारायणः (मन्वर्थनिबन्धः)</summary>
@@ -674,6 +709,11 @@ Paśu,—and the Āgrayaṇeṣṭi and the Cāturmāsya also shall be performed
 अग्निहोत्रे यज्ञशब्दो जुहोतिशब्देन पाठः । दर्शपूर्णमासादिषु तु श्रुतो ऽपि यजतिशब्दः शास्त्राद् विज्ञेयः । कथम् । "**द्विजो ऽध्वरैः**" इति सौमिकेषु चातुर्मासेष्व् अयम् अध्वरशब्दो वेदितव्यः, एवं च सत्य् अनधिकृतो ऽप्य् अत्र यथोक्तो वासनया परिप्रापयत्य् एवांस् तया (?) यथोक्तया एवं महायज्ञान् अपि परिप्रापयेद् इति स्तुत्यर्थम् इदम् अनधिकृतं वा प्रत्ययम् उपदेशः । एवं कृतशास्त्रन्यायविरोधसामर्थाइनयस्येष्टिपशुप्रसङ्गेन वेदम् अपरं श्लोकद्वयं प्रकृतार्थानुग्रहाय दृष्टान्तत्वेनोच्यते ।
 </details>
 
+<details><summary>भारुचिः (En - GPT 6.2 Sol.)</summary>
+
+With regard to the Agnihotra, the word for sacrifice is expressed by the verb juhoti, “offers.” For the new- and full-moon sacrifices and the rest, the verb yajati, “sacrifices,” is to be understood from the treatise. How? In “the twice-born man with the adhvaras,” the word adhvara is to be understood with reference to the Cāturmāsya sacrifices [source also has saumikeṣu, uncertain]. Thus even one ineligible here, through the mental disposition already described, brings those rites to accomplishment in the manner stated; likewise he should bring the great sacrifices to accomplishment. This is praise, or a teaching addressed to the ineligible person. In a manner not opposed to the principles of the treatise [damaged expression], the following two verses are given by way of illustration, in connection with the iṣṭi and animal sacrifice, to support the matter under consideration.
+</details>
+
 <details><summary>सर्वज्ञानारायणः (मन्वर्थनिबन्धः)</summary>
 
 सस्यान्ते ब्रीहियवश्यामाकसस्यसमीपकाले शरदादौ नवसस्येष्ट्याग्रयणेष्ट्याऋत्वन्ते शीतोष्णवर्षत्वंन्ते अध्वरैःचातुर्मास्यैः । अयनयोरादावार्दिदनयोः अपरान्तैति क्वचित्पाठः । समान्ते वर्षसमाप्त्यनन्तरंवसन्तेशिशिरान्तत्वाद्वर्षस्य ।
@@ -855,6 +895,11 @@ By pointing out the evils arising from the omission of the said rites, the text 
 <details><summary>भारुचिः</summary>
 
 इदम् अप्य् अनेनानौपासनयैव परिप्रापणीयम् इति स्तुतिपरम् एतद् उपदेशपरं वेत्य् एतद् उक्तम् । अन्ये तु "अग्निहोत्रं च जुहुयात्" (म्ध् ४.२५) इत्येवमादिम(?) श्लोकानाम् अर्थम् आहुः । अग्निहोत्रादीनां श्रुतौ नित्यत्वस्य प्रत्यक्षतो ऽनुप्रवेशाद् इह मानुस(?)नवान्नादनेन सह चतुर्भिः श्लोकैर् **[१६८]** नित्यतैषाम् उच्यते । तत् त्व् एतं न्याय्यम् अन्याय्यम् एवेति विचारणीयम् । महायज्ञप्रसङ्गेन नृयज्ञस्य शेषवक्तव्यतयेदम् आरभ्यते ।
+</details>
+
+<details><summary>भारुचिः (En - GPT 6.2 Sol.)</summary>
+
+This too is to be accomplished by him through meditation alone. It has been said that this is praise or a teaching. Others explain the verses beginning “he should offer the Agnihotra” (4.25) thus: since the obligatory character of the Agnihotra and the rest enters explicitly in revelation, their obligatory character is stated here by the four verses, together with [the prohibition of] eating new grain. Whether this is correct or incorrect is to be considered. In connection with the great sacrifices, the following is undertaken because a remaining detail of the sacrifice to men is to be stated.
 </details>
 
 <details><summary>सर्वज्ञानारायणः (मन्वर्थनिबन्धः)</summary>

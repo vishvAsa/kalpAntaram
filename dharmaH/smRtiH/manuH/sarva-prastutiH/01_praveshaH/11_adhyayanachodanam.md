@@ -82,6 +82,30 @@ This verse is quoted in the *Mitākṣarā* (on I, 3)—along with another verse
 शिष्टानुष्ठानतो प्रतिषिद्धवर्जकश् च
 </details>
 
+<details><summary>भारुचिः (En - GPT 6.2 Sol.)</summary>
+
+In either way, learning in one's own and other treatises and their relationships [uncertain reading] is a reason in connection with study of the Smṛti treatise; otherwise there would be contradiction in meaning, and it is not seen elsewhere. Nor is it right to suppose that this treatise itself is intended [by the designation 'learned'], because no distinction has been taught, and because knowledge of the Vedic treatise is required. Nor, since this is in a context of praise, is the study of it by a learned Brāhmaṇa to be understood simply as a restriction (niyama) or exclusion (parisaṃkhyā), as we shall explain. From the force of the context this injunction of study is to be regarded as intended for hearing the treatise. How? By supplying the qualification: “It is to be studied by a Brāhmaṇa versed in the treatises concerning words, sentences and valid means of knowledge.” It is to be heard: that is the meaning.
+
+For here injunction, prohibition, counter-injunction, restriction, exclusion, repetition and arthavāda [the construction concerning the learned hearer is corrupt] are reasons that determine the true meaning. Hence, because it is extremely difficult to understand, this Smṛti treatise is to be approached through learned persons. Knowing this, the venerable author gave the qualification, “This is to be studied by a learned Brāhmaṇa”; that is, it is to be heard. The words “with care” and “properly,” in the injunction of study and of expounding it to pupils, express due regard and are appropriately understood as qualifications of both. Thus he will say:
+
+यं वदन्ति तमोभूता मूर्खा धर्मांश् च तद्विदुः ।  
+तत् पापं शतधा भूत्वा तान् वक्तॄन् अधिगच्छति ॥
+
+“The sin of that dharma which deluded fools, enveloped in darkness, declare [as if they knew it], becomes a hundredfold and falls upon those who declare it” (12.115). [The first half is damaged.]
+
+In other treatises the rule concerning speaking otherwise is of this kind [uncertain], because they too are treatises. Hence if one does not act carefully the human purpose is not accomplished, since this has a direct role in assisting it [uncertain reading]. Or, because it is not a treatise whose study is itself the object of an independent entitlement, its study is subordinate; this being so, it is indicated for the purpose of expounding it [corrupt wording]. The reference without further distinction is to be explained, as before, as praise of the treatise.
+
+Therefore it is said by some that in the words:
+
+शिष्येभ्यश् च प्रवक्तव्यं सम्यङ् नान्येन केनचित् ।
+
+“It is to be properly expounded to pupils, by no other person,”
+
+the prohibition is connected with expounding it, not with studying it. But this is an ill-considered statement, for under both interpretations there is no independent injunction of study here. Thus it has been stated. This is the verse stating the purpose of the praise of the Brāhmaṇa, together with “For the discrimination of his duties” (1.102). Or, alternatively, this mention of the qualified Brāhmaṇa, with regard to the two acts of study and exposition, is not for the purpose of imposing a restriction, since the three varṇas have entitlement to the study of this treatise, and the function of expounding is established by “प्रब्रूयाद् ब्राह्मणस्तेषाम् — The Brāhmaṇa should expound it to them” (10.1).
+
+For what purpose then? To praise the Smṛti treatise. Just as in ordinary speech, “This pair of garments, possessing such qualities, is to be worn by kings, by no other person”: the mention of the king is for the praise of the pair of garments. The mention of the king does restrict it to the king by virtue of the prescription [the precise construction is uncertain]; so likewise here. Other examples are to be mentioned here, such as “This horse, this elephant, is fit to be ridden by a king.” Having thus again praised the treatise through its connection with the learned Brāhmaṇa, for the purpose of study and the like, he praises it directly.
+</details>
+
 <details><summary>सर्वज्ञानारायणः (मन्वर्थनिबन्धः)</summary>
 
 ( २ ) सर्वज्ञानान्तः । विदुषेति । प्रयत्नतोवश्यमध्येतव्यम् । अन्ययोस्त्वनियमः । शिष्येभ्यस्तु प्रवचनमन्येन न कर्तव्यं किंतु विप्रेणैव । सम्यक्यथाविधि ।
@@ -160,6 +184,23 @@ This verse is quoted in the *Smṛticandrikā* (Saṃskāra, p. 10) which reads 
 नित्यं तत्कारणाभावाद्(?) एवं च शास्त्रस्थो (?) ऽसौ ।
 </details>
 
+<details><summary>भारुचिः (En - GPT 6.2 Sol.)</summary>
+
+Knowing it, as has been said on the basis of the context.
+
+ब्राह्मणः संशितव्रतः ।
+
+—the Brāhmaṇa of strict vows—
+
+One who performs what is prescribed and avoids what is prohibited.
+
+मनोवाग्देहजैर् नित्यं कर्मदोषैर् न लिप्यते ॥ १.१०४ ॥
+
+—is never stained by the faults of actions arising from mind, speech or body.
+
+Always, owing to the absence of their cause [uncertain reading]. Thus he is one who abides by the treatise [uncertain].
+</details>
+
 <details><summary>सर्वज्ञानारायणः (मन्वर्थनिबन्धः)</summary>
 
 शास्त्रप्रशंसांप्रक्रमते इदमिति । शंसितव्रतः चीर्णव्रतः कर्मजन्यैर्दोषैः पापैर्मनोवाक्कायकारणभेदैर्भिन्नेर्न लिप्यते प्रत्यवायज्ञानेन तत्राप्रवृत्तेः ।
@@ -233,6 +274,11 @@ He alone is entitled to receive the gift of this earth extending to the oceans; 
 <details><summary>भारुचिः</summary>
 
 प्रतिगृहीतुर् अलिप्यमानः प्रतिग्रहदोषेण । प्रकृतार्थस्तुतिपरम् एतत् किञ्चान्यत् ।
+</details>
+
+<details><summary>भारुचिः (En - GPT 6.2 Sol.)</summary>
+
+As a recipient he is not stained by the fault of receiving gifts. This is intended as praise of the matter under consideration. And further:
 </details>
 
 <details><summary>सर्वज्ञानारायणः (मन्वर्थनिबन्धः)</summary>
@@ -313,6 +359,11 @@ are spoken of as ‘*most excellent*.’
 <details><summary>भारुचिः</summary>
 
 **स्वस्ती**त्य् उत्कर्षस् तत्प्राप्त्यर्थम् अयं [**अयनम्**?] मार्गः पन्थाः । **इदम्** शास्त्रं कृतयेत् [कीर्तयेत्?] । न तदर्थानुष्ठानद्वारेण्**एदं** **निःश्रेयसं परम्** । निःश्रेयसार्थत्वान् नैश्रेयसं वा सतद्धितम् । को ऽयं निर्देशस् तदर्थविवक्षयाथ वा **स्वस्ती**त्य् अविनाशः । **अयनं** मार्गः । स्वस्त्यर्थम् अयनम् अनर्थोपरमस् तस्य साधनं **स्वत्ययनम्** । **निःश्रेयसम्** उत्कर्षो ऽभ्युदयो मोक्षाख्यशास्त्रं तदर्थं तच्छब्दं भवति । तद्धितप्रत्यये ऽप्य् (?) अयम् एवार्थः । इदानीम् अनन्तरश्लोकत्रयोपदिष्टार्थकारणं वक्ति । यस्मात्,
+</details>
+
+<details><summary>भारुचिः (En - GPT 6.2 Sol.)</summary>
+
+Svasti means prosperity; the path, the way for obtaining it, is its ayana [supplied]. This treatise is to be declared [kīrtayet conjectured]. This is the supreme highest good [the negative in the transcript is uncertain], through the performance of what it teaches. Or it is said to be directed towards the highest good (naiḥśreyasa), because it serves that purpose, with the appropriate secondary suffix. What is this expression? It is used with the intention of that purpose. Or alternatively, svasti is non-destruction and ayana means path. The path for the sake of well-being is the cessation of evil; that which serves as its means is a svastyayana. Niḥśreyasa is excellence, prosperity or liberation; the treatise is designated by that word on account of serving that purpose. Even if the secondary suffix is used, this very meaning applies. He now states the reason for the matter taught in the preceding three verses. Because:
 </details>
 
 <details><summary>सर्वज्ञानारायणः (मन्वर्थनिबन्धः)</summary>
@@ -425,6 +476,11 @@ hyperbolic eulogium; what is meant is only that *such Dharma as is adumbrated in
 स्वस्तुत्यर्थो दृष्टान्तार्थवादः । यथा **श्रुत्य्क्तो** ऽग्निहोत्रादिः **स्मार्थश्** चाष्टकादिः **परमो धर्मः**, एवम् **आचारो** ऽपि । **तस्माद् अस्मिन् सदायुक्त** इत्य् एतस्मिन् अर्थं (?) एवं वा लोकन्यायस्तुत्यैकत्वाद् यदा पुनर् अयम् अन्यः पाठः "आचारः परमो धर्मः श्र्तुय्क्तः स्मार्त एव च" इति, तदा युक्तस् त्रयः (त्व् अयम्?) पाठः-
 </details>
 
+<details><summary>भारुचिः (En - GPT 6.2 Sol.)</summary>
+
+Here dharma is declared in its entirety, what is to be done and what is to be avoided. It is not like the sayings of Buddha and others, which require further instruction owing to their not being complete in meaning [uncertain wording], whereas this is independent. “The merits and faults of acts”: the desirable and undesirable nature of their fruits, for the purpose of encouraging and dissuading [uncertain reading] in connection with what is beneficial and what is prohibited. “Of all four varṇas”: the particle api also includes those arising between the varṇas, since they have been mentioned [uncertain reading]. And their eternal conduct is that called the dharma of persons; along with it the Smārta rites such as the Aṣṭakā are to be understood. Or, although conduct is included by the word “act,” it is mentioned with a view to what follows. Thus he says:
+</details>
+
 <details><summary>सर्वज्ञानारायणः (मन्वर्थनिबन्धः)</summary>
 
 ( २ ) सर्वज्ञा नारायणः । अस्मिन्निति । धर्माधर्मसाधनं कर्मगुणदोषौ हिंसादिकर्मणी वैधत्वे गुणवत्त्वम वैधत्वे दोषवत्त्वमिति । आचारःसाक्षाद्धर्ममजनयन्नपिधर्मसाधनाङ्गमाचमनादि ।
@@ -503,6 +559,24 @@ Morality [Right Behaviour] is highest Dharma; that which is prescribed in the ś
 **आचाराद् विच्युतो विप्रो न वेदफलम् अश्नुते ।**
 
 इत्य् अनेन ज्ञायते एवाचारस्य श्रौतस्मार्तकर्माधि(दि)कारणत्वात् । तद् धि न सफलं तत्कर्मवैगुण्यात्
+</details>
+
+<details><summary>भारुचिः (En - GPT 6.2 Sol.)</summary>
+
+This is an illustrative arthavāda intended to praise the treatise itself. Just as the Agnihotra and the like, stated in Śruti, and the Aṣṭakā and the like, stated in Smṛti, are the highest dharma, so too is conduct. Hence the words “Therefore, always intent upon this” have the following meaning [uncertain construction]. Or it is so on account of the unity of the praise with ordinary reasoning. When the alternative reading is “Conduct is the highest dharma, the Śrauta and the Smārta [dharmas likewise],” then the following reading referring to the three is appropriate:
+
+तस्माद् अस्मिन् त्रये(सदा) युक्तो नित्यं स्याद् आत्मवान् द्विजः ॥ १.१०८ ॥
+
+Therefore a self-controlled twice-born man should constantly be intent upon these three. [Alternative reading in the source: sadā, “always,” instead of traye, “these three.”]
+
+Thus. And a verse of Vyāsa says:
+
+श्रौतकर्म न चेच् छक्तः कर्तुं स्मार्तं समाचरेत् ।  
+तस्याप्य् अशक्तः करणे समा(दा)चारे वहेद् बुधः ॥ इति ।
+
+“If he is unable to perform Śrauta rites, he should practise the Smārta rites. If he is unable to perform even those, a wise man should apply himself to good conduct.”
+
+Even if the reading is the bahuvrīhi compound ācāraparamo dharmaḥ, “dharma having conduct as its highest element,” the verse should still be read as follows: “Therefore a self-controlled twice-born man should always be intent upon this”; for conduct is heard to be superior to the two other dharmas. And because this is so, therefore:
 </details>
 
 <details><summary>सर्वज्ञानारायणः (मन्वर्थनिबन्धः)</summary>
@@ -592,6 +666,17 @@ See Comparative notes for [Verse 1.108 (On morality \[right behaviour\])].
 <details><summary>भारुचिः</summary>
 
 इत्य् अनेन पुनर् जायते विगुणाद् अपि कर्मणो ऽनित्याद् अस्ति फलम् इति । यद् अत्रार्थत्वं तद्विद्वांसो ज्ञातुम् अर्हत्य् उभयत्र दृष्टान्तोपपतेः ।
+</details>
+
+<details><summary>भारुचिः (En - GPT 6.2 Sol.)</summary>
+
+From this it is understood that conduct is the basis for entitlement to Śrauta and Smārta rites. For the rite does not bear fruit because of the defect in the performance of the rite [uncertain reading].
+
+आचारेण तु संयुक्तः संपूर्णफलभाग् भवेत् ॥ १.१०९ ॥
+
+But he who is endowed with conduct obtains the complete fruit.
+
+From this again it is understood that even an act which is defective, and is non-obligatory, has a fruit [the precise reading is uncertain]. The learned should ascertain what the meaning here is, since an illustrative justification is possible in either case.
 </details>
 
 <details><summary>सर्वज्ञानारायणः (मन्वर्थनिबन्धः)</summary>

@@ -162,6 +162,11 @@ Agnihotra, to live by the prescribed professions and to avoid sexual intercourse
 विवाहः प्रयोजनम् अस्य सो ऽयं **वैवाहिकः** । केषाञ्चित् गृह्यकाराणाम् आहितः, केषाञ्चिद् अनाहितः । उभयेषाम् अपीदं **विधानं** तस्मिन् **कुर्वीत** **गृह्यकर्मा**ष्टकपार्वणादि **पञ्चयज्ञविधानं** वक्ष्यमाणं यत् किं च वैश्वदेवार्थं वाष्टकं प्रत्य्ग्रहम् अहः प्रभृति च । तत्र स्मार्तकर्मारम्भः । किं कारणम् । एतव् एवं प्रत्यहं कर्मानुष्ठीयते । तस्मात् –
 </details>
 
+<details><summary>भारुचिः (En - GPT 6.2 Sol.)</summary>
+
+That whose purpose is marriage is the marriage fire. According to some Gṛhya authors it is formally established, according to others it is not formally established. This prescription is for both. In it he should perform the domestic acts, the Aṣṭakā, Pārvaṇa and the like, the procedure of the five sacrifices which is to be stated, whatever is for the sake of Vaiśvadeva, the Aṣṭakā, reception of gifts [or the morning rite; text uncertain], the beginning of the day and the like. Here there is the undertaking of Smārta rites. Why? These very rites are thus performed every day. Therefore:
+</details>
+
 <details><summary>सर्वज्ञानारायणः (मन्वर्थनिबन्धः)</summary>
 
 वैवाहिके यन्नाग्नौ लाजहोमः कृतस्तस्मिन् गार्ह्यंगृह्योक्तंविवाहोत्तरकालीनंस्वकीयंकर्म नित्यनैमित्तिकशान्तिकपौष्टिकरूपम् । पञ्चयज्ञविधानं गार्ह्येपि पृथगुक्तं । प्रवसतात्वृत्विगादिभिर्गृह्याग्नावेव तत्कर्तव्यमित्येतदर्थ । पञ्चयज्ञपदंवैश्र्वदेवमात्रपरम । पक्ति स्वान्नपाकं । गृही गृहे निवसन् ।
@@ -292,6 +297,11 @@ beings*; these are of five kinds: The first *slaughtering* is done by people hur
 यतश् चैत एवम् अतः –
 </details>
 
+<details><summary>भारुचिः (En - GPT 6.2 Sol.)</summary>
+
+And because this is so:
+</details>
+
 <details><summary>सर्वज्ञानारायणः (मन्वर्थनिबन्धः)</summary>
 
 ( २ ) सर्वज्ञा नारायणः । सूनाः प्राणिघातस्थानानि । चुल्ली पाकेन । माषादिबीजानां प्ररोहशक्तिप्रतिबद्धजीवनत्यागहेतुत्वात् । एवं पेषणी पेषणशिला पेषणेन । उपकिरत्यशुद्धानीति उपस्करोवस्करहेतुः । संमार्जनी भूयिष्ठपिपीलिकादिहिंसाहेतुः । कण्डन्युलूखलं वितुषीकरणात् । उदकुम्भोजलाशयस्थजन्तूनामुद्धरणेन घातनात् । बध्यतेपापेन निबध्यतेवाहयन्प्रवर्तयन् ।
@@ -392,6 +402,11 @@ shall honour Gods, Pitṛs, Sages, Guests and other strangers who come to him.�
 <details><summary>भारुचिः</summary>
 
 पञ्चयज्ञार्थवादार्थम् (?) इदं श्लोकद्वयम् । **सूना**वचनं च स्तुत्यर्थम् । गार्हस्थ्यकर्मणां स्तुत्य एतत् । तुरीयं न पुनर् **निष्कृतिर्** एव यथा तथा श्रुतेर् इति सामर्थ्यात् कर्मोपदेशपरम् इदं नित्यत्वाच् च न **निष्कृत्यर्थः** । **पञ्च महायज्ञास्** तेषां स्वरूपनिर्देशः ।
+</details>
+
+<details><summary>भारुचिः (En - GPT 6.2 Sol.)</summary>
+
+These two verses are explanatory statements concerning the five sacrifices. The description as places of slaughter is for commendation [of the sacrifices]. This is for praise of the acts of the householder. They are not, however, merely expiation as the words might appear to say. From the force of the context the passage is intended to prescribe the acts, and because they are obligatory it is not solely for the sake of expiation. There are five great sacrifices; the specification of their nature follows:
 </details>
 
 <details><summary>सर्वज्ञानारायणः (मन्वर्थनिबन्धः)</summary>
@@ -558,12 +573,17 @@ first is accomplished by the water-libation; the Sacrifice to Gods is accomplish
 
 <details><summary>गोविन्दराजः</summary>
 
-ते च **अध्यापनम्** इति । ‘जपो ऽहुत’ इति वक्ष्यमाणः । अध्यापनशब्देनाध्ययनम् अपि गृह्यते । स **ब्रह्मयज्ञः । **पितृ**तर्पणं पितृयज्ञः **। अग्नौ होमो **दैवयज्ञः **। भूत**बलिर्** **भूतयज्ञः** । अतिथिपूजनं मनुष्ययज्ञः । एते वक्ष्यमाणाः कर्तव्यताविशेषा इह स्वरूपमात्रेण निर्दिष्टाः ॥ ३.७० ॥
+ते च **अध्यापनम्** इति । ऽजपो ऽहुतऽ इति वक्ष्यमाणः । अध्यापनशब्देनाध्ययनम् अपि गृह्यते । स **ब्रह्मयज्ञः । **पितृ**तर्पणं पितृयज्ञः **। अग्नौ होमो **दैवयज्ञः **। भूत**बलिर्** **भूतयज्ञः** । अतिथिपूजनं मनुष्ययज्ञः । एते वक्ष्यमाणाः कर्तव्यताविशेषा इह स्वरूपमात्रेण निर्दिष्टाः ॥ ३.७० ॥
 </details>
 
 <details><summary>भारुचिः</summary>
 
 **अध्यापन**शब्देनाध्ययनं **ब्रह्मयज्ञो** गृह्यते गुणवृत्त्यापि । पितृभ्यो दानं **तर्पणं** **पितृयज्ञः** । अन्नहोमो देवयज्ञस् ततो ऽन्यत्र बलिहरणं भूतयज्ञः । अतिथिभ्यो ऽन्नदानं मनुष्ययज्ञः । एते ब्रह्मयज्ञादयः प्रकरणात् तद् वैश्वदेविकाः ।
+</details>
+
+<details><summary>भारुचिः (En - GPT 6.2 Sol.)</summary>
+
+By the word “teaching,” study or recitation is included, namely Brahmayajña, by a secondary use of the word also. Giving to the ancestors is the tarpaṇa, the sacrifice to the ancestors. Offering food in the fire is the sacrifice to the gods; making the bali offering apart from that is the sacrifice to beings. Giving food to guests is the sacrifice to human beings. From the context, these beginning with Brahmayajña belong to the Vaiśvadeva observance.
 </details>
 
 <details><summary>सर्वज्ञानारायणः (मन्वर्थनिबन्धः)</summary>
@@ -649,6 +669,11 @@ feeding of children, young girls, old persons, the pregnant woman, the sick and 
 <details><summary>भारुचिः</summary>
 
 उपसंहारार्थम् इदं श्लोकान्ते ऽपि चाहुर् अपुनर्भुवे विगुणा जप्येते (?) शक्तितः प्रत्यहम् अनुष्ठेयेन महासाधनेनैवेति । तथा चात्र शक्तित इति वचनं कस्य पुनर् हेतोः । येन –
+</details>
+
+<details><summary>भारुचिः (En - GPT 6.2 Sol.)</summary>
+
+This verse is intended as a conclusion. [The following phrase concerning recitation and absence of rebirth is corrupt.] “According to his ability,” that is, by such substantial means as are to be employed daily in their performance. Thus for what reason is the expression “according to his ability” used here? Because:
 </details>
 
 <details><summary>सर्वज्ञानारायणः (मन्वर्थनिबन्धः)</summary>
@@ -774,6 +799,11 @@ See Comparative notes for [Verse 3.71].
 चतुर्थ्या सम्प्रदानार्थतया पठितव्यो ऽयं श्लोकः । <u>भृत्यात्मा न च विश्वेदेवान्तर्भूताव् एव गृह्येते देवता</u> (???) । एवं बलिहरणसम्बन्धाद् भूतानीत्य् अभिधीयन्ते ऽतो देवताग्रहणेन गृहीतत्वात् । पृथङ् न पर्यन्ते भूतानि न श्लोके "**उच्छ्वसन् न स जीवति**" इत्य् अपि एवं (?) श्रुतो ऽपि स्तुतिसामर्थाद् द्रष्टव्यः । निर्व्यापश् च देवतादिभ्यो दानम् उच्यते । ब्रह्मदानं च ऋषिभ्यो गुण आम्नातं तेषां सैष विध्यर्थम् इदं पुनर्वचनम् ।
 </details>
 
+<details><summary>भारुचिः (En - GPT 6.2 Sol.)</summary>
+
+The verse is to be construed with the dative, in the sense of the recipient. Dependants and oneself are not included within the Viśvedevas [the following wording is corrupt]. In relation to the making of the bali offering they are designated as beings; hence, since the beings are included by the mention of deities, they are not mentioned separately in the verse. Though “he does not live, though he breathes” is heard, it should be understood by the force of the commendation. Nirvāpa is giving to the deities and the others, and giving Brahman to the seers is taught as a subordinate matter [uncertain]. This repetition is intended to prescribe these.
+</details>
+
 <details><summary>सर्वज्ञानारायणः (मन्वर्थनिबन्धः)</summary>
 
 देवातानां देवयज्ञेन न निर्वपति न ददाति । भृत्यानांभूतानां । आत्मनोब्रह्मयज्ञेनननिर्वपति न ददाति । नात्मानं तत्फल बंधिनंकरोति तस्य त्वाभ्युदयसाधनत्वादिति एवंपञ्चयज्ञा उक्ताः ।
@@ -862,6 +892,11 @@ fire; those not offered into the fire are the*Prahuta*; and the feeding of Brāh
 <details><summary>भारुचिः</summary>
 
 एषाम् एव महायज्ञानां पुनर्वचनं सञ्ज्ञान्तरप्रदर्शनार्थं शेषविध्यर्थं चास्य श्लोकस्य विवरणार्थमयम् उत्तरः श्लोकः ।
+</details>
+
+<details><summary>भारुचिः (En - GPT 6.2 Sol.)</summary>
+
+The repetition of these very great sacrifices is to show their alternative designations, and for the sake of prescribing supplementary matters. The next verse is intended to elucidate this verse:
 </details>
 
 <details><summary>सर्वज्ञानारायणः (मन्वर्थनिबन्धः)</summary>
@@ -967,6 +1002,11 @@ See Comparative notes for [Verse 3.73].
 अस्य प्रयोजनं सर्वजगद्ग्रहणं दर्शयति गृहस्थस्य ।
 </details>
 
+<details><summary>भारुचिः (En - GPT 6.2 Sol.)</summary>
+
+Recitation is Brahmayajña, from the context. [The expression explaining its name is damaged.] Oblation in the fire is huta, the very act called the sacrifice to the gods. The bali offering is prahuta; it has been described as the sacrifice to beings. Giving to a Brāhmaṇa is brāhmya huta; honouring the foremost of the twice-born is what has been called honouring a guest. Prāśita is the satisfying of the ancestors, namely śrāddha, giving water and so on. Thus these very five great sacrifices connected with Vaiśvadeva are designated by the word pākayajña. What is the purpose of this form of designation? Other applicable injunctions would be included under the term pāka [uncertain], so that the injunctions concerning the pākayajñas may apply. Even one lacking the means [the next words about the householder and the three are corrupt] should endeavour [to perform them].
+</details>
+
 <details><summary>सर्वज्ञानारायणः (मन्वर्थनिबन्धः)</summary>
 
 जपोऽहुतोहोमाभावात् । हुतो होआत् प्रहुतःप्रगतहुतःप्रेतिप्रगतार्थे । ब्रह्मणि ब्राह्मणे हुतं ब्राह्मं । प्रकर्षेण विप्रैरश्यतेत्रेति प्राशितम् ।
@@ -1047,6 +1087,17 @@ towards the east or the north............ one should study the Veda.’
 <details><summary>भारुचिः</summary>
 
 एवं च महायज्ञैकदेशानुष्ठानाद् अपि सर्वलोकानुग्रहो यस्मात् ।
+</details>
+
+<details><summary>भारुचिः (En - GPT 6.2 Sol.)</summary>
+
+He shows the purpose of this on the part of the householder as the support of the entire world:
+
+दैवकर्मणि युक्तो हि बिभर्तीदं चराचरम् ॥ ३.७५ ॥
+
+For one devoted to the divine rite sustains all this, moving and unmoving.
+
+Thus even by performing one portion of the great sacrifices the whole world is benefited, because:
 </details>
 
 <details><summary>सर्वज्ञानारायणः (मन्वर्थनिबन्धः)</summary>
@@ -1152,6 +1203,11 @@ This verse is quoted in *Aparārka* (p. 994).
 होमयज्ञस्तुतिर् इयं प्रकरणात् किञ्च नान्यत् ।
 </details>
 
+<details><summary>भारुचिः (En - GPT 6.2 Sol.)</summary>
+
+From the context this is praise of the sacrifice involving an oblation in fire, not something else.
+</details>
+
 <details><summary>सर्वज्ञानारायणः (मन्वर्थनिबन्धः)</summary>
 
 अग्नौ प्रास्ताहुतिरिति वक्ष्यमाणक्रमेणाग्न्यादादित्ययोरन्योन्यतेजः संबन्धादग्निगताहुत्या आदित्याप्यायनंतस्माच्चाप्यायिताद्वृष्टिः ।
@@ -1226,6 +1282,18 @@ The compound ‘*itarāśramāḥ*’ is to be expounded as a *Karmadhāraya* co
 तथा गृहस्थम् आश्रित्य वर्तन्त इतराश्रमाः ॥ ]**
 
 एवं च सति,
+</details>
+
+<details><summary>भारुचिः (En - GPT 6.2 Sol.)</summary>
+
+[Variant supplied in the transcript:]
+
+यथा वायुं समाश्रित्य सर्वे जीवन्ति जन्तवः ।  
+तथा गृहस्थम् आश्रित्य वर्तन्त इतराश्रमाः ॥
+
+Just as all creatures live depending upon the air, so the other āśramas live depending upon the householder.
+
+This being so:
 </details>
 
 <details><summary>सर्वज्ञानारायणः (मन्वर्थनिबन्धः)</summary>
@@ -1350,6 +1418,11 @@ the others being unproductive.’
 अधिकृतकर्मानुष्ठानस्तुतिप्रकरणसामर्थाद् वेदितव्या यतश् चैतद् एव महाप्रयोजनो गृहस्थाश्रमः सर्वलोकानुग्राहितया । अतः –
 </details>
 
+<details><summary>भारुचिः (En - GPT 6.2 Sol.)</summary>
+
+It should be understood from the force of the context, which is praise of performance of the acts for which one is eligible. And because this householder's āśrama has so great a purpose by benefiting the entire world, therefore:
+</details>
+
 <details><summary>सर्वज्ञानारायणः (मन्वर्थनिबन्धः)</summary>
 
 एतदेव व्युत्पादयति यस्मादिति । गृहस्थस्यैवाध्यापनाधिकारात्त्रयोप्यज्ञानेन । वनस्थस्यापि भिक्षाभ्रमणोपदेशात् । त्रयोप्यन्नेनच धार्यन्तैत्यर्थः । ज्येष्ठोगुरुतया पोषकतयाच ।
@@ -1458,6 +1531,11 @@ Buhler and Burnell).
 फलविधिना स्तुतिः पञ्चमहायज्ञानुष्ठानस्य ।
 </details>
 
+<details><summary>भारुचिः (En - GPT 6.2 Sol.)</summary>
+
+This is praise of performance of the five great sacrifices through prescription of the fruit.
+</details>
+
 <details><summary>सर्वज्ञानारायणः (मन्वर्थनिबन्धः)</summary>
 
 अक्षयंचिरभोग्यं । अधार्योधारयितुमशक्यः ।
@@ -1551,6 +1629,11 @@ three debts; he repays that to the sages, by means of religious studentship, tha
 <details><summary>भारुचिः</summary>
 
 किं तद् इदम् उच्यते ।
+</details>
+
+<details><summary>भारुचिः (En - GPT 6.2 Sol.)</summary>
+
+What that is is now stated:
 </details>
 
 <details><summary>सर्वज्ञानारायणः (मन्वर्थनिबन्धः)</summary>
@@ -1686,6 +1769,11 @@ the gods, one should make offerings to the Elementals, and also offer food on th
 <details><summary>भारुचिः</summary>
 
 अयम् इज्याङ्गप्रदर्शनार्थः श्लोकः । विहितकर्मानुष्ठानसाधनापेक्षं तु (?) । किं च, इदम् अपि तावत्,
+</details>
+
+<details><summary>भारुचिः (En - GPT 6.2 Sol.)</summary>
+
+This verse is intended to specify the constituents of the sacrifices. [The following phrase refers to dependence on the means of performing prescribed acts; its wording is uncertain.] And further, at least this also:
 </details>
 
 <details><summary>सर्वज्ञानारायणः (मन्वर्थनिबन्धः)</summary>

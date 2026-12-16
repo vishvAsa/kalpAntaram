@@ -132,6 +132,13 @@ Modern writers and lecturers on what they call ‘*Varṇā-śramadharma*’ sho
 एषा वर्णाश्रमव्यवस्था धर्मस्याभ्युदयहेतोर् आफलप्रदाता(त्र?)वस्थायिनो मुख्यस्य योनिः कारण एव भवतां समासेनाभिहिता मया "विद्वद्भिः सेवितः सद्भिः" (म्ध् २.१) इत्य् अत्र श्लोके तत्प्रसङ्गे । न च शास्त्रपरिभाषा "कामात्मता न प्रशस्ता" (म्ध् २.२) इत्येवमाद्या । यावद् अयं श्लोकम् "**सम्भवश् चास्य सर्वस्य**" जगतः स्थितिप्रलयाभ्यां सह तत्समानार्थानि चान्यान्य् अपि ब्राह्मणस्तुतिप्रकरणादीनि प्रथमे ऽध्याये शास्त्रारम्भसामर्थ्यदर्शनार्थान्य् उक्तानि सन्ति । पुनर् इहानुक्तानि तेषाम् अप्य् उपसंहारार्थम् । उपसंहारश् च वक्ष्यमाणप्रकरणोपन्यासार्थः । तस्य चासम्मोहः प्रयोजनं श्रोतुः । स च पुरुषार्थः यथैतत्समुपसंहृत्य प्रतिज्ञातार्थाभिधित्सयाचार्य इदम् आह- "**वर्णधर्मान् निबोधत**" । किमर्थम् आश्रमधर्मा नोक्ता यस्मात् ते ऽपि वर्णधर्मा एवं च तत् सर्वं नियोगशिष्टत्वात् तेषाम् । एवं च ये वर्णधर्माः केचित् सर्वावस्था आचमनादयः अवस्थाधर्माश् चाश्रमधर्मा अवस्थान्तरधर्मेभ्यो विशिष्टाः । एवं च सति यावन्तो ऽत्र धर्मा उच्यन्ते सर्वे ते वर्णधर्मा यावद् वर्णभावि (?) येन जातेर् अनपायाद् इति ।
 </details>
 
+<details><summary>भारुचिः (En - GPT 6.2 Sol.)</summary>
+
+This arrangement of the varṇas and āśramas, the source, that is, the cause, of dharma in the primary sense, which is a cause of prosperity and remains until it bestows its fruit, has been briefly stated to you by me, in the course of the discussion beginning with the verse “विद्वद्भिः सेवितः सद्भिः” — “Practised by learned and good men” (2.1). The general rules of the treatise beginning with “कामात्मता न प्रशस्ता” — “Being governed by desire is not commended” (2.2), down to this verse, are not themselves that source [the negative construction is uncertain]. “And the origin of this whole [world]”: its origin together with its preservation and dissolution, and other matters of like purpose such as the sections praising the Brāhmaṇa, which were stated in the first chapter in order to demonstrate the purpose of undertaking the treatise, have not been repeated here. The expression is intended to conclude those also. The conclusion is for the introduction of the section to follow; its purpose for the hearer is freedom from confusion, and that is a human end. Thus, having concluded these matters, the teacher, wishing to state the subject promised, says, “वर्णधर्मान् निबोधत” — “Learn the dharmas of the varṇas.”
+
+Why are the dharmas of the āśramas not stated? Because they too are dharmas of the varṇas, since all those duties are taught by injunction to members of the varṇas. Among the dharmas of the varṇas, some, such as sipping water, apply in all conditions. Others, the duties of the āśramas, are duties pertaining to a particular condition, distinct from the duties of another condition. Therefore, however many dharmas are stated here, they are all dharmas of the varṇas, insofar as they continue with one's varṇa [reading uncertain], since one's jāti does not cease.
+</details>
+
 <details><summary>राघवानन्दः (मन्वर्थचन्द्रिका)</summary>
 
 वर्तिष्यमाणंवक्तुंवृत्तंनिगमयति एषेति । योनिःकारणम् । श्रुतिस्मृतिसदाचारब्राह्मणोपदेशैर्विना धर्मोन जायतैति भावः । संभवः प्रथमाध्यायोक्तःसर्गः । वर्णधर्मानिति तेन भविष्यपुराणोक्तानांवर्णमाश्रित्ययोधर्मोवर्णधर्मःसौच्यते । यथा विप्रोन्न हन्तव्यःसुरापेया न च द्विजैः । यस्त्वाश्रमंसमाश्रित्यअधिकारःप्रवर्तते ॥ सखल्वाश्रमधर्मस्तुभिक्षादण्डादिकोयथा । वर्णत्वमाश्रमत्वंच योधिकृत्य प्रवर्तते ॥ सवर्णाश्रमधर्मस्तुमौञ्जीयमेखला यथा ॥ योगुणेन समुद्भूतोगुणधर्मःस उच्यते ॥ यथामूर्धाभिषिक्तस्य प्रजानांपरिपालनम् । निमित्तमेकमाश्रित्य योधर्मः संप्रवर्तते ॥ नैमित्तिकः सविज्ञेयः प्रायश्चित्तं विधीयते । इत्यादिवर्णाश्रमगुणनैमित्तिकधर्माणांपञ्चानांसंग्रहः ।
@@ -240,6 +247,11 @@ the Final (Death) Rites.’
 <details><summary>भारुचिः</summary>
 
 एतावद् उपसम्पन्नः श्रुतिपूर्विकाम् अष्टकादिश्रुतिं मन्यन्ते (?) । तत्पक्षेणेदं युक्तम् एव वैदिकत्वं गर्भाधानादीनां संस्कारकर्मणां येषाम् अपि प्रमाणान्तरं स्मृतिस् तेषाम् अपि वैदिकमन्त्रसाध्यत्वान् नैषां वैदिकत्वम् उपचर्यते । वैदिककर्मशेषत्वाद् वा वैदिकत्वम् । स्तुतिपरं चेदं वैदिकत्वम् । वैदिकैर् इव **वैदिकैः कर्मभिः** गर्भाधानादिभिः । **पुण्यैर्** इत्य् अर्थवादः । ते तं (?) **निषेकाद्**इभावि**द्विजन्मनां** **कार्यः शरीरसंस्कार** इति पितुर् अयम् उपदेशः । कस्य पुनर् हेतोः । येनासौ (?) **पावनः** **प्रेत्य** **[४८]** चोत्कर्षहेतोः । दर्मस्याप्रतिबन्धेनेह च कुष्ठादिशरीरोपघातहेतुप्रबन्धेन । सो ऽयम् उभयार्थवादः । पुण्यसम्बन्धेन पावनत्वेन च **कार्यः** (?) **शरीरसंस्कार** इति अयं विधिः । सामान्यसर्वसंस्कारकर्मणां स्मार्तानाम् अनुष्ठेयकर्मणाम् इत्य् अयं चान्यस् तच्छेष् एव ।
+</details>
+
+<details><summary>भारुचिः (En - GPT 6.2 Sol.)</summary>
+
+Those who hold that the tradition of the Aṣṭakā and the like has Śruti for its antecedent [the first clause is uncertain] can, on that view, properly maintain the Vedic character of the sacramental rites such as Garbhādhāna. Even for those who hold Smṛti to be a separate authority, the rites are Vedic inasmuch as they are to be accomplished with Vedic mantras; their Vedic character is not merely a figurative attribution. Or they are Vedic because they are subsidiary to Vedic action. Or this attribution of Vedic character is for praise: the acts beginning with Garbhādhāna are Vedic as if they were Vedic acts themselves. “Meritorious” is an explanatory commendation. By these, the bodily purification beginning with impregnation of those who are to be twice-born should be effected. This instruction is addressed to the father. For what reason? Because it is purifying after death, being a cause of excellence through the unobstructed operation of dharma; and here, through [the removal of] the succession of causes of bodily affliction such as leprosy [the construction is damaged]. Thus this is a twofold explanatory commendation. The commendation lies in its connection with merit and in its purifying character. “Bodily purification should be effected” is the injunction. It applies generally to all sacramental acts taught by Smṛti that are to be performed. The following statement too is subsidiary to it.
 </details>
 
 <details><summary>सर्वज्ञानारायणः (मन्वर्थनिबन्धः)</summary>
@@ -552,6 +564,13 @@ through the gradual appearance of the several limbs, in the same manner Brāhma�
 गर्भसंस्कारप्रयोजनास् तत्रभवा वा गार्भैश् तैः **गार्भैर् होमैर्** इति । होमग्रहणं प्रदर्शनार्थम् । कस्य । मन्त्रक्रियौषधप्रयोगाणां गृह्योक्तानाम् । एवं च कृत्वेदम् (मं) वादं वाक्यम् ईदृशं भवति । होममन्त्रक्रियौषधप्रयोगैर् होमैः । कस्मात् । एतद् धोमग्रहणं प्रदर्शनार्थम् एवं कल्पत इति चेद् येन त्रयाणां गर्भाधानपुंसवनसीमन्तोन्नयनानां द्वाव् आद्यौ संस्कारौ मन्त्रौषधप्रयोगमासे द्वाव् होमकौ प्रतिगर्भं च भवतः । तृतीयस् तु सहोमकः । सीमन्तोन्नयनं प्रथमगर्भविषय एवात्र संस्कारो न प्रतिगर्भं पूर्वसंस्कारवद् अतो निदर्शनार्थं होमग्रहणं कल्पितम् । आदिशब्दलोपो वात्र द्रष्टव्यः । होमादिभिः होमैर् उपलक्षणार्थं च होमग्रहणम् । सकर्मकस्य गर्भसंस्कारकर्मणः **जातकर्मचौलमौञ्जीनिबन्धनास्** तु संस्कारा अभिहिता एवं साक्षाद् उपदिश्यन्ते समासतद्धिताभ्याम् । अथ वा होमग्रहणं प्रतिपदः स्थाने (?) ऽपि द्रष्टव्यम्, न पूर्वविषयम् एव । अतश् च गार्भैर् होमैर् जातकर्महोमैश् चौलैः होमैर् मौञ्जीनिबन्धनैश् च होमैस् तेषां मौञ्जी । (?) कामातुर् (?) अस्य पुरुषचिन्तनेन शोणितं दुष्यति । तथा च वक्ष्यति "यन् मे माता प्रलुलुभे" (म्ध् ९.२०) इति । पितुश् च प्रतिषिद्धमैथुनसङ्कल्पाभ्यासौ शुक्लम् एवं तन्निमित्तं गर्भस्य यद् **एनस्** तद् **बैजिकम्** । अथ वा विनैवाशुभचिन्तनेन मातापित्रोर् लोहितरेतसी अशुचिनी स्वभावत एव । यतस् तत्सम्बन्धनिमित्तम् एनो गर्भस्य बैजिकं गार्भिकम् अप्य् (?) अशिचिस्थानाभाभ्यां तद् (?) एनस् तद्बीज्नाम् अपमृज्यते गर्भाधानादिसंस्कारैः । इत्य् एवं च कृत्वैषो ऽर्थवादो यथाकथञ्चित् प्रकृतविधिस्तुत्यर्थः न कारणोपदेशः प्रमाणशास्त्रविरोधाद् इत्य् एवं चापरस् तच्छेष एवार्थवादः ।
 </details>
 
+<details><summary>भारुचिः (En - GPT 6.2 Sol.)</summary>
+
+Gārbha means those acts whose purpose is the purification of the embryo, or those which occur in connection with it. “Through those oblations connected with gestation”: the mention of oblations is for the purpose of illustration. Of what? Of the mantras, actions and applications of medicinal substances taught in the Gṛhya scripture. Under this interpretation, this explanatory statement is understood as “through oblations, mantras, acts and the application of medicinal substances.” Why is the mention of oblations interpreted as merely illustrative? Of the three sacraments Garbhādhāna, Puṃsavana and Sīmantonnayana, the first two consist merely in the use of mantras and medicinal substances, are without oblations [conjectural reading], and occur at each pregnancy. The third, however, is accompanied by oblations. The sacrament of Sīmantonnayana has the first pregnancy alone for its object, and is not performed at every pregnancy, as the preceding sacraments are. Therefore the mention of oblations is understood illustratively. Or the word ādi, “and the like,” is to be supplied: through oblations and the like. The mention of oblations then indicates all of the acts pertaining to the sacramental treatment of the embryo. The sacraments of Jātakarman, Caula and the binding of the muñja girdle are expressly taught through the compound and the derivative forms. Or the mention of oblations is to be understood as applying separately to each term, and not merely to the first. Accordingly: through the oblations of the gestation rites, the oblations of Jātakarman, the oblations of Caula and the oblations of the binding of the muñja girdle. [A fragment concerning muñjī is corrupt.]
+
+The blood of a woman overcome by desire is defiled by her thinking of another man [conjectural restoration]. Thus he will say, “यन्मे माता प्रलुलुभे” — “Insofar as my mother desired [another man]” (9.20). The semen of the father likewise is defiled by the resolve and repeated thought of prohibited intercourse. The impurity of the embryo due to this cause is that arising from the seed. Or even in the absence of improper thought, the blood and semen of the mother and father are naturally impure. Hence the impurity of the embryo due to contact with them is that arising from the seed; that arising from gestation is due to [contact with] an impure place [reading uncertain]. The impurity of the twice-born is wiped away by the sacraments beginning with Garbhādhāna. Under this interpretation, the explanatory statement is in one way or another for the praise of the injunction in question, and does not teach a separate cause, because that would conflict with the authoritative scripture. The following is another explanatory statement subsidiary to that same injunction.
+</details>
+
 <details><summary>राघवानन्दः (मन्वर्थचन्द्रिका)</summary>
 
 शरीरसंस्कारैत्युक्तंतत्र कथंकस्य संस्कारस्तत्राह गार्भैरिति द्वाभ्यां । गर्भेधेहि सिनीवालीत्यादिमन्त्रोक्तैः गर्भसंस्कारैः गार्भहोमैः सीमन्तोन्नयनादिप्रयुक्तैः जातकर्म जातस्य यत्कर्म समन्त्रकंसर्पिः प्राशनादिरूपंतत् । चौडंचूडाकर्म । मौञ्जीनिबन्धनंमौञ्जीनिबध्यतेऽनेनेति मौञ्जीनिबन्धनंउपनयनं एतैरेनः पापमपमृज्यते नाश्यते नश्यतीति यावत् । बैजिकंप्रतिषिद्धमैथुनसंकल्पादिना पैतृकरेतोदोषेणोत्पन्नं । गार्भिकंअशुचिमातृगर्भवासजंमातुर्व्यभिचारसंकल्पजं च । यन्मे माता प्रलुलोभेत्यादिश्रुतेः ।
@@ -764,6 +783,22 @@ _येषु कर्मसु माणवकस्य संस्कार�
 > ब्रह्मणो ग्रहणं चैव क्रमेण विधिपूर्वकम् ॥ (म्ध् २.१७३)
 
 **व्रतैर्** इत्य् अत्र ऋग्वेदादिग्रहणप्रयोजनैः प्रतिवेदनियतैर् अथ वा सावित्रादिभिर् होमैर् इत्य् अग्निकार्यविषयैः समिदाधानादि <u>विद्येनेति</u> (?) त्रिवेदाध्ययनेन च यथा वेदव्रतम् **इज्या** । ये गुरुशुश्रूषया, ये ऽपि तपः चरन्ति तेषाम् अपि गुरुशुश्रूषयैव तपो **(४८)** विज्ञेयम् । स्नानं चानुपदिष्टम् अपि तत्सहचरितस्याध्ययनादेर् ब्रह्मचारिधर्मस्योपदेशाद् अर्थ(ं)गृहीतम् । उद्वाहश् च सुतग्रहणाद् विज्ञेयः । **सुतैर्** इति धर्मप्रजोत्पत्त्या । **महायज्ञैर्** पञ्चभिः स्मार्तैर् हुतयज्ञादिभिर् **यज्ञैश् च** ज्योतिष्टोमादिभिश् श्रौतैर् **ब्राह्मीयं क्रियते तनुः** । ब्रह्म प्राप्त्यर्थाधाना(?) **ब्राह्मी** सेयं स्मार्तसंस्कार्यविवेकशुद्धिप्रकर्षकाष्ठा तदनुष्टातुर् उच्यते सर्वस्मार्तधर्मस्तुयर्था । कथम् एतद् धि स्मार्तसंस्कारकर्मणो माहात्म्यं येनायम् ईदृशः कायो ह्य् अत्यन्ताशुद्धः (?) सन् ब्रह्मप्राप्त्यर्हः क्रियते । एवं तर्हि श्रौतयज्ञाभिधान् अयुक्तम्, अस्यां श्रौतो ज्योतिष्टोमादिभिर् यज्ञैर् "**ब्राह्मीयं क्रियते तनुः**" एवं स्मार्तैर् अपि सर्वसंस्कारकर्मभिः । तथा च श्रौतस्मार्तकर्मसमुच्चयसाध्यः परः पुरुषार्थो ब्रह्मत्वप्राप्तये नियुक्तो भवति न श्रुतिवाद्दानुष्ठानमात्रसाध्यः, एवं च प्रकरणसामर्थ्यात् स्मृतिशास्त्रस्तुतिर् अपरित्यक्ता भवति । <u>अपरः</u> पुनर् आह- "अनेन श्लोकत्रयेण गर्भादिशुद्धिर् उच्यते । पतितोत्पन्नस्य संस्कारप्राप्त्यर्थं तस्य हि शुद्धिअर् अर्थवती, तेनेतरस्य" । अत्रोच्यते । एवं हि सति पतितोत्पादो गर्भसंस्काराणां प्रयोजकः स्यात् । तथा च नैमित्तिकत्वाद् अनित्यत्वं तेषां प्राप्नुयात् । प्रायश्चित्तार्थत्वं च । न चैतद् इष्टम् अप्रकरणत्वान् नित्यत्वाच् चैषाम् । यच् चोक्तं तस्य हि शुद्धिस्तुतिर् अर्थवती नेतरस्येति । अत्रोक्तम् "कार्यः शरीरसङ्कारः" (म्ध् २.२६) इत्य् अस्य विहितार्थानुष्टानस्य प्ररोचनैषा स्तुतिर् नानर्थिका (?) । तथा सर्वार्थवादविहितानुष्ठानस्स्तुत्यर्थैव । यदि चासौ <u>पतनीयेनायोगानैवैन स्वी</u> (??) । इदं तर्हि वक्तव्यम् । भवता श्लोकत्रये गर्भादानादिशुद्धिर् उच्यत इति । तस्माद् यथोक्त एव श्लोकत्रयार्थः ।
+</details>
+
+<details><summary>भारुचिः (En - GPT 6.2 Sol.)</summary>
+
+“Through study of one's sacred text” means the study of the praṇava, vyāhṛtis and Sāvitrī, which is subsidiary to initiation. Why? Because the study of the Veda is subsequently mentioned as well [reading uncertain], and a man who has not been instructed in the Vedic observances is not eligible to study the Veda. Thus he will say:
+
+कृतोपनयनस्यास्य व्रतादेशनम् इष्यते ।  
+ब्रह्मणो ग्रहणं चैव क्रमेण विधिपूर्वकम् ॥ २.१७३ ॥
+
+For him whose initiation has been performed, the instruction in the observances is prescribed, and the acquisition of the Veda in due order and according to rule. (2.173)
+
+“Through observances” means through the observances separately prescribed for each Veda for the purpose of learning the Ṛgveda and the others, or through the observances concerning the Sāvitrī and the like. “Through oblations” means those belonging to the performance of service to the sacred fire, such as putting fuel upon it. “Through the threefold knowledge” means through studying the three Vedas. [The following words concerning worship and the Vedic observances are damaged.] In the case of those who perform service to their teacher, and also those who practise austerity, that very service to the teacher is to be understood as austerity. Although the graduation bath is not expressly taught, it is included by implication, since the duties of the Vedic student, such as study, which are associated with it, are taught. Marriage is to be understood from the mention of sons. “Through sons” means through begetting lawful offspring. “Through the great sacrifices” means through the five great sacrifices taught in Smṛti, such as the sacrifice consisting of oblation; “and through sacrifices” means through Śrauta sacrifices such as Jyotiṣṭoma. “This body is made fit for Brahman”: it is brāhmī in the sense of being fit for attaining Brahman [the derivation is damaged]. This culmination of the excellence of the purification of the body by the sacramental rites of Smṛti is declared of the performer of those acts for the sake of praising all the dharmas taught by Smṛti.
+
+How? Such is the greatness of the sacramental action taught in Smṛti that this body, though extremely impure [reading uncertain], is made fit for the attainment of Brahman. An objection: in that case, the mention of the Śrauta sacrifices is inappropriate. The reply is that just as this body is made fit for Brahman by sacrifices such as Jyotiṣṭoma taught in Śruti, so also it is made so by all the sacramental acts taught in Smṛti. Thus the highest human end, directed toward attaining the state of Brahman, is to be accomplished by the combination of acts taught by Śruti and Smṛti, not by the mere performance of acts stated by Śruti. Thus, by the force of the context, the praise of the Smṛti scripture is not abandoned.
+
+Another says: “Through these three verses purification from the impurity of the embryo and the like is declared, for the purpose of establishing the sacramental eligibility of a person born of an outcaste. For his purification is meaningful, not that of another.” This is answered: if this were so, birth from an outcaste would occasion the gestational sacraments; consequently they would become occasional, not obligatory, and would have the nature of expiation. This is not accepted, because that is not the context and because they are obligatory. As to the statement that praise of purification is meaningful only in his case and not in that of another, the reply has already been given. This commendation is intended to induce the performance of the action enjoined by “कार्यः शरीरसंस्कारः” — “Bodily purification should be effected” (2.26), and it is not purposeless. Every explanatory commendation similarly praises the performance of that which has been enjoined. [The next clause concerning an act causing loss of caste is too damaged for a certain translation.] In that case the statement made by you, that purification beginning with Garbhādhāna is taught in the three verses, still requires explanation. Therefore the meaning of the three verses is precisely as stated above.
 </details>
 
 <details><summary>सर्वज्ञानारायणः (मन्वर्थनिबन्धः)</summary>
@@ -1080,6 +1115,11 @@ hence that day is sacred; hence one should give away vessels full of sesamum, al
 **प्राङ्नाभिवर्धनाद्** इति उक्तजातकर्मकालोपलक्षणम् एतत् । पुङ्ग्रहणं तु नपुंसकनिवृत्त्यर्थम् । स्त्रीणाम् अमन्त्रकम् अवभृतं (??) वक्ष्यति । अथ वा पुङ्ग्रहणम् अविवक्षितम् । जातेर् अधिकारात् ज्वरितं ज्वरम् उक्तं वा (?) । दिनान्ते भोजयेन् नरम् इति । यद् वा मन्त्रम् अर्हतीति **मन्त्रवत्** । किं तत् । **प्राशनम्** । कस्य । कुमारस्य । केषाम् । **हिरण्यमधुसर्पिषाम्** । घृतस्यैकस्यैवेत्य् एके । इतः प्रभृति (?) गृह्योक्तानां विधीनां सामान्यानुक्रमणं प्रामाण्यार्थम् आम्नातानां (?) च प्राप्त्यर्थम् इष्यते ऽभ्यधिकविध्युपसङ्ग्रहः शाखान्तराविरुद्धः श्रुतिवद् अत्र ।
 </details>
 
+<details><summary>भारुचिः (En - GPT 6.2 Sol.)</summary>
+
+“Before the cutting of the umbilical cord” indicates the stated time of the birth rite. The mention of the male is for excluding one of neuter sex. For females he will prescribe the rite without mantras [the designation of the rite in the transcript is corrupt]. Or the mention of the male is not intended to restrict the injunction. [The illustration about an expression denoting a class, followed by a reference to fever, is damaged.] As in the statement, “One should feed a man at the end of the day.” Or, that which deserves to be accompanied by a mantra is mantravat. What is that? The feeding. Of whom? Of the child. With what? With gold, honey and clarified butter. Some say that the clarified butter alone is meant [the scope of “alone” is uncertain]. From this point onwards the rules taught in the Gṛhya scriptures are generally set forth in order to establish their authority, and for the application of those transmitted [reading uncertain]. The inclusion of additional rules which do not conflict with another Vedic branch is admitted here, just as in Śruti.
+</details>
+
 <details><summary>सर्वज्ञानारायणः (मन्वर्थनिबन्धः)</summary>
 
 वर्धनं छेदनं जातकर्म तन्नामकंकर्म मन्त्रवन्मेध्यं तदेव सवितेत्यादि मन्त्रयुक्तंयदद्धिरण्यसंसृष्टानांमधुसर्पिषां अस्य शिशोःप्राशनंतदपि प्रागेव नाभिज्छेदात् एतच्च गृह्यसूत्रेषु जातकर्म जातसाक्षाद्विएतदङ्गंमनुर्मन्यते पुंसो न नपुंसकस्य स्त्रीणांतु वक्ष्यते ।
@@ -1252,6 +1292,11 @@ As regards the ‘*puṇya tithi, muhūrta* and *nakṣatra*’ the reader is re
 <details><summary>भारुचिः</summary>
 
 स्वार्थे **धेय**प्रत्ययः । एवं च नामैव **नामधेयम्** । प्रकृतस्य कुमारस्य **कारयेत्** । पितुर् अयम् उपदेशः । यो वा यत्रेष्टे । कस्मिन् काले । **दशम्याम्** । जन्माधिकार उच्यते । त(त) ? एव प्रभृति दशमी द्रष्टव्या । न चन्द्रतिथिः, सामर्थ्यात् । एतेन **द्वादशी** व्याख्याता । प्**उण्य**शब्द उभयविशेषणः । पुण्ययोस् तिथिमुहूर्तयोः समुच्चयश् चात्र, न विकल्पः । नक्षत्रगुणान्वयस्तुतचन्द्रताराबलं च गृह्यते । एवं च सति **दशम्यां तिथौ** ग्रहविष्कम्भव्यतीपातवैधृततारचन्द्रदोषोपहतायां **द्वादश्यां** च दोषवर्जितायाम् असम्भव**नामधेयं** तिथ्यादिगुणापेक्षयोत्तरस्मिन् स्वकाले वैकल्पिकम्, सामर्थ्यात् तद् भवेत् । पुनः,
+</details>
+
+<details><summary>भारुचिः (En - GPT 6.2 Sol.)</summary>
+
+The suffix dheya has the meaning of the original word itself. Thus nāmadheya is simply nāma, a name. He should have it made for the child under consideration. This is an instruction to the father, or to whoever has authority in the matter. At what time? On the tenth day. Since it is spoken of in the context of birth, the tenth is to be reckoned from that very event, not as the tenth lunar day, on the strength of the context. By this the twelfth day is also explained. The word puṇya qualifies both. There is a combination of the auspicious lunar day and hour, not an option between them. In the words concerning a constellation endowed with favourable qualities, the strength of the moon and the stars is included. Thus if on the tenth day the lunar day is afflicted by the faults of the planets, Viṣkambha, Vyatīpāta, Vaidhṛta, the stars or the moon, while the twelfth day is free from faults, the naming which could not be performed [on the former] is optionally performed at the later prescribed time in consideration of the favourable qualities of the lunar day and the like. This follows by implication. Further:
 </details>
 
 <details><summary>सर्वज्ञानारायणः (मन्वर्थनिबन्धः)</summary>
@@ -1496,6 +1541,11 @@ _इदानीं यादृशं नाम कर्तव्यं तन
 > पुरुषाणां नामोक्त्वेदम् उच्यते ।
 </details>
 
+<details><summary>भारुचिः (En - GPT 6.2 Sol.)</summary>
+
+Maṅgala is dharma; a name having it as its purpose is auspicious. Such should be the name of a Brāhmaṇa. Examples of the form [or name] are Śatāyu, Nandana, Dharma, Deva, Yajña, Satya, Śānti and the like. That of a Kṣatriya should be endowed with strength: Śatruṃtapa, Dviṣantapa, Paraṃtapa, Bhīṣma, Yudhiṣṭhira, Vijaya, Duryodhana and the like. That of a Vaiśya should be connected with wealth: Aśvapati, Dhanapati, Gopati, Paśupati and the like. That of a Śūdra should be something disapproved of: Karmakāra, Śabaraka, Lubdhaka, Dhīvaraka, Niṣāda, Kaivartika and the like. The names of the groups born in inverse order (pratiloma) are likewise inauspicious names.
+</details>
+
 <details><summary>सर्वज्ञानारायणः (मन्वर्थनिबन्धः)</summary>
 
 मङ्गलवन् भद्रमित्यादि राज्ञः क्षत्रस्य बलसमन्वितं उदयवीरैत्यादि धनसंयुक्तं धन करंत्यादि जुगुप्सितं पाण्डुरित्यादि ।
@@ -1631,6 +1681,38 @@ These titles have been thus explained by Āśvalāyanāchārya:—‘The name of
 उपपदनियमार्थम् आह – **शर्मवद् ब्राह्मणस्येति** । शर्मरक्षापुष्टिप्रेष्यवाचकान्य् एषां यथाक्रमं शर्मपालपुष्टिदासान्य् उपपदानि स्युः । उदाहरणानि भद्रशर्मा शक्तिपालो धनपुष्टो दीनदास इति ॥ २.३२ ॥
 </details>
 
+<details><summary>भारुचिः (En - GPT 6.2 Sol.)</summary>
+
+[Commentary:] That is, contain the word śarman, such as Viṣṇuśarman, Yajñaśarman, Somaśarman and the like. Or a name containing the word śarman is itself auspicious. On what grounds? From the purpose of introducing this instruction; otherwise the introduction would be pointless, since it has already been established by “मङ्गल्यं ब्राह्मणस्य स्यात्” — “That of a Brāhmaṇa should be auspicious” (2.31). What is not auspicious is twofold: that which does not signify auspiciousness, and that which signifies inauspiciousness. Examples are Kapila, Piṅgala and the like. Such a name should contain śarman. This follows from the purpose of introducing the instruction. Or the meaning is taken as is stated subsequently. The name may be endowed with strength as explained above, or:
+
+राज्ञो रक्षासमन्वितम् ।
+
+that of a king should be connected with protection;
+
+[Commentary:] For example Pālaka, Rakṣaka, Tāraka [adopting the alternate reading], Trāyaka, Nāthaka and the like. Or it may be connected with wealth as explained above, or:
+
+वैश्यस्य पुष्टिसंयुक्तम्
+
+that of a Vaiśya should be connected with prosperity,
+
+[Commentary:] for example Svāmī, Āḍhya [uncertain reading], Īśvara, Gomān and the like. Or a disapproved name:
+
+शूद्रस्य  
+प्रेष्यसंयुतम् ॥
+
+that of a Śūdra should be connected with service.
+
+[Commentary:] As explained above; or for example Dāsaka, Modaka [uncertain reading], or Kiṃkara.
+
+Here, in the case of Brāhmaṇa names, the meaning is intended in the preceding verse, and the word itself in the later verse, “शर्मवद्ब्राह्मणस्य स्यात्” — “That of a Brāhmaṇa should contain śarman.” Thus in this case there is a combination in some instances, and the explanation has been made on this basis. In the case of the Kṣatriya and the others, in the two verses mentioned above only the meaning is intended. Hence there is no combination there. If it is held that in names such as Paraṃtapa, Dviṣantapa and Śatruṃtapa a combination is intended, there would then be a conflict with the Gṛhya and Smṛti scriptures. For there it is said, “पिता नाम कल्पयति द्व्यक्षरं चतुरक्षरं वा” — “The father forms a name of two or four syllables” [wording uncertain], and this is not such a name [in combination with a further element]. Hence that interpretation is unhelpful. Combination is not possible in all names; or the name may be for the sake of protection [reading uncertain]. For there is not such a multitude of names in the other case as there is of those expressing strength. Therefore the meaning is as stated. The principle regarding the names of Vaiśyas and Śūdras is to be understood in the same way. Those who say that the name of a Brāhmaṇa should contain śarman or be auspicious encounter a difficulty owing to the impossibility of an option [the word describing the difficulty is corrupt]; this impossibility follows by implication. For, if the word denoting dharma were spoken only optionally [the phrase is uncertain], the intended usage would fail.
+
+Or there is another meaning of the verse. “That of a Brāhmaṇa should contain śarman” has been explained. “That of a king should be connected with protection” is explained like the name of a Brāhmaṇa. How? Varman (armour) is for protection. Thus by the mention of the meaning connected with protection, the word associated with it is to be understood. Since the prescribed act cannot be applied to the meaning itself, the word is intended figuratively, or because the word and the meaning bear the same designation. Thus, since the word rakṣā implies the word varman, that name of the Kṣatriya which in the preceding verse was said to be endowed with strength is here to be understood as containing varman. On the principle illustrated by Bhīma [reading uncertain], examples are Bhīmavarman, Bhīṣmavarman and the like. Similarly “that of a Vaiśya should be connected with prosperity”: prosperity is increase, and preservation (gupti) directed toward it is referred to by the word prosperity. By its connection with the condition of preservation, the term gupta is to be understood, just as by connection with the act of cooking the word pakva, cooked, is understood in relation to the past time. Thus the name of the Vaiśya said to be connected with wealth in the preceding verse is here to be understood as containing the word gupta. Examples are Dhanagupta and [a damaged name ending in gupta].
+
+Or, according to the appropriate assignment to Brāhmaṇas and the other twice-born, names of the twice-born containing śarman and varman are taught in the Gṛhya and Smṛti scriptures [reading uncertain]. Just as, in a particular assignment of time, other expressions are not included [the comparison with the word datta is corrupt], so here in the matter of names. And he will say, “यद्वेष्टं मङ्गलं कुले” — “Or whatever auspicious practice is approved in the family” (2.34). An objection: if names containing Datta and the like are included, this Smṛti would be contradicted. If that is so, when would the general rule “तुल्यबलविरोधे विकल्पः” — “When authorities of equal strength conflict, there is an option,” have a purpose? Therefore both are the subject of Smṛti, and owing to their conflict there is an option. The words concerning the Śūdra's name being connected with service are to be explained in the same way.
+
+Having stated the names of men, the following is said.
+</details>
+
 <details><summary>सर्वज्ञानारायणः (मन्वर्थनिबन्धः)</summary>
 
 एवंनामान्युक्त्वा तत्रेदमितिनित्यान्वितानि पदान्याह शर्मवदिति । अन्ते शर्मपदवन् रक्षासमन्वितंयतिरित्यदिवत् पुष्टिसंयुक्तं आप्योगोमीत्यादि धनबाहुल्यख्यातं प्रेष्यपदवत् प्रेष्यसंयुक्तं दासादिपदवत् ।
@@ -1756,6 +1838,13 @@ contain an even number of letters, and of females odd number of letters.’
 सुखोच्चारणार्हं **सुखोद्यम्** । यथा सुनाथा, वसुनाथा, वसुदा, वसुमती, यशोदा, इत्येवमाद्यम् **सुखोद्यम्** । क्ष्मा, क्षोणी, वृषाकपायी । अक्रूरार्थम् **अक्रूरम्** । यथोदाहृतं क्रूरत्वम् । सुमालिनी, **[५१]** गन्धमालिनी, पपभयङ्करी । **विस्पष्टार्थम्** अव्याख्यानगम्यम् । राका, सिनीवाली, कुहूः । **मनोहरं** श्रुतिसुखम् । चारुमती, चन्द्रलेखा इत्येवमाद्यम् । **मनोहरं** तु श[१ अक्ष् उन्च्लेअर्]वेति । **मङ्गल्यं** मङ्गलार्थवाचि । यथा विशव्दिनी, स्वस्तिमती, पुण्योदया । विपरीतं शास्त्रप्रसिद्धं वक्ष्यति- "नक्षत्रवृक्षनदीनाम्नी" (म्ध् ३.९) इति । अथ वा दासी गणिका वा । दीर्घो वर्णो ऽन्तो यस्य नाम्नस् तद् इदं **दीर्घवर्णान्तम्** । उक्तम् उदाहरणम् । विपरीतं तु मेद्यं यथाचार (यथा चारुः?) प्रकृतिशान्तिर् इत्याद्याः । <u>शिष्टो वादः</u> (?) । येन यस्मिन् वाभिधाने तद् इदम् आशीर्वादाभिधान तद् यस्मिन् [वास्त्वि??] नाम्नि विद्यते तद् इदम् **आशीर्वादाभिधानवत्** । उदाहरणं धनदा यशोदा धर्मदा इति । विपरीतं तु कृष्णा ह्रस्वा दीर्घेत्य् एवम् इदं सप्त विशेषणं यथा सम्भवति वेशेषणं वा स्त्रीणां नामोक्तम् । 
 
 > इदानीं दारकस्य सामत्थ्यपिक्षया [सामर्थ्यापेक्षया?] मातापित्रोर् वाभिप्रायेण निष्क्रमणान्नप्राशन्योर् अनियमेन प्राप्तयोर् नियमकारि शास्त्रम् आरभ्यते ।
+</details>
+
+<details><summary>भारुचिः (En - GPT 6.2 Sol.)</summary>
+
+Sukhodya means fit to be uttered easily. Examples are Sunāthā, Vasunāthā, Vasudā, Vasumatī, Yaśodā and the like. The opposite examples are Kṣmā, Kṣoṇī and Vṛṣākapāyī [the latter group is juxtaposed without an explicit negative in the transcript]. Akrūra means of non-harsh meaning. The examples given in connection with harshness are Sumālinī, Gandhamālinī and Pāpabhayaṅkarī [the reading and grouping are uncertain]. Vispaṣṭārtha means whose meaning can be understood without explanation. [Rākā, Sinīvālī and Kuhū are given; they appear to be examples of the contrary.] Pleasing to the mind means agreeable to the ear, for example Cārumatī, Candralekhā and the like. [A short clause concerning manohara is corrupt.] Auspicious means expressing an auspicious meaning, for example [a corrupt name], Svastimatī and Puṇyodayā. The contrary, known from the scripture, will be stated in “नक्षत्रवृक्षनदीनाम्नी” — “Bearing the name of a constellation, tree or river” (3.9), or names such as Dāsī or Gaṇikā. A name whose final sound is a long vowel is called dīrghavarṇānta. Examples have been given. The contrary includes Medyam [uncertain reading], Cāru, Prakṛti, Śānti and the like. [A short clause is corrupt.] An expression of blessing is that which occurs in some appellation; a name in which such an expression is present contains an expression of blessing. Examples are Dhanadā, Yaśodā and Dharmadā. The contrary includes Kṛṣṇā, Hrasvā and Dīrghā. These seven qualifications of a woman's name have thus been stated, in accordance with their applicability [the final wording is uncertain].
+
+Now a scriptural restriction is introduced in respect of the taking out of the child and the first feeding of food, which otherwise could occur without a fixed time in consideration of the child's capacity or the intention of the parents.
 </details>
 
 <details><summary>सर्वज्ञानारायणः (मन्वर्थनिबन्धः)</summary>
@@ -1931,6 +2020,11 @@ during the third fortnight.’
 निष्क्रामणान्नप्राशनयोः कृत्स्नस्य विधेर् विशेषशास्त्रे गृह्यस्मृत्या वादिष्टत्वाद् इहाभिधानं सामान्यस्मृतित्वाद् अस्येष्टं मङ्गलम् इत्य् एतत् सर्वस्मिन् संस्कारप्रकरणे ऽधस् चोर्ध्वं च शेषभूतं द्रष्टव्यम् । न केवलम् अत एव हि नामसु दत्तादयः परिग्राह्या (?) अन्यच् च कुलधर्मा हि शास्त्राविरुद्धा सिद्धा भवन्ति ।
 </details>
 
+<details><summary>भारुचिः (En - GPT 6.2 Sol.)</summary>
+
+The complete procedure of the taking out and the feeding of food has been taught in a particular scripture, a Gṛhya or Smṛti text. Their mention here is due to the general character of this Smṛti. The words concerning the approved auspicious practice are to be regarded as supplementary to the entire section on sacraments, both before and after this verse, not only to the present rites. Hence in names too, those containing Datta and the like may be accepted. And other customs of the family, not opposed to scripture, are established.
+</details>
+
 <details><summary>सर्वज्ञानारायणः (मन्वर्थनिबन्धः)</summary>
 
 जन्मदिनाच्चतुर्थे गृहात् प्रसवगृहात् । जन्मदिनादेव षष्ठे मास्यन्नप्राशनंयच्च गृहोक्तविधानवदन्नभक्षणम् । यद्देष्टमिति । अयनमपि यत्कर्णवेधादिष्टमपेक्षितमनिर्दिष्टकालंकर्म यच्च मङ्गलं शुभंकरंशिशूनां कुले तेषु तेषु कुलेष्वसाधारणंकर्म तदपिषष्ठएवेत्यर्थः ।
@@ -2093,6 +2187,11 @@ fifth year.’
 अस्यादिपूर्ववद् अर्थप्राप्तस्य नियमार्थम् (?) आह । चूडार्थसंस्कारश् **चूडाकर्म्** च (?) सधर्मकं गृह्यशास्त्रोक्तम् । तद् इह न व्याख्यायते ग्रन्थगौरवभयात् । एकद् (तद्?) एव च प्रयोजनं सर्वसंस्काराणां कृत्स्नस्य गुणविधेर् अव्याख्याने । उक्तं चात्र सामान्यस्मृतित्वाद् अस्येति । मृ(२ अक्ष् lacuna) देशभेदश् च गोत्रविशेषेण स्मर्यते । दक्षिणतश् चूडावशिष्टानाम्, वामतो (?) भरद्वाजानाम्, उभयतो ऽत्र काश्यपानाम्, ऊर्ध्वतो (?) गालवानां पञ्चचूडा अङ्गिरसाम् । ऋद्धा भृगवच्च (वृद्धा भृगूनां च?) । तद् **द्विजाति**ग्रहणं च शूद्रपर्युदासार्थम् । एवं च तस्य तद् अनियतकालं विज्ञेयम् । "**प्रथमे ऽब्दे तृतीये वा**" इति दारकसामर्थ्यापेक्षस् तस्य विकल्पः । नक्षत्रग्रहसौस्थित्यापेक्षः कुलधर्मापेक्षो वा । **कर्तव्यम्** इति विधिः **श्रुतिचोदनाच्** छ्रुतिलिङ्गाद् इत्य् अर्थः । तच् च लिङ्गम् "कुमारान् विशिखा इव" (र्व् ६.७५.१७) इत्य् अनेन च ज्ञायते सर्वस्मृतिधर्मा मन्त्रब्राह्मणलिङ्गप्रभवा इति ।
 </details>
 
+<details><summary>भारुचिः (En - GPT 6.2 Sol.)</summary>
+
+As with the preceding rites, this is stated for the purpose of restricting what is otherwise applicable by implication [opening words uncertain]. The sacrament pertaining to the tuft, called Cūḍākarman, together with its attendant rules, is taught in the Gṛhya scripture. It is not explained here for fear of making the book unwieldy. This very reason applies to not explaining the entire detailed procedure of all the sacraments. It has also been said that this is a general Smṛti. The difference in the place of the tuft is remembered according to the particular gotra [the preceding word is damaged]: the Vasiṣṭhas have the tuft on the right, the Bharadvājas on the left [uncertain reading], the Kāśyapas on both sides, the Gālavas on top [uncertain reading], the Aṅgirases five tufts, and the Bhṛgus [the last prescription is corrupt]. The mention of the twice-born is for excluding the Śūdra from this restriction. Therefore in his case it is to be understood as having no fixed time. “In the first or third year”: this option depends on the capacity of the child, or on favourable constellations and planetary positions, or on family custom. “Should be performed” is the injunction. “According to the injunction of Śruti” means according to an indication in Śruti. That indication is “कुमारान् विशिखा इव” — “Like boys without tufts” (Ṛgveda 6.75.17). From this too it is understood that all the dharmas of Smṛti originate in indications from mantra and Brāhmaṇa.
+</details>
+
 <details><summary>सर्वज्ञानारायणः (मन्वर्थनिबन्धः)</summary>
 
 सर्वेषांद्विजातीनां न विप्रस्यैवधर्मतः कुलधर्मानुसारेण शिखाकरणात् प्रथमेब्देतृतीयेवाब्दे कर्तव्यं श्रुते मन्त्ररूपायाश्चोदनालिङ्गतायाःप्रवर्तत्वान् मन्त्रश्च यत्र बाणाःसंपतन्ति कुमाराविशिखाइवेति । बाणवत्संपतनयोग्यता तृतीयएव संभवतीति कुमारपदेनाभिधाने ततःप्रागवस्थापि विज्ञायतेति विशिष्टाविशिष्टशिखाइति विशेषेणोक्तमिति ।
@@ -2243,6 +2342,19 @@ or in his eighth year from conception; the Kṣattnya in the eleventh and the Va
 > नित्य उपनयनकाल उक्तः । काम्य इदानीम् उच्यते ।
 </details>
 
+<details><summary>भारुचिः (En - GPT 6.2 Sol.)</summary>
+
+What is the purpose of this? The instruction is introduced so that the enumeration of the years for the initiation of the twice-born may be made beginning with the year of conception, and not, as in ordinary reckoning, beginning from birth [one word uncertain].
+
+The year associated with conception is denoted by the word garbha. The eighth is that which completes eight. That in which the year associated with conception is the first of the eight is the meaning of the compound garbhāṣṭama [the literal construction in the transcript is uncertain]. In that year he should perform it. What? The initiation. Its derivation is this: the sacrament by which one is led near the teacher, the observances, the Veda, the restraints and disciplines, or the deities, is upanayana. It is an instrumental formation. Upanayana and aupanāyana have the same meaning, the derivative suffix being used for the sake of satisfying the metre. In the Gṛhya scripture, the eighth year from conception is optional. But here the eighth is primarily intended, since he states the indication: “गायत्रेण छन्दसा ब्राह्मणमुपनयेऽष्टाक्षरा वै गायत्र्यग्निस्तद्देवत्यम्” — “I initiate the Brāhmaṇa with the Gāyatrī metre; the Gāyatrī has eight syllables, and Agni is its deity” [citation wording uncertain]. Hence the sacrament of initiation in this very year is the primary rule.
+
+By mentioning an uninitiated person as a Brāhmaṇa, he shows that Brāhmaṇa status cannot be brought about by initiation and the other sacraments, for the fault of infinite regress would follow in performing them. What then? He will say, “सर्ववर्णासु तुल्यासु पत्नीष्वक्षतयोनिषु” — “Among all the varṇas, with wives equal in varṇa and of unviolated virginity” (10.5). Thus it is proper that jāti is the ground of eligibility for the sacraments, not that Brāhmaṇa status arises from the sacraments.
+
+Likewise “of a king in the eleventh from conception” is associated with the Triṣṭubh metre, and “of a Vaiśya in the twelfth from conception” with the Jagatī metre. What is under consideration? Initiation. The author of the Gṛhya scripture says that for all there is the Gāyatrī optionally [the exact wording of the cited rule is uncertain].
+
+The time of obligatory initiation has been stated. Now the time for initiation undertaken for a particular desired result is stated.
+</details>
+
 <details><summary>सर्वज्ञानारायणः (मन्वर्थनिबन्धः)</summary>
 
 तन्मातुर्गर्भग्रहणदिनादष्टमे तत्रापि उपनयनंपित्राकार्यमसंभवेन्येनापि कारयितव्यमित्येतदर्थमुपनयनमिति प्रयोजनव्यापारः पित्रादीनांदर्शितः राज्ञः कर्तव्यः ।
@@ -2372,6 +2484,13 @@ is desired; during the eighth, if longevity is desired; during the ninth, if bri
 <details><summary>भारुचिः</summary>
 
 गर्भादिसङ्ख्या वर्षाणाम् अनुवर्तते । अध्ययनविज्ञानाचारकम् अनुष्ठानसम्पद्भिर् यत् तेजो ब्राह्मणस्य तद् ब्रह्मवर्चसा (?) । तस्मिन् कामो यस्य सो ऽयं **ब्रह्मवर्चसकामः** । बलवर्चस्य (बालवर्षस्य?) विशेषविज्ञानाभावात् पितुर् अयम् उपदेशः । विशिष्टकाले वसज्जने (?) च प्रधानकर्माभ्युपयो(ये)न (योगेन?) दृष्टं बिलम् (बलम्?) अनुबध्यते (?) । **ब्रह्मवर्चसं** गुणसम्बन्धिनिमित्तम् । तच् च शास्त्रसामार्थ्यात् प्रतीयते । "यवाग्वा ग्रामकामः," "तण्डुलैर् बलकामः," "गुद्घेनेन्द्रियकामः," "मादिराच् छबलं (?) तु शस्त्रास्त्रप्रयत्नप्रकर्षागतं शरीरं कोशदण्डो बाह्यम् अमात्यादिप्रकृतिसम्बन्धात् । तस्मिन् कामो यस्येति समानं पूर्वेण" । **वैश्यसेहार्थिनः** ईहापलार्थिनः इति यावत् । तच् च कृष्यादिसम्पदुपचयः (?) तस्मिन् काम इति व्याख्यानम् । तच् चैतद् उपनयनं केचिद् ब्राह्मणाः संस्कारम् इच्छन्ति । तत्प्राप्त्यनन्तरं प्रणवव्याहृतिसावित्र्यादिब्रह्माध्ययनात् प्रति ब्रह्मचर्यव्रतान्यत्वात् व्रतवद् उपशयनम् अपि ब्रह्मसंस्कारायैव स्यात् । परे तु पुरुषसंस्कारायैव स्यार्थम् (?) इदम् आहुः । व्रतादीनीति । नामधेयादि । इदम् अर्थं विज्ञाध्ययते (यज्ञाध्ययने?) तथा पुरुषसंस्कारमध्ये गौतमः पुर[स्करो]त्य् एनम् । पक्षद्वये न्यायेनोभयपरः । वयं त ब्रूमः । सर्वथा **[५३]** पुरुषसंस्कारायैवैतत् । एवं च संस्कृतम् अनेन ब्रह्म पुरुषं संस्करोति । पुरुषार्थत्वाद् अध्ययनस्यैवं व्यवधाने ऽपि (?) तदर्थं तद् उच्यते । तथा च संस्कृतः तेन पुरुषो वेदाध्ययनसमर्थो भवति । यथाग्निसंयोगेन घट उदाहरणादिभिर् अधिकृते उभयसंस्कारपक्षे ऽपि न कश्चिद् दोषः । व्यवधानाव्यवधानाभ्याम् इत्य् उक्तम् ।
+</details>
+
+<details><summary>भारुचिः (En - GPT 6.2 Sol.)</summary>
+
+The reckoning of years beginning with conception continues to apply. The brilliance of the Brāhmaṇa which arises from excellence in study, knowledge, conduct and performance is brahmavarcasa. One who has a desire for that is a man desiring Vedic brilliance. Since a boy in his early years lacks discriminative knowledge of this [conjectural reading], the instruction is addressed to the father. A visible strength or capacity accompanies the performance of a principal act with particular circumstances at a particular time [the words concerning association and power are damaged]. Vedic brilliance is occasioned by a connection with the qualifying circumstance. This is understood from the force of the scripture, as in the expressions “यवाग्वा ग्रामकामः” — “With gruel, one desiring a village”; “तण्डुलैर्बलकामः” — “With rice grains, one desiring strength”; and “दुग्धेनेन्द्रियकामः” — “With milk, one desiring sensory power” [restored dugdhena from the corrupt gudghena]. [The next cited expression concerning a drink is corrupt.] Strength consists in the body which has attained excellence through effort in the use of weapons and missiles, and externally in treasury and army, through association with the ministers and other constituent elements of the kingdom. He whose desire is for that is explained as before. “Of a Vaiśya seeking success in his undertakings” means one who seeks the fruit of his enterprise. That is increase in the prosperity of agriculture and the like. Desire for this is explained as before.
+
+Some Brāhmaṇas hold that this initiation is a sacrament of the Veda [brahma; the reading is uncertain]. Since after obtaining it there is study of the Veda in the form of the praṇava, vyāhṛtis, Sāvitrī and the like, and since the observance of studentship is distinct from it, initiation too, like a vow, would be for the consecration of the Veda [the word upaśayana is probably a corruption of upanayana]. Others hold that it is only for the consecration of the person. They refer to observances and the like, and naming and the like [the intervening wording is damaged]. Gautama accordingly places it among the sacraments of the person. By the principle applicable to the two views, it could serve both. But we say that it is in every way for the consecration of the person alone. Thus the Veda, consecrated by it, consecrates the person. Because study itself serves a human purpose, this rite is said to have that purpose even if it does so indirectly. Accordingly, the man who has been consecrated by it becomes capable of studying the Veda. In the case of a pot, for example, through contact with fire it becomes eligible for its use [the precise illustration is uncertain]. Even under the view that it consecrates both there is no fault, as has been explained by the distinction between direct and indirect operation.
 </details>
 
 <details><summary>सर्वज्ञानारायणः (मन्वर्थनिबन्धः)</summary>
@@ -2575,6 +2694,11 @@ the ‘Apostate’ as Yājñavalkya.)
 किमर्थम् इदं प्राथमकल्पकोपनयनकालव्यतिरेकेणैषाम् एतद् अन्यत्र न प्राप्नोतीतीष्यते । स्याद् इत्य् आरम्भः । किम् अयम् आङ् (?) अभिविधाव् अथ मर्यादायाम् । कश् चात्र विशेषः । यद्य् अभिविधौ सह गर्भषोडशेन । अथ मर्यादायाम्, तद् वर्जयित्वाभिविधेन तर्हि गायत्रछन्दो ऽनुगमाद् ब्राह्मणस्य तस्याश् च द्वैगुण्यसम्पादनं षोडशाब्दे [१ अक्ष् उन्च्लेअर्]नैकत्र **सावित्री** **नातिवर्तते** । सावित्र्यनुवचनसाधनम् उपनयनं सावित्रीत्य् उच्यते । गणतः सा इयं तं कालं न जहाति । अधिकारयोग्याम् आचष्टे । एवं द्वाविंशतेः क्षत्रबन्धोर् आगतं(?) न पठ्यते पादाधिक्यभयात् । तदर्थस् तु प्रतीयते प्रकरणसामर्थ्यात् । **आ चतुर्विंशतेर् विश** (?) इत्य् अधिकृ(?)स्याप्य् आङः पुनराम्नानं पादपूरणार्थम् ।
 </details>
 
+<details><summary>भारुचिः (En - GPT 6.2 Sol.)</summary>
+
+Why is this stated? It might otherwise be thought that the rite was not applicable to them beyond the time of the primary rule of initiation. It is desired that it should be applicable, hence the introduction. Does the preposition ā express inclusion of the limit, or exclusion of the limit? What is the difference? If inclusive, the sixteenth year from conception is included; if exclusive, that year is excluded. If inclusive, the correspondence with the Gāyatrī metre for the Brāhmaṇa and its doubling are established in the sixteenth year [one expression is corrupt]. “The Sāvitrī does not pass beyond”: the initiation which is a means of reciting the Sāvitrī is referred to as the Sāvitrī. In respect of the reckoning, it does not abandon that time; it declares that the person is eligible. Likewise in the case of the Kṣatriya up to the twenty-second, the relevant words are not read because of the fear of making the metrical quarter too long [the exact omitted expression is uncertain]. Their meaning is understood from the context. “And up to the twenty-fourth of the Vaiśya”: repetition of the preposition ā, though already applicable, is for completion of the metrical quarter.
+</details>
+
 <details><summary>सर्वज्ञानारायणः (मन्वर्थनिबन्धः)</summary>
 
 यथोक्तसमयौपनयनाशक्तौ षोडशाब्द समाप्तिपर्यन्तं ब्राह्मणस्य सावित्री नातिवर्तते नातिक्रान्तकालाभवति । आङत्राभिविधौ तच्छब्दः पादाक्षरवद्वद्समवाय उपनयनमिति हारोतवचने गायत्री त्रिष्टुब्जगतीनां क्रमात् ब्राह्मणादिवर्णसंबन्धिनां छन्दसांपादाक्षरसंख्यै र्बद्वैरपनयनस्य विधेर्मुख्यासंभवे च तद्वैगुण्यस्य काले युक्तत्वे क्षत्रबन्धोःक्षत्रजातेः ।
@@ -2670,6 +2794,11 @@ See Comparative notes for [Verse 2.38].
 <details><summary>भारुचिः</summary>
 
 **अत ऊर्ध्वम्,** **अतो** ऽस्मात् प्राथमिककल्पाद् आनुकल्पिकाच् च कालाद् **ऊर्ध्वं** **त्रयो ऽप्य् एते यथाकालम् असङ्कृताः** सन्तः **सावित्रीपतिताः** सावित्र्यनुपसाधनाद् उपनयनात् पतितास् ते सम्बन्धा न भावप्रत्यया (?) नामतो **भवन्ति** । सञ्ज्ञानिर्देशो ऽयम् । व्यवहारार्थशास्त्र एवं च सन्तो भवन्त्य् **आर्त्यविगर्हिता** यतश् चैतद् एवम् अतः ।
+</details>
+
+<details><summary>भारुचिः (En - GPT 6.2 Sol.)</summary>
+
+“Beyond this” means beyond this time of the primary and secondary rules. All three, if they remain unconsecrated at the proper time, are fallen from the Sāvitrī because they have fallen away from the initiation which brings the Sāvitrī within their reach. They are so designated by reason of the relation, not by an abstract formation [reading uncertain]. This is the statement of a technical designation, for practical usage in the treatise. They, being thus, are censured by the Āryas. Since this is so:
 </details>
 
 <details><summary>सर्वज्ञानारायणः (मन्वर्थनिबन्धः)</summary>
@@ -2811,6 +2940,13 @@ Vedic (tutorial), or marital or commercial,—should he ever held with them by a
 श्रौतेन स्मार्तेन वा प्रायश्चित्तेन वापि ब्राह्मणानां च **सम्बन्धेनाचरेद् ब्राह्मणैः सह** । समाचरन् (?) । ब्राह्मणपदेन (?) सम्बन्धग्रहणम् । प्रतिग्रहो जननादि(?)सम्बन्धप्रदर्शनार्थम् अपि स्यात् । 
 
 उक्तो ब्राह्मणादीनाम् उपनयनकालः । साम्प्रतं सम्बन्धनद्रव्याकृतिनियमव्याख्यापयिषयेदम् (?) आरब्यते ।
+</details>
+
+<details><summary>भारुचिः (En - GPT 6.2 Sol.)</summary>
+
+[Commentary damaged.] Purification may be by an expiation taught by Śruti or Smṛti. The words concerning association with Brāhmaṇas are explained in relation to entering into such relationships [reading uncertain]. The mention of association may also be for indicating relationships through acceptance of gifts, birth and the like [conjectural interpretation].
+
+The time of initiation of the Brāhmaṇa and others has been stated. Now the following is introduced with the intention of explaining the restrictions concerning the materials and forms of the things connected with it.
 </details>
 
 <details><summary>सर्वज्ञानारायणः (मन्वर्थनिबन्धः)</summary>
@@ -3025,6 +3161,11 @@ The size of the ‘skin’ to be worn has been prescribed by Śākala (Vīramitr
 **चर्माण्य्** उत्तरीयाणि ब्रह्मचारिणाम् अविशेषवचने ऽपि गृह्यशास्त्रात् प्रतीयते । एवं च **शाणक्षौमाविकान्य्** अर्थात् परिधानानुपूर्वग्रहणं चोत्तरार्थं विज्ञेयम् । <u>ननु</u> चैतच् चर्मसङ्ख्यत्वाद् अर्थसिद्धम्, गृह्यस्मृतौ "शाणं क्षौमं वा वसनं ब्राह्मणस्य" इत्य् उक्तम् एवं च सङ्ख्याभेदे सति सर्वाणि सर्वेषां मा भूवन् नित्यतस् तदाशङ्कानिवृत्त्यर्थम् **आनुपूर्व्य**ग्रहणम् । कथम् इति ।
 </details>
 
+<details><summary>भारुचिः (En - GPT 6.2 Sol.)</summary>
+
+Although it is stated without distinction, it is understood from the Gṛhya scripture that the skins are the upper garments of the students. Thus it follows by implication that garments of hemp, flax and wool are lower garments. The mention of succession is to be understood in relation to the latter also. An objection: this is already established by the number of skins. In the Gṛhya and Smṛti scriptures it has been stated, “शाणं क्षौमं वा वसनं ब्राह्मणस्य” — “The garment of the Brāhmaṇa is of hemp or flax.” Thus, given the distinction in number, the mention of succession is for removing the doubt that all of them might be regularly available to all the varṇas. How? [The argument continues in the following prescription.]
+</details>
+
 <details><summary>सर्वज्ञानारायणः (मन्वर्थनिबन्धः)</summary>
 
 कृष्णः कृष्णोमृगः तस्य चर्माद्यैरूत्पादितं रौरवंरुरोः बास्तंछागस्य एतानि चर्माणि विप्रादयःक्रमाद्वसीरन्नुत्तरीयाणि कुर्युः अजिनंत्वेवोत्तरमित्यापस्तम्बवचनात् । तथाशणातसीमेषरोमसूत्र कृतानि वासांसि क्रमाद्वसीरन् अर्थादधः षण्णांविधेयानांत्रिषु यथाक्रमभावअमनिरासार्थमानुपूर्वेणेति त्रिषु त्रिषु क्रमैत्यर्थः ।
@@ -3152,6 +3293,11 @@ grass.’
 **मौञ्ज्या** इत्य् एतद् विशेषणं **त्रिवृत्** त्रिगुणा **समा** समगुणा । **श्लक्ष्णा** परिघर्षणतनुत्वगुणा । क्षत्रियमेखलाविशेषणार्थं **ज्या**ग्रहनम् । एवं च ब्राह्मणमेखलागुणत्रिवृत्त्वं नास्त्य् अत्र विरोधाद् वैश्यम् एव बलागुणानाम् अविरोधात् सम्भवस् त्रिवृदादीनाम् (?) ।
 </details>
 
+<details><summary>भारुचिः (En - GPT 6.2 Sol.)</summary>
+
+“Mauñjī” is qualified by “threefold,” meaning having three strands; “even,” having uniform strands; and “smooth,” having the quality of fineness when rubbed. The mention of the bowstring specifies the girdle of the Kṣatriya. Thus the threefold character, a qualification of the Brāhmaṇa's girdle, does not apply here, because it would conflict with the bowstring's form. In the case of the Vaiśya, the qualifications such as the threefold character may apply, since there is no conflict [last wording uncertain].
+</details>
+
 <details><summary>सर्वज्ञानारायणः (मन्वर्थनिबन्धः)</summary>
 
 मौञ्जीमुञ्जत्वक्कृता त्रिवृत् त्रिगुणवलिता समामध्येनिम्नोन्नतशून्या श्लक्ष्णा मृदुस्पर्शा मौर्वीनामौषधिभेदकृतावाधनुषि गुणत्वेनार्पिता अतएवास्यां त्रिवृतेतिनान्वितं ज्यात्वापगमापत्तेः शणतन्तुकृतायांतु त्रिवृत्त्वमन्वीयतेऽविरोधात् ।
@@ -3261,6 +3407,11 @@ be made triplicated; turned round three times; its knots should he three or five
 <details><summary>भारुचिः</summary>
 
 **मुञ्जाभाव**ग्रहणसाहचर्याद् इतरयोर् अपि ग्राहकं प्रदर्शनार्थं वा, आदिशब्दलोपो वा । मुञ्जादीनाम् अभावे "**मुञ्जाभावे तु कर्तव्या कुशाश्मन्तक्बल्वजैः**" इति यथासख्येनैषाम् अभावविकल्पः । "**त्रिवृता ग्रन्थिनैकेन**" इत्य् अत्र त्रिवृत्त्वं ग्रन्थिविशेषणम् । केवलायास् तु पूर्वोक्तं "**त्रिभिः पञ्चभिर् एव वा**" इति न ग्रन्थीनां वर्णमेखलासु यथासङ्ख्यं वचनसामर्थ्यात् । किं तर्हि । (?) सर्वासु विकल्पेन । स्यस्त्र (?) चैतद् अभाववैकल्पिकेषु केवलसूच्यमानं विशेषणं पूर्वास्व् अपि द्रष्टव्यम् ।
+</details>
+
+<details><summary>भारुचिः (En - GPT 6.2 Sol.)</summary>
+
+By association, the mention of the absence of muñja comprehends the absence of the other two materials also; or it is merely illustrative, or the word ādi, “and the like,” is to be supplied. In the absence of muñja and the others, the words “In the absence of muñja, it should be made of kuśa, aśmantaka and balvaja” prescribe the alternatives in the respective order in the case of their absence. In the words “threefold, with one knot,” the threefold character is a qualification of the knot [the source's grammatical interpretation is retained]. The words concerning the girdle alone have already been stated. “With three or five”: the assignment of the numbers of knots to the girdles of the varṇas in corresponding order is not intended, because of the force of the expression. What then? They are optional for all of them. And this qualification which is expressly stated only in connection with the substitutes for the absent materials is to be understood as applying to the preceding girdles too [one clause is corrupt].
 </details>
 
 <details><summary>सर्वज्ञानारायणः (मन्वर्थनिबन्धः)</summary>
@@ -3433,6 +3584,13 @@ men, *Prachīnāvīta* for Pitṛs and *Upavīta* for Gods.’
 उपनी(वी?)तवद् उपन्(वि?)ईतम् । तथा च वक्ष्यति- "उद्धृते दक्षिणे पाणौ" (म्ध् २.६३) इति । **ऊर्ध्ववृतं त्रिवृद्** दक्षिणावृतां(?) त्रिवृद्ध्यास्यूतम् (??) एवं ब्राह्मणोपवीतविशेषणम् इतरवर्णोपवीतयोर् अप्य् अविरोधाद् द्रष्टव्यम् ।
 </details>
 
+<details><summary>भारुचिः (En - GPT 6.2 Sol.)</summary>
+
+[The initial word of the verse is corrupt; read kārpāsam in place of kārpāsm.]
+
+Upavīta is explained by its relation to the manner of wearing the thread [the derivation is corrupt]. Accordingly he will say, “उद्धृते दक्षिणे पाणौ” — “When the right hand is raised” (2.63). “Twisted upwards, threefold” means twisted toward the right [reading uncertain] and joined in a threefold arrangement [conjectural interpretation]. These qualifications of the Brāhmaṇa's sacred thread are to be understood in the case of the sacred threads of the other varṇas also, because there is no conflict.
+</details>
+
 <details><summary>सर्वज्ञानारायणः (मन्वर्थनिबन्धः)</summary>
 
 उपवीतं ब्रह्मसूत्रं त्रिवृत् त्रिसूत्रकं तच्चोर्ध्ववृतंप्रदक्षिणवलितं तान्यपि सूत्राणि त्रिभिः सूत्रैः कृतानीति स्मृत्यन्तरसिद्धं तानि चाप्रदक्षिणवलितानि सामर्थ्यात् आविकेन सूत्रेण कृतमाविकसूत्रम् ।
@@ -3569,6 +3727,11 @@ The ‘sacrificial trees have been enumerated in Brahma-purāṇa, as follows:�
 शास्त्रत इत्य् अर्थः । समुदाये च बहुवचनम् । प्रतिवर्णं तु दण्डद्वयं तद्धितोपविष्टं विकल्पेन । न चोभयपदप्राधान्यद्वन्द्वस्य दृष्टार्थत्वाच् । दण्डधारणस्य द्रव्यनियमवद् दण्डयोर् **[५५]** यथाश्रुतः (?) स्यात् प्रतिवर्णम् इति । द्वन्द्वोपदेशाभिछन्दो ऽनुविधानेनात्र । कथं गम्यते । गृह्यस्मृतिसदा(?)चाराभ्यां सामर्थाच् च । विकल्पः स्याच् छास्त्रान्तरात् । तथा च तेन तमः तदभाव ऋत्विगाचार्याव् इति द्रष्टव्या नियमवच् चादृष्टत्वम् । एकदण्डधारणे ऽप्य् अविरुद्धत्वम् । उपरिष्टाच् च दण्डगुणविधिष्व् एकवचननिर्देशो(शे?) विकल्पः ।
 </details>
 
+<details><summary>भारुचिः (En - GPT 6.2 Sol.)</summary>
+
+“According to dharma” means according to scripture. The plural is used with regard to the aggregate. For each varṇa, however, the two staffs taught by the derivative forms are optional. An objection: since both members are predominant in the dvandva compound and the wearing of a staff has a perceptible purpose, should not the carrying of both staffs, as stated, apply to each varṇa, just as the prescribed material applies? [The wording of the question is damaged.] The employment of the dvandva here accords with the requirements of the metre. How is this known? From the Gṛhya scripture, good conduct and implication. There is an option in accordance with another scripture. [The following illustration involving ṛtvij and ācārya is corrupt.] The restriction may have an unseen purpose, like the restriction of materials; there is no inconsistency in carrying one staff alone. Further, the singular employed below in the injunctions concerning the qualities of the staff indicates the option.
+</details>
+
 <details><summary>सर्वज्ञानारायणः (मन्वर्थनिबन्धः)</summary>
 
 धर्मतः कुलशीलानुरोधेन द्वयोर्द्वयोरन्यतरोबिल्वादिर्यस्य कुले यःपरिगृहीतैत्यर्थः । अतएवात्रन विकल्पोप्तवर्णोपि न द्विदिसमुच्चयः शङ्क्यः प्रतिगृह्नेप्सितं दण्डमिति वक्ष्यमाणत्वात् औदुम्बरः काष्ठसाहचर्यान्न ताम्रमयः ।
@@ -3682,6 +3845,11 @@ the Mouth.
 दण्डप्रमाणनियमविधिर् अर्थप्राप्तस्य प्रमाणस्यान्तानुपदेशे (?) च क्षत्रियस्य ललाटान्तसम्मितो दण्डः सामर्थाद् द्रष्टव्यः ।
 </details>
 
+<details><summary>भारुचिः (En - GPT 6.2 Sol.)</summary>
+
+This is an injunction restricting the length of the staff, which otherwise would be determined by implication. Although the end point is not specified in the case of the forehead [reading uncertain], the Kṣatriya's staff is to be understood as corresponding to the end of his forehead, from the force of the expression.
+</details>
+
 <details><summary>सर्वज्ञानारायणः (मन्वर्थनिबन्धः)</summary>
 
 केशाएवान्तोऽवच्छेदोयस्य ललाटोपरस्थकेशपर्यन्तैत्यर्थः ललाटसंमितो ललाटादधोमितः ।
@@ -3777,6 +3945,11 @@ the sacrificial post.’
 <details><summary>भारुचिः</summary>
 
 ऋजुत्वानुगतो ऽपि सर्वशब्दो ऽव्रणादिदण्डगुणविशेषणार्थो द्रष्टव्यः सामर्थात् ।
+</details>
+
+<details><summary>भारुचिः (En - GPT 6.2 Sol.)</summary>
+
+Although the word “all” accompanies the requirement of straightness, it is to be understood by implication as qualifying the other qualities of the staffs also, such as their freedom from blemishes.
 </details>
 
 <details><summary>सर्वज्ञानारायणः (मन्वर्थनिबन्धः)</summary>
@@ -3883,6 +4056,11 @@ evening.’
 <details><summary>भारुचिः</summary>
 
 इदं भैक्षकरणम् उपनयनाङ्गं तत्प्रकरणात् भुक्तवतश् चोपनेयत्वान् न वृत्त्यर्थम् । अतः पक्वम् आमं वादायाचार्याय निवेदयेत् यथाविधि । एतद् उक्तं यतस् तद्विधिर् अय्म उच्यते ।
+</details>
+
+<details><summary>भारुचिः (En - GPT 6.2 Sol.)</summary>
+
+This begging of alms is subsidiary to initiation, because that is the context. Since the man who has eaten is to be initiated, it is not for the sake of his livelihood. Hence, having obtained cooked or uncooked food, he should report it to the teacher, according to rule. Since this has been stated, the rule for it is now given.
 </details>
 
 <details><summary>सर्वज्ञानारायणः (मन्वर्थनिबन्धः)</summary>
@@ -4018,6 +4196,11 @@ should say *bhikṣām bhavat dadātu*, and in begging from females *bhikṣām 
 भवतिशब्दः पूर्वो यस्य तद् इदं भवत्पूर्वं बहुव्रीहिः समासार्थः । चरणं किम् । तत् भिक्षाप्रार्थना वाज्यम् (वान्नम्?) अर्थगृहीतं भवति । कथं लक्षणम् । देहीतीदम् । भवतिशब्दपूर्वस्य (?) प्रयोगकाले ह्रस्वत्वं च "अम्बार्थनद्योर् ह्रस्वः" (पाणिनि ७.३.१०७) इत्य् अनेन द्रष्टव्यम् । प्रकृतिग्रहणेन च प्रत्ययग्रहणम् । अप्रत्ययकस्य भवच्छब्दस्योच्चारणम् अनुष्टुप्छन्दोऽनुविधानेन । (**?) च भवत्पूर्वं चरेद् यावत् । किञ्चिद् भैक्षं भिक्षार्थं भिक्षणं भिक्षाशब्देनोच्यते । तादर्थ्यात् भिक्षाप्रार्थनावाक्यं च भैक्षम् उच्यते । येन तद्भिक्षायां भवं गुणतो भिक्षार्थं वा । तथा च गृह्यशास्त्रे (?) "भवत्पूर्वं ब्राह्मणो भिक्षेतेति पठेत्" इति वास्य प्रयोजनोपदेशः । "उपनीतो द्विजोत्तमः" इति चोपनयनाङ्गभिक्षाचरणविधिर् उच्यमानः सामर्थात् सार्वत्रिकः प्रत्येतव्यः । एतेन क्षत्रियवैश्ययोर् "भिक्षां देहि" इत्य् एतस्मिन् प्रार्थनावाक्ये मध्यान्तयोर् भवच्छब्दस्य प्रयोगो व्याख्यातः । सत्य् अपि च पुंसः (?) प्राधान्ये देशसामर्थ्यं सन्निहिताम् असन्निहितां च स्त्रियम् एवामन्त्र्य भवतिशब्देन भिक्षेत न पुमांसम् । तथा च तासाम् एवायम् उपदेशः ॥
 </details>
 
+<details><summary>भारुचिः (En - GPT 6.2 Sol.)</summary>
+
+That in which the word bhavatī is first is bhavatpūrva; this is the meaning of the bahuvrīhi compound. What is the act of going for alms? The sentence of request for alms [reading uncertain] is understood by implication. What is its form? This expression, dehi, “give.” At the time of employing the word bhavatī first, the shortening of the vowel is to be understood by the rule “अम्बार्थनद्योर्ह्रस्वः” — “There is shortening in the case of words signifying a mother and of nadī stems” (Pāṇini 7.3.107). By mentioning the base, the suffix also is included. The pronunciation of the word bhavat without the suffix in the verse is in conformity with the anuṣṭubh metre. [A brief passage is missing.] One should go for alms with bhavat first. Whatever alms are sought, the act of begging for alms is denoted by the word bhikṣā. By virtue of its being directed toward that purpose, the sentence requesting alms is called bhaikṣa. Thus bhaikṣa is that which pertains to begging, or serves the purpose of obtaining alms, by figurative usage. In the Gṛhya scripture accordingly the instruction is to recite a statement to the effect, “भवत्पूर्वं ब्राह्मणो भिक्षेत” — “A Brāhmaṇa should beg with bhavat at the beginning.” [The precise wording of the Gṛhya quotation is uncertain.] Although the rule of begging is stated with the expression “the initiated foremost of the twice-born” as subsidiary to initiation, by implication it is to be understood as generally applicable. By this the use of the word bhavat in the middle and at the end of the sentence of request “भिक्षां देहि” — “Give alms,” for the Kṣatriya and Vaiśya, respectively, is explained. Although the man is predominant [the construction is uncertain], by the force of the context, it is a woman, whether near or not near [reading uncertain], who is to be addressed with the word bhavatī in begging, not a man. Accordingly the following instruction concerns women alone.
+</details>
+
 <details><summary>सर्वज्ञानारायणः (मन्वर्थनिबन्धः)</summary>
 
 चरेदिति याञ्चांलक्षयति । अतःकर्मभिर्भैक्षमिवि तेन भिक्षांदेहीति वाक्यरचनार्थसिद्धा तस्य वाक्यस्यादिमध्यान्तेषु वर्णक्रमेण सगौरवसंबोधनार्थी भवत्पदंकार्यमिति विधीयुते तच्च संबुद्ध्यंतं सामर्थ्यातं स्त्रीप्रत्ययवच्च तासामेव भिक्षाप्रार्थनविषयतया विधानात् तेन भवति भिक्षांदेहीत्यादि प्रार्थनावाक्यम् ।
@@ -4114,6 +4297,11 @@ throw into his begging vessel, gold, silver and gems.’\]
 <details><summary>भारुचिः</summary>
 
 प्रत्याख्यानावमानभिया च ब्रह्मचारिण्ō मात्रादि सकाशात् **प्रथमं** भिक्षनोपदेशो ऽभ्युदयाय वेदलिङ्गात् तां भिक्षेतेत्य् आहुः तल्लौक्यम् (?) इत्य् एतस्माद् एव (एवं?) च प्रथमभिक्षणे प्रत्याख्यातव्यः प्रत्यवायो ऽनुमीयते ।
+</details>
+
+<details><summary>भारुचिः (En - GPT 6.2 Sol.)</summary>
+
+For fear of rejection and contempt, the instruction that the Vedic student should first beg from his mother and the others is conducive to prosperity. They say that he should beg from her on the basis of a Vedic indication. [A short expression concerning ordinary usage is corrupt.] Thus from this very statement an adverse consequence is inferred when his request is rejected in the first begging of alms.
 </details>
 
 <details><summary>सर्वज्ञानारायणः (मन्वर्थनिबन्धः)</summary>
@@ -4252,6 +4440,11 @@ sun, offered to the Teacher and granted by him, is called *Nectar*.’
 **यावदर्थम्** इति तृप्तिपरिमाणेन ततो ऽधिकं माययेत्य् उपधापरित्यागेन कदन्नं दीयमानं (?) सा (?) रोग्य् अहम् (?) इत्य् एवमादिना व्याजेन प्रत्याचक्षीत । उत्तरार्थं चेदम् । **अमायया** **निवेद्य गुरवे ऽश्नीयाद् आचम्य** प्राङ्मुखग्रहणभयाद् भिक्षां प्रच्छाद्याचार्यनिवेदनं तु (?) संस्कारार्थं न दानाय वृत्त्यर्थत्वात् तस्य । तथा च तद् दर्शयति "**निवेद्य गुरवे ऽश्नीयात्**" इत्य् **आचम्येति** वक्ष्यमाणविध्यनुवादः । "प्राङ्मुखतानियमो धर्मायापरः पुनराभानुज्ञातो (?) भुञ्जीत" इति वचनात् । स्मृत्यन्तरतो ऽस्ति गुर्विच्छया भिक्षदानम् एकदा गुरुग्रहणपक्षे च भिक्षितव्यं पुनस् तेन "यावदर्थम्" इति वचनात् । सत्यम् एवम् एतद् यद् अनुज्ञातभोजनं दृष्टार्थं कल्प्येतातत्त्वे तद् अदृष्टार्थम् अतो न किञ्चिद् इत्य् एतद् कामोपसंहितः प्राङ्मुखतानियमो धर्मायोक्तः । काम्यं तत् ।
 </details>
 
+<details><summary>भारुचिः (En - GPT 6.2 Sol.)</summary>
+
+“In accordance with his need” means in a quantity sufficient for satisfaction, not more than that. “Without deceit” means abandoning a concealed motive; for example, he should not reject inferior food when it is given to him under a pretext such as “I am ill” [the illustrative wording is uncertain]. This is also for what follows. He should present the alms to the teacher without deceit and eat after sipping water. [The intervening phrase concerning concealment of the alms is damaged.] The presentation to the teacher is for the purpose of consecration, not for making a gift, since the alms are for the student's livelihood. Accordingly this is shown by “having presented it to his teacher, he should eat.” “Having sipped water” is a restatement of a rule to be stated. The restriction of facing east is for dharma. From a statement in another Smṛti, “He should eat after being permitted” [quotation damaged], and according to the teacher's wish, there may be a gift of the alms; on an occasion on which the teacher accepts them, the student should beg again, because of the words “in accordance with his need.” It is true that the permission to eat may be understood to have a perceptible purpose. If not, it has an unseen purpose [the concluding qualification is damaged]. The restriction of facing east, connected with a desired result, is stated for dharma; it is an optional act undertaken for a desire.
+</details>
+
 <details><summary>सर्वज्ञानारायणः (मन्वर्थनिबन्धः)</summary>
 
 यावदर्थंयावत् स्वोपयुक्तंअमायया प्रतारणाञ्चकृत्वा निवेद्य उपदर्श्यप्राङ्मुखआचम्येति भोजनाङ्गाचमनौदङ्मुखतानिवृत्तिः न तु प्राङ्मुखोश्नीयादित्यर्थः तयच्चात्राचमनंनित्यतःप्राङ्मुखत्वंच विधीयतैत्याहुः शुचिःकृतसम्यक्शौचो नाप्रयतः गृहस्थस्य भोजने प्राक्प्रत्यङ्मुखतारूपदिङ्नियमः स्मृत्यन्तरसिद्धोमनोरप्यभिमतएव तस्यापि श्रुतिमूलत्वात् तथा च तादृङ्नियमोब्रह्मचारिणो नास्तीत्येतदर्थः ।
@@ -4379,6 +4572,11 @@ the east, with speech in check, not decrying the food, nor scattering it, with m
 <details><summary>भारुचिः</summary>
 
 स्त(स्न)पनमात्रम् अनर्थकम् इति यत् काम्यो ऽयं विधिर् इत्य् <u>एके</u> । अनुपदेशरूपैस् तु विधानाद् दिङ्मात्रस्तुतिर् अन्तरालप्रतिषेधार्थम् इत्य् <u>अपरे</u> । न च "इदं भैक्षाशनं भुङ्क्ते" इत्य् आख्यातान्तरेण निर्देशात् भैक्षाशनाङ्गत्वे ह्य् आयुष्यं प्राङ्मुखो नाश्नीयात् (?) इति ब्रूयात् । न त्व् एवम् अवोचद् यतस् तद् अजिज्ञापेयं (?) न भिक्षाशनाङ्गम् इदम् । अतश् च सार्वत्रिको ऽयं विधिर् इत्य् अवगम्यते । "निवेद्य गुरवे ऽश्नीयात्" (म्ध् २.५१) इत्य् उक्तम् । यतस् तद्विधिर् उपदिश्यत् ।
+</details>
+
+<details><summary>भारुचिः (En - GPT 6.2 Sol.)</summary>
+
+Some say that this is an injunction of acts undertaken for a desired result, since a mere [statement of the direction; reading corrupt] would be purposeless. Others say that, since the statements are not in the form of an injunction, they merely praise the directions, in order to prohibit the intermediate directions. And this is not subsidiary to the eating of alms, for it is stated with a different finite verb. If it were subsidiary to eating alms, he would say, for example, “Facing east, he should eat for long life.” [The source's verbal form is uncertain.] He has not said so; accordingly it is indicated that this is not subsidiary to eating alms. Hence this rule is understood to apply generally. It has been stated, “निवेद्य गुरवेऽश्नीयात्” — “Having presented it to the teacher, he should eat” (2.51). Therefore the procedure for that is taught.
 </details>
 
 <details><summary>सर्वज्ञानारायणः (मन्वर्थनिबन्धः)</summary>
@@ -4546,6 +4744,11 @@ without any mantra.’
 **द्विज**ग्रहणं प्रकृतत्वात् तेषाम् अनुवादः पादपूरणार्थः । **नित्य**ग्रहणं सर्वावस्थानुगतजातिधर्मं दर्शयति । <u>अपरे</u> पुनर् **द्विज**ग्रहणस्येदं प्रयोजनम् आहुर् **नित्य**ग्रहणं चादरार्थं कल्पयन्ति । <u>अन्ये</u> पुनर् इदम् अनर्थकं समाहितग्रहणम्, भुञ्जानस्य चेन्द्रियसंयमं (?) दर्शयति । क्रोधाद्यसत्पुरुषधर्मत्यागं (?) वा । तथा चास्याश्नतः प्रसादो ऽयं विधीयते ।
 </details>
 
+<details><summary>भारुचिः (En - GPT 6.2 Sol.)</summary>
+
+Because the twice-born are the subject under discussion, their mention is a restatement for completing the metrical quarter. The word “always” shows that this is a duty of jāti which applies in all conditions. Others state that this is the purpose of the mention of the twice-born and understand the mention of “always” as indicating especial regard. Others again [the clause concerning the significance of samāhita is uncertain] say that the mention of composure indicates restraint of the senses of the man eating, or the abandonment of anger and other qualities of bad men. Accordingly the following serenity of disposition of the man eating is prescribed.
+</details>
+
 <details><summary>सर्वज्ञानारायणः (मन्वर्थनिबन्धः)</summary>
 
 समाहितः वैश्वानरोपासनादिरूपचित्तसमाधिमान् भुक्त्वाचोपस्पृशेदाचामेत तथाप्राणादि क्रियाशक्त्यधिष्ठातृदेवतानामाप्यायनस्यप्राणाहूतिभिः कृतत्वात् बुद्धिशून्यात्मकबुद्धीन्द्रियाधिष्ठातृदेवतानां आप्यायनार्थं खानि बुद्धीन्द्रियाधिष्ठानच्छिद्राण्यद्भिः सहितेन हस्तेनोपस्पृशेदित्याचमनाङ्गं खस्पर्शनादन्यत् भोजनाङ्गमेतद्विहितं आचमनाङ्गंतु वक्ष्यति । एतच्चोपस्पृशेद्व्यादि गृहस्थादीनामपीति कथयितुं नित्यमित्युक्तं सर्वदायावज्जीवमित्यर्थः ।
@@ -4671,6 +4874,18 @@ silent, he shall be happy while eating.’
 इत्य् अन्नं किलैवम् आहेति श्रूयते । **अद्याच् चैतद् अकुत्सयन्** वाङ्मनोभ्यां कदन्नत्वाद् इति दोषैर् भुञ्जानो ऽपि च ता दृष्ट्वा मनस्तुष्टिं कुर्वीत एताह (इत्य् आह?) । स्थितिहेतुत्वं बुद्ध्वान्नस्य क्षुद्दुःखोपघातकत्वं (?) च **प्रसीदेच् च** । **दृष्ट्वेति** वर्तते । अन्यनिमित्ते ऽपि च क्रोधे तु त्यागेन **प्रतिनन्देच् च** स्तूयाद् अव्ये(प्ये)न (?) निन्द्यम् अशनं सभूतगणा (?) नगकथा (?) । अनेन **नित्य**ग्रहाच् चैते ऽपि वर्णधर्मा एवास्याः स्तुतिर् अनुष्ठानाय ।
 </details>
 
+<details><summary>भारुचिः (En - GPT 6.2 Sol.)</summary>
+
+Honouring food involves regarding it as connected with a particular deity [the opening wording is uncertain]; food is [honoured in relation to] its purpose of sustaining life. Accordingly there is a traditional statement:
+
+यो मां दशति प्राणाय भुञ्जानः शास्त्रविद् द्विजः ।  
+ध्यायन् मम तदर्थत्वं संपूजयति मां सदा ॥
+
+The twice-born man who knows the scripture, who eats me for the sake of sustaining life [daśati in the transcript; the intended sense is eating], and who while eating reflects that this is my purpose, always honours me.
+
+Thus food is said to speak. “He should eat it without despising it” means without censuring it with speech or mind for being inferior food or for such faults. Even while eating such food, he should make his mind satisfied on seeing it. Knowing that food is a cause of continued existence and removes the pain of hunger, he should become serene. The words “on seeing it” continue to apply. Even if anger has arisen from another cause, he should abandon it and welcome the food, that is, commend it [the remaining words are corrupt]. Because “always” is mentioned here, these too are duties of varṇa. The praise that follows is for the purpose of inducing their performance.
+</details>
+
 <details><summary>सर्वज्ञानारायणः (मन्वर्थनिबन्धः)</summary>
 
 । पितुंनुस्तोषमित्यादिमन्त्रैरत्र स्तुतिः पूजाअकुत्सयन् विरसमेतदन्नमित्याद्यनवदन् हृष्येत्सन्तोषंकुर्यात् प्रसीदेदुतान्न द्वेषोपि पूर्वंतदेतन्निवर्तयेत् प्रतिनन्देत् प्रीतिद्योतकवचनान्युच्चारयेत् ।
@@ -4759,6 +4974,11 @@ See Comparative notes for [Verse 2.54].
 <details><summary>भारुचिः</summary>
 
 **पूजित**शब्दः साहचर्याद् इतरेषाम् अप्य् अकुत्सादीनां प्रदर्शनार्थम् । एवं चा(सा?)धितानां तेषां फलेन स्तुतिम् अविशेषेणोभयथा वाक्यस्वभावात् भुञ्जानस्याधना(?) ब्रह्मचारिणो ऽर्थात् प्राप्तं प्रतिषिद्यते )?) ।
+</details>
+
+<details><summary>भारुचिः (En - GPT 6.2 Sol.)</summary>
+
+By association the word “honoured” also indicates the other practices, such as refraining from despising food. Thus both ways, owing to the nature of the sentence, their praise by their fruits is to be understood without distinction. [The final clause concerning an action otherwise applicable to the student while eating is corrupt and cannot be securely reconstructed.]
 </details>
 
 <details><summary>सर्वज्ञानारायणः (मन्वर्थनिबन्धः)</summary>
@@ -4915,6 +5135,11 @@ he shall eat food, which has been worshipped, without decrying it.’
 **नोच्छिष्टं कश्च्यचिद् दद्याद्** इति निषिद्धेर् विधिर् आरभ्यमाणो ऽयं विशेषार्थः सम्पद्यते । एवं च श्रुतेर् अप्रतिषेधार्थं यं यत्न(?) शूद्रस्यानुच्छिष्टदानप्रतिषेधं वक्ष्यति- "**नाद्याद् एतत् तथान्तरा**" इति । अर्थाकृष्टत्वात् पदार्थस्यातृप्तः सन् कदाचिद् अयम् अन्तरापि प्रवर्तते । यतस् तत्प्रतिषेधाय तद् आरभ्यत इति य एवम् आह तेन सायं प्रातर् अशननियमाद् अर्थवचनीयम् (?) एतत् । कस् तर्ह्य् अस्य विषयतो न च मानप्यपेतम् (?) उच्छिष्टम् अभोज्यम् अथ वान्तरप्रतिषेधेन सायम् अपि भैक्षाशनं ब्रह्मचारिणः प्रापयति किम् अप्राप्तं तच् छास्त्राभावाद् अप्राप्तम् इत्य् अशनस्यादृष्टार्थस्यापि सतः शास्त्रार्थवत्वाद् (?) या च दृष्टार्थता "**न चोच्छिष्टः क्वचिद् व्रजेत्**" इति वर्णधर्मप्रतिषिद्धस्य निन्दार्थवादो ऽयं विद्वेषणार्थः ।
 </details>
 
+<details><summary>भारुचिः (En - GPT 6.2 Sol.)</summary>
+
+The rule introduced in the words “He should not give his leftovers to anyone” is a prohibition and therefore has a particular purpose [reading uncertain]. Thus, in order not to render this prohibition ineffectual, he will state a prohibition concerning the giving of food to a Śūdra that is not leftover [the wording is damaged]. “Nor eat them between meals”: because a person may be attracted by the object and not be satisfied, he may at some time engage in eating between the meals; hence the rule is introduced to prohibit this. To him who explains it thus, the answer is that, because of the rule of eating in the morning and evening, this is already implied [reading uncertain]. What then is the sphere of this rule? [The short intervening expression concerning leftovers unfit for eating is damaged.] Or by the prohibition of eating between meals it establishes that the Vedic student eats alms in the evening also. What is otherwise unestablished? It is unestablished for want of a scripture teaching it. Although eating may serve an unseen purpose, it has its scripturally prescribed purpose and also its perceptible purpose [the construction is uncertain]. “Nor go anywhere in the state of having eaten without purification”: the next explanatory censure of what is prohibited as a duty of varṇa is to cause aversion to the prohibited act.
+</details>
+
 <details><summary>सर्वज्ञानारायणः (मन्वर्थनिबन्धः)</summary>
 
 नोच्छिष्टमिति । उच्छिष्टं पात्रोच्छेषणं एतदन्मन्तरासायंप्रातरंतरातयोर्मध्येनाद्यात् ॥ अनशनंशक्त्यजरणाद्नादाधिकशासनं क्वचिदुच्छिष्टासन्निकर्षानिकर्षादन्यत्र ।
@@ -5018,6 +5243,11 @@ See Comparative notes for [Verse 2.56].
 <details><summary>भारुचिः</summary>
 
 भूर्न्ना(?) प्रतिषेधे सत्य् अशनस्य निन्दार्थवादेन गुरुत्वं प्रतीयते । **अनारोग्य**कारणत्वाद् अत्यशनम् **[५८]** **अनायुष्यम् अस्वर्ग्यं** **चापुण्य**तया । कथम् । पुण्यतानियमातिक्रमाच् छौचादिष्व् असामर्थाच् चास्य नियमत्यागेन । एवं चात्यशनसहोपदिष्टानाम् अपि प्रतिषेध्यानां निन्दार्थवादः उत्प्रेक्ष्यो ऽतिदर्शनार्थत्वाद् अस्य । इदानीं ब्रह्मचारिणां वर्णाश्रयस् तीर्थोपदेशः क्रियते ऽर्थप्राप्तेर् निवृत्त्यर्थे ।
+</details>
+
+<details><summary>भारुचिः (En - GPT 6.2 Sol.)</summary>
+
+Although a prohibition is already present, the gravity of the act of eating excessively is understood through the explanatory censure. Since excessive eating is a cause of ill health, it is also not conducive to long life or heaven and is devoid of merit. How? Because the restraint which is meritorious is transgressed, and because of his inability to observe cleanliness and the like he abandons the prescribed restraint. Thus the explanatory censure of the other prohibited acts taught together with excessive eating is also to be understood, because this statement serves to show the gravity [of the fault]. Now the portions of the hand (tīrthas) are taught in relation to the varṇas of Vedic students, for the purpose of restricting the practice which would otherwise be applicable by implication.
 </details>
 
 <details><summary>सर्वज्ञानारायणः (मन्वर्थनिबन्धः)</summary>
@@ -5179,6 +5409,11 @@ between the palm and the little index: on the top of the finger tips, the *Daiva
 **ब्राह्मेणेति** विशिष्टदेवतासम्बन्धेन तीर्थस्तुतिः । परोपनार्थान् इति (?) प्रग्र(प्रकर)नाच् च तस्यैवायं तीर्थनियमात् नित्यग्रहणेन तद्वत् क्षत्रियवैश्ययोर् अपि कल्पो ऽनुमीयते । अपरे ऽपि पर्करणाद् द्विजातिप्रदर्शनार्थं वर्णयन्ति । नित्यग्रहणं च नर्णधर्मार्थः कार्यः प्राजापत्यः । त्रैदशिकं दैवम् । ब्रह्माभाववैकल्पिके चैते विज्ञेये । पित्र्यप्रतिषेधो नित्यानुवादस् तेषां लक्षणम् ।
 </details>
 
+<details><summary>भारुचिः (En - GPT 6.2 Sol.)</summary>
+
+“Sacred to Brahmā”: the portion of the hand is praised by its association with a particular deity. [A short phrase is corrupt.] From the context it might be thought that this restriction of the portion of the hand applies to him alone. But by the mention of “always,” a corresponding procedure for Kṣatriyas and Vaiśyas is inferred. Others too explain the mention of the Brāhmaṇa as illustrative of the twice-born on the strength of the context. The mention of “always” indicates a duty of varṇa. Kāya is sacred to Prajāpati; traidaśika is sacred to the gods. These two are to be understood as optional in the absence of the portion sacred to Brahmā. The prohibition of the portion sacred to the ancestors is a restatement of a permanent rule [reading uncertain]. The following is their definition.
+</details>
+
 <details><summary>सर्वज्ञानारायणः (मन्वर्थनिबन्धः)</summary>
 
 पूर्वविहितस्याचमनस्य प्रकारमाह ब्राह्मेणेति । नित्यकालंगाईस्थ्यादिकालेपि कथंचित्तत्तद्व्रणादिनाचमनासंभवे कायत्रैदशिकाभ्यांतयोरन्यतरेणेत्यर्थः । कायंप्राजापत्यं । तयोरपि व्रणादि दूषत्वे तीर्थेनैवाचमेन्न तु तीर्थसाम्यात् पित्र्येण तदर्थं न पित्र्येणेत्युक्तं विप्रैति प्राधान्यादुक्तं शूद्रवैश्ययोरप्याचमनविधिःतस्य चेति कर्तव्यतापेक्षत्वात् ।
@@ -5315,6 +5550,11 @@ See Comparative notes for [Verse 2.58].
 आचमनार्थं तीर्थलक्षणोपदेशो ऽयम् । एवं चानेन निमित्ते सति ।
 </details>
 
+<details><summary>भारुचिः (En - GPT 6.2 Sol.)</summary>
+
+This is the teaching of the definition of the portions of the hand for the purpose of sipping water. Thus, when this means is present:
+</details>
+
 <details><summary>सर्वज्ञानारायणः (मन्वर्थनिबन्धः)</summary>
 
 एतच्च ब्राह्मणस्य दक्षिणहस्ते पञ्चतीर्थानिइति प्रचेतसस्मृतेर्दक्षिणएवाङ्गुष्ठमूलस्थलैति करस्याधोभागमध्यमभिप्रैति ब्राह्मं ब्रह्मदैवतं एवंकायादौ काये अङ्गुलिपदंकनिष्ठापरं कनिष्ठादेशिनीति याज्ञवल्क्यवचनात् । अग्रैत्यंगुलीपदमन्वीयते तच्च सर्वांगुलिपरमग्रं करस्य वेति वचनात् तयोरित्यत्राङ्गुष्ठाङ्गुल्यौ प्रकृते तत्र चांगुलीतर्जनीदेशिनी याज्ञवल्क्यवचनात् तथा च तयोरवैति द्वयोरधोमूलं द्वयोर्मध्यभागे ग्राह्यम् ।
@@ -5448,6 +5688,11 @@ should touch the holes with water in its natural condition.’
 <details><summary>भारुचिः</summary>
 
 आचमनविध्यर्थः श्लोकः । आत्मग्रहणसिद्ध्या (?) हृदयार्थस् तर्ह्य् आत्मोपचारो ब्राह्मणवादेषु तद्गुणसिद्ध्यर्थं त्व् इदम् उपदिश्यते ।
+</details>
+
+<details><summary>भारुचिः (En - GPT 6.2 Sol.)</summary>
+
+This verse is for the injunction of the procedure of sipping water. The mention of the self is understood in the sense of the heart [the wording is uncertain]. This is a figurative use of the word self, as in Brāhmaṇa explanatory passages. Now the following is taught for the purpose of establishing the qualifying circumstances of that act.
 </details>
 
 <details><summary>सर्वज्ञानारायणः (मन्वर्थनिबन्धः)</summary>
@@ -5615,6 +5860,11 @@ the wise men may be purified by even such water as has not been looked into; as 
 **अनुष्णाभिर्** उष्णा नेत्य् अनुष्णा (?) अक्वथिताः उच्यन्ते नादित्यतप्ताः स्वभावोष्णवातपोदादिषु (?) स्मृत्यन्तरतः । "तच् चेद् अमिश्रिताभिर् अनुष्णाभिर् (?) अफेनाभिः" इति शङ्खलिखिताव् ऊचतुः । उपदेशसामर्थाच् चैवम् उपपद्यते । अन्यथाभिसरत्खीष्वयोस् (?) तपोदादिषु (?) चायम् असमर्थः । प्रतिषेधः स्याद् अर्थि (?) **तीर्थेनेत्य्** एतयोर् अनुवादो गणार्थः । **शौचेप्सुर्** आत्मसंस्कारे संस्कारेप्सुर् एवं च नोपस्पर्शनाद् धर्म इत्य् उक्तं भवति । किं तर्हि । आत्मसंस्कारमात्रम् अदृष्टं यथान्येषु । क्रियागणेष्व् आज्यादिषु संस्कृतात्मनस्तुति (?) क्रियान्तरानुष्ठानाद् धर्मो ऽवश्यभावी तत्सामर्थ्यात् **सर्वदेति** वर्णधर्म **आचामेद्** इत्य् अयं पूर्वविध्यनुवादो गुणविधिसम्बन्धे यथा "दध्ना जुहोति, पयसा जुहोति" इत्य् एकान्तग्रहणं (?) शुचिदेशसम्परिग्रहार्थम् । **प्रागुदङ्मुख** इति विकल्पार्थम् । त्रिर् आचमेद् इत्य् अप **[५९]** इत्य् एतस्माद् अपि शेषगास् तादाचमनोदकम् (?) अविकल्पतः ? प्रमाणादीनां शुद्धिहेतुं प्राप्तम् इष्यते । एतत् प्रमाणं भेदेन तेषां शुद्धिहेतुः । तच् चान्तरेण शुद्धिशास्त्रं सिध्यति । एवम् अर्थम् इदम् आरभ्यते ।
 </details>
 
+<details><summary>भारुचिः (En - GPT 6.2 Sol.)</summary>
+
+“Not hot” means not heated by boiling, not water heated by the sun, or naturally warm water from [sources; the examples are corrupt], in accordance with another Smṛti. Śaṅkha and Likhita said, “तच्चेदमिश्रिताभिरनुष्णाभिरफेनाभिः” — “If that is [done] with water unmixed, not hot and not foaming” [quotation uncertain]. And this is justified by the force of the instruction. Otherwise the restriction would be inapplicable in [the examples are damaged]; a prohibition would follow [wording uncertain]. The restatement of water and the portion of the hand is for teaching the associated qualifications. “Desirous of purity” means desirous of consecration of the self. Thus it is stated that dharma does not arise directly from sipping water. What then? Its unseen effect is merely the consecration of the person, as in the other groups of preparatory acts such as those concerning clarified butter. From the performance of another act by one whose self has been consecrated, dharma necessarily arises [the intervening phrase is damaged]. On the force of this, “always” indicates a duty of varṇa. “He should sip” is a restatement of the previous injunction in connection with the injunction of qualifying circumstances, as in “दध्ना जुहोति, पयसा जुहोति” — “He offers with curds; he offers with milk.” The mention of a secluded place is for specifying a pure place. Facing east or north expresses an option. From the earlier words “He should sip three times,” the water for sipping would otherwise have been applicable without distinction of amount [reading uncertain]. But it is desired that the distinct amounts should be causes of purity for them. Without a specific scriptural teaching, this distinction in the cause of purity cannot be established. The following is introduced for this purpose.
+</details>
+
 <details><summary>सर्वज्ञानारायणः (मन्वर्थनिबन्धः)</summary>
 
 असुप्ताभिरिति शङ्खस्मृतेरग्नि न मौख्यं निषिद्धं एकान्ते कंचिदस्पृशन् प्रागुदङ्मुखःप्राङ्मुखौदङ्मुखोवा ।
@@ -5761,6 +6011,11 @@ teeth*.’
 **हृदयादीनाम्** अवधित्वेन निर्देशः आचमनोदकस्य परिमाणोपलक्षणार्थः । एवं चाप्राप्ताव् उदकस्य दोषान् आबध्यते (?) क्रमेण सामर्थाद् द्रष्टव्यः । **शूद्र(ः) स्पृष्टाभिर् अन्तत** इति न हस्तेन । केन तर्हि । जिह्वोष्ठेन । यस्मात् तेनैव ब्राह्मणादीनाम् आचमनोदकस्यान्तर्हृदयादिप्रवेशोक्तिसामर्थ्यात् स्वहस्तेनैवं (?) च **स्पृष्टाभिर् अन्तत** इति । वचनात् तस्यापि प्राशनम् अनुमीयते । वर्णविभागेन विहितलक्षणानां द्विजातिसामान्यो ऽयं सन्निवेशैर् अनुक्तो यतस् तदर्थम् इदम् आरभते (?) ।
 </details>
 
+<details><summary>भारुचिः (En - GPT 6.2 Sol.)</summary>
+
+The specification of the heart and the other parts as limits is for indicating the quantity of water to be sipped. Thus, if the water does not reach the prescribed limit, a defect is to be understood for each respectively, from the force of the expression [reading uncertain]. “A Śūdra by water touched at the extremity”: not touched with the hand. With what then? With the tongue and lips, for the expression concerning the water sipped by the Brāhmaṇa and others entering within, to the heart and the other places, has that force. [The words concerning his own hand are uncertain.] From the words “by water touched at the extremity,” even his partaking of the water is inferred. The arrangement common to the twice-born of the articles whose characteristics were prescribed according to the divisions of varṇa has not been stated. Therefore the following is introduced for that purpose [the transition is corrupt].
+</details>
+
 <details><summary>सर्वज्ञानारायणः (मन्वर्थनिबन्धः)</summary>
 
 हृद्गाः हृदयप्राप्ताः यावत्य आपोहृदयप्रामियोग्यास्ताभिः पीत्वा यावद्धृदयप्राप्तिस्तावत्प्रतिक्षणं गण्डूषांतरपातंमित्यर्थात्सिद्धं प्राशिताभिर्वक्त्रविवरप्रवेशमात्रेण अन्ततोमुखप्रान्तभागेनोष्ठौ न स्पृष्टाभिः संबद्धा भिरित्यर्थः ।
@@ -5889,6 +6144,11 @@ over the head, resting the thread on the left shoulder, hanging down the right a
 निवीतस्य प्रासङ्गिको ऽनुवादः इतरसन्निवेशद्वयोपलक्षणार्थः । कथं कण्ठासक्तसूत्रस्य मध्येन्**ओद्धृते** **दक्षिणे पाणौ** पाणिग्रहणं बाहूपलक्षणार्थम् उपवीतनामा तत्सन्निवेशो भवति । सो ऽस्यास्तीत्य् **उपवीती** । यदा सूत्रम् उपवीतशब्देनोच्यते न सन्निवेशः "उपवीतं कमण्डलुम्" (म्ध् २.६४) इत्य् अत्र, तदानेन न्यायेनाकारो मत्वर्थीयो (?) ऽत्र मतुब्लोपात् साहचर्याद् वा । गुणस् ताच्छाब्दन्तता तवञ्चो(?)पवीतसन्निवेशवद् उपवीतं गुणतः सूत्रमात्रम् उच्यते । तद् एव यज्ञशेषत्वे सति शब्दान्तरं लभ्यते । यज्ञार्थम् उपवीतं यज्ञोपवीतम् । दैवे कर्मण्य् एते । तेन च प्राचीनावीती व्याख्यातः । पितृकर्मणि निवीती चाभिचार इति मेखलादीनां धारणम् उपदिष्टम् । एवं च विनष्टानाम् अपि ते ऽप्य् अप्राप्तं(?) न चेष्यते यतस् तत्प्रतिषेधायेदम् आरभ्यते, तत्प्रतिप(त्?)तिनियमार्थं च ।
 </details>
 
+<details><summary>भारुचिः (En - GPT 6.2 Sol.)</summary>
+
+The incidental restatement of the nivīta arrangement is for indicating the other two arrangements. How? When the right hand is raised through the middle of the thread attached to the neck — the mention of the hand indicates the arm — that arrangement is termed upavīta. One who possesses it is upavītin. When the thread, not the arrangement, is denoted by the word upavīta, as in “उपवीतं कमण्डलुम्” — “The sacred thread and the water pot” (2.64), [the grammatical explanation concerning the possessive suffix is damaged]. Through association, or through the figurative use of a term denoting its quality, the thread alone is called upavīta by reason of the arrangement termed upavīta. When this very thing is subsidiary to sacrifice it receives another designation. Upavīta for the purpose of sacrifice (yajña) is yajñopavīta. This is for rites directed to the gods. Thereby prācīnāvīta also has been explained: it is for rites directed to the ancestors; and nivīta is for rites of abhicāra [the compressed wording leaves the last application somewhat uncertain]. The wearing of the girdle and the other things has been taught. When they have been destroyed, it might follow that they are no longer applicable [reading uncertain]. This is not desired. Therefore the following is introduced to prevent that consequence and to restrict the manner of their replacement.
+</details>
+
 <details><summary>सर्वज्ञानारायणः (मन्वर्थनिबन्धः)</summary>
 
 उद्धृतैति । उद्धृते ब्रह्मसूत्रोपरिस्थिते अर्थात्सव्ये अधस्थे सव्येऽद्धृते अर्थादन्यस्मिन्नधस्थे प्राचीनावीती प्राणावित्युभयत्र बाहुपरं कण्ठसद्भावे कण्ठमावेष्ट्य । बाहुद्वयोपरि उपवीतसङ्गे अर्थात् पुरतो लम्बमानेअत्र चोपवीति प्रदेशात् ततःस्मारितं कार्पासमुवीतमित्यत्र स्थितं उपवीतमुद्धरणादिप्रतियोगितया ग्राह्यम ।
@@ -6002,6 +6262,11 @@ broken, the Brāhmaṇa should bathe and then wear a new one.’
 उपस्पर्शापटु **** भगं लभते, नात्र संशय" इति । पुनश् च न परीक्षामहे । "सोदकं च कमण्डलुम्" (म्ध् ४.३६) इत्य् अत्र कृतोपनयनस्य च वेदव्रतस्यास्य स्नानोत्तरकालम् ।
 </details>
 
+<details><summary>भारुचिः (En - GPT 6.2 Sol.)</summary>
+
+Their taking with mantras is to be understood as applicable in accordance with possibility. [The following words concerning two items are damaged.] Even if the Gṛhya scripture makes particular mention of mantras in taking the skin and sacred thread, this rule is taught in respect of the girdle and the rest only when their destruction leaves some remnant. Where they are destroyed without remainder, the object is absent and the prescription of disposal in both cases is purposeless [the construction is corrupt]. Along with the taking of the girdle, skin, staff and sacred thread in accordance with scripture, the rule of disposal is taught; accordingly the taking, carrying and use of the water pot are also to be understood from scripture itself, not by implication, since there is no special reason for a distinction. There is also a Smṛti passage of Vyāsa. [A substantial gap in the transcript prevents recovery of the quotation.] The surviving ending is “... भगं लभते नात्र संशयः” — “... attains good fortune; of this there is no doubt.” [The sense of the following statement “पुनश्च न परीक्षामहे” is uncertain.] And in “सोदकं च कमण्डलुम्” — “And a water pot filled with water” (4.36), the time subsequent to the graduation bath of the man whose initiation and Vedic observances have been performed is intended.
+</details>
+
 <details><summary>सर्वज्ञानारायणः (मन्वर्थनिबन्धः)</summary>
 
 प्रासनमादौ ततोन्यग्रहणं पूर्वपरियहकालप्रयुक्त मन्त्रैःकमण्डलावाप बौधायनेन मन्त्रः पठितः ।
@@ -6100,6 +6365,11 @@ the *keśānta*.’
 <details><summary>भारुचिः</summary>
 
 **केशान्तो** नाम स्मार्तस् तस्य संस्कारश् चूडाकरणादीषद् भेदो गृह्यकारैर् उपदिष्टः स चास्मिन् काल एकवेदब्रह्मचारिणो व्रतस्नातस्य युज्यते । यावद् ग्रहणं ब्रह्मचारिणश् च मेधाविन एवान्येषां न चैतच् छक्यते वक्तुम् इतरेषाम् अयं नास्तीति नित्यत्वात् संस्कारान्तो ऽनेन न्याये नैतेषाम् अपि ब्रह्मचारिणां केशान्तः समावृत्त्यनन्तरम् अवश्यं भावी प्रकल्प्यकालो विज्ञेय इति । येषां तु नास्त्य् एवायम्, (?) तेषां स्मृत्यन्तरविरोध इत्य् एते चत्वारिंशत् संस्कारा इति । "प्राङ् नाभिवर्धनात् पुंसः" (म्ध् २.२९) इत्य् एतत् पुङ्ग्रहणं स्त्रीनपुंसकनिवृत्त्यर्थम् उक्तम् । एवं च जातकर्मादिभिः संस्कारैः स्त्रीणाम् अनधिकारे प्रप्त इदं तदधिकारार्थम् आरभ्यते ।}
+</details>
+
+<details><summary>भारुचिः (En - GPT 6.2 Sol.)</summary>
+
+Keśānta is a sacrament taught by Smṛti, differing slightly from the rite of making the tuft and taught by the authors of the Gṛhya scriptures. It is appropriate at this time for a student of one Veda who has taken the bath at the completion of his vow; and for an especially intelligent student whose studentship lasts until his acquisition of the Veda, [the remaining qualification is uncertain]. But it cannot be said that the rite does not apply to the others, because the sacrament is obligatory. According to this principle, the Keśānta of these students also is necessarily to be regarded as having an assigned time after Samāvartana. Those who assert that it does not apply at all to certain persons would contradict another Smṛti, namely the statement that there are forty sacraments. In “प्राङ्नाभिवर्धनात्पुंसः” — “For a male before the cutting of the umbilical cord” (2.29), it was said that the mention of the male excludes women and persons of neuter sex. Thus, when ineligibility of women for the birth rite and the other sacraments would follow, the following is introduced for establishing their eligibility.
 </details>
 
 <details><summary>नन्दनः (नन्दिनी)</summary>
@@ -6220,6 +6490,11 @@ Jātakarma and ending with Tonsure are to be done for women, without mantras; bu
 <details><summary>भारुचिः</summary>
 
 य एवं जातकर्मादीनां पुरुषस्य कालक्रमत्वाद् एष एव स्त्रीणाम् अपि द्रष्टव्यो मन्त्रहीनः । एवं चैतद् दर्शितं भवति । न समस्ते एव मन्त्रकर्मणी संस्कारसमर्थे । किं तर्हि । उपदेशसामर्थाद् आवृन्मात्रम् अपि (?) स्त्रीविषयम् (?) अमन्त्रकम् इति । नपुंसकस्य त्व् अनधिकार एव । "**अमन्त्रिका तु कार्येयं स्त्रीणाम् आवृद् अशेतषतः**" इति वचनाज् जातकर्मादिवत् ऊनवयसाम् (?) अमन्त्रकं प्राप्तं यतस् तत् प्रतिषिध्यते ।
+</details>
+
+<details><summary>भारुचिः (En - GPT 6.2 Sol.)</summary>
+
+The very time and order that apply to the birth rite and the other rites of a male are to be understood for women also, except that they are without mantras. Thus it is shown that it is not only mantra and action together that are capable of consecration; what then? From the force of the instruction, even the procedure alone, without mantras, is so capable in the case of women [the construction is uncertain]. In the case of a person of neuter sex there is simply ineligibility. Because of the words “For women this entire procedure should be performed without mantras,” an initiation without mantras might also be thought to apply, like the birth rite and the others [the wording regarding age is uncertain]. Hence that is prohibited in the next verse.
 </details>
 
 <details><summary>सर्वज्ञानारायणः (मन्वर्थनिबन्धः)</summary>
@@ -6351,6 +6626,11 @@ also there was Upanayana, also the teaching of the Veda and the pronouncing of t
 <details><summary>भारुचिः</summary>
 
 वैवाहिक एव विधिः स्त्रीणां [१० अक्ष् lacuna] उपनयनवद् द्रष्टव्य एवं तासाम् अमन्त्रकम् उपनयनं न पतिसेवा गृहसेवा सोपास्याः (?) । गुरुश्रूषाग्निकार्याभ्यां ब्रह्मचारिधर्माभ्यां तुल्यौ विज्ञेयौ । एवं तु समा इति । नैता असंस्तुता (?) न वा मन्त्रकोपनयनसम्बन्धिभ्यः (?) । तथा च कृते (३ अक्ष् lacuna) उपनयनसन्नियोगे शिष्टानां व्रतादीनाम् अपि तदभावः (?) सिद्धो ऽध्यायनाभावश् च । विवाहस्य चोपनयनसाम्याभिधाने (?) इदं परं प्रयोजनं पुरुषवत् । **[६१]** स्त्रीणाम् अपि प्राग् विवाहात् कामचारवादभक्षत्वम् ऊर्ध्वं चास्माद् यमनियमाधिकार् इत्य् उपसंहाराय कर्मयोगोपन्यासार्थं च । ब्रह्मचारिण इदम् अधुनोच्यते ।
+</details>
+
+<details><summary>भारुचिः (En - GPT 6.2 Sol.)</summary>
+
+The marriage rite alone for women [a lacuna of ten syllabic characters] is to be regarded as analogous to initiation. Thus there is no separate initiation for them without mantras. Service to the husband and household service [a short phrase is corrupt] are to be regarded as corresponding to the duties of the Vedic student, namely service to the teacher and attendance on the fire. Thus the similarity is intended [a damaged clause follows concerning their relation to initiation with mantras]. Accordingly [a lacuna of three characters], in connection with the prescribed initiation, the absence of the other prescribed rites such as the observances, and the absence of Vedic study, are likewise established in their case [reading uncertain]. In stating the similarity of marriage to initiation, the further purpose is as follows: just as with a man [before initiation], before marriage a woman is free in her conduct and eating [reading damaged], and after it she becomes eligible for restraints and observances. For the purpose of summing up and of introducing the performance of duties, the following is now said concerning the Vedic student.
 </details>
 
 <details><summary>सर्वज्ञानारायणः (मन्वर्थनिबन्धः)</summary>

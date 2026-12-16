@@ -153,6 +153,17 @@ fire-tending during the twilights, Vedic study, service of the Teacher, these th
 इति । तथा च स्मृत्यन्तरम्- "उत्तरेषां चैतद् अविरोधि" इति । ब्रह्मचार्य् अध्ययनप्रसङ्गेन चेदम् । अन्येषां तु अध्यापनं शिष्यते ।
 </details>
 
+<details><summary>भारुचिः (En - GPT 6.2 Sol.)</summary>
+
+Since the tending of the fire and the other duties are already established as lasting as long as studentship, being subordinate to the principal duty, why is this injunction undertaken? Its purpose is that other duties besides tending the fire and the like, such as ritual touching of water, should continue [the clause concerning the period or residence after the bath is damaged]. As for what benefits the teacher, such as bringing fuel, kuśa grass, wood and jars of water, though it is said here that the student should do it until his return, in the relevant respect it is to be done throughout life. He will state this very point:
+
+तयोर् नित्यं प्रियं कुर्याद् आचार्यस्य च सर्वदा । २.२२८
+
+“He should always do what is pleasing to those two, and at all times to the ācārya” (2.228).
+
+Another Smṛti likewise states: “उत्तरेषां चैतदविरोधि” — “And this is not inconsistent with the subsequent [duties].” This is said in connection with the Vedic student's study. Now the teaching of others is prescribed.
+</details>
+
 <details><summary>सर्वज्ञानारायणः (मन्वर्थनिबन्धः)</summary>
 
 समिदाधानमिन्धनं अधःशय्या खट्वायुपरिशयनत्यागः गुरोर्हितंतत्परिचर्याएतच्चैतेषांब्रह्मयज्ञसन्ध्योपासनादिवत् समावर्तनादूर्ध्वमप्यनुष्ठानप्रसंगंवारयितुमुक्तम् । अतएव गोतमः उत्तरेषांचैतदविरोधीति ।
@@ -296,6 +307,11 @@ referred to several times. He is either Medhātithi’s teacher, or an older com
 विनियतम् अर्थशास्त्रा [१ अक्ष् उन्च्लेअर्] । एतेषाम् अर्थदस्य शुश्रूषोश् चाध्यापनं धर्माय कारणग्रहणाद् एकवाक्यरूढत्वात् **धर्मत** इति निर्देशः । "शक्तो ऽर्थदातास्वः साधुर् इत्य् अस्मिन् **[७२]** वारे(पाठे)न ज्ञायमाने स्वतन्त्रम् आचार्यग्रहणं पूर्वस्मिन् पा[१ अक्ष् उन्च्लेअर्] ठे(?) पुनर् आचार्यग्रहणं पुत्रविशेषणार्थं विज्ञेयम् । दशत्वानुग्रहो (?) वायं (?) चैषाम् अध्यापनधर्म उच्यते ।
 </details>
 
+<details><summary>भारुचिः (En - GPT 6.2 Sol.)</summary>
+
+[The opening clause is damaged.] The teaching of the giver of wealth and of one desirous of rendering service is also for dharma, owing to the statement of the grounds and the established unity of the sentence. Hence the expression “lawfully.” Where the alternative reading “शक्तोऽर्थदातास्वः साधुः” is adopted [the reading is uncertain], the mention of the ācārya is understood independently; under the former reading, the mention of the ācārya is understood as qualifying “son.” The teaching of these persons is stated as a duty, with reference to the number ten [uncertain].
+</details>
+
 <details><summary>सर्वज्ञानारायणः (मन्वर्थनिबन्धः)</summary>
 
 शुश्रूषुः कृतचर्यः । धार्मिकोधर्मानुष्ठानशीलः । शुचिःशुद्धभावः । आप्तोबन्धुः । शक्तोग्रहणधारणादिशक्तिमान् । अर्थदः परिभाषविना पूर्वधनेन कृतोपकारः । साधुरार्जवोपेतः । स्वोज्ञातिः । धर्मतोधर्मार्थमुद्दिश्यन तु भविष्यदर्थशुश्रूषादिना ।
@@ -376,6 +392,13 @@ asked without due respect, it destroys the questioner, as fire burns straw; ther
 <details><summary>भारुचिः</summary>
 
 एतेषाम् अपि पृष्टेन वक्तव्यं नापृष्टेन (?) । **पृच्छतो** ऽपि **नान्यायेने**ति नियमार्थः शास्त्रारम्भः । (अधर्मेण?) माम् अयं प्रायश् चाधर्मेण पृच्छति । तयोर् अन्यतरः प्रीतिं (?) विद्वेषं वा निगच्छति । विहितान्यायाध्ययनाध्यापनस्य व्यतिक्रमनिन्दास्तुत्यर्था । एवं च यथाधिकारम् अधिकृतस्तुतिः ।
+</details>
+
+<details><summary>भारुचिः (En - GPT 6.2 Sol.)</summary>
+
+Even in the case of these persons one should speak when asked, not when unasked. Even to one who asks, one should not speak if the asking is improper. The injunction serves to establish this restriction.
+
+[The transcript has no separately transmitted mūla of 2.111 here. The following prose appears to comment on that verse.] “This man asks me improperly,” and [the other likewise acts improperly]; one of the two incurs [ill will?] or enmity. The censure of transgressing the prescribed proper manner of studying and teaching is a commendation of it. Thus this is a commendation of the qualified person according to his qualification.
 </details>
 
 <details><summary>सर्वज्ञानारायणः (मन्वर्थनिबन्धः)</summary>
@@ -578,6 +601,17 @@ wealth, nor desire to serve nor clxance of riches,—there one may perish along 
 इति । एवं चानेनाध्यापकेन नाभावो (?)
 </details>
 
+<details><summary>भारुचिः (En - GPT 6.2 Sol.)</summary>
+
+Such a person is not the hired teacher [in the censured sense], since hire is well known as an agreement for a certain amount in the relevant verse (possibly 3.156). Thus the teacher who teaches for remuneration in this manner is to be distinguished as a hired teacher [the precise distinction is uncertain], owing to the force of the prescription. Otherwise teaching one who wishes to serve or gives wealth would itself have been prescribed [in a contradictory way]. He will also speak of the gift due to a teacher and of teaching as an injunction [the first clause is damaged]:
+
+षण्णां तु कर्मणाम् अस्य त्रीणि कर्माणि जीविकाः । १०.७६
+
+“Of his six occupations, three are means of livelihood” (10.76).
+
+Thus, for such a teacher, there is no [remainder corrupt].
+</details>
+
 <details><summary>सर्वज्ञानारायणः (मन्वर्थनिबन्धः)</summary>
 
 धर्मः उक्तेषु दशसु । अर्थःपरिभाषांविना भविष्यदर्थसंभावना । शुश्रूषा परिचर्या । सावि तद्विधाऽध्ययनस्य यादशमभ्यर्हितत्वंतदनुरूपा ऊषरे लवणभूमौ ११२ ॥
@@ -706,6 +740,15 @@ See Comparative notes for [Verse 2.112].
 एवं च **विद्ययेति** । वरम् अदत्तविद्येनैव विद्याध्यापन्शीलेन मर्तव्यं न पुनः कष्टायाम् अप्य् **आपदि** उक्ताध्याप्याभावे ऽपि **एनां **विद्यां** इरिणे** ऊषर इव धर्मादिफलोत्पादन्शून्ये वपेत् । अनेन चैतद् दर्शयति यद् अवश्यं दातव्या विद्येति । अन्यथा कामं विद्ययैव सह मर्तव्यम् इत्य् एतद् अभावसंसुचनम् आचार्यसम्बन्धेनोपपद्यते । तथा च श्रुतिः- “यो ह वै विद्याम् अधीत्यार्थिने न ब्रूयात् स कार्यहा स्यात्” इति । अस्य प्रतिषेधस्य पुराकल्परूपो ऽयम् अर्थवादः ॥ २.११३ ॥
 </details>
 
+<details><summary>भारुचिः (En - GPT 6.2 Sol.)</summary>
+
+For in distress there would be a fault in dying without imparting knowledge [the wording is damaged]. Consequently the expression “विद्ययैव समं कामं मर्तव्यम्” — “He should rather die together with his knowledge” — is fitting. Similarly in common speech: “कामं विषमपि भक्षय मा चास्य गृहे भुङ्क्ष्व” — “Rather eat even poison, but do not eat in this man's house.” And a Brāhmaṇa states [quotation partially corrupt]:
+
+यो ह वै विद्यामधीत्यार्थिने न संप्रदद्यात् । स [कार्यभा?] स्यात् । अध्यापयेन्महदेतद् [अस्पष्टम्] वाचो विकारं यत्कवयो वदन्ति । अस्मिन्योगे सर्वमिदं प्रतिष्ठितम् । य एवं विदुरमृतास्ते भवन्ति ।
+
+“He who, having studied knowledge, does not impart it to one who seeks it, would become [unclear]. He should teach this great [unclear] modification of speech of which the sages speak. In this connection all this is established. Those who know thus become immortal.” Thus this Smṛti restates the meaning of Śruti [the closing words are corrupt].
+</details>
+
 <details><summary>सर्वज्ञानारायणः (मन्वर्थनिबन्धः)</summary>
 
 ब्रह्मवादिना वेदवादिना घोरायामापदि दुर्भिक्षादौ अर्थकामनया इरिणे ऊषरेविद्यासन्तानानुपालनासमर्थे ।
@@ -829,6 +872,11 @@ the Vedas, the Dharma, the Purāṇas and the subsidiary sciences to one who is 
 **असूयक**ग्रहणं सर्वेषाम् अपात्रीकरणे हेतूनां प्रदर्शनार्थम् । क्व तर्हि देयेयम् ।
 </details>
 
+<details><summary>भारुचिः (En - GPT 6.2 Sol.)</summary>
+
+The mention of the fault-finder serves to indicate all the causes of unfitness to receive knowledge. To whom, then, should it be given?
+</details>
+
 <details><summary>सर्वज्ञानारायणः (मन्वर्थनिबन्धः)</summary>
 
 विद्याह वै ब्राह्मणमाजगाम गोपाय मांशेवधिष्टेहमस्मि । असूयकायान्नृजवेयताय नमाब्रूयावीर्यवती तथास्याम् । यमेव विद्याश्शुचिमप्रमत्तं मेधाविनंब्रह्मचर्योपपन्नम् यस्तेन द्रुह्येतकतमच्चनाहतस्मै माब्रूयानिधिपाय ब्रह्मन्निति श्रुतिवाक्यद्वयंवाकयान्तररचनयाप्रबध्यास्मिन्नर्थे प्रमाणमाह विद्येति । शेवधिर्निधिः ।
@@ -920,6 +968,11 @@ See Comparative notes for [Verse 2.114].
 न केवलं यथोक्तदोषाभावे (?) देयेयम् (?) । किं तर्हि । शौचादिषु नयो येषां व्यपेक्षितव्यः इत्य् एवमर्थम् इदम् अन्तरेणापि चोपसदनप्रश्नपरिग्रहणं गुणवान् अप्य् अधीतवेदश् च सन्दिग्धम् अनागच्छन् वा ।
 </details>
 
+<details><summary>भारुचिः (En - GPT 6.2 Sol.)</summary>
+
+It is not merely in the absence of the faults already stated that knowledge should be imparted. Rather, the presence of purity and the other qualifications is also to be considered. It is for this purpose that the verse is stated. Even a virtuous person who has studied the Veda [is subject to the requirement of] approaching and asking, and accepting the answer, when in doubt [the sentence is damaged].
+</details>
+
 <details><summary>सर्वज्ञानारायणः (मन्वर्थनिबन्धः)</summary>
 
 नियतंनिश्चयवन्तम् । ब्रह्मचारिणमच्युतब्रह्मचर्यम् ।
@@ -995,6 +1048,11 @@ not acquire knowledge from another person who may be reading with the Teacher;�
 <details><summary>भारुचिः</summary>
 
 तस्मात् प्रश्नपूर्वक्म् एव सन्देहादिमोक्षप्रत्यवायायाचरणीयम् अध्यापनविधिप्रशंसार्थः श्लोकाः । प्रकरणम् उपसंहृत्येदम् अन्यत् तद्धर्मशास्त्रि (?)
+</details>
+
+<details><summary>भारुचिः (En - GPT 6.2 Sol.)</summary>
+
+Therefore one should proceed only after asking, in order to remove doubt and the like and to avert fault. These verses commend the injunction of teaching. Having concluded this section, he teaches another duty of the student [uncertain ending].
 </details>
 
 <details><summary>सर्वज्ञानारायणः (मन्वर्थनिबन्धः)</summary>

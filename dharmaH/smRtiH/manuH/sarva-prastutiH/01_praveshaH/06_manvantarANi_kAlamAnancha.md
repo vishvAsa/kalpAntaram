@@ -57,6 +57,11 @@ The text proceeds to point out one such work common to the Manus:—“*They hav
 तान् मनुपुत्रान् (?) विशेषनामभिः प्रदर्शयति व्यवहार्थम् ।
 </details>
 
+<details><summary>भारुचिः (En - GPT 6.2 Sol.)</summary>
+
+He identifies those descendants of Manu [uncertain reading] by their particular names for the purposes of usage.
+</details>
+
 <details><summary>सर्वज्ञानारायणः (मन्वर्थनिबन्धः)</summary>
 
 स्वायंभुवस्येति । अस्य वंशभवाः अन्ये षण्मनवोपि स्वाइति अन्येप्युपलक्ष्याः पूर्ववत् ।
@@ -121,6 +126,11 @@ The aforesaid Manus are now mentioned by name.
 <details><summary>भारुचिः</summary>
 
 तुल्यशक्तिप्रभावत्वम् एषां दर्शयति ।
+</details>
+
+<details><summary>भारुचिः (En - GPT 6.2 Sol.)</summary>
+
+He demonstrates their equality in strength and power.
 </details>
 
 <details><summary>सर्वज्ञानारायणः (मन्वर्थनिबन्धः)</summary>
@@ -217,6 +227,11 @@ But this is not right; it is only when the term ‘*antara*’ occurs along with
 रात्रिं च तावतीम् एव ते ऽहोरात्रविदो जनाः ॥ १.७३ ॥**
 
 संस्तुतिर् दर्शनार्थानां ह्य् अकस्मात् स्तुतिः प्रवर्तत इति कृत्वा,
+</details>
+
+<details><summary>भारुचिः (En - GPT 6.2 Sol.)</summary>
+
+“Āpuḥ”: they protected it. Thus these Manus are to be understood as possessing equal strength and advancement [uncertain reading]. The particular periods called manvantaras are designated by their names. The following is now stated to determine the measure of time in a manvantara [preceding phrase corrupt].
 </details>
 
 <details><summary>सर्वज्ञानारायणः (मन्वर्थनिबन्धः)</summary>
@@ -1027,6 +1042,13 @@ If it be asked—what happens to the people who know this?—it is added that �
 <details><summary>गोविन्दराजः</summary>
 
 **तद्** इति । युगसहस्रेणान्तो यस्य तत् प्राजापत्यम् अहः तद्वेदनस्य पुण्यहेतुत्वात् **पुण्यं रात्रिं** च तत् परिमाणतो ये विजानन्ति ते **अहोरात्र**ज्ञनिनः, न तु मनुष्याद्यहोरात्रवेदनेनेति । ब्रह्माहर्विज्ञानप्रशंसा तद्वेदनाप्ररोचनार्थम् ॥ १.७३ ॥
+</details>
+
+<details><summary>भारुचिः (En - GPT 6.2 Sol.)</summary>
+
+**Bhāruci's commentary on 1.64–73**
+
+There is praise of those whose purpose is knowledge; for it is understood that praise does not occur without a reason [the transcript appears to omit a negative].
 </details>
 
 <details><summary>सर्वज्ञानारायणः (मन्वर्थनिबन्धः)</summary>

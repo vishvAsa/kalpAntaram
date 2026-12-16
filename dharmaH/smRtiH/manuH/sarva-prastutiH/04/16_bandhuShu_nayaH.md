@@ -81,6 +81,11 @@ its ways; all we do is that we follow the footsteps of our forefathers.’
 **सतां मार्गम्** इति लिङ्गात् सन्तो वेदस्मृतिशास्त्रविदः पितृपितामहा उच्यन्ते । तैर् यज्ञाचार आचरितस् तम् अनुतिष्ठेत् । कथम् । यद्य् अपि स्वधर्मप्रतिपत्तये स्वयं विवेचनायाम् असमर्थस् तथापि तैर् आचरित इत् कृत्वा तद्भक्त्यापि तावत् प्रतिपद्यते । उपदेशम् अन्तरेण पूर्वप्रयोगानुशिष्ट इत्य् अपरेण द्वारेण सद्धर्मप्रतिपत्तिकारणम् उच्यते ।
 </details>
 
+<details><summary>भारुचिः (En - GPT 6.2 Sol.)</summary>
+
+From the indication “the path of good men,” fathers and grandfathers who are good, versed in the treatises of Veda and Smṛti, are meant. He should practice the conduct concerning sacrifice that was practiced by them. How? Even though he is incapable of independently discriminating in order to acquire knowledge of his own dharma, yet, thinking that it was practiced by them, he acquires it for the present even through devotion to them. Thus, without [separate] instruction, as one who has been instructed by former practice, he is taught a means of acquiring good dharma through another avenue.
+</details>
+
 <details><summary>सर्वज्ञानारायणः (मन्वर्थनिबन्धः)</summary>
 
 येनास्येति यत्रश्रुत्यर्थे अयमर्थोयंवेतिसंदेहे व्याख्यातृविप्रतिपत्त्या विवादस्तदेकपक्षविषयमेतत् । अतएव सतांगार्गसदाचारविषयं यायादित्युक्तम् । नरिष्यते नहिंस्यते ।
@@ -297,6 +302,11 @@ See Comparative notes for [Verse 4.179].
 <details><summary>भारुचिः</summary>
 
 यतस् तत इमे उच्यते ।
+</details>
+
+<details><summary>भारुचिः (En - GPT 6.2 Sol.)</summary>
+
+Hence the following are stated.
 </details>
 
 <details><summary>सर्वज्ञानारायणः (मन्वर्थनिबन्धः)</summary>
@@ -575,6 +585,11 @@ See Comparative notes for [Verse 4.182].
 <details><summary>भारुचिः</summary>
 
 ऋत्विगादीनां ग्रहणं सप्तभिः श्लोकैः सम्बन्धमात्रज्ञापनार्थः ।
+</details>
+
+<details><summary>भारुचिः (En - GPT 6.2 Sol.)</summary>
+
+The inclusion of the officiating priests and the rest in these seven verses is intended to make known their respective relationships alone.
 </details>
 
 <details><summary>सर्वज्ञानारायणः (मन्वर्थनिबन्धः)</summary>

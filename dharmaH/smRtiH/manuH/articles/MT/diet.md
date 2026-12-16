@@ -360,6 +360,13 @@ Medhātithi takes ‘*udbhijjāḥ sthāvarāḥ*’ as the subject, and ‘*bī
 उक्तानां पूर्वम् अत्र च प्रकरणे "**येषां तु यादृशं कर्म भूतानाम् इह कीर्तितम्**" इति नामधेयनिर्देशाद् एवैतत् । **कर्म कीर्तितं** कर्म तेषां कर्मजत्वान् नाम्नस् तद् यथा देवनाद् द्योतनाद् द्युस्थानाद् वा देवा, ऋषयो दर्शनाद्, यक्षणाद् यक्षाः, पिशिताशनात् पिशाचाः, गं(?) गमनात् गन्धर्वाः, अप इव सुरसः अप्सरसः अमृताख्यायः(?) सुरा वा, अलाभाद् असुराः, नास्त्य् एषाम् अगम् इति नागाः, सर्पणात् सर्पाः, शोभनपतनात् सुपर्णाः, पात्रत्वात् पितरः, नानाद्योतनाद् विद्युतः, अत्यर्थशातादशनिः, सेकात् मेघाः, रोहितत्वाद् रोहितः, इन्द्रजालपदयथात्थदर्शनाद् इन्द्रधनुः, ऊर्ध्वकृतत्वाद् उल्काः, मिश्रीभावाद् यूकाः, शरीरभक्षणान् मत्कुणः, इत्येवमादि ।
 </details>
 
+<details><summary>भारुचिः (En - GPT 6.2 Sol.)</summary>
+
+**Bhāruci's commentary on 1.42–46**
+
+As regards those previously mentioned in this section, their activity has been declared precisely by the indication of their names, in the statement, “येषां तु यादृशं कर्म भूतानाम् इह कीर्तितम् — Whatever activity of beings has been declared here.” Activity has been declared because their names originate in their activities. For example, the devas are so called from playing, shining or dwelling in heaven; the ṛṣis from seeing; the yakṣas from worshipping; the Piśācas from eating flesh; Gandharvas from going [uncertain reading]; Apsarases from being like waters or from their fluid essence [uncertain]; surā is associated with the designation of nectar [corrupt]; Asuras from not obtaining [it]; Nāgas from having no inaccessible place (agama) [uncertain etymology]; snakes (sarpa) from crawling; Suparṇas from their beautiful flight; ancestors (pitṛ) from being worthy recipients; lightning (vidyut) from shining in various ways; the thunderbolt (aśani) from excessive cutting; clouds (megha) from sprinkling; the red phenomenon (rohita) from its redness; the rainbow (indradhanuḥ) from appearing like an illusion; meteors (ulkā) from being raised upwards; lice (yūkā) from association; and bedbugs (matkuṇa) from feeding on the body. Thus in other instances also.
+</details>
+
 <details><summary>सर्वज्ञानारायणः (मन्वर्थनिबन्धः)</summary>
 
 उद्भिज्जा इति । भुवमुद्भिद्यजायन्त इत्युद्भिज्जाः स्थावराइत्यस्य प्रपञ्चः । बीजकाण्डेत्यादि । बीजप्ररोहिणो ये बीजाज्जायन्ते काण्डप्ररोहिणोये शाखायारोपिताजायन्ते । फलस्य पाकएवान्तो नाशकोयासांता ओषध्योपि बहुपुष्पफलाउद्भिज्जा इत्यर्थः ।
@@ -432,6 +439,11 @@ Though what is stated in the present verse is a well known fact (and as such did
 **वृक्षा वनस्पतय** इति नेदं व्यवस्थार्थम् उच्यते । किं तर्हि । उभयम् उभयत्र । वृक्षा वनस्पतयो वनस्पतयो वृक्षाः । एवं च सति वृक्षग्रहणेन वनस्पतिग्रहणं सर्ववनस्पतीनाम् इष्टो (?) यथार्थ इति वृक्षे वनस्पतिशब्दो दृष्टः । अयं च वक्ष्यति । "वनस्पतीनां सर्वेषाम् उपभोगो यथा यथा" (८.२८५) इति । न च तत्राम्रादिवृक्षपर्युदासः शक्यो विज्ञातुं शास्त्रान्तराभावात् समानकार्यत्वाच् च ।
 </details>
 
+<details><summary>भारुचिः (En - GPT 6.2 Sol.)</summary>
+
+The distinction “trees” and “vanaspatis” is not stated here for the purpose of a restrictive rule. What then? Both terms occur in both senses: trees are vanaspatis and vanaspatis are trees. Thus, when trees are mentioned, vanaspatis are included, and the intended sense is that all vanaspatis are included [uncertain wording]. The term vanaspati is found applied to a tree. This author will also say, “वनस्पतीनां सर्वेषाम् उपभोगो यथा यथा — According to the use of all vanaspatis” (8.285). In that passage it is impossible to understand mango trees and the like as excluded, since there is no other scriptural rule and their function is the same.
+</details>
+
 <details><summary>सर्वज्ञानारायणः (मन्वर्थनिबन्धः)</summary>
 
 अपुष्पाइति । ते वनस्पतयौद्भिज्जाः स्मृताः । उभयतः उभयेन पुष्पफलाभ्याम् ।
@@ -497,6 +509,11 @@ Burnell represents Medhātithi to explain ‘*guccha-gulma*’ as ‘one root an
 <details><summary>भारुचिः</summary>
 
 वृक्षादिस्थावरात्मानो हि सर्व एवैते ।
+</details>
+
+<details><summary>भारुचिः (En - GPT 6.2 Sol.)</summary>
+
+All these indeed belong to the category of stationary beings, beginning with trees.
 </details>
 
 <details><summary>राघवानन्दः (मन्वर्थचन्द्रिका)</summary>
@@ -575,6 +592,17 @@ animate beings in the state of sleep, intoxication or swoon. \[Which shows that 
 <details><summary>भारुचिः</summary>
 
 **तमसा** धर्मेण **बहुरूपेणा**नेकप्रकारेण **वेष्टिताः** सम्बन्धाः शिष्टाकरणप्रतिषिद्धसेवनारूपेनासत्**कर्महेतुना** **अन्तःसञ्ज्ञा भवन्त्य् एते** सर्व एव स्थावरात्मानः यथा जले बालेव (?) पुरुषे विद्यमानाव् इन्द्रियवृत्तिदोषप्रसङ्गाद् अन्यतो वा कारणान् नाविर्भवति एवं वृक्षादिषु विद्यमानापीन्द्रियवृत्तिः प्राणादिवृत्तिश् च जातिप्रबन्धान् नाविर्भवति । कर्मतः उभाभ्यां सुखदुःकाभ्यां श[१ अक्ष् उन्च्लेअर्]नितास् तु चैतन्यावभवति (?) । तथा च श्रुतिः "स यां शाखो(खां) जीवो जहाति अथ सा सुष्यति" इति । न्यायश् च तद्विरुद्धो न प्रमाणम् इत्य् उक्तम् । एवं च सति,
+</details>
+
+<details><summary>भारुचिः (En - GPT 6.2 Sol.)</summary>
+
+They are enveloped, that is, connected with darkness of manifold kinds, consisting in unrighteousness [the transcript reads dharmeṇa; adharmeṇa is conjectured], arising from evil action in the form of failure to perform what is prescribed and performance of what is prohibited. All these stationary beings possess internal consciousness. Just as, in a person, though the functions of the senses are present, they do not become manifest owing to some defect or other cause [the example involving water is corrupt], so also in trees and the like, although the functions of the senses and of the vital breaths are present, they do not become manifest because of the constraint of their species. By reason of karma they are affected by both pleasure and pain and possess consciousness [uncertain reading]. Thus the Śruti says:
+
+स यां शाखां जीवो जहाति अथ सा शुष्यति ।
+
+“When the living self leaves a branch, that branch dries up.”
+
+It has already been said that reasoning contrary to that testimony is not a valid means of knowledge. This being so:
 </details>
 
 <details><summary>सर्वज्ञानारायणः (मन्वर्थनिबन्धः)</summary>

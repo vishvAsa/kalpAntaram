@@ -91,6 +91,11 @@ and wells built by others; the builder becomes a partaker in the merit: one shou
 निपीयते (?) ऽस्मिन्नापान इति **निपानं** पुष्करिण्यादि । तस्मिन् **परकीये न स्नायात् कदाचनेति** कदापीत्य् अर्थः । दृष्टार्थम् अप्य् आत्मनो मृजायै (?) चण्डालादिस्पृष्टो न तच्छुद्दये किं पुनर् धर्माय यो नात्र स्नातकस् तत्**कर्तुर् दोषांशेन लिपयते** । अत्रांशशब्दश् चतुर्भागवचन उत्तरत्र तृतीयश्रवणाद् इति <u>केचित्</u> । तद् <u>अयुक्तम्</u>, अर्थवादत्वाद् अस्य । एवं च सत्य् अविवक्षितम् अत्र चतुर्थांशत्वम् । प्रत्यवायस् तु शास्त्रव्यतिक्रमकारिणः प्रतीयते । अत्र दृष्टान्तं वक्ति ।
 </details>
 
+<details><summary>भारुचिः (En - GPT 6.2 Sol.)</summary>
+
+A nipāna is that in which water is drunk, a pond and the like. In that which belongs to another he should never bathe, that is, at no time. Even for a visible purpose, for the cleansing of his own body, when touched by a Caṇḍāla and the rest, he should not do it for the sake of that purification, much less for dharma. The snātaka who bathes here is stained by a portion of the fault of the person who made it. Some say the word “portion” means a fourth, from the mention of a third below. This is improper, because this is an explanatory statement. Thus a fourth part is not specifically intended here, but the fault of one who transgresses the treatise is understood. He states an example in this matter.
+</details>
+
 <details><summary>सर्वज्ञानारायणः (मन्वर्थनिबन्धः)</summary>
 
 जलंनिपीयते येषु निपानेषु पुष्करिण्यादिषु परकोष्ठेषु परेण खातेषु सर्वार्थमनुत्सृष्टेषु । अंशेन चतुर्थेन ।
@@ -174,6 +179,11 @@ conveyances belonging to others, unless they are offered to him.’
 <details><summary>भारुचिः</summary>
 
 यथा हि स्वभोगार्थं कॢप्तानि **यानशय्यासनादीन्य् अदत्तान्य्** **उपयुञ्जानः** परं प्रत्यवाय एवं (?) परकीयनिपानान्य् **अदत्तानीति** वचनान् निपानेषु सर्वार्थतयोत्सृष्टेषु एकदा(तद्?) अनुजानाति स्नानम् अनुत्सृष्टेष्व् अपि चानुज्ञातेषु तथापि (?) शुर्या(?)दिवत् तथा च परशब्दसामर्थ्यमात्रेष्व् अनुत्सृष्टेष्व् अपि कल्पितं भवत्य् एवं च पुष्करिणीदानानि सर्वत्र लोकप्रसिद्धानि युज्यन्ते । एतस्मिन् स्मृत्यर्थे सति । इतरथा प्य् असास्त्रलक्षणान्य् एतानि स्युः । न चैतद् इष्टम् । तस्माद् यथोक्त एव स्मृत्यर्थः । इदं त्व् अधुनान्यत् तद्विशेषणार्थं स्नानसाधनम् उच्यते ।
+</details>
+
+<details><summary>भारुचिः (En - GPT 6.2 Sol.)</summary>
+
+Just as for one who uses vehicles, beds, seats and the rest arranged for another's enjoyment when they have not been given there is fault, so [it holds here]. From the statement “reservoirs belonging to another” and “not given,” bathing is permitted in reservoirs dedicated for the use of all, and in those not dedicated but in which permission has been granted, [the intervening comparison is corrupt]. Thus from the force of the word “another,” it is established even with regard to undedicated reservoirs [when permission is absent]. And thus the gifts of ponds that are everywhere well known in the world are appropriate, if this is the meaning of Smṛti. Otherwise, these would be devoid of scriptural sanction. This is not desired. Therefore the meaning of Smṛti is as stated. Now another specification of the means of bathing is stated.
 </details>
 
 <details><summary>सर्वज्ञानारायणः (मन्वर्थनिबन्धः)</summary>

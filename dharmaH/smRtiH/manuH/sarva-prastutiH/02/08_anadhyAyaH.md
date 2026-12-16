@@ -145,6 +145,13 @@ for the study of the Subsidiary Sciences, or of Itihāsas and Purāṇas, or of 
 **पय**आदीनि । सो ऽयं फलविधिः फलार्थवादो बाधितविधिस्तुत्यर्थः । <u>अपरे</u> तु "पयो धर्म न्यन्ते (?) शुद्धिसामान्योत्मेदोर्थं (?) पुष्टिहेतुसामान्यात् । कामम् (?) **घृतं** स्नेहसारूप्यात् । मध्य (मधु?) एव गोऽन्नरसैतात्" इति । ब्रह्मचारिप्रकरणोपदिष्टास् तद्धर्माः प्रकरणसामर्थाद् अन्यत्र न प्राप्नुवन्तीष्यते च (?) । अन्यत्र तेषां कतिचिच् (?) चान्तरेण शास्त्रारम्भयत्नं न सिद्ध्यतीति यत एवमर्थम् इदम् आरभ्यते ।
 </details>
 
+<details><summary>भारुचिः (En - GPT 6.2 Sol.)</summary>
+
+In the injunction “वेदः कृत्स्नोऽधिगन्तव्यः” — “The whole Veda is to be acquired” (2.165), the study of the auxiliaries is taught together with study of the Veda. Consequently the omission of study during a suspension of Vedic study would apply to these also. To counter this, in the present section, on the occasion of discussing Brahmayajña, the prohibition against omitting study during such a suspension applies to the Kalpa and the other auxiliaries [the wording is uncertain]. Alternatively, this is an explanatory illustration for the Brahmayajña, and has its own application by inference. Others interpret the words “in the auxiliaries of the Veda” as referring to an act relating to a fault [uncertain]. He will prescribe a suspension of study in “उपाकर्मणि चोत्सर्गे त्रिरात्रं क्षपणं स्मृतम्” — “At the commencement and the cessation of study, a suspension of three nights is prescribed” (4.119). Even on that occasion, they say, one should study. This is not correct, because it would be established by the latter part of the verse alone.
+
+“And in the daily recitation”: the daily (naityaka) is simply that which is obligatory, the Brahmayajña. There is no observance of a suspension of study. The rule applicable to other study for acquiring and retaining the text does not already apply in this way to study of the auxiliaries and the Brahmayajña; therefore this is prescribed [the exact construction is uncertain]. “And in the mantras for oblations”: the mention of oblation-mantras serves to illustrate all the particular mantras for oblations, bali, the sacrificer's recitation, observances of studentship, sprinkling and the like. Why is this stated again? Because the prohibition of study during a suspension would apply in particular to all study, and an exception is made for Brahmayajña and the others within the scope of that prohibition.
+</details>
+
 <details><summary>सर्वज्ञानारायणः (मन्वर्थनिबन्धः)</summary>
 
 वेदोपाकरणे व्याकरणायङ्गे नैत्यके स्वाध्याये ब्रह्मयज्ञे होममन्त्रेषु काम्यकर्माङ्गेष्वपि अनध्यायेनाध्ययनदिनेनानध्ययनानुरोधः । अन्यत्र भवत्वनध्यायाभावः ।
@@ -236,6 +243,23 @@ See Comparative notes for [Verse 2.105 (Non-observance of Holidays)].
 <details><summary>गोविन्दराजः</summary>
 
 अत्रार्थवादम् आह **नैत्यक** इति । **नैत्यके** एकस्मिन् ब्रह्मयज्ञे **अनध्यायो नास्ति **। यस्मात् **ब्रह्मसत्रं** **तत्** मन्वादिभिः **स्मृतम्** । अतः सततप्रवृत्तगवामयनादिसत्रतुल्यत्वात् सर्वदैव तद् अनुष्ठेयम् । किम् अस्य सत्त्रसादृश्यम् इत्य् अत आह **ब्रह्माहुतितुअम्** इत्यादि । सत्त्रं सोमाहुत्याहुतं भवति । इदम् अपि वेदोच्चारणाहुत्याहुतं ब्रह्म, आहुतिर् इव आहुत्यर्थत्वात् पुण्यहेतुत्वाच् च सत्त्रतुल्यम् । सत्त्रं च प्रदानार्थेन वषट्कारेण युक्तं भवति । इदम् अपि अनध्यायाध्ययनात् **अनध्यायवषट्कृतम्** ॥ २.१०६ ॥
+</details>
+
+<details><summary>भारुचिः (En - GPT 6.2 Sol.)</summary>
+
+He employs this name as an explanatory commendation. For a sattra is spoken of as continuous, or as that which occurs in such a session. Thus there is no suspension of study here. And because:
+
+ब्रह्माहुतिहुतं पुण्यम्
+
+The meritorious [recitation] is offered with the oblation of Brahman.
+
+This is a further commendation: Brahman itself is the oblation, because it serves as an oblation or because of its association with an oblation. Thus what has been recited becomes meritorious, offered with Brahman as the oblation.
+
+अनध्यायवषट्कृतम् ॥ २.१०६ ॥
+
+With the suspension of study as the vaṣaṭ utterance.
+
+The suspension of study itself is conceived as the vaṣaṭ utterance in order to commend the act. By its association with that utterance it is called “having the suspension of study as its vaṣaṭ.” Consequently, one should certainly recite even during a suspension of study, so that the oblation of Brahman may be associated with the vaṣaṭ utterance, if one seeks an abundance of merit [the final words are damaged]. Thus this is intended entirely as praise of Brahmayajña.
 </details>
 
 <details><summary>सर्वज्ञानारायणः (मन्वर्थनिबन्धः)</summary>
@@ -355,6 +379,25 @@ satisfies the gods with offerings of milk;—when he reads the Yajuṣ verses, w
 <details><summary>गोविन्दराजः</summary>
 
 **य** इति । एवं ब्रह्मयज्ञाख्यं **स्वाध्यायम्** अरण्ये गमनाद्युक्तविधानेन संयतमनाः **शुचिः **सन् **यः **संवत्सरम् **अधीते **तस्यैष **पयोदधिघृतमधूनि नित्यं** ददातीति । एवं च नित्यत्वे ऽपि फलकामनया फलम् अप्य् अतो भवति दर्शपौर्णमास्वत् ॥ २.१०७ ॥
+</details>
+
+<details><summary>भारुचिः (En - GPT 6.2 Sol.)</summary>
+
+“Even” is to be understood here by implication [the text is damaged]. Even for a year, much more so throughout life; for this is a duty pertaining to one's class. The implication that study becomes fruitful even in a year is also a commendation of Brahmayajña.
+
+विधिना  
+नियतो द्विजः ।
+
+According to rule, a restrained twice-born man —
+
+That is, according to the rule already stated. The word “twice-born” is a restatement and serves to complete the quarter-verse.
+
+तस्य नित्यं क्षरत्य् एष  
+पयो दधि घृतं मधु ॥ २.१०७ ॥
+
+For him this [Brahmayajña] continually yields milk, curds, ghee and honey. [The source reads kṣaty; understood as a damaged form of kṣaraty, “yields.”]
+
+Milk and the other things: this may be an injunction of a result, or an explanatory statement of the result, intended to commend an injunction already established [the reading bādhita is uncertain]. Others interpret milk and the other items figuratively: milk in connection with purity and nourishment, ghee on account of the resemblance of unctuousness, and honey in connection with the essence of food [this passage is extensively corrupt]. The duties of the Vedic student taught in the section on studentship would not apply elsewhere, on account of the force of the context. Yet certain of them are intended to apply elsewhere, and that cannot be established without a further injunction of scripture. For that purpose the following is begun.
 </details>
 
 <details><summary>सर्वज्ञानारायणः (मन्वर्थनिबन्धः)</summary>

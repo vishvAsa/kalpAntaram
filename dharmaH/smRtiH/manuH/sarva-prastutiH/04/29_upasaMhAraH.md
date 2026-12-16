@@ -55,6 +55,11 @@ The addition of the term, ‘*Brāhmaṇa*,’ indicates that the observances la
 विप्रग्रहणाच् च वृत्तिवत् स्नातकधर्मो ऽपि तस्यैव स्याद् विशेषेण वा तस्य । न तथा क्षत्रियवैश्ययोः ।
 </details>
 
+<details><summary>भारुचिः (En - GPT 6.2 Sol.)</summary>
+
+From the mention of the Brāhmaṇa, the dharma of a snātaka too, like the means of livelihood, would concern him alone, or particularly him; not in the same way the Kṣatriya and Vaiśya.
+</details>
+
 <details><summary>सर्वज्ञानारायणः (मन्वर्थनिबन्धः)</summary>
 
 वृत्तिर्जीवनोपायः । स्नातकव्रतस्य कल्पः प्रकारः । सच प्रकाशः ।
@@ -165,6 +170,15 @@ the night and the twilights offers prayers, becomes purified by Brahman and beco
 
 **इति चतुर्थो ऽध्यायः \  
 मनुशास्त्रविवरणम्**
+</details>
+
+<details><summary>भारुचिः (En - GPT 6.2 Sol.)</summary>
+
+“By this conduct, a Brāhmaṇa”: he includes the yamas and niyamas taught in the section on the snātaka. By the mention of one who knows the Vedic treatise, knowledge and action are included. And by implication it is said that these two, knowledge and action, are efficacious only when there is association with these dharmas of the snātaka, not otherwise. This is a sentence of praise concerning the performance of the dharmas of the snātaka. Or this is said independently of knowledge of the Supreme Self. How? Because even apart from the [sacrificial] acts, knowledge of the Supreme Self accompanied by the acts of a snātaka is efficacious for attaining Brahman, since that has been taught in Śruti. Even so, this is intended to praise those [acts].
+
+इति चतुर्थो ऽध्यायः.
+
+Thus ends the fourth adhyāya.
 </details>
 </details>
 </div>

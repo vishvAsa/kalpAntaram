@@ -88,6 +88,11 @@ one who serves as the priest of many persons, or by one who initiates many perso
 **अश्रोत्रियेणा**नधीतवेदेन **तते** प्रारब्धे यज्ञे । कुत एतत् । सामर्थ्यात् । कल्प्यमात्राध्ययनप्राप्ते च सत्य् अयं प्रतिषेधः । **न भुञ्जीत ब्राह्मणः** कदाचिद् इत्य् अभ्युदयश्राद्धे प्य् अत्र वा ग्रामयाजेन बहुयाजेन अश्रोत्रियेणाप्य् आरम्भसामर्थ्याद् विज्ञायते । **स्त्रियेति** च पत्न्या कुमार्या च । <u>केषां केषाञ्चिद् धोम उच्यते । स्त्रीसायम् इति वचनात्</u> (??) । पाकयज्ञेxउ छन्दोगानां यतस् तत् प्रतिषेधार्थम् **[२०१]** इदम् उच्यते । स्त्रिया हुत इति स्त्रीप्राधान्येन च यत्र यज्ञास् त्रायते यजमानेन प्रतिनिधिविषयम् एवैतत् स्त्रीग्रहणम् अश्रोत्रियत्वात् । एवं वा स्त्रीप्रतिनिषेधे सिद्धे तद्ग्रहणम् । दृष्टान्तार्थवादार्थम् । एतेन क्लीबग्रहणं व्याख्यातं श्रोत्रियत्वात् क्लीबस्य प्रतिषेधः । अश्रोत्रियत्वादिग्रहणं च सर्वदाचारप्रदर्शनार्थं विज्ञेयं असौ वाक्यशेषः ।
 </details>
 
+<details><summary>भारुचिः (En - GPT 6.2 Sol.)</summary>
+
+At a sacrifice extended, that is, commenced, by one who is not a śrotriya, one who has not studied the Veda. Whence this? From implication. And this is a prohibition where [participation] would have been possible through the study of Kalpa alone. A Brāhmaṇa should never eat, even at a śrāddha for prosperity [uncertain]. Or a village priest is one who sacrifices for many, and it is understood from the force of undertaking this rule that he may also be one who is not a śrotriya. “By a woman”: by a wife or a maiden. For some [schools] an offering [by a woman] is taught, from the statement “a woman in the evening” [citation damaged], in the domestic sacrifices of the singers of the Sāmaveda. Hence this is stated for the purpose of that prohibition. “Offered by a woman” concerns sacrifices in which a woman has the principal role [the next words are damaged], or this mention of a woman concerns only the case of a substitute for the sacrificer, because she is not a śrotriya. Or, when the prohibition concerning a woman has been established [by the preceding expression], mentioning her is for explanatory illustration. By this the mention of a eunuch is explained; the prohibition of the eunuch is because he is not a śrotriya [the source reads śrotriyatvāt, apparently omitting the negative]. The mention of persons not śrotriyas and the rest is to be understood as showing their conduct in general. The following is the remainder of the statement:
+</details>
+
 <details><summary>सर्वज्ञानारायणः (मन्वर्थनिबन्धः)</summary>
 
 अश्रोत्रियैर्धर्मतोऽनधीतवेदैरृत्विग्भिस्तादृशा यजमानेन तते प्रारब्धे यज्ञे प्रक्रान्ते दर्शपूर्णमासादौसोमेवार्थाग्नीषोमीयवपाहोमानन्तरमपि यज्ञनिमित्तभोजने न भुञ्जीत । ग्रामयाजीबहूनां क्रोशतामुपदेष्टा । स्त्रिया हुते हाविते स्त्रीमात्रयजमानकव्रतादिहोमे निमित्ते । एवंक्लीबेन हुतैत्यत्रापि । स्त्रिया शूद्रेणवेति क्वचित्पाठः ।
@@ -174,6 +179,11 @@ is suffering from white leprosy, or of one who has married a girl after puberty,
 <details><summary>भारुचिः</summary>
 
 **अश्रीकं** अश्रीघ्रम् (अश्लाघ्ज्यम्?) एतेषां भोजनम् । केन प्रकारेण । **साधूनां** शिष्टानां (?) मतेन । **यत्र** हि **जुह्वत्य् अमी हविः** । ग्रामयाजकाः पर्युदस्ताः मन्तस् तद्धोमे । अत्र ये त्व **अश्लीलं** पठन्ति तेषां जुगुप्सितम् अश्लीलम् । तथा चोच्यते । "अश्लीलं परुषवादिता शिष्टैः शिष्टानां **प्रतीपम् एतत्** प्रतीकूलम् अशिष्टम् इति अर्थः । कस्य । **देवानाम्** । अर्थवादः पूर्वस्य (?) । "**तस्मात् तत् परिवर्जयेत्**" इत्य् एतद् धि वाक्यारम्भफलप्रसङ्गाच् च धर्मम् एवाभोज्यप्रकरणे दर्शयति । तत् चतुर्विधं परिग्रहस्वभावसंसर्गकालक्र्तम् ।
+</details>
+
+<details><summary>भारुचिः (En - GPT 6.2 Sol.)</summary>
+
+Aśrīkam means uncommendable [variant conjecture], with reference to eating their food. In what manner? In the opinion of the good, the cultivated. Where indeed these persons offer the oblation: village priests and the others excluded [the construction is damaged]. As for those who read aślīlam, for them it means disgusting, improper. Accordingly it is said, “impropriety is harsh speaking,” by the cultivated [the quotation's delimitation is uncertain]. In the eyes of the cultivated, this is contrary, adverse, uncultivated, is the meaning. To whom? To the gods. This is an explanatory passage belonging to the preceding statement. “Therefore he should avoid it”: from the implication of the result of undertaking this statement, it shows the dharma concerning what may not be eaten in the section on inedible foods. This is fourfold, caused by ownership or acquisition, inherent nature, association, and time.
 </details>
 
 <details><summary>सर्वज्ञानारायणः (मन्वर्थनिबन्धः)</summary>
@@ -275,6 +285,11 @@ diseased, the enraged, the loose woman, the intoxicated, the enemy, of one who i
 <details><summary>भारुचिः</summary>
 
 **मत्तक्रुद्धातुरानाम्** इत्य् अतस् तात्पर्यं गृह्यते । मत्तादयो वा यावत् । **केश**ग्रहणं चात्र रोमनखमालादिप्रदर्शनार्थम् । **कीट**ग्रहणं तु तत्सदृशानां क्षुद्रजन्तूनां समाचाराद् विज्ञेयम् । **कामत** इति चैतत् **पादस्पृष्ट**विशेषणम् अकामतो भोजनस्यानुज्ञानार्थम् ।
+</details>
+
+<details><summary>भारुचिः (En - GPT 6.2 Sol.)</summary>
+
+From “of the intoxicated, angry and sick,” their state of mind is apprehended [uncertain reading], or the rule applies as long as they are intoxicated and the rest. The mention of hair also indicates body-hair, nails, dirt and the like. The mention of insects is to be understood from established conduct as referring to similar small creatures. “Intentionally” is a qualification of what has been touched with the foot, for the sake of permitting eating when it was unintentional.
 </details>
 
 <details><summary>सर्वज्ञानारायणः (मन्वर्थनिबन्धः)</summary>
@@ -405,6 +420,11 @@ the paramour living in the house of his ladylove, or one who permits his wife’
 **ब्रह्मघ्नो**(भ्रूणघ?)ग्रहणं च तत्समप्रदर्शनार्थम् **ईक्षण**प्रतिषेधाच् च तत्स्पर्शनम् अप्य् अशुचिकरं सुतराम् इत्य् एतद् अर्थसिद्धम् । **उदक्या**ग्रहणं च सर्वदाशुचीनां सूतिकाद्यानां रजस्वलासंस्पृष्टप्रतिषेधाच् च तद्दृष्टस्य प्रतिषेधः । **पतत्रि**ग्रहणं च काकाद्यशुचिपक्षिग्राहकम् सन्निधानाद् विज्ञेयम् ।
 </details>
 
+<details><summary>भारुचिः (En - GPT 6.2 Sol.)</summary>
+
+The mention of the killer of a fetus [variant: killer of a Brāhmaṇa] is for the sake of indicating those similar to him. From the prohibition of looking, it is established by implication all the more that his touching renders it impure. The mention of a menstruating woman indicates all those who are impure [in such circumstances], women in confinement and the rest; from the prohibition of what has been touched by a menstruating woman, the prohibition of what has been looked upon by her [follows; the source's wording is uncertain]. The mention of birds includes impure birds such as crows, as is understood from the proximity [of the other terms].
+</details>
+
 <details><summary>सर्वज्ञानारायणः (मन्वर्थनिबन्धः)</summary>
 
 भ्रूणहपदंमहापातकिवरम् । पतितेक्षितमिति याज्ञवल्क्येनोक्तत्वात् । संस्पृष्टंचापीतिचकाराद्दृष्टं । पतत्रिणा अनिन्दितेनापि पक्षिणा अवलीढं चञ्च्वास्पृष्टम् । संस्पृष्टमेवचेति अवलीढंचेत्यपीति ।
@@ -518,6 +538,11 @@ or to a thief or to a singer—if one eats this he should live for seven days on
 विदुषा चोपघातकहेतुसम्बन्धज्ञेन इतरेण वा प्रसिद्धेन ।
 </details>
 
+<details><summary>भारुचिः (En - GPT 6.2 Sol.)</summary>
+
+“By a learned man”: by one who knows the connection with a cause of harm, or by another well-known person [uncertain].
+</details>
+
 <details><summary>सर्वज्ञानारायणः (मन्वर्थनिबन्धः)</summary>
 
 उद्घुष्टान्नंकोभुङ्केइत्युद्घुष्य दत्तम् । गवा अन्नमुपघ्रातं गन्धमुपादाय विमुक्तम् । गणान्नमनेकेषामामान्नमनेकसूपक्वम् । गणिका वेश्या । विदुषांतद्द्दोषज्ञानां जुगुप्सितंस्वयमहष्टदोषमपि ।
@@ -622,6 +647,11 @@ sacrifice-seller, of the carpenter, of the leather-dealer, of the loose’woman 
 <details><summary>भारुचिः</summary>
 
 **स्तेनः** सुवर्णाद् अन्यद्रव्यापहारकः । पातकिनस् तूपरिषाद् वक्ष्यन्ते । **निगडो** वार्धुषिकः ।
+</details>
+
+<details><summary>भारुचिः (En - GPT 6.2 Sol.)</summary>
+
+A thief is one who appropriates an object other than gold; sinners guilty of the [major] offenses will be stated below. Nigaḍa is a usurer [the gloss is textually doubtful].
 </details>
 
 <details><summary>सर्वज्ञानारायणः (मन्वर्थनिबन्धः)</summary>
@@ -750,6 +780,11 @@ vegetables, meat and preparations of barley-flour.’
 <details><summary>भारुचिः</summary>
 
 **पुंश्चली** व्यभिचारिणी, न दासी । दास्याः पृथक् प्रतिषेधात् "गणिकान्नं च" [म्ध् ४.२०९] इति । **शुक्तपर्युषितयोः** प्रायश्चित्तार्थं पुनर् इह ग्रहणं विशेषार्थं वा । अभोज्यप्रकरणोक्तयोर् अपि सतोः पाकः शूद्रभुक्तशिष्टः **शूद्रोच्छिष्टः** । "**उच्छिष्टम् अगुरोस् तथाऽ** इत्य् <u>अपरे</u> पठन्ति ।
+</details>
+
+<details><summary>भारुचिः (En - GPT 6.2 Sol.)</summary>
+
+A puṃścalī is an adulteress, not a female servant, because the latter is separately prohibited in “food of a courtesan” (4.209) [the identification of the latter is unusual]. Sour and stale food are mentioned here again for the sake of expiation, or for the sake of a qualification, although both have been stated in the section on inedible things. Food cooked [and] left after a Śūdra has eaten is the leavings of a Śūdra. Others read उच्छिष्टम् अगुरोस् तथा, “and the leavings of one who is not a guru.”
 </details>
 
 <details><summary>सर्वज्ञानारायणः (मन्वर्थनिबन्धः)</summary>
@@ -887,6 +922,11 @@ of the multitude, of people accused of crimes, and of those who make a living by
 अ(आ)जीवसम्बन्धौ (?) **चिकित्सक**प्रतिषेधः । **मृगयो** राज्ञस् तस्य पृथग्वचनाद् उत्तरत्र । **क्रूर**स्वभावत्व उच्छिष्टभोजिनः शूद्रस्येवेत्य् अर्थः । शास्त्रसामर्थ्याद् **उग्रो** राजा । "उग्रो मध्यशरी वा" इति लिङ्गात् । तथा च वक्ष्यति- "राजानं तेज आदत्ते" (म्ध् ४.२१८) इत्य् अर्थवादः । न चास्मिन् प्रकरणे शक्यं राजानं निर्देष्टुम् अन्यतो ऽस्मां न शरी च तत् (?) । भृत्य इत्य् एवं वक्ष्यामः । "नगरे नगरे चैवं कुर्यात् सर्वार्थचिन्तनम्" [म्ध् ७.१२१] इति चोक्तम् । राजधर्मेषु <u>केचिद्</u> यजमानम् आहुर् उग्रम् । तद् अयुक्तं दीक्षितस्येति वचनात् । **सूतकान्नं** मातापित्रो त्स्वागौ (?) च पक्षे च । मृते पत्यौ प्रसूताया स्त्रीधनभोजनप्रतिषेधो वा । **पर्याचान्तम्** आचमनव्यापृतम् । **अनिर्दिशम्** गवादीनां पयः ।
 </details>
 
+<details><summary>भारुचिः (En - GPT 6.2 Sol.)</summary>
+
+The prohibition of the physician is connected with his livelihood [uncertain]. A hunter is other than the king, because the latter is mentioned separately below. “A cruel man” refers to one whose disposition is cruel. “One who eats leavings” means like a Śūdra. By the force of the treatise, an ugra is a king, from the indication उग्रो मध्यशरी वा [citation corrupt]. And he will say “the king's food takes away vigor” (4.218), an explanatory statement. Nor is it possible [to avoid reference to the king] in this section [the following text about the king and the official is damaged]. We shall say it refers to the king's servant. In the rules for kings it has also been said, “In each city he should thus provide for the consideration of all matters” (7.121). Some say that ugra means the sacrificer; this is improper, because one consecrated for a sacrifice has been mentioned. Food of a person impure on account of birth or death [the text concerning the parents and the fortnight is corrupt]; or the prohibition of eating the property of a woman who has given birth, when her husband is dead. Paryācāntam is that over which the act of sipping water has taken place. Anirdaśam is the milk of cows and the like [before ten days have passed after giving birth].
+</details>
+
 <details><summary>सर्वज्ञानारायणः (मन्वर्थनिबन्धः)</summary>
 
 चिकित्सकस्य भिषग्वृत्तेः । मृगयोर्मृगबन्धजीविनः । क्रूरस्य हिंसारुचेः । उच्छिष्टभोजिनः उच्छिष्टभोजनशीलस्य । उग्रः क्षत्रियात् शूद्रायां जातः । सूतिकान्नंसूतिकाभोजनार्थंपक्वमन्नम् । पर्याचान्तं तत्पङ्क्तिभोजिना यत्राचमनंकृतम् । अनिर्दशं सूतकिना सूतकमध्ये᳙ दत्तम् ।
@@ -991,6 +1031,11 @@ outcast......;—of the maleless woman, of the goldsmith, of the man who is cont
 <details><summary>भारुचिः</summary>
 
 अनर्चितं दातुरश्चद(नव?)धानतया शिष्टभोजनीयम् अपि तस्यातिथ्यादीनाम् अर्चनानर्हाणां (?) न तमिस्रादीनां (?) मितत्वादिभिर् एव कारणैर् वृथा मांसं च यद् आत्मप्रीत्यर्थं च तर्पितं च गृहस्थेन तच् चाभोज्यम् आतिथ्यादीनाम् एवानर्चितम् अपि सन् न कल्पयितुर् अनर्चिताभोज्यस्य सन्निधाव् अस्योपदेशात् । तथा चोत्तरत्र प्रदर्शयिष्यति । "वृथा कृसरसंयावम्" (म्ध् ५.७) इति श्लोके अनुपाकृतमांसशब्देन **वृथामांस**प्रतिषेधं कल्पयितुर् एवं चापुनरुक्तत्वम् उत्तरत्र सिद्धं भवति, "प्रोक्षितं भक्षयेत् [मांसम्]" (म्ध् ५.२७) इत्य् अत्र । **अविरयोषिद्** अपुत्रा अपतिका वा । **नगरी** वक्ष्यमाणा । राजभृत्यः । वक्ष्यति हि "नगरे नगरे चैकं" (म्ध् ७.१२१] इत्यादि । ऋज्व् अन्यत् ।
+</details>
+
+<details><summary>भारुचिः (En - GPT 6.2 Sol.)</summary>
+
+“Not duly honored”: even food fit for the cultivated to eat, on account of the donor's lack of care [the next words concerning hospitality are corrupt]. Meat prepared to no sacred purpose, for reasons such as [mere] personal attachment, is that which has been prepared for one's own gratification and which has been cooked by the householder; that is not fit for guests to eat. Even though it has not been duly honored, it cannot be included [under the preceding term alone], because this is taught in proximity to the food not duly honored that may not be eaten. Accordingly he will show below that in the verse वृथा कृसरसंयावम्, “kṛsara and saṃyāva prepared to no sacred purpose” (5.7), the prohibition of meat prepared to no sacred purpose is conveyed by the word “unconsecrated meat.” Thus the absence of redundancy is established below in “he should eat meat that has been sprinkled” (5.27). A woman without a vīra is one without a son or without a husband. A nāgarika is the king's servant who is to be stated below, for he will say “in each city, one” (7.121), and so forth. The rest is straightforward.
 </details>
 
 <details><summary>सर्वज्ञानारायणः (मन्वर्थनिबन्धः)</summary>
@@ -1099,6 +1144,11 @@ sacrifice-seller.’
 सर्व एते तत्कर्माणस् तच्छब्दैर् ब्राह्मणादय एवं सन्तः प्रतिषिध्यन्ते, प्राप्तप्रतिषेधसामर्थ्यात् । पूर्वत्र रङ्गोपरक्तो ऽपि **शौलूष**कर्मा तच्छब्देनोक्तः । इह पुनर् असौ पुरुषो ऽपि रङ्गावतारकर्मा निन्द्यते यायकश् च । नर्तकः पूर्वम् उक्तः । इह पुनर् नर्तकादिर् गृह्यते ।
 </details>
 
+<details><summary>भारुचिः (En - GPT 6.2 Sol.)</summary>
+
+A śailūṣa is [an actor, from] the observation of usage in this sense in the Bhārata: शैलूष इव राजन्, “like an actor, O king.” Thus even Brāhmaṇas and the rest, when engaged in that occupation, are so spoken of figuratively. Others describe a śailūṣa as a man who makes his wife an object of commerce.
+</details>
+
 <details><summary>सर्वज्ञानारायणः (मन्वर्थनिबन्धः)</summary>
 
 पिशुनः परगुणासहनः । क्रतुविक्रयिकः परगतफलमुद्दिश्य क्रतुकारी । शैलूषोनटवृत्तिः । तुन्नवायः सूचीसीवनवृत्तिः ।
@@ -1188,6 +1238,11 @@ the maleless woman;—of multitudes, of villages, of the accused and of those wh
 <details><summary>गोविन्दराजः</summary>
 
 **कर्मारस्येति** । **कर्मारस्य **निषादवेणयोश् च दशमाध्यायवक्ष्यमाणयोः नटगायनव्यतिरिक्तस्यापि च **रङ्गावतरणजीविनः **सुवर्णकारशस्त्रविक्रयिणोश् चान्नं नाश्नीयात् ॥ ४.२१५ ॥
+</details>
+
+<details><summary>भारुचिः (En - GPT 6.2 Sol.)</summary>
+
+All these, engaged in those occupations, even while being Brāhmaṇas and the rest, are prohibited by these words, because of the force of a prohibition concerning what would otherwise be possible. Above one engaged in performance on the stage [and in] the profession of a śailūṣa was spoken of by that word. Here, however, even that man who has the occupation of entering the stage, and the singer or performer [reading uncertain], is censured. A dancer has previously been mentioned; here a dancer and others [of that kind] are included.
 </details>
 
 <details><summary>सर्वज्ञानारायणः (मन्वर्थनिबन्धः)</summary>
@@ -1296,6 +1351,11 @@ the oilsman, the clothes-washer, the woman in her courses, and of the man who ha
 <details><summary>भारुचिः</summary>
 
 कृतव्याख्यान एष श्लोकः ।
+</details>
+
+<details><summary>भारुचिः (En - GPT 6.2 Sol.)</summary>
+
+This verse has already been explained.
 </details>
 
 <details><summary>सर्वज्ञानारायणः (मन्वर्थनिबन्धः)</summary>
@@ -1414,6 +1474,11 @@ embryo-killer, harlot, weapon-maker, oil-presser, wine-seller, goldsmith, writer
 <details><summary>भारुचिः</summary>
 
 **मृष्यन्ति ये चोपपतिम्** इत्य् अस्य शौलूषस्य चायम् विशेषः । भार्यापण्यो हि लोभात् स्त्रियं प्रेषयति । इतरस् तु वक्ष्यते ऽथ वा शैलूषो नट इत्य् उक्तः । अस्मिंश् च पक्षे पुनरुक्तदोषो नास्ति ।
+</details>
+
+<details><summary>भारुचिः (En - GPT 6.2 Sol.)</summary>
+
+This is the distinction between one who tolerates a paramour and a śailūṣa: one who makes his wife an object of commerce sends out his wife out of greed; but the other will be stated [uncertain]. Or, as stated, a śailūṣa is an actor. On this view there is no fault of repetition.
 </details>
 
 <details><summary>सर्वज्ञानारायणः (मन्वर्थनिबन्धः)</summary>
@@ -1756,6 +1821,11 @@ This verse is quoted in *Vīramitrodaya* (Āhnika, p. 507);—and in
 इत्य् अत्र तद् अमतिपानेन सम्बध्यते तेनाव्यवहितेन मतिपानेन स्मृत्यन्तरसामर्थ्यात् । एवं हि गौतमः- "सुराया अमत्या पाने पयोघृतम् उदकं वायुं प्रत्यहं तप्तानि सकृच्छ्रः, ततो ऽस्य संस्कारः" (ग्ध् २३.२) इत्य् उक्त्वा इदम् आह "मूत्रपुरीषकुणपरेतसां च प्राशने" एतद् एवं तप्तकृच्छ्रकं संस्कारं यतो ऽयम् एव शास्त्रार्थः । मनुर् अपि च वक्ष्यति- "अज्ञानाद् वारुणीं पीत्वा संस्करेणैव शुध्यति" (म्ध् ११.१४७) । तप्तकृच्छ्रसहितेनेत्य् अतः व्यक्तं तत् स्मृत्यन्तरसामार्थ्याद् एवं व्यक्तीकरणीयम्, न तु यथाश्रुतम् । उभयत्रास्मिन् शास्त्रे अप्रकरणोपदिष्टम् अपि चैतत् प्रायश्चित्तम् अर्थवादार्थम् इह प्रत्यवगन्तव्यम्, प्रधानतो न स्वार्थम् । अधुना साधोः शूद्रस्य गृहिणो भोजनप्रतिप्रसवार्थम् इदम् आरभ्यते, सामान्येन शूद्रप्रतिषेधे सति ।
 </details>
 
+<details><summary>भारुचिः (En - GPT 6.2 Sol.)</summary>
+
+Because of transgression of dharma [the expression concerning animal birth or impurity is damaged]. This explanatory statement concerning various results is for the sake of abstention: “a king's food takes away vigor,” and the like. In what manner does this [relate to] “he should not practice what is censured”? The food of those whose food might be eaten becomes food that may not be eaten by these causes. This being so, those causes, the selling of a sacrifice and the rest, are shown to be things that ought not to be done, by censuring things not [otherwise expressly] prohibited. Surely this transgression is stated because the selling of dharma is impossible? Whether the selling of dharma is possible or not, because its transfer is impossible, since it is immaterial, in every way it is not to be done: this is the meaning of the treatise. And the general wording in this passage is to be explained by the principle of the cow and the bull.
+</details>
+
 <details><summary>सर्वज्ञानारायणः (मन्वर्थनिबन्धः)</summary>
 
 यएतेक्रमशः कीर्तिताः येचान्येस्मृत्यन्तरसिद्धाः । अत्र पूयत्वाद्यभिधानं तद्भक्षणे कृच्छ्रप्रायश्चित्तार्थम् । तथाच वक्ष्यमाणप्रायश्चित्तेन तस्य विकल्पः ।
@@ -1865,6 +1935,17 @@ one should give to the Brāhmaṇa the price of that food; he should remain with
 > भावाश्रयप्रदुष्टं च नित्यम् अन्नं विवर्जयेत् ॥
 
 इति सप्तविधस्यात्रपठितस्यापि दुष्टस्येदम् एव प्रायश्चित्तम् एकप्रकरणोपदेशात् । अस्मिंश् च प्रकरणे एषां प्रायश्चित्तान्तरानाम्नानात् । शुक्तपर्युषितयोश् च पञ्चमाध्यायवक्ष्यमाणनिषेधयोर् अपि इह प्रायश्चित्तविशेषार्थम् एवोपादानम् इत्य् आहुः । _तद् असत्_, “एवम् अभिप्रेतम् उक्त्वा” अतो ऽन्यतमदुष्टम् इत्य् एवम् अवक्ष्यत् । अपौरुषेयेषु हि ग्रन्थेषु लिङ्गमात्रम् अपि व्यवस्थाहेतुर् भवति । तावतैव वक्त्राशयानुमानात् । एकप्रकरणोपदेशश् च स्नातकव्रतत्वख्यापनार्थः । इह प्रायश्चित्तान् आम्नाने ऽपि च एषाम् एकादशाध्यायोक्तानि प्रायश्चित्तानि भविष्यन्ति । शुक्तपर्युषितयोश् चेह स्नातकव्रतत्वार्थम् एवाभिधानम् । तस्माद् यथाश्रुतम् एव त्याज्यम्, तत्र स्वभावदुष्टं मूत्रादि, कालदुष्टं पर्युषितादि, संसर्गदुष्टं दुष्टान्नादि, परिणामदुष्टं शुक्तादि, भावदुष्टं सद्यःपीडितद्राक्षारसादि, आश्रयदुष्टं मत्तादिसम्बन्धि । अप्रकरणे च प्रायश्चित्तोपदेशो लाघवाद्यर्थम्, तत्र हिस् किर्यमाणे मन्त्रादिग्रहणं कर्तव्यं स्यात् ॥ ४.२२२ ॥
+</details>
+
+<details><summary>भारुचिः (En - GPT 6.2 Sol.)</summary>
+
+“He should fast” is the meaning. Kṣapaṇa is not eating, from the statement “having eaten the food of any of these.” Although this teaching is in relation to the acceptance [of food] or its non-acceptance, the inclusion of impurities owing to association and the rest is also understood, because this is by way of illustration, from the force of teaching them in one and the same section and stating them with their particular qualifications. “Having eaten intentionally, he should perform a kṛcchra”: it is the taptakṛcchra, not the prājāpatya. Accordingly we shall cite Gautama's Smṛti.
+
+“And semen, excrement and urine”: here this is connected with drinking unintentionally, rather than with the immediately preceding intentional consumption, from the force of another Smṛti. For Gautama, having said:
+
+सुराया अमत्या पाने पयोघृतम् उदकं वायुं प्रत्यहं तप्तानि सकृच्छ्रः, ततो ऽस्य संस्कारः.
+
+“When liquor has been drunk unintentionally, [the penance consists of] milk, clarified butter, water and air, each day, heated [where applicable], together with the kṛcchra; then his consecration” (Gautama 23.2; wording corrupt), says this: मूत्रपुरीषकुणपरेतसां च प्राशने, “and on consuming urine, excrement, a corpse or semen.” Thus this is the consecration together with the taptakṛcchra. Hence this alone is the meaning of the treatise. Manu too will say अज्ञानाद् वारुणीं पीत्वा संस्करेणैव शुध्यति, “Having drunk Vāruṇī liquor through ignorance, he becomes pure by consecration alone” (11.147), meaning together with the taptakṛcchra. Thus it is clear; it must be made clear in this way by the force of another Smṛti, not [construed merely] as heard. Although this expiation is taught in both places outside its own section in this treatise, it is to be understood here as serving chiefly an explanatory purpose, not its own purpose. Now, when the prohibition concerning a Śūdra has been stated generally, the following is undertaken for the sake of a counter-injunction allowing the eating of food of a righteous Śūdra householder.
 </details>
 
 <details><summary>सर्वज्ञानारायणः (मन्वर्थनिबन्धः)</summary>
@@ -2012,6 +2093,11 @@ strength and vigour.’
 <details><summary>भारुचिः</summary>
 
 श्राद्धग्रहणम् अत्र सत्यवचनादीनां सर्वत्र शूद्रधर्माणां प्रदर्शनार्थं सामर्थ्यात् गम्यते । येन नान्यधर्मपरिवर्जितस्य शूद्रस्य श्राद्धम् एकभोज्यान्नतां कर्तुम् उत्सहते यतस् तद्ग्रहणं सच्छूद्रोपलक्षणार्थम् एवं विज्ञेयम् इतरस्माद् असच्छूद्राद् आगमम् एवाददीत न पक्वान्नम् एकरात्रिकम् एव च तन् न बाह्यवृतौ च न विद्यमानस्य बलाबलपरीक्षा प्रति केनाधुनेदं (?) श्रद्दास्तुत्यर्थम् आह –
+</details>
+
+<details><summary>भारुचिः (En - GPT 6.2 Sol.)</summary>
+
+The mention of faith here is understood by implication as indicating all the dharmas of a Śūdra, such as speaking the truth, in every case. For faith alone in a Śūdra who is devoid of the other dharmas cannot make his food fit to be eaten. Thus its mention is to be understood as indicating a good Śūdra. From another, a bad Śūdra, he should take only uncooked food, not cooked, and that only sufficient for one night, not when there is [another] means of livelihood. [The following expression concerning examination of relative strength is damaged.] Now, for the sake of praising faith, he says:
 </details>
 
 <details><summary>सर्वज्ञानारायणः (मन्वर्थनिबन्धः)</summary>
@@ -2198,6 +2284,11 @@ See Comparative notes for [Verse 4.224].
 <details><summary>भारुचिः</summary>
 
 उभयोर् अपि प्रतिषिद्धत्वाद् अनाद्यं श्रद्दास्तुत्यर्थत्वान् नावदान्यप्रतिप्रसवः । अथ त्व् अर्थवादलिङ्गाद् वेति (?) तदनुमात्रं शक्यं ततो भवति अर्थवादान् न प्रतिप्रसवः । यस्माच् च श्रद्धाविरहितम् अन्नं श्रोत्रियस्याप्य् अशुचिर् भवति तस्मात् ।
+</details>
+
+<details><summary>भारुचिः (En - GPT 6.2 Sol.)</summary>
+
+Since both are prohibited, both are not to be eaten. Because this is for the purpose of commending faith, it is not a counter-injunction permitting the food of the generous man. Or is it [known] from an indication in the explanatory statement? Only that much can be inferred from it; there is no counter-injunction on the basis of an explanatory statement. Because food devoid of faith becomes impure even in the case of a śrotriya, therefore:
 </details>
 
 <details><summary>सर्वज्ञानारायणः (मन्वर्थनिबन्धः)</summary>

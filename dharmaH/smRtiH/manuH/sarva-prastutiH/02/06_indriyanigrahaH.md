@@ -92,6 +92,11 @@ roaming sense-organs, it deprives him of his wisdom; just as the storm destroys 
 सर्वेन्द्रियसाम्यम् अभिधानार्थः । तस्यायम् अर्थवादः श्लोकः । **इन्द्रियाणां** चायम् अप्रकरणम् अपि सङ्ख्यास्वरूपनिर्देशस् तज्जयोपायप्रदर्शनार्थः प्रक्रियते ।
 </details>
 
+<details><summary>भारुचिः (En - GPT 6.2 Sol.)</summary>
+
+This is for enunciating the restraint of all the senses [read saṃyama in the damaged opening expression]. This verse is an explanatory statement concerning it. Although the following specification of the number and nature of the senses is outside the immediate subject, it is introduced for showing the means of mastering them.
+</details>
+
 <details><summary>सर्वज्ञानारायणः (मन्वर्थनिबन्धः)</summary>
 
 जप्ये अवश्योपसंहार्यमङ्गंदर्शयति इन्द्रियाणामित्यादिना । अपहारिष्विन्द्रियावकर्षकेषु यन्तेवेत्येकायत्तार्थ दृष्टान्तः ।
@@ -201,6 +206,11 @@ engendered.
 उक्तसङ्ख्यानां चायं स्वरूपनिर्दर्शः ।
 </details>
 
+<details><summary>भारुचिः (En - GPT 6.2 Sol.)</summary>
+
+The following is the specification of the nature of the senses whose number has been stated.
+</details>
+
 <details><summary>सर्वज्ञानारायणः (मन्वर्थनिबन्धः)</summary>
 
 नियमन्दर्शयति एकादशेति । यथावत् स्वस्वप्रकारवत्तया ।
@@ -293,6 +303,11 @@ See Comparative notes for [Verse 2.89].
 कार्यभेदाच् च पुनस् तेषाम् अयं वर्गद्वयप्रविभागः शिष्यते ।
 </details>
 
+<details><summary>भारुचिः (En - GPT 6.2 Sol.)</summary>
+
+Because of the difference in their functions, a division of these into two groups is further taught.
+</details>
+
 <details><summary>सर्वज्ञानारायणः (मन्वर्थनिबन्धः)</summary>
 
 जिव्हा रसना वागभिधानशक्तिरास्यगता त्वक्च चक्षुश्च त्वक्चक्षुषी आधारभेदेपीन्द्रियशक्ते रेकत्वात् द्याधारत्वेपि चक्षुराद्येकै कमिन्द्रियम् करौपादावित्याधारापेक्षंद्वित्वम् ।
@@ -377,6 +392,11 @@ See Comparative notes for [Verse 2.89].
 सर्वविषयं चैषाम् ।
 </details>
 
+<details><summary>भारुचिः (En - GPT 6.2 Sol.)</summary>
+
+And there is that which has all their objects for its sphere:
+</details>
+
 <details><summary>सर्वज्ञानारायणः (मन्वर्थनिबन्धः)</summary>
 
 शब्दादिज्ञानजननरुपाणि बुद्धीन्द्रियाणि उत्सर्गादिक्रियारुपाणि कर्मेन्द्रियाणि ।
@@ -459,6 +479,11 @@ See Comparative notes for [Verse 2.89].
 <details><summary>भारुचिः</summary>
 
 स्वगणो मनसः सङ्कल्पः । केन्**ओभयात्मकम्** । शुभाशुभसङ्कल्पस्य इन्द्रियप्रवृत्तिहेतोः कारणम्, अथ च, इन्द्रियप्रवृत्तिहेतोः सङ्कल्पद्वयस्य कारणम् **उभयात्मकम्** । एवं कृत्वेदम् आदरार्थम् उच्यते । **यस्मिन् जिते जिताव् एतौ भवतः पञ्चकौ गणौ** । इन्द्रियाणां संयमप्रयोजनम् उदितम् । अधुनार्थवादार्थम् उच्यते । तद् उभयथा यस्मात्,
+</details>
+
+<details><summary>भारुचिः (En - GPT 6.2 Sol.)</summary>
+
+The mind's own quality is resolve. In what respect does it have both natures? It is the cause of good and evil resolves, which occasion the activity of the senses, and it is the cause of the two kinds of resolve that occasion the activity of the organs [the text is repetitive and the contrast is uncertain]. In this sense it is of both natures. Thus for the sake of special regard the expression is used, “When it is conquered, both these groups of five are conquered.” The purpose of restraining the senses has been declared. Now it is stated by way of explanatory praise, in both respects, because:
 </details>
 
 <details><summary>सर्वज्ञानारायणः (मन्वर्थनिबन्धः)</summary>
@@ -577,6 +602,11 @@ his teeth; but longing for life and longing for wealth never fade, even while th
 कस्मात् । अतिमहाप्रयोजनत्वाद् आदरणीय इन्द्रियसंयमः । कस्माद् । तेषां क्षुध एव प्रतीकारेण विषयोपभोगाख्याने (-स्वादे?) निवृत्तिर् नेष्यते, कर्मानुष्ठानसामार्थ्यार्थम् इति यस्मात् ।
 </details>
 
+<details><summary>भारुचिः (En - GPT 6.2 Sol.)</summary>
+
+Why? Restraint of the senses is to be respected because it has an exceedingly great purpose. Why? Because their cessation through enjoyment of objects, as though it were the remedy for hunger, is not admitted; and it is for the sake of capacity to perform action. Hence:
+</details>
+
 <details><summary>सर्वज्ञानारायणः (मन्वर्थनिबन्धः)</summary>
 
 प्रसंगेन विषयेषु संगेन दोषंपापंऋच्छति प्राप्नोति तेषांनियमनात् सिद्धिंमोक्षंनियच्छति लभते ।
@@ -669,6 +699,11 @@ See Comparative notes for [Verse 2.93].
 <details><summary>भारुचिः</summary>
 
 इदं चान्यत् प्रसङ्ख्यानं पूर्वविशेषरू (१ अक्ष् lacuna) तम् ।
+</details>
+
+<details><summary>भारुचिः (En - GPT 6.2 Sol.)</summary>
+
+This too is another [subject of] discriminative reflection, particularizing the preceding statement [one character missing].
 </details>
 
 <details><summary>सर्वज्ञानारायणः (मन्वर्थनिबन्धः)</summary>
@@ -771,6 +806,11 @@ See Comparative notes for [Verse 2.93].
 <details><summary>भारुचिः</summary>
 
 तस्माद् एवं शमसुखधर्मार्थी प्रसङ्ख्यानपरः स्यात् । विषयासन्निधानेनैव सङ्गलक्षणेन संयमोपदेशे ऽर्थसिद्धिः । एवं च किं प्रसङ्ख्यानेन कदर्थेनेति, यत इदम् आरभ्यते ।
+</details>
+
+<details><summary>भारुचिः (En - GPT 6.2 Sol.)</summary>
+
+Therefore one desirous of tranquillity, happiness and dharma should be intent upon discriminative reflection. An objection: the purpose of the injunction of restraint, which consists in [the removal of] attachment, is accomplished solely through the absence of sense objects. In that case, what is the use of troubling oneself with discriminative reflection? Hence the following is introduced.
 </details>
 
 <details><summary>सर्वज्ञानारायणः (मन्वर्थनिबन्धः)</summary>
@@ -876,6 +916,11 @@ is disgusted with birth, with death and with mental and physical ailments. The i
 यथोपदेशप्रसङ्ख्यानेनेत्य् अधिकृतप्रसङ्ख्यानस्तुतिः । तथा चार्थवत् प्रसङ्ख्यानम् अनया स्तुत्या गम्यते एवं च सतीन्द्रियसंयमोपदेशसहकारेण प्रसङ्ख्यानोपदेशस्याप्य् अर्थवत्त्वं विज्ञेयम् । **[६८]** कस्मात् पुनर् अत्रेवम् अतिमहान् प्रयत्नः क्रियते, यस्मान् न केवलम् इन्द्रियसंयमः साक्षाद् अदृष्टप्रयोजनं शास्त्रसामर्थ्याद् भवति । किं तर्हि । विहितकर्मानुष्ठानसमाधिप्रणाडिकया च पुरुषार्थकारी । तथा चैतद् दर्शयति ।
 </details>
 
+<details><summary>भारुचिः (En - GPT 6.2 Sol.)</summary>
+
+“By knowledge” means by discriminative reflection in accordance with the instruction. This is praise of the discriminative reflection under consideration. Thus through this praise discriminative reflection is understood to have a purpose. The purpose of the instruction in discriminative reflection, as an auxiliary to the injunction of restraint of the senses, is thus to be understood. Why is such great effort made here? Because restraint of the senses does not merely have a direct unseen purpose owing to the force of the scripture. What then? It also serves a human end indirectly through concentration in the performance of the prescribed acts. And this is shown:
+</details>
+
 <details><summary>सर्वज्ञानारायणः (मन्वर्थनिबन्धः)</summary>
 
 न चैवमुपभोगमात्रेणेन्द्रियजयमिति ग्राह्यमित्याह न तथेति । एतानीन्द्रियाणि विषयेषु वर्तमानानि पूर्वपूर्वजन्मसंस्कारवशात् प्रदुष्टानि दोषजनकानि ज्ञानेनात्मनः शरीरादिव्यतिरिक्तस्य ज्ञानेन विषयदोषभावनेन च नित्यम् ।
@@ -979,6 +1024,11 @@ observances;—transgression thereof leads to the trickling away of Knowledge an
 <details><summary>भारुचिः</summary>
 
 असमाधिग्रस्तव्येति यतस् तत्समाध्यर्थम् इदम् आदरणीयम् इति च । संयमः स्वार्थं चेति (??) । इन्द्रियम् अधुना प्ररूपयति ।
+</details>
+
+<details><summary>भारुचिः (En - GPT 6.2 Sol.)</summary>
+
+Because these acts are not to be undertaken without concentration [reading uncertain], it is said that this restraint is to be respected for the purpose of attaining that concentration. Restraint also has a purpose of its own [final phrase uncertain]. Now he defines [mastery of] the senses.
 </details>
 
 <details><summary>सर्वज्ञानारायणः (मन्वर्थनिबन्धः)</summary>
@@ -1103,6 +1153,11 @@ nor should he become ruffled on coming by unhappiness; he whose mind is firm, ne
 तत्संयमपदार्थप्ररूपणं सर्वेन्द्रियं छवार्थं (?) विज्ञेयम् । न प्रसिद्धेन्द्रियविषयमात्रम् एवेति । तथा च कृत्वेदम् उच्यते ।
 </details>
 
+<details><summary>भारुचिः (En - GPT 6.2 Sol.)</summary>
+
+This is a definition of the nature of that restraint. It is to be understood as concerning all the senses [wording damaged], not merely the familiar objects of the senses stated here. Accordingly the following is said.
+</details>
+
 <details><summary>सर्वज्ञानारायणः (मन्वर्थनिबन्धः)</summary>
 
 ग्लायति दुःखितोभवति ।  
@@ -1181,6 +1236,11 @@ roaming senses, it deprives him of his wisdom, and it is lost like the boat at s
 <details><summary>भारुचिः</summary>
 
 सर्वेन्द्रियसंयमस्तुत्यर्थो ऽयम् अर्थवादः प्रकरणसामर्थाद् विज्ञेयः । तत्संयमश् चोक्तप्रयोजन उपसंह्रियते । एवम् इन्द्रियसंयमात् प्रतिलब्धसमाधिर् ब्रह्मचारी ।
+</details>
+
+<details><summary>भारुचिः (En - GPT 6.2 Sol.)</summary>
+
+From the context this is to be understood as explanatory praise of the restraint of all the senses. That restraint, whose purpose has been stated, is summed up. Thus the student who has attained concentration by restraining the senses:
 </details>
 
 <details><summary>सर्वज्ञानारायणः (मन्वर्थनिबन्धः)</summary>
@@ -1305,6 +1365,11 @@ Buddhi under control, having his heart fixed upon Liberation, with all his desir
 <details><summary>भारुचिः</summary>
 
 इन्द्रियसंयमप्रयोजनोपसंहारः ब्रह्मचारिधर्मप्रकरणे चायम् अन्यस् तद्धर्मः ।
+</details>
+
+<details><summary>भारुचिः (En - GPT 6.2 Sol.)</summary>
+
+This sums up the purpose of restraint of the senses. In the section on the duties of the Vedic student, the following is another of his duties.
 </details>
 
 <details><summary>सर्वज्ञानारायणः (मन्वर्थनिबन्धः)</summary>

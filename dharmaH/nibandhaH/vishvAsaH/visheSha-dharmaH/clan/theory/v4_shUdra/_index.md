@@ -1,9 +1,9 @@
 ---
-title: +shUdra
+title: +शूद्रः
 ---
 
 ## Rising to vaishya-like-status
-- suprabhedAgama: "kathitaś cātha śūdrastu satśūdraṃ vaiśyavat smaret | amadyapāḥ kulīnāstu satśūdrāste prakīrtitāḥ || 2-16 |"
+- suprabhedAgama: "कथितश् चाथ शूद्रस् तु सत्-शूद्रं वैश्यवत् स्मरेत् । अमद्यपाः कुलीनास् तु सत्-शूद्रास् ते प्रकीर्तिताः ॥ २-१६ ॥"
 
 ## वेदाधिकारः
 सामर्थ्याद्, अर्थित्वाच् च ग्रन्थावलोकनेनापि वेदपरामर्शः सम्भवति - न तद् अध्ययनम् इति।  

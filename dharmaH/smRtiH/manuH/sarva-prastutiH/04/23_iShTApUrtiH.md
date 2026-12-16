@@ -172,6 +172,11 @@ Iṣṭa. Tanks, ponds, temples, food-stalls, gardens, gifts made during eclipse
 यतश् चैतद् एवम् अतः ।
 </details>
 
+<details><summary>भारुचिः (En - GPT 6.2 Sol.)</summary>
+
+And because this is so, therefore:
+</details>
+
 <details><summary>रामचन्द्रः (मनुभावार्थचन्द्रिका)</summary>
 
 श्रद्धया इष्टंयागादि पूर्तेकूपादि नित्यंकुर्यात् । इष्टापूर्ते श्रद्धाकृते श्रद्धया कृते स्वागतैर्धनैः स्वकर्मोपार्जितैर्धनैः श्रुतशौर्यकन्यादिनाप्राप्तैः अक्षयै भवतः । श्रुतशौर्यतपःकन्यायाज्यशिष्टान्वयागतं । धनंसमविधंशुद्धमुद्योयस्य तद्द्विधः ॥ श्रुतं अध्ययनं । शौर्यं क्षात्रधर्मेण लब्धम् ।
@@ -253,6 +258,11 @@ is held superior to charity.’
 <details><summary>भारुचिः</summary>
 
 नित्यम् आभ्युदयिकं वा दानं श्रद्धया दातव्यम् तिय् आरम्भार्थं एतत् स्यात् च श्राद्धार्थकल्पनायाम् ।
+</details>
+
+<details><summary>भारुचिः (En - GPT 6.2 Sol.)</summary>
+
+Whether an obligatory gift or one for prosperity, it should be given with faith. This is for the undertaking [of that rule], even on the interpretation of its reference to faith [uncertain ending].
 </details>
 
 <details><summary>सर्वज्ञानारायणः (मन्वर्थनिबन्धः)</summary>
@@ -337,6 +347,11 @@ some trouble or for the maintenance of his family,—he shall give what is asked
 <details><summary>भारुचिः</summary>
 
 **याचितेना**नपेक्ष्य (?) पात्रतां स्वल्पम् अपि दातव्यम् । **उत्पत्स्यते हि तत् पात्रम्** इति लिङ्गाद् अपात्रदानम् अप्य् अस्तीति स्त्रयति (?) ददाति साधनदेयद्रव्यस्वरूपम् इदानीं दर्शयति शार्थवादकम् ।
+</details>
+
+<details><summary>भारुचिः (En - GPT 6.2 Sol.)</summary>
+
+When asked, without regard to the worthiness of the recipient [conjectural reading], he should give even a little. From the indication “there will arise a worthy recipient,” it is understood that there is also giving to a person who is not a worthy recipient. [A short intervening expression is corrupt.] Now he shows the nature of the means, the objects to be given, together with the explanatory statement.
 </details>
 
 <details><summary>सर्वज्ञानारायणः (मन्वर्थनिबन्धः)</summary>
@@ -812,6 +827,11 @@ gifts*;—*viz*., of cows, land and Veda; these three bring about the salvation 
 पञ्चभिः श्लोकैः सर्व एते फलार्थवादाः । फलोपदेशो वा अनुमेयत्वात् स्वर्गस्य न्यायशास्त्रविरोधिनो दृष्टवाददृष्टार्थता वेदितव्या । **वार्या**दयश् च सर्वदेयद्रव्याणां श्रद्धाप्रकारार्चितदानप्रदर्शनार्थाः । एवं चोक्तेभ्यो ऽनुक्तानि न परिसङ्ख्यायन्ते । तथा च सति –
 </details>
 
+<details><summary>भारुचिः (En - GPT 6.2 Sol.)</summary>
+
+All these in five verses are explanatory statements concerning fruits, or teachings of the fruits. Because heaven is to be inferred [the following expression concerning contradiction with the principles of the treatise is uncertain], their unseen purpose is to be understood from the statements concerning visible things. The water and the other things are intended to show the giving with honor and faith in the case of all objects that may be given. Thus those not mentioned are not excluded by those mentioned. This being so:
+</details>
+
 <details><summary>सर्वज्ञानारायणः (मन्वर्थनिबन्धः)</summary>
 
 ( २ ) सर्वज्ञानायणः । दीयतैति दानं । वार्यादीनि यानि यानि दानानि तेषांदानानांमध्ये ब्रह्मवेदस्तद्रूपम् ।
@@ -912,6 +932,11 @@ best to do his duty.’
 श्रद्धास्तुतिप्रकरणे हीमम् अपि दृष्टं "दानधर्मं निषेवेत नित्यम् ऐष्टिकपौर्तिकम् परितुष्टेन भावेन" (म्ध् ४.२२७) इति यतो अस्य प्रभावप्रसादस्य श्रद्धाकार्यस्य श्राद्धाख्यस्य वा स्तुत्यर्थम् इदं प्रक्रियते । तद् अनुष्ठाय दानकाले **येन भावेनेत्य्** एवमादिभावं श्रद्धापूर्वं प्रतिगहीतृपूजार्थः चित्तप्रसादो न तु श्रद्धैव वा प्रतिग्रहीतृपूजार्थाभावः । तस्याश् चाधममध्यमोत्तमत्वात् तदनुरूपफलसम्बन्धेनेयं स्तुतिः । <u>अपरे</u> तु सत्त्वरजस्तमःसम्बन्धेनेदं सन्नयन्ति । एवं च सति अन्तःकरणसाधनं कर्मप्रधानकर्मबाह्यादेर् द्रव्योपसर्जनम् इत्य् उक्तं भवति । तथा च सत्य् अयं वाक्यार्थः । परया श्रद्धया चित्तं देयं येन ।
 </details>
 
+<details><summary>भारुचिः (En - GPT 6.2 Sol.)</summary>
+
+In the section on the praise of faith this too is observed: “he should constantly practice the dharma of giving in connection with iṣṭa and pūrta, with a satisfied disposition” (4.227). Thus this is undertaken to praise this purity of disposition, which is an effect of faith or is itself known as faith. Having performed that [dharma], at the time of giving, the disposition spoken of as “with whatever disposition,” and so forth, is clarity of mind preceded by faith, for the purpose of honoring the receiver of the gift; or faith itself is the disposition for honoring the receiver. Since it is of inferior, middling or superior degree, this praise connects it with a corresponding result. Others construe this in connection with sattva, rajas and tamas. Thus it is stated that the inner instrument is the means of the act, and that the material object and other external accessories are subordinate to that principal act. Thus the meaning of the sentence is that one should give with the mind possessed of the highest faith, because:
+</details>
+
 <details><summary>सर्वज्ञानारायणः (मन्वर्थनिबन्धः)</summary>
 
 येनयेन भावेन सात्त्विकराजसादिना तेन भावेन तादृक्भावयोग्येन देवादिदेहेन प्रतिपूजितस्तत्तल्लोके ।
@@ -978,6 +1003,11 @@ See Comparative notes for [Verse 4.234].
 <details><summary>भारुचिः</summary>
 
 **अर्चितं प्रतिगृह्णतः** स्वर्गः नमनः (?) युक्तम्, "षण्णां तु कर्मणाम् अस्य त्रीणि कर्माणि जीविका" (म्ध् १०.७६) इति वचनात् प्रतिग्रहस्य दृष्टार्थत्वम् । एवं च "**नरकं तु विपर्यये**" इत्य् एतद् अपि नान्यत्र ब्रुवे ऽर्चितदानप्रशंसार्थो ऽयम् अर्थवादः । कथम् एवं नामेदं श्रद्धामात्रप्रसादोपगृहीतम् अर्चितदानं विशिष्टं येनात्र शक्यम् एवं वक्तुम् अर्चितप्रतिग्रहीतुर् अपि स्वर्गः किं पुनर् दातुर् इत्य् एवम् आदानस्य प्रतिषेधार्थम् इदम् – एवं च विज्ञातुं शक्यम् । "**नरकं तु विपर्यये**" इति यदा चास्वार्थनिरपेङणप्रतिगृहीतदातुर् अनुग्रहायैव तदध्येषणया प्रतिग्रहः क्रियते । श्राद्धभोजनाद् इतरस् त्व् अयं तपस्वीमां प्रति पात्राविशेषं प्राप्य तद् एवं युक्तम् अगस्थ्यादिवद् अगृह्यमाणकारणत्वात् प्रतिग्रहस्याथ वा सविशेषात् प्रतिग्रहाद् यो नियमधर्मद् तदपेक्षम् अत्र स्तुतिवचनं प्रकरणाच् च दानसङ्कीर्तनप्रतिषेधसम्बन्धेनान्यद् अपि प्रतिषेध्यं दर्शयति ।
+</details>
+
+<details><summary>भारुचिः (En - GPT 6.2 Sol.)</summary>
+
+Is heaven for the receiver of a gift given with honor appropriate? From the statement षण्णां तु कर्मणाम् अस्य त्रीणि कर्माणि जीविका, “Of his six acts, three acts constitute his livelihood” (10.76), receiving a gift has a visible purpose. Thus, concerning “in the contrary case, to hell,” too, we say not [as an independent rule] elsewhere: this is an explanatory passage for the sake of praising giving with honor. How indeed is this giving with honor, aided merely by the purity of faith, so excellent that it is possible to say that even the receiver of a gift given with honor attains heaven, how much more the giver? Or it is for the purpose of prohibiting accepting [in the contrary case]; thus it can be understood. “In the contrary case, to hell”: when, without regard to personal benefit, in order to favor the giver alone, at the giver's request, a gift is accepted, [the situation is analogous to] eating at a śrāddha. Otherwise [the following words concerning an ascetic and a distinction in the recipient are damaged]; when it is a matter of an exceptional recipient, it is appropriate, as in the case of Agastya and the rest, because of [the absence of a personal] cause of accepting the gift. Or from a particular acceptance of a gift there is [a dharma of] observance; it is with regard to that that the commendation is stated here. From the context, in connection with the prohibition of proclaiming a gift, he shows other things to be prohibited.
 </details>
 
 <details><summary>सर्वज्ञानारायणः (मन्वर्थनिबन्धः)</summary>
@@ -1066,6 +1096,11 @@ See Comparative notes for [Verse 4.234].
 **वदेद् इष्ट्वा च** ज्योतिष्टोमादिभिर् यज्ञैर् **नानृतम्** इत्य् अस्य विशेषार्थः पुनर् आरम्भः । तथा च प्रायश्चित्तान्यत्वसिद्धिर् अत्र विज्ञेया । स्नातकव्रतलोपस्य प्रायश्चित्तासिद्धिः । अस्य व्यतिक्रमे निन्दार्थवादः ।
 </details>
 
+<details><summary>भारुचिः (En - GPT 6.2 Sol.)</summary>
+
+“Having sacrificed with the Jyotiṣṭoma and other sacrifices, he should not speak a falsehood”: the undertaking again is for the purpose of specifying [this case]. Accordingly a distinct expiation is to be understood here. [The clause on the expiation for lapse of a snātaka's vow is uncertain.] The following explanatory statement censures the transgression of this.
+</details>
+
 <details><summary>सर्वज्ञानारायणः (मन्वर्थनिबन्धः)</summary>
 
 नविस्मयेतअभिमानंन कुर्यात् । इष्ट्वा सोमयागंकृत्वा नानृतंवदेत् । आर्तोप्यतिपीडितोपि अपवदेत् निन्देत् ।
@@ -1143,6 +1178,11 @@ See Comparative notes for [Verse 4.234].
 <details><summary>भारुचिः</summary>
 
 यतश् चैतद् एवम् अतः प्रतिषिद्धं न समाचरेत् । दानपरिकीर्तिनादिप्रकरणाच् च दानधर्मविशेषविषयान्यद्भक्तिश्रद्दधानतया स्नातकः प्रत्यहं स्वल्पम् अपि यत् किञ्चिद् अर्थिभ्यः प्रयच्छन् –
+</details>
+
+<details><summary>भारुचिः (En - GPT 6.2 Sol.)</summary>
+
+Because this is so, therefore one should not practice what is forbidden. From the section concerning proclamation of gifts and the rest, the following is another particular matter of the dharma of giving: a snātaka, possessed of devotion and faith, giving daily to supplicants something, even a little:
 </details>
 
 <details><summary>सर्वज्ञानारायणः (मन्वर्थनिबन्धः)</summary>

@@ -92,6 +92,21 @@ some fault, the Teacher should admonish him; and until the pupil desists, the fo
 एवं चानुशासननियमाद् अस्माद् अस्ति धर्मः यथा – यो ऽस्माद् एव सर्वनियमः सर्वेभ्यः । एवं चेयं प्रकृतार्थस्तुतिः ।
 </details>
 
+<details><summary>भारुचिः (En - GPT 6.2 Sol.)</summary>
+
+कार्यं श्रेयो ऽनुशासनम् ।
+
+Instruction for their highest good should be given.
+
+This is connected with teaching the Veda and the śāstras [wording damaged]. It prohibits injury and the other forms of adharma which might otherwise occur in the course of the activity.
+
+वाक् चैव मधुरा श्लक्ष्णा प्रयोज्या धर्मम् इच्छता ॥ २.१५९ ॥
+
+He who desires dharma should employ speech that is sweet and gentle.
+
+From this regulation of instruction there is dharma, just as there is from the other rules [the latter expression is damaged]. Thus the following is praise of the matter under consideration:
+</details>
+
 <details><summary>सर्वज्ञानारायणः (मन्वर्थनिबन्धः)</summary>
 
 अहिंसयाताडनाद्यकुर्वतः उपदेशत्वेन मधुरार्थतः श्लक्ष्णामृदुः शब्दतः अतः शिष्योपि । नाकस्मात्ताड्योनाप्रियंवाच्यैत्यर्थः । रज्स्वा वेणुदलेन वेति त्ववश्यानुशासनीयपुत्रादिविषयम् ।
@@ -201,6 +216,11 @@ over his mind, his speech, his nose, his ears, his eyes, his tactile organ, his 
 <details><summary>भारुचिः</summary>
 
 एवं च सति –
+</details>
+
+<details><summary>भारुचिः (En - GPT 6.2 Sol.)</summary>
+
+This being so:
 </details>
 
 <details><summary>सर्वज्ञानारायणः (मन्वर्थनिबन्धः)</summary>
@@ -331,6 +351,11 @@ disrespect towards any one.’
 अथान्यैश् च यो गर्वेण दर्पेणाचार्यं न पूजयेद् अवमानयेद् (?) वा तथाप्य् आचार्यश् चित्तसङ्क्षोभम् आत्मना अनेन प्रसङ्ख्यानेनोपायेन परिहरेत् ।
 </details>
 
+<details><summary>भारुचिः (En - GPT 6.2 Sol.)</summary>
+
+Now, if another, through pride and arrogance, does not honour the ācārya or treats him with contempt, the ācārya should nevertheless remove the agitation of his own mind by the following means of reflection.
+</details>
+
 <details><summary>सर्वज्ञानारायणः (मन्वर्थनिबन्धः)</summary>
 
 वाङ्मनसयोः शुद्धतांविवृणोति नारुन्तुदैति । अरुंतुदोदोषरूपव्रणस्य वाचा प्रकाशनेन तोदकः । परद्रोहोहिंसातत्कर्ममनसाध्यायतीति परद्रोहकर्मधीः । दोषप्रकाशकत्वाभावेपि यत् श्रुत्वा परस्योद्वेगो यथावर्ष शतान्ते अवश्यंभवतोमृत्युरित्यादितालोक्याम ऽलोकहितां तांवाचंनोदीरयेत् ।
@@ -424,6 +449,11 @@ when arrogant, he transgresses Dharma; and transgression of Dharma leads to hell
 कस्य हेतोः येन (?)
 </details>
 
+<details><summary>भारुचिः (En - GPT 6.2 Sol.)</summary>
+
+For what reason? Because:
+</details>
+
 <details><summary>सर्वज्ञानारायणः (मन्वर्थनिबन्धः)</summary>
 
 एतच्च सर्वमत्यन्तावमतेनापि न कार्यमित्याह संमानादिति । अवमानस्यअमृतस्येवाल्पमप्यंशमित्यर्थः ।
@@ -513,6 +543,11 @@ See Comparative notes for [Verse 2.162].
 <details><summary>भारुचिः</summary>
 
 अध्यापयितुश् चित्तसङ्क्षोभहेतूपगमनार्थं श्लोकद्वयम् । जातिधर्मो वायम् अन्यप्रकरणोपदिष्त इहाध्यापयितुर् अध्याप्यब्रह्मचारिप्रशंसयाभिहितो (?) विज्ञेयो नापूर्वविध्यर्थः । किमर्थो ऽयं ब्रह्मचारिण इयान् यमनियमकथादेश उच्यते । कथम् । नामधेयम् ।
+</details>
+
+<details><summary>भारुचिः (En - GPT 6.2 Sol.)</summary>
+
+These two verses serve to remove the causes of agitation in the mind of the teacher. Alternatively, this is a duty pertaining to one's jāti taught in another section, mentioned here in connection with the teacher and the brahmacārin being taught, by way of commendation [text uncertain], not as a new injunction. For what purpose is this extensive account of restraints and observances given for the brahmacārin? In what way? [The final expression “designation” is obscure.]
 </details>
 
 <details><summary>सर्वज्ञानारायणः (मन्वर्थनिबन्धः)</summary>
@@ -610,6 +645,11 @@ Students.’
 <details><summary>भारुचिः</summary>
 
 प्रकृतार्थोप्संहारार्थः श्लोकः । एवं च सत्य् अनेन ब्रह्मचारिणैवं संस्कृतात्मना –
+</details>
+
+<details><summary>भारुचिः (En - GPT 6.2 Sol.)</summary>
+
+The verse concludes the matter under consideration. This being so, the brahmacārin, whose self has thus been refined:
 </details>
 
 <details><summary>सर्वज्ञानारायणः (मन्वर्थनिबन्धः)</summary>
@@ -949,6 +989,26 @@ study of the Veda, to the best of his ability; one should recite it, teach it to
 इति । स्मृत्यन्तरं चैवम् एव- "वेदस्यैकां शाखाम् अधीत्य श्रोत्रियो भवति" इति । प्रयत्नविशेषात् फलविशेषेण फलितुं युक्तं च । त्रिवेदाध्येतुस् त्व् अयं नियमः । त्रिवेदाध्येतैव श्रोत्रियो नैकवेदाध्येतेत्य् एवं च । यत् कैश्चित् **कृत्स्न**ग्रहणात् वेदयोर् अध्ययनं शब्दार्थो येन कल्प्यते, तद् अन्याय्यम् इति, यच् चेदम् उच्यते वाक्यार्थरूपः (अम्?) । कैश्चिद् **वेद**ग्रहणेन किल मन्त्रो गृह्यते, **कृत्स्न**ग्रहणेन सह कर्म, ब्राह्मणेन मन्त्रसमूहः, **रहस्य**ग्रहणेन चोपनिषदः – एतद् अप्य् अवधानम् एव वेदितव्यम् इति । एवं च क्र्त्वा –
 </details>
 
+<details><summary>भारुचिः (En - GPT 6.2 Sol.)</summary>
+
+“Through particular austerities”: by tending the fire, going for alms and the like, through the duties of the brahmacārin already stated and yet to be stated, called restraints and observances, as follows from their being taught in that section. “Various,” that is, of many forms, qualifies the particular austerities. “And vows”: those prescribed for each Veda in the Gṛhyaśāstra. The Veda, consisting of mantras and Brāhmaṇas, is to be acquired by the brahmacārin whose self has thus been refined. “To be acquired” is synonymous with making the Veda one's own. Its qualification is “entire,” meaning with its auxiliaries. How is this understood? The completeness referred to is that of the Veda, not that of the mantras as distinct from the Brāhmaṇa. Since the term Veda designates both mantra and Brāhmaṇa, it would be improper to denote just one portion by the word Veda in the absence of a contextual reason. It is the collection of mantras and Brāhmaṇas called Veda together with its auxiliaries, not by itself, that is capable of effecting an act serving human ends. Thus it is understood that the Veda with its auxiliaries is called entire because it requires nothing further.
+
+Accordingly, the Padabhāṣya has the following statement based on Smṛti: “ब्राह्मणेन निष्कारणं षडङ्गो वेदो ऽध्येतव्यः” — “A Brāhmaṇa should study the Veda with its six auxiliaries without a special motive.”
+
+“Together with its secret teaching” is another qualification of it. What is that secret teaching? Knowledge of the actions taught by the Veda and their meanings. How is this knowledge understood to be the meaning of the word Upaniṣad? From the force of the context, and because the esoteric Brāhmaṇa is already included by the word Veda, to mention it again is inappropriate. Since the auxiliaries are included by the mention of the whole Veda, there is no inconsistency. Since another meaning is possible, taking the secret teaching as the mere textual subject matter is inappropriate [the intermediate wording is uncertain]. Hence the meaning is as stated.
+
+An objection: Would not the meaning “together with its secret teaching” be established merely by the instruction to acquire the auxiliaries? Since the acquisition of knowledge of the meaning is distinct from study itself, it is not thereby established. Consequently the instruction requires a separate effort. Alternatively, the instruction employing the expression “with its secret teaching” may be a permission with reference to a further subject, or an injunction expressing particular care, because of the requirements of eligibility for ritual on the part of one who has studied and learned the Veda. There are also the indications in Śruti, “विद्वान् यजते, विद्वान् याजयति” — “A knowledgeable man sacrifices; a knowledgeable man officiates at a sacrifice.”
+
+This Smṛti prescribing study of the entire Veda has fulfilled its purpose in the case of the student by the study of one Veda itself. Hence the singular “Veda.” And he will say:
+
+वेदान् अधीत्य वेदा वा वेदं वापि यथाक्रमम् ।  
+अविप्लुतब्रह्मचर्यो गृहस्थाश्रमम् आविशेत् ॥
+
+Having studied the Vedas, or two Vedas, or one Veda in the proper order, one whose brahmacarya has remained unbroken should enter the householder's āśrama. (3.2)
+
+Another Smṛti likewise says: “वेदस्यैकां शाखाम् अधीत्य श्रोत्रियो भवति” — “Having studied one branch of the Veda, he becomes a śrotriya.” It is proper that a greater effort should bear a correspondingly greater fruit. But the rule [as understood by some] is for one who studies the three Vedas: only one who studies three Vedas is a śrotriya, not one who studies one. Thus what some infer from the mention of completeness — that study of [multiple] Vedas is the meaning of the words — is improper. And as for what some say is the meaning of the sentence, namely that the mention of Veda refers to mantra, the mention of completeness to ritual together with it, the Brāhmaṇa to the collection of mantras, and the secret teaching to the Upaniṣads, this too should be regarded merely as their own construction [last expression uncertain]. This being so:
+</details>
+
 <details><summary>सर्वज्ञानारायणः (मन्वर्थनिबन्धः)</summary>
 
 तपोविशेषैः प्राणायामादिभिर्व्रतैःसावित्र्यादिभिः तत्तच्छाखाभागाध्ययनाङ्गभूतैः वेदएकशाखासूत्रभूतमन्त्रब्राह्मणसमुदायः सकृत्स्नः षडङ्गसहितोध्येतव्यैत्यर्थः । सरहस्योनिगूढवेदार्थसहितः ।
@@ -1043,6 +1103,11 @@ See Comparative notes for [Verse 2.165].
 <details><summary>भारुचिः</summary>
 
 "वेदः कृत्स्नो ऽधिगन्तव्यः" (म्ध् २.१६५) इति श्रुतस्य विधेः स्तुत्यर्थवादः । प्रकरणाच् च ब्रह्मचारिणो ऽयम् उपदेशः **सदा**ग्रहणाद् द्विजातिधर्म एव विज्ञेयः । नित्यप्रायश्चित्तार्थं वा **सदा**ग्रहणम् । तथा च वाजसनेयकं ब्राह्मणम् इमम् एवार्थम् अनुवदति ।
+</details>
+
+<details><summary>भारुचिः (En - GPT 6.2 Sol.)</summary>
+
+This is a commendatory statement concerning the injunction previously heard, “वेदः कृत्स्नो ऽधिगन्तव्यः” — “The entire Veda must be acquired” (2.165). From the context, the instruction concerns the brahmacārin; from the word “always,” it should be understood also as a duty of the twice-born jāti. Alternatively, the word “always” is meant for expiation concerning obligatory duties [uncertain]. The Vājasaneyaka Brāhmaṇa accordingly restates this very meaning:
 </details>
 
 <details><summary>सर्वज्ञानारायणः (मन्वर्थनिबन्धः)</summary>
@@ -1147,6 +1212,13 @@ trees, so does one knowing the Veda burn all the evil in one’s self.’
 <details><summary>भारुचिः</summary>
 
 **आ**न्दो? (**आ**शब्दो?) नखाग्रपदे नाभिसम्बन्धः । **ह**शब्द ऐतिह्यार्थः (?) । **एव**शब्दो ऽवधारणे । वाक्यार्थं ब्रूमः । **आ नखाग्रेभ्यः** एष **तपस् तप्यते** **यः स्वाध्यायम् अधीत** । वेदम् **[९०]** अभ्यस्यतीत्य् अर्थः । एवं हि श्रूयते स्वाध्यायप्रशंसाप्रकरणे- "यदि ह वा अप्य् अभ्यक्तो (?) ऽलङ्कृतः मुखे शयने शयानः स्वाध्यायम् अधीत आहैव स नखाग्रेभ्यः तपस् तप्यते । य एवं विद्वान् स्वाध्यायम् अधीते," "तस्मात् स्वाध्यायो ऽध्येतव्यः" इति । स एषो ऽपरेण प्रकारेण स्तुत्यतिशयो वेदितव्यः प्रकृतस्य वेदाभ्यासस्य । येन विदुर् इन्द्रियत्वान् नखाग्रेणान्नास्ति स तालदुख्खं (?) यः **स्रग्वी** । विप्रतिषिद्धा चरणेनापि वेदो ऽध्येतव्य इति स्तुतिपरम् एतन् न विध्युपदेशनिदर्शनार्थं चैतत् **स्रग्वि**ग्रहणं सर्वाध्ययनव्यतिक्रमाणां वेदितव्यम् । तथा च ब्राह्मणम् उदाहृतम् । "वेदः कृत्स्नो ऽधिगन्तव्यः" (म्ध् २.१६५) इत्य् अनेन साङ्गवेदाध्ययनानुपूर्वम् अर्थात् प्राप्तम् इदं नियम्यते –
+</details>
+
+<details><summary>भारुचिः (En - GPT 6.2 Sol.)</summary>
+
+The word ā is connected with the word “tips of the nails” [transcript damaged]. The particle ha conveys traditional report, and eva denotes restriction. We state the meaning of the sentence: the man who recites his own Veda, that is, practises the Veda, performs austerity right down to the tips of his nails. For the following is heard in the section praising recitation: “यदि ह वा अप्य् अभ्यक्तो ऽलङ्कृतः सुखे शयने शयानः स्वाध्यायम् अधीत आ हैव स नखाग्रेभ्यः तपस् तप्यते य एवं विद्वान् स्वाध्यायम् अधीते” — “Even if anointed, adorned and lying on a comfortable bed, one who recites his own Veda, who recites it knowing thus, performs austerity right down to the tips of his nails”; and “तस्मात् स्वाध्यायो ऽध्येतव्यः” — “Therefore one's Veda should be recited.” [Conjecturally read sukhe for mukhe.]
+
+This is to be understood as another emphatic commendation of the practice of the Veda which is the topic. [The next clause about the nails and physical discomfort is damaged.] The intention of the statement that the Veda should be studied even while engaging in a prohibited practice is commendation, not the giving of an injunction. The mention of wearing a garland illustrates all the transgressions connected with study. Accordingly the Brāhmaṇa has been cited. By the statement “The entire Veda must be acquired” (2.165), the order of study of the Veda with its auxiliaries has been implied. The following regulates this:
 </details>
 
 <details><summary>राघवानन्दः (मन्वर्थचन्द्रिका)</summary>
@@ -1261,6 +1333,11 @@ should not study any other science, except the Vedic Subsidiaries.’
 <details><summary>भारुचिः</summary>
 
 उपनीतस्यायं नियम उच्यते । एवं सति प्रागुपनयनाद् अङ्गाध्ययनस्याप्रतिषेधं <u>केचिद्</u> आहुः । <u>वयं</u> च (?) "तपोविशेषैः" (म्ध् २.१६५) इत्येवमादिवचनसामर्थ्यात् प्रकरणाच् चोपनीतस्य सतः साङ्गवेदाध्ययने नियमेन प्राप्ते ऽयं नियम आरभ्यते इति मन्यामहे । एवं च व्यतिक्रमनिन्दैषा "**स जीवन्न् एव शूद्रत्वम् आशु गच्छति सान्वयः**" इति अध्ययनस्तुत्यर्था । स्तुतिनिन्दाभ्यां च विधिप्रतिषेधवाक्यानुमानं लोकवद् अत्र शास्त्रे वेदितव्यम् । वेदाध्यननाधिकारसामान्याच् च **शूद्रत्वम् आशु** **गच्छती**त्य् उच्यते । **सान्वय** इति निन्दातिशयः प्रकृतार्थस्तुत्यतिशयार्थाच् च । वेदाध्ययनाधिकारप्रयोजनम् इदं ब्रह्मजन्म स्तौति ।
+</details>
+
+<details><summary>भारुचिः (En - GPT 6.2 Sol.)</summary>
+
+This rule is stated for one who has undergone upanayana. This being so, some say that study of the auxiliaries before upanayana is not prohibited. But we hold that, from the force of the statement beginning “Through particular austerities” (2.165), and from the context, this rule is instituted when study of the Veda with its auxiliaries is obligatory for one who has undergone upanayana. Thus the condemnation of transgression, “he quickly goes to the condition of a Śūdra even while living, together with his descendants,” is for the praise of study. In this śāstra, as in ordinary life, an injunction or prohibition is to be inferred from praise or blame. And it is on account of the common absence of eligibility for Vedic study that he is said to go quickly to the condition of a Śūdra. “Together with his descendants” is an emphatic condemnation meant to produce an emphatic commendation of the subject under consideration. He now praises the birth through Brahman whose purpose is eligibility for Vedic study.
 </details>
 
 <details><summary>सर्वज्ञानारायणः (मन्वर्थनिबन्धः)</summary>
@@ -1379,6 +1456,11 @@ and the Vaiśya are born from their mother; for the second time, out of the gird
 **मातुर् अग्रे ऽधिजननम्** इतीदं योनिजन्मनः सम्भवेन मातृप्रदर्शनान् न निन्दावचनं ब्रह्मजन्मस्तुत्यर्थं प्रकृतत्वाद् अत्र स्तुतिश् च वेदाध्यय्नहेतुत्वाद् अस्य । अत्र दृष्टान्तम् आह- यथा च यज्ञदीक्षा जन्मोत्कर्षप्रयोजनं न सत्तामात्रम् । एवम् इदम् अपि ब्रह्मजन्म । इत्य् एवं च प्रनाडिकया प्रकृतार्थस्तुतिः । जन्म च मातापितृकहेतुकं दृष्टम् । यतो यत्र ब्रह्मजन्मापि मातापितरौ कल्पयति प्रकृतस्य व्यवहितस्य वा स्तुत्यर्थम् एव । तत्र –
 </details>
 
+<details><summary>भारुचिः (En - GPT 6.2 Sol.)</summary>
+
+“The first birth from his mother”: since the mother is indicated on account of birth from the womb, this is not an expression of blame directed at her. Its purpose is to praise birth through Brahman, since that is the topic, and the praise is because it causes Vedic study. He gives an illustration here: just as the birth at initiation for sacrifice has the attainment of a higher condition as its purpose, and not mere existence, so too does this birth through Brahman. Thus it indirectly commends the subject under consideration. Birth is observed to have a mother and a father as its causes. Hence for this birth through Brahman also he figuratively assigns a mother and father, solely to praise the present or previously discussed matter. Thus:
+</details>
+
 <details><summary>सर्वज्ञानारायणः (मन्वर्थनिबन्धः)</summary>
 
 मातुः अधिमातर्याधारभूतायां मौञ्जीबन्धने सावित्र्याः यज्ञदीक्षायांदीक्षातः द्विजस्य द्विजतांप्राप्तस्य तत्तृतीयंजन्म ।
@@ -1481,6 +1563,11 @@ whereat the Sāvitrī is the *mother*, and the Teacher the *father*
 वेदप्रदानाद् आचार्यं पितरं परिचक्षते ।**
 
 सावित्रीं च साधनसंस्कारभूतां ब्रह्मचारिणो मातरम् एवं च ।
+</details>
+
+<details><summary>भारुचिः (En - GPT 6.2 Sol.)</summary>
+
+First he states the reason:
 </details>
 
 <details><summary>सर्वज्ञानारायणः (मन्वर्थनिबन्धः)</summary>
@@ -1612,6 +1699,17 @@ actions of the boy.’
 नीयते ऽनेन पित्र्ये कर्मण्य् उदयादि तत्साधनम् इति **निनयनं** **स्वधा**शब्द एवं च मन्त्रो ऽसौ प्रतिप्रसवसामर्थ्यात् गम्यते । तथा च कृत्वायम् उदितानुवादः क्रियते विहितार्थस्तुत्यै ।
 </details>
 
+<details><summary>भारुचिः (En - GPT 6.2 Sol.)</summary>
+
+And they call the Sāvitrī, which serves as a means of consecrating the brahmacārin, his mother. Thus:
+
+न ह्य् अस्मिन् युज्यते कर्म किंचिद् आ मौञ्जिबन्धनात् ॥ २.१७१ ॥
+
+For no [Vedic] act is appropriate for him until the tying of the muñja girdle.
+
+Such as study. This is another form of commendation of the topic. Accordingly he states an exception to the prohibition on uttering [the Veda] in the case of svadhā [transition uncertain].
+</details>
+
 <details><summary>सर्वज्ञानारायणः (मन्वर्थनिबन्धः)</summary>
 
 पितामातेतिनिरुक्तं तत्कथमाचार्यस्तथेत्यतआह वेदप्रदानादिति । प्रत्यवायनिर्वर्तनंहि रक्षणं तच्चाचार्येणापि वेदानधिगमजन्यप्रत्यवायरक्षणात् कृतमिति भवत्यसौपितेत्यर्थः । प्रत्यवायमाह न ह्यस्मिन्निति । अस्मिन्बाले ।
@@ -1725,6 +1823,17 @@ he likes, short of committing degrading sins.’
 <details><summary>भारुचिः</summary>
 
 तथा च स्मृत्यन्तरम्- "प्राग् उपनयनात् कामचारवादभक्षः" (ग्ध् २.१) इति । अपरे (?) "**नाभिव्याहरेद्**" इति प्रकृत्यन्तेन हरतिं पठन्ति । तद् अयुक्तं स्मृत्यन्तरसामर्थ्यात्- "न ब्रह्माभिव्याहारेद् अन्यत्र स्वधानिनयनात्" (ग्ध् २.९) इति । तस्मात् ण्यन्तेन हरतिर् उक्तः । पितुर् अयम् उपदेशः न कुमारस्य । अस्तु वा कुमारस्य, प्रकृत्यन्तेन यदि शास्त्रदोषो नास्ति । इदानीं "तत्र यद् ब्रह्मजन्मास्य मौञ्जीबन्धनचिह्नितम्" (म्ध् २.१७०) इत्येवमादिभ्यो लिङ्गेभ्य उपनयनान्तरम् अस्य ब्रह्मचारिणा वेदाध्ययने प्राप्ते इदं क्रमविध्यनुष्ठानार्थम् आरभ्यते –
+</details>
+
+<details><summary>भारुचिः (En - GPT 6.2 Sol.)</summary>
+
+Ninayana is that by which [an act] relating to the ancestors is brought about, such as the offering of water; the word svadhā is its means. Thus from the force of the exception it is understood to be a mantra. This being so, the following restatement of what has been stated is intended to praise the prescribed matter:
+
+शूद्रेण हि समस् तावद् यावद् वेदे न जायते ॥ २.१७२ ॥
+
+For he is equal to a Śūdra until he is born in the Veda.
+
+Thus another Smṛti says: “प्राग् उपनयनात् कामचारवादभक्षः” — “Before upanayana he may act, speak and eat as he wishes” (Gautama 2.1). Others read nābhivyāhared, with the non-causative verb. This is improper in view of another Smṛti: “न ब्रह्माभिव्याहारेद् अन्यत्र स्वधानिनयनात्” — “He should not utter Brahman except at the utterance connected with svadhā” (Gautama 2.9, as cited). Therefore the verb is stated in the causative. The instruction is for the father, not the boy. Or let it be for the boy, with the non-causative, if there is no inconsistency with the śāstra. Now, on the basis of such indications as “In that birth through Brahman which is marked by the tying of the muñja girdle” (2.170), study of the Veda by the brahmacārin after upanayana has been established; the following is undertaken to prescribe the order of performance.
 </details>
 
 <details><summary>सर्वज्ञानारायणः (मन्वर्थनिबन्धः)</summary>
@@ -1857,6 +1966,13 @@ of all instruct him regarding cleanliness, course of conduct, fire-tending, the 
 उपनयनानन्तरम् **अस्य व्रतादेशनं** यथा वेदम् आदिष्टवेदव्रतस्य च यद् वेदव्रताचरणं तद् ब्रह्माध्यायिनाम् अयं क्रम आचारो वा विधिपूर्वम् इत्य् एतन्नियमार्थम् । अधुना यान्य् उपनयनोपदिष्टानि ब्रह्मचारिनश् चर्मसूत्रमेखलादण्डवसनानि तेषां यावद् ब्रह्मचर्यं धारणे प्राप्त इदम् आरभ्यते –
 </details>
 
+<details><summary>भारुचिः (En - GPT 6.2 Sol.)</summary>
+
+[Editorial note in the transcript: this verse is cited in the commentary on 4.80, where the first quarter has the variant “न चाप्य् अनुपनीतस्य” — “And not for one who has not undergone upanayana.” The reading is uncertain.]
+
+After upanayana, instruction in the vows appropriate to his Veda, and the observance of the Vedic vow by him who has been instructed in it, are the sequence or customary practice of students of Brahman. “According to rule” is meant to regulate this. Now, the hide, thread, girdle, staff and garments prescribed for the brahmacārin at upanayana would naturally be worn throughout brahmacarya; the following is undertaken in this connection:
+</details>
+
 <details><summary>सर्वज्ञानारायणः (मन्वर्थनिबन्धः)</summary>
 
 व्रतादेशनंमधुमांसभक्षणादिनियमोपदेशः । यद्वा व्रतंयच्च भक्षणादि आदेशनंचान्द्रायणादिप्रायश्चित्तोपदेशैति विभज्य व्याख्येयम् । क्रमेणनत्वन्त्यभागस्य पूर्वमध्ययनेन ।
@@ -1947,6 +2063,11 @@ This verse is quoted in *Aparārka* (p. 58), which explains ‘*vrateṣu*’ as
 <details><summary>भारुचिः</summary>
 
 एवं च व्रतादेशने पूर्वेषाम् उत्सर्गं कृत्वा तान्य् अस्या [१ अक्ष् उन्च्लेअर्]पादेयानि । न तु तान्य् एव धार्याणि । प्रतिपत्तिनियमश् च तेषां कृत एव – शास्त्रमेखला अजिनं दण्डम् इत्येवमादि च । प्रकरणाच् च **[९२]** ब्रह्मचारिण इदम् अन्यद् उच्यते यमनियमोपदेशन्यायार्थम् ।
+</details>
+
+<details><summary>भारुचिः (En - GPT 6.2 Sol.)</summary>
+
+Thus at the instruction in the vows, having discarded the former articles, he should take up those [appropriate to him], not continue to wear those very same articles. The rule for taking them up has already been given, beginning with the girdle, hide and staff prescribed by śāstra. From the context another matter is stated concerning the brahmacārin, in order to teach restraints and observances.
 </details>
 
 <details><summary>नन्दनः (नन्दिनी)</summary>
@@ -2082,6 +2203,11 @@ attend diligently on his Teacher; the same conduct has to be observed by him tow
 <details><summary>भारुचिः</summary>
 
 **नियम**ग्रहण(ं)? प्रदर्शनार्थम् । तथा च तान् अपि वक्ष्यति । नियमास् तावद् इमे तस्य भवन्ति ।
+</details>
+
+<details><summary>भारुचिः (En - GPT 6.2 Sol.)</summary>
+
+The mention of observances is illustrative, for he will also state the [restraints]. The following are first his observances:
 </details>
 
 <details><summary>सर्वज्ञानारायणः (मन्वर्थनिबन्धः)</summary>
@@ -2270,6 +2396,11 @@ self under control, he shall avoid sleeping and sitting on the couch, and the cl
 **नित्य**ग्रहणम् आदरानुवादार्थं जातिधर्मार्थं वा । क्रमार्थं च **समिदाधानस्य** ग्रहणं नापूर्वविध्यर्थम् । नियमास् तु –
 </details>
 
+<details><summary>भारुचिः (En - GPT 6.2 Sol.)</summary>
+
+The mention of “daily” is to restate the rule with emphasis, or to establish it as a duty of the jāti. The mention of putting fuel on the fire is for the sake of the order of performance, not to prescribe a new act. Now the restraints are:
+</details>
+
 <details><summary>सर्वज्ञानारायणः (मन्वर्थनिबन्धः)</summary>
 
 अवगाहनेन स्नात्वा मार्जनादिना वा शुचिर्भूत्वा । आदिश्रीनोदकं कुर्यादिति तु प्रेततर्पणपरम् । देवतानामर्चनं पुष्पाद्यैः ।
@@ -2455,6 +2586,11 @@ shall not cleanse his teeth; the leavings of his teacher also he shall use as a 
 **मध्व्**आदीनाम् अत्रोपभोग[ः?] स्तुत्यर्थः ? । **शुक्तं** परुषवचनम् । हिंसा च ज्ञाशुष्कस्य (?) गतरसस्य प्रकरणे प्रतिषिद्धत्वाद् इमानि वचांसि प्रतियोरन्ने(?) पञ्चरसं (?) प्रतिषेधो ऽर्थत्वात् भवति । तथा च श्रौतम् (सूत्रम्?): शुक्ता वाचः" (ग्ध् २.१९) इति । किं चान्यत् –
 </details>
 
+<details><summary>भारुचिः (En - GPT 6.2 Sol.)</summary>
+
+Here the enjoyment of honey and the like is [the matter prohibited; the transcript is uncertain]. Śukta means harsh speech. Since injury [and certain other things] has already been prohibited in the section [the intervening words are corrupt], the prohibition concerns these kinds of speech [uncertain]. Accordingly the Sūtra says, “शुक्ता वाचः” — “Harsh words” (Gautama 2.19, as cited). What else?
+</details>
+
 <details><summary>सर्वज्ञानारायणः (मन्वर्थनिबन्धः)</summary>
 
 वर्जयेन्नोपयुञ्जीत । माल्यंपुष्पं । रसाउत्कटरसाः गुणादयः शृङ्गारादयैत्यन्ये । सर्वाणिशुक्तानिनध्यादीन्यपि । शुक्तमिति शुक्तमम्लं कालवशेन द्रव्यातरेण वाऽम्लतांगतम् । न त्वत्र शुक्तवागपि ग्राह्याप्रवृत्तिनिमित्त भेदात् ।
@@ -2564,6 +2700,11 @@ See Comparative notes for [Verse 2.177].
 <details><summary>भारुचिः</summary>
 
 **अभ्यङ्गाञ्जन**(?)प्रतिषेधो ऽयं निषेधाद् अञ्जनस्य सामर्थात् (?) । स्त्रीप्रतिषेधात् **काम**प्रतिषेधः । पुनर् अन्यार्थम् । अर्थप्राप्तानां चैषां प्रतिषेधः ।
+</details>
+
+<details><summary>भारुचिः (En - GPT 6.2 Sol.)</summary>
+
+This is a prohibition of anointing and collyrium; [the following reasoning is corrupt]. The prohibition of women implies prohibition of desire. The additional statement has another purpose. The prohibition concerns these things that might otherwise occur in practice.
 </details>
 
 <details><summary>सर्वज्ञानारायणः (मन्वर्थनिबन्धः)</summary>
@@ -2686,6 +2827,11 @@ going on.’
 अस्यार्थवादः ।
 </details>
 
+<details><summary>भारुचिः (En - GPT 6.2 Sol.)</summary>
+
+As for the words “looking at and touching women,” these prohibit him from looking and touching [with a particular intention; the intervening expression is corrupt]. The purpose of undertaking this injunction has been stated.
+</details>
+
 <details><summary>सर्वज्ञानारायणः (मन्वर्थनिबन्धः)</summary>
 
 जनवादंवार्तादिकथनं स्त्रीणांमातृसेक़्तुल्याभ्योऽन्यासामकामतोषि प्रेक्षणमालम्भंच उपघातंमनोदुःखकरणम् ।
@@ -2775,6 +2921,23 @@ couch and teeth-cleansing should be avoided; he should sleep alone, on kuśa-gra
 <details><summary>भारुचिः</summary>
 
 अस्य व्यतिक्रमस्य प्रायश्चित्तम् अप्रकरणे ऽप्य् आदरार्थम् ।
+</details>
+
+<details><summary>भारुचिः (En - GPT 6.2 Sol.)</summary>
+
+For what reason? [The next words are corrupt.]
+
+न रेतः स्कन्दयेत् क्वचित् ।
+
+He should never discharge his semen.
+
+The following is the explanatory statement for this:
+
+कामाद् धि स्कन्दयन् रेतो हिनस्ति व्रतम् आत्मनः ॥ २.१८० ॥
+
+For by intentionally discharging semen he destroys his own vow.
+
+The expiation for this transgression, though not in the section on expiations, is stated for the sake of emphasis.
 </details>
 
 <details><summary>सर्वज्ञानारायणः (मन्वर्थनिबन्धः)</summary>
@@ -2882,6 +3045,11 @@ semen during a dream shall bathe, look at the Sun and repeat the Gāyatrī a hun
 **ब्रह्मचारि**ग्रहणं प्रकरणाच् च तस्यैवेदम् । व्यतिक्रमे प्रायश्चित्तं नेतरेषाम् । नियमास् तु तस्य –
 </details>
 
+<details><summary>भारुचिः (En - GPT 6.2 Sol.)</summary>
+
+Because the brahmacārin is mentioned and is the subject of the section, this expiation for transgression is for him alone, not for others. His observances are as follows:
+</details>
+
 <details><summary>सर्वज्ञानारायणः (मन्वर्थनिबन्धः)</summary>
 
 अकामतःस्त्रियमनुध्यायपि सुप्तः सकृद्गन्धपुष्पादिनार्चयित्वा त्रिजपेत् । अत्र प्रायश्चित्तोक्तिःप्रसङ्गात् । एतच्चान्येषामपि वनस्थादीनांब्रह्मचर्यनियमप्रवृत्तानाम् ।
@@ -2987,6 +3155,11 @@ carrying of the staff, fetching of fuel, bathing in water, and morning-salutatio
 <details><summary>भारुचिः</summary>
 
 आचार्यार्थम् आत्मार्थम् उभयार्थं च वा भैक्षस्य प्रत्यहं ग्रहणोपदेशः । कालान्तरावस्थायिनो भैक्षभोजनस्य प्रतिषेधार्थम् उत्तरविवक्षार्थं च । तेभ्यः पुनस् तद् भक्षम् –
+</details>
+
+<details><summary>भारुचिः (En - GPT 6.2 Sol.)</summary>
+
+The instruction to collect alms every day is for the sake of the ācārya, for his own sake, or for both. Its purpose is to prohibit eating alms kept over to another time, and to introduce the matter to be stated next. From these persons, then, [he should obtain] those alms:
 </details>
 
 <details><summary>सर्वज्ञानारायणः (मन्वर्थनिबन्धः)</summary>
@@ -3120,6 +3293,11 @@ from the right sources, he may heg from all the four castes.’
 **प्रयतश्** चित्तवाक्चक्षुर्भिः । अयं भैक्षचरणस्य द्विजातिभ्य आद्यः कल्पः । तस्य विशेषणम् ।
 </details>
 
+<details><summary>भारुचिः (En - GPT 6.2 Sol.)</summary>
+
+“Restrained” in mind, speech and sight. This is the primary procedure for going for alms among the twice-born. Its qualification follows:
+</details>
+
 <details><summary>सर्वज्ञानारायणः (मन्वर्थनिबन्धः)</summary>
 
 प्रशस्तानांलब्धोत्कर्षाणां स्वकर्मसु ब्रह्मचारिकर्मसु ।
@@ -3224,6 +3402,11 @@ into the Fire;—in *Vīramitrodaya* (Saṃskāra, p. 448), where ‘*dūrāt*�
 **गुरोः** **कुल**प्रतिषेधः गुरुकुलाद् अप्य् अभियाचनम् अर्थसिद्धम् । अथ वा **गुरुकुलम्** एव **गुरुकुल**शब्देनाभिधीयते । **ज्ञातिकुलं** तु ब्रह्मचारिणः । गुरोर् वा सगोत्रकुलं मातृपितृतुष्यसम्बन्धानाम् (?) **अलाभे ऽयगेहानाम्** इत्य् असम्बन्धश्रोत्रियगेहानां गुर्वादीनां **पूर्वस्य्स् पूर्वस्य** वर्जनम् । शास्त्रप्राप्तस्यायं नियमः । अयं चानुकल्पः पूर्वाभावे ।
 </details>
 
+<details><summary>भारुचिः (En - GPT 6.2 Sol.)</summary>
+
+The prohibition concerning the teacher's family implies that soliciting even from the teacher's own household is prohibited. Alternatively, the expression “teacher's family” designates the teacher's household itself. The family of kinsmen is that of the brahmacārin, or the family of those of the same gotra as the teacher; the relatives are those related through the mother or father [uncertain]. “In the absence of other houses,” that is, houses of unrelated śrotriyas, he is to avoid successively the preceding groups beginning with the teacher. This is a restrictive rule concerning a practice already established by śāstra. In the absence of the former, the following is the secondary procedure:
+</details>
+
 <details><summary>सर्वज्ञानारायणः (मन्वर्थनिबन्धः)</summary>
 
 गुरोराचार्यस्य पितुःकुलस्य मातरंचेत्यत्रानुज्ञानात् अतएव स्वस्रादिभ्योन्वेषामेव बन्धूनांनिवासः ज्ञाति सपिण्डस्तस्य कुले तथा बन्धुषु तदन्यसमानयोनिषु अन्यगेहानांनिषिद्धान्यगृहाणांपूर्वंपूर्वमुक्तेषु त्रिषु ।
@@ -3312,9 +3495,14 @@ only raw food, that also just enough for one night.’
 **सर्व**शब्दाद् अहिनुस्तु (?) प्रतिषेधाच् चतुर्भ्यो ऽपि वर्णेभ्यो भैक्षग्रहणम् उपदिष्टम् । तथा च गौतमः- "सार्ववर्णिकं भैक्षचरणम् (?) अभिशस्तपतितवर्जम्" (ग्ध् २.३५) इति । अभिशंसनं चोपपातकं तदुक्तप्रतिषेधे स्व(?)महापातकिभ्यो दण्डापूपिकया भवति नेतरेभ्यो लघुपुत्वा (?) वायव्यमरु (?) ।
 </details>
 
+<details><summary>भारुचिः (En - GPT 6.2 Sol.)</summary>
+
+From the word “all” and from the prohibition [the adjacent wording is corrupt], collection of alms from all four varṇas is taught. Gautama accordingly says, “सार्ववर्णिकं भैक्षचरणम् अभिशस्तपतितवर्जम्” — “Going for alms is among all the varṇas, excluding the accused and the fallen” (2.35, as cited). Being accused [in the technical sense] involves a secondary transgression; the stated prohibition applies a fortiori to those guilty of major transgressions, not to others on account of the relative lightness [of their fault; the remaining words are corrupt].
+</details>
+
 <details><summary>सर्वज्ञानारायणः (मन्वर्थनिबन्धः)</summary>
 
-पूर्वोक्तानांवेद्यज्ञादीनांसंपूर्णाभिक्षादातृत्वासंभवे नियम्य वाग्यमपरांतदर्थभाषां प्रयतो’ शुच्याद्यस्पर्शी । अभिशस्तानिति पतितशूद्रयोरप्युपलक्षणम् ।
+पूर्वोक्तानांवेद्यज्ञादीनांसंपूर्णाभिक्षादातृत्वासंभवे नियम्य वाग्यमपरांतदर्थभाषां प्रयतोऽ शुच्याद्यस्पर्शी । अभिशस्तानिति पतितशूद्रयोरप्युपलक्षणम् ।
 </details>
 
 <details><summary>राघवानन्दः (मन्वर्थचन्द्रिका)</summary>
@@ -3440,6 +3628,11 @@ in the absence of that, Khadira or Śamī or Rohitaka or Aśvattha; and in the a
 दूरशब्दः (?) परिगृहीतार्थः सामर्थ्यात् । **सन्निदध्यात् विहायसीति** भूसंसर्गप्रतिषेधार्थः । **समिधः** बहुसूक्ष्मप्राण्याश्रयत्वात् । भुवः प्राणिसङ्क्रान्तिसमत्स (?) मा भूद् इति ।
 </details>
 
+<details><summary>भारुचिः (En - GPT 6.2 Sol.)</summary>
+
+The meaning of the word “distance” is understood from the context [uncertain]. “He should put them above the ground” is meant to prohibit contact with the earth. Because the fuel-sticks are a resort of many minute living beings, there should not be a passage [of creatures] from the ground onto them [wording uncertain].
+</details>
+
 <details><summary>सर्वज्ञानारायणः (मन्वर्थनिबन्धः)</summary>
 
 दूरातग्राम्याशुचिशङ्काशून्याद्देशात् । विहायसि मठादौ ।
@@ -3545,6 +3738,17 @@ the non-kindling of fire; one who omits these for seven days should perform the 
 <details><summary>भारुचिः</summary>
 
 **अकृत्वा भैक्षचरणम्** उत्थायोत्थायाव्यवहितं **सप्तरात्रम्** असमिध्य च पावकम् एव । न सर्वावस्थः । किं तर्हि । **अनातुरः** सन्न् अनयोर् अनिन्धनभक्षचरणयोः प्रत्येकव्यतिक्रमे सत्य् अयम् **अवकीर्णिव्रतं चरेत्** । चित्तेनाप्य् (?) अनाकृत इति केचित् । तद् एतद् अप्रसिद्धं विचार्यते । किम् इदं व्यतिक्रमप्रायश्चित्तोपदेशपरं वाक्यम्, यथा श्रूयते, आहो स्विद् अयं गौरवोपदेशनार्थम् । अत्रोच्यते । नेदं प्रायश्चित्तविधानम् । किं तर्हि । सप्तरात्रविध्यर्हो ऽयम् अर्थवादः, अप्रकरणात् प्रायश्चित्तस्य । नैतौ व्यतिक्रमाव् उपपातकमध्यपठितौ । नैतासाम् (?) अन्याद् इदम् अत्र प्रायश्चित्तं कथञ्चित् कल्प्येत । एवं च सत्य् अवकीर्णिग्रहणम् अस्य गुरुत्वज्ञापनार्थम् ईदृशम् एतद् अकार्यं येनावकीर्णिप्रायश्चित्तम् अत्र चरितव्यम् इति प्रायश्चित्तपक्षे ऽपि सन्ध्योपासनादिप्रतिक्रमप्रायश्चित्तोपदेशवद् अयम् अप्रकरणो ऽपि च तदुपदेशो ऽयं विज्ञेयः आदरार्थः । अस्मिंश् च पक्षे यत् <u>कैश्चिद्</u> उच्यते – "आतुरस्य सामान्यविहितं प्रायश्चित्तम् अस्ति । यदि ह्य् आतुर्सय न किञ्चित् प्रायश्चित्तं भवेन् मांसभक्षणादिष्व् अन्यतमं (?) न स्यात् । न चैतद् इष्टं नियतस्मृत्या सर्वस्य सर्वदाधिकृतत्वात् । नातुरवर्जम् अधिकार उपपद्यते । न च नित्यो ऽधिकारम् अनित्यम् आतुररं प्रेक्ष्य (?) पाक्षिकः साधयितुम् (?) । न चाग्नीन्धनभैक्ष्यचरणयोः केवलयोर् आतुरस्यादोषस्मृतिर् आकस्मिकी युक्ता" इति । <u>अत्र ब्रूमः</u> । शस्त्रलक्षणत्वाद् अधिकारस्य यथाशास्त्रम् अधिकारो विज्ञेयः, नानुमानतः । यत्र ह्य् आतुरस्याधिकारप्रतिषेधशास्त्रम् अस्ति, तत्रादौ नाधिक्रियते यथान्यत्र "नातुरो न महानिशि" (म्ध् ४.१२९), "अनातुरः स्वानि खानि" (म्ध् ४.१४४) । किं च यत्र त्व् अस्य तन् नास्ति तत्रासाव् अधिकारशास्त्राद् एव तस्मिन्न् अधिकृतो वेदितव्यः । एवं च सत्य् अत्र नास्ति यथोक्तन्यायावकाशः । यतश् चैतद् एवम् अतः –
+</details>
+
+<details><summary>भारुचिः (En - GPT 6.2 Sol.)</summary>
+
+Without going for alms, day after day without interruption for seven nights, or without putting fuel on the fire itself — not in every condition, but being free from illness — upon separately transgressing either of the two duties of tending the fire and going for alms, he should observe the vow of the avakīrṇin. Some say [it concerns] intentional omission also [uncertain]. This unsettled matter is considered. Is this sentence intended, as heard, to prescribe expiation for transgression, or is it meant to teach the gravity of the duty?
+
+We reply: this is not an injunction of expiation. Rather, it is an explanatory statement concerning the rule of seven nights, because expiation is not the topic of the section. These two transgressions are not enumerated among the secondary transgressions, nor can this particular expiation somehow be assigned here on the basis of [the prescriptions for] those [text damaged]. Thus the mention of the avakīrṇin is intended to indicate the gravity of the act: such is the seriousness of this omission that the expiation of the avakīrṇin is said to be performed for it. Even on the interpretation that it is an expiation, the instruction, though outside its own section, should be understood as emphatic, like the instruction of expiation for neglect of twilight worship.
+
+On this interpretation some say: “There is a generally prescribed expiation for the sick man. If there were no expiation whatever for the sick man, there would be none for him in the case of eating meat and the like either. And this is not accepted, since by the Smṛti prescribing the restrictions everyone is always eligible. Eligibility excluding the sick man is not established, nor can the permanent eligibility be made conditional in view of the impermanent condition of sickness [construction uncertain]. It is not proper that the Smṛti stating absence of fault on the part of the sick person in respect of tending the fire and going for alms alone should be without a ground.”
+
+We reply: eligibility is determined by the śāstra, and must be understood according to the śāstra, not by inference. Wherever there is a scriptural prohibition of eligibility for a sick person, he is not eligible in the first place, as elsewhere: “नातुरो न महानिशि” — “Not when ill, nor in the dead of night” (4.129), and “अनातुरः स्वानि खानि” — “When not ill, his own bodily openings” (4.144). Where there is no such prohibition for him, he should be understood as eligible by the very śāstra prescribing eligibility. Thus there is no scope here for the foregoing argument. Since this is so:
 </details>
 
 <details><summary>सर्वज्ञानारायणः (मन्वर्थनिबन्धः)</summary>
@@ -3684,6 +3888,11 @@ times of distress, habitually eat food given by a single person; at a Śrāddha 
 <details><summary>भारुचिः</summary>
 
 अत्रोच्यते । "भैक्षं चाहर् अहश् चरेत्" (म्ध् २.१८२) इति भैक्षं न वृत्तेः सिद्धत्वात् । नन्व् इदम् अनारभ्यम् । नियमार्थस् त्व् आरम्भः । कथम् । विद्यमानान्नस्यापि ब्रह्मचारिणो भैक्षेणैव वृत्तिर् यथा स्यात् । आरम्भः प्रतिग्रहादिषु इति यः शास्त्रस्यासम्भवे सति नियमस्याविद्यमानत्वाद् अथाभावः अर्थवादार्थं वा पुनः श्रुतिः- "**भैक्षेण व्रतिनो वृत्तिर् उपवाससमा स्मृता**" इति । भैक्षवृत्त्युपसंहारार्थो **[९५]** वायम् अग्नीन्धनाद् वा भैक्षस्य गुरुत्वज्ञापनार्थः पुनर् आरम्भः । प्रतिषिद्धैकान्नादनप्रतिप्रस्वार्थसमं वेदं पुनर् अभिधानम् । तथा च रभे (?) ।
+</details>
+
+<details><summary>भारुचिः (En - GPT 6.2 Sol.)</summary>
+
+It is objected: by “He should go for alms every day” (2.182), alms as a means of subsistence have already been established. Surely this need not be undertaken? But the statement is undertaken for a restrictive purpose. How? So that even the brahmacārin who has food available should subsist only on alms. [The next clause concerning receiving gifts and the absence of a rule in the absence of a śāstra is corrupt.] Alternatively, the repetition is for the explanatory commendation, “Subsistence of an observer of the vow by alms is declared equivalent to fasting.” Or this concludes the subject of subsistence on alms, or is repeated to indicate the greater importance of begging for alms than of tending the fire. The repetition also has the purpose of making an exception to the prohibition on eating the food of one person alone. Accordingly [he begins]:
 </details>
 
 <details><summary>सर्वज्ञानारायणः (मन्वर्थनिबन्धः)</summary>
@@ -4081,6 +4290,13 @@ See Comparative notes for [Verse 2.188].
 व्रतम् अर्हतीति **व्रतवान्** । किं त्व् अन्यमधुमांसवर्जितम् अशनं तद् अश्नीयात् । कस्मिन् । **देवदैवत्ये** । देवा देवता यस्य तद् **देवदैवत्यम्** अभ्युदयश्राद्धं तस्मिन्न् अभ्यर्थितः सन् मातामहादीनां "व्रतस्थम् अपि दौहित्रं कामं श्राद्धे नियोजयेत्" (म्ध् ३.२३४) इत्य् अनेन शास्त्रेण भुञ्जानस्यैकान्नम् अपि तत् परिवर्जितं व्रतम् अस्य न हिनस्तीति संसृतिप्रभृत्यर्था एवं च ग्रामाशनम् उत्तरत्रारण्योपदेशाद् विज्ञेयम् । पितरो देवता यस्य तत् पित्र्यं कर्मपिण्डान्वाहार्यकादिश्राद्धम् अत्रर्षिवन् मुन्यन्नम् आरण्यं यथोक्तविशेषणम् । एवं च सति न दैवपित्र्यश्राद्धाश्रयेयं ग्राम्यारण्यैकान्नदानादिव्यवस्था ब्रह्मचारिणः येन तद् इत्य् एतद् असमर्थम् । नेइषोपदेशपक्षे तापसान्नविशेषणम् । अतोपि ज्ञायते नेदम् आरण्योपदेशार्थं विशेषणं सम्भवति । एवं च कृत्वा ग्राम्य्म् आरण्यं वा यद् व्रताविरुद्धं तत् प्रार्थितः श्राद्धयोर् एवाश्नीयात् एकाह्नं नान्यत्र (?) । एवं **दैवपित्र्य**ग्रहणम् अर्थवद् भवति । केचित् तु ग्राम्यारण्याशने दैवपित्र्योर् यथोक्तविशेषणे विषयविभागेन वर्णयन्ति दैवे ग्राम्यं व्रतवत् पित्र्ये मुन्यन्नं तत् पुनर् यमन्यायम् इति विचारितं ब्रह्मचारित्रयप्रकरणम् । इदानीं ब्राह्मणवत् क्षत्रियवैश्ययोर् अपि ब्रह्मचारिणः श्राद्धैकान्नभोजने प्राप्ते इदं तत्प्रतिषेधायारभ्यत् –
 </details>
 
+<details><summary>भारुचिः (En - GPT 6.2 Sol.)</summary>
+
+Vratavat means that which is suitable for the vow, namely food other than honey and meat; that he may eat. On what occasion? At an act whose deities are gods: that is the abhyudaya-śrāddha. On being invited to it by his maternal grandfather and others, in accordance with the rule “व्रतस्थम् अपि दौहित्रं कामं श्राद्धे नियोजयेत्” — “One may invite even a daughter's son observing a vow to a śrāddha” (3.234), even the eating of the food of one person, with the prohibited things excluded, does not destroy his vow. [The expression following this is obscure.] Food prepared in a village is understood here because forest food is taught in the latter part. An act whose deities are ancestors is a pitṛ rite, such as the piṇḍānvāhāryaka śrāddha. Here “like a seer” means forest food, the food of an ascetic, qualified as stated.
+
+This being so, [one may object that] the distinction between the brahmacārin's eating village food or forest food belonging to a single donor is not dependent on the śrāddhas for gods and ancestors, so the statement would be ineffective [construction uncertain]. On the interpretation that it is an injunction, there is no [additional] qualification of ascetic food; hence also it is known that the qualification cannot be intended to prescribe forest food as such. Accordingly, when invited to either of the two śrāddhas, he may eat village food or forest food that is not opposed to his vow, for one day, and not otherwise. Thus the mention of acts for the gods and the ancestors is meaningful. Some, however, describe the respective scope of the two kinds of food qualified as above: food from the village compatible with the vow at the divine rite, and ascetic food at the ancestral rite. That is again governed by the restraints [uncertain]. The topic concerning the brahmacārins of the three varṇas has been considered. Now, since eating the food of one donor at a śrāddha would apply to the Kṣatriya and Vaiśya brahmacārins just as to the Brāhmaṇa, the following is undertaken to prohibit it for them:
+</details>
+
 <details><summary>सर्वज्ञानारायणः (मन्वर्थनिबन्धः)</summary>
 
 व्रतंमधुमांसाद्यभक्षणनियमस्तद्युक्तमृषिवत् वानप्रस्थवदिति मुन्यन्नाशनम भिक्षैति । देवदैवत्ये विश्वेदेवदेवता यत्र तत्रपित्र्येवाऽत्यन्ताभ्यर्थनयोपरुद्धोश्नीयात् अकामानुमतौ । कामंअतएवोक्तम् । व्रतमस्य न लुप्यते न प्रत्यावर्तते । प्रत्यवायस्तुस्यादेव तदर्थं प्राणायामादि कुर्यात् । पित्र्यस्य समभिव्याहारेण दैवकर्मप्रतीतिरितरदैवव्यवच्छेदः । अथ पित्र्ये कर्मणीत्यन्वयः । अथेति च पित्र्यकर्मणोदैवापेक्षया विशेषद्योतनार्थम् । तेन दैविकात्नभोजनात् पित्र्यान्नभोजनस्याधिकंपापहेतुता सूच्यते । देवदैवत्यपदसमभिव्याहाराच्च वैश्वदेविकश्राद्धाशने व्रतलोपएव । एतदपि निरन्तरसमरात्रंक्रियमाणं गौतमरोक्तप्रायश्चित्तेनैवशोध्यते ।
@@ -4160,6 +4376,11 @@ than the one cited by Medhātithi is found in Manu 3. 234—‘*Vṛatasṭhamap
 <details><summary>भारुचिः</summary>
 
 न च सिद्धम् एवेदं पूर्वत्र "यस्यास्येन सदाश्नन्ति" (म्ध् १.९५) इत्येवमाद्यैः । तदपेक्षं हि तद् विज्ञेयं प्रतिषेधविधित्वाद् अस्य ब्राह्मणस्तुतिप्रकरणोपदेशसामर्थ्याच् च । तस्येत्य् उपसंह्र्त्य ब्रह्मचारिणो वृत्तिम् इदम् अन्यत् तत्प्रकरण एवोच्यते ऽस्य ।
+</details>
+
+<details><summary>भारुचिः (En - GPT 6.2 Sol.)</summary>
+
+This is not already established by earlier passages such as “Through whose mouth they always eat” (1.95). For that should be understood with reference to the present rule, because this is a prohibitory injunction and because the other teaching occurs in a section praising the Brāhmaṇa. Having thus concluded the brahmacārin's mode of subsistence, he states another matter in the very same section:
 </details>
 
 <details><summary>सर्वज्ञानारायणः (मन्वर्थनिबन्धः)</summary>
@@ -4263,6 +4484,11 @@ teacher.’
 विषयार्थं पुनर् आरम्भः ।
 </details>
 
+<details><summary>भारुचिः (En - GPT 6.2 Sol.)</summary>
+
+The repetition is intended to specify its scope.
+</details>
+
 <details><summary>सर्वज्ञानारायणः (मन्वर्थनिबन्धः)</summary>
 
 योगमुद्यमम् । यत्नमिति क्वचित्पाठः । अचोदितोपि गृहीतवेदभागाभ्यासंकर्तुंस्वतएव शक्तो तीति न तत्र गुर्वपेक्षा ।
@@ -4353,6 +4579,11 @@ free, he should request the teacher with the words, *Teach*,
 अयम् अध्ययनकाले ऽन्यदा च गुरुसन्निधौ विधिः । अयं चान्यस् तत्कालः (?) ।
 </details>
 
+<details><summary>भारुचिः (En - GPT 6.2 Sol.)</summary>
+
+This rule applies at the time of study and at other times in the presence of the teacher. The following is another rule for that occasion [uncertain]:
+</details>
+
 <details><summary>सर्वज्ञानारायणः (मन्वर्थनिबन्धः)</summary>
 
 शरीरनियमोवृथा चेष्टा बुद्धीन्द्रियाणिपञ्च मनश्चनियम्य स्वस्वविषयव्यावृत्तानि कृत्वा गुरुसमीपावस्थाने सर्वदैतद्विधेयं विशेषतःस्वाध्यायकाले ।
@@ -4439,6 +4670,11 @@ teacher’s right, facing either the east or the north.’
 <details><summary>भारुचिः</summary>
 
 अनुज्ञात उपविशेद् इत्य् अर्थः । अयं त्व् अपि सार्वत्रिक एव विधिः । इदं चान्यत् – व्रतदर्मम् अपि सत् सदाग्रहणाद् यावज्जीवं द्रष्टव्यम् ।
+</details>
+
+<details><summary>भारुचिः (En - GPT 6.2 Sol.)</summary>
+
+The meaning is that he should sit when permission has been given. This too is a rule of general application. And another: although it is a duty of the vow, the mention of “always” shows that it is to be observed for life.
 </details>
 
 <details><summary>सर्वज्ञानारायणः (मन्वर्थनिबन्धः)</summary>
@@ -4552,6 +4788,11 @@ Do. Do. (1.4.28).—‘One who sleeps after and rises before the teacher is desc
 सुषुप्सोर् अन्यत्र वायं चान्यो व्रतधर्मः ।
 </details>
 
+<details><summary>भारुचिः (En - GPT 6.2 Sol.)</summary>
+
+[Except when the teacher is about to sleep, or in another situation — wording uncertain.] The following is another duty of the vow:
+</details>
+
 <details><summary>सर्वज्ञानारायणः (मन्वर्थनिबन्धः)</summary>
 
 हीनमपकृष्टं गुरुभोग्यान्नवस्त्रः गुरुवेषेभ्यः त्वस्य वस्त्रादेर्हीनत्वम् । उत्तिष्ठेत् शयनात् । संविशेत्तुशयीत ।
@@ -4658,6 +4899,11 @@ seated or lying down, or eating, or with face turned away.’
 <details><summary>भारुचिः</summary>
 
 किं तर्हि ।
+</details>
+
+<details><summary>भारुचिः (En - GPT 6.2 Sol.)</summary>
+
+How then?
 </details>
 
 <details><summary>सर्वज्ञानारायणः (मन्वर्थनिबन्धः)</summary>
@@ -5031,6 +5277,11 @@ learned man, father-in-law, husband, and the mother’s sister.’
 ब्रह्मचारिप्रकरणोपदिष्टा अपि सन्त एते यावज्जीवं प्रत्येतव्याः ।
 </details>
 
+<details><summary>भारुचिः (En - GPT 6.2 Sol.)</summary>
+
+Although these are taught in the section concerning the brahmacārin, they are to be understood as applying throughout life.
+</details>
+
 <details><summary>सर्वज्ञानारायणः (मन्वर्थनिबन्धः)</summary>
 
 नोदाहरेत् परोक्षमपि प्रत्यक्षं तुतद्युक्तमपि नोदाहरेदित्यर्थः । गतिभाषिते चेष्टितंच हस्तचालनादिना नानु कुर्वीत परिहासबुद्ध्या तत्सदृशंगत्यादि न कुर्यात् ।
@@ -5126,6 +5377,11 @@ their Teacher, by speech, mind and deed,—are as useless to them, as they are t
 <details><summary>भारुचिः</summary>
 
 **परिवादनिन्दयोर्** **गुरु**विषययोर् अश्रवणोपदेशपरम् इदम् । "न चैवास्यानुकुर्वीत गतिभाषितचेष्ट्तिअम्" (२.१९९) इत्य् अस्य पूर्वविधेः शेषः । कथं कृत्वा । यत्र गुरोः परिवादश्रवणम् अपि तावन् नानुमन्यते । तत्र **गत्य्**आद्यनुकरणम् आत्मना कृतः । कः पुनर् अनयोः **परिवादनिन्दयोर्** विशेषः । **परिवादः** प्रकृतशरीरचेष्टानुकथनम् । **निन्दा** तु "अस्मद्गुरुः अजागरूकः **[९७]** अनध्यायाध्यापनशीलः तर्जनादिदुःखहेतुश् च" इति । अथ वा शिष्टाकरणस्यानुकथनं **परिवादः** । **निन्दा** प्रतिषिद्धसेवनम् । तथा च शब्दार्थः । अथ एवायं पदार्थो गुर्वभिप्रेतेतरः अप्रकृष्टः **परिवादः**, प्रकृष्टो **निन्दा** (?) । अविद्यमानदोषानुकथनं वा **परिवादः** । विद्यमानदोषसङ्कीर्तनं वा **निन्दा** । एवम् अयं पूर्वविधिविशेषः श्लोकः । अथ वा गुरोः परिवादनिन्दाश् च गुणप्रतिषेधार्थम् अन्येद् एव विध्यन्तरम् । कस्य पुनर् हेतोः । अश्रवणम् एतयोः यतः प्रतिषेधार्थविशेषणार्थम् इदं सत्यव्रतार्थम् आचष्टे —
+</details>
+
+<details><summary>भारुचिः (En - GPT 6.2 Sol.)</summary>
+
+This is intended to teach that one should not listen to either disparagement or censure when directed at the teacher. It is supplementary to the preceding injunction, “He should not imitate his manner of walking, speaking or acting” (2.199). How? If even listening to disparagement of the teacher is not permitted, how much less is imitation of his manner of walking and so forth by oneself [read the damaged final words in this sense]. What distinction is there between these two, disparagement and censure? Disparagement is an account of an actual bodily movement; censure is, for instance, “Our teacher is inattentive, is in the habit of teaching at times of suspension of study, and causes distress by threats and the like.” Or disparagement is recounting his omission of a prescribed act; censure is recounting his engagement in a prohibited act. This is the meaning of the terms. Or the expression refers to what is contrary to the teacher's wishes, disparagement being the less grave and censure the more grave. Or disparagement is recounting a fault which does not exist, while censure is mentioning a fault which actually exists. Thus this verse is a specification of the previous rule. Alternatively, this is a distinct rule, intended to prohibit both disparagement and censure of the teacher [the precise force of guṇa is uncertain]. For what reason does it prescribe that they should not be heard? To qualify the meaning of the prohibition, and with reference to the vow of truth [uncertain], he says:
 </details>
 
 <details><summary>नन्दनः (नन्दिनी)</summary>
@@ -5251,6 +5507,11 @@ See Comparative notes for [Verse 2.200].
 > **न किञ्चिद् अपि कीर्तयेत् ॥ २.२०३ ॥**
 
 मा भूद् अस्य चित्तसङ्क्षोभः ।
+</details>
+
+<details><summary>भारुचिः (En - GPT 6.2 Sol.)</summary>
+
+It is listening to disparagement of the teacher that was prohibited. Here another act, doing it oneself, is indicated by the meaning of the words “Through disparagement one becomes an ass.” How is this stated? To sustain the subject under consideration, it should be explained by supplying a word: “Through disparagement that is heard one becomes an ass,” and so on, on the basis of the contextual meaning. Alternatively, the statement about hearing disparagement and the like of the teacher is to be explained as including performance of these acts [the source is corrupt]. How, then, is this condemnation uttered concerning improper use and envy, which have not previously been prohibited? Just as praise does not occur without a cause, and from praise an injunction is inferred, both in ordinary life and in śāstra, so condemnation does not occur without a cause. Here also a prohibition is to be inferred from the condemnation. Or the mention of improper use and envy [with regard to other persons] is for the sake of an illustration: just as one engaging in improper use and envy is born among animals, so he who disparages and censures his teacher obtains the birth of an ass [and so forth]. Thus this is another explanatory statement concerning fruit. If it is not contrary to the other two [scriptural grounds; reading uncertain], it is to be understood as an injunction specifying the fruit. And further:
 </details>
 
 <details><summary>सर्वज्ञानारायणः (मन्वर्थनिबन्धः)</summary>
@@ -5380,6 +5641,15 @@ repeating Mantras, or attending a sacrificial session, or carrying fuel, flowers
 **दूरस्थ** इति । **दूरस्थः** सन् परहस्तपुष्पप्रेषणेनाचार्यं नार्चयेत्, नाप्य् एनं प्रत्युपजातक्रोधम्, न च भार्याणां समीपस्थम् **अर्चयेत् **। **यानासनस्थश् च** यदा भवति तदा अवतीर्यैनम् **अभिवादयेत्** । यानासनस्थास् चैवैनं प्रत्युत्थायाभिवादयेत् । अनेन चावरुह्याभिवादयेत् । तत्र नीचयानासनात् अनुत्थायाप्य् अवरोहणं सम्भवति एतद् उक्तं प्रत्युत्थायाभिवादयेत् । गन्त्रीगवादियानासनस्थस्यापि चोत्थानं सम्भवति अत उक्तम् **अवरुह्याभिवादयेद्** इति ॥ २.२०२ ॥
 </details>
 
+<details><summary>भारुचिः (En - GPT 6.2 Sol.)</summary>
+
+This concerns the sending of perfumes, garlands and so forth. He should not do it with disregard. How then? He should go and worship in person. “Not when angry,” that is, angry with another person. With regard to the teacher, [the next words concerning unbelief and degradation are damaged]. “In the presence of a woman” means in the presence of the teacher's wife.
+
+यानासनस्थश् चैवैनम् अवरुह्याभिवादयेत् ॥ २.२०२ ॥
+
+If on a vehicle or seat, he should descend and salute him.
+</details>
+
 <details><summary>सर्वज्ञानारायणः (मन्वर्थनिबन्धः)</summary>
 
 दूरस्थःपरहस्तप्रेषितप्रणामबुद्ध्यादिना नार्चयेत् । क्रुद्धःक्रोधनिषेधाप्रतिसंधाने दैवादुत्पन्नक्रोधः न स्त्रियाः अन्तिके स्त्रिया सहैकान्त आसीनमभिवादनादिना नार्चयेत् । पूर्वंयानासनस्थेन प्रत्युत्थानाभिवादनमुक्तम् । विशेषोविधीयत इत्यत्र यानस्थेनैव प्रत्युत्थानमभिवादनं च कार्यमिति प्रसङ्गेन विशेषमाह यानासनस्थैति । ते प्रत्युत्थानाभिवादनेअवरुह्यैव कार्येइत्यत्र विशेषैत्यर्थः ।
@@ -5463,6 +5733,23 @@ windward of the Teacher;—or to the leeward,’
 <details><summary>गोविन्दराजः</summary>
 
 **प्रतिवात** इति । **प्रतिवातो **मुखीभूतः पुरोवर्ती गुरुदेशाच् छिष्यदेशं प्रति वायुः यस्मिन् प्रदेशे, यत्र चानुगतशिष्यः गुरुदेशं **प्रतिवातः** । तत्र पश्चाद् **गुरुणा सह नासीत** । तथा गुरुसन्निधाने यस्मिन् देशे गुरोः संश्रवः आकर्णनं नास्ति तत्रान्यस्य तत्रान्यस्य कस्यचित् **न किञ्चिद् अपि **कथयेत् ॥ २.२०३ ॥
+</details>
+
+<details><summary>भारुचिः (En - GPT 6.2 Sol.)</summary>
+
+Because in this way the one may cause harm to the other [uncertain].
+
+असंश्रवे चैव गुरोर्
+
+And when beyond the teacher's hearing,
+
+That is, situated in a distant place,
+
+न किंचिद् अपि कीर्तयेत् ॥ २.२०३ ॥
+
+he should not speak of anything whatsoever [concerning him].
+
+So that there may not be agitation in his mind.
 </details>
 
 <details><summary>सर्वज्ञानारायणः (मन्वर्थनिबन्धः)</summary>
@@ -5579,6 +5866,11 @@ Teacher;—except on a stone-slab, a boat, or a conveyance.’
 न तु गुरुमूढदत्वा (?) गुरुगुरोर् यत्र तत्रस्थस्येति ।
 </details>
 
+<details><summary>भारुचिः (En - GPT 6.2 Sol.)</summary>
+
+This is intended as an exception to the prohibition in the words “He should not sit with his teacher” (2.203). The eleven verses intended for the improvement of the pupil are explained by their wording itself. Where there is a relation to a teacher in a similar undertaking, because of similarity of purpose, this conduct of a pupil may be understood as applying also [to one who is not directly his pupil; wording damaged]. Now the conduct prescribed toward one's teacher does not already apply to the teacher of one's teacher, because of the absence of a rule. But it is desired that such conduct should apply toward that teacher also; hence the following is undertaken:
+</details>
+
 <details><summary>सर्वज्ञानारायणः (मन्वर्थनिबन्धः)</summary>
 
 गोश्वोष्ट्रयुक्ते याने रथादौ स्रस्तरे तृणसंचये कटेषु तृणादिनिर्मितेषु बृहदासनेषु फलकेकाष्ठपट्टे एतद्द्ग्रस्त्यादेरपि प्रकीर्णयानस्योपलक्षणम् । अत्रासीतेति वचनमन्यत्र शय्यादौ सहासननिषेधार्थम् ।
@@ -5682,6 +5974,17 @@ behaviour towards him is prescribed to be like that towards the Teacher.’
 <details><summary>भारुचिः</summary>
 
 विद्यागुरुमातृपितृसन्निधाने विकल्प उक्तस् तेन **स्वान् गुरून्** इत्य् एतद् अन्यत्र माता पितृभ्याम् इति गम्यते । पितृव्यादौ गुराव् इति ।
+</details>
+
+<details><summary>भारुचिः (En - GPT 6.2 Sol.)</summary>
+
+Not, however, [merely on the basis of the relationship] to the teacher of his teacher wherever he may be situated [the words are corrupt].
+
+न चानिसृष्टो गुरुणा स्वान् गुरून् अभिवादयेत् ॥ २.२०५ ॥
+
+And he should not salute his own elders without his teacher's permission.
+
+An option has been stated where the teacher of knowledge, the mother and the father are present together. Hence “his own elders” is understood as referring to others than his mother and father, such as his paternal uncle and the like.
 </details>
 
 <details><summary>सर्वज्ञानारायणः (मन्वर्थनिबन्धः)</summary>
@@ -5788,6 +6091,11 @@ prevents him from doing wrong, the sub-teacher, the paternal uncle, the maternal
 <details><summary>भारुचिः</summary>
 
 दृष्ट्वा **स्वयोनिषु** ज्ञातिषु पित्रादिषु चानित्या **वृत्तिः** स्वाभाविकी विद्याप्रदानम् अन्तरेणापि स्यात् । सन्निकर्षविप्रकर्षपिक्षया (?) च वृत्तिविशेषणस् तेषु परिकल्प्यः । "**हितं चोपदिशत्स्व् अपि**" इति दृष्टार्थविषयसम्बन्धेन वेद्यविषयम् एतत् ।
+</details>
+
+<details><summary>भारुचिः (En - GPT 6.2 Sol.)</summary>
+
+Toward his own kinsmen and elders such as his father, there is a natural form of conduct [without special regulation], even without their imparting knowledge. A difference of conduct toward them is to be determined with reference to the closeness or remoteness of the relationship. “And also those who instruct in what is beneficial”: this relates to instruction concerning matters to be known, connected with an observable purpose.
 </details>
 
 <details><summary>सर्वज्ञानारायणः (मन्वर्थनिबन्धः)</summary>
@@ -5904,6 +6212,11 @@ See Comparative notes for [Verse 2.206].
 <details><summary>भारुचिः</summary>
 
 किमर्थं पुनर् इदम् असम्बन्धेषु **श्रेयःसु गुरुवद् वृत्तिना** प्राप्तो ऽपि शास्त्राभावाद् इष्यते चान्यस्यापीत्य् आरम्भः । श्रेयोनिमित्तानि चाध्ययनाभिजनसंस्कारविज्ञानाचारकर्माणि ।
+</details>
+
+<details><summary>भारुचिः (En - GPT 6.2 Sol.)</summary>
+
+Why is this again stated concerning superiors who have no relationship to him? Conduct as toward a teacher is not already established in the absence of a rule [the source construction is uncertain], but it is desired that it should apply to others as well; hence the undertaking. The grounds of superiority are learning, family descent, consecrations, knowledge, conduct and works.
 </details>
 
 <details><summary>सर्वज्ञानारायणः (मन्वर्थनिबन्धः)</summary>
@@ -6025,6 +6338,11 @@ son should be like that towards the teacher himself,—with the exception of eat
 जीवति गुरुआव् एतद् उच्यते । इतरत्र तु वक्ष्यति "आचार्ये तु खलु प्रेते" (म्ध् २.२४७) इति । ब्रह्मचारिणः आत्मावृद्ध्यपेक्षया (?) बालः समानजन्मा चोच्यते । कः पुनर् असौ । **गुरुसुतः शिष्यो वा यज्ञकर्मणि** । अत्र **वा**शब्दः सामर्थ्याद् उत्तरत्र द्रष्टव्यः । शिष्यो यज्ञकर्मणि चान्यस्मिन् याकारणादौ (?) यज्ञकर्मगुणेदं (?) यज्ञकर्मार्थं शास्त्रं यज्ञविद्योच्यते तादर्थ्यात् । तुणतो ऽप्य् अर्थो वा । पञ्चाशब्दः (?) कथं शिष्यो ऽपि सन् यज्ञकर्मणि । अत्र यथास्थान एव वाशब्दं यज्ञकर्मग्रहणं **[९९]** च सर्वाङ्गप्रदर्शनार्थम् अस्मिन् पक्षे द्रष्टव्यः । शिष्यो ऽपि सन् यज्ञकर्मण्य् अत्र चाध्यापयन् (?) वेदाध्यापनसमर्थश् चेद् अध्यापयतु वा मा वा । अन्यं सर्वथैदधीतवेदं (?) चोपलक्षणपरम् । ततः किम् । एवङ्गुणो यो गुरुसुतः सो ऽङ्गविद्यायाम् एतस्यान्वयो बह्वीषु बाधिष्योपि (?) सन् गुरुसम्मानन् अशेषम् अर्हति न तथान्यो गुरुपुत्र इत्य् एतद् आरम्भसामर्थ्याद् विज्ञायते । एवं च विशेषार्थस्यारम्भः अन्यनिवृत्त्यर्थो वा गुरुपुत्रेषु चाचार्येष्व् एतद् इति एतस्माद् वै विशेषविधानाद् इदम् एव ज्ञापकं ग्रन्थगुरोर् अर्थगुरुर् ज्यायान् इति । युक्तं चैतत् ग्रन्थस्य तदर्थत्वात् । एवं च कर्मस्व् अधिकारसामर्थ्यं शास्त्रचोदनसामर्थ्याद् इति । इदानीं प्रकरणात् गुणवति गुरुपुत्रे सर्व्स्यां पूजायां (?) प्राप्तायाम् इदम् आरभ्यते ।
 </details>
 
+<details><summary>भारुचिः (En - GPT 6.2 Sol.)</summary>
+
+This is stated while the teacher is living. Concerning the other case he will say, “But when the ācārya is dead” (2.247). “Younger” and “of the same age” are stated in relation to the brahmacārin's own age. Who is such a person? The teacher's son or [one who is] a pupil in sacrificial work. Here the word vā is to be understood with the latter expression from the force of the context. The expression “a pupil in sacrificial work” also applies to a pupil in another discipline such as grammar [wording uncertain]. The śāstra serving sacrificial activity is called sacrificial knowledge because of that purpose. [The intervening discussion of the grammatical construction is corrupt.] Or the word vā is to be taken in its own place, and on this interpretation the mention of sacrificial work is illustrative of all the auxiliaries. Even if a pupil in sacrificial work, if capable of teaching the Veda, whether he actually teaches or not [he falls within the rule]. The reference is indicative of another who has studied the entire Veda [uncertain]. What follows? The teacher's son endowed with these qualifications, even though [a pupil] in the knowledge of the auxiliaries, deserves the entire honour due to a teacher; another teacher's son does not in the same way. This is understood from the purpose of undertaking the rule. Thus it is undertaken to establish a specific application or to exclude others, when the sons of teachers who are ācāryas are concerned. This special provision itself indicates that the teacher of the meaning is superior to the teacher of the text. And this is proper, because the text exists for its meaning. Thus competence for eligibility in ritual follows from the force of the scriptural injunction. Now, since from the context all forms of respect would apply to the qualified teacher's son, the following is undertaken:
+</details>
+
 <details><summary>सर्वज्ञानारायणः (मन्वर्थनिबन्धः)</summary>
 
 बालोडल्पवयाः । समानजन्मा सवयाः । यज्ञकर्मविषयकग्रन्थकल्पोपदर्शनेनाङ्गोपलक्षणम् । तत्राङ्गजाते पूर्ववयप्यस्य गुरुसुतः शिष्यस्तथापि गुरुसुते गुरोः कार्यान्तरादिव्यासक्तौ वेदमध्यापयन् तत्क ॥ उ गुरुवन्मान्यः । यदि तु सोपि एतदधीतवेदएवास्य शिष्योन तदैवम् ।
@@ -6123,6 +6441,11 @@ See Comparative notes for [Verse 2.208].
 "गुरुसुतो ऽपि गुरुवन् मानम् अर्हति" (म्ध् २.२०८) इत्य् अस्यापवादो ऽयं विज्ञेयः । एतद् एव च ज्ञापकम् । गुरोर् एतानि कार्याणि पूर्वशास्त्रानुप्दिष्टान्य् अपि सन्तीति । तथा च गुणप्रबन्धाभावेनाप्य् अत्यर्थम् इदं निवृत्तौ प्रधानतः तस्य साक्षाच् छ्रवणाद् इतरत्र गुणतो ऽनुमानात् । एवं च यत् कैश्चिद् उच्यते । अधाहारार्थं (?) वाक्यम् इति । तदसनात् (?) गुरूपदिष्टश्रुश्रूषाविधिर् (?) उक्तव्यतिरिक्तम् अन्यत्र न प्राप्नोति । इष्यते च । स्याद् इत्य् आरम्भः ।
 </details>
 
+<details><summary>भारुचिः (En - GPT 6.2 Sol.)</summary>
+
+This is to be understood as an exception to “The teacher's son also deserves honour like the teacher” (2.208). This itself indicates that these acts, though not prescribed in the preceding śāstra, should be performed for the teacher. [The next sentence concerning the relation of subordinate and principal rules is difficult;] what is directly heard in the case of the principal person is inferred for the other from the subordinate character [of his rule]. Thus the statement made by some that the sentence is intended for supplying words [uncertain] does not stand. The rule enjoining service toward the teacher would not apply elsewhere beyond those cases already stated, but it is desired that it should do so; hence the undertaking:
+</details>
+
 <details><summary>सर्वज्ञानारायणः (मन्वर्थनिबन्धः)</summary>
 
 उत्सादनमुद्वर्तनम् । गुरुपुत्रस्य पूर्वश्लोकोक्तलक्षणवतः । अवनेजनंक्षालनम् । अर्थादभिवादनमपिनिषिद्धमेव ।
@@ -6212,6 +6535,11 @@ avoid hair-dressing, dressing, bathing and eating of the leavings.’
 <details><summary>भारुचिः</summary>
 
 यथान्यायं व्यस्तसमस्तैः कनीयस्यो ऽपि सत्या आत्मनः प्रतिवयस्यस्त्रिय इति स्वना(?) **गुरुवत् प्रतिपूज्यास्** त्व् इत्य् अस्मात् सर्वम् उपदिष्टं गुरुवृत्तम् आसुप्राप्तं (?) सत् प्रतिषिध्यते ।
+</details>
+
+<details><summary>भारुचिः (En - GPT 6.2 Sol.)</summary>
+
+With the appropriate acts separately or in combination, even if they are younger, women of his own age [wording uncertain]. From the expression “should be honoured like the teacher” all the prescribed conduct toward the teacher would apply to these women; the following prohibits it in part.
 </details>
 
 <details><summary>सर्वज्ञानारायणः (मन्वर्थनिबन्धः)</summary>
@@ -6307,6 +6635,11 @@ applying of collyrium, dressing of hair, or touching the feet and such like acts
 चशब्दात् तदुच्छिष्टभोजनं च पादावनेजनं तद् अस्यां पादस्पर्शनप्रतिषेधाद् एवाभिवादनकाले <u>सो ऽपूपियोचार्यते</u> (दण्डापूपिकयोच्यते??) ।
 </details>
 
+<details><summary>भारुचिः (En - GPT 6.2 Sol.)</summary>
+
+From the word “and,” eating the remains of her food and washing her feet are also [excluded]. This latter is stated a fortiori from the very prohibition of touching her feet at the time of salutation [conjecturally restore daṇḍāpūpikayocyate in the damaged ending].
+</details>
+
 <details><summary>सर्वज्ञानारायणः (मन्वर्थनिबन्धः)</summary>
 
 अभ्यञ्जनंस्नेहम्रक्षणम् ।
@@ -6391,6 +6724,11 @@ the teacher’s wife.’
 <details><summary>भारुचिः</summary>
 
 विशेषप्रतिषेधो ऽयम् । पूर्व उत्तरश् च **पूर्णविंशतिवर्षेण** **गुणदोषज्ञेन** नान्यदेत्य् अर्थः । अस्यार्थवादः ।
+</details>
+
+<details><summary>भारुचिः (En - GPT 6.2 Sol.)</summary>
+
+This is a specific prohibition. Both the preceding and following [rules apply appropriately]; the meaning is that it concerns one who has completed twenty years and knows merit and fault, not another time [uncertain]. The explanatory statement for this is:
 </details>
 
 <details><summary>सर्वज्ञानारायणः (मन्वर्थनिबन्धः)</summary>
@@ -6492,6 +6830,11 @@ wise men do not become too much. attached to women.’
 तत्प्रयत्नपूर्वकव्यापारो विन्यस्य संयतात्मनो व्यभिचारो मा भूद् इत्य् अयम् उपदेशः । येन कारेणेन ।
 </details>
 
+<details><summary>भारुचिः (En - GPT 6.2 Sol.)</summary>
+
+The instruction is given so that, restraining himself by deliberate effort in his actions, he may not deviate from his conduct. For the reason that:
+</details>
+
 <details><summary>सर्वज्ञानारायणः (मन्वर्थनिबन्धः)</summary>
 
 दोषस्फुटयतिस्वभावैति । स्वभावएषस्त्रीणामनिच्छन्तीनामपि दर्शनेन रागेण दुष्यन्तीति नराणांदूषणंपुरुषेषु दोषापादकत्वंनारीणांस्वभावः । न प्रमाद्यन्ति तदनीक्षणादौ कार्येणाप्रमत्ताभवन्ति ।
@@ -6584,6 +6927,11 @@ See Comparative notes for [Verse 2.213].
 एतस्मात् कारणात् –
 </details>
 
+<details><summary>भारुचिः (En - GPT 6.2 Sol.)</summary>
+
+For this reason:
+</details>
+
 <details><summary>सर्वज्ञानारायणः (मन्वर्थनिबन्धः)</summary>
 
 अलंसमर्थाः । उत्पथनयने तु अविद्वांसंविद्वांसंतु कामक्रोधवशानुगमेव नान्यम् ।
@@ -6660,6 +7008,11 @@ See Comparative notes for [Verse 2.213].
 <details><summary>भारुचिः</summary>
 
 एतस्माद् एव कारणात् दूरस्थः ।
+</details>
+
+<details><summary>भारुचिः (En - GPT 6.2 Sol.)</summary>
+
+For this very reason, while remaining at a distance:
 </details>
 
 <details><summary>सर्वज्ञानारायणः (मन्वर्थनिबन्धः)</summary>
@@ -6830,6 +7183,11 @@ journey.’
 इयद् जानाति विदुषो ब्रह्मचारिणः प्रोषितप्रत्यागतस्य कदाचिद् अष्टौ (?) श्लोका गुरुदारेषु शिष्यवृत्त्यर्था अपि सन्तः सर्वस्त्रीविषयाः प्रत्येतव्याः । किमर्थं यपन(दुप?)रि गुरुवत् पुत्रदारेषु शुश्रूषोपदेशयत्नः क्रियते, आगमात् । यस्माद् एवम् आह ।
 </details>
 
+<details><summary>भारुचिः (En - GPT 6.2 Sol.)</summary>
+
+[The beginning concerning the learned brahmacārin returning from a journey is damaged.] These eight verses, though intended to describe the pupil's conduct toward the teacher's wives, should be understood as relating to women generally. Why is an effort made to prescribe service to the teacher's son and wives as to the teacher? On account of the teaching of the tradition. For he says:
+</details>
+
 <details><summary>सर्वज्ञानारायणः (मन्वर्थनिबन्धः)</summary>
 
 भुवि नपादयोः । विधिवत्पाणिभ्यांव्यस्ताभ्यां तथाचोक्तंसव्येनसव्यैति ।
@@ -6945,6 +7303,11 @@ service of the Teacher, or by much wealth, or by knowledge (in exchange); there 
 ब्रह्मचारिपुत्रधर्मा ह्य् एते यावद्भाविनः, नोपनयनधर्माः ।
 </details>
 
+<details><summary>भारुचिः (En - GPT 6.2 Sol.)</summary>
+
+This verse is supplementary to the performance of the injunction of service toward the teacher and others. [Lacuna of four syllables.]
+</details>
+
 <details><summary>सर्वज्ञानारायणः (मन्वर्थनिबन्धः)</summary>
 
 यथावारि प्राप्नोति कुद्दालादिना खनन् अक्लेशेन तथा विद्यांशुश्रूषुः क्रमेणाधिगच्छतीति दृष्टान्तार्थः ।
@@ -7051,6 +7414,17 @@ shaven or all in braids.’
 <details><summary>भारुचिः</summary>
 
 ग्रामसुखात् सङ्गो लौकिको वा तत्र वसन्तो ब्रह्मचारिणः । सूर्यो नास्तं यायाद् वारण्ये तस्योदयम् अस्तम् अयं च सम्भावयेद् इत्य् एवं तर्हि नियमगौरवार्थम् उपदिश्यते, अवक्तव्यम् अपि सद् यथाग्नीन्धनभैक्षचरणे । अन्यथेदं नियमव्यतिक्रमानुकथनम् असति प्रोजने नार्थकत्वं(?) प्राप्नोति । तथा **[१०१]** चायं प्रायश्चित्तोपदेशः । अप्रकरणे ऽपि तत्प्रयत्नगौरवप्रदर्शनार्थो न स्वार्थः ।
+</details>
+
+<details><summary>भारुचिः (En - GPT 6.2 Sol.)</summary>
+
+These are duties of the brahmacārin lasting as long as that condition continues, not duties peculiar to the act of upanayana.
+
+नैनं ग्रामे ऽभिनिम्लोचत् सूर्यो नाभ्युदियात् क्वचित् ॥ २.२१९ ॥
+
+The sun should never set on him in the village, nor rise on him there.
+
+For the brahmacārin residing there, there is attachment arising from the comforts of the village or association with worldly activity [uncertain]. Let the sun rise and set on him in the forest, and let him attend to its rising and setting. Thus the instruction is given to indicate the gravity of the rule, even though it might not need to be stated, as in the case of tending the fire and going for alms. Otherwise the statement about transgression of the rule would be without a purpose. Hence the following instruction about expiation, though outside the section on expiation, is intended to show the seriousness of the requisite effort, not to serve an independent purpose:
 </details>
 
 <details><summary>सर्वज्ञानारायणः (मन्वर्थनिबन्धः)</summary>
@@ -7218,6 +7592,11 @@ forestalled by sunset, who has bad nails, who has black teeth...... are sinners.
 पूर्वसन्ध्याव्यतिक्रमे पश्चिमसन्ध्याव्यतिक्रमे रात्रौ भुक्तित्यागो जपश् च । तथा च गौतमः- "सूर्याभ्युदितो ब्रह्मचारी तिष्ठेद् अहर् भुञ्जानो ऽभ्यस्तमितश् च रात्रिं जपन् सावित्रीम्" (ग्ध् २३.२१) इति । अपरे त्व् आहुः । "**जपन् उपवसेद् दिनम्**" इति उभयसन्ध्याव्यतिक्रमे पश्चिमसन्ध्या व्यतिक्रमे ऽपि प्रत्येकं तच् चानेन स्मृत्यन्तरेण न सम्बध्यते । इदं चान्यत् प्रकृतार्थसामर्थ्याभिधानाय तदुपो[द्]बलकं शिष्यते ।
 </details>
 
+<details><summary>भारुचिः (En - GPT 6.2 Sol.)</summary>
+
+In transgressing the morning twilight and in transgressing the evening twilight, there is abstention from food and recitation [by day and] by night respectively. Accordingly Gautama says: “सूर्याभ्युदितो ब्रह्मचारी तिष्ठेद् अहर् अभुञ्जानो ऽभ्यस्तमितश् च रात्रिं जपन् सावित्रीम्” — “The brahmacārin upon whom the sun rises should stand without eating during the day; and he upon whom it sets should do so during the night, reciting the Sāvitrī” (23.21, as cited; read abhuñjāno for the corrupt bhuñjāno, in accordance with the sense). Others say that the words “he should fast for a day while reciting” apply in the case of transgression of both twilights, and also to transgression of the evening twilight individually. But this does not agree with the other Smṛti. The following, which reinforces the subject under consideration, is taught to express its force:
+</details>
+
 <details><summary>सर्वज्ञानारायणः (मन्वर्थनिबन्धः)</summary>
 
 शयानमित्यकृतसंध्यतामुपलक्षयति । कामकारतोज्ञानेन कामनया वा अविज्ञानादकामतश्चेत्यपि तेन ज्ञानतोऽज्ञानतोवा एतदेव प्रायश्चित्तमित्यर्थः । जपन्नित्यत्रानादेशे तु सावित्रीतिसावित्र्येव जप्य्रा । अभ्युदितोदिनमभिनिर्मुक्तोरात्रिमिति विवेकः । अभ्युदितोहरभुञ्जानो अभ्यस्तमितश्चरात्रिं जपन्सावित्रीमिति स्मृतेः ।
@@ -7301,6 +7680,11 @@ See Comparative notes for [Verse 2.220].
 <details><summary>भारुचिः</summary>
 
 प्रायश्चित्तार्थवादो ऽयं सन्ध्योपासनस्य तदनुष्ठानाभिनिवेशप्रयोजनः यतश् चैतद् एवम् अतस् तत्परिहारार्थम् ।
+</details>
+
+<details><summary>भारुचिः (En - GPT 6.2 Sol.)</summary>
+
+This is an explanatory statement concerning expiation, intended to produce earnestness in the performance of twilight worship. Since this is so, to avoid that fault:
 </details>
 
 <details><summary>सर्वज्ञानारायणः (मन्वर्थनिबन्धः)</summary>
@@ -7400,6 +7784,11 @@ Evening one, seated; the former while stars are visible, the latter before the s
 <details><summary>भारुचिः</summary>
 
 प्रकरणान् नियमगौरवार्थ एवायं सन्ध्योपासनस्य पुनर् उपदेशः उपसंहारो वायं प्रकरणान्ते स्तुतिरूपः सन्ध्य्पासननियमस्यानुष्ठानादरार्थः । बहिर्ग्रामदेशगणविधिसम्बन्धेन वा इदम् अस्य पुनर् अभिधानम् आश्रमब्रह्मचर्यार्थम् । तथा चोक्तम् अत्र- "**शुचौ देशे जपञ् जप्यम् उपासीत यथाविधि**" इति । वेदग्रहणं ब्रह्मचारिण एव वा वयोविभागेन सामथ्यपिक्षया (सामर्थ्यापेक्षया?) तपोविशेषार्थं सन्ध्योपासनोपदेशः ।
+</details>
+
+<details><summary>भारुचिः (En - GPT 6.2 Sol.)</summary>
+
+From the context this repeated instruction in twilight worship is merely to indicate the gravity of the observance. Or it is a conclusion in the form of praise at the end of the section, intended to produce care in carrying out the rule of twilight worship. Or the repetition refers to the injunction of the qualifying place outside the village, in relation to the brahmacarya āśrama. Accordingly it has been said here, “In a clean place, reciting what is to be recited, he should worship according to rule.” Alternatively, with regard to acquisition of the Veda, the instruction in twilight worship is given for the brahmacārin himself as a particular austerity, with reference to his different ages and capacity.
 </details>
 
 <details><summary>सर्वज्ञानारायणः (मन्वर्थनिबन्धः)</summary>
@@ -7542,6 +7931,13 @@ specially good rewards.’
 स्त्रीशुद्रमन्त्राप्रैबद्धम् अपि (?) सच् छ्रेयो धर्माख्यं यदि किञ्चित् समाचरेत् कुतस्चिद् आगमय्य अग्रन्थकं (?) तत्सर्वम् आचरेत् आचरितुम् अस्य युक्तो ऽसौ धर्मश्रद्धया किं पुनः श्रुतसकाशात् इत्य् अधिकारविरोधे सति स्त्रीशूद्राद् अप्य् आगमय्य युक्तः स्वधर्मो ऽनुष्ठातुम् । किं पुनर् गुरोर् ग्रन्थकः शिष्टाचाराद् अन्यस्माद् वा इति । स्मृतिपरम् एतत्, ब्रह्मचारिधर्माणाम् अनुक्तधर्मसङ्ग्रहपरं वा । "**यत्र वास्य रमेन् मनः**" । तद् अभ्यसेद् विहितं स्वाध्यायशुश्रूषेन्द्रियजयादिना विहितम् । विशेषार्थः पुनर् अयम् उपदेशः । अन्यथाविहितविधानाद् अकौशलप्रसङ्गः स्यात् । **[१०२]** धर्मशास्त्रप्रयोक्ता । "**यदि स्त्री यद्य् अवरजः श्रेयः किञ्चित् समाचरेत्**" इत्य् अत्र धर्मः श्रेयान् इत्य् उक्तम् । तत् किम् एष एव पुरुषार्थ इति । नेति । उभे (?) । किं तर्हि ।
 </details>
 
+<details><summary>भारुचिः (En - GPT 6.2 Sol.)</summary>
+
+If a woman or Śūdra practises any good thing designated as dharma, though it is not connected with a mantra [reading uncertain], he should learn it from whatever source and practise all of it, even if it has not been put into a text. Through his faith in dharma he is fit to practise it; how much more so if it comes from the Śruti? Thus, provided there is no contradiction regarding eligibility [conjectural reading avirodhe for virodhe in context], he is entitled to learn and perform his own dharma even from a woman or Śūdra. How much more so from a teacher, a text, the conduct of the disciplined, or another source? This concerns Smṛti, or is intended to collect the duties of a brahmacārin not expressly mentioned.
+
+“Or that in which his mind takes delight”: he should practise that which is prescribed, whether the recitation of his Veda, service, conquest of the senses, or the like. This instruction is intended for a specific purpose. Otherwise, by prescribing what is not prescribed elsewhere, the propounder of the Dharmaśāstra would incur the fault of lack of skill. In “If a woman or one of a lower birth practises anything conducive to the highest good,” dharma has been called the highest good. Is it then the only human end? No, it is not so. What then?
+</details>
+
 <details><summary>सर्वज्ञानारायणः (मन्वर्थनिबन्धः)</summary>
 
 अवरजःशूद्रः । श्रेयः साधनं श्रुतिस्मृत्यविरुद्धंयदाचरेत् तत्स्वयं प्रयत्नवानाचरेत् । तथा धर्मसाधनत्वेन पौरुषेयवाक्यादवगते यत्राविरुद्धस्य कर्तुमनोरतिः ।
@@ -7669,6 +8065,18 @@ wealth follows.’
 इति । सप्तप्रकारप्रपञ्चनिदर्शनार्थश् च पुरुषस्य पञ्चतयोपदेशः । आचार्यादीनाम् अवमानप्रतिषेधार्थम् इदम् अधुनोच्यते, शुश्रूषाशेषतया स्वतन्त्रं वा ।
 </details>
 
+<details><summary>भारुचिः (En - GPT 6.2 Sol.)</summary>
+
+This is undertaken to permit wealth and happiness. How? When there is no contradiction with dharma, one should not be altogether without happiness; likewise wealth should not be altogether disregarded, because these depend upon one another. Accordingly he will say:
+
+परित्यजेद् अर्थकामौ यौ स्यातां धर्मविवर्जितौ ।  
+धर्मं चाप्य् असुखोदर्कं लोकसङ्क्रुष्टम् एव च ॥ ४.१७६ ॥
+
+He should relinquish wealth and pleasure when devoid of dharma, and also dharma which results in unhappiness or is condemned by the world. (4.176)
+
+The teaching in the fivefold manner is also intended to illustrate the seven possible combinations of the ends of a human being. The following is now stated to prohibit contempt of the ācārya and the others, either as supplementary to the duty of service or independently:
+</details>
+
 <details><summary>सर्वज्ञानारायणः (मन्वर्थनिबन्धः)</summary>
 
 अत्र प्रसंगेन पुरुषार्थंनिरूपयति धर्मार्थाविति । धर्मार्थयोरेव प्रयत्नसंभवात् । धर्मस्याप्यर्थद्वारा कामहेतुत्वेनैवोपायेद्वंत्वं । तेन कामस्ततः साक्षात् न हेतुरर्थश्च हेतुरित्यन्ये धर्मस्य सर्वमूलत्वान् धर्मएवेत्यन्ये । इह लोकेर्थएव कामहेतुतया श्रेयानित्यन्ये स्वमतमाह । त्रिवर्गैति । अन्योन्यवादिकथितयुक्तिभिम्रयाणांपुरुषार्था नांवर्गः समूहः श्रेयः मोक्षार्थिनोविरलप्रचारत्वेनात्रमोक्षोनगणितः ।
@@ -7764,6 +8172,11 @@ Mother and the Ācārya;—one should ever attend upon these;—one should do wh
 <details><summary>भारुचिः</summary>
 
 ब्रह्मचारिणाम् उपदिष्टो ऽप्य् अयं धर्मः सामर्थ्याद् इतरेषाम् अपि द्रष्टव्यः । तथा च लिङ्गानि वक्ष्यति । नावमन्तव्या इत्य् अस्य विधेः स्तुत्यर्थम् इदम् आरभ्यते । यस्मात् (?) ।
+</details>
+
+<details><summary>भारुचिः (En - GPT 6.2 Sol.)</summary>
+
+Though this duty is taught for the brahmacārins, from its force it is to be understood also for others. He will state indications of this. The following is undertaken to commend the injunction, “They should not be treated with contempt.” Because:
 </details>
 
 <details><summary>राघवानन्दः (मन्वर्थचन्द्रिका)</summary>
@@ -7936,6 +8349,11 @@ See Comparative notes for [Verse 2.225].
 न केवलं नावमन्तव्या प्रियं तेषाम् अपरं कर्तव्यम् । प्रियग्रहणं च हितदर्शनार्थम् अस्य स्तुतिर् उत्तरत्र श्लोकार्थः ।
 </details>
 
+<details><summary>भारुचिः (En - GPT 6.2 Sol.)</summary>
+
+In the act of bringing into being, and in preservation and growth [the following construction is corrupt], these occur through the suffering of the mother and father. Likewise, because of the suffering undergone by the ācārya in instructing the pupil, even though he is not mentioned here he is included because of the similarity of the act, and because he is under consideration. [The last expression concerning the brother is damaged.] And because this is so:
+</details>
+
 <details><summary>सर्वज्ञानारायणः (मन्वर्थनिबन्धः)</summary>
 
 प्रत्युपकारार्थबुद्ध्यापि मातापित्रोरतिशयेन हितंकार्यमित्याह यमिति । संभवे जन्मनिसति । तत्पोषणादिना निष्कृतिः कृतप्रकृतिः ।
@@ -8025,6 +8443,17 @@ See Comparative notes for [Verse 2.225].
 <details><summary>भारुचिः</summary>
 
 यत एतद् एवं कर्तव्यं नान्यद् इत्य् अर्थवादः (?) । किं च तेषां प्रियं शुश्रूषा । यद् अयम् आह
+</details>
+
+<details><summary>भारुचिः (En - GPT 6.2 Sol.)</summary>
+
+Not only should they not be treated with contempt; besides this, he should do what pleases them. The mention of the pleasing serves to indicate the beneficial. The latter part of the verse is the commendation of this:
+
+तेष्व् एव त्रिषु तुष्टेषु तपः सर्वं समाप्यते ॥ २.२२८ ॥
+
+When those three are satisfied, all austerity is accomplished.
+
+This is an explanatory commendation to show that this is to be done above all else [uncertain]. And what is pleasing to them is service. For he says:
 </details>
 
 <details><summary>सर्वज्ञानारायणः (मन्वर्थनिबन्धः)</summary>
@@ -8127,6 +8556,11 @@ nothing until permitted by them.’
 स्मृतिमात्रम् एतन् न त्व् अन्यधर्माचारप्रतिषेधः, तदुपदेशसामर्थ्यात् । यतश् चैतति –
 </details>
 
+<details><summary>भारुचिः (En - GPT 6.2 Sol.)</summary>
+
+This is merely a statement of Smṛti [in praise of service], not a prohibition of the practice of another dharma, because of the force of the scriptural teaching of such duties. And because this is so:
+</details>
+
 <details><summary>सर्वज्ञानारायणः (मन्वर्थनिबन्धः)</summary>
 
 यतस्तच्छुश्रूषया परंतपतस्तेषांशुश्रूषाया असंभवएव तैरनुज्ञातोन्वंधर्मंकुर्यात् ।
@@ -8220,6 +8654,13 @@ This verse is quoted in *Smṛticandrikā* (Saṃskāra, P. 95).
 एवं च सति ।
 </details>
 
+<details><summary>भारुचिः (En - GPT 6.2 Sol.)</summary>
+
+This assignment of the fires is on account of some resemblance. [The following transition, “to prohibit that,” is uncertain.]
+
+[Editorial note: Verses 2.231–241 occur after verse 2.125 in the manuscript; the transcript supplies them here in their numbered sequence.]
+</details>
+
 <details><summary>सर्वज्ञानारायणः (मन्वर्थनिबन्धः)</summary>
 
 त्रयोलोकाः पृथिव्यंतरिक्षब्रह्मलोकाः आश्रमाः ब्रह्मचर्यगार्हस्थ्यवानप्रस्थाख्याः । तत्पालनतुल्यफलत्वात् तच्छुश्रूषायाः एवंवेदत्वामित्वोपचारस्तदध्ययन तदाधानलभ्यकर्मफलस्यैतच्छुश्रूषयासिद्धेः ।
@@ -8304,6 +8745,11 @@ Dakṣiṇāgni; and the Teacher, the Āhavanīya.’
 **पिता वै गार्हपतो ऽग्निर्** इति । गार्हपत्याद् हविषां सम्भवः, अस्य च पितुः सकाशात् । दक्षिनाग्नेश् च गुणत्वम्, मातुश् च पितृपरतन्त्रत्वम् । आहवनीयस्य यागनिर्वर्तक्त्वं प्राधान्यम् । आचार्यस्याप्य् अखिलपुरुषार्थकारित्वात् प्राधान्यम् इत्य् एव । किञ्चित् सामान्यम् आश्रित्यायम् एषां अग्निव्यपदेशः । अग्निभ्यश्चैषाम् उपकरोति **साग्नित्रेता **त्राणार्थम् इव गुरुतरेति । अयम् अप्य् अर्थवादः ॥ २.२३१ ॥
 </details>
 
+<details><summary>भारुचिः (En - GPT 6.2 Sol.)</summary>
+
+And this being so:
+</details>
+
 <details><summary>सर्वज्ञानारायणः (मन्वर्थनिबन्धः)</summary>
 
 अत्र त्रयोग्नयैत्येतत्प्रपञ्चयति पितेति । गार्हपत्यः प्राथमिकत्वात् दक्षिणाग्निः पित्राचा र्यापेक्ष्याल्पोपयोगात् आहवनीयो बहूपयोगत्वात् सैषामित्रेता अन्यस्यास्त्रेतायागरीयसीमान्यतमा ।
@@ -8376,6 +8822,11 @@ order—‘*Pitṛvṛttyā imam lokam mātṛvṛttyā tathāparam*.’)
 <details><summary>भारुचिः</summary>
 
 अयं पुनर् लोके विभागः किञ्चित् सामान्याद् एव स्तुत्यतिशयार्थः ।
+</details>
+
+<details><summary>भारुचिः (En - GPT 6.2 Sol.)</summary>
+
+Again, this apportionment of the worlds is merely on account of some resemblance, to convey emphatic praise:
 </details>
 
 <details><summary>राघवानन्दः (मन्वर्थचन्द्रिका)</summary>
@@ -8468,6 +8919,11 @@ be Śiva.’
 एवं च श्रद्दधानस्य (?) ।
 </details>
 
+<details><summary>भारुचिः (En - GPT 6.2 Sol.)</summary>
+
+And thus for one who has faith [uncertain]:
+</details>
+
 <details><summary>सर्वज्ञानारायणः (मन्वर्थनिबन्धः)</summary>
 
 अप्रमाद्यन्नप्रमत्तः शुश्रूषमाणः । गृही गृहस्थः । अपीत्यध्याहार्यम् ।
@@ -8550,6 +9006,11 @@ This verse is quoted in *Parāśaramādhava* (Ācāra, p. 336) along with verse 
 अन्यक्रिया नैष्फल्याभिधानम् इदं विधिस्तुत्यर्थम् उपदेशसामर्थाद् इत्य् उक्तम् । तथा च ।
 </details>
 
+<details><summary>भारुचिः (En - GPT 6.2 Sol.)</summary>
+
+The statement that other acts are fruitless is intended to praise the injunction, as has been said, because of the force of the instructions prescribing those acts. Accordingly:
+</details>
+
 <details><summary>सर्वज्ञानारायणः (मन्वर्थनिबन्धः)</summary>
 
 सर्वेधर्मा यागाद्याः । आदृताः आदरेण कृताः । अफला अल्पफलाः ।
@@ -8625,6 +9086,11 @@ what is agreeable and beneficial to them;—he should do nothing without their p
 <details><summary>भारुचिः</summary>
 
 किं चान्यत् ।
+</details>
+
+<details><summary>भारुचिः (En - GPT 6.2 Sol.)</summary>
+
+And another matter:
 </details>
 
 <details><summary>सर्वज्ञानारायणः (मन्वर्थनिबन्धः)</summary>
@@ -8733,6 +9199,11 @@ anything until permitted by them.’
 यस्मात् –
 </details>
 
+<details><summary>भारुचिः (En - GPT 6.2 Sol.)</summary>
+
+Because:
+</details>
+
 <details><summary>सर्वज्ञानारायणः (मन्वर्थनिबन्धः)</summary>
 
 तेषा मनुपरोधेन दुःखजननैन पारत्र्यंपरलोकार्थंनिवेदयेत् तेभ्यःएतत्फलं तेषामस्त्विति मनसा वचनेन च कर्मणा हस्तोदकादिदानेन निवेदयेत् । यद्वा मनोवचनकर्मभिर्यदाचरेदित्यन्वयः । परसंबन्धस्य तथैव सिद्धेः । न त्वत्र निवेदनं ज्ञापनमात्रम् । यत्किंचिद्धर्मसंयुक्तमाचरामि युधिष्ठिर । मातापित्रोर्गुरोश्चैव तत्सर्वंविसृजाम्यहम् ॥ इतीतिहासे दर्शनात् ।
@@ -8811,6 +9282,11 @@ This verse is quoted in *Smṛticandrikā* (Saṃskāra, p. 95).
 <details><summary>भारुचिः</summary>
 
 स्तुतिपरम् एतत् । किं चान्यत् । पूर्वत्रोक्तं ब्रह्मचारिणो ब्राह्मणस्याध्ययनं तत् पुनर् उक्तव्यतिरेकेण क्षत्रियवैश्याभ्याम् अप्राप्तं तद् विधीयते ।
+</details>
+
+<details><summary>भारुचिः (En - GPT 6.2 Sol.)</summary>
+
+This is intended as praise. And another matter: study by the brahmacārin from a Brāhmaṇa has previously been stated; study from a Kṣatriya or Vaiśya besides the stated case has not been established. That is now prescribed.
 </details>
 
 <details><summary>सर्वज्ञानारायणः (मन्वर्थनिबन्धः)</summary>

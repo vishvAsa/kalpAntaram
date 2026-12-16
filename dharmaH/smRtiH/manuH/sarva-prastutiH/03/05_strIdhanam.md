@@ -70,6 +70,11 @@ to the girl’s guardian has been prescribed with a view to securing a special e
 आसुरस्य् वैकल्पिकशुल्कग्रहणप्रतिषेधो ऽयम् ।
 </details>
 
+<details><summary>भारुचिः (En - GPT 6.2 Sol.)</summary>
+
+This is a prohibition of the optional acceptance of the bride-price in the Āsura form.
+</details>
+
 <details><summary>सर्वज्ञानारायणः (मन्वर्थनिबन्धः)</summary>
 
 लोभेन लोभात् । नत्वार्थधर्मबुद्ध्या ।
@@ -157,6 +162,11 @@ This verse is quoted in *Vīramitrodaya* (Saṃskāra, p. 851), which deduces fr
 <details><summary>भारुचिः</summary>
 
 तत्सम्बन्धा(द्धा?)नाम् पै दोषः स्यात् किं पुनः पितुर् इति शुल्कस्याग्रहणस्तुतिर् इयं ग्रहणनिदायै । तस्माच् च स्तुत्यर्थाद् अपि बन्धुग्रहणाद् इदं विज्ञायते बन्धिभिर् अपि न किञ्चिद् उपजीव्यम् ।
+</details>
+
+<details><summary>भारुचिः (En - GPT 6.2 Sol.)</summary>
+
+Even those related to her would incur a fault; how much more her father! This is praise of not accepting a bride-price by condemnation of accepting it. From the mention of relatives, even though its purpose is commendation, it is understood that the relatives also are not to subsist on anything belonging to her.
 </details>
 
 <details><summary>सर्वज्ञानारायणः (मन्वर्थनिबन्धः)</summary>
@@ -256,7 +266,7 @@ hundred cows is made, it is known as *selling*.’ *Apastamba-Dharmasūtra* (2.1
 (२)[^65] मेधातिथिस्तु पूर्वापरविरोधोपन्यासनिरासमेव न कृतवान् \।
 तस्मादस्माभिरित्थं व्याख्यायते - आर्षे विवाहे गोमिथुनं शुल्कमुत्कोवरूपमिति केचिदाचार्या वइन्ति \। मनोस्तु मतं नेदम्, शास्त्रनियमितजातिसंख्याकं ग्रहणं न शुल्करूपम् । शुल्कत्वे मुल्याल्पत्वमहत्त्वे अनुपयोगिनी, विक्रय एव तदा स्यात् । किन्त्वार्षविवाहसम्पत्त्यै अवश्यकर्तव्ययागादिसिद्वये कन्यायै वा दातुं शास्त्रीयं धर्मार्थमेव गृह्यते । अत एवार्षलक्षणश्लोके "वरादादाय धर्मतः" (म. स्मृ. ३ / २९) इति । धर्मतो धर्मार्थमिति तस्यार्थः । भोगलोभेन तु धनग्रहणं शुल्करूपमशास्त्रीयम् । अत एव “गृह्णन् शुल्कं हि लोभेन" (म.स्मृ. ३ / ५१) इति निन्दामुक्तवान् । तस्मात्पौर्वा-
 
-[^65]: "स्त्रीगवी च पुंगवश्च गोमिथुनम् । केचिदाहुरेतदादेयमिति । मनोस्तु मतं मृषैव तत्, मिथ्या-‘नादेयमित्यर्थः । अल्पोऽप्येवम् अल्पसाधनोऽल्पः एवं महान्भवति तावानेत्र विक्रयः ।"
+[^65]: "स्त्रीगवी च पुंगवश्च गोमिथुनम् । केचिदाहुरेतदादेयमिति । मनोस्तु मतं मृषैव तत्, मिथ्या-ऽनादेयमित्यर्थः । अल्पोऽप्येवम् अल्पसाधनोऽल्पः एवं महान्भवति तावानेत्र विक्रयः ।"
 
 पर्यपर्यालोचनादाप धर्मार्थं गोमिथुनं ग्राह्यं न तु भोगार्थमिति मनुना स्वमतमनुवर्णितम् ॥५३॥
 </details>
@@ -269,6 +279,11 @@ hundred cows is made, it is known as *selling*.’ *Apastamba-Dharmasūtra* (2.1
 <details><summary>भारुचिः</summary>
 
 इयम् अपरा ग्रहणे स्तुत्यर्था । ग्रहणनिदायाम् ।
+</details>
+
+<details><summary>भारुचिः (En - GPT 6.2 Sol.)</summary>
+
+This is another commendation [of abstention] through blame of acceptance [damaged wording].
 </details>
 
 <details><summary>राघवानन्दः (मन्वर्थचन्द्रिका)</summary>
@@ -368,6 +383,11 @@ ancient lore quote the words of Prācetasa to the effect that in cases where the
 अन्तरोपदिष्टस्य कन्याधानग्रहणोपायस्तुतिर् इयम् । तस्माद् एव तद्धनं ग्रहीतव्यं निरुपधेन कन्यार्थम् । येन -
 </details>
 
+<details><summary>भारुचिः (En - GPT 6.2 Sol.)</summary>
+
+Since there are different cases, when the bride-price is taken exclusively for the girl's sake, [there is no] fault, because of the subsequent giving of it [the negation appears to be missing or the clause is otherwise damaged].
+</details>
+
 <details><summary>सर्वज्ञानारायणः (मन्वर्थनिबन्धः)</summary>
 
 यदात्वार्षे कन्यायै गोमिथुनंतथाअनुरागोत्पत्त्यर्थंकन्यायै भूषणादि स्वेच्छया विवाहात्प्रागेव वरोददाति ज्ञातयस्तु वित्तंन गृह्णन्ति तदा ज्ञातीनांविक्रयदोषोनास्ति । यावता कुमारीणांपूजाथैतद्दानंतथाआनृशंस्यंकरुणारूपंतद्वित्तदानंवरेण स्वेच्छया कृतमतोज्ञातीनांनदोषकरमित्यर्थः । यद्वा यत्राददतेतत्कुमारीणां पूजनमानृशंस्यं करुणाप्रवृत्तिजन्यपुण्यहेतुश्चेति व्याख्यातं । आसुरस्तु विवाहः कन्यायाअलंकारस्य विवाहात्पूर्वदाने भवत्येव तल्लक्षणयोगादितिग्राह्यम् ।
@@ -465,6 +485,11 @@ fondled by their fathers, brothers, fathers-in-law and brothers-in-law—if thes
 **पितृभिर्** इति । पितृभ्रातृभर्तृभिः बह्वीं सम्पदम् आप्तुकामैः स्त्रियः **पूज्याः **अलङ्कर्तव्याश् च ॥ ३.५५ ॥
 </details>
 
+<details><summary>भारुचिः (En - GPT 6.2 Sol.)</summary>
+
+This is praise of the means of taking the gift for the daughter which has just been taught. Hence the property should be received without deceit, for the sake of the daughter alone. Because:
+</details>
+
 <details><summary>सर्वज्ञानारायणः (मन्वर्थनिबन्धः)</summary>
 
 अर्हणस्यकर्तव्यतांप्रपञ्चयति पितृभिरिति । कन्याव्यक्तिभेदापेक्षयाबहुवचनम् । पूज्याः सम्मानादिना ।
@@ -558,6 +583,11 @@ and fondled; where women are honoured, there the gods rejoice; where they are no
 श्वशुरज्ञातिभिः ।
 </details>
 
+<details><summary>भारुचिः (En - GPT 6.2 Sol.)</summary>
+
+And this is another condemnation of transgressing the prescribed means.
+</details>
+
 <details><summary>सर्वज्ञानारायणः (मन्वर्थनिबन्धः)</summary>
 
 अफलाः मन्दफलाः ।
@@ -625,6 +655,15 @@ family becomes doomed.’
 <details><summary>गोविन्दराजः</summary>
 
 **शोचन्तीति** । यस्मिन् कुले नवोढा दुहितृस्तुषाद्याः सशोका भवन्ति तत् कुलं क्षिप्रम् एव **विनश्यति **। **यत्र **पुनर्** एता **शोकार्ता न भवन्ति तत् सर्वकालं वृद्धिम् एति ॥ ३.५७ ॥
+</details>
+
+<details><summary>भारुचिः (En - GPT 6.2 Sol.)</summary>
+
+[Whereas] they are favoured by the wealth intended for adorning them:
+
+न शोचन्ति तु यत्रैता वर्धते तद् धि सर्वदा ॥ ३.५७ ॥
+
+Where these women do not grieve, that family always prospers.
 </details>
 
 <details><summary>सर्वज्ञानारायणः (मन्वर्थनिबन्धः)</summary>
@@ -710,6 +749,17 @@ down by malignant spirits; such houses neither shine nor prosper; and they are d
 तद् असंस्कारवर्धनेन ।
 </details>
 
+<details><summary>भारुचिः (En - GPT 6.2 Sol.)</summary>
+
+That is, not honoured by their father-in-law and kinsmen,
+
+तानि कृत्याहतानीव विनश्यन्ति समन्ततः ॥ ३.५८ ॥
+
+perish altogether as if struck down by a destructive magical rite.
+
+Through increase of the lack of proper care for them [wording uncertain].
+</details>
+
 <details><summary>सर्वज्ञानारायणः (मन्वर्थनिबन्धः)</summary>
 
 गेहानि स्थानानि ।
@@ -793,6 +843,11 @@ they should be respected by the man desiring his own welfare; when loved and fon
 दानात् प्रीतिर् भवति कन्यायाः । भर्तुश् च सालङ्कारायां भार्यायाम् । एवं च सति –
 </details>
 
+<details><summary>भारुचिः (En - GPT 6.2 Sol.)</summary>
+
+By the word “and,” this should be done especially at marriages also. How may the following condition arise?
+</details>
+
 <details><summary>सर्वज्ञानारायणः (मन्वर्थनिबन्धः)</summary>
 
 उत्सवेषु विवाहादिषु । सत्कारेण वाचिकप्रशंसया । सत्कारेष्विति पाठे इतरेषां समाने प्रकृतैत्यर्थः ।
@@ -868,6 +923,17 @@ This verse is quoted in *Vivādaratnākara* (p. 421);—and in
 
 परस्परचिन्तानुप्रवेशेन जायापत्योर् यथा –
 </details>
+
+<details><summary>भारुचिः (En - GPT 6.2 Sol.)</summary>
+
+From giving, affection arises in the girl, and in the husband toward his wife when she is adorned. This being so:
+
+यस्मिन्न् एव कुले नित्यं कल्याणं तत्र वै ध्रुवम् ॥ ३.६० ॥
+
+In the family in which this is always the case, welfare is indeed assured.
+
+Through husband and wife entering into one another's concerns, as follows:
+</details>
 </details>
 </div>
 
@@ -934,6 +1000,11 @@ Parva.\]
 <details><summary>भारुचिः</summary>
 
 या **स्त्री न रोचेत** सालङ्कारतया नियतम् असौ भर्तारं न प्रमोदयति । **अप्रमोदाच्** च **प्रजनन**हानिः । अतो ऽपरस्य मनश्चक्षुर्निबन्धनी । कन्यालङ्कारस्तुतिर् एवं दानालङ्कारादिभिर् भवत्य् अपरिहार्योपमार्थः । अनुपकारिष्व् अरुचिर् जायत इति । तस्मात् प्रयत्न आस्थेयस् तया सहाग्निहोत्रादिष्व् अरुचिर् मा भूद् इति । अभिमत(?)विवाहसुतिर् इयं तत्सम्बन्धेनेदम् अधुनोच्यत् ।
+</details>
+
+<details><summary>भारुचिः (En - GPT 6.2 Sol.)</summary>
+
+A woman who is not pleasing through being adorned does not, as a rule, delight her husband. From lack of delight there is impairment of procreation. Hence [she should] attract the other's mind and sight [uncertain]. Thus by gifts, ornaments and the like there is commendation of adorning the girl; [the next expression is damaged]. Disinclination arises toward those who do not confer benefits. Therefore effort should be made so that there may not arise disinclination toward her in Agnihotra and the like which are performed with her. This is praise of the desired form of marriage. In connection with it the following is now stated:
 </details>
 
 <details><summary>सर्वज्ञानारायणः (मन्वर्थनिबन्धः)</summary>
@@ -1314,6 +1385,11 @@ See Comparative notes for [Verse 3.64].
 <details><summary>भारुचिः</summary>
 
 चत्वारः श्लोकाः कुलसंरक्षणनियमार्थाः । एषाम् अतिक्रमे कुलसंरक्षणनियमो ऽप्य् अतिक्रन्तो भवतीत्य् अत्र एषां पुनः प्रतिषेधः । "**मन्त्रतस् तु समृद्धानि**" इत्य् अत्र मन्त्रग्रहणं निदर्शनार्थं क्रियादीनाम् अपि द्रष्टव्यम् । एवं च मन्त्रादिभिः समृद्धानीति व्याख्येयम् । अत्राप्य् एष एव न्यायः । अथ "**यानि हीनानि मन्त्रतः**" (६५) इत्य् अत्राप्य् एष एव न्यायः । अथ वा विवाहनियमस्तुतिप्रकरणाद् इतरेषां क्रियालोपादीनां कुविवाहानां (?) यथा **क्रियालोपादिभिः** **कुलान्य् अकुलतां यान्त्य्** एवं कुविवाहानां यथा **क्रियालोपादिभिः** "**कुलान्य् अकुलतां यान्ति**" (६५) एवं **कुविवाहैर्** अपि । तस्मात् तं नियमशास्त्रविहितम् आदरणीयम् इत्य् अयं प्रकरणार्थः । कृतोद्वाहस्येदानीं क्रम उअदिश्यते । यदि –
+</details>
+
+<details><summary>भारुचिः (En - GPT 6.2 Sol.)</summary>
+
+The four verses [3.63–66] have the purpose of a rule for preservation of the family. When these rules are transgressed, the rule concerning preservation of the family is also transgressed; hence the prohibition is repeated here. In “But prosperous in mantras,” the mention of mantras is to be understood as illustrative also of rites and the like. Thus it should be explained as “prosperous in mantras and the like.” This very same principle applies here also, or in “Those deficient in mantras” (3.65) also. Alternatively, from the context praising the restrictions concerning marriage, the other things beginning with omission of rites are illustrations with reference to bad marriages: just as through omission of rites and the like families cease to have the standing of families, so also through bad marriages. Therefore the rule prescribed by the śāstra should be respected. This is the meaning of the section. The order for one who has married is now taught:
 </details>
 
 <details><summary>सर्वज्ञानारायणः (मन्वर्थनिबन्धः)</summary>

@@ -82,6 +82,11 @@ grand-father and the year the great-grandfather of the people.’
 यस्माद् वस्वादयः पित्रादयः स्मर्यन्ते । तस्मात् पित्रादीन् अनुपेक्ष्यैव श्राद्धं देयं नित्यार्थम् इदम् । न पितृद्वेषिभिर् न वर्तयितव्यम् । यस्माद् "देवा ह्य् एते पितृनामानः" इति स्मर्यन्ते । अथ वा अविज्ञातपित्रादीनाम् अभिष्यजमानैर् (अभिधीयमानैर्?) वस्वादिशब्देन पित्र्यम् अनुष्ठेयम् उदकदानादि ।
 </details>
 
+<details><summary>भारुचिः (En - GPT 6.2 Sol.)</summary>
+
+Since the Vasus and the others are remembered as the father and the other ancestors, śrāddha is to be given without disregarding the father and the others. This concerns its obligatory character. It is not to be omitted by those who dislike their fathers, for it is remembered, देवा ह्य् एते पितृनामानः, “These are indeed deities bearing the name of ancestors.” Or the ancestral rite, such as the offering of water, is to be performed by those who do not know their fathers and the other ancestors, designating them by the words Vasu and so forth. [The reading of the word for 'designating' is conjectural.]
+</details>
+
 <details><summary>रामचन्द्रः (मनुभावार्थचन्द्रिका)</summary>
 
 पितृपितामहप्रपितामहान् वसुरुद्रादित्यस्वरूपान् वदन्ति । एषाश्रुतिः सनातनी । तद्यथा हेपितःवसुरूप हे पितामह रुद्ररूप हेप्रपितामह आदित्यरूप ।
@@ -186,6 +191,11 @@ Manu\].—‘The remnant of sacrifices is *amṛta*; and the eating of this is e
 <details><summary>भारुचिः</summary>
 
 अधिकृतकर्मानुष्ठानस्तुतिपरम् एतन् नापूर्वविध्यर्थम् ।
+</details>
+
+<details><summary>भारुचिः (En - GPT 6.2 Sol.)</summary>
+
+This is intended to praise the performance of the prescribed rite, not to prescribe a new act.
 </details>
 
 <details><summary>सर्वज्ञानारायणः (मन्वर्थनिबन्धः)</summary>
@@ -300,6 +310,21 @@ End of Discourse III.
 श्री श्री ॐ (नन्दिनागरीलिप्या लिखितम् एतत्)
 
 **मनुशास्त्रविवरणम्**
+</details>
+
+<details><summary>भारुचिः (En - GPT 6.2 Sol.)</summary>
+
+This is a conclusion and also an introductory verse. Since the means of livelihood beginning with ṛta will be enumerated, the expression “foremost of the twice-born” refers to the Brāhmaṇa alone.
+
+**Colophon:**
+
+इति श्लघ्यस्मृतिसायुज्याचार्यगुरोर् अनर्तीयस्य कृतौ मनुशास्त्रविवरणे तृतीयो ऽध्यायः ।
+
+Thus ends the third chapter of the Manuśāstravivaraṇa, the composition of the teacher from Anarta, the preceptor united with the esteemed Smṛti. [The precise construction of the honorific in the colophon is uncertain.]
+
+श्री श्री ओम्
+
+Śrī, Śrī, Om. [The transcript notes that this is written in Nandināgarī script.]
 </details>
 
 <details><summary>सर्वज्ञानारायणः (मन्वर्थनिबन्धः)</summary>

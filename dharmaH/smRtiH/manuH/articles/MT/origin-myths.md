@@ -118,6 +118,11 @@ It is refreshing to find Medhātithi regarding this account of the castes issuin
 **विवृद्धिं** वृष्टिबाहुल्यं वा । एतच् चोभयं कर्मतः । कर्म च दृष्टादृष्टं ब्राह्मणादिसंश्रितम् । यतो ऽयमोतराधर्य्य(मुत्तराधर्य?)विवक्षयोपकारविशेषप्रदर्शनसम्बन्धेन वा मुखादिष्व् अग्न्यादिसम्बन्धापेक्षया वा मुखादिकर्मयोगाद् वा तत्प्रभावो गुणप्रवृत्त्योच्यते । वर्णानां तथा च कृत्वा मिथुनसम्प्रयोगद्वारेणेमां सृष्टिम् आचक्षते ।
 </details>
 
+<details><summary>भारुचिः (En - GPT 6.2 Sol.)</summary>
+
+Prosperity means growth or abundance of rain. Both arise from karma. Karma is of the visible and invisible kinds and is dependent upon Brāhmaṇas and the other varṇas. Therefore their origin from the mouth and the other parts is expressed figuratively, with the intention of showing their relative higher and lower status, or with reference to the particular assistance they render, or with regard to the connection of Agni and the others with the mouth and other parts, or because of the association with the functions of the mouth and the other parts. [The reading concerning the relation between the higher and lower is reconstructed from the proposed variant.] Having described the varṇas in this way, the text states the creation that occurs through the union of a pair.
+</details>
+
 <details><summary>सर्वज्ञानारायणः (मन्वर्थनिबन्धः)</summary>
 
 लोकानामिति । मुखादिना मुखेन होमादिना ब्राह्मणं क्षत्रेण रक्षेयेत्यादिक्रियाभि स्तैस्तैर्वर्णैर्लोकरक्षणसंवर्तनार्थम् ।
@@ -195,6 +200,11 @@ The ‘Virāṭ’ whose birth is here described is, according to some, the same
 <details><summary>भारुचिः</summary>
 
 बहूपकारसम्बन्धा धर्मापत्यधनेषु चा (वा) । विभागं नार्या स्वदेहार्धवादो गुणवाद् इति वृत्तानुकथनं वेदं यद्य् आगमोपपत्तिभ्याम् अविरुद्धवंसोपरं(?) नार्या सह विराजं दीप्तिमन्तम् आत्मविधम् एवासृजत् ।
+</details>
+
+<details><summary>भारुचिः (En - GPT 6.2 Sol.)</summary>
+
+The woman is connected with much assistance in regard to dharma, offspring and property. The account of the division and of the woman being half of his own body is a figurative statement. If this recounting of an event is not contrary to revelation and reasoning [the following wording is corrupt], he created with the woman Virāj, the radiant one, of his own kind.
 </details>
 
 <details><summary>सर्वज्ञानारायणः (मन्वर्थनिबन्धः)</summary>
@@ -328,6 +338,11 @@ said in the Bhāṣya on verse 5, to the effect that ‘the process of creation 
 येनायं सर्वलोकोत्पादयिता आगमोपपत्तिभ्याम् उक्तो नेतरः  
 एवम् अस्यै वात्मेच्छया स्वशरीरग्रहणसामर्थ्यं संसार्यात्मनाम् ।  
 एताम् एवं च यथोपदिष्टाम् अधुना प्रक्रियां नामधेयेन समर्थयति ॥
+</details>
+
+<details><summary>भारुचिः (En - GPT 6.2 Sol.)</summary>
+
+That seed, through the transformation of the waters according to the will of Prajāpati, in due succession became an egg. “Golden” means like gold. A word denoting the quality of a thing used as a comparison conveys the meaning of a secondary suffix even without that suffix. Examples are the yellow, turmeric-like feet of a cock and the reddish-brown ears of an ass. It has the sense of a comparison. Because of association with the waters and the absence of contraction [reading uncertain], it is described as like gold, or because of its purity, for it has the brilliance of the thousand-rayed sun. For this reason also it is called golden. Or the statement is made on the view that [gold] has accumulated [reading uncertain]. “In which Brahmā himself was born” means he was born according to his own intention, not through another's will like other selves. [The clause concerning the prior production of his body is damaged.] Hence the text says “the grandfather of all worlds.” It is this one who, on the authority of revelation and reasoning, has been declared the producer of all worlds, not another. Thus it is he alone who has the capacity of assuming his own body at will, unlike transmigrating selves [conjectural construction]. The process described in this way is now supported by the explanation of his name.
 </details>
 
 <details><summary>सर्वज्ञानारायणः (मन्वर्थनिबन्धः)</summary>
@@ -567,6 +582,44 @@ As a Vedāntin, Sāyaṇa identifies *tamas* with *māyā* \|
 अथ वा **आसीद् इदं** जगत् । केन प्रकारेण । तद् दर्शयति । **तमोभूतम्** अनभिव्यक्तविशेषम् अतश् चा**प्रज्ञातं** प्रत्यक्षतो ऽनु (ऽथ) वा केन प्रकारेण यथेदम् आसीद् इति । न चातीतविषयं प्रत्यक्षं सूक्ष्मार्थं विषयं वा अनुमानेन तर्हि भविष्यतीत्य् अत आह- **अलक्षणम्** । लक्ष्यते येन तल्लक्षणम् । नास्य लक्षणं विद्यते तद् इदम् अलक्षणं दृष्टलिङ्गानुमानप्रतिषेधः । सामान्यतोदृष्टं तर्हि भविष्यतीत्य् अत आह- **अप्रतर्क्यम्** । सामान्यतोदृष्टाद् अप्य् अनुमानात् तथेदं तर्कयितुम् अशक्यं यथेदम् आसीद् इतीदम् अयुक्तं येन शक्यते भावो धर्मान्तरयुक्तः पूर्वधर्मेणैवम् आसीद् इत्य् अनुमातुं यथा तथा जगद् अप्य् एवं स्याद् इति । सत्यम् एतद् एवं सौक्ष्म्यातिशयप्रदर्शनपरत्वे तत(तद)प्रतर्क्यप्रत्याख्यानम् । आगमस्तुतिपरं च । आगमो यः स्तुत्यर्थापेतम् । नन्व् अयम् "**आसीद् इदं तमोभूतम्**" इत्य् अतीतावस्था प्रतिपादको जगतो यतश् चैतद् एव मतं अविज्ञेयम् । तथा जगदागमान्त (?) प्रमाणान्तरतः । कुतस् तर्हि तद् विज्ञातुं शक्यम् । आगमाद् इत्य् उक्तम् । सैषागमप्रमाणस्तुतिः । एवं च यत्रागमा (ये आगमा) भावम् अपि वर्णयन्ति ते पूर्वापरविरुद्धं वर्णर्तयन्तो (वर्णयन्तो?) न प्रमाणीभवन्ति । कथम् । "आसीद् इदं तमोभूतम्" इति वा(चा)चक्षते आगमप्रतिषेधं च कुर्वन्तीति न युक्तम् । इदानीम् आगमोपदिष्टम् अर्थं दृष्टान्तेन प्रतिपादयति- **प्रसुप्तम् इव सर्वतः** । अनेन हि जागत्स्वप्नवृत्तिः (वृत्तीः) परित्यज्य पुरुषस्य सुषुप्तावस्थोच्यते दृष्टान्तत्वेन । यथायं पुरुषो यस्याम् अस्वस्थायां वर्तमानो निःसम्बोधत्वे क्लेशप्रत्यस्तम् इति विशेषतया शान्त एवम् इदम् । जगद् अस्याम् अवस्थायाम् अव्यक्तः व्यत्यस्तम् इति विशेषतया शान्तम् इति । अयम् उपमार्थः । प्रसुप्तम् इवेत्य् अस्य सर्वत इति । न एकदेशविकारो ऽन्तरा प्रलयः । किं तर्हि । कृत्स्नस्य जगतो महाप्रलयाद् ऊर्ध्वम् अव्याकृताख्य एवं च प्रविभक्तपदार्थस्य शोकस्य ये समानार्थपदत्वम् आहुस् ते असंस्कृतप्रज्ञतया शास्त्रद्वेषाद् वा । समानार्थत्वे ऽपि वा सत्य् एतद् उच्यते । अनुवादो ऽयं न पुनरुक्तः । कः पुनर् अनयोर् विशेषः । शब्दाभ्याससमाने ऽर्थवद् अभ्यासो ऽनुवादः । गमनोपदेशवद् अनर्थकं तु पुनरुक्तः शब्दाभ्याससामान्ये ऽपि । यद्य् एवं को ऽत्राभ्यासार्थः । सौक्ष्ंयातिशयप्रदर्शनम् अव्यक्तस्य कथम्भूतविशेषाख्यः अविशेषास् तन्मात्राख्याः सूक्ष्मास् तेभ्यो ऽप्य् अहङ्कारः सूक्ष्मतरः । अहङ्कारान् महान् । महतो ऽव्यक्तस्य निरतिश(र?)यसूक्ष्मत्वं प्रदर्शय(१ अक्ष् उन्च्लेअर्) च्छेत् मा (?) । "**आसीद् इदं तमोभूतम्**" इत्येवमादिदृष्टान्तस् तु लौकिको वचनीय इति ।
 </details>
 
+<details><summary>भारुचिः (En - GPT 6.2 Sol.)</summary>
+
+An objection is raised: this is inappropriate. One who has been questioned about dharma shows the unmanifest state of the world and relates its origin, continuance and dissolution, about which he has not been asked. The teaching of creation and the like should therefore not have been undertaken [reading damaged]; or not merely the exposition of the world, but the entire chapter [is inappropriate]. The śāstra, beginning with the second chapter, should be stated as the relevant answer to the question. Otherwise the teacher incurs the fault of neglecting his undertaking, because he does not answer what has been asked concerning dharma with the specified qualifications. Immediately after the question he expounds an unasked matter belonging to the Purāṇa-śāstra, namely the origin of the world and so forth, unrelated to it. To avoid this fault, the answer connected with the subject should immediately follow: “विद्वद्भिः सेवितः सद्भिः” — “Practised by the learned and the good” (2.1), and so on.
+
+To this we reply: this extensive account of the true nature of the origin and dissolution of the world is an arthavāda intended to explain the soundness of the śāstra. How so? The self is eternal and distinct from body, senses, mind, intellect and the like, and is an agent and an experiencer. Its saṃsāra, consisting of union with and separation from desired and undesired bodies, senses and objects, is described through the account of the origin of the world and the like. [The reading at the transition is uncertain.]
+
+एतदन्तास्तु गतयो ब्रह्माद्याः समुदाहृताः ।  
+घोरेऽस्मिन् भूतसंसारे नित्यं संततयायिनि ॥ १.५० ॥
+
+The courses of existence beginning with Brahmā and ending here have been described in this dreadful transmigration of beings, which proceeds continuously forever. [Reading एतदन्ताः adopted from the alternatives in the transcript.]
+
+All this is said to have dharma and adharma as its causes. Thus it will be said:
+
+एवम् एतैर् इदं सर्वं मन्नियोगान् महात्मभिः ।  
+यथाकर्म तपोयोगात् सृष्टं स्थावरजङ्गमम् ॥ १.४१ ॥
+
+Thus all this, moving and stationary, was created by these great-souled beings, at my command, according to their karma and through the power of austerity. (1.41)
+
+And in the twelfth chapter it will be stated that the production of the body and the like for a person is solely due to karma:
+
+एता दृष्ट्वास्य जीवस्य गतिं स्वेनैव चेतसा ।  
+धर्मतो ऽधर्मतश् चैव धर्मे दद्यात् सदा मनः ॥ १२.२३ ॥
+
+Having perceived with his own mind these courses of the living self resulting from dharma and adharma, one should always direct one's mind towards dharma. (12.23)
+
+The śāstra is the authority for acquiring and avoiding dharma and adharma respectively, the means to desired and undesired experiences. It is for the sake of establishing this [reading uncertain] that the creation of the world and other matters, taught in the Purāṇa-śāstra, are briefly recounted here for the śāstra's own purpose. Consequently, when the appropriateness of undertaking the śāstra has been established, its study, hearing and recitation become justified [the wording is damaged]: those who desire the highest good should study and hear it. As with a section explaining waking, dreaming and the like, even the passages occurring subsequently by association, such as the praise of the Brāhmaṇa, are to be understood as subordinate to that purpose. We shall show this accordingly. Thus the succession of verses beginning “This existed in darkness” (1.5), extending to the end of the chapter, is to be understood as intended to demonstrate the appropriateness of undertaking the śāstra, as in grammar and other sciences, and not as words uttered without consideration of their meaning, like those of a madman.
+
+The verse is now explained. It would not be proper to state the origin and other conditions of the world without first describing its unmanifest condition, which exists [as the underlying state] at all times. Therefore its unmanifest condition is first stated before these. “This world existed in a state of darkness.” In what manner was it in darkness? Like darkness, but not literally darkness or devoid of real existence. How then? The designation tamobhūta is obtained through the word tamas; owing to a similarity in [the absence of] distinct cognition, the world in that state is called dark. It is also unknown. Why? Because means of knowledge are absent. The text shows their absence: “without distinguishing marks” indicates the absence of perception; “beyond reasoning” the absence of inference; “unknowable” the absence of revelation [as a means available in that condition]. Non-existence might consequently be supposed on account of their absence; this the expression “as though entirely asleep” removes. We shall explain it.
+
+Alternatively, this world existed. In what manner? The text shows it: “in darkness,” that is, its particular forms were not manifested. It was consequently unknown by perception; or [the question is] in what manner it existed. Perception does not have a past or subtle object as its domain. Might it then be known through inference? The text therefore says “without distinguishing marks.” A mark is that by which something is known; it has no such mark, and is therefore alakṣaṇa. This denies inference from a directly observed sign. Might it then be known through inference based on general observation? The text therefore says “beyond reasoning.” Even by inference based on general observation it cannot be reasoned that this world existed in such and such a way.
+
+An objection: this is inappropriate, since it is possible to infer that an entity now endowed with another characteristic formerly existed with its previous characteristic; so too it may be inferred concerning the world. This is true. Yet the denial expressed by “beyond reasoning” is directed towards showing the extraordinary subtlety [of that state] and towards praising revelation. Revelation [following words uncertain]. But the very statement “This existed in darkness” establishes the past state of the world, and it is also held to be unknowable. So too the world [is unknowable] by means of knowledge other than revelation [conjectural reading]. From what then can it be known? From revelation, as already stated. This is a praise of revelation as a means of knowledge. Consequently, traditions which describe things in a manner inconsistent with their own preceding and subsequent statements are not authoritative. How? They declare “This existed in darkness” and at the same time deny revelation. This is not proper.
+
+Now the matter taught by revelation is conveyed by an example: “as though entirely asleep.” In this the state of a person's deep sleep, leaving aside the operations of waking and dreaming, is given as an example. Just as a person in that state, in the absence of awareness, is at rest, his afflictions having ceased, so the world in its unmanifest state is at rest, its particular manifestations having disappeared. This is the meaning of the simile. The words “as though asleep” are qualified by “entirely.” It is not a transformation of only a part, an intermediate dissolution. Rather, after the great dissolution of the entire world, there is the condition termed undifferentiated (avyākṛta). Those who assert that the words of this verse, whose meanings are distinctly differentiated in this way, have identical meanings do so from an uncultivated understanding or from hostility towards the śāstra.
+
+Or, even granting that they have the same meaning, it is said that this is a restatement (anuvāda), not a redundant repetition (punarukta). What is the distinction between the two? Although both involve the repetition of words, repetition having a purpose is anuvāda; purposeless repetition, as in [the example of] instruction to go, is punarukta, though both are alike in repeating words. What then is the purpose of repetition here? To show the extraordinary subtlety of the unmanifest. The nonspecific entities called tanmātras are subtler than the particular entities; ahaṅkāra is subtler than these; mahat is subtler than ahaṅkāra. The incomparable subtlety of the unmanifest in relation to mahat is to be shown [last wording uncertain]. The example in “This existed in darkness,” and so forth, is to be stated in terms of ordinary experience.
+</details>
+
 <details><summary>सर्वज्ञानारायणः (मन्वर्थनिबन्धः)</summary>
 
 अत्रच वर्णक्रमेण धर्मकथनस्याकाङ्क्षितत्वात् सर्वदेवसंभवतत्त्वोक्तिज्ञानाद्ब्राह्मणादिवर्णानांपूर्वपूर्वश्रैष्ठ्यप्रतिपादनस्येष्टत्वेन मुखादिविशिष्टस्थानोत्पादनेन च तेषांश्रेष्ठत्वात् तदभिधानार्थशास्त्रप्रणायकब्रह्मोत्पत्तिप्रकारंच कथयितुंस्वस्यनिष्पत्तिजननद्वारा तत्पूर्वावस्थांतावदाह आसीदिदमिति । ततःशब्देन गुणैकदेशवाचिना तत्समुदायभूता प्रकृतिरुक्ता । जगतश्चोत्पत्तिंसमुदात्मकत्वेन तस्य सुप्रतिपादत्वात् । अप्रज्ञातंप्रत्यक्षागम्यम् । अलक्षणमलिङ्गम् । अप्रतर्क्यमतर्कविषयम् । अविज्ञेयंशब्दादिहीनतयाविशेषतोज्ञातुमशक्यम् । अधुनापि शब्दतःप्रतीयमानं यथाप्रतीयते तदाह प्रसुप्तमिवेति । वासनाकर्मशेषाणां पुरुषाणामवस्थानात्तत्स्वरूपसाम्यम् । सर्वतःसर्वैःप्रकारैः । अतएवोक्तमिवेति ।
@@ -731,6 +784,34 @@ The reader should refer to the latter portion of the *Bhāṣya* on verse 11, wh
 अथ वा पाठान्तरम् अस्मिन्न् अर्थे महाभूततद्वृत्तेनौजः (महाभूतानुवृत्तौजाः?) महाभूतानि यावद् अनुवृत्तम् ओजो यस्य सो ऽयं **महाभूतानुवृत्तौजाः** । **प्रादुर् आसीत्** । प्रादुःशब्दः प्रकाशे । प्रकाश आसीत् प्रधानप्रवर्तयितृरूपत्वेन । एवं च **तमोनुद** इत्य् उक्तं तमो ऽव्यक्तावस्थां ताम् एवं नुदन् तमोनुद इत्य् उच्यते । महदादितत्त्वाविष्करणेन यथावोचाम एवम् अयं श्लोकः ।
 </details>
 
+<details><summary>भारुचिः (En - GPT 6.2 Sol.)</summary>
+
+“Then” denotes succession, immediately after the undifferentiated state. He who comes into being by himself is self-existent; the expression denotes one who assumes an effect and a cause as he wishes [reading uncertain]. He is the ruler of the world of conscious and unconscious things, the Person who is the cause of the world, the Supreme Self, and not just any transmigrating self, because the latter is not independent. Accordingly there is a verse of the Gītā:
+
+अजो ऽपि सन्न् अव्ययात्मा भूतानाम् ईश्वरो ऽपि सन् ।  
+प्रकृतिं स्वाम् अवष्टभ्य संभवाम्य् आत्ममायया ॥ ४.६ ॥
+
+Although unborn and of imperishable nature, and although the Lord of beings, I assume my own prakṛti and come into being by my own māyā. (Bhagavadgītā 4.6)
+
+Why, again, is there a distinction between selves? From all the Upaniṣadic śāstras [it is established]. Otherwise the authoritative determination of dharma and adharma, injunction and prohibition, [would be undermined; the text is obscure]. These sources are authoritative, like the senses, because they have as their domain a particular reality as it actually exists. Thus it will be said:
+
+प्रशासितारं सर्वेषाम् अणीयांसम् अणोर् अपि ।  
+रुक्माभं स्वप्नधीगम्यं विद्यात् तं पुरुषं परम् ॥ १२.१२२ ॥
+
+One should know that supreme Person, the ruler of all, smaller even than the minute, shining like gold, attainable by the understanding in dream. (12.122)
+
+And again a verse of the Gītā:
+
+उत्तमः पुरुषस् त्व् अन्यः परमात्मेत्य् उदाहृतः ।  
+यो लोकत्रयम् आविश्य बिभर्त्य् अव्यय ईश्वरः ॥ १५.१७ ॥
+
+But the highest Person is another, declared to be the Supreme Self, the imperishable Lord who, entering the three worlds, sustains them. (Bhagavadgītā 15.17)
+
+There is also inference here. Seeing the production of effects capable of serving human ends through the assistance of the activity of an agent possessing particular knowledge, we understand that this world also, by virtue of the assistance of the activity of knowledge and effort, must itself be the effect of some Person who is not subject to transmigration. Thus even by inference there exists a Lord distinct from pradhāna and puruṣa, who is the object of the worshipper's worship as the Supreme Self [the grammatical reading is uncertain], and not merely on the authority of revelation.
+
+Thus that very Lord, whose power of dharma extends to every object [reading uncertain], though unmanifest and possessed of an inexhaustible causal power [alternative: imperishable faculties], is to be understood as having uninterrupted capacity. “Manifesting” means bringing into manifestation in the form of mahat and the other principles. “Whose power operates in the great elements and the rest” means one whose ojas, vigour or power, has entered or arisen in mahat and the other principles. Or an alternative reading with this meaning is mahābhūtānuvṛttaujāḥ, one whose power extends as far as the great elements. “Appeared”: the word prāduḥ denotes manifestation. He became manifest in the capacity of setting pradhāna into operation. Thus he is called “the dispeller of darkness,” because he dispels the unmanifest condition, bringing mahat and the other principles into manifestation, as we have stated. Such is the meaning of this verse.
+</details>
+
 <details><summary>सर्वज्ञानारायणः (मन्वर्थनिबन्धः)</summary>
 
 ततैति । स्वयंभूर्भगवान् जगज्जननोचितवीर्यवानव्यक्तः प्रत्यक्षागम्यः परमात्मा व्यञ्जयन्निदं महाभूतेन्द्रियप्रकृतिव्यक्तं कुर्वन्नेव प्रादुरासीद्यक्तोऽभवत् । जगतस्तदुपादेयस्य व्यक्तिरेव तद्व्यक्तिर्नान्येत्यर्थः । महाभूतानामादौ सृष्टेरये वृत्तौजाः प्रवृत्तबलः सृष्टौ तमोनुदोमोहापनोदकः सृष्टौ प्रलयकालिकतमोऽभिभवेन रजसः प्राबल्यात् ।
@@ -845,6 +926,11 @@ See Comparative notes for [Verse 2.18 (The Practice of Good Men)].
 **ब्रह्मावर्ताद् अनन्तरो ब्रह्मर्षिदेश** इतीयम् अपि देशसञ्ज्ञा देशस्तुत्यर्थैव । **ब्रह्मावर्ताद् अनन्तरः** ईषदूनस्तुत्यर्थः । एतच् चानन्तरग्रहणं सर्वस्मिन् देशे ऽनुवर्तते । पूर्वस्मात् पूर्वस्माद् देशाद् अनन्तर उत्तरोत्तर ईषदूनो भवति । एवं च देशक्रमाभिधानम् अनुगृहीतं भवति ।
 </details>
 
+<details><summary>भारुचिः (En - GPT 6.2 Sol.)</summary>
+
+The designation Brahmarṣideśa, the region next after Brahmāvarta, is likewise for the praise of the region. “Next after Brahmāvarta” is a praise indicating a slightly lesser excellence. This expression “next after” continues to apply to all the regions. Each subsequent region is slightly inferior to the preceding one. Thus the statement of the order of the regions is justified.
+</details>
+
 <details><summary>सर्वज्ञानारायणः (मन्वर्थनिबन्धः)</summary>
 
 सूरसेनकाःसूरसेनाख्यनृपतिना निवासत्वेननिर्मिता नामसुरोपलक्षितदेशाः अनन्तरोनिर्विशेषः ।
@@ -927,6 +1013,11 @@ See Comparative notes for [Verse 2.18 (The Practice of Good Men)].
 <details><summary>भारुचिः</summary>
 
 अयम् अपि ब्रह्मर्षिदेशार्थवादः । एवं च नान्यत्राग्रजन्मनः **सकाशाच्** चरित्रशिक्षणप्रतिषेधः ।
+</details>
+
+<details><summary>भारुचिः (En - GPT 6.2 Sol.)</summary>
+
+This also is an explanatory statement in praise of the region of the Brahmarṣis. There is thus no prohibition on learning one's conduct from a man of the foremost birth in another region.
 </details>
 
 <details><summary>सर्वज्ञानारायणः (मन्वर्थनिबन्धः)</summary>
@@ -1030,6 +1121,11 @@ See Comparative notes for [Verse 2.18 (The Practice of Good Men)].
 अत्र देशस्तुत्यर्थवादेनोक्तः प्रकरणात् तु द्रष्टव्यः । एवम् उत्तरेष्व् अपि श्लोकेष्व् एतद् बोद्धव्यम् उत्कृष्टदेशोपवर्णनप्रकरणमध्याभिधानाच् चास्य मध्यदेशं द्रष्टव्यम् अन्वर्थम् ।
 </details>
 
+<details><summary>भारुचिः (En - GPT 6.2 Sol.)</summary>
+
+This is to be understood from the context as said by way of an explanatory statement praising the region. The same is to be understood in the following verses. Since this is named in the middle of the section describing excellent regions, the designation Madhyadeśa, Middle Country, is to be regarded as significant.
+</details>
+
 <details><summary>सर्वज्ञानारायणः (मन्वर्थनिबन्धः)</summary>
 
 धर्मप्रसंगेन ततोपकृप्तान्यपि देशान्तराणि निवासार्थंदर्शयति । हिमवदिति । विनशनं यत्र सरस्वती विनष्टा मध्यः पृथिव्याजघनस्थानीयोदेशः ।
@@ -1121,6 +1217,11 @@ See Comparative notes for [Verse 2.18 (The Practice of Good Men)].
 <details><summary>भारुचिः</summary>
 
 आर्या वर्तन्ते ऽस्मिन्न् इत्य् आर्यसञ्ज्ञयैवं देशस्तुतिः ।
+</details>
+
+<details><summary>भारुचिः (En - GPT 6.2 Sol.)</summary>
+
+Since the Āryas live in it, the region is praised by the very designation Ārya.
 </details>
 
 <details><summary>नन्दनः (नन्दिनी)</summary>
@@ -1258,6 +1359,11 @@ See Comparative notes for [Verse 2.18 (The Practice of Good Men)].
 <details><summary>भारुचिः</summary>
 
 **म्लेच्छदेश** इत्य् अनधिकृतपुरुषदेशो न यज्ञानाम् अधिकरणत्वम् अर्हतीत्य् अर्थः । एवं च तत्र निवासप्रतिषेधो ऽव्यर्थम् उक्त एव द्रष्टव्यः ।
+</details>
+
+<details><summary>भारुचिः (En - GPT 6.2 Sol.)</summary>
+
+The land of the Mlecchas means the land of persons not eligible for sacrifice. It is not fit to be the locus of sacrifices. Thus the prohibition of residence there, which is already implied, is not to be regarded as purposeless.
 </details>
 
 <details><summary>सर्वज्ञानारायणः (मन्वर्थनिबन्धः)</summary>
@@ -1412,6 +1518,11 @@ Indra, Vāyu, Yama, Surya (Sūrya), Agni, Varuṇa, Chandra, and Kuvera; he is t
 <details><summary>भारुचिः</summary>
 
 "बालो ऽपि नावमन्तव्यः" (म्ध् ७.८) इत्य् अस्य विधेर् वक्ष्यमाणस्येमे दश श्लोकाः शेषतया विज्ञेयाः । एवम् इन्रादीनां स्वविषये येन चेष्टाः करोति तेन तेषां मात्राभ्यो निर्मित इत्य् उच्यते ॥ ७.४ ॥
+</details>
+
+<details><summary>भारुचिः (En - GPT 6.2 Sol.)</summary>
+
+These ten verses are to be understood as subsidiary to the injunction that will be stated, “even a boy should not be despised” (7.8). Thus, since he performs in his own domain the acts performed by Indra and the rest, he is said to be fashioned from portions of them.
 </details>
 </div>  
 

@@ -65,6 +65,11 @@ the offering to gods, the offering to Pitṛs and also Vedic Study.’
 अनेन चैवोदकतर्पणेन नित्यम् अहरहः क्रियमाणेन श्राद्धम् अनुष्ठितं भवति । किं पुनस् त्रिसंवत्सरस्येति । अथ वा विशेषश्राद्धस्तुतिपरम् एतद् विज्ञेयम् ।
 </details>
 
+<details><summary>भारुचिः (En - GPT 6.2 Sol.)</summary>
+
+Through this very libation of water, performed regularly every day, the śrāddha is accomplished; how much more through that performed three times a year! Or this is to be understood as intended to praise a particular śrāddha.
+</details>
+
 <details><summary>सर्वज्ञानारायणः (मन्वर्थनिबन्धः)</summary>
 
 अब्दस्य त्रिरपिपार्वणश्राद्धकरणेऽशक्तस्यानुकल्पमाह यदेवेति । पितृयज्ञः पार्वणाख्यः ।

@@ -97,6 +97,11 @@ which has been ordained in the Śruti and the Smṛti.’
 सर्वस्यास्य फलसिद्धिः ।
 </details>
 
+<details><summary>भारुचिः (En - GPT 6.2 Sol.)</summary>
+
+The accomplishment of the result of all this follows.
+</details>
+
 <details><summary>सर्वज्ञानारायणः (मन्वर्थनिबन्धः)</summary>
 
 श्रुतिस्मृत्युदितं सदाचारंच धर्ममूलंधर्मसाधनं स्वेषु स्ववर्णाश्रमकर्मसु निबद्धंसंबद्धं तत्कर्मानुगुणंसेवेत ।
@@ -317,6 +322,11 @@ for ‘*Yaḥ sadācāravān*.’)
 **यद् यत् परवशं कर्म तत् तद् यत्नेन वर्जयेत् ।[१९२]**  
 
 कः कृतकरणीयः विशेषतो यक्ष्यो दास्य इत्य् एवम् (?) अभिप्रायः । प्रतिग्रहादिषु प्रवर्तेत ।
+</details>
+
+<details><summary>भारुचिः (En - GPT 6.2 Sol.)</summary>
+
+These four verses are intended to praise the performance of good conduct; from the nature of the sentences they are to be understood in either way. In the first chapter the praise of conduct was stated in order to praise the treatise, “conduct is the highest dharma” (1.108) and so forth. Here, however, in the section prescribing conduct, the praise is to be understood as having its own purpose, arising from the context.
 </details>
 
 <details><summary>सर्वज्ञानारायणः (मन्वर्थनिबन्धः)</summary>

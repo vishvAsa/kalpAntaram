@@ -118,6 +118,13 @@ and Śūdras.’
 **श्रद्दधानो** ऽभिवादादेः श्रेय इत्य् एवं स्थितः प्राज्ञः (?) । शोभते ऽनया आत्मेति **शुभा वेदविद्या** । ताम् **आददीतापराद् अपि** । क्षत्रियाद् वैश्याद् वा । न तु शूद्राद् इति वक्ष्यामः । अस्य दृष्टान्तार्थवादः । उक्तं हि पुरस्ताद् "**अन्त्याद् अपि परं धर्मम्**" आददीत स्मार्तम् आददीत "**स्त्रीरत्नं दुष्कुलाद् अपि**" । यस्माद् आददीत इति । "यदि स्त्री यद्य् अवरजः" (म्ध् २.२२३) इत्य् अत्र चोक्तम् एवैतत् । यथा स्त्री शूद्राद् अपि हीना स्मार्तधर्मोपादानम् एवं "**श्रद्दधानः शुभां विद्याम् आददीतावराद् अपि**" । क्षत्रियाद् वैश्याद् वेति वक्ष्यामः । अथ वा दृष्टार्थसम्बन्धेनेदं दृष्टान्तद्वयं पूर्वविधेर् अर्थवादीक्रियते । कुशतः (?) **अन्त्याद् अपि** शूद्रात् **परं धर्मं** दृष्टार्थपुरुषार्थहेतुं व्यवस्थारूपं लौकिकं **स्त्रीरत्नं** चावैधव्यादिगुणहेतुलक्षणसम्पदा दृष्टान्तार्थवादकं हीनक्रियाद् एवाददीत न तु पातकिकुलादिभ्यो यथैवं ब्रह्मचार्य् अपि **श्रद्दधानः** प्रतिविशिष्टम् अदृष्टपुरुषार्थसाधनभूतां **वेदविद्यां** हीनाद् अप्य् (?) **आददीतेति** वाक्यार्थः । तद् वै स्पष्टार्थम् इदम् । अधुनोच्यते लोकप्रवादः ।
 </details>
 
+<details><summary>भारुचिः (En - GPT 6.2 Sol.)</summary>
+
+“One who has faith” is a discerning man who is established in the conviction that [the matter under consideration] is conducive to the highest good [damaged wording]. That by which the self shines is excellent — Vedic knowledge. He should acquire it even from a lower person, that is, from a Kṣatriya or a Vaiśya, but not from a Śūdra, as we shall explain. The rest of the verse is an explanatory illustration. For it has been said above: “Even from one at the lowest rank, the highest dharma,” meaning that one should acquire Smārta dharma; and “a jewel among women even from an inferior family,” meaning that one should accept her. This has already been said in “If a woman or one of a lower birth” (2.223). Just as Smārta dharma may be received even from a woman or a Śūdra, so “One who has faith should acquire excellent knowledge even from a person of lower standing,” meaning from a Kṣatriya or Vaiśya, as we shall explain.
+
+Alternatively, the pair of illustrations is employed as an explanatory commendation of the preceding injunction with reference to an observable purpose. Even from the lowest, a Śūdra, he should obtain an excellent dharma, a worldly rule in the form of an established practice conducive to an observable human purpose, and he should accept a jewel among women endowed with excellences such as the characteristic of not becoming widowed [the expression is uncertain], even from a family inferior in its practices, but not from a family of persons guilty of grave transgressions and the like. Just as in these cases, the faithful brahmacārin should acquire especially excellent Vedic knowledge, which is a means to an unseen human end, even from a person of lower standing. Such is the meaning of the sentence. To clarify this, a popular saying is now stated:
+</details>
+
 <details><summary>सर्वज्ञानारायणः (मन्वर्थनिबन्धः)</summary>
 
 शुभां वैदिकों अवरात् त्रलात् श्रद्दधानो बाल्यादिना तत्राश्रद्धानकार्यंत्यर्थः । अन्त्यात् शूद्रादपि परंधर्ममाचरतोधिगम्य गृह्णीयात् । अत्रानेकान्दृष्टान्तान् लोकव्यवहारसिद्धानाह स्त्रीरत्नमित्यादि । लुप्तोपमार्थमेतत् सर्वं ।
@@ -229,6 +236,11 @@ This verse is quoted in *Vīramitrodaya* (Saṃskāra, p. 514) along with the pr
 यथावोचाम एवं लोकप्रवादो ऽप्य् अयं दृष्टः । तद् अपि प्रायस् त्व् एवम्- "असतः सद् उपादेयम्" इति । एवं च सति ।
 </details>
 
+<details><summary>भारुचिः (En - GPT 6.2 Sol.)</summary>
+
+As we have said, this popular saying also is observed. Its general purport is this: “असतः सद् उपादेयम्” — “The good should be taken even from what is not good.” This being so:
+</details>
+
 <details><summary>सर्वज्ञानारायणः (मन्वर्थनिबन्धः)</summary>
 
 अमृतममरणहेतुरसायनसाधनं सत्वं । सुभाषितं यात्रादौ शकुनत्वेन । शौचं वृत्तम् ॥ ।  
@@ -313,6 +325,11 @@ This verse occurs in *Devalasmṛti* also (quoted in
 <details><summary>भारुचिः</summary>
 
 एवं प्रकरणार्थोपसंहारः प्रकृतार्थशेषतया । यथेमे प्रत्यक्षफलत्वाद् असदाश्रया अपि सन्त उपादीयन्ते, एवं विद्याप्य् अदृष्टार्थतयार्थवादो ऽयम् (?) । न हेतुः । अत्र च विषादिः न वृत्तिप्रयोजनाद् दृष्टार्थो गृह्यते । धर्मे स्त्र्यादिभिर् दृष्टार्थैर् अनयोः समानाधिकरण्यात् । रत्नशब्दः च **स्त्रीविद्याधर्मशौचसुभाषितशिल्पानां** पुरुषार्थसाधनविद्यापेक्षया स्तुत्यर्थो लोकवद् विज्ञेयः । अधुना ब्राह्मणाभ्याम् आत्मेच्छया ब्रह्मचारिणो विद्याध्ययने प्राप्ते इदं नियमार्थम् आपत्कालगुणविधानं (?) प्रदृश्यते (प्रस्तूयत्?) ।
+</details>
+
+<details><summary>भारुचिः (En - GPT 6.2 Sol.)</summary>
+
+This is a conclusion of the topic, supplementary to the subject under consideration. Just as these things, because their fruit is directly perceptible, are taken even when their source is not good, so too is knowledge whose purpose is unseen. This is an explanatory illustration, not an independent reason [uncertain]. Poison and the other things are not here taken as having an observable purpose merely as a means of subsistence. For dharma and knowledge are mentioned in the same grammatical relation as women and the others, which have observable purposes. The word “jewel,” applied to women, knowledge, dharma, purity, good sayings and crafts, is to be understood, as in ordinary life, as a commendation in relation to knowledge that is a means to the human end. Now, since Vedic study by a brahmacārin from the two other varṇas [besides the Brāhmaṇa] would be available according to his own wish, the following, prescribing the qualifying circumstance of a time of distress, is introduced as a restrictive rule:
 </details>
 </details>
 </div>
@@ -451,6 +468,15 @@ Dharma, Purity, Literary Sayings, and the various Arts,—these may be acquired 
 **अब्राह्मणाद्** इत्य् अयम् अनुवादः आपत्कालगुणविधिसम्बन्धेन । को ऽयम् अब्राह्मणो नाम (१ अक्ष् lacuna) र्न्नादेयम् । तथा च चूर्णिकाकारः- "न यवयुक्तम् अन्याधिकरणे तथा व्यर्थ" इति । शूद्रस्याप्य् अध्ययनाधिकाराद् वा स्वीकरणसम्भवे (?) कथम् अस्माद् अध्ययनम् अस्य न्यायात् । अथासम्भवे सति तदध्ययनम् अविश्यं शूद्राद् भविष्यति । एवं तर्हि, लिङ्गान् नाम शूद्राद् अब्राह्मणाद् अध्ययनम् अनुजानाति । वक्ष्यति श्राद्धप्रकरणे "शूद्रशिष्यो गुरुश् च" (म्ध् ३.१५६) इति । पारिशेष्याद् अब्राह्मणाभ्यां क्षत्रियवैश्याभ्याम् **अध्ययनम् आपत्काले विधीयते** । अवशयकरणीयस्य अतिक्रम आपत्कालः । तत्रायं विधिर् अभाववैकल्पिको द्रष्टव्यः नात्मेच्छयाप्य् आपदि । क्षेपं पठन्ति । तेषाम् इयं व्याख्या- "आपदि कल्प्यते समर्थो भवति नान्यदा यः स आपत्कल्पः । अथ वापद्विधिर् आपत्कल्पः । अनुवृद्ध्या तुं (?) शुश्रूषा अन्यशुश्रूषाप्रतिषेधो ऽयं प्रसिद्ध्यपुनर्वचनात् । न चेदं प्रवार(पाठ?)काध्ययनकाले ऽनुव्रज्याज्ञानं तथार्थसिद्धत्वाद् अवचनीयं (?) स्याद् यतस् तदुत्तरकालम् इदर्थवद् (?) वेदितव्यम् । तथा च "**यावद् अध्ययनं गुरोः**" इत्य् एतत् स्नानोत्तरकालं तन्निवृत्तिसमर्थं भवति । न प्रपाठाध्ययनकाले । प्रत्यहमध्ययनशब्देन चाध्ययनकार्यं ग्रहणम् उच्यते । एवं च यद् वेदग्रहणं यावद् अध्ययनम् इदं विज्ञेयम् । अथ वा "श्रद्दधानः शुभां विद्याम्" (म्ध् २.२३८) इति नेदं वेदविद्याग्रहणम् अत्र शिष्यते । किं तर्हि । विषयम् अहुताशनिव्यावृत्तिमन्त्रो (?) दृष्टार्थ उच्यते । एवं च नेदं ब्राह्मणाध्ययनविध्यर्थम् । किं तर्हि । विक्ष्यमाणयोर् विधिशेषो ऽयर्थवादः (?) । एवम् उत्तराव् अपि दृष्टान्तौ विज्ञेयौ । दृष्टार्थसम्बन्धेनैव "अन्त्याद् अपि परं धर्मं स्त्रीरत्नं दुष्कुलाद् अपि" (म्ध् २.२३८) इति कृतव्याख्यानौ दृष्टान्तौ । तथा च लोकवादः- "विषाद् अप्य् अमृतं ग्राह्यम्" (म्ध् २.२३९) इति । अयं च श्लोकोक्तेर् असम्बन्धार्थः (??) । स्त्र्योदयान्यर्थो (?) विद्येति चार्थवादप्रकरणार्थम् । अधुना तु निस्पष्टीकरोति । यथा चैते एवम् अब्राह्मणाद् अध्ययनं विधीयते । एवं च (न?) पूर्वोक्तार्थवादम् अनुवाधः । किं तर्हि । विधिः । तथा चोक्तम् । तच् च पुनर् अध्ययनम् अस्य स्याद् आपत्कालेनान्यत्रैवम् इदम् उभयविधानम् अध्ययनक्रियायाः कालस्य च वाक्यभेदे सत्य् अब्राह्मणाद् अध्ययनान् नैष्ठिकस्य (?) यावज्जीवम् । तत्रापत्स्थितौ (?) प्राप्तायाम् इदम् । न शास्त्रे अस्य प्रत्यभिवादलक्षणस्येदं रूपोदाहरणम् । आयुष्मान् भव (?) सौम्य देवदत्त इति । स्तुत्यर्थम् इदम् अधुनाद्योच्यते ॥
 </details>
 
+<details><summary>भारुचिः (En - GPT 6.2 Sol.)</summary>
+
+“From a non-Brāhmaṇa” is a restatement in connection with the injunction of the qualifying circumstance, a time of distress. Who is this person called a non-Brāhmaṇa? [A syllable is missing and the next words are damaged.] The author of the Cūrṇikā accordingly says: “न यवयुक्तम् अन्याधिकरणे तथा व्यर्थ” [The quoted sentence is corrupt; possibly an analogy regarding an expression qualified by “barley” in another context and its redundancy. Its precise sense is not recoverable.] If the Śūdra too were eligible for Vedic study and acquisition [of the Veda were] possible for him, how would study from him follow from the rule [uncertain]? In the absence [of other teachers], would study from a Śūdra necessarily follow? In that case, it is said, by an indication he permits study from a Śūdra who is a non-Brāhmaṇa; for in the section on śrāddha he will say “शूद्रशिष्यो गुरुश् च” — “A pupil of a Śūdra and a teacher [of a Śūdra]” (3.156). By elimination, study from the two non-Brāhmaṇas, the Kṣatriya and the Vaiśya, is prescribed in a time of distress [this is the commentator's conclusion after raising the preceding difficulty].
+
+The failure of something which absolutely must be done constitutes a time of distress. The injunction in that situation is to be understood as a secondary procedure in the absence of the primary one, not as permitted at will even in distress. Some read a different expression [the variant is damaged]. Their explanation is: “He who is employed, or is competent, in distress, but not otherwise, is an āpatkalpa; alternatively, an āpatkalpa is an injunction for distress.” The following and serving [of the teacher] has the effect of prohibiting another form of service, because of the repetition of something already established [uncertain]. It would be unnecessary to prescribe the following of him during the period of actually reciting the text, because that follows from the purpose itself. Consequently the expression is to be understood as meaningful with reference to the period after that. Thus the words “for as long as the study of the teacher continues” serve to terminate that service after the ritual bath of completion, not merely after the recitation of a portion of the text. And the word “study” does not mean the daily act alone; it denotes acquisition, the result of study. Thus it is to be understood as lasting for as long as acquisition of the Veda continues.
+
+Alternatively, “One who has faith should acquire excellent knowledge” (2.238) does not prescribe acquisition of Vedic knowledge here. What then? The reference is to an observable purpose [the expression mentioning a mantra is corrupt]. Thus it is not intended to prescribe study from a Brāhmaṇa. Rather, it is an explanatory statement supplementary to the two injunctions to be stated. The subsequent two illustrations should be understood similarly. The two illustrations, “Even from one at the lowest rank the highest dharma, and a jewel among women even from an inferior family” (2.238), have been explained in connection with an observable purpose. So too the popular saying, “Nectar should be taken even from poison” (2.239). [The next two clauses concerning the connection of the verse and the mention of women and knowledge are damaged.] He now makes the matter clear. Just as in these cases, study from a non-Brāhmaṇa is prescribed. Accordingly this is not a mere repetition of the previous explanatory statement, but an injunction. So it has been said. Again, his study from that person may be in a time of distress, not otherwise. Thus both the act of study and its time are prescribed, with a distinction of sentences. [The next words concerning the naiṣṭhika and the period of distress are corrupt.] The following is undertaken when that case arises. [The closing clause concerning the rule of returning a salutation appears displaced: the example of its form is “आयुष्मान् भव सौम्य देवदत्त” — “Be long-lived, gentle Devadatta.”] The following is now stated [with a commendatory purpose]:
+</details>
+
 <details><summary>सर्वज्ञानारायणः (मन्वर्थनिबन्धः)</summary>
 
 अब्राह्मणात् क्षत्रियाद्वैश्याद्वा आपत्कल्पे आपदः प्रक्रुमौ ब्राह्मणाभावे तस्य च यावद्ध्ययनमनुगमएव शुश्रूषणाभिवादनादि । अतएवंविधेर्ब्राह्मणशिष्यशुश्रूषाङ्गीकाराध्यापनाभ्यां न क्षत्रियवैश्ययोरापदि दोषः । एतच्चोपकुर्वाणस्य नैष्ठिकस्यापि तस्याप्यध्ययनार्थत्वाविशेषात् ।
@@ -563,6 +589,11 @@ See Comparative notes for [Verse 2.241].
 <details><summary>भारुचिः</summary>
 
 शास्त्राद् अर्थाच् (?) चाप्राप्तस्य विधेर् अयं (?) प्रतिषेधः । य एवं च नैष्ठिकस्य एव दुश्शुश्रूषुगुरुर् (?) ब्राह्मण एव स्यान् न जातिमात्र एवं तर्हि अभिजन्मादिगुणवान् इति ।
+</details>
+
+<details><summary>भारुचिः (En - GPT 6.2 Sol.)</summary>
+
+This prohibits what is not established by the śāstra or by implication [uncertain]. Thus the teacher whom the naiṣṭhika is to serve should be a Brāhmaṇa alone, and not one who has merely the birth, but one possessing the qualifications beginning with good descent.
 </details>
 
 <details><summary>सर्वज्ञानारायणः (मन्वर्थनिबन्धः)</summary>
@@ -698,6 +729,11 @@ dwarf, the humpbacked, one born blind, the sexless, the lame, the diseased and t
 यदि त्व् आत्यन्तिकम् इति विकल्पेन निर्देशात् नैष्ठिकब्रह्मचर्यम् अविकल्पेनोक्तं भवति । तच् चोत्तरत्र प्रदर्शयिष्यामः । वेदशास्त्रं न्यायविरोधेन ।
 </details>
 
+<details><summary>भारुचिः (En - GPT 6.2 Sol.)</summary>
+
+From the statement in the form of an option, “If he chooses permanent residence,” lifelong brahmacarya is stated [as a distinct procedure; the words avikalpena and vikalpena in the transcript stand in tension]. We shall show this subsequently, in relation to the Veda and the śāstra and the question of consistency with reasoning. [The closing construction is uncertain.]
+</details>
+
 <details><summary>सर्वज्ञानारायणः (मन्वर्थनिबन्धः)</summary>
 
 नैष्ठिकस्याधिकंकर्तव्यमाह यदितीति । यदिआत्यंतिकंतत्र जन्मनि तत्र गृहवासात्यागेन युक्तः प्रयत्नवान् परिचरेत् शुश्रूषेत् एवंशुल्कंब्रह्मचारीआचार्यकुलवासी तृतीयोत्यन्तगतिमिक्षन् आचार्यकुले समासादयेदित्येतत् श्रुतिमूलत्वाच्चास्य नक्रुणादिस्मृतिभिर्विरोधः ।
@@ -786,6 +822,11 @@ See Comparative notes for [Verse 2.243].
 <details><summary>भारुचिः</summary>
 
 नैष्ठिकस्तुतिर् इयं फलविधिना ।
+</details>
+
+<details><summary>भारुचिः (En - GPT 6.2 Sol.)</summary>
+
+This is praise of the lifelong brahmacārin by prescribing the fruit.
 </details>
 
 <details><summary>सर्वज्ञानारायणः (मन्वर्थनिबन्धः)</summary>
@@ -899,6 +940,11 @@ syllable,—there is nothing on earth by giving which he would be free from the 
 <details><summary>भारुचिः</summary>
 
 **न पूर्वं गुरवे किञ्चिद् उपकुर्वीत** । दुःखम् उत्पाद्य इति वाक्यशेषः । एवं दुःखम् (?) उत्पाद्याध्ययनप्रतिषेधो ऽयं न [सर्वप्रतिषेधः?] । सर्वप्रतिषेधे तूक्तशास्त्रविरोधाह् स्यात् । अर्थदाध्याप्यो "धर्मार्थौ यत्र न स्याताम्" [म्ध् २.११२] इति च । प्रकरणाच् च शिष्योपदेशो ऽप्य् अयम् विरोधे (?) ऽपि यो ऽप्य् अयम् उपदेशो (?) मन्तव्यः । अथ वापि तद्दानप्रतिषेधो ऽयं गुर्वर्थस्तुत्यर्थः । उक्तसामर्थात् । इदानीं गुर्वर्थं दर्शयति ।
+</details>
+
+<details><summary>भारुचिः (En - GPT 6.2 Sol.)</summary>
+
+To “He should not confer anything upon his teacher beforehand,” the words “by causing distress” are to be supplied. Thus it prohibits study [or payment in connection with it] involving the production of distress, not everything. If everything were prohibited, there would be contradiction with the stated śāstra that one who gives wealth may be taught (2.109), and with “Where there is neither dharma nor wealth” (2.112). Though from the context this is instruction to the pupil, it is to be understood accordingly in the event of an apparent contradiction [the construction is damaged]. Alternatively, this prohibition of giving is intended to commend the teacher's fee, because of the force of what has been stated. He now specifies the teacher's fee:
 </details>
 
 <details><summary>सर्वज्ञानारायणः (मन्वर्थनिबन्धः)</summary>
@@ -1037,6 +1083,11 @@ the pupil should with bis permission take the Bath, after having offered to him 
 <details><summary>भारुचिः</summary>
 
 गुर्वर्थविध्यर्थश्लोकः । क्षेत्रादीनां ग्रहणं सर्वद्रव्यप्रदर्शनार्थम् । सपरिसङ्ख्यैषा ।
+</details>
+
+<details><summary>भारुचिः (En - GPT 6.2 Sol.)</summary>
+
+The verse prescribes the teacher's fee. The mention of a field and the others illustrates all kinds of property. This is an enumeration accompanied by exclusion [parisaṃkhyā].
 </details>
 
 <details><summary>सर्वज्ञानारायणः (मन्वर्थनिबन्धः)</summary>
@@ -1260,6 +1311,11 @@ upon the Fire.
 नैष्ठिकब्रह्मचर्यविध्यर्थाव् इमौ श्लोकौ ।
 </details>
 
+<details><summary>भारुचिः (En - GPT 6.2 Sol.)</summary>
+
+These two verses are intended to prescribe lifelong brahmacarya.
+</details>
+
 <details><summary>सर्वज्ञानारायणः (मन्वर्थनिबन्धः)</summary>
 
 स्थानंऊर्ध्वावस्थांननियतं । आसनमुपवेशनं नियमेन विहारोभ्रमणमित्येतैस्तपोविशेषग्रहणमभिप्रैति साधयेत्तपःसिद्धिंकुर्यात् ।
@@ -1364,6 +1420,17 @@ the Brahmic Region.’
 
 **श्री श्री श्रिः ।  
 इति मनुशास्त्रे भृगुप्रोक्तसंहिताविवरणे भारुचिकृते द्वितीयो ऽध्यायः ॥**
+</details>
+
+<details><summary>भारुचिः (En - GPT 6.2 Sol.)</summary>
+
+This is a commendation of the prescribed brahmacarya by stating its fruit.
+
+श्री श्री श्रीः — Auspiciousness, auspiciousness, auspiciousness.
+
+इति मनुशास्त्रे भृगुप्रोक्तसंहिताविवरणे भारुचिकृते द्वितीयो ऽध्यायः ॥
+
+Thus ends the second adhyāya in the elucidation of the Saṃhitā taught by Bhṛgu, in the Manuśāstra, composed by Bhāruci.
 </details>
 
 <details><summary>सर्वज्ञानारायणः (मन्वर्थनिबन्धः)</summary>

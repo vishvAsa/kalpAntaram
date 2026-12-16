@@ -79,6 +79,11 @@ This verse is quoted in *Vīramitrodaya* (Āhnika, p. 492), which explains ‘*�
 **यादृशो ऽस्य भवेद् आत्मा** नववृत्तादिभिर् **यादृशं च चिकीर्षितम्** आत्मनो वा रक्षादिप्रयोजनं दृष्टार्थम् अदृष्टार्थं वा ब्राह्मणारिराधयिषया गुणप्रधानभावेन चोभयं **यथोपचरेद् एनं** शिल्पकृषिवाणिज्यादिभिर् न दासः पुनर् उक्तदोषप्रसङ्गात् । उक्तं हि "गोपालो दासनापितौ" (म्ध् ४.२५३) इति । तथात्मानं निवृत्तं कृत्वा सत्येन निवेदयेन् नान्यथा येन –
 </details>
 
+<details><summary>भारुचिः (En - GPT 6.2 Sol.)</summary>
+
+“As his self is”: by his new [or former] conduct and the rest. “As his intention is”: for the sake of his own protection or the like, for a visible or unseen purpose, with the desire to honor a Brāhmaṇa, and both in the relation of subordinate and principal. “As he would render service to him”: by craft, agriculture, commerce and the rest. It does not refer to a servant [alone], because of the resulting fault of repetition; for it has been said “a cowherd, servant and barber” (4.253). Thus having set forth his own condition, he should make himself known truthfully, not otherwise. Because:
+</details>
+
 <details><summary>सर्वज्ञानारायणः (मन्वर्थनिबन्धः)</summary>
 
 आत्मनिवेदनप्रकारमाह यादृशैति । आत्मदे होजनितः कुलतः धर्मतश्च । चिकीर्षितं तदीयं कर्म । यथायावृत् तिलाभेन निवेदयेन्मां परिगृहाणेति ।
@@ -150,6 +155,11 @@ it to be something else,—such a person is the worst of all sinners.
 <details><summary>भारुचिः</summary>
 
 अर्थवादः । यस्मात् –
+</details>
+
+<details><summary>भारुचिः (En - GPT 6.2 Sol.)</summary>
+
+An explanatory statement. Because:
 </details>
 
 <details><summary>सर्वज्ञानारायणः (मन्वर्थनिबन्धः)</summary>
@@ -229,6 +239,11 @@ This is an *imaginary* statement, deprecatory of *telling a lie*.—(*256*)
 <details><summary>भारुचिः</summary>
 
 **वाग्** इन्द्रियम् उक्तम् । **अर्थ**शब्दो वाग् उच्यते । गुणतस् तस्यां वाचि तदभिधेयाः सर्वार्था आश्रिताः येन **वाङ्मूला** वाक्प्रतीतयः शब्दा न प्रतीयन्ते । तत्प्रतीतिद्वारेण चार्थसंव्यवहारप्रवृत्तेर् **वाग्विनिःसृताः** । तदर्थ उच्यते गुणतः सस्यपर्जन्यवद् एवं च सति – "**तांस् तु यः स्तेनयेद् वचम्**" आतम्निवेदनार्थम् अनृताभिधानेन **सर्वस्तेयकृद्** उच्यते पुरुषः । सो ऽयम् आत्मनि वेदनार्थाय वाचो ऽनृतनिवृत्त्यर्थस् तन्निन्दार्थवादः । एवं च "यादृशो ऽस्य भवेद् आत्मा" (म्ध् ४.२५४) इत्येवमादि स्थितम् । शूद्रस्य चैतद् आत्मा निवेदनार्थम् उच्यमानं ब्रह्मचर्यादीनाम् अपि कार्यसामान्याद् विज्ञेयम् । तद् एवं सम्यग् अनुशिष्टो गृहस्थः ।
+</details>
+
+<details><summary>भारुचिः (En - GPT 6.2 Sol.)</summary>
+
+Speech is stated as the organ of speech. The expression for the thing [denoted] is called speech figuratively. All the things signified by speech rest upon that speech. Because they have speech as their root, the cognition [of them arises through] speech [the text concerning the cognition of words is corrupt]. Because through their cognition activity in dealings concerning objects occurs, they issue from speech. This is said figuratively in that sense, as in the case of the crop and the rain-cloud. Thus “he who steals that speech”: the man is called one who commits all theft through uttering falsehood for the sake of presenting himself. This explanatory statement censures that, for the sake of abstaining from false speech when making oneself known. Thus the statement “as his self is” (4.254) and so forth stands. This, said with reference to a Śūdra making himself known, is to be understood also of students and others because of the common character of the act. Thus the householder, duly instructed:
 </details>
 
 <details><summary>सर्वज्ञानारायणः (मन्वर्थनिबन्धः)</summary>

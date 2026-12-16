@@ -100,6 +100,29 @@ Not satisfied with all this, Nandana remarks that the two verses are not meant t
 **मनाह्तम्** इति । अहङ्कारात् पूर्वं महदाख्यं तत्त्वं आत्मन उत्पन्नत्वाद् उद्धृतवान् । यान्य् उक्तानि तानि च सत्त्वरजस्तमआख्यगुणत्रययुक्तानि । तथा शब्दस्पर्शरसरूपगन्धानां विज्ञानजनकानि **शनैः **वेदान्तोक्तक्रमेण श्रोत्रत्वक्चक्षुर्जिह्वानासिकाख्यानि बुद्धीन्दियाणि । **च**शब्दात् पायूपस्थहस्तपादवागाख्यानि च कर्मेन्द्रियाणि इन्द्रियत्वाद् **विषयाणां ग्रहीतॄणि **इत्य् उक्तेः विषयसृष्टिर् अप्य् अर्थाद् उक्तैव ॥ १.१५ ॥
 </details>
 
+<details><summary>भारुचिः (En - GPT 6.2 Sol.)</summary>
+
+Its cause has been stated; “he brought forth” is to be understood here also [reading reconstructed from the variant given in the transcript]. The word ātman is a synonym for a principle or entity, or mahat is called ātman because it serves the purpose of the self [uncertain wording]. Similarly the body is called puruṣa because it serves the purpose of the person.
+
+सर्वाणि त्रिगुणानि च ।
+
+—And all those possessing the three guṇas—
+
+The tanmātras are meant. As he says:
+
+विषयाणां ग्रहीतॄणि शनैः
+
+—Those which apprehend the objects, gradually—
+
+The meaning is in the order recognised by the logicians.
+
+पञ्चेन्द्रियाणि च ॥ १.१५ ॥
+
+—And the five sense faculties.
+
+The five faculties characterised by cognition, together with the mind [the source says “together with the mind” without further enumeration]. The word “and” means that the organs of action are also included.
+</details>
+
 <details><summary>सर्वज्ञानारायणः (मन्वर्थनिबन्धः)</summary>
 
 महान्तमेवेति । महान्तंच मनोनाम तत्त्वमात्मानमात्मनोजीवस्यावच्छेदकत्वादद्यपदेशः । सर्वाणि मनोऽहंकारधर्मेण त्रिगुणानि गुणत्रयात्मकानि । प्रकृतानि पञ्चेन्द्रियाणि च शनैः क्रमेणोद्बबर्ह विषयग्रहणव्यापाराणि च तानि ।
@@ -210,6 +233,11 @@ Hopkins remarks that ‘*ātmamātrā*’ stands for ‘the *spiritual* atom as 
 **षण्णाम्** इति षड्विशेषा उच्यन्ते । पञ्चतन्मात्राण्य् अहङ्कारश् चेति । एभिः सर्वम् इदं सृज्यते क्रमेण । कथम् । तन्मात्राभ्यो भूतानि, अहङ्काराद् इन्दिर्याणि । अन्ये [तु] **षण्णाम्** इत्य् अनेन मनःषष्ठानीन्द्रियाण्य् आचक्षते ।
 </details>
 
+<details><summary>भारुचिः (En - GPT 6.2 Sol.)</summary>
+
+“Of the six” denotes six particular principles, namely the five tanmātras and ahaṃkāra. Through these all this is created in succession. How? The elements arise from the tanmātras, and the sense faculties from ahaṃkāra. Others, however, understand the words “of the six” to denote the sense faculties with mind as the sixth.
+</details>
+
 <details><summary>सर्वज्ञानारायणः (मन्वर्थनिबन्धः)</summary>
 
 तेषामिति । एतस्मादीश्वरात् प्राणमनसेन्द्रियाणांमहदहंकारमनोरूपप्रकारवतश्चान्तःकरणस्येत्येवं षण्णांमहौ जसां कार्योत्पत्तावतिबलानां सूक्ष्मानवयवानिति । एवंखपुत्रादि देहस्यलिङ्गदेहभूतानात्मनः स्वप्रकाशस्य मात्रास्वंशेषु सन्निवेश्यावच्छेदकत्वेन कल्पयित्वा सर्वभूतानि प्राणिजातानि तटस्थानि ।
@@ -298,6 +326,11 @@ forward *another* construction by which *sūkṣmāḥ* is the nominative and
 <details><summary>भारुचिः</summary>
 
 भूतसूक्ष्माश्रयणाच् **छरीरम्** इति शरीरनिर्वचनं पूर्वप्रक्रियासिद्ध्यर्थम् ।
+</details>
+
+<details><summary>भारुचिः (En - GPT 6.2 Sol.)</summary>
+
+The etymological explanation of śarīra, as that which is so called because it is the abode of the subtle elements, is intended to establish the process previously described.
 </details>
 
 <details><summary>सर्वज्ञानारायणः (मन्वर्थनिबन्धः)</summary>
@@ -431,6 +464,11 @@ Medhātithi himself offers a second explanation.
 भूतसूक्ष्मपरिवेष्टितं लिङ्गं तद् **आविशति भूतानि महान्ति** स्थूलानि **सह कर्मभिः** सह कर्मेन्द्रियैः स्मृतिसङ्ग्रह वक्ति (?) भु(म)हावकाशदा[ने]नैव स्वधर्मैर् **मनश् चावयवैः सूक्ष्मैर्** मनसः सङ्कल्पाभि (?) मनो ऽध्यवसायैर् अवयवाः शुभाशुभसङ्कल्पा वा अनन्ताः **सर्वभूतकृच्** च मनो येन तच् छुभाशुभसङ्कल्पप्रभवं कर्म सर्वजगद्बीजम् ।
 </details>
 
+<details><summary>भारुचिः (En - GPT 6.2 Sol.)</summary>
+
+The great, gross elements enter the subtle body (liṅga) enveloped by the subtle elements, together with the karmas, that is, with the organs of action. [The words concerning a Smṛti collection and the giving of space are uncertain.] They enter by their own characteristics, including the provision of space. “And the mind with its subtle components”: the components of the mind are its determinations or resolves, or its good and evil intentions, which are innumerable. The mind is also the maker of all beings, since karma arising from its good and evil resolves is the seed of the entire world.
+</details>
+
 <details><summary>सर्वज्ञानारायणः (मन्वर्थनिबन्धः)</summary>
 
 तदाविशन्तीति । तदिति लिङ्गशरीरं महान्ति भूतानि स्थूलदेहारम्भकाण्याविशन्ति सहकर्मभिर्धर्मैरधर्मैश्च धर्माधर्मौ चापि तत्रैव सूक्ष्मलया स्थितौकार्योत्पादार्थमभिव्यक्तौ तदाश्रयतैत्यर्थः । मनश्च अव्ययाभिव्यक्तिं प्राप्तम् । अवयवैरिवावयवैर्ज्ञानेच्छाद्वेषप्रयत्नधर्माधर्मभावनासंस्कारैः सूक्ष्मैर्दुर्विषेकभेदैः सहितंसर्वभूतकृत्सर्वप्राण्युपादानीभूतशरीरमव्ययं प्रलयेप्यात्यन्तिकनाशशून्यमाश्रयन्ते ।
@@ -546,6 +584,11 @@ The name ‘*puruṣa*’ has been applied to the Tattvas, Principles,—because
 **सप्तानाम्** इति । महान् अत्र सप्तमः परिगृह्यते । तदर्थं च तन्मात्राहङ्काराणाम् अपि पुनर् ग्रहण** *** तत्त्वानां सूक्ष्माभ्यां(भ्यो) मात्राभ्यः सामान्यानवस्थिताभ्यः सर्वम् इदं व्यक्तं सम्भवत्य् अव्ययाद् व्यययं (?) नित्याद् अनित्यं सम्भवति पुरुषशब्दः चैषां पुरुषार्थत्वाद् वेदितव्यः । अथ वा मनः षष्ठानाम् इन्द्रियाणां भूतसप्तनाम् अनिर्देशः पुरुषशब्दश् च पुरुषार्थत्वाद् इत्य् उक्तम् ।
 </details>
 
+<details><summary>भारुचिः (En - GPT 6.2 Sol.)</summary>
+
+“Of the seven”: mahat is included here as the seventh. For that purpose the tanmātras and ahaṃkāra are also mentioned again. [Lacuna.] From the subtle portions of those principles, which are not fixed in [particular forms] and are general, all this manifested world comes into existence. From the imperishable comes the perishable, that is, from the eternal comes the non-eternal. The term puruṣa is to be understood as applied to them because they serve the purpose of the person. Or the seven elements are mentioned in connection with the sense faculties of which mind is the sixth [reading uncertain]; the application of puruṣa on account of their serving the person's purpose has been explained.
+</details>
+
 <details><summary>सर्वज्ञानारायणः (मन्वर्थनिबन्धः)</summary>
 
 तेषामिति । अन्तःकरणंपञ्चेन्द्रियाण्यात्ममात्रा च तदवच्छिन्नेति सप्त । तेषांपुरुषाणांपुरुषदेहे सीदतां कार्योत्पादने महाबलानां सूक्ष्माभ्यो लिङ्गमूर्तिरूपाभ्यो मात्राभ्योऽव्ययाच्च प्रकृतेर्व्ययंविनाशि स्थूलदेहरूपंकार्यं संभवत्युत्पद्यते ।
@@ -659,6 +702,13 @@ succeeding and whatever it is and in whatever form and place, so many qualities 
 नेह पृथिव्याद्भूतानां क्रमो ऽभिप्रेतः । किं तर्हि । आकाशादि । वक्ष्यति हि "आकाशाज् (आकाशं) जायते तस्मात्" (१.७५) इत्य् एवम् । आकाशम् आद्यं तस्य शब्दो गुणः तस्मात् परो वायुः स्पर्शगुणस् तस्यापि शब्दः साम्सर्गिकस् तथा च द्विगुणो वायुर् एवं **यो यो** यावताः(तां) पूरणो **यावतिथः** द्वितीयस् तृतीयो वा भूतविशेषः भूतात्मा वा स **तावद्गुणः** द्विगुणस् त्रिगुणश् चतुर्गुणः पञ्चगुणो वा । एवं च भूतानाम् एकैकगुणत्वे सति संसर्गादिकम् अनेकगुणग्रहणं विज्ञेयम् । 
 
 *अर्थनिवृत्तिम् उक्त्वा सञ्ज्ञादिवृत्तिम् इदानीम् आह* ।
+</details>
+
+<details><summary>भारुचिः (En - GPT 6.2 Sol.)</summary>
+
+The order intended here is not that of the elements beginning with earth. Rather it begins with space. For he will say “आकाशं जायते तस्मात्” — “From that space arises” (1.75; the source offers variant readings). Space is first; sound is its quality. Subsequent to it is air, whose quality is touch; it also possesses sound through association. Accordingly air has two qualities. In this manner each particular element, or entity constituted by an element, which completes a particular number in the sequence, second or third and so on, has that number of qualities: two, three, four or five. Thus, although the elements individually possess one quality, their acquisition of several qualities through association and the like is to be understood.
+
+Having described the production of things, he now describes the production of their names and the like.
 </details>
 
 <details><summary>सर्वज्ञानारायणः (मन्वर्थनिबन्धः)</summary>

@@ -159,6 +159,11 @@ truthful in speech, steady, expert, kind to all beings, orthodox, devoted to the
 इत्य् उक्तं सञ्ज्ञोपदेशप्रयोजनम् ।
 </details>
 
+<details><summary>भारुचिः (En - GPT 6.2 Sol.)</summary>
+
+“Together with Kalpa and the secret teaching” has the purpose of providing the means for the practice of ritual and the knowledge of the Self. Alternatively, the mention of Kalpa serves to indicate all the auxiliaries; and the mention of the secret teaching serves to indicate knowledge of the meaning of the Veda. Thus, because he gives the text and knowledge of its meaning, the ācārya is superior to all teachers. The prescribing of the designation ācārya [the words concerning a Kṣatriya and childhood are corrupt] serves to facilitate usage. Thus he will say, “उपाध्यायाद्दशाचार्यः” — “An ācārya is ten times [weightier] than an upādhyāya” (2.145), and so on. By this the designations upādhyāya and the others are explained [as to their purpose].
+</details>
+
 <details><summary>सर्वज्ञानारायणः (मन्वर्थनिबन्धः)</summary>
 
 संकल्पमित्येकदेशेन षडङ्गोपलक्षणम् । सरहस्यं अत्यन्तगुह्यतदर्थव्याख्यासहितं न तूपनिषद्भागोरहस्यंवेदपदादेव तल्लाभात् ।
@@ -259,6 +264,29 @@ teaches a portion of the Veda, is the *Upādhyāya*.’
 <details><summary>गोविन्दराजः</summary>
 
 **एकदेशम्** इति । वेदभागं वेदाङ्गानि वा शिक्षाकल्पनिरुक्तव्याकरणज्योतिषछन्दांसि यो जीविकार्थम् अर्पणपूर्वम् **अध्यापयति स उपाध्याय उच्यते **॥ १.१४१ ॥
+</details>
+
+<details><summary>भारुचिः (En - GPT 6.2 Sol.)</summary>
+
+That is, the mantras alone, the Brāhmaṇa alone, or a part thereof [the transcript reads a defective abrāhmanamātram].
+
+वेदाङ्गान्य् अपि वा पुनः ।
+
+Or again the auxiliaries of the Veda —
+
+That is, without the Veda itself. Why? From the force of the undertaking of this injunction. It may be all of them together, separately, or a portion of them.
+
+यो ऽध्यापयति वृत्त्यर्थम्
+
+He who teaches for the sake of his livelihood —
+
+Not for the sake of dharma. Thus the distinction between the ācārya and the other in respect of teaching part of the Veda for dharma, or teaching the entire Veda for livelihood, and the resulting relative status as an ācārya, is prescribed in scripture [the sentence is corrupt; the precise comparative relation is uncertain].
+
+उपाध्यायः स उच्यते ॥ २.१४१ ॥
+
+He is called an upādhyāya.
+
+The purpose of prescribing the designation has been stated.
 </details>
 
 <details><summary>सर्वज्ञानारायणः (मन्वर्थनिबन्धः)</summary>
@@ -391,6 +419,18 @@ paternal uncle, father-in-law are *gurus*; the elder brother, the Accomplished S
 मातर्य् अपि चैवम् एव शेनरव (?) निर्दिष्टम् अर्थवद् विज्ञेयम् । वक्ष्यति हि- "सहस्रं तु (?) पितुर् माता" (म्ध् २.१४५) इति । अथ वायम् अपि गुरुर् भवति, किं पुनः पूर्वौ ब्रह्मोपकारकौ – इत्य् आचार्योपाध्यायस्तुतिः ।
 </details>
 
+<details><summary>भारुचिः (En - GPT 6.2 Sol.)</summary>
+
+Not on account of initiation and teaching: this is understood from the force of undertaking this injunction and from the mention of the conception rite. This is understood to refer to a father apart from the benefits of initiation and teaching. Thus he indicates only the benefit of conception and the subsequent acts together with nourishment, by the words “and nourishes him with food.” [A connecting expression is corrupt.] The mention of a Brāhmaṇa is illustrative. “He is called a guru.” Some say that this is the general designation itself. Thus the ācārya is the foremost of gurus, whereas this is the particular designation [for the father]. As Vyāsa says:
+
+प्रभुः शरीरप्रभवः प्रियकृद् वृत्तिदो गुरुः ।  
+हितानाम् उपदेष्टा च प्रत्यक्षं दैवतं पिता ॥ इति ।
+
+“The father is the lord, the source of the body, the doer of what is pleasing, the giver of a livelihood, the guru, the instructor in what is beneficial, and the visible deity.”
+
+The statement is also to be understood as meaningful in the case of the mother [an intervening expression is damaged]. For he will say, “सहस्रं तु पितुर्माता” — “The mother [exceeds] the father a thousandfold” (2.145, variant). Alternatively, this person too becomes a guru; how much more so the preceding two, who confer the benefit of Brahman. Thus it is praise of the ācārya and upādhyāya.
+</details>
+
 <details><summary>सर्वज्ञानारायणः (मन्वर्थनिबन्धः)</summary>
 
 गर्भाधानादि कर्मोपनयनान्तंकरोत्यन्नेन च पुष्णाति यःसगुरुरिति पितैवोक्तः । तदेकदेशमात्रकरणे तु पितृत्वमात्रम् ।
@@ -489,6 +529,11 @@ purposes of the obligatory rites, (3) the *Viśesavṛta, i.e*., one who is appo
 <details><summary>भारुचिः</summary>
 
 गुरुप्रकरणे ऋत्विक्सञ्ज्ञो चादेशस् तेषां गुरुत्वज्ञापनार्थः । गुरूणां तद् उच्यते प्रत्युत्थानाभिवादनादि, तद् एषाम् अपि यथा स्याद् इति । इदानीं सर्वगुरुभ्य आचार्यस्य ज्यायस् त्व् अध्या(ज्ञा)पनार्थम् इयं स्तुतिः ।
+</details>
+
+<details><summary>भारुचिः (En - GPT 6.2 Sol.)</summary>
+
+The prescription of the designation ṛtvij in the section concerning gurus serves to make their character as gurus known. What is said with regard to gurus, such as rising and saluting, is thus to apply to them also. Now the following is praise intended to make known the superiority of the ācārya over all the gurus.
 </details>
 
 <details><summary>सर्वज्ञानारायणः (मन्वर्थनिबन्धः)</summary>
@@ -626,6 +671,11 @@ regarded as similar to Viṣṇu.’
 **आवृणोत्य्** आच्छादयत्य् अपि । कथम् । सत्येन । केनाच्छादयति । ब्रह्मणा वेदाध्यापनेन तदर्थव्याख्यानेन उभाभ्यां वा । किं तत् । श्रवणाव् उभौ (?) । कस्य । शिष्यस्य । "**स माता स पिता ज्ञेयः**" अनेनोपकारविशेषेणैवं च (?) कृत्वा गुणवद्भ्यां मातापिट्भ्याम् इयम् आचार्यस्य स्तुतिस्मृतीयस्थानोपदेशसामर्थ्याद् वेदितव्या । न निर्गुणाभ्याम् । अतस् **तं न द्रुह्येत् कदाचन** । कस्मिंश् चिद् अपि काले कृतार्थो ऽपीत्य् अर्थः । अपरे त्व् आहुः — आचार्योपाध्याययोर् इयं स्तुतिः, आचार्यस्यैवोत्तरविवक्षार्था । तत् त्व् इदम् असमर्थाविरोधाद् इति । तस्मात् पुनर् निषेकाद्यल्पोपकाराभ्यां मातापितृभ्याम् अज्यायोभ्यां महोपकारस्य ज्यायः सयमः (?) आचार्यस्य स्तुतिः क्रियते "**स माता स पिता ज्ञेयः**" इत्य् अत्र । उच्यते यस्मात् ।
 </details>
 
+<details><summary>भारुचिः (En - GPT 6.2 Sol.)</summary>
+
+Āvṛṇoti means “covers” or “fills.” In what manner? Truly. With what does he fill them? With Brahman, by teaching the Veda, by explaining its meaning, or by both. What does he fill? Both ears. Whose? The pupil's. “He is to be regarded as mother and father”: by this special benefit, this commendation of the ācārya through comparison with a virtuous mother and father is to be understood on the strength of the Smṛti's prescription of the grounds of respect. It is not by comparison with a mother and father devoid of qualities. Hence he should never act against him, at any time, even when his purpose has been accomplished. Others say: this is praise of the ācārya and the upādhyāya, but is intended to express the ācārya alone in the subsequent discussion. This [interpretation involves a question of] incompatibility of meaning [uncertain]. Thus the praise of the ācārya who confers the greater benefit, as superior to the mother and father who confer the smaller benefit of conception and so on, is made here by “He is to be regarded as mother and father.” The reason is stated as follows.
+</details>
+
 <details><summary>सर्वज्ञानारायणः (मन्वर्थनिबन्धः)</summary>
 
 अत्रऋत्विगपेक्षयोपाध्यायापेक्षया च वेदोपाध्यायाचार्यो मान्यतरावित्याह यआतृणत्तीति । यआतृणत्यवितथेनकर्णाविदुःखं कुर्वन्नमृतंसंप्रयच्छन् तंमन्येत पितरंमातरंच तस्मै न द्रुह्येतकतमच्च नाहेति श्रुतेरयमर्थोनिबद्धः । आतृणत्ति सूच्या सूत्रेणैव कुसुमंविध्य्या श्रोत्रं संश्लेषयति ओंकारेण सर्ववाक्संतृणत्तीत्यादिश्रुतिश्रुतृदिधातोरेवमर्थत्वेन प्रसिद्धेः । अवितथममिथ्यात्वेन । ब्रह्मणा वेदेन । समाता पिता मातेव पितेवेत्यर्थः ।
@@ -756,6 +806,17 @@ suffering from shooting pains, then she gives him birth, being rendered unconsci
 इत्य् एतद् अपि व्याख्यातम् । एवं च कृत्वा गुणवद्भाम् एव मातापितृभ्याम् आ (३ अक्ष् मिस्सिन्ग्) चार्यसंस्तवो युक्तः । निर्गुणः पिता उत्पादकत्वेनोपनयनादिसंस्कारहेतुः (??) । तत्र
 </details>
 
+<details><summary>भारुचिः (En - GPT 6.2 Sol.)</summary>
+
+[This applies to the parent] possessed of every quality, as the cause of the sacraments such as initiation and of teaching.
+
+सहस्रं तु पितुर् माता गौरवेणातिरिच्यते ।
+
+“The mother exceeds the father a thousandfold in honour” (variant reading of 2.145).
+
+This too has been explained. In this manner the praise of the ācārya in comparison with a mother and father possessed of qualities is fitting [a few syllables are missing]. A father devoid of qualities, being the begetter [the clause concerning the cause of initiation and other sacraments is corrupt]. In that case:
+</details>
+
 <details><summary>सर्वज्ञानारायणः (मन्वर्थनिबन्धः)</summary>
 
 दशोपाध्यायानतिरिच्य तत्तद्दशकापेक्षयाउत्कृष्येत गौरवेण धर्मेण तत्तद्विषये कर्तव्ये
@@ -868,6 +929,11 @@ the physical body.’
 विप्रग्रहणं दर्शनार्थम् । त्रयाणां प्रकृतत्वात् । किं चान्यत् ।
 </details>
 
+<details><summary>भारुचिः (En - GPT 6.2 Sol.)</summary>
+
+The mention of the Brāhmaṇa is illustrative, because all three [twice-born varṇas] are under consideration. What else?
+</details>
+
 <details><summary>सर्वज्ञानारायणः (मन्वर्थनिबन्धः)</summary>
 
 केवलोत्पत्तिमात्रकारिणः पितुर्ब्रह्मपिता सावित्र्यामुत्पादयिता गरीयान् प्रेत्यमोक्षसाधनपर्यन्तयोग्यतापादकत्वादिह च सर्वकर्माधिकारापादकत्वात् । शाश्वतंचिरकालस्थायिफलम् क्वचित्ब्रह्मदात्रोरिति पाठः ।
@@ -954,6 +1020,11 @@ his imparting the Veda.’—‘Therefore the learned expounder of the Veda is n
 इयं यया (?) मातापितृनिन्दयाचार्यस्तुतिः प्रकरणसामर्थ्याद् वेदितव्या इयं चा [१ अक्ष् उन्च्लेअर्] अव्यवहिता (?) ।
 </details>
 
+<details><summary>भारुचिः (En - GPT 6.2 Sol.)</summary>
+
+This is to be understood, from the force of the context, as praise of the ācārya by disparagement of [the merely generative function of] the mother and father. And it is immediately connected [the last expression is damaged].
+</details>
+
 <details><summary>सर्वज्ञानारायणः (मन्वर्थनिबन्धः)</summary>
 
 कामसिद्धेरपि तत्रोद्देशात् कामादित्युक्तम् । संभूतिंजन्ममात्रम् ।
@@ -1037,6 +1108,11 @@ gives him birth in knowledge.’
 <details><summary>भारुचिः</summary>
 
 प्रकरणान्तरेणेयम् अन्या प्रकृतार्थस्तुतिः ।
+</details>
+
+<details><summary>भारुचिः (En - GPT 6.2 Sol.)</summary>
+
+This is another commendation of the matter under consideration by means of a different aspect of the subject.
 </details>
 
 <details><summary>सर्वज्ञानारायणः (मन्वर्थनिबन्धः)</summary>
@@ -1145,6 +1221,11 @@ a *Guru* who, having performed the rite, imparts to him the Veda.’
 <details><summary>भारुचिः</summary>
 
 एकदेशोपकारम् अपि सन्तम् उपाध्यायसञ्ज्ञं किं पुनर् महोपकारम् आचार्यम् इत्य् आचार्यप्रशंसापि सती न ह्य् अकस्मात् प्रशंसा स्याद् इत्य् अस्याप्य् उपाध्यायस्य गुरुत्वावगतिः । अधुना परकृतेर् उपोद्घातार्थम् अयम् आरभ्यते श्लोकः प्रकृतार्थस्तुत्यै ।
+</details>
+
+<details><summary>भारुचिः (En - GPT 6.2 Sol.)</summary>
+
+Even one who confers a benefit relating to only a part [of the Veda], and is designated an upādhyāya, [is a guru]; how much more so the ācārya who confers a great benefit. Though this is praise of the ācārya, praise cannot occur without a ground; consequently the character of this upādhyāya also as a guru is understood. Now the following verse is undertaken as an introduction to an account of a deed done by another, in order to commend the subject under consideration.
 </details>
 
 <details><summary>सर्वज्ञानारायणः (मन्वर्थनिबन्धः)</summary>
@@ -1257,6 +1338,11 @@ Teacher,—be he a child or of the same age as oneself,—as towards the Guru.�
 <details><summary>भारुचिः</summary>
 
 न च जन्मतः (?) पिता । किं तर्हि । ब्रह्मदः पितेत्य् अस्मिन्न् अर्थे पुराकृतिर् उदाह्रियते ।
+</details>
+
+<details><summary>भारुचिः (En - GPT 6.2 Sol.)</summary>
+
+A father is not [merely] one who begets. Rather, the following ancient account is cited to establish that one who gives Brahman is a father.
 </details>
 
 <details><summary>सर्वज्ञानारायणः (मन्वर्थनिबन्धः)</summary>
@@ -1443,6 +1529,11 @@ See Comparative notes for [Verse 2.150].
 यस्माद् इयम् अत्र स्तुतिः ।
 </details>
 
+<details><summary>भारुचिः (En - GPT 6.2 Sol.)</summary>
+
+Because the following is a commendation in this connection:
+</details>
+
 <details><summary>सर्वज्ञानारायणः (मन्वर्थनिबन्धः)</summary>
 
 तमर्थकिमेतदस्य युक्तंन वेति ।
@@ -1525,6 +1616,11 @@ See Comparative notes for [Verse 2.150].
 <details><summary>भारुचिः</summary>
 
 एवं च सति –
+</details>
+
+<details><summary>भारुचिः (En - GPT 6.2 Sol.)</summary>
+
+This being so:
 </details>
 
 <details><summary>सर्वज्ञानारायणः (मन्वर्थनिबन्धः)</summary>
@@ -1614,6 +1710,11 @@ See Comparative notes for [Verse 2.150].
 <details><summary>भारुचिः</summary>
 
 तथा च सति –
+</details>
+
+<details><summary>भारुचिः (En - GPT 6.2 Sol.)</summary>
+
+And accordingly:
 </details>
 
 <details><summary>सर्वज्ञानारायणः (मन्वर्थनिबन्धः)</summary>
@@ -1708,6 +1809,11 @@ sense that where one uses the term ‘*Brāhmaṇaparivrājaka*’, the Brāhma�
 **क्षत्रियादीनां** च **वीर्यादि**ग्रहणं प्रकृतार्थस्तुत्यर्थम् अप्रकरणाद् वीर्यादीनां दृष्टान्तत्वेन । एवं च व्यवस्थिते प्रकरणार्थे,
 </details>
 
+<details><summary>भारुचिः (En - GPT 6.2 Sol.)</summary>
+
+The mention of prowess and the like among Kṣatriyas and the others is for the praise of the subject under consideration. Since these are not the topic of the section, prowess and the other factors are mentioned by way of illustration. The subject of the section having thus been established:
+</details>
+
 <details><summary>सर्वज्ञानारायणः (मन्वर्थनिबन्धः)</summary>
 
 ज्ञानतोज्ञानाधिक्येन ।
@@ -1777,6 +1883,11 @@ He who, ‘*though young*’—is of young age—and yet carries on his study,�
 <details><summary>भारुचिः</summary>
 
 एवं च सति –
+</details>
+
+<details><summary>भारुचिः (En - GPT 6.2 Sol.)</summary>
+
+This being so:
 </details>
 
 <details><summary>सर्वज्ञानारायणः (मन्वर्थनिबन्धः)</summary>
@@ -1862,6 +1973,11 @@ is expressed in slightly different words (12. 30. 40 ff.) and with added similes
 <details><summary>भारुचिः</summary>
 
 किं च –
+</details>
+
+<details><summary>भारुचिः (En - GPT 6.2 Sol.)</summary>
+
+And further:
 </details>
 
 <details><summary>सर्वज्ञानारायणः (मन्वर्थनिबन्धः)</summary>
@@ -1966,6 +2082,15 @@ without wings, so is the Brāhmaṇa devoid of *Mantras*.’
 > **कार्यं श्रेयो ऽनुशासनम् ।**
 
 वेदशास्त्राध्यापनानुपवहेन (पनेनानुपदेन?) सम्बध्यते । अर्थप्राप्तानां हिंसादीनाम् अधर्माणाम् अयं प्रतिषेधः ।
+</details>
+
+<details><summary>भारुचिः (En - GPT 6.2 Sol.)</summary>
+
+[The transcript's editor notes that the following commentary may belong to 2.149, or possibly 2.145. It is retained here in the order of the supplied transcript.]
+
+From the force of the context, even the revealed passages [of a different immediate purport] are meant to praise the ācārya. The greater dignity of the ācārya than of the mother and father, on account of the exceptional benefit he confers, and the illustration, are to be understood as the emphatic praise conveyed by the account of an actual occurrence. Since both instructions have a purpose, when the sacrificial teacher, father and mother are present together, there is an option concerning the ācārya together with the father and mother in salutations and acts of respect [construction uncertain].
+
+Now, concerning the student's study, the following rule for the teacher who is well disposed is stated:
 </details>
 
 <details><summary>सर्वज्ञानारायणः (मन्वर्थनिबन्धः)</summary>

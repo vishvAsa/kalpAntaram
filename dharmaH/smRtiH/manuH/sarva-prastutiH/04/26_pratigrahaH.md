@@ -104,6 +104,11 @@ tanks and wells, milk in the cow-pen,—these may he accepted even from one whos
 अजीवतः प्रतिग्रहो येभ्यो ऽसत्कारिभ्यः शूद्रश् (?) चेष्यते तेभ्य एवम् **एधोदकादीन्य्** अनापद्य् अप्य् अभ्यनुज्ञायान्त अनापत्प्रकरणोपदेशसामर्थ्याद् अस्य कृतान्नस्य चाभ्युद्यतस्य नियमाद् **एधोदकानि** याचित्वा विप्रतिगृह्णीयाद् इत्य् एतद् अर्थाद् आपद्यते । अन्यथा ह्य् अन्नसम्बन्धो ऽभ्युदितशब्दः प्रयोजनाभावाद् अवक्तव्यः स्यात् । दण्डœउपिकया चैधोदकादीनाम् अयाचितोपपन्नानाम् अप्रणोदः (?) सिद्धः । अयाचितलाभस्य लघुतरसामर्थात् । अथ वायम् **अभ्युद्यत**शब्दः सर्वेषाम् एवैधोदकादीनां विशेषणमात्रः स्यात् । ततो ऽयम् अयाचितलाभः सर्वद्रव्यविषय एव, नान्नमात्रस्य । तथा च गौतमः प्रशस्तं द्विजातिभ्यः प्रतिग्रहम् उक्त्वा "एधोदकादीन्य् अप्राणोद्यानि सर्वेभ्यः" (ग्ध् १७.२–३) इत्य् आह । अस्यार्थवादः ।
 </details>
 
+<details><summary>भारुचिः (En - GPT 6.2 Sol.)</summary>
+
+From those unrighteous persons, including a Śūdra, from whom acceptance of gifts is permitted for one who cannot subsist, fuel, water and the rest are thus permitted even in the absence of distress, because of the force of teaching this in the section concerning absence of distress. And because cooked food is restricted by the qualification of being offered, it follows by implication that fuel, water and the rest may be accepted even after asking. Otherwise the word “offered,” connected with food, would have no purpose and would not have to be stated. By the principle of the stick and the cakes, the non-rejection of fuel, water and the rest when obtained without asking is established, because of the lesser gravity of obtaining what is unsolicited. Alternatively the word “offered” may qualify all of the objects, fuel, water and the rest. Then obtaining what is unsolicited concerns all the objects, not food alone. Accordingly Gautama, having spoken of proper gifts from twice-born men, says एधोदकादीन्य् अप्राणोद्यानि सर्वेभ्यः, “fuel, water and the rest are not to be rejected, from anyone” (17.2–3). The following is an explanatory statement concerning this.
+</details>
+
 <details><summary>सर्वज्ञानारायणः (मन्वर्थनिबन्धः)</summary>
 
 अत्राभयदक्षिणाव्यतिरिक्तेष्वभ्युद्यतमिति सर्वत्र संबध्यते । अभ्युद्यतमभ्यर्थ्य दत्तम् । सर्वतोप्रतिग्राह्यवित्तादपि प्रतिगृह्णीयात् प्रतिग्रहीतृवृत्तौ नतु तन्निवृत्तोपि याचित्वा ग्रहणेतु दोषः । अभयरूपांदक्षिणाम् ।
@@ -221,6 +226,11 @@ prostitute, the eunuch, the dancer—gifts of these should be refused, even when
 आहृता चासौ तं देशम् आनीता यत्र प्रतिग्रहीताभ्युदिता च तद्देयत्वेन कल्पिता । **आहृताभ्युदिता**थ वा हृता गवादिप्राणिभिक्षां महार्हाभ्युद्यतां हिरण्याद्यपराणिभिक्षां एवं चैतद् देहवतः पूर्वम् अप्रचोदितां स्वयं तत्प्रयुक्तेन चान्येन चान्येन विद्यान्ना (?) लिङ्गेन ग्राह्यम् । एताम् एवं विशिष्टां भिक्षां **प्रजापतिर् मेने** (?) । प्रजापतिग्रहणं चायाचितलाभस्तुत्यर्थम् । "**अपि दुष्कृतकर्मणः**" वर्णापशदात् । किं पुनः प्रशस्तद्विजातिशूद्रेभ्यः (?) **अपिस्** तत्र सम्भावनायां न समुच्चये । असत्त्वाद् दारूणाम् अप्रतिग्राह्या शङ्कयेयम् अयाचितलाभस्तुतिप्ररोचना याच्यते । निर्दोषतया अयाचितलाभस्याल्पदोषतया न ह्य् अस्मात् स्तुतिः प्रवर्तत इति कृत्वा स्तुत्यायम् अर्थो ऽपि ज्ञातुं शक्यः । आत्मार्थः तावद् अयाचितं न नियमतो ग्राह्यकतयैवम् उद्दिश्यते । गुर्वादिप्रयोजने त्व् एतस्मिन् नियमयिष्यते ग्रहणस्य । येन तत्प्रत्याख्यानम् आह –
 </details>
 
+<details><summary>भारुचिः (En - GPT 6.2 Sol.)</summary>
+
+It is brought, that is, brought to the place where the recipient is, and offered, that is, prepared as something to be given to him. Or “brought” [refers to] alms consisting in animate things such as cows, and “offered” to valuable alms consisting in inanimate things such as gold. Thus, what is for a person having a body, without a prior request by himself or by someone else employed by him [the ending is corrupt], may be accepted. Prajāpati regarded such alms with these particular qualifications [as fit to be accepted]. The mention of Prajāpati is for praising unsolicited acquisition. “Even from one whose deeds are evil,” from one who is an outcast of the varṇas. How much more from commendable twice-born men and Śūdras! [The final group in the transcript is uncertain.] The word “even” is used in the sense of possibility or emphasis, not aggregation. One might doubt, because of the badness of the donor, that his fuel and the like may be received; this praise of unsolicited acquisition is stated to encourage it. Because unsolicited acquisition is free of fault, or because it has little fault—for praise does not occur without reason—it is possible to understand this meaning by the praise. For oneself, in the first place, what is unsolicited is not stated as being invariably to be accepted. But for the sake of one's gurus and the rest he will restrict it by requiring acceptance in that case. Therefore he speaks of its rejection:
+</details>
+
 <details><summary>सर्वज्ञानारायणः (मन्वर्थनिबन्धः)</summary>
 
 भिक्षां आवृतांसंगृहं अभ्युद्यतांप्रयत्नोपढतां पुरस्तात्पूर्वमप्रचोदितां दास्यामीत्यनिवेदिताम् ।
@@ -324,6 +334,11 @@ This verse is quoted in *Aparārka* (p. 407);—and in *Hemādri* (Dāna, p. 56)
 अत्रापि न ह्य् अकस्माद् अग्रहणनिन्दा युक्तेत्य् अतो ऽस्याग्रहणनियमो विज्ञायते । उक्तश् चात्र नियमो गुरुभृत्यातिथिदेवनिमित्तस्यायाचितग्रहणस्य सदुपयोगेन महाप्रयोजनत्वाद् असाधनस्य । इतरथा हि तदग्रहणे तस्य धर्मस् तत्सङ्ग्रहप्रत्यवायाय स्यात् । एवं च सतीदं तदर्थग्रहणनिन्दावचनम् **[२१०]** अर्थवद् भवतीत्य् आत्मसंयमश् चात्र श्रूयते । इत्य् उक्तेस् त्व् अयं तत्र इति उदूर्ध्वश् चायम् आत्मा सन्निहितद्रव्योपभोगात् । अतो यथोक्त एवार्थो युक्तः । यतश् चैतद् एवम् अतः –
 </details>
 
+<details><summary>भारुचिः (En - GPT 6.2 Sol.)</summary>
+
+Here too censure of non-acceptance is not proper without a ground; hence the restriction concerning acceptance is understood. And the rule is stated here concerning unsolicited acquisition for the sake of one's guru, dependants, guests and gods, because of the great purpose resulting from its proper use by one lacking the means. Otherwise, when he does not accept it, his dharma [would be lost], and there would be fault in not procuring its means. Thus this statement censuring [non-]acceptance for that purpose is meaningful, and self-restraint too is heard here. [The subsequent words concerning the self and enjoyment of available things are corrupt.] Therefore the meaning is appropriate as stated. And because this is so, therefore:
+</details>
+
 <details><summary>सर्वज्ञानारायणः (मन्वर्थनिबन्धः)</summary>
 
 पञ्चदशवर्षाणि पित्र्यं दैवं च तस्य वृथा भवति यस्तामवमन्यतेप्रतिक्षिपतीति निन्दार्थवादः । पूर्वविधिविशेषदोषानां दृढीकरणार्थः ।
@@ -411,6 +426,11 @@ is presented without asking, conveyances, house, fish, Priyaṅgu corn, garlands
 <details><summary>भारुचिः</summary>
 
 उदकग्रहणाद् अत्र सर्वद्रव्योपसंहार एवायं न वाख्यान्तरम् इदम् अन्यथा ह्य् एधोदकादिश्लोकपठितस्योदकस्य पुनः **शय्यादिषु** पाठो ऽनर्थकः स्यात् । तथा च गौतमः एधोदकानि शय्यादिभिर् एकसूत्र एव पठति- "एधोदकयवसमूलफले"(?) (ग्ध् १७.३) इत्येवमादि । पयोग्रहणाच् च गृतादि प्रणुद्यते । **धाना**ग्रहणाच् चान्यात् कृतान्नं **मत्स्यमांसयोस्** तु नानाश्रयत्वात् पृथग्ग्रहनम् । शाकुनिकादिभ्यो मांसं कैवर्तिकेभ्यो मत्स्याः । श्लोकवच् छब्दवृत्त्या वा लोके ऽपि किं मांसम् उत मत्या इति पृथङ्मत्स्यग्रहणं गोबलीवर्दवच् च अयं तु वाक्यभेदम् आश्रित्येदम् आह । उभयेषाम् अपि त्व् एधोदकादीनां शय्यादीनां च सत्य् अर्थित्वे प्रतिग्रहः । अतश् चायम् अप्रणोदः शय्यादीनाम् अयाचितप्रतिग्रह एव प्रणोदशब्देनाभिधीयते । न त्व् अनेन नियमेनैषां प्रतिग्रह उच्यते । येन तद् अगृह्णन् प्रत्यवयाद् एवं च सति तस्य दृष्टार्थत्वे ऽपि सति अशासनीयत्वं तत् त्व् एतन् (?) न्याय्यम् अन्याय्यं वेति विचारणीयम् । यतश् चैतद् एवम् अतः –
+</details>
+
+<details><summary>भारुचिः (En - GPT 6.2 Sol.)</summary>
+
+Because water is mentioned here, this is the concluding enumeration of all the objects, not another statement; otherwise, the renewed recitation of water among beds and the rest, when it was recited in the verse on fuel, water and so forth, would be purposeless. Accordingly Gautama recites fuel, water and beds and the rest in one and the same Sūtra: “fuel, water, barley, roots, fruits” (17.3; uncertain quotation), and so forth. By the mention of milk, clarified butter and the rest are [included in what should not be] rejected [the transcript has only praṇudyate, which gives the opposite sense]. And by parched grain, other prepared food; fish and meat are mentioned separately because they have different sources. Meat from bird-catchers and the like, fish from fishermen. Or by the usage of the words, in the world too one says “Is it meat or fish?” Thus fish is mentioned separately, as in the case of cow and bull. But another, adopting the view that they are separate statements, says this: acceptance of both fuel, water and the rest, and beds and the rest, takes place when there is need. Thus the non-rejection of beds and so forth is denoted by the word [“non-”]rejection only with regard to accepting what is unsolicited. By this, their acceptance is not stated as obligatory, such that one who does not accept them would incur fault; and thus even though it has a visible purpose, it would not be a matter of scriptural command [uncertain]. Whether this is right or wrong must be considered. And because this is so, therefore:
 </details>
 
 <details><summary>सर्वज्ञानारायणः (मन्वर्थनिबन्धः)</summary>
@@ -504,6 +524,11 @@ dependants one may accept food from the Śūdra; but he himself shall not partak
 गुरवः पित्रादयः पुत्रदारप्रभृतयो भृत्याः तान् क्षुद्योगपङ्कलग्नान् उद्धर्तुम् इच्छन्न् अर्चिष्यंश् च देवताः तद् अप्य् असाधनयेच्छया देवतानां च क्षुद्योगासम्भवाद् अत्राव्यना(?)शब्दः प्रयुक्तः । येन गुरुवत् कर्ता सम्भरणं नास्त्य् एवम् अतिथिष्व् अपि वक्तव्यम् । यत एते तत्पूजायै सर्वतः प्रतिगृह्णीयाद् अपशस्तद्विजातिशूद्र्भ्यो ऽपीतीत्य् उक्तम् । न त्व् आपत्कल्पविहितेभ्यो ऽत्यन्तासद्भिः प्रकरणभेदाद् गुर्वादिप्रयोजनत्वाच् चास्यावृत्तिकर्शितस्यापत्कल्पोपदेशः । तथा च वक्ष्यति – "अवृत्तिकर्शितः सीदन्न् इमं धर्मं समाचरेत्" (म्ध् १०.१०१) इति । गुर्वाद्यर्थस् तु प्रतिग्रहाच्छादनवृत्तेनावृत्तिकर्शितस्य । "**न तु तृप्येत् स्वयं ततः**" इत्य् एतत् कृतव्याख्यानम् ।
 </details>
 
+<details><summary>भारुचिः (En - GPT 6.2 Sol.)</summary>
+
+The gurus are father and the rest; the dependants are children, wife and the rest. Wishing to raise them out of the mire of hunger, and intending to honor the deities also, when he lacks the means of doing so. Since hunger cannot be connected with deities, the word “honor” is used here [the Sanskrit word in the explanation is corrupt]; because maintenance by the performer, as in the case of a guru, does not exist [in their case]. The same is to be said of guests [uncertain]. Hence for the sake of honoring them he may accept from all, that is, even from uncommendable twice-born men and Śūdras, as stated. But not from the utterly bad, from whom acceptance is prescribed in the rule for distress, because of the difference in context, and because the purpose of this rule is [maintaining] one's gurus and the rest. The teaching of the rule for distress concerns one pressed for a livelihood. Accordingly he will say “Suffering, pressed by lack of livelihood, he should practice this dharma” (10.101). The acceptance of gifts for one's gurus and the rest, however, concerns one not pressed for a livelihood [the intermediate expression is corrupt]. “But he should not satisfy himself from them” has been explained.
+</details>
+
 <details><summary>सर्वज्ञानारायणः (मन्वर्थनिबन्धः)</summary>
 
 गुरून् मातापित्राचार्योपाध्यायादीन् । उज्जिहीर्षन्न्वृत्त्या नश्यतौत्तरिष्यन् । देवताअतिथींश्चार्चिष्यन्निति प्राक्संकल्पिकत्वे सत्यर्चनस्य सर्वतोनिन्दितादपि । तृप्येदुपयुञ्जीत तस्यांशेन ।
@@ -588,6 +613,11 @@ The term, ‘*Teachers*, ‘here includes all *dependants* also.
 <details><summary>भारुचिः</summary>
 
 एतस्माच् च गम्यते नायम् आपत्कल्पप्रतिग्रहो ऽत्यन्तासद्भ्यो ऽपि गुर्वादिपूजाप्रयोजन इति । कर्मणा शूद्रस्याभोज्यान्नत्वम् इत्य् उक्तम्, नेतरस्य । "नाद्याच् छूद्रस्य पक्वान्नम्" (म्ध् ४.२२३) इत्य् अत्र श्लोके । इष्यते चानन्यस्यापि भोज्यान्नत्वम्, यत इदम् आरभ्यते अप्राप्तप्रापणार्थम् –
+</details>
+
+<details><summary>भारुचिः (En - GPT 6.2 Sol.)</summary>
+
+From this too it is understood that the acceptance of gifts for the sake of honoring one's gurus and the rest is not acceptance under the rule for distress, even from utterly bad persons. The food of a Śūdra is unfit to be eaten by reason of his conduct, as stated in the verse “he should not eat the cooked food of a Śūdra” (4.223), not that of another [i.e. a Śūdra of good conduct]. And it is desired that the food of another [kind] too be fit to be eaten. Hence the following is undertaken to establish what would not otherwise follow.
 </details>
 
 <details><summary>सर्वज्ञानारायणः (मन्वर्थनिबन्धः)</summary>
@@ -679,6 +709,11 @@ made with milk may be eaten even from a Śūdra.’
 <details><summary>भारुचिः</summary>
 
 **आर्धिको** ऽंशहरः । कश् चासौ । पारशवः तत्कुलीनानां स्नातकानाम् असौ भोज्यान्नः । <u>अपरे</u> तु कृष्यादिव्यवहारेषु सम्भूयकारिणम् आहुः । पितृपितामहानुवृत्तं कुलमित्रम् । गोपालदासनापिता आत्मीया एव । शाके त्व् अश्राद्धिनो ऽपि सन्तः शूद्रा भोज्यान्नाः यतश् चात्मानं निवेदयेद् एभ्यो ऽन्ये ऽपि तदात्मनिवेदनं दर्शयति –
+</details>
+
+<details><summary>भारुचिः (En - GPT 6.2 Sol.)</summary>
+
+An ārdhika is one who receives a share. Who is that? A Pāraśava; his food may be eaten by snātakas belonging to that family. Others say it is one who undertakes cultivation and other occupations in partnership. A family friend is one continued from the time of the father and grandfather. The cowherd, servant and barber are one's own. In respect of [vegetables; reading uncertain], even Śūdras without faith are persons whose food may be eaten. And by “one who presents himself,” he shows that presentation of oneself in the case of others besides these:
 </details>
 
 <details><summary>सर्वज्ञानारायणः (मन्वर्थनिबन्धः)</summary>

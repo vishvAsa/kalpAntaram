@@ -117,7 +117,7 @@ the sexual organs, Attendance on the teacher, Cleanliness, Freedom from anger an
 
 यमनियमस्वरूपज्ञः समस्तस्नानादिनियमत्यागेनाप्यहिंसादिरूपं यममनुतिष्ठेत् । नियमाननुतिष्ठन्नपि यमानुष्ठानरहितः पततीत्ययं यमस्तुत्यर्थआरम्भ इति । (१)[^80] मेधातिथिगोविन्दराजौ हिंसादिप्रतिषेधार्थका यमाः, “वेदमेवाभ्यसेन्नित्यं” ( म. स्मृ. ४-१४७ ) इत्यादयोऽनुष्ठेयरूपा नियमा इति व्याचक्षते ।
 
-[^80]: "प्रतिषेधरूपा यमा ब्राह्मणो न हन्तव्यः सुरा न पेयेत्यादयः । अनुष्ठेयरूपा नियमाः वेदमेव जपेन्नित्यमित्यादयः । न नित्यं नियमान् नानेन नियमानामसेवोच्यते किन्तु यमानां नियमेभ्यो नित्यत्वम् । तथाचाह यमान्पतत्यकुर्वाणः । ब्राह्मणादिर्यमलोपे सति पतितत्वात्सन्ध्योपासनादिभिर्नाधिक्रियते नतु तथा नियमलोपे। तथा च शिष्टस्मरणम्—पतति नियमवान्यमेष्वसक्ता न तु यमवान्नियमालसो’-वसीदेदिति । न नियमानसमीक्ष्य बुद्ध्या यमबहुलेष्विति संदधीत बुद्धिम् ।"
+[^80]: "प्रतिषेधरूपा यमा ब्राह्मणो न हन्तव्यः सुरा न पेयेत्यादयः । अनुष्ठेयरूपा नियमाः वेदमेव जपेन्नित्यमित्यादयः । न नित्यं नियमान् नानेन नियमानामसेवोच्यते किन्तु यमानां नियमेभ्यो नित्यत्वम् । तथाचाह यमान्पतत्यकुर्वाणः । ब्राह्मणादिर्यमलोपे सति पतितत्वात्सन्ध्योपासनादिभिर्नाधिक्रियते नतु तथा नियमलोपे। तथा च शिष्टस्मरणम्—पतति नियमवान्यमेष्वसक्ता न तु यमवान्नियमालसोऽ-वसीदेदिति । न नियमानसमीक्ष्य बुद्ध्या यमबहुलेष्विति संदधीत बुद्धिम् ।"
 
 **अहिंसा सत्यवचनं ब्रह्मचर्यमकल्कता ।**
 
@@ -139,6 +139,23 @@ the sexual organs, Attendance on the teacher, Cleanliness, Freedom from anger an
 > अप्रमादश् च नियमाः पञ्चैवोपव्रतानि च ॥
 
 तेषाम् अप्य् अयम् एव न्यायो (नान्यो?) वेदितव्य इतीदानीम् उक्त्वा नायदु(?) नियमानाम् अनुष्ठानस्याहारशुद्धिमूलत्वाद् इदं स्नातकस्याहारशुद्धये प्रकरणम् आरभ्यते ।
+</details>
+
+<details><summary>भारुचिः (En - GPT 6.2 Sol.)</summary>
+
+Here the yamas consist in abstention, such as non-injury. The niyamas consist in action, such as worship at the twilights. Thus when there is a lapse of a yama, such as in the killing of a Brāhmaṇa, because of that condition one is not qualified even for the personal duties consisting in niyamas, such as worship at the twilights, [nor] for the acts taught in Śruti and Smṛti. [The contrast with a lapse of the niyamas is imperfectly transmitted.] Accordingly Gautama says द्विजातिकर्मभ्यो हानिः पतनम्, “Loss of eligibility for the acts of twice-born men is falling” (21.4). Thus because of the greater strength of the yamas this is stated. To emphasize their observance, “he should constantly practice the yamas”; and because of the lesser gravity of the niyamas, their observance is not absolute: “not invariably the niyamas, the wise man.” But this is not a rejection of the observance of niyamas, because of the force of teaching both; the treatise is not optional [uncertain]. Accordingly the recollection of the cultivated is: one possessed of niyamas but not devoted to the yamas falls, but one who observes the yamas, even if remiss concerning niyamas, does not fall. Having examined yamas and niyamas with the understanding, one should set one's understanding upon the path abounding in yamas. Even for those whose yamas and niyamas are technically defined as follows:
+
+अहिंसा सत्यवचनं ब्रह्मचर्यम् अकल्कता ।  
+अस्तेयम् इति पञ्चैते यमाश् चैव व्रतानि च ॥
+
+Non-injury, speaking the truth, chastity, absence of deceit, and non-stealing—these five are the yamas and vows.
+
+अक्रोधो गुरुशुश्रूषा शौचम् आहारलाध्वम् ।  
+अप्रमादश् च नियमाः पञ्चैवोपव्रतानि च ॥
+
+Freedom from anger, service to the guru, purity, lightness of food and absence of heedlessness—these five are niyamas and subsidiary vows.
+
+This very principle is to be understood for them also. Having now said this, because the observance of the niyamas has purity of food as its root, this section is undertaken for the sake of purity of the snātaka's food.
 </details>
 
 <details><summary>सर्वज्ञानारायणः (मन्वर्थनिबन्धः)</summary>

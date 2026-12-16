@@ -74,6 +74,11 @@ Parāśara-mādhava (Ācāra—p. 106) quotes this verse in support of the view 
 अर्थतो न तु शब्दतः ।
 </details>
 
+<details><summary>भारुचिः (En - GPT 6.2 Sol.)</summary>
+
+From the indication that he made the treatise, it is understood that he made the treatise, not dharma itself. For Manu also would have knowledge of dharma from another authoritative tradition [uncertain]. Thus he explains the beginninglessness of this dharma in order to establish the excellence of the treatise, mentioning Marīci and others as examples. Having thus shown this treatise to be derived from Svayambhū, the venerable Manu says the following as a further part of the subject.
+</details>
+
 <details><summary>सर्वज्ञानारायणः (मन्वर्थनिबन्धः)</summary>
 
 इदमिति । इदंस्मार्तंधर्माधर्मोपादानहानात्मकं न ग्रन्थशास्त्रं सर्वज्ञोहिरण्यगर्भात् प्राप्यमांभृगुनामानमेव कृपयाऽध्यापयामास । पुनरहंमरीच्यादिग्दशमुनीन् बहुविशिष्टेभ्यःशिष्येभ्यः आदितःसर्वेभ्यः पूर्वम् ।
@@ -225,6 +230,13 @@ With this verse ends the *Introductory Section* of the work, describing the Orig
 <details><summary>भारुचिः</summary>
 
 प्रीतात्मत्वं च प्रवचनशक्तिसम्भावनया गुरुनियोगाद् युक्तम् अनेकशिष्यसन्निधौ भृगुनियोगार्थः श्लोकः । स्वगोत्रप्रीत्या च भृगुः कल्पितो ग्रन्थकारेण यथा । भूतानुकथां वा इदानीं स्थितिकालं मन्वन्ताख्यं जगतो वक्ष्यामीत्य् अनेनाभिप्रायेणेदम् आह ।
+</details>
+
+<details><summary>भारुचिः (En - GPT 6.2 Sol.)</summary>
+
+“Thus addressed”: in meaning, not necessarily in those very words.
+
+The description of him as pleased in mind is appropriate, since his teacher's appointment showed esteem for his ability to teach. The purpose of the verse is to indicate the appointment of Bhṛgu in the presence of many pupils. The author of the text may have introduced Bhṛgu out of affection for his own gotra [the following expression is uncertain], or it may be an account of what actually happened. With the intention, “I shall now state the period of the world's subsistence known as a manvantara,” he says the following.
 </details>
 </details>
 </div>

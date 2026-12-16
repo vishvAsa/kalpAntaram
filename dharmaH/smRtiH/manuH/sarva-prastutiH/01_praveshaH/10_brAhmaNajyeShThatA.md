@@ -47,6 +47,11 @@ See 5.132.
 सामान्यनिर्देशे ऽपि सति अस्मिन् यः प्रजापतेः कालविभागाश्रयान् मुख्(य्)अस्य मेध्यत्वेन संस्तुतिर् उत्तरत्र ब्राह्मणोत्पत्तिस्तुत्यर्थम् । तथा च दर्शयति ।
 </details>
 
+<details><summary>भारुचिः (En - GPT 6.2 Sol.)</summary>
+
+Although the expression is general, the praise here of the mouth of Prajāpati as pure, with reference to the division [of the body; transcript reads kālavibhāga], serves subsequently to praise the birth of the Brāhmaṇa. Thus he demonstrates:
+</details>
+
 <details><summary>सर्वज्ञानारायणः (मन्वर्थनिबन्धः)</summary>
 
 चतुर्वर्णकार्यमुक्त्वा प्रकृतशास्त्राध्यापकत्वेन ब्राह्मणान्नियन्तुंतत्प्रशंसा मुपक्रमते ऊर्ध्वना भेरिति । कृत्स्नएव पुरुषोमेध्यस्तवस्य नाभेरूर्ध्व मेध्यतरं तस्मातपि मुखं मेध्यतममित्यर्थः ।
@@ -122,6 +127,18 @@ regarding *Dharma*,’—the affix ‘*tasi*’ (in ‘*dharmataḥ*’) being a
 > स हि धर्मार्थम् उत्पन्नो ब्रह्मभूयाय कल्पते ॥ [म्ध् १.९८]
 
 उत्पत्तिमात्रम् एव विनापि संस्कारैर् ब्राह्मणस्य मूर्तिर् धर्मस्य शाश्वती संस्कार[१ अक्ष् मिस्सिन्ग्]त्वाख्याने ब्राह्मणस् तु त्रय्याख्यस्य धरणं साधारणम् अपि स(?)पूर्वाभ्यां हेतुभ्याम् उपसंहृतम् । ब्राह्मणस्तुतौ सम्पद्यते कारणम् । प्रवचनातिशयापेक्षया वेदम् असाधारणं भवति । सर्वस्यैवास्य सर्गस्य धर्मतो ऽनुशासितृत्वेन ब्राह्मणः प्रभुर् नान्यथा ब्राह्मणस्तुतिप्रयोजनं च प्रकरणं ते [प्रकरणान्ते?] दर्शयिष्याम इति यतश् चैतद् एव । तस्मात्
+</details>
+
+<details><summary>भारुचिः (En - GPT 6.2 Sol.)</summary>
+
+Origin from the highest limb and priority are common to the Brāhmaṇa [class]. A reference to the austerity connected with his origin follows [corrupt passage], and to many thousands of years [remainder unclear]. Thus among all beings—stationary beings, reptiles, wild animals, domestic animals and human beings—the Brāhmaṇas are distinguished. Why say more?
+
+उत्पत्तिर् एव विप्रस्य मूर्तिर् धर्मस्य शाश्वती ।  
+स हि धर्मार्थम् उत्पन्नो ब्रह्मभूयाय कल्पते ॥
+
+“The very birth of the Brāhmaṇa is the eternal embodiment of dharma. For he is born for the sake of dharma and is fitted to attain the state of Brahman” (1.98).
+
+The mere birth of the Brāhmaṇa, even without sacraments, is an eternal embodiment of dharma. In connection with the statement of his sacramental qualification [damaged], the preservation of what is called the threefold Veda, although shared [with others], is added to the two preceding reasons. It serves as a reason in praise of the Brāhmaṇa. With reference to his special function of teaching, the Veda becomes his distinctive province. The Brāhmaṇa is lord of this entire creation in his capacity as instructor according to dharma, not otherwise. We shall show the purpose of the section praising the Brāhmaṇa at the end of the section [conjectural reading]. This being so, therefore:
 </details>
 
 <details><summary>सर्वज्ञानारायणः (मन्वर्थनिबन्धः)</summary>
@@ -207,6 +224,13 @@ the Brāhmaṇas, for the guarding of the Vedas, for the satisfaction of Pitṛs
 उत्तमाङ्गोद्भवत्वविशेषणपरोपायम् अस्यादरार्थः आरम्भः । तं हि स्वयम्भूः ब्राह्मणं हिरण्यगर्भो नान्यप्रजापतिस् तदधिकृतः प्रजासृष्टौ स्वाद् आस्याद् असृजत् । तपश् च तप्त्वा नान्तरेणात्मासंयमम् अवज्ञायातत्पदार्थागौरवात् । आदितश् च । अन्यसृष्टेर् न । पश्चाद् अनादरेण । एवम् इदम् आदरोत्पादनप्रदर्शनार्थं विशेषणत्रयं प्रकृतार्थस्तुत्यै सम्पद्यते । कस्य पुनर् हेतोः । अयं हिरण्यगर्भ एवम् आदरं चकार । ब्राह्मणसृष्टौ हव्यकव्याभिवाह्याय तथातिथीनां प्रत्यक्षत्वात् तद्दानं साक्षाच् छक्यम् अनुष्ठातुम्, एवं देवपितरो न प्रत्यक्षा येन तेभ्यः साक्षाद् दीयत एतत् तयोस् तत्प्राप्तिसाधनत्वान् महाप्रयोजनत्वं ब्राह्मणसृष्टेः । किं च, सर्वस्यास्य च गुप्तये ब्राह्मणो हि जुह्वद् आहुतेर् आदित्यतृप्तिद्वारेण सर्वलोकानुग्रही च सम्पद्यत इत्य् उक्तम् । यस्माद् अतश् चायं महाप्रयोजनो युक्तं एवम्मरिणोत्पादयितुम् (?) । एवं चैतद् अतः.
 </details>
 
+<details><summary>भारुचिः (En - GPT 6.2 Sol.)</summary>
+
+This commencement serves to produce regard for him, and concerns the qualification of having arisen from the highest limb. Svayambhū, namely Hiraṇyagarbha, not another Prajāpati appointed by him for the creation of progeny, created that Brāhmaṇa from his own mouth. And he did so having performed austerity, not without self-restraint or with disregard, for that would imply lack of importance of the thing produced. And he created him first, not after the creation of others, as if without regard for him. Thus these three qualifications, intended to show that regard was taken in producing him, serve to praise the subject under consideration.
+
+For what reason did Hiraṇyagarbha take such care in creating the Brāhmaṇa? In order to convey the havya and kavya offerings. Whereas a gift to guests can be performed directly, because they are visible, gods and ancestors are not visible so that a gift can be given directly to them. Hence the creation of the Brāhmaṇa has a great purpose, inasmuch as he is the means for those two classes to obtain their offerings. And further, for the protection of all this. For the Brāhmaṇa, when offering oblations, also benefits all the worlds through the satisfaction of the sun by the oblation, as has been stated. Because he serves this great purpose, it was proper to produce him in this manner [final word corrupt]. And because this is so:
+</details>
+
 <details><summary>सर्वज्ञानारायणः (मन्वर्थनिबन्धः)</summary>
 
 अन्यदप्याह तंहीति । यतःस्वादास्यादादितोऽसृजत्तपस्तम्भाअतस्तपः प्रभावादपि प्रभुरसौ न त्ववमन्ये तपसा सृष्टाइत्यर्थः । हव्यंदेवभागः कव्यंपितृभागस्तद्रूपंयदभिवाह्यमभिवर्तनीयं तस्मै तदर्थतस्य देवपितृप्रापणयेति यावत् । गुप्तयेहोमजन्यवृष्टिद्वारा ।
@@ -278,6 +302,11 @@ See Comparative notes for [Verse 1.94 (Brahmā created the Brāhmaṇas)].
 <details><summary>भारुचिः</summary>
 
 अन्यप्राप्त्युपायासम्भवाद् धव्यकव्यानां देवपितृभिर् युक्तम् इदं विस्मयात् तत्स्तुतिवचनं "**किं भूतम् अधिकं ततः**" इति तज्जग्धान्नाशनेन वा देवपितॄणां प्रकल्प्य, पादेनेयं स्तुतिः । अस्मिन् पक्षे स्तुत्यब्राह्मणविशेषनार्थम् इदम् अधुना स्लोकद्वयम् आरभ्यते । एवं च न जातिमात्रापेक्षेयम् अस्मिन् प्रकरणे ब्राह्मणस्तुतिः, किं तर्हि । यादृग्गुनं ब्राह्मणं वक्ष्यामस् तदपेक्षेयं ब्राह्मणप्रशंसा ।
+</details>
+
+<details><summary>भारुचिः (En - GPT 6.2 Sol.)</summary>
+
+Because of the impossibility of another means by which gods and ancestors obtain the havya and kavya, the expression of praise, “What being is superior to him?” is appropriate as an expression of astonishment. Or this foot of the verse is praise based on the supposition that gods and ancestors eat the food which he has eaten. In this interpretation, the following two verses are now commenced to specify the Brāhmaṇa who is the object of praise. Thus the praise of the Brāhmaṇa in this section does not have regard to birth alone. What then? The praise of the Brāhmaṇa has regard to the Brāhmaṇa possessing the qualities that we shall state.
 </details>
 
 <details><summary>सर्वज्ञानारायणः (मन्वर्थनिबन्धः)</summary>
@@ -439,6 +468,13 @@ See Comparative notes for [Verse 1.94 (Brahmā created the Brāhmaṇas)].
 यतश् चैतद् एवम् अतः ।
 </details>
 
+<details><summary>भारुचिः (En - GPT 6.2 Sol.)</summary>
+
+**Bhāruci's commentary on 1.96–97**
+
+And this praise of the Brāhmaṇa does not have regard to his birth alone. Rather, he undergoes the sacraments; born for the sake of dharma, he is an embodiment of sacramental qualification [the final construction is uncertain].
+</details>
+
 <details><summary>सर्वज्ञानारायणः (मन्वर्थनिबन्धः)</summary>
 
 विद्वांसःकर्मकाण्डदण्डनीत्यादिवेदितारः । कृतबुद्धयः कुशलाः सम्यक्तत्त्वज्ञाः । कर्तारोविदि त्वनुष्ठातारः । ब्रह्मवादिनोब्रह्मकाण्डार्थ तत्त्वविदः । ब्रह्मवेदिनैति क्वचित्पाठः । अत्र च सर्वत्रपूर्वपूर्वविशेषणवतामेवोत्तर उत्तरविशेषणसंबन्धाद्वैशिष्ट्यमन्यथा ब्राह्मणत्वस्याप्युत्तरेष्वननुवृत्त्यापत्तेः ।
@@ -530,6 +566,11 @@ See Comparative notes for [Verse 1.94 (Brahmā created the Brāhmaṇas)].
 किं च **उत्पत्तिर्** इति । जन्ममात्रम् एव ब्राह्मणस्य अविनश्वरं धर्मस्य शरीरम्, यस्माद् असौ धर्मार्थम् उत्पन्नः उपनीतः सन् आत्मज्ञानेन ब्रह्मत्वाय सम्पद्यते ॥ १.९८ ॥
 </details>
 
+<details><summary>भारुचिः (En - GPT 6.2 Sol.)</summary>
+
+And because this is so, therefore:
+</details>
+
 <details><summary>सर्वज्ञानारायणः (मन्वर्थनिबन्धः)</summary>
 
 उत्पत्तिरिति । याविप्रस्य शरीरोत्पत्तिः साधर्म्यस्य मूर्तिमूर्तावस्था शरीरवस्थेति यावत् । शाश्वती चिरस्थायिनी विप्रस्योत्पत्त्या धर्मस्य चिरमुपचयसिद्धेः । तदाहसहीति । धर्मार्थधर्मोत्पादनार्थंकिंचान्ये भ्योस्यैतदधिकं यथासौ ब्रह्मभूयाय कल्पते मोक्षाय समर्थो न क्षत्रियादयः पारिव्राज्यानधिकारात् । अतएवोक्तंपुराणे क्षत्रियस्यापि यतिधर्मोविधीयतैति । यतिधर्मोयमनियमादिः नतुयतितेव अत्रापि षष्ठाध्याये ब्राह्मणस्येत्युपसंहरिष्यति ९८
@@ -614,6 +655,18 @@ See Comparative notes for [Verse 1.94 (Brahmā created the Brāhmaṇas)].
 इत्य् एवं च धर्मकोशगोप्तुर् इत्थम्भूतस्य ।
 </details>
 
+<details><summary>भारुचिः (En - GPT 6.2 Sol.)</summary>
+
+The Brāhmaṇa at the very moment of being born: the particle hi expresses restriction. Where? On the earth. He becomes superior. To whom? The connection with the words “of all beings,” although separated, must be understood from the sense. For what reason is he superior to them [corrupt]? Does he possess kingship over them? He says no. How then? Because he is the protector of the treasury of dharma. This is to be understood as resulting from his teaching, expounding and officiating at sacrifices. Thus he will say:
+
+सर्वेषां ब्राह्मणो विद्याद् वृत्त्युपायान् स्वकर्मसु ।  
+प्रब्रूयाद् इतरेभ्यश् च स्वयं चैव तथा भवेत् ॥
+
+“The Brāhmaṇa should know the means of livelihood of all in their respective occupations; he should explain them to the others and should himself act accordingly” (10.2).
+
+And thus of this protector of the treasury of dharma, possessing such characteristics:
+</details>
+
 <details><summary>सर्वज्ञानारायणः (मन्वर्थनिबन्धः)</summary>
 
 ब्राह्मणैति । जायमानएव पृथिव्यां पृथिव्याधीश्वरोभूत्वा जायते । नतुक्षत्रियादिः । अतोसौ सर्वभूतानामीश्वरः । स्वेच्छयाआदेष्टा यतः उपदेशादिद्वारा धर्मस्य रूपस्यकोशस्य गुप्तयेऽसौ जनितः ।
@@ -692,6 +745,11 @@ This verse is quoted in the *Aparārka* (p. 282) as indicating that the learned 
 **सर्वं स्वं ब्राह्मणस्येदम्** । स्वम् इव **स्वम्** । कथं गम्यते ऽऽस्यैवं लुप्तोपम्[आ]त्वम् । स्तुतिप्रकरणसामर्थ्यात् नेय[म्] । राजदण्डप्रायश्चित्तोपदेशसामर्थ्येभ्यश् चायम् एवार्थो गम्यते (?) । यथा **[२९]** हि पूर्वोत्तरविरोधाद् उभयशास्त्रं प्रस्ज्येत यत् किं च जगतीगतम् अअन्यदीयम् अपि यद् वा हिरण्यादि । न केवलं याजनाध्यपनप्रतिग्रहादिभिर् आगतं गुणवन्तं च प्रत्य् एषा स्तुतिः । यद् अयम् आह — श्रैष्ठ्यैनाभिजनेनेदं मुखोद्भवत्वेन एतच् चेतनयोर् अपि साहचर्यात् । ब्राह्मणविशेषस् तु तैर् एव । अतश् चैवंविधो ब्राःमणः सर्वम् अअर्हति । अर्हतिशब्दाच् च स्तुतिपरम् एतत् प्रतीयते यथावोचाम, न तु स्वस्वामिसम्बन्धो प्पदेशपरम् । तथा च सति स्तुत्या गुणवृत्त्या चेदं शक्यम् एवं वक्तुम् ।
 </details>
 
+<details><summary>भारुचिः (En - GPT 6.2 Sol.)</summary>
+
+“All this is the property of the Brāhmaṇa”: his property in the sense of being like his property. How is it known that the comparison is implicit? From the force of the section, which is a section of praise. And this very meaning is understood from the force of the rules prescribing royal punishments and expiations [uncertain reading]. Otherwise, there would be a contradiction between the preceding and following passages and conflict in both parts of the treatise. “Whatever exists in the world”: even what belongs to another, or gold and the like; not only what has been acquired through officiating at sacrifices, teaching, receiving gifts and the like. And this is praise with reference to a person possessing the relevant qualities. Thus he says, “By reason of superiority and birth,” that is, origin from the mouth. This has already been mentioned in conjunction with the two [uncertain phrase]. The distinction of the Brāhmaṇa is due to those very qualities. Hence the Brāhmaṇa of such a kind is worthy of all. From the word “is worthy” it is understood that the statement is intended as praise, as we have explained, not as a teaching of a relation between property and owner. This being so, the expression is possible by reason of praise and figurative usage.
+</details>
+
 <details><summary>सर्वज्ञानारायणः (मन्वर्थनिबन्धः)</summary>
 
 सर्वस्वमिति । सर्वस्याब्राह्मणस्य यत्संबन्धिस्वंतत् ब्राह्मणस्यैव । एतच्च तस्य हरणे दोषाल्पत्वैनौपचारात् तत्रहेतुः श्रेष्ठ्येनेति । अभिजन उत्पत्तिस्थानंपुण्यरूपम् ।
@@ -760,6 +818,19 @@ What the Brāhmaṇa eats as a guest in the house of others is really his own; i
 <details><summary>भारुचिः</summary>
 
 यथा नृपवत् क्रियया स्वं भुज्यते एव मनुः(नः) प्रकृत्यैव पित्रादिषु ब्राह्मणो भुङ्क्ते ऽतिथित्वेन विवाहादिषु चावष्टभ्यैव प्रतिगृह्णाति दानक्रियांश् चोपदिशन् न स्वामिवद् दापयति तत्प्रयुक्तत्वाच् च दापयन् ददातीत्य् उच्यते गुणतः एभिः करणैः "स्वम् एव ब्राह्मणो भुङ्क्ते स्वं वस्ते स्वं ददाति च" इत्युक्तिश् च पूर्वश्लोक उपशब्दलो(लक्षणो)पन्यासशब्दार्थ-व्यवस्थाहेतोः । एवं व्यवस्थिते मा (आ)नृशंस्यात् ब्राह्मणस्य साङ्गोपनिषद्वेदशास्त्राध्येतुस् तद्विज्ञातुश् चाधिकारपुरुषानुशासनाधिकृतस्य शास्त्रेण भुञ्जते हीतरे जनाः । शास्त्रचोदितानुष्ठानफलं दृष्टम् अदृष्टं च यदा हीत्थम्भूतो वक्ताधिकृतशास्त्रेण यथाधिकारम् अर्थिभ्यो नानुब्रूयात् ग्रन्थम् अर्थं च । स्यात् (?) । तथा च श्रुतिः "यो ह वै विद्यामेधीत्य् आर्थिनौ स प्रदद्यात् स कार्यहान्यात् स श्रेयसा द्वारम् आवृणुयाद् अध्यापयेन् महद् एतद् यशस् स्ववाचो विकारयत् कवयो वदन्त्य् अस्मिन् योगे सर्वम् इदं प्रतिष्ठितम् । य एवं विदुर् अमृतास् ते भवन्ति" इति । सर्वथैव तत्प्रकरणसामर्थ्याद् ब्राह्मणस्तुतिपरम् एव वेदितव्यम् । यतश् चैत्द् आह (?) ।
+</details>
+
+<details><summary>भारुचिः (En - GPT 6.2 Sol.)</summary>
+
+Just as a king, by reason of his function, is said to enjoy what is his own, so the Brāhmaṇa, on account of his position, eats in the capacity of a guest at ancestral rites and other occasions [uncertain opening reading]. At marriages and the like he receives on the basis of that entitlement. And in prescribing acts of giving he does not cause the gift to be made as its owner would. Because the donor is prompted by his instruction, he who causes a gift to be given is figuratively said to give it. For these reasons the statement “The Brāhmaṇa eats what is his own, wears what is his own and gives what is his own” is made to establish the secondary meaning of the expression in the preceding verse.
+
+This being established, “through the kindness of the Brāhmaṇa”: through the kindness of the Brāhmaṇa who has studied the Vedic treatise with its ancillary disciplines and Upaniṣads, who knows its meaning and is authorized by the treatise to instruct persons possessing entitlement, other people enjoy [the results]. That is, the visible and invisible fruit of the performance of what is enjoined by the treatise. For if a speaker of such a kind, authorized by the treatise, did not expound the text and its meaning to seekers according to their entitlement, [the result would not come about; the construction is incomplete]. Accordingly the Śruti says [damaged quotation]:
+
+यो ह वै विद्यामेधीत्यर्थिनौ स प्रदद्यात् स कार्यहान्यात् स श्रेयसा द्वारमावृणुयादध्यापयेन्महदेतद्यशः स्ववाचो विकारयत्कवयो वदन्त्यस्मिन्योगे सर्वमिदं प्रतिष्ठितम् । य एवं विदुरमृतास्ते भवन्ति ।
+
+“He should impart knowledge to the two seekers [opening uncertain]; [damaged: concerning failure in one's duty and opening or closing the door to the good]. He should teach. This is great fame, [damaged: concerning the use of one's speech], the wise declare. In this connection all this is established. Those who know thus become immortal.”
+
+In every way, from the force of the section, this must be understood as intended solely to praise the Brāhmaṇa. And in consequence he says:
 </details>
 
 <details><summary>सर्वज्ञानारायणः (मन्वर्थनिबन्धः)</summary>
@@ -841,6 +912,11 @@ This verse serves the purpose of indicating the upshot of the entire eulogium pr
 <details><summary>भारुचिः</summary>
 
 अनुशासितब्राह्मणस्याधिकृतपुरुषानुशासने स्तुतिप्रकरणसामर्थ्याद् इति । अन्यस् त्व् आह ब्राह्मणप्रशंसायाः प्रयोजनस् त्व् एको ऽयं कारणानुपदेशाद् असम्भवाच् चास्य प्रयोजनश्लोकश् चोपरिष्टात् ।स चायम् उच्यते स,
+</details>
+
+<details><summary>भारुचिः (En - GPT 6.2 Sol.)</summary>
+
+This is on account of the force of the section of praise: the Brāhmaṇa who is instructed is to instruct persons possessing entitlement. Another says that the purpose of the praise of the Brāhmaṇa is this one alone, since a reason has not been stated and [another purpose] is impossible. Or the verse stating the purpose is the one that follows. It is now stated:
 </details>
 
 <details><summary>सर्वज्ञानारायणः (मन्वर्थनिबन्धः)</summary>

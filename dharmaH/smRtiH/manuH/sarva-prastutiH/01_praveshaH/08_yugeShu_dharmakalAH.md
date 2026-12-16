@@ -137,6 +137,17 @@ diverse character of the various cycles.—The verse is quoted in the Vīramitro
 यो ऽयं वर्ण**धर्मश्** चतुर्विधः **चतुष्पाद्** एष **सकलः** समग्र अपि गुणो यथोपदेशम् अनुष्ठीयते ऽधिकृतः पुरुषैः **कृतयुगे** कस्य हेतोः । येन "**सत्यं चैवे कृते युगे**" इति समानम् उभयोर् विशेषणम् । **च**शब्दः समुच्चयाभावात् पादपूरणार्थः श्रद्धासमुच्चयार्थो वा । **एव**शब्दो ऽवधारणार्थः । सत्यम् एव तदातिशयवतः श्रद्धासहितं न तद्विपर्ययेणातो भवत्य् एते तद् एवं तथा च त्रेतादिषु धर्मसङ्कोचावहे तु मनृतादिपदार्थं (त्व् अनृतादि?) वक्ष्यति "चोरिकानृतमायाभिर् धर्मश् चापैति पादशः" (१.८२) इति । यतश् चैतद् एवम् अतः श्रद्धासामर्थाद् अयं **चतुष्पाद्** वर्णधर्मस् तदानीम् असौ सत्क्[आ]लो (सकलो?) भवति एवं च कृत्वा युक्तम् असत्त्वस्य हेत्वर्थं पृथग्वचनम् । यतश् चैतद् एवम् अथः । नाधर्मेण व्यवस्था तानोवधिगमः (?) कश्चिद् वेदशास्त्रस्य स्मृतेर् वा **मनुष्यान् उपवर्तते** । कारणाभावाद् धेत्वर्थनिगमनार्थः उत्तरश्लोकार्धः । अथ वा सं चैवेत्य् एतद् अन्यथोच्यते (?) । कथम् । सत्त्वं हि यथाभ्युपगमनानुष्ठानम् अपि गुणत्वे ऽपि सति पदार्थान्तरार्थाद् वक्तव्यम् अस्य प्रदर्शनम् । यथा "मासम् इमं श्राद्धं करिष्ये" इत्य् अभ्युपगम्याविगुणं च तत् करोत्य् अथाभ्युपगतं कालम् । एवम् अन्यद् अपि (?) च कर्तव्यम् उदाहरणीयं च । तथा च युक्तोपदेशम् इदं पृथक् पृथक् पूर्वस्माद् इतरत्र सत्यवचनसाकाल्यान्तर्भावाद् अवचनीयम् अस्मिन्न् अर्थे । तथा च पदार्थभेदाद् उक्तसमुच्चयार्थश् च शब्दो युक्तो ऽस्मिन् पक्ष इत्य् एव शब्दश् चोभयावधारणार्थः । अन्यत् समानम् । पूर्वेणाथवा गुणशब्दो ऽयं **चतुष्पाद्** इव चतुष्पाद् अयं **धर्मस्** तस्मिन् काले यथा लोके शवादिपदार्थश् चतुष्पाद् एव धर्मो ऽपि तद्गुणयोगाच् चतुष्पाद् उपर्यते तद्गुणयोगश् च सकलत्वम् अवैगुण्यं च तदानीं धर्मस्य यतो ऽयम् अपि चेच् चतुष्पाद् उच्यते । गुणत्वे (?) । सत्स्व् अपि चतुष्पादेषु कृतयुगस्वाभाव्यात् । "**सत्यं चैव कृते युगे**" इत्येवमादि समानं पूर्वेण । अपरे तु चतुरः पादान् आचक्षते । तपोज्ञानयज्ञदानानि वक्ष्यमाणानि "तपः परं कृतयुगे" (१.८६) इत्येवमादीनि । तद् अयुक्तं प्रमाणाभावाद् अन्यपरत्वोच्य(?) तदभिधानस्याश्रमाच् च (?) तेषाम् अप्य् एतत् ब्राह्मणादिवर्णधर्मैकदेशोभिधानात् तद् अयुक्तश् चतुष्पाच्छब्दे ऽन्यकृत्सत्त्वाद् धेत्वभावाच् च ।
 </details>
 
+<details><summary>भारुचिः (En - GPT 6.2 Sol.)</summary>
+
+This fourfold dharma of the varṇas, described as having four feet, is performed in the Kṛta age in its entirety, with all its qualities, as prescribed, by the persons entitled to perform it. For what reason? Because of the expression “सत्यं चैव कृते युगे — and truth alone in the Kṛta age,” the qualification being common to the two. The particle ca, there being no combination [of independent things on this interpretation], serves to fill the metrical foot, or to include faith. Eva serves to express restriction. In that age truth alone, of exceptional degree and accompanied by faith, exists, not its contrary. Thus it is. And in connection with Tretā and the other ages he will mention falsehood and the like as producing the contraction of dharma, in “चौरिकानृतमायाभिर्धर्मश्चापैति पादशः — By theft, falsehood and deception, dharma departs foot by foot” (1.82). Thus because of the power of faith, the four-footed dharma of the varṇas is at that time complete [sakalo adopted]. Hence the separate statement of truth as its cause is appropriate. And because it is so, no acquisition, or understanding of the prescriptions of the Veda or Smṛti, through adharma comes to human beings [the alternative wording is corrupt]. The latter half of the verse concludes the statement of the reason, in view of the absence of the cause [of adharma].
+
+Or the words “and truth alone” are explained differently. How? Truth consists also in carrying out what has been undertaken. Although this is a quality [of action], it deserves separate mention, as a distinct matter. For example, having undertaken, “I shall perform a śrāddha this month,” a person duly performs it without defect, and observes the time which he has undertaken. The same is to be explained and illustrated in other cases. Thus its separate statement here is appropriate. Under the previous interpretation it need not be stated, since truthfulness is included in completeness. On the present interpretation, because the matters are distinct, ca appropriately expresses combination, and eva restricts both. The rest is the same as before.
+
+Or the word “four-footed” is figurative. This dharma at that time is like a four-footed being. Just as in the world a creature such as a [quadruped; reading corrupt] actually has four feet, so dharma too is figuratively said to have four feet because it has the corresponding quality. That corresponding quality is the completeness and absence of defect of dharma at that time. Hence this also is called four-footed. Even if there are four feet, this is because of the nature of the Kṛta age [uncertain]. The words “and truth alone in the Kṛta age” and the rest are as explained before.
+
+Others explain the four feet as austerity, knowledge, sacrifice and giving, which will be stated in the verse beginning “तपः परं कृते युगे — Austerity is supreme in the Kṛta age” (1.86). This is improper because there is no authority for it, and that statement has another purpose [text damaged]. These too are only portions of the dharma of the varṇas beginning with the Brāhmaṇa [and of the āśramas, uncertain]. It is therefore improper to understand the expression “four-footed” in this way, since completeness has a wider sense and there is no reason for that restriction.
+</details>
+
 <details><summary>सर्वज्ञानारायणः (मन्वर्थनिबन्धः)</summary>
 
 चतुष्पादिति । धर्मोहितपोज्ञानयज्ञदानपादचतुष्टयवान् सत्यमूर्धा । अधर्मस्तुचौरिकानृतमायाख्यचरणत्रयमात्रात् । यथाचाधर्माभावातद्वा कृते संपूर्णएवंचतुष्पाद्धर्मः । सत्यंचैव सकलं । आगमोर्थागमोनाधर्मेणोपवर्तते । यतैतिसाकल्यहेतुः ।
@@ -239,6 +250,11 @@ See Comparative notes for [Verse 1.81 (Dharma in the Kṛta-yuga)].
 <details><summary>भारुचिः</summary>
 
 **इतरेषु** त्रेतादिषु **आगमाच्** छास्त्राद् धर्मव्यवस्थारूपो यः असौ **पादशो ऽवरोपितः** प्रतियुगं तस्य पादः पादशः । केन । **चौरिकानृतमायाभिः** । नात्र यथासङ्ख्यं चौरिकादीनां त्रेतादिषु दृष्टि(ष्ट?)विरोधात् । किं तर्हि । सर्वान्य् एवैतानि त्रेतादिषु विद्यमानानि धर्मसङ्कोचहेतुत्वेनोपदिश्यन्ते विकल्पितानि बह्वल्पतया तारतम्यम् आश्रित्य । एवं च सति "**धर्मश् चापैति पादशः**" इति यद् इदं द्वितीयं धर्मग्रहणम् एतन्मुख्यस्याभ्युदयहेतोर् व्यवस्थाकार्यस्य धर्मस्याभावं दर्शयति कारणाभावात् । यतश् चैतद् एवम् अतः,
+</details>
+
+<details><summary>भारुचिः (En - GPT 6.2 Sol.)</summary>
+
+In the other ages, Tretā and the rest, the dharma which consists in a prescribed order derived from authoritative teaching, namely the śāstra, is lowered foot by foot: one foot in each successive age. By what? By theft, falsehood and deception. Here theft and the other two are not to be assigned in corresponding order to the Tretā and the subsequent ages, because that would contradict experience. Rather, all of them exist in the Tretā and the other ages and are taught as the causes of the contraction of dharma, differing in greater or lesser degree according to a gradation. This being so, the second mention of dharma, in “and dharma departs foot by foot,” indicates the absence of dharma in its primary sense, which causes prosperity and is the effect of the prescribed order, because of the absence of its cause. And since this is so:
 </details>
 
 <details><summary>सर्वज्ञानारायणः (मन्वर्थनिबन्धः)</summary>
@@ -351,6 +367,11 @@ See Comparative notes for [Verse 1.81 (Dharma in the Kṛta-yuga)].
 <details><summary>भारुचिः</summary>
 
 **अरोगा** रोगकरणाभावात् तदानीं काम्यकर्मसाफल्याच् च **सर्वसिद्धार्थास्** **चतुर्वर्षशतायुष** इत्य् अत्र **शत**शब्दो बह्वर्थो न गणनार्थशास्त्रविरोधाद् एतद् वक्ष्यामः । एवं द्राघिष्ठकालायुषश् चतुर्वर्णशतायुषो मनुष्याः कृतयुगस्वभावतो धर्मानुग्रहेण चेदानीन्तनेभ्यो दीर्घायुषस् **त्रेतादिष्व् एषां** यथा **वयो ह्रसति** **पादशः** एवं सिद्ध्यारोग्ये अपि ह्रसतः प्रदर्शनार्थत्वात् वयोग्रहणस्य । युक्तश् च तयोः प्रकृतत्वादिग्रहणं सतां नार्थत्वाद् युग्स्वभावानुविधानेन चैवं वा,
+</details>
+
+<details><summary>भारुचिः (En - GPT 6.2 Sol.)</summary>
+
+Free from disease, because the causes of disease are then absent. They attain all their purposes, because acts performed for desired results bear fruit. In “having a lifespan of four hundred years,” the word śata signifies a large number, not necessarily an exact enumeration, because of the conflict with scripture, as we shall explain. Thus human beings in the Kṛta age have very long lifespans, described as four hundred years; by the nature of the Kṛta age and the assistance of dharma they live longer than people of the present day. As their lifespan diminishes foot by foot in the Tretā and the subsequent ages, so too do success and freedom from disease diminish, for the mention of lifespan is illustrative. The inclusion of both is appropriate because both are under consideration; for the nature of the ages is what governs them [uncertain ending]. Or thus:
 </details>
 
 <details><summary>सर्वज्ञानारायणः (मन्वर्थनिबन्धः)</summary>
@@ -469,6 +490,19 @@ See Comparative notes for [Verse 1.81 (Dharma in the Kṛta-yuga)].
 तत्र **वेदोक्तं** नामायुषः सहस्रसंवत्सरादिषु तदनुष्ठतॄणां यदर्थं गृहीतं तन् न । "शतायुर् वै पुरुषः" इत्येवमादिशास्त्रविरोधाद् अयम् अप्य् [१ अक्ष् उन्च्लेअर्]अद् अह्नां वा तदशक्यत्वात्" (?) इति सूत्रकारैः कल्प्यान्त(कल्प्यते?) । तद् अपि प्रधानकल्पनायाम् असम्भवत्यां(न्त्यां) गुणाद्य् (?) आश्रयितुं युक्तं स्याद् यथा च प्रधानकल्पनोपरोधन्यायोन्त(?) न कल्प्यते । तथा च वक्ष्यामः । अथायुर्वेदे यद् उक्तं तत् परिभक्तं (?) सहस्रसंवत्सरप्रापकं कर्म तत्संविवक्षिते इदम् उच्यते । तथा च शिष्टमूर्तिः (शिष्टैर् उक्तम्?) "दशवर्ष्सहस्राणि रामो राज्यम् अकारयत्" । अस्मिन् सहस्रसंवत्सरादिषु प्रभावन्तस् तेन कर्मणाधिक्रियन्ते अश्वमेधाधिकारवत् । न चैकदा श्रुत्यर्थादर्शनाद् असामर्थ्यं वेदशास्त्राख्या(त्राण्य)नुमातुं शक्यम् अश्वमेधवद् अ(य)म् एव **आशिषः** श्रौत**कर्मणां** कार्याणां प्रवर्तिताः(तिकाः) पुत्रादिप्रयोजनाः **फलन्त्य् अनुयुगं लोके** कृतादियुगस्वभावानुविधानेन कर्मवैगुण्ये सति । सत्यं तस्य फलप्रधानप्रतिबन्धाभावात् । **प्रभावश् च शरीरिणाम्** । न श्रौतस्मार्तकर्माधिकारपुरुषाणाम् अन्तर्धानावेशाकाशम् अनभिचाराभिशापादि । "**फलन्त्य् अनुयुगं लोके**" इति वर्तते । एवं च सत्य् उक्तसम्बन्धार्थापेक्षयेदम् उच्यते ।
 </details>
 
+<details><summary>भारुचिः (En - GPT 6.2 Sol.)</summary>
+
+As to the lifespan stated in the Veda, in rites lasting a thousand years and the like, the purpose for which the lifespan of those who perform them has been accepted [the construction is uncertain] is not to be understood in that way. On account of the conflict with such scriptural statements as “शतायुर् वै पुरुषः — Man indeed has a lifespan of a hundred years,” and because a performance lasting [so many] days is impossible [damaged], the authors of sūtras interpret it otherwise. But it would be appropriate to resort to a secondary interpretation only when a primary interpretation was impossible; and when the principle of preserving the primary interpretation applies, such a construction is not made. We shall explain this.
+
+Or what is stated in Āyurveda is distinguished: the present statement is made with reference to an act that produces a lifespan of a thousand years. Thus it is stated by the learned [conjectural reading]:
+
+दशवर्षसहस्राणि रामो राज्यम् अकारयत् ।
+
+“Rāma ruled the kingdom for ten thousand years.”
+
+In the rites of a thousand years and the like, those possessing the necessary capacity are entitled to perform the act, as in the case of entitlement to the Aśvamedha. It is not possible to infer the incapacity of Vedic scripture merely from the fact that a scriptural result is not seen at a given time, just as with the Aśvamedha. The blessings arising from Śrauta acts, directed towards such results as sons, bear fruit in the world according to the nature of the successive ages beginning with Kṛta, in the absence of defect in the acts [avaiguṇye conjectured]; for there is no obstruction to the production of their fruit. Also the powers of embodied beings: those of persons entitled to Śrauta and Smārta acts, such as becoming invisible, entering another body, moving through the sky, magical operations and curses [uncertain negative in transcript]. The words “bear fruit in the world according to the age” continue to apply. This being so, with reference to the connection of meaning already stated, he says:
+</details>
+
 <details><summary>सर्वज्ञानारायणः (मन्वर्थनिबन्धः)</summary>
 
 वेदोक्तमिति । यद्यपि शतायुःपुरुषैति वेदे पठ्यते तदेव चतुर्वर्षशतमेव शतवर्षत्वेनोक्तम् । भवति हि वर्षादेः परिमाणोत्कर्षाद्देवादिषु तद्विशिष्टमनुष्येष्वपीति ग्राह्यम् । तथा कर्मणामनुष्ठितानामाशिषोपि यथाकारीयांदिभिःफलान्यर्थतानि अनुयुगयुगानुरूपेण फलन्ति । यथाश्रुते कारीर्यादिभिःशीघ्रमहतीव वृष्टिः न तथा त्रेतादावित्यर्थः । तथा परमतप आदिजाशक्तिरनुयुगंफलति । कृते तदैव फलत्यन्यदा विलम्बेनेत्यर्थः ।
@@ -556,6 +590,11 @@ See Comparative notes for [Verse 1.81 (Dharma in the Kṛta-yuga)].
 <details><summary>भारुचिः</summary>
 
 युगह्रासानुरू [२० अक्ष् मिस्सिन्ग्] र्थो ऽनुवदम् इदम् अन्यद् युगस्वभावानुविधानं प्रकरणे तद्धर्माणां तदनुविधानं वक्तव्यताम् अपं(?) न शिष्यते ।
+</details>
+
+<details><summary>भारुचिः (En - GPT 6.2 Sol.)</summary>
+
+“In accordance with the decline of the ages” [lacuna]. This is a restatement for [a missing purpose]. In the section dealing with conformity to the nature of the ages, the conformity of their dharmas to those ages does not remain to be separately stated [uncertain].
 </details>
 
 <details><summary>सर्वज्ञानारायणः (मन्वर्थनिबन्धः)</summary>
@@ -722,6 +761,79 @@ See Comparative notes for [Verse 1.81 (Dharma in the Kṛta-yuga)].
 तस्माद् अस्ति यथा-शास्त्रम् अन्वाख्यातो जगद्-उत्पत्ति-स्थिति-प्रलय-कालो देव-संवत्सर-कालश् च ।  
 
 तथा च मन्त्रार्थवाद-लिङ्गानि "तद् वेतद् अतश् च व्याकृतम् आसीत् । तन् नाम-रूपाभ्याम् एव व्याक्रियते असद् वा इदम् अग्रे आसीत् तद् आहुः किं तद् आसीत्" इति च । ब्राह्मण-मन्त्रस् तु "हिरण्य-गर्भः समवर्तताग्रे" इत्येवमादि । न च लिङ्गस्य प्रामाण्यं शक्तं कल्पयितुम् । तथा हि सन्दिग्धेषु वाक्य-शेषाद् एवम्-अर्थ-विशेष-प्रतिपत्तिर् उदाहरणम् उक्तः "शर्करा उपदधाति" इत्येवमादि यथा, एवम् अन्यत्रापि यथा स्याद् इति । यतश् चैतद् एवम् अतो न जगत् स्वाभाविकम्, किं तर्हि । हिरण्य-गर्भ-प्राणि-जनत्वात् पुरुष-कर्म-प्रतिभवम् एवम् अयम् अपि सप्त-द्वीप-समुद्रो लोक-सन्निवेशः सर्व-प्राण्य्-अभ्युदय-प्रत्यवायोपभोगायतन-भूतस् तत्-कर्मभ्य एवोत्पत्तुम् अर्हत्य् अनग्न(?)स्वाभाविकम् इदं यश् चैतं नेच्छन्ति तस्य शरीराद्य् अपि सुख-दुःखोपभोगायतन-कर्म-निमित्तं प्राप्नोति । ॐ इति ब्रुवतो ऽनुमानागम-विरोधः । न चार्ध-ज(र?)तीयं युक्तम् अभ्युपगन्तुम् । पुरुषस्येष्टानिष्टोपभोगोपसर्जनं भूतानां बाह्याध्यात्मिकानां तुल्य-लक्षणत्वाद् एकत्र स्वाभाविकत्वम् अन्यत्र च **[२६]** कर्मोपादानत्वम् इत्य् अण्ड(?)महतोश् चानित्यत्वात् स्थूलम् इमं महाणु-भूत-मण्डलम् उत्पाद-विनाश-घटम् उद्भवितुम् अर्हत्य् अतश् च जगद्-उत्पत्ति-स्थिति-प्रलय-कृतमद्(?) धिरण्यगर्भाहोरात्राख्या यथा-शास्त्रं भवितुम् अर्हन्ति एवम् एतस्मिन् व्यवस्थिते प्रकृतम् अधिकृत्यैतम् (तद्?) उच्यते ।
+</details>
+
+<details><summary>भारुचिः (En - GPT 6.2 Sol.)</summary>
+
+Every kind of dharma is found being practised in every age. It is their predominance, in accordance with the nature of the ages, that is intended here. [Lacuna: twelve syllables.] Their occurrence is for the most part in this way. Now a Mīmāṃsaka, having learned from the treatise of Manu of these particular periods, the Kṛta age and others, differing in their natures, raises this objection in astonishment: “All this, being entirely beyond perception, is unworthy of belief. Accordingly, the time [experienced] by people [lacuna] is the same at all times. There are no divisions of time called the Kṛta age and the rest, nor their respective dharmas.”
+
+To this we reply: Even though it is not perceived, there is a year of the gods and there are the four ages and the other divisions of time, owing to the force of the Smṛti's account. Just as the existence of the rules concerning the attainment of dharma and adharma and the conduct of affairs here is understood from the authority of this treatise, so, in the absence of another means of knowledge, time consisting of the four ages and so on is to be ascertained from the Smṛti treatise.
+
+Or let the objection be granted. Then the distinction between what is to be done and what is not to be done ought not to be established from this treatise either; or a difference must be stated. For how could the validity of the rules concerning good and evil acts, understood from its capacity, be admitted but not the other matter? The same authority, called scripture, applies to both matters. It is difficult to state any distinction that would establish the existence or nonexistence of either of them. Without stating such a distinction it is not proper to accept the assertion that the rules about action exist but the divisions of time do not. Insistence upon such a distinction without a reason would equally entail the reverse and would entitle one to draw the opposite distinction [uncertain wording]. Both, being undesirable, obstruct the objector's own position. Let that suffice. Therefore the latter must necessarily be admitted just like the rules concerning good and evil acts. There is no restriction [by reason of a difference] in the means of knowledge. Thus the division of time into the Kṛta age and others exists [uncertain reading].
+
+Moreover, just as the Smṛti recounts the existing and perceptible nature of time, consisting of day and night, fortnights, months, seasons, half-years and years, so its account of what is not perceived, namely the gods, the years of the gods, the four ages and the like, must likewise be an account of what exists, not of what does not exist. Since the two divisions of time, whose existence is affirmed by the same authoritative tradition, have equal authority, it is impossible, in the absence of a distinction, to imagine that one exists and the other does not. We find no authority for such a distinction anywhere in the treatise, whereby we could establish it.
+
+Nor is a distinction consisting in the support of another means of knowledge, such as common experience, adequate for separating them. For the Smṛti treatise is independent of other means of knowledge in the ascertainment of matters beyond ordinary experience. Just as it does not depend on another means of knowledge, being competent to establish the relation of cause and fruit in the means of attaining dharma and adharma, which are beyond ordinary experience, so is it with all matters beyond ordinary experience. Therefore, having admitted the Smṛti equally [in both matters], a distinction of this kind is [not properly] stated [corrupt construction]. For if it were supposed in this way, the treatise would have authority only where it receives the support of reasoning; elsewhere [lacuna]. The attainment of dharma and adharma would then [lacuna]. Nor is it maintained that the rules governing acts are discoverable by reasoning as a means of knowledge. A scripture is meaningful when the matter has not already been established, not when it is established by another means of knowledge.
+
+Hence there is no such distinction. With respect to the support of another means of knowledge, [lacuna of nineteen syllables]. Just as the treatise describing [perceptible time], supported by perception and other means of knowledge, is understood as a statement of things as they are, so also the treatise describing periods of time such as the year of the gods and the four ages is authoritative [lacuna of nineteen syllables]. As the matter consisting in the determination of the causal relation between the means of attaining dharma and adharma, both entirely beyond ordinary experience, lies outside the scope of perception and inference and is known through the authority of the Smṛti treatise, so too is the time beyond ordinary experience. When it has been described by the Smṛti treatise, competent to discern all imperceptible things [uncertain reading], it is to be affirmed with assent. It is not proper to regard the treatise as authoritative in one part and unauthoritative in another without a reason. Nor is the account of imperceptible time inconsistent with the perceptible divisions of time, day and night and the like [uncertain construction]. Since its existence is supported by inference and authoritative tradition and it is not contrary to them, it is not right to reject it.
+
+Nor do the Kṛta age and the other ages consist merely in the conduct of kings; that conduct is possible where the ages exist in reality [uncertain reading]. An illustration is the establishment of imperceptible things, in the same way as perceptible ones, when they have the same scriptural authority. For example, a detailed account of the familiar region of Jambudvīpa is given in authoritative treatises. From seeing that the description of the region on this side of the Himavat is correct, it is understood from the Purāṇic treatise that the region beyond it, which has the same scriptural authority, also exists in the manner described. Similarly, by grasping one portion of the multitude of matters taught in the science of the heavenly bodies, such as eclipses of the moon and sun, the existence, according to that science, of the remainder, such as the ascendant appropriate to a journey, is inferred [the expression concerning prohibition is corrupt]. The same applies to Vedic matters. Having directly observed a result such as a son arising from a prescribed rite accompanied by a mantra, one infers an unseen result such as heaven. In precisely the same way here also, since the perceptible and imperceptible divisions of time rest on the authority of one treatise, the imperceptible must be established in the same way as the perceptible.
+
+If, however, the existence of these periods contradicted the authority of the Vedic treatises, Smṛti and the like, then their existence would not be accepted [the wording of the negative is uncertain]. For example, a person's inactivity, contrary to the statement of his agency, is not admitted [uncertain reading]. So it would be here too. Nor is Manu's Smṛti alone a statement of unseen time [uncertain wording], so that doubt might be entertained about the matter learned from it because it was the sole authority. The Purāṇic treatise describes that very matter in detail. To begin with:
+
+सर्गश् च प्रतिसर्गश् च वंशो मन्वन्तराणि च ।  
+वंशानुचरितं चैव पुराणं पञ्चलक्षणम् ॥
+
+“Creation, secondary creation, genealogies [vaṃśaḥ restored from vaśo], manvantaras, and the accounts of the genealogies: a Purāṇa has these five characteristics.”
+
+And so forth. Since it has the status of an authority supported by many indications, it is not possible to regard it as an untrue authority [asatyatā conjectured]. Those indications are such passages as the Atharvāṅgiras declaration concerning Itihāsa and Purāṇa [the verb is corrupt], and “इतिहासपुराणं पञ्चमं वेदानाम् — Itihāsa and Purāṇa are the fifth of the Vedas.” Another Vedic indication is the statement that Itihāsa and Purāṇa are to be known [the relation of vidyā and upaniṣad in the transcript is uncertain]. It is not so [connection unclear]. A third indication concerns the knowledge of time; the Vedic treatise directly serves as an aid, and because its meaning is apprehended, an allegation of the absence of an authority that is less familiar is all the more to be rejected [uncertain reading].
+
+This being so, just as the difference in inherent nature dependent on divisions of time designated as seasons is actually seen, with reference to the bodies of stationary beings and their particular effects, so the division of time into Kṛta, Tretā, Dvāpara and Kali, together with the differences arising from the nature of these ages, ought to exist as described in the treatise, with reference to human beings and the rest and the particular effects consisting in the occurrence of success, health and length of life. Thus the unseen periods of time, such as the gods' day and night, established by the three treatises whose authority is Vedic or related to Vedic ritual [uncertain expression], are not accepted by you simply out of perversity [uncertain]. It would be proper for your understanding in this matter to take refuge in a valid means of knowledge.
+
+The domain of another treatise, outside the scope of a person acquainted only with Mīmāṃsā, cannot be made known by you in the way in which the procedure and dharma of the Darśapūrṇamāsa sacrifice can be explained [uncertain construction]. In the same way this imperceptible time, the Kṛta age and the rest, is difficult to understand for students of Mīmāṃsā because it lies outside their subject. Consequently, just as there are many senses without overstepping the restriction of each to its own field of perception, so also there are many treatises. Their multiplicity is not purposeless [damaged phrase]; it is to be explained as serving the further revelation of reality. Thus one who possesses all branches of knowledge is competent to know everything, not one who knows little, just as one whose faculties are complete [is better equipped to know]. Accordingly, the Purāṇas and all the authors of Dharmasūtras teach the acquisition of all branches of knowledge without distinction in their own treatises; extensive learning and Smṛti are among its causes [uncertain final phrase].
+
+इतिहासपुराणाभ्यां वेदं समुपबृंहयेत् ।  
+बिभेत्य् अल्पश्रुताद् वेदो माम् अयं प्रप(ह)रिष्यति ॥
+
+“One should amplify the Veda by Itihāsa and Purāṇa. The Veda fears a man of little learning, thinking, ‘This man will injure me.’”
+
+Such is a Purāṇic verse. Likewise:
+
+बुद्धिवृद्धिकराण्य् आशु धन्यानि च हितानि च ।  
+नित्यं शास्त्राण्य् अवेक्षेत निगमांश् चैव वैदिकान् ॥
+
+“One should constantly study the treatises and Vedic sacred texts which quickly increase intelligence, bring prosperity and are beneficial.”
+
+यथा यथा हि पुरुषः शास्त्रं समधिगच्छति ।  
+तथा तथा विजानाति विज्ञानं चास्य रोचते ॥ इति ।
+
+“For the more a person masters the treatise, the more he understands, and the more his knowledge pleases him.” (Manu 4.19–20)
+
+Gautama has statements to this effect [the opening quotation is damaged]: “He becomes a man of extensive learning, or a knower of the Veda and Vedāṅgas, skilled in discussions, Itihāsa and Purāṇa; dependent on them, his conduct follows them” (Gautama Dharmasūtra 8.4–7). Śaṅkha and Likhita explain this further:
+
+पुराणधर्मशास्त्रन्यायो मीमांसा चत्वारो वेदाः षडङ्गानि चतुर्दशविद्यास्थानान्येतानि ब्राह्मणानधिकुर्वत ।
+
+“The Purāṇa, Dharmaśāstra, Nyāya, Mīmāṃsā, the four Vedas and the six ancillary disciplines—these fourteen seats of learning qualify Brāhmaṇas.” [The ending is textually uncertain.]
+
+And thus, even in another system of thought, your correct understanding of the subject of perceptible time is not established everywhere; what is acknowledged by elders learned in the threefold Veda is appropriate, whereas [your objection] lacks a means of establishment [uncertain construction]. If Jaimini had commenced a section rejecting the existence of time such as the Kṛta age and included it in one of his pādas, we would accept it, or the position arising from its absence would be [corrupt phrase]. But there is no such section. Your practice, which is not based on an authority, thus follows a wrong path. Therefore the time of the origination, subsistence and dissolution of the world, as well as time measured in divine years, exists as described in the treatises.
+
+There are also indications in mantras and arthavādas:
+
+तद्धेदं तर्ह्यव्याकृतमासीत् । तन्नामरूपाभ्यामेव व्याक्रियते ।
+
+“This was then undifferentiated; it was differentiated by name and form.” [Conjectural restoration of a damaged quotation.]
+
+असद्वा इदमग्र आसीत् । तदाहुः किं तदासीत् ।
+
+“This indeed was non-existent in the beginning. They say, ‘What was that?’”
+
+And a Brāhmaṇa mantra says:
+
+हिरण्यगर्भः समवर्तताग्रे ।
+
+“Hiraṇyagarbha arose in the beginning.” And similar passages. Nor can the authority of an indication be [denied; wording uncertain]. For an example is given of determining a particular meaning in doubtful cases from the remainder of a sentence, such as “शर्करा उपदधाति — He places the gravel”. As in that case, so it should be in other cases too.
+
+This being so, the world is not a naturally occurring thing. What then? Since Hiraṇyagarbha produces living beings, it arises in accordance with the karma of persons. In the same way this arrangement of the world consisting of seven continents and oceans, being the abode for the experience of the prosperity and suffering of all beings, ought to arise from their very karma and is not naturally occurring [corrupt word before svābhāvikam]. One who does not admit this would also have to [deny that] the body and the like, the abodes of the experience of pleasure and pain, arise from karma [uncertain construction]. If he assents to that, there is contradiction with inference and authoritative tradition. It is not proper to accept a halfway position [ardhajaratīyaṃ conjectured]. Since the external and internal elements have the same characteristics in serving a person's experience of what is desirable and undesirable, they cannot be naturally occurring in one case and arise from karma in the other. Since [the constituent principles, corrupt reading] are non-eternal, this gross assemblage of great and minute elements, liable like a pot to origination and destruction, ought to come into existence [and perish]. Hence the periods of time determined by the origination, subsistence and dissolution of the world, called the day and night of Hiraṇyagarbha, ought to exist as stated in the treatise. This being established, he states the following with reference to the matter under consideration.
 </details>
 
 <details><summary>सर्वज्ञानारायणः (मन्वर्थनिबन्धः)</summary>

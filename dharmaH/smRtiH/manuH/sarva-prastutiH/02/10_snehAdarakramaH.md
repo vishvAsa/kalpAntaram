@@ -115,6 +115,11 @@ whom one acquires knowledge, either temporal or scriptural or related to Dharma.
 लौकिकं पौरुषेयत्वाद् अन्नं विज्ञानवैदिकम् । मन्त्रब्राह्मणम् आध्यात्मिकमौनिवदन्तस् तत्त्वादरार्थं (?) पृथग्वचनम् । अथ वा वेदाव्यतिरिक्तास्वाध्यात्मविद्यासु भवम् आध्यत्मिकम् आयुर्वेदशास्त्रात्मकं वा किञ्चिद् ज्ञानं तद्धितार्थं यस् तद् आददीत तं पूर्वम् अभिवादयेत् । कुतः । स्वयोनिगुरुभ्य एवं च स्वयोनिगुरुविद्या गुरुसन्निधाव् एतच्छास्त्रम् अर्थवद् विज्ञेयम् । अन्ययोथा(?)ध्ययनप्रतिषेधद्वारेणान्यायाध्ययनं विधाय यत् स्तेनेति (??) ।
 </details>
 
+<details><summary>भारुचिः (En - GPT 6.2 Sol.)</summary>
+
+Worldly knowledge is human in origin [the intervening word is damaged]; Vedic knowledge is that of mantra and Brāhmaṇa. Knowledge of the Self concerns the doctrine of sages and the ultimate truth; its separate mention is for the sake of honour [uncertain]. Or knowledge pertaining to the Self may be that which belongs to disciplines distinct from the Veda that concern the Self, or some knowledge pertaining to the science of medicine. The person from whom he would acquire such knowledge he should first salute. From whom? From teachers of his own class. Thus this injunction is to be understood as having application in the presence of a teacher of his own class who imparts knowledge. Otherwise [the rule against improper study and the designation of the thief of knowledge would conflict; the wording is corrupt].
+</details>
+
 <details><summary>सर्वज्ञानारायणः (मन्वर्थनिबन्धः)</summary>
 
 लौकिकमौषधनीत्यादिविषयम् । वैदिकं यज्ञादिकर्मकाण्डविषयम् । आध्यात्मिकमात्मविषयम् । तं पूर्वमभिवादयेदाचार्यादिष्वसत्सु । अत्रापि ज्ञानप्रकर्षाधिक्यापेक्षया प्राथम्यमूह्यम् यथा आद्यापेक्षया द्वितीयस्य तदपेक्षया तृतीयस्य अभिवादनादिरूपम् ।
@@ -212,6 +217,11 @@ This verse is quoted in *Vīramitrodaya* (Saṃskāra, p. 460).
 <details><summary>भारुचिः</summary>
 
 न्यायतः सावित्र्यध्ययनमात्रेणापि परितुष्येत् सामर्थ्ये ऽप्य् अध्येतुं ब्रह्मचारी न चान्यो येन वेदत्रयम् अप्य् अधीयीत । एवं च न्यायाध्ययनप्रशंसैषा, न तु सावित्र्यध्ययनमात्रोपदेशः, कृत्स्नवेदाध्ययननिर्णयस्मरणात् । तथा च वक्ष्यति "वेदः कृत्स्नो ऽधिगन्तव्यः" (म्ध् २.१६५) इति । **सावित्री**ग्रहणं चेतरेषु प्रदर्शनार्थम् उक्तम् । नायन्ता च(?) कृत्वैतत् त्रिकं ब्रह्मणो मुखम् अभिहितम् इति । एवम् अध्ययनधर्मम् अभिधाय ब्रह्मचारिधर्मम् अनुशास्ति (?) ।
+</details>
+
+<details><summary>भारुचिः (En - GPT 6.2 Sol.)</summary>
+
+A Vedic student should be content even with study of the Sāvitrī alone if it is acquired properly, rather than study the three Vedas in another manner, even if he is capable of studying. Thus this is praise of proper study, not an injunction to study the Sāvitrī alone, because study of the entire Veda is definitely prescribed. He will say: “वेदः कृत्स्नोऽधिगन्तव्यः” — “The whole Veda is to be acquired” (2.165). And the mention of the Sāvitrī serves to illustrate the other texts, as already stated. The triad has been called the mouth of Brahman [the preceding words are uncertain]. Having stated the duty of study, he now teaches the duties of the student.
 </details>
 
 <details><summary>सर्वज्ञानारायणः (मन्वर्थनिबन्धः)</summary>
@@ -327,6 +337,11 @@ seat before the Teacher.’
 व्रताविरोध्नि **शय्यासना**धिष्ठिते **श्रेयसा** गुरुणा तत्समौ वान्येन । कुतः । आत्मनः अवचनाद् अन्यस्येति विज्ञायते येनोपविशेत् तत्र स्वयं च शय्यासन एवम् आयान्तं स्थितं वा दृष्टं(ष्ट्वा?) **[७४]** **प्रत्युत्थायाभिवादयेत्** । एवं विधिद्वयम् अत्र श्रेयोनिमित्तं हि बलाबलं च वक्ष्यति । अस्य विधेर् अर्थवादः ।
 </details>
 
+<details><summary>भारुचिः (En - GPT 6.2 Sol.)</summary>
+
+The bed or seat must be consistent with his vow. It is occupied by a superior, a teacher or another who is equal to him [in respect due]. Why is it understood as a person other than himself? Because no mention is made of himself [the wording is damaged]. He should not sit there. And when himself on a bed or seat, on seeing such a person approaching or standing, he should rise and salute him. Thus there are two injunctions here, based on superiority. He will also state the comparative strength of the grounds of superiority. The following is an explanatory statement concerning this injunction.
+</details>
+
 <details><summary>सर्वज्ञानारायणः (मन्वर्थनिबन्धः)</summary>
 
 शय्यासनंयद्गुर्वादिनाध्याचरितंउपभुक्तं तत्र न समाविशेत् नोपवेशनादिकुर्यादित्यर्थः । एतंश्रेयांसंप्रत्युत्थाय तत्संमुखं उत्थाय ।
@@ -421,6 +436,11 @@ uncle, the maternal uncle—those not junior in age;—these he shall salute aft
 शिष्टस्याक्रियायां प्रत्यवायदर्शनेन नान्तरविध्यनुष्ठानस्तुतिर् इयं चापरा ।
 </details>
 
+<details><summary>भारुचिः (En - GPT 6.2 Sol.)</summary>
+
+By showing the fault that would result from a person's failure to perform the prescribed act, this commends the performance of the injunction, rather than teaching a different injunction. And the following is another commendation.
+</details>
+
 <details><summary>सर्वज्ञानारायणः (मन्वर्थनिबन्धः)</summary>
 
 अप्रत्युत्थानमनायुष्यमित्यर्थः । आयत्यागच्छत्युत्थिते । पुनःशब्दस्तुशब्दार्थे न त्वभ्यावृत्त्यर्थे । प्रतिपद्यते प्राप्नोति । सप्राणएव भवत्यनुक्रमणात् ।
@@ -508,6 +528,11 @@ should grasp his right foot with the right hand and the left foot with the left.
 <details><summary>भारुचिः</summary>
 
 श्रेयोनिमित्तस्य स्थाविर्यस्य स्तुतिर् अथ वा सत्स्व् अपि श्रेयोनिमित्तेष्व् अस्यातिथविरेणाभिवाद्य इति गम्यते । "प्रत्युत्थायाभिवादयेत्" (म्ध् २.११९) इत्य् उक्तम् । यतस् तद्विधिर् अयम् एवं वक्तव्यताम् आपन्नः शिष्यते ।
+</details>
+
+<details><summary>भारुचिः (En - GPT 6.2 Sol.)</summary>
+
+This is a commendation of old age as a ground of superiority. Alternatively, it is understood that, even where other grounds of superiority exist, one of very advanced age is to be saluted. It was said, “प्रत्युत्थायाभिवादयेत्” — “He should rise and salute” (2.119). That injunction, having thus come to require further specification, is prescribed as follows.
 </details>
 
 <details><summary>सर्वज्ञानारायणः (मन्वर्थनिबन्धः)</summary>
@@ -656,6 +681,11 @@ am*.’
 **ज्यायांसम् अभ्यिवादयन्** तस्मात् परं स्वनामोच्चारयेत् "**असौ नामाहम् अस्मि**" इति । सर्वेषां नाम्नां स्थाने स्वर्वनाम "**असाव् अहम्**" इति । विशेषनाम प्रदर्शयति । अभिवादनार्थ नाम्नो ऽयम् उपदेशविकीर्(?) अभिवादने । इदानीं सर्वाभिवाद्यसन्निधौ तस्य स्वनामोच्चारणम् अवेशेषेण प्राप्तः तत्कारणान्तरतो ऽपोद्यते (?) ।
 </details>
 
+<details><summary>भारुचिः (En - GPT 6.2 Sol.)</summary>
+
+When saluting a senior he should pronounce his own name after that salutation: “असौ नामाहमस्मि” — “I am so-and-so by name.” The pronoun in the place of all names, “असावहम्” — “I am so-and-so” — indicates the particular name. This is a prescription concerning the name to be uttered in salutation. Now the pronouncing of his own name would be applicable indiscriminately in the presence of all persons to be saluted. It is excepted on another ground.
+</details>
+
 <details><summary>राघवानन्दः (मन्वर्थचन्द्रिका)</summary>
 
 अभिवादने पदनियममाह अभीति । येन शब्देन परःसंबोध्यतेआशिषंप्रतिमयोज्यते कुशलप्रश्नां कार्यते सोभिवादःएतदर्थकानभिवादानभिवादयैत्यस्मात्परमसौ देवदत्तनामाहमस्मीति ज्यायांसंअभिवादयन्मस्कुर्वन्ब्रूयात् । गौतमोप्याह स्वनामप्रयुत्त्याभिवादयेदिति ।
@@ -757,7 +787,7 @@ bowing the head; all ladies are to be saluted with one’s name; not so one’s 
 <details><summary>कुल्लूकः</summary>
 
 नामधेयस्य उच्चारितस्य सतो ये केचिदभिवाद्याः
-संस्कृतानभिज्ञतयाऽभिवादमभिवादार्थं न जानन्ति तान्प्रत्यभिवादनेऽप्यसमर्थत्वात्प्राज्ञ इत्यभिवाद्यशक्तिविज्ञोऽभिवादयिताभिवादये-‘हमित्येवं ब्रूयात् । स्त्रियः सर्वास्तथैव ब्रूयात् ॥१२३॥
+संस्कृतानभिज्ञतयाऽभिवादमभिवादार्थं न जानन्ति तान्प्रत्यभिवादनेऽप्यसमर्थत्वात्प्राज्ञ इत्यभिवाद्यशक्तिविज्ञोऽभिवादयिताभिवादये-ऽहमित्येवं ब्रूयात् । स्त्रियः सर्वास्तथैव ब्रूयात् ॥१२३॥
 </details>
 
 <details><summary>गोविन्दराजः</summary>
@@ -767,7 +797,16 @@ bowing the head; all ladies are to be saluted with one’s name; not so one’s 
 
 <details><summary>भारुचिः</summary>
 
-**नामधेयस्य** परिग्रहं कृत्वा **ये केचिद्** अभिवाद्या अभिवादयन्तीत्य् अर्थः, प्रत्यभिवादसाहचर्यात् । इह सामर्थ्याद् अभिवादशब्दो न । प्रत्यभिवादम् आचष्टे - तं **ये न जानते** यथाशास्त्रं प्रयोक्तुं **तान्** प्रत्यभिवादप्रयोगासमर्थान् **अहम् इति ब्रूयात्** । कः । **प्राज्ञः** । एवं यथाभिहितं शब्दस्योच्चारनोपदेशः अभिवादनान्ते स्वनामोच्चारणनिवृत्त्यर्थम् । अन्यथा हि प्राप्तिवचनम् अनर्थकं स्याद् इति । **स्त्रियश् च** प्रत्यभिवादनकुशला अपि सत्य इतराश् चेति । **सर्व**ग्रहणं कुतः । पतदशरं (अभिवादशब्दो) ?? हि सामर्थात् । अन्यथा ह्य् अनारम्भसमम् इदं पूर्वेणैव स्याद् इत्य् एवं च चूर्णिकाकारः- "प्रत्यभिवादे नाम्नो ऽन्ते येन क्लृप्तिं (?) विदुः कामं तेषु हि विप्रो ऽप्य् अस्त्रीष्व् इव ‘अयम् अहम्’ इति वदेत्" इति । अपरस् त्व् आह- "शूद्रो ऽपि दशमी गतः" (म्ध् २.१३७) इत्य् एतस्माच् छूद्रस्याभिवाद्यतां वक्ष्यति । एवं च कदाचिद् असाव् अप्राज्ञत्वात् संस्कृतम् उच्यमानं नावबुध्येत यतस् तत्र "अहम्" इति ब्रूयात् । अथ वा वक्यैर् वर्तमानादिनोपनामकेन प्रसिद्धस्य गृह्यनामपरिकीर्तनं **[७५]** नावबुध्येत कश्चिद् अशूद्रो ऽपि । यत इदम् उच्यते । इत्य् उच्चारणानुच्चारणपक्षद्वये ऽपि नाम्नः शेषविध्यर्थम् इदम् अभिवादस्य प्रतिवदतः ।
+**नामधेयस्य** परिग्रहं कृत्वा **ये केचिद्** अभिवाद्या अभिवादयन्तीत्य् अर्थः, प्रत्यभिवादसाहचर्यात् । इह सामर्थ्याद् अभिवादशब्दो न । प्रत्यभिवादम् आचष्टे - तं **ये न जानते** यथाशास्त्रं प्रयोक्तुं **तान्** प्रत्यभिवादप्रयोगासमर्थान् **अहम् इति ब्रूयात्** । कः । **प्राज्ञः** । एवं यथाभिहितं शब्दस्योच्चारनोपदेशः अभिवादनान्ते स्वनामोच्चारणनिवृत्त्यर्थम् । अन्यथा हि प्राप्तिवचनम् अनर्थकं स्याद् इति । **स्त्रियश् च** प्रत्यभिवादनकुशला अपि सत्य इतराश् चेति । **सर्व**ग्रहणं कुतः । पतदशरं (अभिवादशब्दो) ?? हि सामर्थात् । अन्यथा ह्य् अनारम्भसमम् इदं पूर्वेणैव स्याद् इत्य् एवं च चूर्णिकाकारः- "प्रत्यभिवादे नाम्नो ऽन्ते येन क्लृप्तिं (?) विदुः कामं तेषु हि विप्रो ऽप्य् अस्त्रीष्व् इव ऽअयम् अहम्ऽ इति वदेत्" इति । अपरस् त्व् आह- "शूद्रो ऽपि दशमी गतः" (म्ध् २.१३७) इत्य् एतस्माच् छूद्रस्याभिवाद्यतां वक्ष्यति । एवं च कदाचिद् असाव् अप्राज्ञत्वात् संस्कृतम् उच्यमानं नावबुध्येत यतस् तत्र "अहम्" इति ब्रूयात् । अथ वा वक्यैर् वर्तमानादिनोपनामकेन प्रसिद्धस्य गृह्यनामपरिकीर्तनं **[७५]** नावबुध्येत कश्चिद् अशूद्रो ऽपि । यत इदम् उच्यते । इत्य् उच्चारणानुच्चारणपक्षद्वये ऽपि नाम्नः शेषविध्यर्थम् इदम् अभिवादस्य प्रतिवदतः ।
+</details>
+
+<details><summary>भारुचिः (En - GPT 6.2 Sol.)</summary>
+
+The meaning is: those persons who are to be saluted and who, having received the name, [do not know how to] salute in return, because salutation and return of salutation are associated. Here the word “salutation” denotes the return of the salutation by implication. To those who do not know how to employ it according to the rule, who are incapable of making the prescribed return of salutation, he should say “अहम्” — “I.” Who should do so? A wise man. Thus the prescription of pronouncing the word in the manner stated serves to exclude uttering one's own name at the end of the salutation. Otherwise the statement of what is already established would be purposeless.
+
+And this applies to women whether or not they are proficient in returning a salutation. Why the mention of all? [The explanatory words are corrupt.] Otherwise this would be equivalent to not undertaking a separate injunction at all, since it would be established by the preceding part alone. Thus the author of the Cūrṇikā says [reading uncertain]: “प्रत्यभिवादे नाम्नोऽन्ते येन क्लृप्तिं विदुः कामं तेषु हि विप्रोऽप्यस्त्रीष्विव ‘अयमहम्’ इति वदेत्” — “As to those who [do not] know the prescribed form at the end of the name in the return of salutation, a Brāhmaṇa may say to them, as [in the case of women], ‘Here am I.’” [The transmitted wording is inconsistent at several points.]
+
+Another says: from “शूद्रोऽपि दशमीं गतः” — “Even a Śūdra who has reached the tenth decade” (2.137), he will state that a Śūdra is entitled to salutation. On occasion, because of lack of knowledge, he may not understand what is spoken in Sanskrit; therefore in that case the speaker should say “I.” Alternatively, even someone who is not a Śūdra, familiar with a person's current appellation or secondary name, might fail to understand the utterance of his domestic name. Hence this is said. The following is to prescribe what remains concerning the salutation, in both alternatives of uttering or not uttering the name, [for one receiving and returning it].
 </details>
 
 <details><summary>सर्वज्ञानारायणः (मन्वर्थनिबन्धः)</summary>
@@ -863,6 +902,13 @@ and at the end the word *bhoḥ*.’
 अभिवाद्यानां तन्नामग्रहणम् अयुक्तं शास्त्रतः । न चागृहीतनाम्नो ऽभिवाद्यस्याभिवादं प्रतिसम्बोधनाभिमुख्यम् अस्ति । न च तदनन्तरेण प्रत्यभिवादप्रयोगो ऽस्य विद्यते । यत इदम् उच्यते । **भोःशब्दं कीर्तयेद्** इत्य् अनेनाप्य् अभिवाद्यस्य नामग्रहणदोषश् च परिहृतो भविष्यति । सम्बोधनाभिमुख्यं च सेत्स्यतीत्य् उत्तरस् तु श्लोकार्थः पूर्वविधिस्तुत्यर्थो व्याकरणीयः । 
 
 समाप्तो ऽभिवादनविधिः । प्रत्यभिवादनविध्यर्थस् त्व् अधुनोच्यते ।
+</details>
+
+<details><summary>भारुचिः (En - GPT 6.2 Sol.)</summary>
+
+The utterance of the names of persons entitled to salutation is improper according to scripture. Yet without the utterance of the name, the person being saluted is not directed towards the salutation as the person addressed; and without this there is no occasion for him to return the salutation. Hence this is stated. By “He should utter the word bhoḥ,” the fault of pronouncing the name of the person being saluted will also be removed and the orientation of that person towards the address will be established. The latter half of the verse is to be explained as a commendation of the preceding injunction.
+
+The injunction of salutation is finished. Now the injunction of returning a salutation is stated.
 </details>
 
 <details><summary>सर्वज्ञानारायणः (मन्वर्थनिबन्धः)</summary>
@@ -1015,6 +1061,17 @@ greeting is ultra-long.’
 **मनुस्च्रिप्त् हस् २३१ – २४१ हेरे बेफ़ोरे १२६ अन्द् फ़ोल्लोwइन्ग्. इ फ़ोल्लोw हेरे थे नोर्मल् सेक़ुएन्चे ओफ़् मनु
 </details>
 
+<details><summary>भारुचिः (En - GPT 6.2 Sol.)</summary>
+
+“Long-lived” is a mention of the meaning. Others say it is a mention of the very word. Bhava is the second-person singular imperative (loṭ) in the sense of a blessing. Saumya (“gentle one”) is a qualification intended to please him, not a qualification of the state of being long-lived. [According to the latter interpretation] the very word is to be spoken as the verbal expression; thus the injunction of return of salutation. The mention of the Brāhmaṇa serves to indicate the others, because a return of salutation for them is not separately prescribed and, as in the case of the Brāhmaṇa, a salutation necessarily occurs. So also the grammatical Smṛti: “प्रत्यभिवादेऽशूद्रे” — “In the return of a salutation to one who is not a Śūdra” (Pāṇini 8.2.83). Thus the rule of salutation is accounted for. The mention of the Brāhmaṇa has been explained. This is in accordance with “अभिवादात्परं विप्रः” (2.122). “The Brāhmaṇa is to be addressed”: the remainder of the sentence is “when the salutation has been made.”
+
+What else? “And the a at the end of his name”: the mention of a serves to indicate the other vowels, i and so on. The word “and” serves for conjunction, in the absence of a restrictive rule [the expression is corrupt]. What has previously been said is to be spoken, and also what we shall state. “His” is a qualifying genitive. Whose name? The name of the person who salutes. The mention of the end is to exclude the beginning and the middle. Thus the final vowel of the name is to be spoken [the intervening grammatical expression is damaged]. Of what kind? It is stated: pluta, of three morae, not of one or two morae. Thus this restatement is to be taken in connection with the qualification of the vowel a.
+
+The further qualification of a is pūrvākṣara, “having the preceding letter.” What precedes it? The consonant preceding the vowel a under consideration. It too is called an akṣara in a secondary sense. The word akṣara applies to the consonant on account of its association with the vowel a, which is an akṣara. The word akṣara qualified by “preceding” does not fit the vowel a here, because there is no other [prescribed] operation with respect to it [uncertain]. Therefore, on account of resemblance, the word akṣara is understood in a secondary sense as referring to the consonant. Thus the vowel a residing in the preceding letter is figuratively designated by the word pūrvākṣara [the analogy in the source is uncertain]. In this way the following is said: the vowel a, whose manifestation occurs together with a consonant, is to be uttered afterwards; not separately from it [the clause about prolongation is damaged], when a consonant precedes it. Alternatively, pūrvākṣara means “accompanied by the preceding letter.” In that alternative [a clause concerning the consequence of the expression samaveta is corrupt]. The remainder is the same. And it is stated: “प्रत्यभिवादेऽशूद्रे” (Pāṇini 8.2.83). By Manu [about twelve syllables missing; the surviving words concern the lengthening of the final vowel to pluta].
+
+[Transcript editor's note: the manuscript places 2.231–241 here before 2.126 and following. The transcript follows the usual sequence of Manu.]
+</details>
+
 <details><summary>सर्वज्ञानारायणः (मन्वर्थनिबन्धः)</summary>
 
 अभिवादने कृते अभिवादयिता वाच्यैत्यर्थः । अकारैति आयुष्मान्भव सौम्येति । वाक्यान्तेस्याभिवादकस्य नामवाच्यममुकशर्मन्निति । तस्य चान्ते अकारोवाच्यः तस्य च पूर्वाक्षरः पूर्वमक्षरम् । लिङ्गव्यत्ययश्छान्दसः । सप्लुतोवाच्यः । नकारस्य व्यवहितपूर्वत्वेभिव्यञ्जनस्य प्लुतत्वायोगात् । शर्मन्नित्यत्रान्त्योकारएव पूर्वपदेनोक्तैति । तस्यैव प्लुतताएवंक्षत्रियादेः शर्मस्थाने वर्मादिपदम् । पूर्वाक्षरप्लुति कचित्पाठः । तत्र पूर्वमक्षरंप्लुतंमस्येति सुस्थमेव ।
@@ -1132,6 +1189,18 @@ senior, also one of the same age, about his *welfare*; the Kṣatriya about his 
 इति । न चेयता दोषेण श्रेयात् (?) शूद्रवद् अत्यन्तम् अनभिवाद्यो भवितुम् अर्हति, ब्राह्मणजातेर् अत्यन्तमान्यत्वात् । अथ वा स्त्रियाम् अत्यन्तप्रतिषेधः, शूद्रदृष्टान्ताभिधानसामर्थ्यात् । एवं च सति विहितप्रतिषिद्धत्वाद् विकल्पः । स्वनामग्रहणेन वाभिवाद्यः प्रत्यभिवादनासमर्थः यथावोचाम । अत्यन्तं वा । स चायं व्यवस्थितविकल्पः आत्मनः श्रेयान् जात्यादिभिर् इत्थम्भूतो ह्य् अभिवाद्य विना नाम्ना इतरस् तु न कदाचिद् विनापि नाम्नेति प्रतिग्रहणं कृतव्याख्यानम् । प्रत्यभिवादप्रसङ्गेनायम् अन्यः सम्भाषणनियम इदानीं शिष्यते यो यस्याभिवाद्यः स तम् अभिवादयितारम् ।
 </details>
 
+<details><summary>भारुचिः (En - GPT 6.2 Sol.)</summary>
+
+When the person saluting directs the salutation towards him, the return of the salutation is of the form already described [the first clause has a damaged syllable]. If he does not know how to employ it according to the prescribed characteristics, “he is not to be saluted by a learned person.” Is this a prohibition of salutation? No. What then? It is praise of returning salutation. This is evident from the illustration, not [merely] from the force of the expression. An absolute absence of salutation for the person incapable of returning it is not meant. So it was said:
+
+नामधेयस्य ये केचिद् अभिवादं न जानते ।  
+तान् प्राज्ञो ऽहम् इति ब्रूयात् [स्त्रियः सर्वास् तथैव च] ॥
+
+“To any who do not know the salutation relating to the name, the wise man should say ‘I’; [and likewise to all women]” (2.123).
+
+And for this much fault a Brāhmaṇa who is superior cannot be wholly excluded from salutation like a Śūdra, because the Brāhmaṇa class is entitled to great respect. Alternatively, there is an absolute prohibition in the case [under discussion; the source reads striyām, “in the case of a woman”], because of the force of the reference to the Śūdra as an illustration. Thus, since it is both prescribed and prohibited, there is an option. One incapable of returning the salutation may be saluted with the utterance [or omission] of one's own name, as we have said, or may not be saluted at all. This is a regulated option: one who is superior to oneself on account of birth and the other grounds, and who is of this description, is to be saluted without the name; the other is never [to be saluted], even without the name [the last reading is uncertain]. The expression concerning the return has already been explained. On the occasion of discussing the return of salutation, another rule of conversation is now prescribed. Whoever is entitled to be saluted by another should [address] the person saluting him as follows.
+</details>
+
 <details><summary>सर्वज्ञानारायणः (मन्वर्थनिबन्धः)</summary>
 
 अभिवादनस्य कृतस्य यत्प्रत्यभिवादनंअभिवादनप्रतियोगिवाक्यम् ।
@@ -1229,6 +1298,11 @@ salutation has been returned;—in *Saṃskāramayūkha* (p. 47);—and in
 कथं पुनर् एतद् गम्यते अभिवादननियमो ऽयं नाभिवादयितुर् इति । प्रत्यभिवादप्रकरणोपदेशसामर्थ्याद् अयं तदभिव्याहारः प्रतीयते । अभिवादननियमश् चायम् । अन्यथा हि पौनरुक्त्याद् अवचनीयम् एतत् स्यात् (?) नियमाभावाच् च शास्त्रं [अप्रमाणम्?] प्रसज्येत । समागम्येति सर्वशेषः । अथ वा श्रेयःसु पूर्वो विधिः समानेषु त्व् अयम् उच्यते "**ब्राह्मणं कुशलं पृच्छेत्**" इत्येवमादि । **समागम्येति** च लिङ्गाद् अयम् अर्थः प्रतीयते । सम्भाषणनियमप्रसङ्गाद् इदम् अन्यत् उच्यते ।
 </details>
 
+<details><summary>भारुचिः (En - GPT 6.2 Sol.)</summary>
+
+How is it understood that this is a rule for the person returning the salutation, and not for the person who salutes? From the force of its prescription in the section on returning salutations, its connection with that is understood. This is a restrictive rule of salutation. Otherwise, because of repetition, it would be something that need not be said, and because of the absence of a restriction the scripture would become [without authority?]. “On meeting” applies to all. Alternatively, the preceding injunction concerns superiors, whereas this one, “One should inquire of a Brāhmaṇa about his welfare,” and so on, concerns equals. The meaning is indicated by the words “on meeting.” On the occasion of discussing rules of conversation, the following further rule is stated.
+</details>
+
 <details><summary>राघवानन्दः (मन्वर्थचन्द्रिका)</summary>
 
 तत्रैव प्रासङ्गिकंमश्रप्रकारमाह ब्राह्मणमिति । ब्राह्मणादिदर्शनादौ किंचिद्वक्तव्यमिति प्राप्तंतन्नियमादष्टार्थशब्दविशेषोच्चारणमर्थपौनरुक्त्येपि ।
@@ -1320,6 +1394,25 @@ Soma) \[should be addressed as Sir\].’
 > नाम्नां स्वरूपभावो हि भोशब्द ऋषिभिः स्मृतः । (म्ध् २.१२४)
 
 पतञ्जलिभाष्ये च पुनः पुनर् इदम् उक्तम् "तत्रभवतः पाणिनेः" इति दीक्षितसम्भाषणे च भोभवच्छब्दो विज्ञेय आमन्त्रणार्थत्वात् । अस्योदाहरणं "भो दीक्षित यजमान सुन्वन् (?) सत्रं नित्येते (?) दीक्षितशब्दस्य प्रतिदर्शनार्थत्वाद् भोशब्दपूर्वाः प्रतीयन्ते सामर्थ्यात् । कथं दीक्षितनामग्रहणं तावद् अत्र प्रतिषिद्धम् । अन्यत्र भोभवच्छब्दयोर् उत्तरपदं नोपदिष्टं "भोभवत्पूर्वकं चैनम्" इति चात्र ब्रवीति, दीक्षितशब्दश् चेह श्रूयते । एतद् एव प्रतीयते यथावोचाम । यतस् तत्सम्भाषणान्य् अत्र तु दीक्षितसन्निधाव् असन्निधौ च तत्रभवतो दीक्षितस्येत्येवमादि । अथ वायं भवच्छब्दो दीक्षितसम्भाषणेनान्यत्र च सामर्थाद् विज्ञेयः । "भवान् दीक्षितः प्राज्ञः श्रद्धालुर् आत्रिकश् च" इत्येवमादि तत्सम्भाषण उक्तम् । समस्तयोर् अपि भोभवच्छब्दयोर् दीक्षितसम्भाषणे प्रयोगो विज्ञेयः । "भो भवान् दीक्षितः प्राज्ञः" इत्यादिप्रकृतिग्रहणं चेदम् । प्रकृतिग्रहणे च प्रत्ययग्रहणम् अर्थसिद्धम् । यत एतद् एवं व्याक्रियते प्रकरणाच् च । अयम् अन्यत्र स्त्रीसम्भाषणविधिः प्रकृतस्य ब्रह्मचारिण उच्यते ।
+</details>
+
+<details><summary>भारुचिः (En - GPT 6.2 Sol.)</summary>
+
+This prohibits what would otherwise be established by implication, on the ground that the person is consecrated. Alternatively, it prohibits what would be established by the immediately preceding rule [uncertain]. From the words “even if younger,” by the principle of the stick and the cake (daṇḍāpūpikā, implication from an associated case), the utterance of the name of a consecrated person who is equal, senior by birth, or a teacher is also prohibited. Some interpret the particle api (“even”) as expressing the inclusion of a more obvious case, in the light of:
+
+श्रेयःसु गुरुवद् वृत्तिं नित्यम् एव समाचरेत् । २.२०७
+
+“He should always conduct himself towards superiors as towards a teacher” (2.207).
+
+Even one who is younger, much more so one who is older. Whether this is a proper interpretation should be considered. A consecrated twice-born man should not be addressed by name by the twice-born, owing to the context; by the principle of implication, not even by a Śūdra. Now that there is no restriction as regards an expression other than his name, the following is begun for the purpose of restriction: “भॊभवत्पूर्वकं त्वेनम्” — “Address him with an expression preceded by bhoḥ or bhavat.” An address preceded by the word bhoḥ or by the word bhavat is called bhobhavatpūrvaka. The two words are remembered by the learned as specifically reserved for showing honour. Thus it was said:
+
+नाम्नां स्वरूपभावो हि भोशब्द ऋषिभिः स्मृतः । २.१२४
+
+“The word bhoḥ has been declared by the sages to have the character of a name” (2.124).
+
+And in Patañjali's Bhāṣya the expression “तत्रभवतः पाणिनेः” — “Of the venerable Pāṇini” — has been used repeatedly. The words bhoḥ and bhavat are to be understood in speaking to a consecrated person in the sense of address. Examples are “भो दीक्षित” (O consecrated one), “यजमान” (sacrificer), “सुन्वन्” (one pressing Soma), and “सत्रम्” (sacrificial session) [the sequence of examples is damaged]. Since the word dīkṣita serves to indicate the others, these expressions with bhoḥ preceding are understood by implication. How? The utterance of a consecrated person's name has been prohibited here. No word to follow bhoḥ or bhavat is prescribed apart from that name; he says here “preceded by bhoḥ or bhavat,” and the word dīkṣita is heard here. The meaning is understood just as we said. Thus, apart from directly addressing him, whether the consecrated person is present or absent, one says, for example, “तत्रभवतो दीक्षितस्य” — “of the venerable consecrated person.”
+
+Alternatively, the word bhavat is to be understood, by implication, in direct address to a consecrated person and elsewhere. For example, “भवान् दीक्षितः प्राज्ञः श्रद्धालुः [आत्रिकः?] च” — “You, the consecrated one, are wise, possessed of faith and [unclear].” The use of both bhoḥ and bhavat together in addressing a consecrated person is also to be understood: “भो भवान् दीक्षितः प्राज्ञः” — “O venerable consecrated one, you are wise,” and so forth. Here the basic forms are mentioned; when the basic form is mentioned, the forms with endings are also understood by implication. Therefore this is explained thus, and also on account of the context. The following is a rule governing the student under consideration when speaking to women in other circumstances.
 </details>
 
 <details><summary>सर्वज्ञानारायणः (मन्वर्थनिबन्धः)</summary>
@@ -1430,6 +1523,11 @@ should be addressed as *sister*, or *daughter*, or *mother*.’
 <details><summary>भारुचिः</summary>
 
 **परपत्नी तु या स्त्री स्यात्** । कीदृशी । तां विवृणोति । **असम्बन्धा च योनितः** । मातापित्रोः परपत्नी सेह विज्ञेया । **तां ब्रूयाद्** इत्य् एवं सम्भाषणनियमः तताक्षिस्समतिष्यते (?) ब्रह्मचारी कथंलक्षणो भवतीत्य् एवंरूपः । **सुभगे भगिनीति वा** । भवतीति यो ऽयम् अत्र इतिकरणः प्रश्लिष्टनिर्दिष्टः असौ शब्दः पदार्थको विज्ञेयः प्रतिपदोपस्थायी चेति । भगिनीत्य् अयं पुनर् उत्तरः प्रकारावरोधार्थः मातरं चेत्य् एवमादीनाम् । तथा च लोकप्रसिद्धिः । अयं च सम्भाष्य स्त्रीणाम् आत्मनश् च वयआनुरूप्येण सम्भाषणनियमो विज्ञेयः । अपरे तु व्यपदेशाद् (?) विकल्पम् अत्र वर्णयन्ति (?) । परपरिगृहीता स्त्री सुभगेति वाच्या । स्वपत्नी कुलजा भगिनी सन्दिग्धा भवतीति । तत् त्व् इदं स्यार्य्यं (स्यादार्थं?) प्रकरणात् । अयम् अन्यो ब्रह्मचारिधर्मः ।
+</details>
+
+<details><summary>भारुचिः (En - GPT 6.2 Sol.)</summary>
+
+“A woman who is another man's wife”: of what description? He explains this, “and not related by birth.” Here another man's wife who is unrelated through the mother or father is to be understood. “He should address her thus” is a rule of conversation, to be observed [damaged wording] by the Vedic student, in the form of the word bhavatī, or subhage or bhaginī. The particle iti occurring here joined to bhavatī is to be understood as indicating the word itself, and as accompanying the expression in question. The latter alternative, bhaginī, is intended to include further forms of address, such as “mother.” Such is the usage current in the world. This rule of conversation is to be understood in accordance with the respective ages of the women addressed and of oneself. Others, because of the specification [uncertain], describe an alternative here: a woman taken in marriage by another should be addressed as subhagā; a woman of one's own family as bhaginī; one whose relation is doubtful as bhavatī [the wording concerning one's wife is uncertain]. But this is to be considered in light of the context [damaged]. Here is another duty of the Vedic student.
 </details>
 
 <details><summary>सर्वज्ञानारायणः (मन्वर्थनिबन्धः)</summary>
@@ -1550,6 +1648,13 @@ uncle and the maternal uncle, if these are junior in age—salutation consists i
 अत्र **गुरु**शब्दो ऽनुक्तानां मातृष्वसृप्रभृतीनाम् उपसङ्ग्रहार्थो विज्ञेयः विद्यागुरुवर्जितानाम् । तस्य हि परमगुरुत्वाद् अभिवादनरहितं प्रत्युत्थानमातयुक्तं यवीयसो ऽपि सतः शास्त्रान्तरविरोधात् । तथा च शैशवं वक्ष्यति । "अध्यापयामस पितॄन्" (म्ध् २.२५१) इत्येवमादि । न **[८१]** च मातुलादिविषयम् अत्रातुरग्रहणं पुनरुक्तगुर्वनुपसङ्गप्रसङ्गाच् च । उदाहरणाभिधाने च बहूनाम् आनर्थक्यम् । यतो न मातुलादिविषयो गुरुशब्दः । अथ तु बहूनाम् अपि प्रदर्शनार्थत्वं सामर्थ्यात् कथञ्चिद् भवति, ततो मातुलादीनाम् अनुवादो ऽयं गुरुशब्दो युज्यते स्तुत्यर्थः । कथं गुरुसमर्थाद् एते यवीयांसो ऽपि सन्तः प्रत्युत्थेया इत्य् असाव् इति च सर्वनाम्नस् तथानेन चोक्तविधानम् इदम् अस्य "**असाव् अहम् इति ब्रूयात्**" इति । किं तर्हि भवदप्रतिषेधपरम् (?) । तथा च गौतमः- "ऋत्विक्श्वशुरपितृव्यमातुलानां तु यवीयसां प्रत्युत्थानम् अनभिवादाश् च" इति । अभिवादनलक्षणसामर्थ्याच् चैतद् एवं प्रतीयत इति ।
 </details>
 
+<details><summary>भारुचिः (En - GPT 6.2 Sol.)</summary>
+
+Here the word guru is to be understood as including those not expressly mentioned, such as the mother's sister and others, excluding the teacher who imparts knowledge. For, because the latter is the supreme teacher, merely rising without saluting him would be improper even if he were younger, owing to the contradiction with other scripture. Thus he will speak of childhood [of the teacher], in “अध्यापयामास पितॄन्” — “He taught his fathers” (2.251), and so on. Nor does the word guru here refer to the maternal uncles and the other persons already mentioned, because that would entail repetition and the failure to include other elders. The statement of so many examples would be purposeless. Therefore guru does not [simply] refer to the maternal uncles and so on. If, however, even the many examples can somehow be understood as illustrative by implication, then the word guru, as a restatement concerning maternal uncles and the others, would be fitting as praise. How? Even when younger, they should be risen before because of their character as elders.
+
+The pronoun asau and the prescription already given concerning it apply here also in “असावहमिति ब्रूयात्” — “He should say ‘I am so-and-so.’” Rather, the intention is to exclude [the ordinary form of salutation; the wording is uncertain]. Thus Gautama says: “ऋत्विक्श्वशुरपितृव्यमातुलानां तु यवीयसां प्रत्युत्थानमनभिवादाश्च” — “In the case of officiating priests, fathers-in-law, paternal uncles and maternal uncles who are younger, one should rise, but there is no formal salutation.” This is understood thus also by the force of the defining characteristics of salutation.
+</details>
+
 <details><summary>सर्वज्ञानारायणः (मन्वर्थनिबन्धः)</summary>
 
 गुरुनुपाध्यायान् । असावहमित्यत्रासौपदस्थाने स्वनाम प्रत्युत्थाय कीर्तयेत् । यवीयसस्तत्तद्वयःसमुचिताभिवादनेन ।
@@ -1641,6 +1746,11 @@ done of the mother’s sister, also of the wives of one’s paternal uncle.’
 "**सम्पूज्या गुरुपत्नीवत्**" इत्य् उक्ते "**समास् ता गुरुभार्यया**" इत्येतदर्थं सिद्धत्वाद् अवचनीयं सद् उच्यते ऽर्थवाचार्थं (-दार्थं?) यथा आगमतः (?) यवीयस्यो ऽपि सत्य एता ज्येष्ठानाम् तद्भर्तॄणां सम्पूज्या इत्य् उपदेशात् प्रत्युत्थायाभिवाद्याश् च । तथा च वक्ष्यति- "ज्यायस्यां च स्वसर्य् अपि" (म्ध् २.१३३) इत्य् एतस्माल् लिङ्गाद् अस्या गुरुस्त्रियो ज्यायस्त्वम् अनपेक्ष्याभिवाद्या । स्मृत्यन्तरे ऽप्य् उक्तम्- "पतिवयस्य (परिवयस्याः?) स्त्रियः" इति । ज्येष्ठस्त्रीणां तु प्रत्युत्थानं मातुलाद् इव ज्येष्ठभार्याणां तूभयं दण्डापूपिकया सिद्धम् । अथ वा हेतुर् अयम् "सम्पूज्या गुरुपत्नीवत्" इति । कस्य हेतोः । "**समास् ता गुरुभार्यया**" इति । पूजाप्रकरणे च प्रत्युत्तानाभिवादनाद् अधिकम् इदम् । अन्यासां पादोपसङ्ग्रहणं पूजाहेतुः सविशेषं अभिधीयते ।
 </details>
 
+<details><summary>भारुचिः (En - GPT 6.2 Sol.)</summary>
+
+When it has been said, “They should be honoured like the teacher's wife,” the words “They are equal to the teacher's wife” need not have been said because the meaning is already established. Yet they are said as an explanatory statement. For example, even when younger, these women who are associated with their husbands who are elders are to be honoured, and, by virtue of the prescription, one should rise and salute them [the first clause is uncertain]. Thus he will say, “ज्यायस्यां च स्वसर्यपि” — “and towards an elder sister” (2.133). By the indication furnished by this, the wives of elders are to be saluted without requiring that they themselves be older. Another Smṛti also states, “पतिवयस्य” [reading uncertain: पतिवयस्याः or परिवयस्याः] “स्त्रियः” — “women [of the relevant age relation].” As for older women, rising is established, as in the case of maternal uncles; and for the wives of elders both [rising and saluting] are established by implication. Alternatively, the statement “They are equal to the teacher's wife” is the reason for “They should be honoured like the teacher's wife.” In the section on honour, the following, which is something additional to rising and saluting, is stated specifically: grasping the feet of other women as a means of showing honour.
+</details>
+
 <details><summary>सर्वज्ञानारायणः (मन्वर्थनिबन्धः)</summary>
 
 समास्ताइति । तदाक्रोशादिना गुरुभार्याक्रोशादिदोषार्थम् ।
@@ -1720,6 +1830,11 @@ mother-in-law, there should be no clasping of the feet.’
 <details><summary>भारुचिः</summary>
 
 **ज्ञातियोषित्**सन्निधौ **भ्रातृ**शब्दो ऽयम् एकमातृकम् । सन्दर्भान्तरं दर्शयति । **भ्रातुर् भार्योपसङ्ग्राह्या** पादयोः । स्मृत्यन्तरसमाचाराभ्यां गुरुप्रकरणे ऽप्य् (?) अज्येष्ठस्य भ्रातुस् तद्विशेषणं **सर्वर्णाहन्य् अह्न्य् अपि** प्रोषितं प्रत्यागतेन च **ज्ञातिसम्बन्धियोषितस्** तु प्रोषितं प्रत्यागतेनैव प्रत्युत्थानाभिवादनं इति विकल्पकत्वान् नित्यम् ।
+</details>
+
+<details><summary>भारुचिः (En - GPT 6.2 Sol.)</summary>
+
+In the presence of the mention of the wives of relatives, the word “brother” here refers to one born of the same mother. He indicates another class of cases. “A brother's wife should be clasped,” that is, at the feet. From other Smṛti and established custom, even in a section concerning elders the brother [may be] one who is not senior [uncertain]; the qualification is that she is of the same varṇa, and the act is to be done every day. But as for women who are relatives and connected by marriage, rising and saluting them is prescribed precisely on returning from a journey, whereas [the ordinary act of respect is] regular, by reason of the alternative [the conclusion is uncertain].
 </details>
 
 <details><summary>सर्वज्ञानारायणः (मन्वर्थनिबन्धः)</summary>
@@ -1824,6 +1939,13 @@ sister also.’
 <details><summary>भारुचिः</summary>
 
 पितृष्वसृमातृश्वसृज्येष्ठाभगिनीनां मातृवद् वृत्त्युपदेशात् पादोपसङ्ग्रहणं प्रकरणात् निर्विकल्पकम् उपदिश्यते ज्येष्ठभ्रातृपत्नीवत् । न तु ज्ञातिसम्बन्धयोषिद्वत् सविकल्पकम् इदम् । इदानीम् अर्थसिद्धत्वात् किमर्थम् उच्यते "**माता ताभ्यो गरीयसी**" । उच्यते । विकल्पार्थम् । एवं चासां **[८२]** विकल्पेन प्रकृतं पादोपसङ्ग्रहणं वेदितव्यम् । प्रोषितप्रत्यागतेन वा प्रत्यहं वा ज्ञातिसम्बन्धयोषितात् तु विप्रोष्यैव । ज्येष्ठभ्रातृपत्नीनां तु प्रत्यहम् एव सति सन्निधान इति । अथ वा "**मातृवद् वृत्तिम् आतिष्ठेद्**" इत्य् अनेन सर्वस्याम् आज्ञाकरणायां मातृवृत्तौ प्राप्तायां प्रतिषेधार्थम् आरभ्यते । "**माता ताभ्यो गरीयसी**" इत्य् अर्थः कृत्स्नातिदेशनार्थः ।
+</details>
+
+<details><summary>भारुचिः (En - GPT 6.2 Sol.)</summary>
+
+Because conduct as towards the mother is prescribed in the case of the father's sister, the mother's sister and the elder sister, clasping their feet is prescribed without alternative, owing to the context, as with the wife of an elder brother. It is not subject to an alternative like the case of women related by kinship and marriage. Why then is “The mother is superior to them” said, since the meaning is established by implication? It is said for the purpose of introducing an alternative. Thus clasping the feet of these women, the act under consideration, is to be understood as subject to an alternative: either on returning from a journey or every day. But in the case of women related by kinship and marriage it is specifically on returning from a journey; in the case of wives of elder brothers, it is every day when they are present.
+
+Alternatively, the words “He should conduct himself as towards his mother” would imply the whole course of conduct towards a mother, including compliance with all her commands. To exclude that [unrestricted extension], the words “The mother is superior to them” are undertaken. The question is the extent to which the entire rule of conduct is transferred [the final wording is uncertain].
 </details>
 
 <details><summary>सर्वज्ञानारायणः (मन्वर्थनिबन्धः)</summary>
@@ -1991,6 +2113,13 @@ his *friend*; a citizen who is senior by ten years; an artisan, who is senior by
 आत्मनो दशवराधिकेन सह यद् आख्यायते तद् **दशाख्याब्दम्** । किं तत् **पौरसख्यम्** । पुरे भवः पौरः । तस्य सख्यं पौरसख्यम् । पुरग्रहणं निदर्शनार्थम् । सख्यं तु पूर्ववयाः "प्रत्युत्थायाभिवादयेत्" (म्ध् २.११९) इत्य् एतस्माच् छास्त्रात् प्रातः प्रत्युत्थानादिर् अत्र प्रतिषिध्यते । तथा च गौतमः- "भो भवन्न् इति वयस्यः" [ग्ध् ६.१४] । मित्रत्वाद् एवं वक्तव्यः । न तु मान्यः निर्गुणे चैतद् एकजातौ द्रष्टव्यम् उत्तरत्र गुणोपदेशाज् जातिस्तुतश् चेत्य् एवं कलाभृतौ इति । गुणाधिक्याद् वर्षावरः (?) । "**त्र्यब्दपूर्वं श्रोत्रियाणाम्**" इतीदं द्विजातिलिङ्गश्रोत्रियग्रहणं द्विजातिग्रहणम् उत्तरत्र च शूद्रग्रहणम् एतदर्थं लिङ्गयति । अल्पेनाप्य् अधिकस्वल्पे यो (?) निष्ठः समानयोनिष्ठश् च जातिप्रति । समानं (?) पूर्वेण
 </details>
 
+<details><summary>भारुचिः (En - GPT 6.2 Sol.)</summary>
+
+That which is spoken of in connection with one who is ten years older than oneself is termed daśābdākhya, “characterized by ten years.” What is it? Friendship of townspeople. A paurā is one residing in a town; his friendship is friendship of townspeople. The mention of a town is illustrative. In the case of friendship, the rising and the other acts that would be established by the injunction “प्रत्युत्थायाभिवादयेत्” — “He should rise and salute” (2.119), on account of greater age, are prohibited here. Gautama likewise says: “भो भवन्निति वयस्यः” — “A friend of the same age is addressed as ‘bhoḥ, bhavan’” (Gautama Dharmasūtra 6.14). Because of friendship he is to be addressed thus, not [as a superior] entitled to honour. In the absence of distinguishing qualities, this is to be understood within the same class, owing to the prescription of qualities subsequently and the commendation of class.
+
+Similarly in the case of one practising an art, on account of the superiority of the quality, the number of years is smaller. “Among learned Vedic men, [the difference extends to] three years”: the mention of the learned Vedic man is indicative of twice-born status; the subsequent mention of the Śūdra also indicates this purpose. Even with a small excess [of age, one of the same kin is senior; the end of the sentence is corrupt]. The rule is similar to the preceding one.
+</details>
+
 <details><summary>सर्वज्ञानारायणः (मन्वर्थनिबन्धः)</summary>
 
 दशाब्दपर्यन्तमारख्यायते कथ्यते पौराणांसख्यं पौराणांपुरवासिनां अन्योन्यं दशाब्दादूर्ध्वमेव ज्येष्ठत्वात्तयातायामभिवादनमित्यर्थः । पञ्चाब्दपर्यन्तं कलाभृतां कलागीतादिकारिणां चारणानाम् । त्र्यब्दपूर्वमित्यत्र त्रिवर्षपूर्वः श्रोत्रियोभिवादनमर्हतीति स्मृत्यन्तरात् । अभिवादनंव्यवहितमप्यन्वीयते । त्रिभ्योब्देभ्यःपूर्वमेव जातस्याभिवाद्यत्वमित्यर्थः । त्र्यब्दपूर्वरूप्यब्दकालोत्पन्नतया ज्येष्ठस्तद्विषयत्वादभिधानमपि त्र्यब्दपूर्वम् । एवंस्वयोनिषु स्वसमानयोनिषु ज्ञातिबन्धुष्वल्पेनापि कालेन दिनैकपूर्वकत्वेनापि ज्येष्ठतायामभिवादनमित्यर्थः । तदुक्तम् वयस्यः समानेहनि जातैति ।
@@ -2095,6 +2224,11 @@ Brāhmaṇa, ten years old, should he regarded as father and son; of the two, th
 <details><summary>भारुचिः</summary>
 
 पित्रादिषु (?) जाते ऽनुक्तत्वात् तस्य मान्यस्थानतोच्यते । एवं क्षत्रियादिष्व् अपि च द्रष्टव्यम् । वयश् च जातेः प्राधान्यवचनाद् वित्तबन्धुभ्याम् अपि तस्याः प्राधान्यम् अनुनीयते । कर्मविद्याभ्यां न जातेः प्राधान्यम् । एवं च पूर्वश्लोकः समानजातिष्व् एव द्रष्टव्यः । अतश् च तच्छेषत्वाद् उवयुत्य (भयस्य?) वित्तादिभ्यो जतेर् इहाभिधानं न तज्जातिर् एव मान्यस्थानम् । इमानि च –
+</details>
+
+<details><summary>भारुचिः (En - GPT 6.2 Sol.)</summary>
+
+Since class has not been stated [among the previously mentioned grounds, the opening words are damaged], it is spoken of here as a ground of honour. The same is to be understood concerning the Kṣatriya and the others. From the statement of the precedence of class over age, its precedence over wealth and kinship is also inferred. Class does not have precedence over religious acts and knowledge. Thus the preceding verse is to be understood as applying within the same class alone. And as this is supplementary to it, the mention here of class in comparison with wealth and the other grounds does not mean that class alone is a ground of honour. The following also are grounds.
 </details>
 
 <details><summary>सर्वज्ञानारायणः (मन्वर्थनिबन्धः)</summary>
@@ -2291,6 +2425,11 @@ Relationship, etc., and Wealth, in order, does a man become respected.’
 <u>पूजा भा मान्यस् त्रिषु त्यस्मिन्न् इति</u> (??) मान्यस्थानम् । एषां तानीमानि **मान्यस्थानानि** । एवं च **वित्ता**दीनां मान्यत्वम् अर्थाद् उक्तम् । बलाबलं वैषाम् उच्यते । गरीयो गुरुतरं द्वये द्वयोः सामान्याद् वेदितव्यम् । किं तन्मान्यस्थानम् । यद् यद् उत्तरं पूर्वस्मात् पूर्वस्मात् अर्थसिद्धम् । वीप्सा सामर्थ्याद् श्रुतापि ।
 </details>
 
+<details><summary>भारुचिः (En - GPT 6.2 Sol.)</summary>
+
+[The opening explanation of the word mānasthāna is corrupt.] These are their grounds of honour. Thus the character of wealth and the other things as grounds of honour is established by implication. Their relative strength is stated: garīyas means weightier. It is to be understood between the members of each successive pair, on the ground of the general character of the expression. Which ground of honour? Each that is later than the preceding one; this is established by implication. The distributive repetition is understood from the force of the words and is also expressed.
+</details>
+
 <details><summary>सर्वज्ञानारायणः (मन्वर्थनिबन्धः)</summary>
 
 मान्यस्थानानि यदपेक्षया यत्र वित्ताद्युत्कर्षस्तत्र मान्यताकारणमिति यथाशतवित्तापेक्षया सहस्रवित्तोमान्यः । न तु देहदीर्घत्वादेरिवाधिक्येपि न मान्यत्वनिमित्तता । अर्थेषु पञ्चसु पूर्वापेक्षया उत्तरोत्तरंगरीयोमाननाहेतुः । बन्धवःज्ञातयः । कर्म यागादिविधावेतदर्थज्ञानम् । एतच्च सवर्णेष्वन्योन्यम् । न तु वर्णापकर्षेष्टूत्कर्षहेतुत्वमेषाम् ।
@@ -2441,6 +2580,13 @@ present in a very large degree, the Śūdra also deserves respect, when he has r
 अधिकृतानां पूर्वजाहेतूनां (?) विशेषणद्वयसम्बन्धेन स्तुत्यर्थम् इदम् आरभ्यते । **पञ्चानां** वित्तादीनां **यत्र** द्विजातौ हि (?) **भूयांसि गुणवन्ति च** । वित्तादीनि स्युर् अतः सो ऽत्र लोके चातुर्वर्ण्ये वा मानार्हतरो (?) विज्ञेयः । सामर्थ्याच् **छूद्रो ऽपि** प्रकृष्टवयः । पूर्वे वात्र [प्राग्] वैश्यो ऽपि पूर्वयोः क्षत्रियो ऽपि पूर्वस्मात् प्राग् एव समानजातिर् उत्कृष्टो वेति । "**दशमीं गतः**" इति वचनं वित्तादीनां प्रकर्षप्रदर्शनार्थं विज्ञेयम् । एवं सति **शूद्रो ऽपीति अपिर्** अयं सम्भावनायम् (?) । अन्यत् तु (?) समुच्चये । कुतः । जातेर् अत्यन्तमान्यस्थानतो ऽपि देशा ब्राह्म [३ अक्ष् मिस्स्सिन्ग्] णो दश वा दशवर्षश् चेति शूद्राभिवादप्रतिषेधाच् च "नाभिवाद्यः स विदुषा" (म्ध् २.१२६) इत्य् उक्तम् । एवं च यत् कैश्चिद् उच्यते — अनुवादो मा भूद् इति । यतो हीनजातिविषयो ऽयम् उपदेशः प्रकल्प्येत । शूद्रो ऽपि वैश्यो ऽपि क्षत्रियो ऽप्य् एवङ्गुणो मान्य इत्य् एतद् अयुक्तम् इति जातिवित्तादीनां मान्यहेतुत्वम् उपदिशेत् तद्विनाकृतानां मानैकदेशो ऽपि न प्राप्त इष्यते तान् निरस्यापि इत्य् अत इदम् आरब्यते ।
 </details>
 
+<details><summary>भारुचिः (En - GPT 6.2 Sol.)</summary>
+
+This is undertaken as a commendation of the grounds of superiority already set forth, in connection with the two qualifications. In whichever twice-born man the five, beginning with wealth, are more numerous and possessed of excellence, he is to be understood as the person more entitled to honour here, in the world or among the four varṇas. By implication, even a Śūdra of exceedingly advanced age [is entitled to honour]; and, before this, a Vaiśya also in relation to the first two, a Kṣatriya also in relation to the preceding one, and much more so a superior member of the same class [the exact order of the argument is uncertain]. The expression “who has reached the tenth decade” is to be understood as showing the excellence of wealth and the other grounds [by illustration of age]. Thus the particle api in “even a Śūdra” expresses the inclusion of an otherwise less likely case. Others understand it as conjunctive [uncertain]. Why? Because class is a very great ground of honour, as indicated by the ten-year-old Brāhmaṇa [lacuna], and because of the prohibition of saluting a Śūdra, stated in “नाभिवाद्यः स विदुषा” — “He is not to be saluted by a learned person” (2.126).
+
+Thus, what some say — that, lest there be a mere restatement, this injunction should be construed as applying to a lower class, so that even a Śūdra, even a Vaiśya, even a Kṣatriya of such qualities should be honoured — is not proper [the construction of the objection and reply is uncertain]. If class, wealth and so forth alone are prescribed as grounds of honour, even a part of the honour would not be established in the case of those lacking them. Yet it is intended that [in certain respects] they should be honoured even without them. Therefore the following is undertaken.
+</details>
+
 <details><summary>सर्वज्ञानारायणः (मन्वर्थनिबन्धः)</summary>
 
 पञ्चानांमध्ये वित्तादीन्येकैकसजातीयानि ब्राह्मणादिवर्णत्रये यत्र गुणवन्ति भूत्वा भूयांसि समानाई: न तु निर्गुणः तद्भूयस्त्वे । यथाप्रतिग्रहादिजितालपधनादपि न वृद्ध्यार्जितबहुधनःश्रेयानित्येवमन्यत्राप्यून्नेयम् । यथा शूद्रोपि दशमीमवस्थांगतो नवतिवर्षादूर्ध्वं वित्तादिचतुष्टयबाहुल्ये शूद्रान्तराणां द्विजातीयानांच मान्यः । चकाराद्विद्यअनाभावएव चास्य द्विजैर्मान्यता । विद्या तु तस्य न संभवत्येवेति ।
@@ -2572,6 +2718,13 @@ the aged, the man with a load, the King, the Accomplished Student, a woman, the 
 चक्रवद् यानं च कुर्वतश् चास्य (?) मञ्चवद् उपचाराच् **चक्रिणो** जात्यादिहीनस्यापि **पन्था देयश्** चक्रित्वात् । एवम् उत्तरत्रापि (?) । कुत एतत् । आरम्भसाम्यम् अर्थ्यात् (?) । **दशमीस्थस्य** अचक्रिणो ऽपि । **रोगिणः** चाचक्रिदशमीस्थस्यापि **भारिणश्** चातथाभूतस्यापि । स्त्र्याश् चासन्नप्रसवायाः अतिपरिगुदुपरि (?) सरणत्वात् अनुग्राह्या । यानस्त्रीमात्रस्य (?) रोग्यादिभिर् अनुग्राह्यैः सहोपदेशात् । **स्नातक**ग्रहणं च ब्राह्मणविषयम् एव, राजसन्निधिसामर्थ्यात् । अयं चाधिपत्यादिगुणयुक्तः पार्थिवो ऽपि क्षत्रियत्वतः (?) न क्षत्रियमात्रम् । नन्व् अत्र स्नातकग्रहणम् अनर्थकम् उक्तत्वाद् वाच्यं समानत्वाच् च रोग्यादिभिः । सत्यम् एतत् । दृष्टान्तार्थस् त्व् अयं विज्ञेयः नाप्राप्तप्रापणार्थः । कथं कृत्वा । यथा स्नातको मान्यः एवं चेद् अन्यो ऽपि यथोक्तमानार्हा तूत्तरार्थं च वक्ष्यति हि । "तेषां तु समवेतानां मान्यो स्नातकपार्थिवौ" (म्ध् २.१३९) इत्येवमादि । एवं कृत्वा राजग्रहणम् अप्य् अत्र युक्तरूपं भवति । परग्रहणं च पूर्ववद् व्याख्येयम् । तस्य च पृथक् श्रवणात् सर्वेभ्यश् चक्र्यादिभ्यः (?) प्राधान्यं निरपवादं प्रतीयते । एभ्यश् च यथामानानियमात् (?) अन्यत्र यथाकामम् । एवम् एषां चक्र्यादीनां मान्यसकाशान् मान्यत्वं नियोगत उपपाद्य तद्विशेषविवक्षयेदम् (?) अधुना प्रारभ्यते ।
 </details>
 
+<details><summary>भारुचिः (En - GPT 6.2 Sol.)</summary>
+
+A person using a wheeled vehicle is called cakrin by figurative usage, as in the expression “a platform” [the comparison is uncertain]. Even if lacking class and the other qualifications, the way should be given to him because he is in a wheeled vehicle. So likewise in what follows. How is this established? From the similar undertaking of the prescriptions and the force of the meaning. It applies to one in his tenth decade even though he is not in a wheeled vehicle; to a sick person even though neither of these descriptions applies; to a person carrying a load even though he is not of such a description. And the woman near the time of delivery [a clause is corrupt] is to be assisted. [The restriction to such a woman rather than women in general is inferred] from the prescription together with the sick and others who require assistance. The mention of a Snātaka is specifically in respect of a Brāhmaṇa, owing to the force of the proximity of the mention of a king. And the king is a Kṣatriya possessed of lordship and other qualities, not a Kṣatriya merely by class.
+
+Objection: the mention of the Snātaka is purposeless, since his respect has already been stated, and because of his being mentioned on a level with the sick and the others. This is true; but it is to be understood as illustrative, not as prescribing something not previously established. How? Just as the Snātaka is to be honoured, so also is another person who is deserving of honour as stated. It also serves the following verse, for he will say, “तेषां तु समेतानां मान्यौ स्नातकपार्थिवौ” — “Of those assembled, the Snātaka and the king are to be honoured” (2.139), and so on. Understood thus, the mention of a king also becomes appropriate. The mention of the bridegroom is to be explained as before. And from his separate mention, his priority over the others beginning with the person in a vehicle [is understood; uncertain]. As regards the latter, outside the particular restriction of respect prescribed, one may act at will [the sentence is damaged]. Having established that these persons, beginning with the person in a vehicle, are necessarily entitled to the stated respect from a person who is himself entitled to respect, he now undertakes the following to express the distinction between them.
+</details>
+
 <details><summary>सर्वज्ञानारायणः (मन्वर्थनिबन्धः)</summary>
 
 चक्रिणः शाकटिकादेः । दशमीस्थस्य दशमभागायुः शेषस्य । रोगिणोऽत्यन्तार्त्तस्य । भारिणोभारंवहतः । स्नातकस्य विद्याव्रतस्नातस्य । राज्ञोभिषिक्तस्य । वरस्य विवाहार्थंगच्छतः । पन्थादेयोपसृत्य स्वयंगन्तव्यमित्यर्थः । केचिद्वरस्य श्रेष्ठस्यादरेण पन्थादेयैत्यस्यार्थः । तथाच योयदपेक्षया जातिगुणादिनोत्कृष्टस्तस्य वर्त्मदानमिति लभ्यते । अत्र च माननार्थं वर्त्मदानं स्नातकपार्थिववराणांवृद्धादीनांत्वपसाराशक्ततया करुणया तत्रापि । वरापेक्षयानृपतिस्नातकयोर्मान्यता ।
@@ -2663,6 +2816,18 @@ See Comparative notes for [Verse 2.138].
 > संस्कारस्य विशेषाच् च वर्णानां ब्राह्मणः प्रभुः ॥ (म्ध् १०.३)
 
 इत्य् अतो राज्ञः सकाशात् स्नातकस्य मान्यस्थानतोपदेशो (?) युक्तः "उत्तमाङ्गोद्भवाज् ज्यैष्ठ्यात्" (म्ध् १.९६) इत्येवमादिनोक्तः (?) ।
+</details>
+
+<details><summary>भारुचिः (En - GPT 6.2 Sol.)</summary>
+
+Of those assembled together who are entitled to the same honour, the Snātaka and the king are necessarily to be honoured by the giving of the way now under discussion. In the case of persons other than these two, an alternative should be adopted in accordance with the grounds of honour belonging to the persons in vehicles and the others [uncertain]. But when the king and the Snātaka meet, “the Snātaka is entitled to the king's respect.” For he will say:
+
+वैशेषात् प्रकृतिश्रैष्ठ्यात् नियमस्य च धारणात् ।  
+संस्कारस्य विशेषाच् च वर्णानां ब्राह्मणः प्रभुः ॥ १०.३ ॥
+
+“On account of distinction, excellence of origin, the observance of restrictions, and the distinction of his sacraments, the Brāhmaṇa is lord of the varṇas” (10.3).
+
+Consequently the prescription that the Snātaka is entitled to respect from the king is fitting. It has been stated [also] by “उत्तमाङ्गोद्भवाज्ज्यैष्ठ्यात्” — “On account of his origin from the highest limb and his seniority” (1.96), and so on.
 </details>
 
 <details><summary>सर्वज्ञानारायणः (मन्वर्थनिबन्धः)</summary>

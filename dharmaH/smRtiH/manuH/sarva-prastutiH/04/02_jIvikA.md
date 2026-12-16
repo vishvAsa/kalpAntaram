@@ -104,6 +104,11 @@ prescribed for him, marrying in families not belonging to the same Ṛṣi-gotra
 "मैत्रो ब्राह्मण उच्यते" (म्ध् ११.३५) इति एतस्माद् अल्पद्रोहाभ्यनुज्ञानम् अप्य् अयुक्तम् । यतो ऽस्मात् सामर्थाद् इयान् द्रोह उपरोधार्थं कल्पते च हिंसायाम् । एवं च सत्य् अनुपरोधेन भूतानां प्रथमं प्रवर्तितव्यं सर्ववृत्तिषु वक्ष्यमाणासु सर्वार्थत्वाद् अस्य विधेर् उदाहरणम् अयाचितलाभस् तदभावोल्पापराधेनायाचितलाभेनैव सर्ववृत्तिष्व् एतद् विज्ञेयम् । एवं च (?) पुत्रदाराच् च त्ययप्राप्तिः (??) धर्मसङ्ग्रहश् च । तद्विपर्ययस् त्व् अनापत्तिः स्याद् **अनापदीत्य्** एतद् विसेषणम् अस्मिन् वृत्तिप्रकरणे ऽधिकारार्थं जीवन्न् अपि चैवम् ।
 </details>
 
+<details><summary>भारुचिः (En - GPT 6.2 Sol.)</summary>
+
+From the statement मैत्रो ब्राह्मण उच्यते (11.35), “A Brāhmaṇa is said to be friendly,” even the permission of a little injury appears inappropriate. But from the force of the statement, only so much injury as is necessary to prevent hardship is allowed in the matter of injury. This being so, one should first act without causing hardship to beings, in all the means of livelihood to be stated, because this rule applies to all of them. For example, there is the acquisition of what has not been solicited; in its absence, [a means of acquiring sustenance involving] a small offense. This is to be understood in all means of livelihood, on the analogy of acquiring what is unsolicited. [The next expression concerning wife and children, loss and accumulation of merit is damaged.] The contrary situation would be one of distress. The qualification “in the absence of distress” is stated in this section on livelihood for the purpose of specifying eligibility. Even when living in this manner:
+</details>
+
 <details><summary>सर्वज्ञानारायणः (मन्वर्थनिबन्धः)</summary>
 
 अद्रोहेण दुःखानुत्पादनेन अल्पद्रोहेण अद्रोहेण वृत्त्यसंभवे जीवेदनापदीत्यापदि बहुद्रोहामपि वृत्तिकुर्यादित्यर्थः ।
@@ -194,6 +199,11 @@ Or, what is meant is that, even though a certain means of accumulating wealth ma
 <details><summary>भारुचिः</summary>
 
 **अक्लेशेन शरीरस्य** यात्राप्रमाणो **धनसञ्चयः** कार्यो नाधिकृतनियम उच्यते । शास्त्रोक्तयात्राप्रमाणत्वं च कर्तव्यं यावान् नित्यकर्मावच्छित्यै पुत्रदारस्थित्यै धनसञ्चयः कल्प्यते, तावान् एवास्य स्यान् न ततो ऽधिकः । केन । **स्वैः कर्मभिर् अगर्हितैः** । स्वैः शास्त्रवद्भिर् (?) इत्य् अर्थः । यस्माद् उच्यते –
+</details>
+
+<details><summary>भारुचिः (En - GPT 6.2 Sol.)</summary>
+
+The accumulation of wealth should be in the measure required for maintenance, without causing hardship to the body; a restriction upon the eligible person is stated. Maintenance must also be in the measure stated by the treatise. As much accumulation of wealth as is necessary to prevent interruption of the obligatory rites and to maintain wife and children, so much alone should he have, not more than that. By what means? By his own blameless activities, that is, by those in accordance with the treatise. Because the following is stated.
 </details>
 
 <details><summary>सर्वज्ञानारायणः (मन्वर्थनिबन्धः)</summary>
@@ -313,6 +323,11 @@ the only two means of livelihood.’
 <details><summary>भारुचिः</summary>
 
 अनापदि वर्तते नानृतादीन् अप्रसिद्धाण् स्वयम् एव श्लोकद्वयेन व्याकरोति ।
+</details>
+
+<details><summary>भारुचिः (En - GPT 6.2 Sol.)</summary>
+
+The qualification “in the absence of distress” continues. He himself explains the unfamiliar terms ṛta and the rest in two verses.
 </details>
 
 <details><summary>सर्वज्ञानारायणः (मन्वर्थनिबन्धः)</summary>
@@ -607,6 +622,11 @@ See Comparative notes for [Verse 4.5].
 **उञ्छशिलम्** इति द्वन्द्वैकवद्भावः पदार्थद्वयविषयः । **अमृतादि**शब्दाश् **चायाचित**लाभादिष्व् अर्थेषु केनचित् सामान्येन व्याकरणीयाः । याचितप्रतिग्रहवचनात् तत्सहचरिते याजनाध्यापने ऽप्य् अत्र गृह्येते । तथा च वक्ष्यति "चतुर्थस् तु ब्रह्मसत्रेण जीवति" इति । "**सेवा श्ववृत्तिर् व्याख्याता**" इति ब्राह्मणापेक्षम् एतत् प्रकरणाद् विज्ञेयम् । उक्तम् हि "द्विजातिमुख्यवृत्तीनां विधानं श्रूयताम्" (म्ध् ३.२८६) इति । यतो नेतरवर्णविषयम् । तथा च गौतमः- "सर्वे चोत्तरोत्तरं परिचरेयुः" (ग्ध् १०.६५) इत्य् आह । प्रकृत्यपेक्षार्थश् चायं ब्राह्मणस्य सेवाप्रतिषेधः । अनापदीति । तथा च प्रकरणम् उक्तम् अनापदीति । एभिश् च वृत्तिपदार्थैर् यथा योगशास्त्रविहितस्य कर्मणः कर्तव्यापेक्षया ।
 </details>
 
+<details><summary>भारुचिः (En - GPT 6.2 Sol.)</summary>
+
+The expression uñchaśila is a coordinative compound in the singular, referring to two things. The terms amṛta and the rest, applied to unsolicited acquisition and the other objects, must be explained on the basis of some common property. From the mention of solicited gifts, officiating at sacrifices and teaching, which accompany the acceptance of gifts, are also included here. Accordingly, he will say चतुर्थस् तु ब्रह्मसत्रेण जीवति, “the fourth lives by the sacrifice of Brahman” (4.9). The explanation “service is the livelihood of a dog” is to be understood, from the context, with reference to a Brāhmaṇa. For it has been said, द्विजातिमुख्यवृत्तीनां विधानं श्रूयताम्, “hear the regulations concerning the livelihoods of the foremost of the twice-born” (3.286). Thus it does not concern the other varṇas. Accordingly Gautama says, सर्वे चोत्तरोत्तरं परिचरेयुः, “all should serve each successively higher group” (Gautama Dharmasūtra 10.65). This prohibition of service for a Brāhmaṇa is also qualified by his normal circumstances: “in the absence of distress.” That has been stated in the context. By these means of livelihood, with due regard to the performance of acts prescribed by the treatise, as appropriate [the sentence continues into the next verse]:
+</details>
+
 <details><summary>सर्वज्ञानारायणः (मन्वर्थनिबन्धः)</summary>
 
 श्ववृत्तिः शुनएव वृत्तिः तांपरिवर्जयेत् । प्राणरक्षामान्रस्यान्यतः संभवे तदभावे तु तामपिब्राह्मणः कुर्यादित्येतदर्थं ब्राह्मणवृत्ते र्मध्येभिधानम् । अत्र चोत्तरोत्तरापेक्षया पूर्वापूर्वा वृत्तिःश्रेष्ठेति वक्ष्यति ।
@@ -749,6 +769,11 @@ have been described by the wise—the first is the possessing of a granary-full 
 वृत्तिसङ्कोचस्तुतिः ज्ञानवैराग्यविवेकप्राचुर्यापेक्षया । एवं च सत्य् अकृतार्थकर्माङ्गसञ्चयभूयस्त्वव्यपेक्षया कश्चित्,
 </details>
 
+<details><summary>भारुचिः (En - GPT 6.2 Sol.)</summary>
+
+With these means of livelihood, an option concerning accumulation is prescribed. With regard to the householder possessed of knowledge and detachment, in view of the degree to which he has accomplished what is to be done, the mention of a granary and the rest indicates the quantity of the accumulation, not a restriction on the receptacle in which it is accumulated. The word tryahaihika is derived thus: aihika is what pertains to the present; what is that? The activity relating to livelihood under consideration. A householder whose livelihood is for three days is tryahaihika. The aśvastanika is to be understood as one who washes his vessel clean [having consumed all its contents]. Others read the latter half of the verse as त्र्यहैहिको ह्य् अश्वस्तनिक एव वा, “for he may have provisions for three days, or none for tomorrow.” They are contradicted by the next verse. Some accordingly read “five” in that reading, not “four”; but he will say “of these four” (4.8). [The following words concerning quantity are corrupt.] Is this not already stated, so that the undertaking of it is merely a repetition? The answer is that the option concerning accumulation is prescribed with regard to the householder's state of having done what is to be done, through knowledge and detachment. Alternatively, an accumulation of wealth relative to his former condition is stated. Accordingly maintenance was mentioned. The word maintenance is well known in this connection [uncertain reading concerning tithi]. Here, however, it has reference to the prescribed good act and the completion of what is to be done, or it is for explanatory praise. He states again what is taught in revelation [uncertain].
+</details>
+
 <details><summary>सर्वज्ञानारायणः (मन्वर्थनिबन्धः)</summary>
 
 तत्र ऋतामृतेषु तत्तद्वृत्त्याश्रितातिरिक्तफलार्थिनांसंचयनियममाह कुसूलेति । कुशूलधान्योवर्षषण्मासत्रिमासमासानामन्यतरकालतः कुटुम्बभोजनपर्याप्तधान्यवान्कुशूलधान्यवान् । कुम्भीधान्यःषडहःपर्याप्तधान्यवान्कुम्भस्थधान्यवान् । त्र्यहार्थमीहा चेष्टा यस्य सव्यहैहिकः । श्वस्तनजीवनपर्यामा यस्य वृत्तिर्न भवति सोऽश्वस्तनिकः । एकदिनमात्रपर्याप्तधान्यवान् ।
@@ -852,6 +877,11 @@ See Comparative notes for [Verse 4.7].
 <details><summary>गोविन्दराजः</summary>
 
 **चतुर्णाम्** इति । एषां कुसूलधान्यकादीनां **चतुर्णाम् अपि **ब्राःमणानां गृहस्थानां मध्यात् यः पश्चात् पठितः स स प्रशस्ततरो बोद्धव्यः । यतो ऽसौ वृत्तिसङ्कोचसंयमधर्मातिशयेन स्वर्गादिलोकजिद् भवति ॥ ४.८ ॥
+</details>
+
+<details><summary>भारुचिः (En - GPT 6.2 Sol.)</summary>
+
+This is praise of the restriction of one's means of livelihood, with reference to the abundance of knowledge, detachment and discrimination. This being so, with reference to the greater or smaller accumulation of the accessories of the acts for a person who has not yet accomplished what is to be done, someone [follows the next verse].
 </details>
 
 <details><summary>सर्वज्ञानारायणः (मन्वर्थनिबन्धः)</summary>
@@ -1016,6 +1046,13 @@ vartayatyeko tribhiranyaḥ pravartate dvābhyamekaścaturthastu brahmasattre vy
 वृत्तिप्रकरणात् तावत् याजनादीनां षण्णाम् इह ग्रहणम् । ये ह्य् आहुर् याजनाध्यापनप्रतिग्रहात् त्रीणि कर्माण्य् आपद्विषयाणि, त्रीण्य् असप्तीति (?) ग्रहणं क्षत्रियवैश्यवृत्तय इति, तेषाम् अध्यापनाद् इति वचनात् प्रकृतार्थोपरोधः । सदसत्प्रतिग्रहैकत्वाच् च पश्चात् कुतदृषत्वं (?) । ये ऽपि च ऋतशब्दालाबेन कल्पना न(?) यावन् नयन्ति, तेषाम् अपीमानि पञ्च भवन्ति कुसीदगोरक्षाग्रहणे च सप्त । यत इदं कर्मणां षष्ठम् उच्यते । शिलोञ्छे द्वे कर्मणि या पिता याचते द्वे एव । तथा च कृषिवाणिज्ये एवं षट् कर्माणि भवन्ति, प्रकृतत्वाद् एतेषाम् । अथ वाच्यत्वाद् एकं शिलोञ्छम् अर्थप्रयासत्त्योच्यते । एवं याचितया चित्तप्रतिग्रहो निमित्तभेदे ह्य् एकः याजनाध्यापने तु प्रतिग्रहोदाहरणसामर्थाद् अर्थतो ऽधिकृतसाहचर्येणात्र कृषिवाणिज्ये च द्वे एव । यतो ऽनया कल्पनया षट्कर्माथ वोक्तन्यायोपचारेण शिलोञ्छैकत्वाद् याजनाध्यापनप्रतिग्रहकृषिवाणिज्यानां च पञ्चत्वात् षट्कर्म शिलोञ्छप्रतिग्रहयोर् वा द्विजैकत्वविपर्ययेण एतद् वाच्यं षट् कर्मत्वम् । अपरा तु व्याख्या । याजनाध्यापनप्रतिग्रहास् त्रयः कृषिवाणिज्यकुसीदानि च त्रीणि एवं वा षट्कर्माणि । तथा च गौतमो ऽनापद्य् एवाह "कृषिवाणिज्ये चास्वयङ्कृते, कुसीदं च" (ग्ध् १०.५–६) इति । "**त्रिभिर् अन्यः प्रवर्तते**" इति प्रसिद्धानि त्रीणि याजनाध्यापनप्रतिग्रहा वक्ष्यमाणाः ब्रह्मसत्रसाहचर्यात् गृह्यन्ते । तथा च "प्रतिग्रहः प्रत्यवरः" (म्ध् १०.१०९) इति प्रतिग्रहस्याचोदितत्वाद् द्वाभ्याम् एक इति । याजनाध्यापने गृह्येते । चतुर्थस् तु "**ब्रह्मसत्रेण जीवति**" (म्ध् ४.९) इत्य् अध्यापनं ब्रह्मसत्रं जीवतीति लिङ्गात् । तस्य च नुत्यर्थत्वात् । एतेषां च कर्मणां परस्य ज्यायस्त्वं शास्त्रन्यायसिद्धम् । "निवृत्तिस् तु महाफला" (म्ध् ५.५६) इत्यात्मसंयमः । सङ्कोचेनेति शिलोञ्छायाचितानां च ब्राह्मणवृत्तीनां दर्शनात् । सर्वो ऽयं कृषिवाणिज्यादिवृत्तिप्रपञ्चो ब्राह्मणविषय एवानापदि, प्रकरणात् स्वयङ्कृतो द्रष्टव्यः । तथा च कृत्वोक्तं "द्विजातिमुख्यवृत्तीनां विधानं श्रूयताम् इति" (म्ध् ३.२८६) ।
 </details>
 
+<details><summary>भारुचिः (En - GPT 6.2 Sol.)</summary>
+
+In the first place, because livelihood is the subject, the six here comprise officiating at sacrifices and the rest. Those who say that the three occupations other than officiating, teaching and accepting gifts concern distress, and understand the other three as the occupations of Kṣatriyas and Vaiśyas [uncertain construction], obstruct the subject under consideration, because teaching is expressly mentioned. Again, because receiving gifts from good and bad persons is one activity, [there is a difficulty with their enumeration; reading corrupt]. Those who make their enumeration on the basis of the word ṛta [uncertain] also obtain five occupations, or seven if money-lending and tending cattle are included. Hence the number of occupations is stated to be six. Gleaning and picking up grain are two activities, and receiving what is solicited and unsolicited are two. So also are cultivation and trade. Thus there are six occupations, because these are the ones under discussion. Alternatively, gleaning and picking up grain are spoken of as one because they do not involve effort directed towards wealth [uncertain]. Likewise the acceptance of solicited and unsolicited gifts is one, notwithstanding the difference in the occasion; officiating and teaching are included here by implication, because the example of receiving gifts is given and because of their association with it. Cultivation and trade are two. Thus, by this interpretation, there are six occupations. Alternatively, by the rule already stated, gleaning and picking up grain are one, and officiating, teaching, accepting gifts, cultivation and trade are five: thus six; or the number is to be explained by reversing the way in which the two activities of gleaning and receiving gifts are counted.
+
+There is another explanation: officiating, teaching and accepting gifts are three; cultivation, trade and money-lending are another three. Thus, too, there are six activities. Accordingly, even in the absence of distress, Gautama says कृषिवाणिज्ये चास्वयंकृते, कुसीदं च, “cultivation and trade not performed by himself, and money-lending” (10.5–6). “Another subsists by three”: the familiar three, officiating, teaching and accepting gifts, which are to be stated later, are included because of their association with the sacrifice of Brahman. Accordingly, because receiving gifts is not commanded and because प्रतिग्रहः प्रत्यवरः, “accepting gifts is the inferior one” (10.109), the words “one by two” refer to officiating and teaching. The fourth “lives by the sacrifice of Brahman”: the sacrifice of Brahman is teaching, from the indication “lives,” and from the fact that the expression is a commendation of it. The superiority of each succeeding occupation is established by the principles of the treatise: निवृत्तिस् तु महाफला, “but abstention bears great fruit” (5.56). There is restraint of oneself by restriction, and gleaning and receiving unsolicited gifts are shown to be Brāhmaṇa livelihoods. All this extensive treatment of cultivation, commerce and the other occupations concerns the Brāhmaṇa alone, in the absence of distress, as understood from the context; it is to be understood as [activities] performed by himself. Accordingly it was said, “Hear the regulations concerning the livelihoods of the foremost of the twice-born” (3.286).
+</details>
+
 <details><summary>सर्वज्ञानारायणः (मन्वर्थनिबन्धः)</summary>
 
 पूर्वंहि ऋतामृतमृताख्यंवृत्तित्रयमनापदि । अन्यत्तु त्रयमापदीति दर्शितम् । यत्तु सेवारूपं नृपे भैक्ष्यमापत्तौ जीवनानि त्विति याज्ञवल्क्येनोक्तं तत्सिद्धान्नभैक्ष्यविषयम् । तेषु कुशूलधान्यादिचतुष्टयमध्यएकः कुशूलधान्यः । षट्कर्मा याजनाध्यापनप्रतिग्रहाहि मृतामृतभेदेन द्विविधाःसन्तःषड्भवन्ति तैःसमुदितैर्वर्तते । अन्यः कुम्भीधान्यः । त्रिभिरमृतभेदभूतैः याजनादिभिस्त्रिभिः । अन्यत्र्यहैहिकोद्वाभ्यांशिलोञ्छाभ्यां । चतुर्थोश्वस्तनवृत्तिः ब्रह्मसत्रेण ब्रह्मलोकप्राप्तिहेतुना सत्रयागस्तुल्यफलतया सत्रेणोञ्छग्रहणेन जीवति ।
@@ -1150,6 +1187,11 @@ in the Śruti and in the Smṛti,—every one of these should be carried out in 
 अथ वा कृतार्थो विरक्तश् च सर्वा एवान्याय्यवृत्तीः परित्यज्य शिलोञ्छाभ्याम् **[१६३]** एव वर्तयेत् । यथा कथञ्चिद् यापयन् वृत्त्यात्मनाग्निहोत्रपरायण एव स्याद् इष्टीश् च कुर्यान् न काम्याः । किं तर्हि । **पार्वायणान्तीयाः** । पर्व चायनं च पर्वायणे । तयोर् अन्तः पर्वायणान्तः । तत्र भवाः **पार्वायणान्तीयाः** दर्शपूर्णमासनवयज्ञाग्रायणाः (?) । एवं च सति सर्वकाम्यप्रतिषेधो ऽस्याम् अवस्थायां (?) न केवलम् इष्टीनाम् एव । तथा च सत्य् अयम् ।
 </details>
 
+<details><summary>भारुचिः (En - GPT 6.2 Sol.)</summary>
+
+Alternatively, having accomplished his duties and become dispassionate, he should abandon all other means of livelihood and subsist by gleaning and picking up grain alone. Maintaining himself somehow by his livelihood, he should be devoted to the Agnihotra and perform the iṣṭis, but not those undertaken for particular desires. Which ones then? The pārvāyaṇāntīya ones. Parvan and ayana form the compound parvāyaṇa. Their end is parvāyaṇānta; those belonging to it are pārvāyaṇāntīya: the new- and full-moon sacrifices and the sacrifices of the new crop, the āgrayaṇas. Thus in this condition there is a prohibition of all desire-motivated rites, not merely of the iṣṭis. This being so:
+</details>
+
 <details><summary>सर्वज्ञानारायणः (मन्वर्थनिबन्धः)</summary>
 
 इष्टीःकेवलाइष्टीरेव दर्शपूर्णमास्योःपर्वणोरन्ते समीपे प्रतिपदि कार्येपर्वान्ते येइष्टी दर्शपूर्णमासाख्ये तथाऽयनान्ताया अयनान्तकार्या आग्रयणेष्टयः । अन्तशब्दोत्र सामीप्यार्थः । आग्रयणेष्टिर्हि यवैरुत्तरायणे श्यामाकैर्ब्रीहिभिश्च दक्षिणायने क्रियतैत्ययनान्तीयाभवन्ति एताएव कुर्यान्नतु चातुर्मास्यपशुसोमादि । अत्राऽग्निहोत्रपरायणैति निर्वपेत्सदेति वचनात् । त्रेताग्निमतएव शिलोञ्छयोरधिकारोगम्यते शिलानप्युञ्छतैत्यत्र तूभयाभिधानंवृत्तिसंकोचधर्मान्तरसंभवयोरुपदर्शनार्थम् ।
@@ -1260,6 +1302,11 @@ life, in due accordance with his age, intelligence, wealth, dress, learning and 
 लोकवृत्तं नाम विचित्रकथापरिहासादिभिः श्लोकावर्जनम् । तत् नानुतिष्ठेत् कदाचिद् अपि वृत्तिहेतोः । न तु परानुग्रहार्थं करुणया । कथं तर्हि । **अजिह्माम्** अकुटिलां केनचिद् व्याजेनाशठां श्रद्दधानस् तथा **शुद्धां** सर्वोपधापरित्यागेनाथ वा अजिह्मार्थविवरणम् इदम् । **अशठाम्** इत्य् एवं **शुद्धां जीवेद् ब्राह्मणजीविकाम्** । जीवनार्था वृत्तिर् जीविकाशब्देनोच्यते, गुणतस् तत्प्रकरणात् । एवं च सत्य् आङ्गम् **अशठां शुद्धाम्** । इत्य् एतानि तद्वेशेषणानि द्रष्टव्यानि । सर्वस्यैवास्य वृत्तिप्रकर्षस्य वैराग्यावस्थानस्य कारणम् अधुनोच्यते ।
 </details>
 
+<details><summary>भारुचिः (En - GPT 6.2 Sol.)</summary>
+
+The ways of the world are ingratiating oneself with people by various stories, jokes and the like. He should never engage in that for the sake of his livelihood. This does not prohibit doing so out of compassion for the benefit of others. How then? Straightforward, not crooked under any pretext; undeceitful, possessing faith; and pure, by abandoning every fraud. Alternatively, this explains straightforwardness by “undeceitful.” Thus he should live by a pure Brāhmaṇa livelihood. Livelihood (jīvikā) denotes the occupation for the sake of subsistence, in a secondary sense, because that is the subject. These terms—straightforward, undeceitful and pure—are to be understood as its qualifications. The reason for all this excellence of livelihood and the state of detachment is now stated.
+</details>
+
 <details><summary>सर्वज्ञानारायणः (मन्वर्थनिबन्धः)</summary>
 
 लोकवृत्तंवृत्त्यर्थितया प्रायशौयदाचरति स्वगुणानुख्यापनानुरूपवेषधारणादिकंलोकस्तत्र वर्तेत न वर्तयेत् । अजिह्मामवक्राशयतायालभ्यां । अशठांपरवञ्चनरहितां शुद्धांपतितादिसंबन्धशून्यां ब्राह्मणजीविकां क्षत्रियवैश्यजीविकाम् ।
@@ -1349,6 +1396,11 @@ This verse is quoted in *Aparārka* (p. 170), which remarks that in connection w
 <details><summary>भारुचिः</summary>
 
 निरतिशयादृष्टसुखार्थी दृष्टशमसुखार्थी चैवं संयतो भवेत् यथावोचाम । यस्माद् इह लोके दृष्टं "**सन्तोषमूलं हि सुखं दुःखमूलं विपर्ययः**" इति । दृष्टाच् च दृष्टम् अपि अनुमेयम् एवं च न सुखार्थम् असत्प्रतिग्रहेष्टे प्रसज्येत सत्प्रतिग्रहादिषु यावतातिरेकेण ।
+</details>
+
+<details><summary>भारुचिः (En - GPT 6.2 Sol.)</summary>
+
+One who desires unsurpassed, unseen happiness and the visible happiness of tranquility should be restrained in the manner we have stated. For in this world it is observed that contentment is the root of happiness and the contrary is the root of suffering. From the visible also the unseen [read adṛṣṭam] can be inferred. Thus, for the sake of happiness he should not become attached to accepting improper gifts, nor excessively to receiving proper gifts and the like.
 </details>
 
 <details><summary>सर्वज्ञानारायणः (मन्वर्थनिबन्धः)</summary>
@@ -1449,6 +1501,11 @@ complaint, the functions of the householder, purifies ten ancestors and ten desc
 पूर्वोक्तप्रकरणोपसंहारोपन्यासार्थः श्लोकः । <u>अत्र केचिद्</u> **अन्यतमयेति** वचनाद् वृत्तिसमुच्चयं नेच्छन्ति । तद् अयुक्तम् "षट्कर्मैको भवत्य् एषाम्" (म्ध् ४.९) इत्य् एवमादिनात्र साक्षाद् एव समुच्चयश्रवणात् । तस्माद् या एता वृत्तयो ऽभिहितास् ता सामन्यतमया लोके यथापदेशं समस्तया व्यस्तया वा जीवन् इत्य् उक्तानुवादमात्रम् एतत् । <u>अपरे</u> पुनः "**अन्यरया**" (?) इति पठन्ति । तद् अयुक्तम् । बहुत्वाद् वृत्तीनाम् असम्पदो हाल्पदोहापेषयैतद् युक्तम् । सर्ववृत्तिविशेषणत्वाद् एतयोस् तथा । कृतं तयोस् तद्विशेषणव्याख्यानम् अनेकवृत्त्युपदेशं च साक्षान् न श्रुतं त्वया (?) । नूनं षट्कर्मैको भवति इत्य् एवमादि । येनैवम् आचक्ष्वेति "**व्रतानीमानि धारयेत्**" इत्य् अस्य विधेः स्तुत्युपचयपक्षेणेदम् आरभ्यते ।
 </details>
 
+<details><summary>भारुचिः (En - GPT 6.2 Sol.)</summary>
+
+This verse concludes the preceding topic and introduces what follows. Some, from the expression “by any one,” do not admit the combination of occupations. This is improper, because a combination is expressly taught here by “one of these has six occupations” (4.9) and the like. Therefore it merely restates what was said: living by any of these occupations mentioned, as taught, combined or separate. Others read [an alternative reading is corrupt]. This is improper. Since the livelihoods are many, the wording is appropriate with regard to the absence of means or the possession of few means [uncertain]. As both these qualifications pertain to all the means of livelihood, enough has been said by way of explaining them. Have you not heard the explicit teaching of several occupations, “one has six occupations” and the like, that you explain it thus? The following is undertaken to increase the praise of the injunction “he should observe these vows.”
+</details>
+
 <details><summary>रामचन्द्रः (मनुभावार्थचन्द्रिका)</summary>
 
 अन्यतमया वृत्त्या इयं मयाकर्तव्येति एकया वृत्त्या द्विजः जीवेत् । तथा एतानि व्रतानि नियमान् धारयेत् वक्ष्यमाणलक्षणानि ।
@@ -1543,6 +1600,11 @@ The verse is quoted also in *Parāśaramādhava* (Ācāra, p. 52),—and in
 न केवलं जिह्वोपस्थविषय एव प्रसङ्गो वार्यते । किं तर्ह्य् अन्येष्व् अपि शीतादिषु श्रोत्रादिविषयेषु । अतः सर्वग्रहणम् ।
 </details>
 
+<details><summary>भारुचिः (En - GPT 6.2 Sol.)</summary>
+
+The reference to the Vedic Agnihotra and the like is a restatement, an illustration serving as explanatory praise. Just as the Vedic Agnihotra and the like, through their performance, are means of the highest excellence, so is the observance of the vows to be taught. This alone is the commendation. Accordingly, “these lead to heaven” was said (4.13). Alternatively, because the remembrance of these rules might be challenged, this observance of vows, as in worldly practice [uncertain], is itself taught in the Veda. On the view that the remembered text of revelation has disappeared, or on the view that the remembrance arises from Vedic indications, adopting the position of inference, its purpose as praise must be explained as before. Even on the view of the independence of Smṛti, its authority from its connection with Vedic indications has been explained previously [conjectural reading]. This is its praise, or an implicit comparison. How? “Taught in the Veda” means like what is taught in the Veda. What is that? The observance of vows that is to be taught, one's own act. Whose? The personal duty of the snātaka. Thus he should perform it constantly and tirelessly. Its injunction of the result is “for by doing it according to his ability he attains the highest state.” Because this is so, those very vows are stated.
+</details>
+
 <details><summary>सर्वज्ञानारायणः (मन्वर्थनिबन्धः)</summary>
 
 स्वकंस्वाश्रमवर्णोक्तं । कुर्याद्यथाशक्ति ।
@@ -1623,6 +1685,11 @@ greatest importance to Dharma.’
 <details><summary>गोविन्दराजः</summary>
 
 **न कल्पमानेष्व् अर्थेष्व्** इति । गीतादिना अर्थान् नार्जयेत् । नाप्य् अयाज्ययाजनादिना । न चावश्यकर्तव्यसमर्थेषु धनेषु सत्सु । नाप्य् आत्मकुटुम्बधर्मावसादे ऽपि उपायान्तरसम्भवे सति जातिकर्मदुष्टान् उपायान्तराभावे च आपद्य् असत्प्रतिग्रहं वक्ष्यति ॥ ४.१५ ॥
+</details>
+
+<details><summary>भारुचिः (En - GPT 6.2 Sol.)</summary>
+
+Through such causes as cold, even for the sake of dharma. By such acts as officiating for one for whom one should not officiate; the qualification “even for the sake of dharma” continues. Not when the means suffice, even for himself, though not solicited [the words are uncertain]; nor even in distress, when the subject is the performance of rites in the face of danger to wife and children. “Indiscriminately” prohibits acceptance of improper gifts. Thus the acceptance of improper gifts is not to be resorted to rashly. But this is not an absolute prohibition, because he will prescribe it in distress.
 </details>
 
 <details><summary>सर्वज्ञानारायणः (मन्वर्थनिबन्धः)</summary>
@@ -1727,6 +1794,11 @@ conducive to the accomplishment of Dharma, for all men.’
 विषयसङ्गाख्यान् यथा तथा यापयन्तः स्थितिमात्रसन्तुष्टः स्वाध्यायपरः **[१६५]** स्याद् येन,
 </details>
 
+<details><summary>भारुचिः (En - GPT 6.2 Sol.)</summary>
+
+It is not merely attachment to the objects of the tongue and the sexual organ that is checked, but also to others, such as cold and the objects of hearing and the rest. Hence the mention of all. Even in matters not forbidden, such as intercourse with one's own wife, he should restrain excessive attachment by contemplation of the highest truth, the teaching known as knowledge of the self [the final negative is uncertain]. Why is this stated? In the following the effort is stated; how this is to be achieved [uncertain].
+</details>
+
 <details><summary>सर्वज्ञानारायणः (मन्वर्थनिबन्धः)</summary>
 
 प्रसज्येत सातिशयेन प्रवर्तेत न कामतोधर्मतस्त्वृतुगमनादौ प्रवर्तेतैव अतिप्रसक्तिंनियन्तुमशक्यांमृत्तिम् ।
@@ -1809,6 +1881,11 @@ Those things that are likely to obstruct Vedic study should all be relinquished;
 <details><summary>भारुचिः</summary>
 
 यं (?) नित्यस्वाध्यायत्वम् । तथा च ब्राह्मणम् "यं यं क्रतुम् अधीते तेन तेन हास्य क्रतुनेष्टं भवति" इति ।
+</details>
+
+<details><summary>भारुचिः (En - GPT 6.2 Sol.)</summary>
+
+These objects are attachments to sense-objects. Maintaining himself somehow, content with mere subsistence, he should be devoted to Vedic study. “This” [means] constant study. Accordingly the Brāhmaṇa says: यं यं क्रतुम् अधीते तेन तेन हास्य क्रतुनेष्टं भवति, “Whatever sacrifice he studies, he thereby has sacrificed with that sacrifice.”
 </details>
 
 <details><summary>सर्वज्ञानारायणः (मन्वर्थनिबन्धः)</summary>
@@ -1925,6 +2002,11 @@ manner, in conformity with his age, intelligence, wealth, speech, dress, learnin
 <details><summary>भारुचिः</summary>
 
 येषां शुश्रूषाकल्पनादिर् वाक्परिहसनं नर्मकथा (?) बुद्धिर् धर्मार्थकामेषु प्रसक्तिः एते वेषवाग्बुद्धयः आचाराविरोधिन्यो लोकप्रसिद्ध्या वयआदीनां पुरुषधर्माणाम् आनुरूप्येणानुष्ठेया इति नियम उच्यते । शास्त्रेण च श्लोकस्य सर्वो ऽयं लोकव्यवहारो विषयः प्रसमीक्ष्य यथा योगं सर्वतः प्रयोक्तव्यः ।
+</details>
+
+<details><summary>भारुचिः (En - GPT 6.2 Sol.)</summary>
+
+Dress includes arrangements for attendance [uncertain]; speech includes joking and humorous conversation; thought includes application to dharma, wealth and desires. Such dress, speech and thought, when not contrary to good conduct, are to be practiced in conformity with age and the other personal characteristics, in accordance with what is known in the world. A restriction is thus stated. The entire sphere of worldly conduct is the subject of this verse of the treatise, and it is to be carefully applied everywhere as appropriate.
 </details>
 
 <details><summary>सर्वज्ञानारायणः (मन्वर्थनिबन्धः)</summary>

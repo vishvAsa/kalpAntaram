@@ -67,6 +67,11 @@ See Comparative notes for [Verse 4.234].
 कारणं त्व् अत्र प्रसङ्ख्यानं वक्ति ।
 </details>
 
+<details><summary>भारुचिः (En - GPT 6.2 Sol.)</summary>
+
+He states here the reason for discrimination:
+</details>
+
 <details><summary>सर्वज्ञानारायणः (मन्वर्थनिबन्धः)</summary>
 
 वल्मीकमृद्रूपम् । वल्मीकामृत्करकीटः । पुत्त्रिकेतिक चित्पाठः । सहायः सहगामी । भूतान्यपीडयन्नितिहिंसाध्यधर्मेषु नात्यन्तं प्रसज्येतेत्यर्थः ।
@@ -148,6 +153,13 @@ See Comparative notes for [Verse 4.234].
 [हेरे वेर्से ओर्देर् इस् छन्गेद्]
 </details>
 
+<details><summary>भारुचिः (En - GPT 6.2 Sol.)</summary>
+
+Therefore, with regard to this, he should not accumulate wealth [for himself; uncertain]. What then? He should give something every day, little by little. And because:
+
+[The transcript notes a change in the order of the verses.]
+</details>
+
 <details><summary>सर्वज्ञानारायणः (मन्वर्थनिबन्धः)</summary>
 
 धर्मस्तिष्ठतिकेवलः कृतस्न् ।
@@ -226,6 +238,11 @@ he dies, alone by himself does he pass through difficulties, and by himself alon
 <details><summary>गोविन्दराजः</summary>
 
 **एक** इति । **एक **एव सन् प्राणी उत्पद्यते न बान्धवैः सहैव । **एक एव **म्रियते । सुकृतदुष्कृतफले च **एक एव भूक्क्ते** । अतो मात्रादीनां जननमरणदुष्कृतपीडांशभोक्तृत्वाभावात् न तदपेक्षया धर्मं जह्यात् ॥ ४.२४० ॥
+</details>
+
+<details><summary>भारुचिः (En - GPT 6.2 Sol.)</summary>
+
+Therefore he should not lay up wealth for the sake of his mother and the rest [alone], because in the other world they are not his companions. [The transcript notes a repetition of 4.240–241.] And because:
 </details>
 
 <details><summary>सर्वज्ञानारायणः (मन्वर्थनिबन्धः)</summary>
@@ -388,6 +405,11 @@ See Comparative notes for [Verse 4.241].
 यतश् च ।
 </details>
 
+<details><summary>भारुचिः (En - GPT 6.2 Sol.)</summary>
+
+And because of this, therefore not for the sake of his mother and the rest [alone should he accumulate wealth].
+</details>
+
 <details><summary>सर्वज्ञानारायणः (मन्वर्थनिबन्धः)</summary>
 
 शनैरितिनात्यन्तमात्मानमवसादयेदित्यर्थः ।
@@ -469,6 +491,11 @@ context.
 <details><summary>भारुचिः</summary>
 
 कः । धर्मः । अतश् च – तम् अप्य् अत्र सहायं सर्वापत्सु प्रत्यहं यत् किल्बि[१ अक्ष् उन्च्लेअर्] दानेनार्थिभ्यः धर्मः शनैः सञ्चिनुयाद् इत्य् अत्रैव स्थितं धर्मसम्बन्धविशेषणार्थम् अधुनेदम् आह –
+</details>
+
+<details><summary>भारुचिः (En - GPT 6.2 Sol.)</summary>
+
+What leads him? Dharma. Therefore, [he should accumulate] that companion in all adversities by giving something to supplicants every day [reading corrupt]. The matter remains as stated in “he should slowly accumulate dharma.” Now, in order to qualify the connections conducive to dharma, he says the following:
 </details>
 
 <details><summary>सर्वज्ञानारायणः (मन्वर्थनिबन्धः)</summary>

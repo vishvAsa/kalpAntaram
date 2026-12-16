@@ -82,6 +82,13 @@ Brāhmaṇa.’
 एवं चोपनयनानन्तरम् व्रतादेशे इदम् आरभ्यते ।
 </details>
 
+<details><summary>भारुचिः (En - GPT 6.2 Sol.)</summary>
+
+The mention of initiation is illustrative, or the word ādi is omitted. The expression means initiation and the rites beginning with it [the precise scope of ādi is uncertain]. The word “and the like” is for making that clear. This expression is further qualified in order to delimit its meaning [reading uncertain]. “Which manifests their birth”: it confers capability upon the birth from the mother, or manifests the birth from the Veda. Therefore it is called meritorious. “Learn the performance of duties” means the performance of the duties of the teacher, the student, or both. He will say, “कृतोपनयनस्यास्य व्रतादेशनमिष्यते” — “Instruction in the observances is prescribed for him whose initiation has been performed” (2.173).
+
+Thus, after initiation, in connection with instruction in the observances, the following is introduced.
+</details>
+
 <details><summary>सर्वज्ञानारायणः (मन्वर्थनिबन्धः)</summary>
 
 उपनयनसंबन्धःउत्पत्तेर्द्वितीयस्याद्विजस्वरूपायाव्यञ्जकोजनकः कर्मयोगमुपनेयस्य कर्मणासंबन्धम् ।
@@ -202,6 +209,11 @@ Bathing, Living on alms, Attending on the Teacher till death, and in his absence
 परिज्ञात**शौचाचाराग्निकार्यसन्ध्योपसनो** हि वेदाध्ययनसमर्थः । तदर्थेन व्रतदर्शने ऽधिकरिष्यते, नोपनयनानन्तरम् एवोदित (?) इत्य् आदरार्थं वचनं युक्तं चैतच् छौचस्य नित्यानुगतत्वाद् आदरानुवचनम् । अग्निकार्यादीनि हि स्वकाल एव भवन्ति (?) । न च सम्भवन्त्यां प्रकृतार्थस्तुताव् अपूर्वस्य (?) कल्पना न्याय्या । प्रकृतार्थदानं हि तथा स्याद् इति गुरोर् अयम् उपदेशः । एवं च गुरुणा नियमेन शिक्षयितव्यो (?) नान्येनेति गृहीतशौचाराग्निकार्यसन्ध्योपासनश् च ब्रह्मचारी यथासमादिष्टवेदव्रतत्वाद् अधिकृतवेदाध्ययनः सन्,
 </details>
 
+<details><summary>भारुचिः (En - GPT 6.2 Sol.)</summary>
+
+For one who has learned purity, conduct, service to the fire and worship at the twilights is capable of Vedic study. For that purpose he is to be admitted to instruction in the observances. This does not mean that immediately after initiation all the acts mentioned are to be performed [the precise wording is uncertain]. The expression is appropriate as indicating special regard, because purity accompanies the person at all times. For service to the fire and the other acts take place only at their proper times. When praise of the subject under discussion is possible, it is not proper to posit a new prescription [wording uncertain]. Otherwise the subject under discussion would be impaired [reading uncertain]. This is an instruction to the teacher. Thus the pupil is to be taught by the teacher by rule, not by another [conjectural reading]. The Vedic student who has learned purity, conduct, service to the fire and worship at the twilights, and who is eligible for Vedic study because he has been instructed in the Vedic observances according to rule:
+</details>
+
 <details><summary>सर्वज्ञानारायणः (मन्वर्थनिबन्धः)</summary>
 
 शौचंमृज्जलपरिमाणनियमादिविशिष्टं आदितःपूर्वआचारं अभिवादनादि अग्निकार्य समिदाधानं सन्ध्योपासनं सन्ध्यात्रयस्याचरणम् ।
@@ -312,6 +324,11 @@ or a half or a quarter of it, without the teacher’s permission, is a
 <details><summary>भारुचिः</summary>
 
 न अनानादिष्टवेदव्रतः । वक्ष्यति हि "कृतोपनयनस्यास्य व्रतादेशनम् इष्यते" (म्ध् २.१७३) "**आचान्तो यथाशास्त्रम्**" इत्य् अयम् अनुवादः । प्रधानार्थत्वात् । (?)गुरूपदेशस्योदङ्मुखत्वब्रह्माञ्जलिकरणलघुवासत्वजितेन्द्रियत्वादीनि स्वाध्यायाङ्गानि । अयम् अपरः वे(उप?)सदनब्रह्मग्रहणविधिः ।
+</details>
+
+<details><summary>भारुचिः (En - GPT 6.2 Sol.)</summary>
+
+Not one who has not been instructed in the Vedic observances. For he will say, “कृतोपनयनस्यास्य व्रतादेशनमिष्यते” — “Instruction in the observances is prescribed for him whose initiation has been performed” (2.173). “Having sipped water according to scripture” is a restatement. Facing north, making the brahmāñjali, wearing light clothing, subduing the senses and the like, taught in relation to instruction by the teacher, are subsidiary to Vedic study, since that is the principal act [one expression is corrupt]. This is a further rule for approaching the teacher and acquiring the Veda.
 </details>
 
 <details><summary>सर्वज्ञानारायणः (मन्वर्थनिबन्धः)</summary>
@@ -461,6 +478,11 @@ Veda, looking at the teacher’s face, keeping the hands in control, placed over
 उत्तरश्लोकार्थः पूर्वश्लोकाभिहितस्य **ब्रह्माञ्जलेः** प्ररूपणार्थः । अलौकिकत्वाद् अस्य युक्तं शास्त्रलक्षणत्वम् । ब्रह्मारम्भावसानयोः पादोपसङ्ग्रहणम् उक्तम् । गुरोस् तद्विशेषणार्थो ऽयं विधिर् उच्यते ।
 </details>
 
+<details><summary>भारुचिः (En - GPT 6.2 Sol.)</summary>
+
+The latter part of the verse is for defining the brahmāñjali mentioned in the preceding verse. Because it is not a worldly practice, it is proper that it should be defined by scripture. The clasping of the feet of the teacher at the beginning and the conclusion of the Vedic recitation has been stated. The following rule is taught for the purpose of specifying its manner.
+</details>
+
 <details><summary>सर्वज्ञानारायणः (मन्वर्थनिबन्धः)</summary>
 
 सदाप्रत्यहंसंहत्य हस्तौ हस्ततले संमील्य ।
@@ -590,6 +612,11 @@ right band; hands should be joined in saluting a Vedic scholar; in the case of t
 यदा (?) ब्रूयात् तदा विरमेद् अध्ययनात् । एवं च त्वद्धावतापि (?) वेदाध्ययनात् स गुर्वनुयोगो न कर्तव्यः (?) । अध्यापयेति विरादो ऽस्त्व् इति च स्वयं कृतोपसदनाभिवादनश् चायम् अनुज्ञातो गुरुणाविष्ट ओङ्कारकरणाय ।
 </details>
 
+<details><summary>भारुचिः (En - GPT 6.2 Sol.)</summary>
+
+Here the word “always” indicates a duty of varṇa. The prescribed gesture of acknowledging the teacher as teacher, when one is about to study and is in his presence, is declared to be subsidiary to the study of the Veda [the compound is damaged].
+</details>
+
 <details><summary>सर्वज्ञानारायणः (मन्वर्थनिबन्धः)</summary>
 
 उपसंग्रहणप्रकारमाह व्यत्यस्तेति । व्यत्यस्तौ दक्षिणोत्तरौ स्वस्तिकाकारेण संहतौ पाणी यस्यएवं चार्थादाभिमुख्येनाभिवादने सव्येन हस्तेन सव्यस्य पादस्य स्पर्शःप्राप्तः तथापि यत्र पर्यङ्कबन्धादिवशात् व्यत्यस्त पादएवास्ते गुरुः तत्र पाणि व्यत्यासो न कार्यः तथा सन्ध्यायामात्माभिवादने सव्येन हस्तेन सव्यस्य पादस्य स्पर्शः स्पर्शार्थत्वात् व्यत्यासस्येत्येतदर्थंसव्येन सव्यैत्युक्तम् ।
@@ -691,12 +718,23 @@ bed; he should never teach on the bed whereupon he sleeps.’
 
 <details><summary>कुल्लूकः</summary>
 
-अध्ययनं करिष्यमाणं शिष्यं सर्वदा अनलसो गुरुरधीष्व भो इति प्रथमं वदेत् । शेषे विरामो’-स्त्वित्यभिधाय विरमेन्निवर्तेत ॥७३॥
+अध्ययनं करिष्यमाणं शिष्यं सर्वदा अनलसो गुरुरधीष्व भो इति प्रथमं वदेत् । शेषे विरामोऽ-स्त्वित्यभिधाय विरमेन्निवर्तेत ॥७३॥
 </details>
 
 <details><summary>गोविन्दराजः</summary>
 
 **अध्येष्यमाणम्** इति । प्रत्यासन्नाध्ययनं शिष्यम् अनलसो **गुरुः **सर्वकालम् **अधीष्व भो इति ब्रूयत् । विरामो ऽस्त्व् इति** चोक्त्वा अनन्तरम् अध्यापनान् निवर्तेत ॥ २.७३ ॥
+</details>
+
+<details><summary>भारुचिः (En - GPT 6.2 Sol.)</summary>
+
+[Commentary:] When he has been permitted by him with the words “Study.” [The position of the instruction to recite is uncertain in the transcript.]
+
+विरामो ऽस्त्व् इति चारमेत् ॥ २.७३ ॥
+
+And when he says, “Let there be a cessation,” he should cease.
+
+[Commentary:] When he says so, he should cease studying. Thus, even though [a short phrase is corrupt], one must not question the teacher about the study of the Veda [the negative construction is uncertain]. The student who has himself performed the approach and salutation, saying [to the teacher] “Teach,” and who has been permitted by the teacher [the reference to cessation is damaged], is ready for the utterance of Oṃ.
 </details>
 
 <details><summary>सर्वज्ञानारायणः (मन्वर्थनिबन्धः)</summary>
@@ -800,6 +838,11 @@ Heaven; therefore when going to read the Veda, one should begin with it.’
 <details><summary>भारुचिः</summary>
 
 ब्रह्मचर्योत्तरकालम् अपीति **सर्वदा**ग्रहणम् अपि विहितस्याध्यायधर्मविधानाय । ओङ्कारस्य कालविधानार्थम् इदम् आरभ्यते ।
+</details>
+
+<details><summary>भारुचिः (En - GPT 6.2 Sol.)</summary>
+
+The word “always” means even after the period of Vedic studentship. It is for teaching the duty of recitation prescribed also then. The following is introduced for prescribing the time of the utterance of Oṃ.
 </details>
 
 <details><summary>सर्वज्ञानारायणः (मन्वर्थनिबन्धः)</summary>
@@ -945,6 +988,11 @@ pointing eastwards, with mind collected, he should perform throe Breath-suspensi
 **कूल**शब्दो ग्रहपर्यायः । प्राक्कूलानि एषां त इमे **प्राक्कूलाः** प्रागग्राः । के पुनस् ते । दर्भाः । कृत (कुत?) एतत् । स्मृत्यन्तरात् । अत्रैव हि प्रकरणे गौतमः- "प्राणोपस्पर्शनं दर्भैः" (ग्ध् १.५४) इत्य् उक्त्वा "प्राक्कूलेष्व् आसनं च" (ग्द्ज् १.५६) इति । प्रकरणाद् दर्भा एव ते भवन्ति । एवं च शिष्टसमाचारः तस्मात् तेषूपविष्टः **पवित्रैश्** **च** दर्भैर् **एव** **पावितः** बहिर्हृदयस्पृग्भिः । तथा च गौतमः- "प्राणोपस्पर्शनं दर्भैः(?)" इति । अभ्युक्षणादीनां चात्र सामर्थासम्भव एव **प्राणायामैस् त्रिभिः पूतस्** त्रिग्रहणं (?) द्व्येकयोः प्रतिषेधर्थं नोर्ध्वं सामर्थात् । **ततो** अनन्तरं विहितोच्चारणम् **ओङ्कारम् अर्हति** अस्मिन् काले कर्तुं पाठाद् एवैषां धर्माणाम् अनुष्ठानक्रमसिद्धिः । "ब्रह्मणः प्रणवं कुर्यात्" (म्ध् २.७४) इत्य् अस्य विधेर् अर्थवादः ।
 </details>
 
+<details><summary>भारुचिः (En - GPT 6.2 Sol.)</summary>
+
+The word kūla is synonymous with a tip [the transcript reads graha, apparently for agra]. Those whose tips are eastward are prākkūla, having their ends toward the east. What are they? Darbha grasses. How is this known? From another Smṛti. For Gautama, in this very context, after saying “प्राणोपस्पर्शनं दर्भैः” — “Touching the vital organs with darbha grasses” (Gautama Dharmasūtra 1.54), says “प्राक्कूलेष्वासनं च” — “And sitting on those whose tips face east” (1.56). By the context they are darbha grasses, and such is also the conduct of cultivated men. Therefore, seated on them, he is purified by the purifiers, namely darbha grasses touching the outer part of the heart [reading uncertain]. Gautama accordingly says, “प्राणोपस्पर्शनं दर्भैः” — “Touching the vital organs with darbha grasses.” Other acts such as sprinkling are not implied here. “Cleansed by three restraints of the breath”: the mention of three is for excluding one or two, not a greater number, by implication [wording uncertain]. Immediately thereafter he is entitled to perform the prescribed utterance of Oṃ, at this time. The order of performance of these duties is established by the order of their recitation. The following explanatory statement pertains to the injunction “ब्रह्मणः प्रणवं कुर्यात्” — “One should utter the praṇava of the Veda” (2.74).
+</details>
+
 <details><summary>सर्वज्ञानारायणः (मन्वर्थनिबन्धः)</summary>
 
 प्राक्कूलानि कूलमग्रं प्रागग्रेषु दर्भेषूपरि वेष्टयित्वा स्थितेष्वासीनः पवित्रैर्दर्भैः पावितः । यथा गौतमः प्राणोपस्पर्शनंदर्भैरिति प्राणाइन्द्रियाणि प्राणदेशोहृदयं वा प्राणायामैरिति प्राणायामास्त्रयःपञ्च दशमात्राइति गौतमः । ओंकारंब्रह्मणआदिभूतम् ।
@@ -1023,6 +1071,11 @@ Veda.’
 <details><summary>भारुचिः</summary>
 
 न चोङ्कारव्याहृतिमात्रम् एव । किं चान्यत् ।
+</details>
+
+<details><summary>भारुचिः (En - GPT 6.2 Sol.)</summary>
+
+Not only the praṇava and the vyāhṛtis. What else?
 </details>
 
 <details><summary>राघवानन्दः (मन्वर्थचन्द्रिका)</summary>
@@ -1120,6 +1173,11 @@ expounded,—so says the Brāhmaṇa-text.’
 <details><summary>भारुचिः</summary>
 
 यस्माद् एवं वेदितव्यं निष्कर्षरूपम् एतत् प्रणवव्याहृतिसावित्र्याख्यं त्रिकं ह्य् अस्मात् ब्राह्मणः अध्ययनादौ प्रणवव्याहृतिसावित्रीर् उच्चारयेद् अन्ते सर्वस्मिन् काले । तथा च प्रणवग्रहणं निदर्शनार्थम् । आदिशब्दलोपो वा । पूर्वश्लोक (?) एवाम् च सति ।
+</details>
+
+<details><summary>भारुचिः (En - GPT 6.2 Sol.)</summary>
+
+Because this is so, it should be understood that this triad called the praṇava, the vyāhṛtis and the Sāvitrī constitutes their essence. Therefore the Brāhmaṇa should utter the praṇava, the vyāhṛtis and the Sāvitrī at the beginning of Vedic study and at the end, at all times. Accordingly the mention of the praṇava in the preceding verse is illustrative, or the word ādi, “and the like,” has been omitted. This being so:
 </details>
 
 <details><summary>सर्वज्ञानारायणः (मन्वर्थनिबन्धः)</summary>
@@ -1329,6 +1387,11 @@ Evening Prayers, while the sun is still visible, he should go on repeating the G
 वक्ष्यमाणसन्ध्योपासनानुवादः प्राक्कृतविधिस्तुत्यर्थः । तद् उक्तम् "**वेदविद् विप्रो वेदपुण्येन युज्यते**" इति । वेदत्रयनिष्कर्षम् (?) । इदम् एव यो वेद स **वेदविद्** अत्रोच्यते, प्रकरणसामर्थ्यात् । "**वेदपुण्येन युज्यते**" इति वेदत्रयाध्ययनेन वेदं पुण्येनेति एतत्(?) । एवं च नायं सन्ध्योपासनविधिः । तथा हि । प्रकृतार्थोपरोधः स्यात् । अप्रकरणप्रक्रिया च न युक्ता, प्रकरणोपरोधात् (?) तत्सधर्मकं तदुपरिष्टाद् वक्ष्यते । पुनश् च तत्स्मृतेर् एवोच्यते ।
 </details>
 
+<details><summary>भारुचिः (En - GPT 6.2 Sol.)</summary>
+
+This is a restatement of the worship at the twilights which is to be taught later, for the praise of the injunction already given. It is said, “वेदविद्विप्रो वेदपुण्येन युज्यते” — “A Brāhmaṇa who knows the Veda becomes endowed with the merit of the Veda.” It is the very man who knows this essence of the three Vedas who is here called a knower of the Veda, by the force of the context. “Becomes endowed with the merit of the Veda” means with the merit derived from study of the three Vedas [wording uncertain]. Thus this is not an injunction of worship at the twilights. For otherwise the matter under discussion would be interrupted, and the introduction of a subject foreign to the context is improper. Later he will set forth that worship together with its rules. Once more, a matter already taught in Smṛti is stated here.
+</details>
+
 <details><summary>सर्वज्ञानारायणः (मन्वर्थनिबन्धः)</summary>
 
 प्रसंगादन्यदप्येतैः कार्यमाह एतदिति । वेदविदिति वेदाध्ययनवान् ननु गायत्रीमात्रसारोपीति श्रुतिदर्शनादनधीत वेदोपि वेदपुण्येन कृत्स्नवेदाध्ययनफलेन ।
@@ -1494,6 +1557,11 @@ See Comparative notes for [Verse 2.78].
 प्रकृताद् अभ्यासकालात् **बहिः** प्रायश्चित्तानुवादो ऽयम् अधिकृतविधिस्तुत्यर्थ एव । तद् उक्तत्वाच् च न बहिस्सन्ध्योपासनस्तुतिर् इयं प्रायश्चित्तविधिर् वा, अप्रकरणात् तस्य । इयम् अपरा स्तुतिः ।
 </details>
 
+<details><summary>भारुचिः (En - GPT 6.2 Sol.)</summary>
+
+This is a restatement of an expiation outside the time of recitation under consideration, solely for the purpose of praising the injunction in question. Since it is already taught, this is neither praise of worship at the twilights in the open nor an injunction of expiation, for that is not the context. The following is another commendation.
+</details>
+
 <details><summary>राघवानन्दः (मन्वर्थचन्द्रिका)</summary>
 
 किंच तस्याजपविशेषं फलविशेषमाह सहस्रेति । त्रिकंप्रणवादित्रयंर्बहिः ग्रामात् न धरण्यादौ त्वचः कञ्चुकानवौपमानार्थः त्वचेवेति क्वचित्महतोब्रह्महत्यादेः तस्मात्सर्वपापक्षयकामेनैषाजपनीयेतिभावः ।
@@ -1593,6 +1661,11 @@ Morning-prayer before the advent of Dawn, nor the Evening-prayer before the laps
 <details><summary>भारुचिः</summary>
 
 सावित्र्या **विसंयुक्तः** यो ऽनुपनीतः व्रतादेशन**क्रियया** च **स्वकाले** ऽविहितया द्विजातिः सन् **गर्हणां याति साधुषु** । अथ वाध्ययनाङ्गत्वात् सावित्र्याः सपरिष्कारो ऽयम् (?) तद्विहीनो ऽध्ययनहीन उच्यते, प्रकरणात् । अन्यत् समानम् । सैषा त्रिकस्तुतिर् अपरेण प्रकारेणेति । इयं च पूर्ववत् । अन्या —
+</details>
+
+<details><summary>भारुचिः (En - GPT 6.2 Sol.)</summary>
+
+Devoid of the Sāvitrī is one whose initiation has not been performed. A twice-born man for whom the rite of instruction in the observances has not been performed at its proper time incurs censure among good men. Or, because the Sāvitrī is subsidiary to Vedic study together with its preliminary preparations [reading uncertain], he who lacks it is said to be devoid of Vedic study, from the context. The rest is the same. This is the praise of the triad in another manner. The following is also like the preceding statements, yet another praise.
 </details>
 
 <details><summary>सर्वज्ञानारायणः (मन्वर्थनिबन्धः)</summary>
@@ -1733,6 +1806,18 @@ Sāvitrī verse,—these constitute the *Sāvitra*, whereby one becomes absolved
 अथ वा मुख्यं प्राणानयनम् (?) । मुखम् इव मुखं लुप्तोपमा । क उपमार्थः । पवित्रत्वम् उत्तमत्वं प्रधानत्वं वा । अयं चान्यो ऽधिकृत जपानुष्ठानस्य महिमा (?) ।
 </details>
 
+<details><summary>भारुचिः (En - GPT 6.2 Sol.)</summary>
+
+This too, in another manner, is subsidiary to the preceding prescription, and not [a prescription] of worship at the twilights [reading uncertain]. “The mouth of the Veda” means the entrance to the acquisition of the Veda. Accordingly he will say:
+
+एतद् विदन्तो विद्वाम्सस् त्रयीनिष्कर्षम् अन्वहम् ।  
+क्रमशः पूर्वम् अभ्यस्य पश्चाद् वेदम् अधीयते ॥ ४.१२५ ॥
+
+The learned, who know this essence of the threefold Veda, having first recited it every day in due order, afterwards study the Veda. (4.125)
+
+Or it means the foremost part [the following expression relating to the vital breath is corrupt]. It is the mouth as if it were a mouth, an implicit simile. What is the point of the comparison? Purity, superiority or predominance. The following is another statement of the greatness of the performance of recitation under consideration [reading uncertain].
+</details>
+
 <details><summary>सर्वज्ञानारायणः (मन्वर्थनिबन्धः)</summary>
 
 ब्रह्मणोवेदस्य मुखं ततस्तदारभ्य एतत्रयजपःकार्यैत्यर्थः ।
@@ -1833,6 +1918,11 @@ See Comparative notes for [Verse 2.81].
 <details><summary>भारुचिः</summary>
 
 **वायुभूत** इति भूतार्थवादेन प्रकल्प्य वादौ काम्यविध्यनुवादेन वा प्रकृतार्थस्तुतिर् एताम् इति सव्याहृतिप्रणवां सावित्रीम् आह **त्रीण्य्** अपि तावद् **वर्षाणि** प्राग् एव महान्तं कालं सैषा जपस्तुतिफलविधानेन फलार्थवादेन "**स ब्रह्म परम् अभ्येति**" इत्य् एतेन परस्मिन् ब्रह्मण्य् अप्यय(?) तद्रूपत्वाद् अभिहितं परमात्मवत् सर्वशक्तिसम्पदा यथापूर्वाभिप्रायं (?) शरीरोपभोगो भवति । युक्तश् चायं प्रणवादिजपकर्मणा प्रियं (?) तव महिमा यस्माद् एतत् ।
+</details>
+
+<details><summary>भारुचिः (En - GPT 6.2 Sol.)</summary>
+
+The expression “becoming like the wind” is praise of the subject in question, by an explanatory statement of fact, or a figurative description, or the restatement of an injunction concerning a desired result. “This” means the Sāvitrī accompanied by the vyāhṛtis and the praṇava. If even in only three years this result occurs, how much more so over a very long time! This is praise of the recitation through the statement of its result, an explanatory statement of the result. By the expression “he approaches the highest Brahman,” absorption in the highest Brahman [reading uncertain] is expressed; because of attaining that nature, the experience of a body according to one's prior intention is possible through the possession of all powers, like the Supreme Self [the final construction is damaged]. And this greatness of the act of reciting the praṇava and the others is appropriate because of what follows.
 </details>
 
 <details><summary>सर्वज्ञानारायणः (मन्वर्थनिबन्धः)</summary>
@@ -1967,6 +2057,17 @@ to be the best purifier; there is nothing superior to the Gāyatri; Truth is sup
 स्वरः केवलो ऽक्षरं व्यञ्जनवृत्तं च । यस्माद् एतत् स्वरव्यञ्जनसमुदाय एकाक्षरं प्रणवो ऽधिकृत उच्यते । स परं ब्रह्म कर्तृसमानजातीयाद् ऋग्यजुःसामलक्षणात् ब्रह्मणस् तन्निष्कर्षत्वात् परब्रह्मत्वात् सिद्धान्तत्वाच् च । तथा च ब्रह्मनन्दिवाक्यम्- "ॐ इत्य् आत्मेति प्रतिदुष्कर्मणां तादर्थ्यात्" इति । एतत् प्राणायामात् अपरं तं तपश् चान्द्रायणादेस् तपसः अधिकृतप्राणायामत्रयकरणस्तुतिर् ओङ्कारस्तुतिर् वा । <u>रं दृशोनम्</u> (?) । अयम् ओङ्कारः येन प्राणायमैस् त्रिभिः कर्तव्य (?) एवं कर्तुम् अर्हतीत्य् उक्तम् । "**सावित्र्यास् तु परं नास्ति**" जपनीयात् ब्रह्मणो ऽघमर्षणादेस् तथा च श्रुतिः- "यातयामान्यथा निच्छन्दा(?)ख्यया तया मा गायत्री वेदत्रयनिष्कर्षात्"(?) सर्वेषां दृष्टान्तो ऽर्थवादार्थम् इदम् उच्यते । यथा "**मौनात् सत्यं विशिष्यते**" इत्य् एवम् । प्रणवादयो ऽपि स्वजातीयेभ्यः । कथं पुनर् मौनात् सत्यं विशिष्यते । मौनवान् उत प्रत्यवायो नास्ति सत्यवचनाद् अभ्युदयानुपपत्तिश् च । सत्ये पुनः स चानुत (?) प्रत्यवायो नाश्त्य् अभ्युदयश् च शास्त्रचोदनसामर्थाद् अवश्यम्भावी । यद्य् एवम् अज्योयसेतरस्तुतिः (?) न तु (?) दृष्टविरोधाद् अयुक्तेति । एवं तर्हि मौने सर्वथा(?) संयमः । सत्यत्वे त्व् एकदेशसंयमः । एकदेशसंयमाच् च सर्वसंयमेन भवितव्यं महतः (?) शास्त्रयत्नस्यार्थवत्त्वाय । तथा च दृष्टविरोधासम्भवे स्तुतित्वोत्पत्तिर् युक्तस्याद् (?) इति । अथ वैतस्माद् एव मौनेन सत्यवचनस्य स्तुतिः शास्त्रान् मौनस्य सत्यवचनात् गौरवमिर्यते (?), अथेति तस्याधिकृतत्वात्(?) । ओङ्कारसावित्रीग्रहणे सति व्याहृतिग्रहणं विज्ञेयम्, साहचर्यात् । यथान्यत्र "यो ऽधीते ऽहन्य् अहन्य् एताम्" (म्ध् २.८२] इति सावित्रीग्रहणे प्रणव्याहृतिग्रहणम् । एवम् इहापीति । अथ वा नैवेदं दृष्टान्तवचनम् । किं तर्हि । व्याहृतिस्तुतिः प्रणवादिवत् । कथं कृत्वा । स्मृत्यन्तरे सत्यव्याहृतिसहिता भूराद्या व्याहृतय उपदिष्टः । एवं सति तत्साहचर्याद् इति तासाम् अधिकृतानां तच्छब्देन ग्रहणं गुणतो ऽपि ज्ञेयं लोकवत् । तथा च गौतमीयम्- "ओम्पूर्वा व्याहृतयः पञ्च सत्यान्ताः" । तद् अयुक्तं **[६५]** चैतद् एव कल्पयित्य्ं प्रणवादिस्तुतिसाहचर्यकरणसामर्थ्यात् । इतश् च युक्तो ऽस्य जपकर्मणः इयान् फलमहिमा येन —
 </details>
 
+<details><summary>भारुचिः (En - GPT 6.2 Sol.)</summary>
+
+A vowel by itself is a syllable, as is [a vowel] accompanied by consonants. Therefore the aggregate of vowels and consonant, the praṇava under consideration, is called the single syllable. It is the highest Veda in comparison with the Veda of the same class, characterized by Ṛc, Yajus and Sāman, because it is their essence, because it is the highest Brahman, and because it is the established conclusion [the wording concerning the agent is uncertain]. Accordingly there is a statement of Brahmanandin: “ओमित्यात्मेति प्रतिदुष्कर्मणां तादर्थ्यात्” — “Oṃ is the Self ...” [the remainder of the citation is corrupt and its connection with evil acts cannot be securely established].
+
+This restraint of the breath is the highest austerity, superior to austerities such as Cāndrāyaṇa. This is praise of the performance of the three restraints of the breath under consideration, or praise of Oṃ [a short expression is corrupt]. Thus it was said that this Oṃ, for which three restraints of the breath should be performed, is fit to be uttered in this manner. “There is nothing higher than the Sāvitrī”: than the sacred text to be recited, such as the Aghamarṣaṇa and the rest. Accordingly there is Śruti: “यातयामान्यथा ... गायत्री वेदत्रयनिष्कर्षात्” [citation extensively corrupt; the surviving sense concerns the Gāyatrī and its being the essence of the three Vedas]. The following is stated as an illustration by way of explanatory praise of them all: just as truth is superior to silence, so the praṇava and the others are superior to the things of their own respective classes.
+
+How is truth superior to silence? In one who is silent, there is no adverse consequence [from improper speech], but there is also no prosperity arising from speaking truth. In truth, however, there is both absence of the adverse consequence and prosperity, which is necessary owing to the force of the scriptural injunction. An objection: then this praise by comparison [the expression is damaged] is inappropriate because it contradicts what is perceptible. If that is the case, in silence there is restraint in every respect, while in truthfulness there is restraint in one respect only. Complete restraint would have to be greater than partial restraint, for the great effort of the scripture to have a purpose. Thus when there is no conflict with what is perceptible, the explanatory praise can properly arise [the argument's final wording is uncertain]. Or from this very statement, the praise of truthfulness by means of silence establishes the greatness of silence from the scripture in comparison with speaking truth [the precise direction of the comparison is uncertain].
+
+When Oṃ and the Sāvitrī are mentioned, the vyāhṛtis too are understood by association; just as elsewhere in “योऽधीतेऽहन्यहन्येताम्” — “He who studies this daily” (2.82), the mention of the Sāvitrī includes the praṇava and the vyāhṛtis. So here too. Or the expression concerning truth is not an illustration. What then? It is praise of the vyāhṛtis like the praise of the praṇava and the others. How? In another Smṛti the vyāhṛtis beginning with Bhūr are taught accompanied by the utterance Satya. Therefore, owing to the association with that utterance, the vyāhṛtis under consideration are denoted by that word even figuratively, as in ordinary usage. Accordingly the Gautamīya says, “ओंपूर्वा व्याहृतयः पञ्च सत्यान्ताः” — “The five vyāhṛtis preceded by Oṃ and ending in Satya.” This interpretation [whether accepted or rejected is uncertain owing to the damaged wording] is connected with the force of the praise of the praṇava and the others. And for the following reason such greatness of the fruit of this act of recitation is appropriate:
+</details>
+
 <details><summary>सर्वज्ञानारायणः (मन्वर्थनिबन्धः)</summary>
 
 परंब्रह्म परमोवेदः प्राणायामस्तपयोः प्रसङ्गातश्रुतेःपरंजप्यंनास्ति सत्यंविशिष्यते । उभयत्रानृतानविधानसाम्येपि सत्याभिधाननियमाधिक्यात् ।
@@ -2074,6 +2175,13 @@ syllable.’
 <details><summary>भारुचिः</summary>
 
 दुर्लभत्वात् तदधिकारस्य ताः **क्षरन्तीत्य्** उच्यते । तथा चाधिकारशास्त्रम् "<u>यजमानर्त्विजां भवति । ऋत्विग्भ्योर्षयो ऽन्तमानः । साधुचरणो वाग् यं तु नागो (?) नातिरिक्ताङ्गो नातिश्वेतो याज्यो(?) ऽश्वरथर्मैर् (?) गुणैस् त्रिभिर् व्याख्यातम्</u> (??) ॥ विद्वान् यजते विद्वान् यजतीति पलक्षयत्(यात्?) **क्षरन्त्य्** एताः । अत्र च प्रमाणम् उपादानक्षये तत्साध्यस्य प्रथमो लोकवत् । तथा च ब्राह्मणं "सकृद् इष्टिर् एष पततिर्, द्विरिष्टिर् एष पतति" इति । <u>ननु</u> चैतन्यम् अप्य् अस्ति तत्र "स तस्माल् लोकाच् च्यवते यः स्त्रीपरिजनः" इत्य् अत्र स्तुतिपरम् इदं विज्ञेयं कर्मफलप्रकषपिषया (?) । कथं गम्यते । सकृद् इष्टेर् द्विरिष्टेश् च पातवचनात् कृतानां च क्षयः, दर्शनात् । यतश् च दर्शयतिसुकृतीनि ह वा एतानि ज्योतींषि यास् तारकास् ताः पुण्यक्षये ऽप्य् आपाद्यन्त इति न चैवं केवलकर्मकृत एव । किं तर्हि । ज्ञानकर्मसमुच्चयकारिणो ऽपि तुल्यप्रमाणत्वात् समानं क्षय एकाक्षराद् इति । त्रिकम् अक्षरं ज्ञेयम् आत्मैकसाधत्वात् । तस्याविदुषो ऽपि चाधिकाराञ् जपेन ब्रह्मा चैव परमार्थलक्षणं प्रजापतिर् इति तदभिधानो यस्माद् अतश् च तं नित्यत्वात् तज्जपः स्यात् (?) क्षणं फलतो विधीयते । न चायं हेतुत्वे समानदोषत्वाद् (?) अवचनीयम् एतत् स्यात् । अतः श्रुतिकर्मनिन्दयाधिकृतपदार्थत्रयसाधनजपकर्म स्तूयते वाक्यस्वाभाव्यात् लोकवत् । अन्यथा हि यथाश्रुतप्रमाणग्राहिणां शास्त्रोपपत्तिविरोधौ स्याताम् । तौ च नेष्टौ । तस्माद् अयम् अर्थः । यतश् चैतद् एवम् अतः ।
+</details>
+
+<details><summary>भारुचिः (En - GPT 6.2 Sol.)</summary>
+
+Because eligibility for those acts is difficult to obtain, they are said to pass away. Accordingly in the scriptural teaching concerning eligibility there are statements about the sacrificer and the officiating priests [the following cluster of citations is corrupt, including conditions of good conduct, speech and bodily characteristics]. It is indicated by the words “विद्वान् यजते विद्वान् यजति” — “The learned man sacrifices, the learned man sacrifices.” These acts pass away. The evidence here is that when the means are exhausted, the thing to be accomplished through them [ceases; the phrase is damaged], as in ordinary experience. And the Brāhmaṇa says, “सकृदिष्टिरेष पततिः, द्विरिष्टिरेष पतति” — “One who has sacrificed once falls, one who has sacrificed twice falls” [citation damaged]. An objection: there is also [a relevant statement concerning consciousness; reading uncertain], namely, “स तस्माल्लोकाच्च्यवते यः स्त्रीपरिजनः” — “He who is [attached to] the company of women falls from that world” [wording uncertain]. This is to be understood as having praise for its purpose, with reference to the excellence of the fruit of action. How is this known? From the statement about the falling of those who sacrifice once and twice, and because the exhaustion of what is produced is observed. And this is shown in the statement, “सुकृतीनि ह वा एतानि ज्योतींषि यास्तारकाः” — “Those lights which are the stars are indeed [the fruits of] good deeds”; they too fall when the merit is exhausted [the wording is uncertain]. This is not so only for one who performs action alone, but also for one who combines knowledge and action, because of the equal authority [of the texts]; the exhaustion is the same [the final phrase is damaged].
+
+The triad is to be known as imperishable, because the self alone is its means, and because even an unlearned man is eligible for its recitation [the exact qualification is uncertain]. It is also Brahman of the nature of the highest truth, and Prajāpati, because that is its designation. Therefore because of its eternity the recitation is [the remaining construction about the result is corrupt]. An objection: inasmuch as recitation too is a cause, the same defect would apply, and the statement would be inappropriate. Hence, by the censure of acts prescribed in Śruti, the act of recitation accomplished by the triad under discussion is praised, owing to the nature of the sentence, as in ordinary language. Otherwise, for those who take the statements in their literal sense as authority, there would be contradiction with scripture and reasoning. These two are not accepted. Therefore this is its meaning. And because this is so:
 </details>
 
 <details><summary>सर्वज्ञानारायणः (मन्वर्थनिबन्धः)</summary>
@@ -2188,6 +2296,11 @@ _शब्दार्थयोर् वेदान्तदृष्ट्य
 **विधियज्ञः** कर्मयज्ञो ऽधिकृतः पूरश्लोके ज्योतिष्टोमादिस् तस्माद् ओङ्कारादि**जपयज्ञो** ऽधिको **दशभिर् गुणैः** । यस्मान् न ह्य् अत्र हिंसाशस्त्रलक्षणा विधियज्ञवचनार्थलक्षणा काचिद् अस्ति नापि साधनवैउण्यादिपूर्वश्लोकोत्को दोषो यतस् तस्माद् आधिक्यम् । तस्माद् अपि श्राव्याद् **उपांशु**जपो ऽधिकः । स च कीदृशः । यमपरो न शृणोति । जपः स एव सन् धर्मः पूर्वः स्याद् आत्मनिग्रहणम् । अस्माद् अपि **मानसः सहस्रः** मनःसंयमातिशयात् तद्गुणान्तर्योगेनेष्यते (?) प्रयत्नविशेषाच् च फलविशेषः । शास्त्रसामर्थाद् अनुमेयो लोकवेदवत् । एवं च सति यथैव सामर्थात् प्रकरणातिक्रमेण सर्व (४ अक्ष् lacuna) पकर्म (२ अक्ष् lacuna) कल्प्यते एवम् उपांशुमानसगुणाव् अपि (?) सर्वजपधर्मौ विज्ञेयौ । तद्विधानं तु **[६६]** स्तुतिप्रकरणोपजिजीविषया । नास्यार्थम् अथ वा प्रकृतार्थस्तुतिदृष्टान्तार्थविपर्ययतो वास्यार्थम् एवोपांशुमानसगुणद्वयविधानप्रकरणाच् च तत्सं (६ अक्ष् lacuna) जपकर्मन इयम् अतिस्तुतिः ।
 </details>
 
+<details><summary>भारुचिः (En - GPT 6.2 Sol.)</summary>
+
+The prescribed sacrifice is the sacrifice consisting of action, such as Jyotiṣṭoma, which was the subject of the preceding verse. The sacrifice of reciting Oṃ and the others is superior to that by tenfold merit. For here there is no killing which is of the nature of [injury; wording damaged] as is meant in connection with the prescribed sacrifice, nor is there any defect mentioned in the preceding verse, such as the incompleteness of the means. Hence its superiority. Superior even to audible recitation is inaudible recitation (upāṃśu). What is its nature? That which another does not hear. Although it remains recitation, there is in it a further dharma, namely the restraint of oneself [the wording is uncertain]. Superior even to this, by a thousandfold, is mental recitation, because of the excellence of the restraint of the mind. Because of its relation to another qualifying circumstance it is desired [reading uncertain]. From the distinction in effort a distinction of fruit is inferred by the force of scripture, as in worldly and Vedic matters. Thus, just as from implication, even beyond the immediate context, the rule is applied to all acts of recitation [the sentence contains two gaps], so the two qualities, inaudible and mental, are to be understood as pertaining to all recitation. Their prescription here is in connection with the context of praise, not for a separate purpose. Or, by reversal of the relation between the praise and illustration of the matter in question [wording damaged], it is for their own purpose. In connection with the prescription of these two qualities of inaudible and mental recitation, the following is an extraordinary praise of the act of recitation [a further lacuna].
+</details>
+
 <details><summary>सर्वज्ञानारायणः (मन्वर्थनिबन्धः)</summary>
 
 विधियज्ञोवेदोभूयसाग्रन्थेन विहितोयज्ञोमिष्टोमादिर्दर्शपूर्णमासादिग्रेयेश्च जपयज्ञ उच्चैरपि क्रियमाणोदशगुणफलः अक्षराणांव्यक्तत्वस्यान्योन्यसंश्लिष्टज्ञाने रूपस्यैवजपत्त्वात् । उपांशुःपरश्रावणीयशबोच्चारणंमानसः स्वस्यापि मनोमात्राग्राह्याक्षरः साहस्रःसहस्रगुणोविधियज्ञादेव ।
@@ -2296,6 +2409,11 @@ Manu\].
 <details><summary>भारुचिः</summary>
 
 श्रौतस्मार्तकर्मनिन्दया समस्तेयम् अपि स्तुतिर् वेदाध्ययनानुष्ठानप्ररोचनार्थत्व अतिस्तुतिश् च वाक्यस्वाभाव्यात् । (३ अक्ष् lacuna) अर्थत्वे (?) सति लोकवेदवद् इहाविरुद्धे स्मृतिशास्त्रे । एवं च सत्यम् उपांशुमानसगुणद्वयसम्बन्धिना —
+</details>
+
+<details><summary>भारुचिः (En - GPT 6.2 Sol.)</summary>
+
+This also is a comprehensive praise through the disparagement of actions taught by Śruti and Smṛti, intended to induce the performance of Vedic study. It is an extraordinary praise, owing to the nature of the sentence. [A lacuna and damaged words follow.] On this interpretation there is no contradiction here in the Smṛti scripture, as in worldly and Vedic language. Thus, in connection with the two qualities of inaudible and mental recitation:
 </details>
 
 <details><summary>सर्वज्ञानारायणः (मन्वर्थनिबन्धः)</summary>
@@ -2442,6 +2560,11 @@ Manu\].
 न प्रकृति-विधि-स्तुतिमात्र-प्रयोजनेत्य् उक्तो??  
 ब्रह्मचारिणो वेदाध्ययनधर्माः  
 व्रतधर्मस् त्व् अयं तस्य ।
+</details>
+
+<details><summary>भारुचिः (En - GPT 6.2 Sol.)</summary>
+
+“May attain perfection by recitation alone”: never by [other] actions [the negation is part of the commentarial discussion of praise]. This is praise of recitation by the abandonment of acts taught by Śruti and Smṛti, because of the context. This being so, he may, at his wish, do another act. Other than what? Recitation. What is it? An [ordinary ritual] act. Or he may not perform that act. For what reason? Because it is he who is called a maitra Brāhmaṇa by cultivated men, not the other. Maitra means arising from friendliness, or [performing an act] for the sake of non-injury [a gap of five characters follows]. One who is engaged in ritual action, however, is an injurer, because the action is a means of injury to others in both ways [wording uncertain]. Therefore, considering the defect of ritual action in this manner, he may not perform it, but should perform recitation alone because it is free from such a fault. This too is a praise, for the sake of Vedic practice, of the praṇava and the others through the abandonment of the performance of Vedic action [a lacuna occurs]. Otherwise there would be impropriety and contradiction in scripture, according to the principle already stated. And in this section praising the praṇava and the others, the praise of the recitation under consideration in each verse is to be understood, by implication, as extending to the entire sphere of Brāhmaṇa recitation [reading uncertain], not as having solely the purpose of praise of the particular injunction. Thus the duties of the Vedic student's study of the Veda have been stated. The following is his duty pertaining to his observance.
 </details>
 
 <details><summary>सर्वज्ञानारायणः (मन्वर्थनिबन्धः)</summary>

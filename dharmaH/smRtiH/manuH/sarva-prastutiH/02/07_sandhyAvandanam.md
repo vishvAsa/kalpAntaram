@@ -229,6 +229,15 @@ by stars, and the Evening one by the sun; both these one should observe.’
 
 **पूर्वां सन्ध्याम्** इत्य् एतद् विशेषणम् । **पश्चिमां तु जपंस् तिष्ठेद्** इति गुणप्रधानाज् जपकर्म ततो फलश्रौषं (?) वेदाध्ययनधर्मविध्यर्थवादः । श्लोके एतद् अक्षमेताश् चेत्य् एवं त्वत् (?) स तिष्ठति गुणसम्बन्धः सज्जन् जपकर्मात्र (??) फलायोपदिश्यते । न विपरीतम् । तथा (?) त्व् ईदृग्वाक्यरूपम् अत्र भवति । **तिष्ठञ् जपेद्** इति कस्मात् पुनर् इदम् एवं नोक्तम् । गद्यग्रन्थे एतद् एवोक्तं चोदयितृ । तद् अयुक्तम् । पद्यग्रन्थश् चायम् । तस्माच् छन्दोभङ्गभयान् नैवं पठितम् एतत् । **सावित्रीम्** इति कर्मनिर्देशो ऽयम् अन्यनिवृत्त्यर्थः । सवितृदेवत्या अपि च बह्व्यरूपः (?) तत्सदित्यृचो त्रिपादा चैव स्वावित्री इत्येतत् **[६९]** प्रतिपदैवेयं प्रकृता सावित्री गृह्यते । नान्यत्र तद्ग्रहणे च त्रिग्रहणम् अत्र विज्ञेयम् । तथा चोक्तम् "एतद् अक्षरम् एतां च" (म्ध् २.७८) इत्य् अत्र सन्ध्योपासनानुवादश्लोके । अधुना तज्जपस्य कालविधिर् अयम् उच्यते । **अर्कदर्शनाद्** इत्य् अर्कदर्शनम् अविधिस् तन्निवृत्त्यर्थम् एवं च सति प्राग् अर्कोदयात् तत्कर्मोपक्रमसिद्धिः । स चायम् अव्यक्तो ऽपीह स्मृत्यन्तराद् विशिष्टो बोद्धव्यः "सज्योतिष्याज्योतिषो दर्शनात्" इति । पश्चिमाम् अत्यर्थं प्राप्तानुवादो ऽयम् । सदा इत्य् एतद् आस्तां तावत् । इदं जपन्न् इति वर्तमाने "इदम् आसीत" इत्य् उच्यते । एवं च जपन्न् आसीत । तत्रापि पूर्ववत् वाक्यविपर्ययप्रपञ्चो बोद्धव्यः । आसीनो जपेत् । अस्यापि चायं जपकर्मणः कालगुणविधिः **सम्यगृक्षविधानात्** (**विभावनात्**?) सम्यक्शब्दः सदाशब्दप(व)दास्तां तावत् (?) । सदाशब्दः पूर्वश्लोकार्धे स्वीकृतो ऽनुवर्तते । एवं चार्कदर्शनाद् इत्य् अयं तन्निवृत्त्यवधिस् तदुपक्रमकासश् चास्मात् पूर्वम् इत्य् अर्थसिद्धम् एतत् । अव्यक्तश् चायं स्मृत्यन्तरात् विशेषणीय इत्य् उक्तः । सदासन्ध्याशब्दौ (?) चात्रोभयसन्ध्याशेषौ द्रष्टव्याव् इत्य् अस्य विधेर् अनुष्ठानप्रदर्शनं सामान्यं (?) न फलविधिः । फलविधौ हि प्रायश्चित्तम् एतत् प्रसज्येत । तच् चायुक्तम् अप्रकरणात् । प्रायश्चित्तशास्त्राभावप्रसङ्गाद् अनित्यताप्रसङ्गाच् च । एतेनोत्तरश्लोकार्धो व्याख्यातः । किं चान्यत् ।
 </details>
+
+<details><summary>भारुचिः (En - GPT 6.2 Sol.)</summary>
+
+“At the morning twilight” is a specification. As to the expression “reciting, he should stand” [the text also mentions the evening twilight at this point], the act of recitation is the principal act rather than the qualifying circumstance. [A damaged clause concerns the fruit and the explanatory statement of the injunction of the duties of Vedic study.] In the verse beginning “एतदक्षरमेतां च” — “This syllable and this [verse]” (2.78), the relation to the qualifying circumstance of standing while reciting is to be understood. The act of recitation itself is taught here as conducive to the result, not the reverse. Accordingly the sentence here has the sense “Standing, he should recite.” Why then was it not stated in this very way? The person who objects to the expression might have stated it thus in a prose text. But that objection is not proper, for this is a verse text. Accordingly it has not been read in this form for fear of breaking the metre.
+
+“The Sāvitrī” specifies the object of the action, to exclude other texts. Although there are many verses addressed to Savitṛ, it is the Sāvitrī under consideration, indicated by the express mention of the three-footed verse beginning with tat, that is understood here, not another one. When it is mentioned, the triad is to be understood. This has been stated in the verse “एतदक्षरमेतां च” (2.78), which restates worship at the twilights. Now the qualifying circumstance of time for that recitation is prescribed. “Until the sun is seen”: the seeing of the sun is not itself the prescription, but marks the cessation of the action. Thus it is established that the act is commenced before sunrise. Although that time is not distinctly stated here, it should be determined more specifically from another Smṛti, “सज्योतिष्याज्योतिषो दर्शनात्” [quotation damaged; the sense concerns the presence of light and the time when the luminary is seen].
+
+The expression “at the evening twilight” restates the corresponding practice [reading uncertain]. Let the expression concerning constancy stand for the present. The word “reciting” continues to apply when he says, “He should sit.” Thus the sense is “He should sit while reciting.” In that case also the analysis concerning the reversal of the sentence is to be understood as before: “Seated, he should recite.” The qualifying circumstance of time for this act of recitation is likewise prescribed by “until the stars are distinctly seen.” Let the word samyak stand for the present, just as the expression concerning constancy [the source's comparison is uncertain]. The word denoting constancy, adopted in the preceding half-verse, continues to apply [the wording is damaged]. Thus just as “until the sun is seen” is the limit of cessation and the time of commencement is understood to be before it, so the corresponding time here is known by implication. And it has been stated that, if indistinct here, it should be made more specific from another Smṛti. The words concerning constancy and the twilight are to be understood as applying to both twilight worships [reading uncertain]. The following statement demonstrates generally the performance of this injunction, and is not an injunction of a particular result. For if it were an injunction of a particular result, it would follow that this was an expiation. This is not proper, because that is not the context, because it would imply the absence of the need for a separate scripture on expiation, and because it would imply that the act was not obligatory. By this the second half of the following verse also is explained. What else?
+</details>
 </details>
 </div>
 
@@ -340,6 +349,11 @@ Twilight have their sins removed;... whatever sin is committed during the day, b
 **पूर्वाम्** इति । **पूर्वां सन्ध्यां तिष्ठन् **सावित्रीं **जपन्** सञ्चितं प्रतनु रात्र्युत्पन्नं पापम् अपनुदति सर्वापनोदने प्रायश्चित्तकाण्डानर्थक्यात् । एवं **पश्चिम**सन्ध्यायाम् उपविष्टो जपन् **दिवाकृत**पापम् **अपहन्ति** ॥ २.१०२ ॥
 </details>
 
+<details><summary>भारुचिः (En - GPT 6.2 Sol.)</summary>
+
+[The source encloses this verse in brackets. Its explanatory discussion is included in the preceding commentary.]
+</details>
+
 <details><summary>सर्वज्ञानारायणः (मन्वर्थनिबन्धः)</summary>
 
 जपस्तिष्ठन् तिष्ठञ्जपन् मलंपापंमलिनीकरणरूपं । एतच्च सायमकदर्शनकालं प्रातश्च नक्षत्रदर्शनकालं आरभ्य कार्यंसज्योतिषोदर्शनादिति गोतमोक्तेः ।
@@ -442,6 +456,11 @@ observe not the Twilight Prayers,—are wicked and injure the sun.’
 <details><summary>भारुचिः</summary>
 
 अयम् अपरो ऽननुष्ठाननिन्दाद्वारेण सन्ध्योपासनप्रशंसार्थो ऽर्थवादः । विहितार्थानुष्ठाने ऽभिनिवेशदार्ढ्यार्थो लोकवद् वेदितव्यः । ब्रह्मचारिप्रकरणे यच् चान्यस् तद्धर्मः ।
+</details>
+
+<details><summary>भारुचिः (En - GPT 6.2 Sol.)</summary>
+
+This is another explanatory statement intended to praise worship at the twilights by censuring its omission. As in ordinary usage, it is to be understood as intended to strengthen one's application to the performance of the prescribed act. In the section on the Vedic student, the following is yet another of his duties.
 </details>
 
 <details><summary>सर्वज्ञानारायणः (मन्वर्थनिबन्धः)</summary>
@@ -557,6 +576,11 @@ Study beginning with the Praṇava; thus does he fulfil the Brahmic Sacrifice;�
 <details><summary>भारुचिः</summary>
 
 **सावित्री**ग्रहणम् इतरप्रदर्शनार्थम् इत्य् उक्तम् । ब्रह्मयज्ञविधानं चैतत् सधर्मकं विज्ञेयम्, ननु (?) प्रकृतस्यापि सन्ध्योपासनस्य देशविधिः । **सावित्रीम् अपीति** लिङ्गाद् वक्ष्यमाणप्रकरणसामर्थ्याच् चेति । नैत्यकश् चायं विधिर् ब्रह्मयज्ञाख्यः । कस्मात् ।
+</details>
+
+<details><summary>भारुचिः (En - GPT 6.2 Sol.)</summary>
+
+It has been said that the mention of the Sāvitrī serves to indicate the other texts. This is to be understood as the injunction of the Brahmayajña, together with its accompanying duties, and not as a prescription of the place for the worship of the twilights now under consideration. This is indicated by the words “the Sāvitrī also” and by the force of the subject to be discussed subsequently. This injunction called Brahmayajña is also obligatory every day. Why?
 </details>
 
 <details><summary>सर्वज्ञानारायणः (मन्वर्थनिबन्धः)</summary>

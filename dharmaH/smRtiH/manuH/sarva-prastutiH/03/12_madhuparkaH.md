@@ -180,6 +180,27 @@ entertainment: the Teacher, the Priest, the Accomplished Student, the Bridegroom
 पञ्चमाध्यायगतौ श्लोकाव् एतौ । एतयोः सङ्ख्ये नीलकण्ठीयव्याख्यानुसारं १४–१५, कृष्णमाचार्यसंस्कराणानुसारं तु १७–१८ । विदुरः कृष्णाय यदि मधुपर्कम् अदास्यत् उद्योगपर्वणि तत्प्रसङ्गो बाढभविष्यत् । परं तु तत्र कुत्रापि श्लोकाव् इमौ न स्तः । कथम् एतत् सङ्गमनीयम् इत्य् अत्र दोषज्ञा एव प्रमाणम् ]]
 </details>
 
+<details><summary>भारुचिः (En - GPT 6.2 Sol.)</summary>
+
+The word king is observed in the sense of a Kṣatriya in general, because of the statement “राज्ञो बलार्थिनः षष्ठे” — “For a king desiring strength, in the sixth year” (2.37). In the case of a Kṣatriya who possesses the qualities arising from consecration, protection, lordship and power, the statements “राजाश्वमेधेन यजेत” — “A king should sacrifice with the Aśvamedha,” and “राजा राजसूयेन यजेत” — “A king should sacrifice with the Rājasūya,” apply. The word king is also observed in connection with a non-Kṣatriya by virtue of his activity and qualifications, in “न शूद्रराज्ये निवसेत्” — “He should not dwell in a kingdom ruled by a Śūdra” (4.61). Which is intended here? The Kṣatriya possessing the qualities of consecration and the like, by the force of the context. Then the expression in its order, “he should honour with madhuparka,” prescribes the time for again giving the honour to the person who has already received it: “again after a year has elapsed,” that is, after the completion of a year. Some read parisaṃvatsarān. On their interpretation, these are persons for whom a year has elapsed, such as kings [wording damaged]. Thus [he should honour] the officiating priest to be mentioned. “He should honour with madhuparka” is common to the preceding [objects]. The ācārya should honour the snātaka, his pupil, immediately after his return, in accordance with the passage beginning “Having advanced in accordance with his own dharma” (3.3). Otherwise, since all these beginning with the officiating priest are snātakas, mentioning the officiating priest and the others separately would be inappropriate.
+
+The pupil should honour the teacher; “the dear one” is the son-in-law, whom the father-in-law honours when he comes for the marriage of the daughter. Others take the word priya as qualifying the father-in-law and maternal uncle: “dear fathers-in-law and maternal uncles.” They have no authority for this here, and the madhuparka honour for the son-in-law, established in all the Smṛtiśāstras, would not be stated. Gautama does not read priya, and additionally mentions the paternal uncle: “ऋत्विगाचार्यश्वशुरपितृव्यमातुलानाम् उपस्थाने मधुपर्कः” — “Madhuparka on the arrival of the officiating priest, ācārya, father-in-law, paternal uncle and maternal uncle” (5.27). But in the Gṛhya text the son-in-law himself is included by the word priya, and the father-in-law by the word vivāhya. Thus the son-in-law should honour his father-in-law, and the sister's son his maternal uncle. The mention of the paternal uncle, although not made expressly, follows from the mention of the maternal uncle, because of similarity of relationship and the context. This mutual relation of giving and receiving the madhuparka is for the twice-born alone. Others, however, accept eligibility of all varṇas, and cite a statement of Vyāsa for this: “तदर्हम् आसनं तस्मै” — “A seat appropriate to him,” [the rest of the first line is corrupt], and “मधुपर्कं च गां चैव तस्मै भगवते स्वयम्” — “And the madhuparka and a cow to that venerable person himself.” The meaning is that Vidura gave these to Vāsudeva. That, however, is without mantras. They say that the madhuparka for twice-born men is accompanied by mantras. Whether this is correct or incorrect, the venerable gods on earth [Brāhmaṇas] are fit to determine.
+
+[Editorial note from the supplied transcript:] In the Sabhāparvan of the Mahābhārata, the presentation of the madhuparka to Nārada by Yudhiṣṭhira is described as follows:
+
+अभ्यवादयत प्रीत्या विनयावनतस् तदा ।  
+तदर्हम् आसनं तस्मै संप्रदाय यथाविधि ॥
+
+Then, bowing with humility, he saluted him affectionately and gave him a suitable seat in accordance with the rule.
+
+गां चैव मधुपर्कं च संप्रदायार्घ्यम् एव च ।  
+अर्चयामास रत्नैश् च सर्वकामैश् च धर्मवित् ॥
+
+Having given a cow, madhuparka and arghya, the knower of dharma honoured him also with jewels and all desirable things.
+
+These two verses occur in the fifth chapter. Their numbers according to Nīlakaṇṭha's commentary are 14–15, and according to Kṛṣṇamācārya's edition 17–18. If Vidura had given the madhuparka to Kṛṣṇa, the context would most likely be in the Udyogaparvan. But these two verses are not found anywhere there. How this is to be reconciled is a matter on which experts competent to discern textual faults are the authority. [End of editorial note.]
+</details>
+
 <details><summary>सर्वज्ञानारायणः (मन्वर्थनिबन्धः)</summary>
 
 राजा स्वदेशनृपतिः क्षत्रियः स्नातकोविद्याव्रतस्नातकः गुरुराचार्यः उपाध्यायोवा प्रियोमित्रं । परिसंवत्सरात्संवत्सरंविहायातिवाह्य संवत्सरादूर्ध्वस्वगृहआगमने पुनर्मधुपर्केणार्हयेत् । संवत्सरमध्ये तु नावृत्त्यामधुपर्कः ।
@@ -324,6 +345,11 @@ See Comparative notes for [Verse 3.119].
 <details><summary>भारुचिः</summary>
 
 ततो **यज्ञ** इत्य् अयम् अपरो (अपपाठो?) दीक्षितदानप्रतिषेधात् । तेन "**राजा च श्रोत्रियश् चैव यज्ञे प्राप्तौ विधानतअः**" इत्य् अयम् अपि पाठः प्रत्युक्तो वेदितव्यः । एवं "**यज्ञकर्मण्य् उपस्थितौ**" अयं च । कस् तर्ह्य् अत्र पाठः । "**राजा च श्रोत्रियश् चैव यज्ञकर्मण्य् उपस्थिते । मधुपर्केण सम्पूज्यौ न त्व अजज्ञ इति स्थितिः**" इति । ऋत्विग् अर्वाग् अपि संवत्सरस्यारम्भसामर्थ्याद् आरम्भे च सति । **श्रोत्रिय**शब्देन ऋत्विङ्मात्रं गृह्यते ऽतस् तदपवादो राज्ञश् च । तथा चोक्तम् – यद्य् अप्य् असकृत् संवत्सरस्य "सोमेन यजेत कृतार्घ्य एव, न (?) याजयेन् नाकृतार्घ्यः" इति श्रुतेः इत्य् अर्थः । श्रोत्रियशब्देन सर्व एवर्त्विगादयो गृह्यन्ते । ततो यज्ञो निमित्तेन सर्वेषाम् एवार्वाग् अपि संवत्सरस्य पुनर् मधुपर्कः स्याद् इत्य् एवं च सर्वापवादः स्यात् । तथा च गौतमः- "ऋत्विगादीनाम् उपस्थाने मधुपर्कः । संवत्सरे पुनः । यज्ञविवाहयोर् अर्वाक् (?)" इति । सायं प्रातर् बलिहरणम् अस्योक्तम् । इदानीं तद्विशेषार्थम् इदम् आरभ्यते (?) ।
+</details>
+
+<details><summary>भारुचिः (En - GPT 6.2 Sol.)</summary>
+
+The reading tato yajña is another, incorrect reading, because giving to a consecrated sacrificer is prohibited. Thus the reading “राजा च श्रोत्रियश् चैव यज्ञे प्राप्तौ विधानतः” — “A king and a śrotriya having duly arrived at a sacrifice,” is to be understood as refuted also, as is the reading “यज्ञकर्मण्य् उपस्थितौ” — “The two having come to sacrificial work.” What, then, is the reading here? The verse as stated above, “When sacrificial work is in progress ... but not outside a sacrifice.” The officiating priest [may receive madhuparka] even before a year has elapsed, when the sacrifice has commenced, from the purpose of the undertaking. By the word śrotriya, the officiating priest in general is taken; thus there is an exception for him, and for the king. Accordingly it has been said [in Śruti], even repeatedly within a year, “सोमेन यजेत कृतार्घ्य एव न याजयेन् नाकृतार्घ्यः” — “He should sacrifice with Soma only after honour has been rendered; one not honoured should not officiate” [the negative is marked uncertain in the source]. Such is the meaning. Or by the word śrotriya all the persons beginning with the officiating priest are included. Then, on the occasion of a sacrifice, all of them may receive madhuparka again even before a year has elapsed; thus it is an exception for all. Gautama accordingly says, “ऋत्विगादीनाम् उपस्थाने मधुपर्कः । संवत्सरे पुनः । यज्ञविवाहयोर् अर्वाक्” — “Madhuparka on the arrival of the officiating priest and the others; again in a year; earlier in the case of a sacrifice or marriage.” Making the bali offering evening and morning has been stated for him. The following is now undertaken to specify it:
 </details>
 
 <details><summary>सर्वज्ञानारायणः (मन्वर्थनिबन्धः)</summary>
@@ -483,6 +509,11 @@ Bali-offering should be made both morning and evening, even though the man himse
 <details><summary>भारुचिः</summary>
 
 वैश्वदेवं होमोपलक्षितं सायं प्रातर् विधीयते । गृहस्थस्य बलहरणं तु **पत्न्य्** एव सायं कुर्याद् अनग्निकम् अमन्त्रं च । लोके एवं बलिहरणं दृष्टम् । अपरस् तस्यारम्भप्रयोजनम् आह । कैश्चिद् गृहकारैः सायं प्रातर् वैश्वदेवम् आम्नातं यत इदं विधीयत इत्य् एवं च पञ्चमहायज्ञोक्ताच् छ्राद्धाद् तस्य मासिकस्य उपदिदिक्षयेदम् अधुनाह ।
+</details>
+
+<details><summary>भारुचिः (En - GPT 6.2 Sol.)</summary>
+
+The Vaiśvadeva, characterized by the oblation in fire, is prescribed evening and morning. But the householder's making of the bali offering in the evening should be performed by his wife herself, without fire and without mantras. Such making of the bali offering is observed in the world. Another states the purpose of undertaking this rule: the Vaiśvadeva evening and morning has been taught by certain Gṛhya authors, and therefore this is prescribed. Now, with the intention of teaching his monthly rite, distinct from the śrāddha mentioned among the five great sacrifices, he states the following:
 </details>
 
 <details><summary>सर्वज्ञानारायणः (मन्वर्थनिबन्धः)</summary>
