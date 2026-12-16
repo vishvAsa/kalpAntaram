@@ -50,3 +50,8 @@ the other party is capable of upsetting his plans, he should halt.’
 
 परिक्षीणे हिरण्यादीनां संधायात्मनो ऽभ्युच्चयं कुर्वन्न् आसीत, सान्त्वयन्न् अरिं सामोपप्रदानाभ्याम् ॥ ७.१७२ ॥
 </details>
+
+<details><summary>भारुचिः (En - GPT 6.2 Sol.)</summary>
+
+When diminished, having made peace by gold and the like, he should remain in place increasing himself, conciliating the foe by conciliation and gifts.
+</details>

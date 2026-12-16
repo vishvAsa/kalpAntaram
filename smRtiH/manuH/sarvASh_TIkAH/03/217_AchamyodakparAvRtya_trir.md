@@ -71,6 +71,11 @@ etc*., he shall turn towards the north and restrain his breath.’
 "नमो वः पितर" इत्य् एतेन ।
 </details>
 
+<details><summary>भारुचिः (En - GPT 6.2 Sol.)</summary>
+
+With the formula नमो वः पितरः, “Homage to you, ancestors.”
+</details>
+
 <details><summary>सर्वज्ञानारायणः (मन्वर्थनिबन्धः)</summary>
 
 उदगुदङ्मुखः परावृत्त्यावृत्त्य त्रिस्तूष्णींप्राणानायम्य । नमोवः पितरोरसायेत्यादिमन्त्रेण रसादिसंज्ञान् वर्षादीनृतून्नमस्कुर्यात् पितृनेवेति नमोवःपितरोरसायेत्यादौ पितॄणामप्युद्दिष्टत्वानेऽपि नमस्कार्या इत्युक्तम् ।  

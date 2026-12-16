@@ -76,6 +76,11 @@ Brāhmaṇa, ten years old, should he regarded as father and son; of the two, th
 पित्रादिषु (?) जाते ऽनुक्तत्वात् तस्य मान्यस्थानतोच्यते । एवं क्षत्रियादिष्व् अपि च द्रष्टव्यम् । वयश् च जातेः प्राधान्यवचनाद् वित्तबन्धुभ्याम् अपि तस्याः प्राधान्यम् अनुनीयते । कर्मविद्याभ्यां न जातेः प्राधान्यम् । एवं च पूर्वश्लोकः समानजातिष्व् एव द्रष्टव्यः । अतश् च तच्छेषत्वाद् उवयुत्य (भयस्य?) वित्तादिभ्यो जतेर् इहाभिधानं न तज्जातिर् एव मान्यस्थानम् । इमानि च –
 </details>
 
+<details><summary>भारुचिः (En - GPT 6.2 Sol.)</summary>
+
+Since class has not been stated [among the previously mentioned grounds, the opening words are damaged], it is spoken of here as a ground of honour. The same is to be understood concerning the Kṣatriya and the others. From the statement of the precedence of class over age, its precedence over wealth and kinship is also inferred. Class does not have precedence over religious acts and knowledge. Thus the preceding verse is to be understood as applying within the same class alone. And as this is supplementary to it, the mention here of class in comparison with wealth and the other grounds does not mean that class alone is a ground of honour. The following also are grounds.
+</details>
+
 <details><summary>सर्वज्ञानारायणः (मन्वर्थनिबन्धः)</summary>
 
 अतस्तादृशं ब्राह्मणंतादृक् क्षत्रियोभिवादयेदित्यर्थः । एवंक्षत्रियापेक्षया वैश्यादीनामप्युन्नेयम् । तथा वैश्यस्य च शूद्रस्य च शतवर्षातिरिक्तज्येष्ठतायामपि विप्रापेक्षंपुत्रत्वमित्यर्थादुक्तम् ।

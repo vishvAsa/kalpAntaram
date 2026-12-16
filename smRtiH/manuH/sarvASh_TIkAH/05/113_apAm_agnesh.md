@@ -61,6 +61,11 @@ See Comparative notes for [Verse 5.111].
 "अग्निर् वै वरुणानीम् अभ्यकामयत" इति श्रुतेर् अत्र चाग्नेः सुवर्णमन्त्रियमः (?) श्रूयते । वरुणान्या रजतम् । तथा सत्य् अनेन च निर्वृत्तेन भस्मनाद्भिश् च तयोः काञ्चनराजतयोर् **निर्नेको गुणवत्तरः** । अर्थवादत्वाच् चास्य । भस्मनां लोहादीनाम् अप्य् एष एव विधिर् ज्ञेयः ।
 </details>
 
+<details><summary>भारुचिः (En - GPT 6.2 Sol.)</summary>
+
+From the Śruti अग्निर् वै वरुणानीम् अभ्यकामयत, “Agni indeed desired Varuṇānī,” the origin of gold from Agni is heard of [the words following suvarṇa are corrupt], and silver from Varuṇānī. Accordingly the washing of those two, gold and silver, by these products, ashes and water, is of superior efficacy. Since this is an explanatory statement, this very rule concerning ashes is to be understood also for iron and the like.
+</details>
+
 <details><summary>सर्वज्ञानारायणः (मन्वर्थनिबन्धः)</summary>
 
 अत्यन्तोपघातेत्वाह अपामग्नेश्चेति । अप्सुअग्नितेजोरूपवीर्यविसर्गात्सौवर्णराजतोर्ध्वाधः शकलद्वयवद्ब्रह्माण्डोत्पत्तिरितितात्पर्येणेदमुक्तम् । स्वयोन्या अग्नौ प्रताव्य आवर्त्यवा जलप्रक्षेपेणेत्यर्थः । निर्णेकः शोधनं गुणवत्तरः शोधनान्तरेभ्यः ।

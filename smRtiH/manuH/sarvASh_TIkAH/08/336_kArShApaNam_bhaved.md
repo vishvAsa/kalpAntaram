@@ -60,3 +60,8 @@ This verse is quoted in *Vivādaratnākara* (p. 654), which adds that the ‘rā
 
 राज्ञो ऽपि धर्मव्यतिक्रमम् आसेव्य यथोक्तात् सहस्रगुणो दण्डः वरुणायाप्सु प्रवेश्यो ऽयं ब्राह्मणेभ्यो वा विद्वद्भ्यः उपपाद्यः । अन्यस्यापि च दण्डहिरण्यस्याइताम् एव तद्द्वयीं प्रतिपत्तिं वक्ष्यति । य्क्तं च यन् महादण्डो राज्ञः स्याद् अल्पे ऽप्य् अपराधे येनासौ धर्मज्ञस् तद्व्यवस्थाहेतुश् च सन् धर्मव्यतिक्रमे वर्तते । तथा [सति ऽवि]दुषो ऽतिक्रमे दण्डभूयस्तम्" ज्यायसो ऽप्य् आहुः ॥ ८.३३५ ॥
 </details>
+
+<details><summary>भारुचिः (En - GPT 6.2 Sol.)</summary>
+
+Even for the king who has committed a transgression of dharma the fine is a thousand times what has been stated. It should be put into water for Varuṇa or presented to learned Brahmins. For the money from other fines too he will prescribe this very twofold disposition. And it is proper that the king should have a great fine even for a small offence, since, being one who knows dharma and the cause of its regulation, he engages in transgressing dharma. Likewise others say, “there is greater punishment for the transgression of one who knows.”
+</details>

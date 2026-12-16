@@ -92,6 +92,17 @@ one should give to the Brāhmaṇa the price of that food; he should remain with
 इति सप्तविधस्यात्रपठितस्यापि दुष्टस्येदम् एव प्रायश्चित्तम् एकप्रकरणोपदेशात् । अस्मिंश् च प्रकरणे एषां प्रायश्चित्तान्तरानाम्नानात् । शुक्तपर्युषितयोश् च पञ्चमाध्यायवक्ष्यमाणनिषेधयोर् अपि इह प्रायश्चित्तविशेषार्थम् एवोपादानम् इत्य् आहुः । _तद् असत्_, “एवम् अभिप्रेतम् उक्त्वा” अतो ऽन्यतमदुष्टम् इत्य् एवम् अवक्ष्यत् । अपौरुषेयेषु हि ग्रन्थेषु लिङ्गमात्रम् अपि व्यवस्थाहेतुर् भवति । तावतैव वक्त्राशयानुमानात् । एकप्रकरणोपदेशश् च स्नातकव्रतत्वख्यापनार्थः । इह प्रायश्चित्तान् आम्नाने ऽपि च एषाम् एकादशाध्यायोक्तानि प्रायश्चित्तानि भविष्यन्ति । शुक्तपर्युषितयोश् चेह स्नातकव्रतत्वार्थम् एवाभिधानम् । तस्माद् यथाश्रुतम् एव त्याज्यम्, तत्र स्वभावदुष्टं मूत्रादि, कालदुष्टं पर्युषितादि, संसर्गदुष्टं दुष्टान्नादि, परिणामदुष्टं शुक्तादि, भावदुष्टं सद्यःपीडितद्राक्षारसादि, आश्रयदुष्टं मत्तादिसम्बन्धि । अप्रकरणे च प्रायश्चित्तोपदेशो लाघवाद्यर्थम्, तत्र हिस् किर्यमाणे मन्त्रादिग्रहणं कर्तव्यं स्यात् ॥ ४.२२२ ॥
 </details>
 
+<details><summary>भारुचिः (En - GPT 6.2 Sol.)</summary>
+
+“He should fast” is the meaning. Kṣapaṇa is not eating, from the statement “having eaten the food of any of these.” Although this teaching is in relation to the acceptance [of food] or its non-acceptance, the inclusion of impurities owing to association and the rest is also understood, because this is by way of illustration, from the force of teaching them in one and the same section and stating them with their particular qualifications. “Having eaten intentionally, he should perform a kṛcchra”: it is the taptakṛcchra, not the prājāpatya. Accordingly we shall cite Gautama's Smṛti.
+
+“And semen, excrement and urine”: here this is connected with drinking unintentionally, rather than with the immediately preceding intentional consumption, from the force of another Smṛti. For Gautama, having said:
+
+सुराया अमत्या पाने पयोघृतम् उदकं वायुं प्रत्यहं तप्तानि सकृच्छ्रः, ततो ऽस्य संस्कारः.
+
+“When liquor has been drunk unintentionally, [the penance consists of] milk, clarified butter, water and air, each day, heated [where applicable], together with the kṛcchra; then his consecration” (Gautama 23.2; wording corrupt), says this: मूत्रपुरीषकुणपरेतसां च प्राशने, “and on consuming urine, excrement, a corpse or semen.” Thus this is the consecration together with the taptakṛcchra. Hence this alone is the meaning of the treatise. Manu too will say अज्ञानाद् वारुणीं पीत्वा संस्करेणैव शुध्यति, “Having drunk Vāruṇī liquor through ignorance, he becomes pure by consecration alone” (11.147), meaning together with the taptakṛcchra. Thus it is clear; it must be made clear in this way by the force of another Smṛti, not [construed merely] as heard. Although this expiation is taught in both places outside its own section in this treatise, it is to be understood here as serving chiefly an explanatory purpose, not its own purpose. Now, when the prohibition concerning a Śūdra has been stated generally, the following is undertaken for the sake of a counter-injunction allowing the eating of food of a righteous Śūdra householder.
+</details>
+
 <details><summary>सर्वज्ञानारायणः (मन्वर्थनिबन्धः)</summary>
 
 अतएषुमध्ये क्षपणमुपवासेन कृच्छ्रं प्राजापत्यम् । अत्रच स्मृत्यन्तरदर्शनेन गुरुत्वलघुत्वावधारणेन यथोक्तप्रायश्चित्तद्वयंयथायथं द्वैगुण्यत्रैगुण्यादिना व्यवस्थाप्यम् । रेतोविण्मूत्रं नरस्य ।

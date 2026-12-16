@@ -64,3 +64,8 @@ See Comparative notes for [Verse 8.288].
 
 एतेषां विनाशे पञ्चगुणो दण्डः, न तु तत्समः । एवं चैभ्यो ऽन्यत्र पूर्वश्लोकविधिस् तत्समो विज्ञेयः । तुष्ट्युत्पत्तिश् च व्यवस्थित एव ॥ ८.२८८ ॥
 </details>
+
+<details><summary>भारुचिः (En - GPT 6.2 Sol.)</summary>
+
+When these are destroyed the penalty is fivefold, not equivalent. Thus in the case of things other than these the rule of the preceding verse, an equivalent amount, is understood. And the requirement of producing satisfaction remains established.
+</details>

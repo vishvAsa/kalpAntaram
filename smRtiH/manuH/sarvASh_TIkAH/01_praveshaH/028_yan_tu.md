@@ -106,6 +106,11 @@ The idea contained in this verse is further expanded in the following verse.—(
 पूर्वाभ्यासप्रतिबन्धे सत्य् अयं पुरुषः कर्मजातिसामर्थ्याद् वर्तमानजातिधर्मम् एव प्रतिपद्यते, **[१४]** तत्प्रतिपत्तिकर्मोपभोगवशेन वा केवलेन । यथा मत्स्यो जलतरणशयनप्रसूत्यनिमेषादीन्य् एव जात्यन्तरधर्मम् अभ्यस्तम् अप्य् एवं गवादयो ऽपि द्रष्टव्याः । किं पुनस् तत् कर्म यतो यस्य प्रदर्शनार्थम् अयं तेषां कर्म प्रतिपत्तिप्रपञ्चः प्रक्रियते ।
 </details>
 
+<details><summary>भारुचिः (En - GPT 6.2 Sol.)</summary>
+
+Even where there is the influence of previous habituation, this person, through the power of the karma producing his birth-group, acquires the characteristic of the birth-group in which he presently exists, or merely through the force of experiencing the karma which brought about that condition. For instance, a fish performs actions such as swimming in water, sleeping, reproducing and not blinking, even though it has practised the characteristics of another birth-group [in a previous existence]. Cows and the rest are also to be understood in this manner. What, then, is that karma, and to whom does it belong? To show this, the following expanded account of their acquisition of activities is introduced.
+</details>
+
 <details><summary>सर्वज्ञानारायणः (मन्वर्थनिबन्धः)</summary>
 
 अणूनांनित्यत्वपक्षंनिरस्यति यंत्विति । यंयज्जातीयं यत्त्रकर्मण्यन्नभक्षणाद्यशनादिरूपेकर्मणि न्ययुङ्क्त सतज्जातीयस्तदेव तज्जातीयं कर्म स्वयंतैनापेरितोभेजे ।

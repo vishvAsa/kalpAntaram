@@ -54,6 +54,11 @@ Any such thing as the eating of indigestible food, the stealing of gold, etc., �
 प्रतीतार्थाः श्लोकाः । **कामत** इति व्याख्यातम् ।
 </details>
 
+<details><summary>भारुचिः (En - GPT 6.2 Sol.)</summary>
+
+These verses have meanings that are readily understood. “Intentionally” has been explained.
+</details>
+
 <details><summary>सर्वज्ञानारायणः (मन्वर्थनिबन्धः)</summary>
 
 अनायुष्यं । लोके इहलोके ।

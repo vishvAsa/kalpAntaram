@@ -133,6 +133,11 @@ See Comparative notes for [Verse 2.78].
 प्रकृताद् अभ्यासकालात् **बहिः** प्रायश्चित्तानुवादो ऽयम् अधिकृतविधिस्तुत्यर्थ एव । तद् उक्तत्वाच् च न बहिस्सन्ध्योपासनस्तुतिर् इयं प्रायश्चित्तविधिर् वा, अप्रकरणात् तस्य । इयम् अपरा स्तुतिः ।
 </details>
 
+<details><summary>भारुचिः (En - GPT 6.2 Sol.)</summary>
+
+This is a restatement of an expiation outside the time of recitation under consideration, solely for the purpose of praising the injunction in question. Since it is already taught, this is neither praise of worship at the twilights in the open nor an injunction of expiation, for that is not the context. The following is another commendation.
+</details>
+
 <details><summary>राघवानन्दः (मन्वर्थचन्द्रिका)</summary>
 
 किंच तस्याजपविशेषं फलविशेषमाह सहस्रेति । त्रिकंप्रणवादित्रयंर्बहिः ग्रामात् न धरण्यादौ त्वचः कञ्चुकानवौपमानार्थः त्वचेवेति क्वचित्महतोब्रह्महत्यादेः तस्मात्सर्वपापक्षयकामेनैषाजपनीयेतिभावः ।

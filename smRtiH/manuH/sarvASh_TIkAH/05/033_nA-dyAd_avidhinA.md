@@ -88,6 +88,11 @@ consecrated with mantras; that however which has been duly consecrated he shall 
 एतद्वाक्यशेषसामान्यार्थो ऽयम् अपरः केनचिद् विशेषणश्लोकः [प्रक्षिप्तः?] ।
 </details>
 
+<details><summary>भारुचिः (En - GPT 6.2 Sol.)</summary>
+
+This is another verse, with a particular qualification, concerning the general import of what is subsidiary to the preceding statement. [The source suggests that the verse may be interpolated.]
+</details>
+
 <details><summary>सर्वज्ञानारायणः (मन्वर्थनिबन्धः)</summary>
 
 प्रकृतंब्राह्मणविषयमुपसंहरति नाद्यादिति । अविधिना उपाकरणव्यतिरेकेण । विधिज्ञोमांसाशनविधिज्ञः द्विजोब्राह्मणः ।

@@ -59,3 +59,8 @@ See Comparative notes for [Verse 9.31].
 
 एतावद्बीजप्राधान्यपक्षः । अधुना [क्षेत्रप्राधान्यपक्षः प्रदर्श्य]ते ॥ ९.४० ॥
 </details>
+
+<details><summary>भारुचिः (En - GPT 6.2 Sol.)</summary>
+
+So far extends the view of the primacy of the seed. Now the view of the primacy of the field is set forth.
+</details>

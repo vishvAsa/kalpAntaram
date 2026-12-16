@@ -149,3 +149,8 @@ Kṣatriya, and the Brāhmaṇa at his back; therefore he should always guard hi
 
 अतश् च संग्रामाद् अनिवर्तित्वं राज्ञां विशेषधर्मः । तस्य च युध्यतो नियमः शिष्यते च ॥ ७.८९ ॥
 </details>
+
+<details><summary>भारुचिः (En - GPT 6.2 Sol.)</summary>
+
+For this reason too, not turning back from battle is a particular duty of kings. And a restriction upon him as he fights is taught:
+</details>

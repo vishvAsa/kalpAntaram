@@ -76,3 +76,8 @@ eating unknown flesh, meat kept in a slaughterhouse and dried meat. For eating t
 
 द्विजश् चान्द्रायणं चरेद् इति द्विजग्रहणात् प्रकरणाच् चात्र शूद्रस्य व्यतिक्रमे प्रायश्चित्ताभावः । ब्राह्मणापाश्रितशूद्रस्य हि "यथा यथा हि सद्वृत्तम् आतिष्ठन्त्य् अनुसूयकः" इति वचनात् पाक्षिकं स्यात् प्रायश्चित्तं प्रतिषेधात् ॥ ११.१५४ ॥
 </details>
+
+<details><summary>भारुचिः (En - GPT 6.2 Sol.)</summary>
+
+From the mention of the twice-born in “a twice-born man should practise Cāndrāyaṇa,” and from the context, here there is absence of expiation in transgression by a Śūdra. For the Śūdra dependent upon a Brahmin, from the statement, “According as, free of envy, he takes to good conduct,” expiation would be optional because of the prohibition.
+</details>

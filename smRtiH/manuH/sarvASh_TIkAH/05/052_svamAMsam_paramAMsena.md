@@ -62,6 +62,11 @@ line reading as ‘*Nāradaḥ prāha dharmātmā niyatam sovasīdati* under 14;
 इयम् अन्या प्रकृतार्थस्तुतिर् अप्रतिषिद्धमांसनिवृत्तिस्तुतिः ।
 </details>
 
+<details><summary>भारुचिः (En - GPT 6.2 Sol.)</summary>
+
+This is another praise of the subject under consideration, and [what follows is] a praise of abstention from meat that is not forbidden.
+</details>
+
 <details><summary>सर्वज्ञानारायणः (मन्वर्थनिबन्धः)</summary>
 
 अनभ्यर्च्य पितृन्देवानिति पितॄनन्वष्टकायां देवान्पशुबन्धादौ ।

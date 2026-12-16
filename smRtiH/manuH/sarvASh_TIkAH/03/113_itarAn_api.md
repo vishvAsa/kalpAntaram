@@ -67,6 +67,11 @@ may arrive at the time.’
 सम्प्रीत्या कारणेनापि ज्ञातीनां भार्याभोजनकालोपदेशस् तद् अपि विद्यागुरोस् तु नोच्यते । भोजनकालस्वातन्त्र्यात् तस्योत्तमत्वाच् च उत्तमस्य । यथोक्तम् (?) "उत्तमेषूत्तमं कुर्यात्" (म्ध् ३.१०७) इति ।
 </details>
 
+<details><summary>भारुचिः (En - GPT 6.2 Sol.)</summary>
+
+Even when affection is the cause [of their coming], for kinsmen also the time of the meal of his wife is prescribed. But the time is not stated for the teacher of knowledge, because he has independence concerning the time of his meal and because the most excellent person is superior, as stated: “He should provide the best for those of superior standing” (3.107).
+</details>
+
 <details><summary>सर्वज्ञानारायणः (मन्वर्थनिबन्धः)</summary>
 
 सख्यादीन्पूर्वोंक्तांत्सत्कृत्य संस्कृत्य भार्यया परिवेषणकर्च्या ।

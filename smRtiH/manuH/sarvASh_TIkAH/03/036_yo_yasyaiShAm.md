@@ -53,6 +53,11 @@ This verse is quoted in *Vīramitrodaya* (Saṃskāra, p. 862);—and in
 विवाहार्थवादोपन्यासार्थः श्लोकः ।
 </details>
 
+<details><summary>भारुचिः (En - GPT 6.2 Sol.)</summary>
+
+The verse introduces the explanatory statements concerning marriage.
+</details>
+
 <details><summary>सर्वज्ञानारायणः (मन्वर्थनिबन्धः)</summary>
 
 गुणः पुत्रोत्पत्तिद्वारा ।

@@ -60,3 +60,8 @@ This is an exaggerated praise.
 
 यथा कथंचिद् वेदं प्रकरणात् स्तौति । अत्र कारणं वक्ति ॥ १२.१०० ॥
 </details>
+
+<details><summary>भारुचिः (En - GPT 6.2 Sol.)</summary>
+
+In accordance with the context, he praises the Veda in every possible manner. He gives the reason for this:
+</details>

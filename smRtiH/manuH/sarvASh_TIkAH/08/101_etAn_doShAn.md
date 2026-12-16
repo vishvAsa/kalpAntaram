@@ -52,3 +52,8 @@ say exactly what they have seen or heard.’
 
 अमी पञ्च श्लोकाः सर्वसाक्षिसाधारणाः, अमृतवचनप्रतिषेधविद्वेषणार्था अर्थवादाः, न फलविधयः । अकृताभ्यागमकृतविप्रणाशदोषप्रसङ्गात् । एवं च प्रतिपुरुषं शास्त्राधिकारो हीयेत । आनर्थक्यं चास्य स्यात् । येन स्वकृतकर्मफलभोगः शास्त्रस्यार्थवत्त्वम् । अतः शास्त्रविरोधान् न्यायविरोधाच् च प्रतिषेधार्थवादा एवैते विज्ञेयाः ॥ ८.१००–१०२ ॥
 </details>
+
+<details><summary>भारुचिः (En - GPT 6.2 Sol.)</summary>
+
+These five verses are common to all witnesses. They are passages of explanatory praise serving to intensify the prohibition of false speech [read *anṛta* for *amṛta*], not prescriptions of results; for otherwise there would result the faults of experiencing what one has not done and losing what one has done. Thus the authority of the treatise in relation to each individual would be diminished, and it would become purposeless. For the experience of the result of one's own action constitutes the meaningfulness of the treatise. Therefore, because of conflict with the treatise and with reason, these are to be understood as explanatory passages supporting the prohibition.
+</details>

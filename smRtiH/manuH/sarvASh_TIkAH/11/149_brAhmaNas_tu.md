@@ -70,6 +70,11 @@ who had been drinking wine, must plunge into water, recite the
 **सुरापस्य** सुरा**गन्धम् आघ्राय्**ऐतत् प्रायश्चित्त्म् कुर्यात्, नान्यम् । तच्छरीरगन्धम् । एवं च सुरायान्यत्रावस्थिताया अपि गन्धोपलब्धाव् एतद् एव प्रायश्चित्तम् एतस्मात् सामर्थ्याद् विज्ञायते । सोमपाशब्दविशेषणेन चासोमपानां ब्राह्मणानाम् अत्र लघुतरं प्रायश्चित्तं स्यात् ॥ ११.१४८ ॥
 </details>
 
+<details><summary>भारुचिः (En - GPT 6.2 Sol.)</summary>
+
+Having smelt the Surā odour of a drinker of Surā, he should practise this expiation, not another; [not merely] the odour of his body. Thus in perceiving the odour of Surā present elsewhere, this very expiation is understood from this implication. And from the qualification “who has drunk Soma,” there would be a lighter expiation here for Brahmins who have not drunk Soma.
+</details>
+
 <details><summary>मानवार्यभाष्यम्</summary>
 
 पदा०-(गिरिपृष्ठं) पर्वत के शिखर पर (वा) अथवा (प्रासादं) महल पर (समारुह्य) चढ़कर (रहोगतः) निर्जन स्थान में (अरण्ये) वन में (निःशलाके) निष्कंटक देश में (वा) अथवा (अविभावितः) जहां भेद लेने वाले न पहुंच सकें वहां (मन्त्रयेत) सलाह करे ॥ सं०-अब उक्त प्रकार विचार करने का फल कथन करते हैं:-

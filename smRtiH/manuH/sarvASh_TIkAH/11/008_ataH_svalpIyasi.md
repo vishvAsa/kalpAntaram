@@ -50,3 +50,8 @@ This verse is quoted in *Aparārka* (p. 283);—and in *Hemādri* (Dāna p. 40).
 
 नियमशास्त्रव्यतिक्रमेण न केवलम् अस्य तत्कर्मनैष्फल्यम् प्रत्यवायश् चापरः । **अपीतसोमपूर्वस्यायं** व्यतिक्रमो निष्फलः प्रत्यवायाय च स्यात्, किं पुनर् इतरस्येति निन्दार्थवादः न **चापीतसोमपूर्वो ऽपीत्य्** अनेन स्तुत्यर्थेनातिसयवचनेन न नित्यस्य सोमपानस्याप्रवृत्तिः सक्या कल्पयितुम् । एवं च सत्य् एतस्माद् एव स्तुत्यतिशयाल् लिङ्गान् नित्यस्यानिवृत्तिर् गम्यते । तथा च नित्यार्थं नियमतो देयम् । इतरत्र त्व् अनियमः । इदानीं शक्तस्य दातुर् नियम उच्यते ॥ ११.७ ॥
 </details>
+
+<details><summary>भारुचिः (En - GPT 6.2 Sol.)</summary>
+
+By transgressing the śāstra of restriction not only is his rite fruitless, but there is a further evil consequence. This is explanatory censure: even for one who has not previously drunk Soma this transgression would be fruitless and productive of an evil consequence, how much more for the other. Nor through this statement of excellence for the purpose of praise, “even though he has never before drunk Soma,” can the non-performance of the obligatory Soma drinking be supposed. Thus from this very indication of the excess of praise, the non-cessation of the obligatory rite is understood. Thus for the obligatory purpose a gift must be given, while elsewhere there is no restriction. Now the restriction of the able giver is stated.
+</details>

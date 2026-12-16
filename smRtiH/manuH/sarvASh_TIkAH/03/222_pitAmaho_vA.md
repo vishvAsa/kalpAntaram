@@ -61,6 +61,17 @@ father and to the grand-father.’
 केनानुज्ञातः । प्रकृतत्वात् पितामहेन । स्वयम् एव यद्य् उक्तं तत् समाचरेत् । किं पुनर् युक्तम् । वामपक्षात् तद्विवक्षाश्रयणं कथम् । त्रयाणाम् अधिकृतत्वात्, प्रेतभावं च गतानां पूजार्हत्वात् । श्राद्धं प्रत्यक्षार्चनम् अयुक्तम् । पितामहः स्याद् अथ वा जीवतो (?) ऽनर्चनीयत्वात् त्रयाणां यथा न नियमाद् अनधिकार एवं, जीवत्पितामहस्य श्राद्धदानेनेति होमान्तं वेत्य् उक्तम् । एतेन जीवत्प्रपितामहो ऽपि व्याख्यातो विज्ञेयः । समानत्वात् कारन्तस्येति (?) ।
 </details>
 
+<details><summary>भारुचिः (En - GPT 6.2 Sol.)</summary>
+
+This is similar to the earlier half-verse.
+
+कामं वा समनुज्ञातः स्वयम् एव समाचरेत् ॥ ३.२२२ ॥
+
+Or, if duly permitted, he may perform it himself at will.
+
+By whom is he permitted? By the grandfather, because he is the subject of the discussion. He may perform himself what has been stated. But what is appropriate? Since this is stated as an optional view, its intended scope must be considered. How? Because the three have eligibility, and those who have become deceased are worthy of worship, it is not appropriate for the grandfather to be worshipped directly in the śrāddha. Or, just as the three have no eligibility while living because they are not to be worshipped then, so it is for one whose grandfather lives in the matter of giving a śrāddha. Alternatively, as stated, the rite extends only to the fire offering. By this the case of one whose great-grandfather is alive is also to be understood as explained, because the reason is identical.
+</details>
+
 <details><summary>राघवानन्दः (मन्वर्थचन्द्रिका)</summary>
 
 श्राद्धंपितामहोद्देश्यकं । पितामहएवभुञ्जीत । समनुज्ञातः पितामहेन दत्तानुज्ञः स्वयंवृद्धप्रपितामहान्तानांदद्यात् । यस्य पितृप्रपितामहौ मृतौ सपित्रेपिण्डंनिधाय पितामहात्परंद्वाभ्यांदद्यादिति विष्णुवचनात् प्रपितामहतत्पितृभ्यांदद्यात् ।

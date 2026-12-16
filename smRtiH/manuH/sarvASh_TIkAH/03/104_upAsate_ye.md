@@ -57,6 +57,11 @@ the house of others, except when one has been invited; he should avoid ficklenes
 अयं (?) फलविधिः फलार्थवादो वा । अधुना तु विशेषार्थम् इदम् अस्योच्यते ।
 </details>
 
+<details><summary>भारुचिः (En - GPT 6.2 Sol.)</summary>
+
+This is an injunction specifying the fruit, or an explanatory statement about the fruit. A particular matter concerning this is now stated:
+</details>
+
 <details><summary>सर्वज्ञानारायणः (मन्वर्थनिबन्धः)</summary>
 
 उपासते आमन्त्रणं विनाऽतिथिधर्मेण ।

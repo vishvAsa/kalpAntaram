@@ -77,3 +77,8 @@ loan, does not repay it in due course, should be compelled to repay it, and shou
 
 अधमः ऋणे **अधर्मर्णः** । को ऽसौ । गृहीता । कस्य हेतोः । येनासौ तद् ऋणं सोपचयं प्रतिदेयं परिगृह्णाति, अशक्यसंशोध्यं बहुक्लेशं च । दाता तूत्तमर्णः । येनासौ सोपचयं प्रत्यादेयं ददाति । अतश् चोत्तम ऋणे दीयमाने भवति । एवं च सति कालेन द्विगुणीभूते अद्विगुणीभूते वा यदाधमर्णो याच्यमानस् तद्धर्नं न ददाति तदा तस्य सिद्ध्यर्थम् उत्तमर्णेन चोदितो राजा धनिकस्यार्थं दापयेद् अधमर्णाद् अधमर्णं वा । सामान्यो ऽयं व्यवहारनिर्देशः ॥ ८.४७ ॥
 </details>
+
+<details><summary>भारुचिः (En - GPT 6.2 Sol.)</summary>
+
+An *adhamarṇa* is one who is inferior in respect of a debt. Who is he? The recipient. Why? Because he accepts the debt to be returned with an increment, difficult to discharge and involving much hardship. The giver, however, is the *uttamarṇa* (superior in respect of the debt), because he gives what is to be taken back with an increment. Hence he is superior in relation to the debt being given. This being so, when after the passage of time the debt has doubled or has not doubled, and the debtor, though requested, does not give that wealth, the king, urged by the creditor for the accomplishment of that purpose, should obtain the creditor's wealth from the debtor or make the debtor pay it. This is a general statement of the procedure.
+</details>

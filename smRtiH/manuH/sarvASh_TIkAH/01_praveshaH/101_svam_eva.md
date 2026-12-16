@@ -45,6 +45,19 @@ What the Brāhmaṇa eats as a guest in the house of others is really his own; i
 यथा नृपवत् क्रियया स्वं भुज्यते एव मनुः(नः) प्रकृत्यैव पित्रादिषु ब्राह्मणो भुङ्क्ते ऽतिथित्वेन विवाहादिषु चावष्टभ्यैव प्रतिगृह्णाति दानक्रियांश् चोपदिशन् न स्वामिवद् दापयति तत्प्रयुक्तत्वाच् च दापयन् ददातीत्य् उच्यते गुणतः एभिः करणैः "स्वम् एव ब्राह्मणो भुङ्क्ते स्वं वस्ते स्वं ददाति च" इत्युक्तिश् च पूर्वश्लोक उपशब्दलो(लक्षणो)पन्यासशब्दार्थ-व्यवस्थाहेतोः । एवं व्यवस्थिते मा (आ)नृशंस्यात् ब्राह्मणस्य साङ्गोपनिषद्वेदशास्त्राध्येतुस् तद्विज्ञातुश् चाधिकारपुरुषानुशासनाधिकृतस्य शास्त्रेण भुञ्जते हीतरे जनाः । शास्त्रचोदितानुष्ठानफलं दृष्टम् अदृष्टं च यदा हीत्थम्भूतो वक्ताधिकृतशास्त्रेण यथाधिकारम् अर्थिभ्यो नानुब्रूयात् ग्रन्थम् अर्थं च । स्यात् (?) । तथा च श्रुतिः "यो ह वै विद्यामेधीत्य् आर्थिनौ स प्रदद्यात् स कार्यहान्यात् स श्रेयसा द्वारम् आवृणुयाद् अध्यापयेन् महद् एतद् यशस् स्ववाचो विकारयत् कवयो वदन्त्य् अस्मिन् योगे सर्वम् इदं प्रतिष्ठितम् । य एवं विदुर् अमृतास् ते भवन्ति" इति । सर्वथैव तत्प्रकरणसामर्थ्याद् ब्राह्मणस्तुतिपरम् एव वेदितव्यम् । यतश् चैत्द् आह (?) ।
 </details>
 
+<details><summary>भारुचिः (En - GPT 6.2 Sol.)</summary>
+
+Just as a king, by reason of his function, is said to enjoy what is his own, so the Brāhmaṇa, on account of his position, eats in the capacity of a guest at ancestral rites and other occasions [uncertain opening reading]. At marriages and the like he receives on the basis of that entitlement. And in prescribing acts of giving he does not cause the gift to be made as its owner would. Because the donor is prompted by his instruction, he who causes a gift to be given is figuratively said to give it. For these reasons the statement “The Brāhmaṇa eats what is his own, wears what is his own and gives what is his own” is made to establish the secondary meaning of the expression in the preceding verse.
+
+This being established, “through the kindness of the Brāhmaṇa”: through the kindness of the Brāhmaṇa who has studied the Vedic treatise with its ancillary disciplines and Upaniṣads, who knows its meaning and is authorized by the treatise to instruct persons possessing entitlement, other people enjoy [the results]. That is, the visible and invisible fruit of the performance of what is enjoined by the treatise. For if a speaker of such a kind, authorized by the treatise, did not expound the text and its meaning to seekers according to their entitlement, [the result would not come about; the construction is incomplete]. Accordingly the Śruti says [damaged quotation]:
+
+यो ह वै विद्यामेधीत्यर्थिनौ स प्रदद्यात् स कार्यहान्यात् स श्रेयसा द्वारमावृणुयादध्यापयेन्महदेतद्यशः स्ववाचो विकारयत्कवयो वदन्त्यस्मिन्योगे सर्वमिदं प्रतिष्ठितम् । य एवं विदुरमृतास्ते भवन्ति ।
+
+“He should impart knowledge to the two seekers [opening uncertain]; [damaged: concerning failure in one's duty and opening or closing the door to the good]. He should teach. This is great fame, [damaged: concerning the use of one's speech], the wise declare. In this connection all this is established. Those who know thus become immortal.”
+
+In every way, from the force of the section, this must be understood as intended solely to praise the Brāhmaṇa. And in consequence he says:
+</details>
+
 <details><summary>सर्वज्ञानारायणः (मन्वर्थनिबन्धः)</summary>
 
 स्वमेवेति । क्षत्रियादेर्यत्स्वार्जितमपि भुङ्क्त आच्छादयति ददाति च तद्ब्राह्मणस्वमेव । अतस्तद्भोगोपभोक्तृत्वात्तस्यासौ भेष्यैव प्रेष्यो भृत्यःभृत्यैवेत्यतआह आनृशंस्यादिति । ब्राह्मणस्य करुणया प्राणिनां-स्वेच्छया भोग्यत्वंधनरस्य विसृष्टवान् मुख्याप्रभुतेत्यर्थः ।

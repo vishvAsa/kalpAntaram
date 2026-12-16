@@ -38,6 +38,11 @@ This some people call ‘Agni’; others, ‘Manu-Prajāpati’; others, ‘Indr
 एवम् इदं सर्वदेवताधिकारेषु व्यवस्थितं ब्रह्म अग्न्यादिदेवतोपासको ऽपि प्राप्नोतीति । तथा चाग्निरहस्य ब्राह्मणं वाजसनेयिकं "तम् एतम् अग्निर् इत्य् अध्वर्यव उपासते" इत्य् एवमादि एतत् काण्डिकान्ते च स्फुटम् एव दर्शयत्य् एतम् अर्थम्, "तं यथा यथोपासते तद् एव भवति तद् वैनान् भूत्वावति । तस्माद् एतम् एवम्वि[त्] सर्वैर् एवैतैर् उपासीत" इत्य् एवमादि । यतश् च ॥ १२.१२३ ॥
 </details>
 
+<details><summary>भारुचिः (En - GPT 6.2 Sol.)</summary>
+
+Thus this Brahman, established in the spheres of all deities, is attained even by a worshipper of the deities Agni and the rest. Accordingly the Agnirahasya Brāhmaṇa of the Vājasaneyins says, तम् एतम् अग्निर् इत्य् अध्वर्यव उपासते (“The Adhvaryus meditate upon this one as Agni”), and so forth. At the end of this passage it shows this meaning quite clearly: तं यथा यथोपासते तद् एव भवति तद् वैनान् भूत्वावति । तस्माद् एतम् एवंवित् सर्वैर् एवैतैर् उपासीत (“In whatever manner they meditate upon him, he becomes precisely that; having become that, he protects them. Therefore one who knows him thus should meditate upon him through all these”), and so forth. And because:
+</details>
+
 <details><summary>मानवार्यभाष्यम्</summary>
 
 पदा०-(अष्टौ, त्रसरेणवः) आठ त्रसरेणु के (परिमाणतः) परिमाण के बराबर (एका, लिक्षा) एक "लिक्षा" (विज्ञेया) जाननी चाहिये (ताः, तिस्रः, राजसर्षपः) उन तीन लिक्षाओं के बराबर एक "राजसर्षप=राई" (ते, त्रयः) तीन राई के बराबर (गौरसर्षपः) एक "गौरसरसों" जाननी चाहिये ॥

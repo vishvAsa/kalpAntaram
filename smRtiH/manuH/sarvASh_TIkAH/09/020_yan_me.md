@@ -91,3 +91,8 @@ See Comparative notes for [Verse 9.19].
 
 कस्मिंश्चित् किल कर्मणि यजमान इदम् आह- यद्य् अपि मे माता परपुरुषलोभा व्यभिचारिणी भवेत् तथापि तद् रेतः पितैव मे वृङ्क्ता[म् इति । अस्य]इतन् निदर्शनम्- वेदे ऽपि च स्वभावव्यभिचारित्वं स्त्रीणां दृश्यते । ततस् तत्संरक्षणार्थम् अयं वैदिको निगम उदाहृतः ॥ ९.२० ॥
 </details>
+
+<details><summary>भारुचिः (En - GPT 6.2 Sol.)</summary>
+
+In a certain rite, it is said, the sacrificer says this: Even if my mother should have been unfaithful out of desire for another man, nevertheless may my father alone appropriate that seed of mine. This is an illustration of it: even in the Veda the natural disposition of women towards transgression is seen. Therefore this Vedic passage is cited for the sake of protecting them.
+</details>

@@ -49,3 +49,14 @@ See Comparative notes for [Verse 9.221].
 
 > **तयोर् नित्यं प्रतीघाते नृपतिर् यत्नवान् भवेत्  ॥ ९.२२२ ॥**
 </details>
+
+<details><summary>भारुचिः (En - GPT 6.2 Sol.)</summary>
+
+Therefore—
+
+तयोर् नित्यं प्रतीघाते नृपतिर् यत्नवान् भवेत् ॥ ९.२२२ ॥
+
+The king should always be diligent in preventing the two.
+
+Now the following is stated for showing the distinction between gambling and wagering on contests.
+</details>

@@ -66,3 +66,8 @@ See Comparative notes for [Verse 8.379].
 
 **न जात्व्** इति । सर्वपापकारिणम् अपि ब्राह्मणं कदाचिद् अपि न हन्यात् । अपि सर्वधनसंयुक्तम् अक्षतशरीरं राष्ट्रान् निर्वासयेत् ॥ ८.३८० ॥
 </details>
+
+<details><summary>भारुचिः (En - GPT 6.2 Sol.)</summary>
+
+The following is its explanatory statement.
+</details>

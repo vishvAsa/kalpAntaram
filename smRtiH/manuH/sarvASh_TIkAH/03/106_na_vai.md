@@ -66,6 +66,17 @@ vegetables,—these he shall not eat if they have not been offered to the guest.
 यथोक्तविशेषणम् । एवम् ।
 </details>
 
+<details><summary>भारुचिः (En - GPT 6.2 Sol.)</summary>
+
+To induce performance of this matter, the following explanatory praise is made in connection with an observable and an unseen benefit, on the basis of the natural character of the things concerned:
+
+धन्यं यशस्यम् आयुष्यं स्वर्ग्यं चातिथिभोजनम् ॥ ३.१०६ ॥
+
+Feeding a guest is conducive to wealth, fame, long life and heaven.
+
+The qualifications are as stated. Thus:
+</details>
+
 <details><summary>सर्वज्ञानारायणः (मन्वर्थनिबन्धः)</summary>
 
 धन्यंधनहेतुः ।

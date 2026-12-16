@@ -70,3 +70,8 @@ save a Brāhmaṇa, or a cow, or for the sake of a woman or a child,—may confe
 
 बाह्याः प्रतिलोमा गृह्यन्ते । अनुपस्कृतो धनेनापरिक्रीतः । देहत्यागविशेषणम् इदम् । सिद्धिर् अधिकारस्यान्यजन्मनि सिद्धिर् इति कारणाद् उच्यते अधिकारसामर्थ्यात् । अथ वा व्यवहितैव स्वर्गप्राप्तिः । नियोगार्थम् इदं प्रायश्चित्तशास्त्रं प्रतिलोमानाम् एवेति केचित् कल्पयन्ति । अपरे तु दण्डापूपिकया सर्वेषाम् अविशेषेनेदम् इच्छन्ति । अस्य देहत्यागस्य प्रायश्चित्तार्थम् उपदेशाद् बाह्यानां पुरुषधर्मार्थम् इदम् उच्यते ॥ १०.६२ ॥
 </details>
+
+<details><summary>भारुचिः (En - GPT 6.2 Sol.)</summary>
+
+Those outside the varṇas means those born in reverse order. “Without compensation”: not bought with money. This is a qualification of giving up the body. Perfection is spoken of as the attainment of eligibility in another birth, owing to the force of the subject. Or the attainment of heaven at a later time. Some suppose this śāstra of expiation is for assigning a duty to those born in reverse order alone. Others wish it to be for all without distinction, by an a fortiori argument. Because this giving up of the body is taught for the sake of expiation, it is here stated as a personal duty for those outside the varṇas.
+</details>

@@ -60,3 +60,8 @@ See Comparative notes for [Verse 8.198].
 
 क्रयविक्रयाव् अस्वामिकृतौ निपात्याव् एव । तथा च स्वाम्य् एव धनभाक् स्यात् । न तु क्रेता विक्रेता वा धने स्वामी परितोषणीयः । इदानीम् अस्वामिसकाशात् क्रीतस्य दश[वर्ष]भोगाभिगमेन मा भूत् स्वत्वम् इति, यत इदम् आह — ॥ ८.१९८ ॥
 </details>
+
+<details><summary>भारुचिः (En - GPT 6.2 Sol.)</summary>
+
+A purchase and sale made by a non-owner are to be annulled. Accordingly the owner alone should receive the wealth, not the purchaser or seller; nor is the owner to be satisfied [by payment] in place of his wealth. Now, lest there be ownership of what was purchased from a non-owner through its acquisition by ten years of enjoyment, he says:
+</details>

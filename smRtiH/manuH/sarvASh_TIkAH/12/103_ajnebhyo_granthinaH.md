@@ -93,6 +93,11 @@ This verse is quoted in *Smṛtitattva* II (p. 73), which adds the following not
 ग्रन्थधारिणो **धारिणः** । पूर्वपदलोपो ऽत्र विज्ञेयः । यथा सत्यभामा भामा देवदत्तो दत्त इति । **धारिभ्यो ज्ञानिनः**- प्रयत्न[वि]शेषाद् अधिकतरफलभाजः । **ज्ञानिभ्यो** ऽध्यवसायिनः कर्मणाम् अनुष्ठातारः । यस्मात् ॥ १२.१०२–१०३ ॥
 </details>
 
+<details><summary>भारुचिः (En - GPT 6.2 Sol.)</summary>
+
+Those who retain are those who retain the text. The omission of the first member of the compound should be understood here, as Satyabhāmā is called Bhāmā and Devadatta is called Datta. Those who understand are superior to those who retain the text: owing to their greater effort they partake of a greater fruit. Superior to those who understand are those who carry it into practice, the performers of the acts. For:
+</details>
+
 <details><summary>मानवार्यभाष्यम्</summary>
 
 पदा०-(गोरक्षकान्, वाणिजिकान्, तथा, कारुकुशीलवान्) गोपालन करने वाले, वैश्य, लुहार तथा बढ़ई का काम करने

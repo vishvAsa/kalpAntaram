@@ -58,3 +58,8 @@ Body-born son, the other sons are entitled to only a fourth part of the share, i
 
 एवं च सति पुत्रांशदानम् अज्येष्ठत्वान् नास्ति ॥ ९.१३४ ॥
 </details>
+
+<details><summary>भारुचिः (En - GPT 6.2 Sol.)</summary>
+
+Thus, there is no giving of the preferential share of a son, because she is not senior.
+</details>

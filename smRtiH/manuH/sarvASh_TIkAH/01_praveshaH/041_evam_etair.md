@@ -46,6 +46,11 @@ In this manner was all this, movable and immovable, called into being, through t
 एवं च कर्मनिमित्तः संसारो त्रासितो(दर्शितो?) भवति । मरीच्यादिप्रजापतिसृष्टेर् अयम् उपसंहारार्थः श्लोकः ।
 </details>
 
+<details><summary>भारुचिः (En - GPT 6.2 Sol.)</summary>
+
+Thus transmigration is shown to have karma as its cause [darśito adopted from the variant]. This verse is intended to conclude the account of creation by the Prajāpatis Marīci and the others.
+</details>
+
 <details><summary>सर्वज्ञानारायणः (मन्वर्थनिबन्धः)</summary>
 
 एवमिति । मन्नियोगान्मज्ज्ञानोपदेशात् आत्मनस्तपोयोगात् यथाकर्मयादृगुत्पाद्यानां कर्म तदनुरूपेण ।

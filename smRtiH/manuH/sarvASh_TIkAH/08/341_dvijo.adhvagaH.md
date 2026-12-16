@@ -66,3 +66,8 @@ See Manu, 11.16-17.
 
 एवं च राजदण्डप्रतिषेदार्थो ऽयम् आरम्भो ऽर्थलक्षणे सति स्तेये, न तु चौर्याभ्यनुज्ञा । एतेनादोषः । शाकमत्स्यादिग्रहणं व्याख्यातम् ॥ ८.३४० ॥
 </details>
+
+<details><summary>भारुचिः (En - GPT 6.2 Sol.)</summary>
+
+Thus the purpose of undertaking this rule is to exclude punishment by the king even when the characteristics of theft are present, not to permit theft itself. The objection is thus removed. The taking of vegetables, fish and the like has been explained.
+</details>

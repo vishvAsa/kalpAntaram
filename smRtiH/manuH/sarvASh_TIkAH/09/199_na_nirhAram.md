@@ -47,3 +47,8 @@ the wife inherits from him she may use as she likes; but during his life-time, s
 
 **निर्हार**प्रतिषेधाच् चैतत् विज्ञायते यदि काचिद् ईशत्वात् तद्धनं निर्हरेत्, ततस् तत्पुनरादाय भ्रातृभिर् विभक्तव्यम् एव ॥ ९.१९९ ॥
 </details>
+
+<details><summary>भारुचिः (En - GPT 6.2 Sol.)</summary>
+
+And from the prohibition of removal it is understood that if some woman removes that wealth because of her being its mistress, then it must be taken back and divided by the brothers.
+</details>

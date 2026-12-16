@@ -61,6 +61,11 @@ This verse is quoted in *Yatidharmasaṅgraha* (p. 41).
 _क्षमयानया विगतरागद्वेषतया च मध्यस्थो भूत्वा, एवं च अयम्_,
 </details>
 
+<details><summary>भारुचिः (En - GPT 6.2 Sol.)</summary>
+
+When dear things belonging to him arise, even those not in accordance with dharma, and such things as obtaining pleasing alms, having relinquished his own merit as their cause, applying the yoga of meditation, the vision of ultimate truth, and setting aside his own dharma as their cause, and the person who procures them [reading uncertain]; similarly, in regard to what is not dear, having relinquished demerit, through the yoga of meditation he attains the highest Brahman. Having become impartial through this patience and through the disappearance of attachment and aversion, then he:
+</details>
+
 <details><summary>सर्वज्ञानारायणः (मन्वर्थनिबन्धः)</summary>
 
 प्रियेष्वित्येतेन ब्रह्मविद एतादृशी शक्तिर्यतः कर्माण्यपीच्छन् संचारयत्यतस्तस्यापिविप्रियं न कार्यमित्यत्र तात्पर्यम् ध्यानयोगेन ध्यानाभ्यासेन ब्रह्माभ्येति ।

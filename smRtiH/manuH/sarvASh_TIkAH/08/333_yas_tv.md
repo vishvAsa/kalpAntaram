@@ -94,3 +94,8 @@ This verse is quoted in *Vivādacintāmaṇi* (p. 140), which says the ‘fire�
 
 य एतानि सूत्रादीनि यथोक्तान्य् उपकॢप्तानि यथाकथंचिद् अवगुप्तान्य् अपि प्रसभं स्तेनयेत् तं राजा प्रसङ्गनिवृत्त्यर्थम् अल्पे महति वा शतम् अविशेषेण दण्डयेत् । अग्नेश् चादरार्थं पृथग्ग्रहणम् । अपि च सूत्रादौ गणे मूल्याद् द्विगुणो दम उच्यते । न चाग्नेः क्रयविक्रय्[औ, अथः तं शतं दण्ड्]अयेद् राजा यश् चाग्निं चोरयेद् गृहात् । भोगायोपकॢप्तानि- एतानि यथासंभवं भोगाभिमुखेषु यो ऽपहरेत् तस्याद्यो दण्डः, यश् च परिगृहीतो ऽग्निः तम् एव वा दौःशील्याद् उपहरेत् । साधनं वा स्रुक्स्रुवोलूखलमुसलाद्य् अग्न्यर्थत्वाद् अग्निशब्देनोच्यते गुणतः ॥ ८.३३२ ॥
 </details>
+
+<details><summary>भारुचिः (En - GPT 6.2 Sol.)</summary>
+
+One who forcibly steals these articles beginning with thread, as stated, even though they are guarded in some way, the king should fine a hundred without distinction, whether the quantity is small or great, to prevent the practice. Fire is mentioned separately for emphasis. Moreover, for the group of articles beginning with thread, a fine twice the value is stated; and fire is not bought or sold. Hence the king should fine a hundred one who steals fire from a house. “Prepared for enjoyment”: one who takes these as applicable when they are ready for use incurs the first fine. Or one who, out of misconduct, takes the fire itself which has been established. Or the implements, such as the sacrificial ladles, mortar and pestle, are figuratively called fire because they serve the purposes of the fire.
+</details>

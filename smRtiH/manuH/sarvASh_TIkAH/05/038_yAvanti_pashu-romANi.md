@@ -58,6 +58,11 @@ dwells in hell for as many days as there are hairs on the animal’s body.’
 न त्व् अयं दोषश् छागादीनां यज्ञवधे (?) यस्माद् –
 </details>
 
+<details><summary>भारुचिः (En - GPT 6.2 Sol.)</summary>
+
+But this fault does not arise in the killing of goats and the like at a sacrifice. For:
+</details>
+
 <details><summary>सर्वज्ञानारायणः (मन्वर्थनिबन्धः)</summary>
 
 तावत्कृत्वस्तावत्संख्यान्वारान् । वृथा उपाकरणादन्यत्र पशुघ्नः ।

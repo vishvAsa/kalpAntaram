@@ -90,6 +90,13 @@ kept over-night, with the exception of rice cooked in sugar, curds, molasses, or
 पुल्लिङ्गनिर्देशे ऽपि च सति मृगमहिषशब्दयोः पयःपानप्रतिषेधे प्रकरणात् स्त्रीविषयत्वं विज्ञेयम् । ज्ञातिनिर्देशो वा लिङ्गसङ्ख्ययोर् अविवक्षा । पाठान्तरे चास्मिंश् चोद्यानवकाश एव, "**आरण्यानां च सर्वासां मृगीणां महिषीर् विना**" इति । "**स्त्रीक्षिरं चैव वर्ज्यानि**" इत्य् अत्र **एव**शब्दात् सार्वत्रिको ऽस्य प्रतिषेधः । अज्ञानादिष्व् अपीति **सर्वशुक्तानि चेत्य्** अयम् उप(त्?)सर्गो ऽस्यापवादः ।
 </details>
 
+<details><summary>भारुचिः (En - GPT 6.2 Sol.)</summary>
+
+[Source editor's note: In the first half the commentary cites the variant sarvāsāṃ mṛgīṇāṃ mahiṣīr, in place of the masculine expressions.]
+
+Although the masculine forms of mṛga and mahiṣa are used, from the context of a prohibition on drinking milk their reference to females should be understood. Or it is a designation of the species, with no particular intention as to gender or number. With this alternative reading, there is no scope for the objection: आरण्यानां च सर्वासां मृगीणां महिषीर् विना, “of all wild female animals except female buffaloes.” In “women's milk too is to be avoided,” the particle eva indicates that its prohibition applies universally, even in circumstances of ignorance and so on. The subsequent statement “all fermented things” has the following exception.
+</details>
+
 <details><summary>सर्वज्ञानारायणः (मन्वर्थनिबन्धः)</summary>
 
 आरण्यानां मृगव्यतिरिक्तानामप्यरण्यजानाम् । तथा मृगाणां मृगजातीनां गवायादीनां संबन्धि पयः । स्त्रीक्षीरं मानुषीक्षीरम् । अत्र क्षीरप्रक्रमे पुनःक्षीरग्रहणमस्याः क्षीरमेवाभक्ष्यं न तु घृतादीतिदर्शयितुमितिकेचित् । शुक्तस्य पुनरुत्तराध्याये निषेधोद्ध्यादिप्रतिप्रसवार्थः ।

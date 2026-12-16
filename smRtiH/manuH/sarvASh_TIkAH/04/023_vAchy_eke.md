@@ -80,6 +80,19 @@ different sacrifice, the Daiva sacrifice; other Yogins have recourse to another 
 तस्माद् एवम् उपपन्नम् उक्तम् । **ज्ञानमूलां क्रियाम्** इत्य् अस्योदाहरणम् ।
 </details>
 
+<details><summary>भारुचिः (En - GPT 6.2 Sol.)</summary>
+
+The functions of the vital air and the organ of speech are characterized by mutual opposition. He shows this. When speech is active in recitation and the like, the employment of breath in it is observed. Because it is subordinate, it is called an offering. An offering involving [literal] destruction of oneself or entry into fire is not observed [uncertain]. Hence this is stated in a figurative sense: “some offer breath in speech.” The reverse, “and speech in breath constantly,” is to be explained in the same manner. He states the reason: “seeing in speech and breath.” By this scriptural meditation [they see] the imperishable accomplishment of the sacrifices for which they are eligible. Because the authority of the treatise cannot be doubted, this is the teaching of a rule of meditation, or it is intended as praise. It is an illustration of the preceding verse, “they offer in the fires of the senses,” and is to be understood in reference to the activities of all the senses and the vital airs, on either interpretation.
+
+Thus the Kauṣītaki Brāhmaṇa says [the source's first negative is inconsistent with the sense; restored]:
+
+यावद् वै पुरुषो भाष्यते न तावत् प्राणितुं शक्नोति, प्राणं तदा वाचि जुहोति; यावद् वै पुरुषः प्राणिति न तावद् भाषितुं शक्नोति, वाचं तदा प्राणेषु जुहोति; एते अनन्ते अमृते जुहोति जाग्रच् च स्वपंश् च सततं जुहोति; अथ या अन्या आहुतयो ऽन्तवत्यस् ताः कर्मयो भवन्ति; एवं ह स्मैतत् पूर्वे विद्वांसो ऽग्निहोत्रं न जुहुवां चक्रुः.
+
+“As long as a man speaks he cannot breathe; then he offers breath in speech. As long as he breathes he cannot speak; then he offers speech in the vital breaths. He offers these two limitless, immortal offerings, offering continually, waking and sleeping. But the other offerings have an end and belong to action [last expression uncertain]. Knowing this, the knowers of old did not offer the Agnihotra.”
+
+This is founded on revelation. How, indeed, are these rites so constant that even those not eligible for them worship in another manner, thinking that there is no cessation of them? This is praise of their performance. Or it is a rule of meditation concerning persons not eligible for those rites. Such an interpretation of Smṛti is proper, because in Śruti too [this is found].
+</details>
+
 <details><summary>सर्वज्ञानारायणः (मन्वर्थनिबन्धः)</summary>
 
 एकेतु प्राणायामंस्वाध्यायं च कुर्वन्तस्तान्संपादयन्तीत्याह वाच्येकेइति । वाचि प्राणं जुह्वतीतिस्वाध्यायोदर्शितः । स्वाध्यायकाले प्राणवृत्तेर्वाचि विलयात् । प्राणे वाचमिति प्राणायामः । तत्रवाग्वृत्तेः प्राणे विलयात् तथा तैत्तिरीयोपनिषत् । तद्यत्रैतदधीते वा भाषतेवावाचि तदा प्राणोभवतीति तथाच अथ यत्तूष्णींवा भवति स्वपिति वा प्राणे तदा वाग्भवतीति तथाएतद्धस्मवै तद्विद्वांस आहुरृषयः कावयेषाकिमर्थावयमध्येण्यामहे किमर्थावयंवेवक्ष्यामहे वाचिहि प्राणं जुहुमः प्राणे वाचमिति । अध्येष्यामहे यज्ञसंबन्धिशस्त्रस्तोत्रपाठान्करिष्यामैत्यर्थः । तथा कौषीतकिब्राह्मणम् । यावद्वै पुरुषःप्राणिति न तदाभाषते वाचं तदा प्राणे जुहोति यदा भाषते न तदा प्राणिति प्राणं तदा वाचि जुहोति तएते अनन्ते आहुती जाग्रत्स्वपंश्चजुहोत्यथवा अन्याआहुतयोन्वत्व्यस्ताः कर्ममय्योहि भवन्ति एवंहस्मवैसन्ततः पूर्वेविद्वांसोऽग्निहोत्रंजुहवाञ्चक्रुरिति । वाचि प्राणे चान्योन्यं होमाभ्यांपञ्चयज्ञनिर्वृत्तिंपश्यन्तः । अक्षयामनाशिफलाम् ।

@@ -91,3 +91,8 @@ above.—4.94.\]]
 
 नित्यानां हि कर्मणाम् आरब्धानां यथा कथम्चित् क्रियाप्रसिद्धौ तदारम्भाशङ्कायां काम्यकर्मार्थप्रतिषेधो ऽयं श्लोकद्वयेनानूद्यते । न्यायाद् एव हि काम्यानां विगुणानाम् अप्रवृत्तिः सिद्धा । एवं च न नित्यानाम् अयं प्रतिषेधः । नित्यत्वाद् एव । विगुणान्य् अपि नित्यानि फलाय चेति मीमांसकाः । इदम् अपरम् अग्निहोत्रप्रकरणाभिसंबन्धेनोच्यते ॥ ११.३९ ॥
 </details>
+
+<details><summary>भारुचिः (En - GPT 6.2 Sol.)</summary>
+
+For when obligatory rites have been commenced, and the rite must be accomplished somehow, in the apprehension that those [optional sacrifices] might also be commenced in that way, this prohibition for the sake of acts prompted by desire is restated in the two verses. For the non-performance of defective rites prompted by desire is established by reason alone. Thus this is not a prohibition of obligatory rites, precisely because of their obligatory nature. Even obligatory rites with defects lead to fruit, say the Mīmāṃsakas. This other matter is said in connection with the section on Agnihotra.
+</details>

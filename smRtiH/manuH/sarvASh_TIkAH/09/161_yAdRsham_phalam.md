@@ -67,3 +67,8 @@ This verse is quoted in *Vyavahāra-Bālambhaṭṭī*, (p. 701).
 
 अनेन लिङ्गेन सर्वे क्षेत्रजादयो ऽपुत्रस्य पुत्रकार्याणि कुर्युः, सर्वे च दायं गृह्णीयुः । कानीनादीनाम् अदायादत्वम् उक्तं पाक्षिकं तद् इति व्याख्यातम् ॥ ९.१६२ ॥
 </details>
+
+<details><summary>भारुचिः (En - GPT 6.2 Sol.)</summary>
+
+By this indication all the field-born sons and the rest should carry out the functions of a son for one without a son, and all should take the inheritance. It has been explained that what was stated concerning the lack of entitlement to inheritance of the son of the maiden and the rest applies in a particular case. [The commentary is numbered 9.162 in the transcript.]
+</details>

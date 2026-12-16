@@ -50,6 +50,11 @@ are spoken of as ‘*most excellent*.’
 **स्वस्ती**त्य् उत्कर्षस् तत्प्राप्त्यर्थम् अयं [**अयनम्**?] मार्गः पन्थाः । **इदम्** शास्त्रं कृतयेत् [कीर्तयेत्?] । न तदर्थानुष्ठानद्वारेण्**एदं** **निःश्रेयसं परम्** । निःश्रेयसार्थत्वान् नैश्रेयसं वा सतद्धितम् । को ऽयं निर्देशस् तदर्थविवक्षयाथ वा **स्वस्ती**त्य् अविनाशः । **अयनं** मार्गः । स्वस्त्यर्थम् अयनम् अनर्थोपरमस् तस्य साधनं **स्वत्ययनम्** । **निःश्रेयसम्** उत्कर्षो ऽभ्युदयो मोक्षाख्यशास्त्रं तदर्थं तच्छब्दं भवति । तद्धितप्रत्यये ऽप्य् (?) अयम् एवार्थः । इदानीम् अनन्तरश्लोकत्रयोपदिष्टार्थकारणं वक्ति । यस्मात्,
 </details>
 
+<details><summary>भारुचिः (En - GPT 6.2 Sol.)</summary>
+
+Svasti means prosperity; the path, the way for obtaining it, is its ayana [supplied]. This treatise is to be declared [kīrtayet conjectured]. This is the supreme highest good [the negative in the transcript is uncertain], through the performance of what it teaches. Or it is said to be directed towards the highest good (naiḥśreyasa), because it serves that purpose, with the appropriate secondary suffix. What is this expression? It is used with the intention of that purpose. Or alternatively, svasti is non-destruction and ayana means path. The path for the sake of well-being is the cessation of evil; that which serves as its means is a svastyayana. Niḥśreyasa is excellence, prosperity or liberation; the treatise is designated by that word on account of serving that purpose. Even if the secondary suffix is used, this very meaning applies. He now states the reason for the matter taught in the preceding three verses. Because:
+</details>
+
 <details><summary>सर्वज्ञानारायणः (मन्वर्थनिबन्धः)</summary>
 
 यथेदमिति । यथा येन श्लोकादिनिबन्धनप्रकारेण ।

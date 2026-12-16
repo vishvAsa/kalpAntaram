@@ -70,6 +70,11 @@ which is full of living beings, very dry, burnt by fire, where disagreeable and 
 यस्मात्,
 </details>
 
+<details><summary>भारुचिः (En - GPT 6.2 Sol.)</summary>
+
+Because:
+</details>
+
 <details><summary>सर्वज्ञानारायणः (मन्वर्थनिबन्धः)</summary>
 
 विविक्तमेकान्तम् । उपलेपयेत् मृद्गोमयादिना दक्षिणाप्रवणमुपपादयेत् संपादयेत् ।

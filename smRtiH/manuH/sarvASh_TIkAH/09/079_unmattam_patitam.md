@@ -62,6 +62,11 @@ See Comparative notes for [Verse 9.77].
 अत्र निमित्ते ऽत्याग एव तस्याः ॥ ९.७९ ॥
 </details>
 
+<details><summary>भारुचिः (En - GPT 6.2 Sol.)</summary>
+
+On this ground there is indeed no abandonment of her.
+</details>
+
 <details><summary>मानवार्यभाष्यम्</summary>
 
 पदा०-( ताम्रायः, कांस्यरैयानां ) तांबा, लोहा, कांसा, पीतल ( त्रपुणः, सीसकस्य, च ) गंग और सीसे के पात्रों ( शौचं ) शुद्धि ( यथार्हं ) जिससे जो उचित हां ( क्षाराम्लोदक वारिभिः, कर्तव्यं ) खार=खट्टे पानी तथा केवल पानी करनी चाहिये ॥

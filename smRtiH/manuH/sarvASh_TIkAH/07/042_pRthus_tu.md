@@ -66,3 +66,8 @@ This verse is quoted in *Vīramitrodaya* (Rājanīti, p. 120).
 
 त्रिभिः शॢओकैर् विनयस्य प्रत्यक्षफलतां वेनादिदृष्टान्तैर् दर्शयति विनयाधानप्ररोचनाय ॥ ७.४२ ॥
 </details>
+
+<details><summary>भारुचिः (En - GPT 6.2 Sol.)</summary>
+
+By three verses, with illustrations beginning with Vena, he shows that discipline has a visible fruit, in order to induce the acquisition of discipline.
+</details>

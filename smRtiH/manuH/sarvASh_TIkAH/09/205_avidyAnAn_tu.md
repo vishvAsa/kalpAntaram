@@ -71,3 +71,8 @@ See Comparative notes for [Verse 9.204].
 
 ईहातः चेष्टातः कृष्यादित इत्य् अर्थः । सर्वे चेच् चेष्टन्ते समस् तत्र विभागः स्यात्, न तु गुणापेक्षः कश्चिद् विभागकल्प आश्रयितव्यः ॥ ९.२०५ ॥
 </details>
+
+<details><summary>भारुचिः (En - GPT 6.2 Sol.)</summary>
+
+“From effort” means from activity, from agriculture and the like. If all exert themselves, the division there shall be equal; no procedure of division dependent on qualities is to be adopted.
+</details>

@@ -56,6 +56,11 @@ his imparting the Veda.’—‘Therefore the learned expounder of the Veda is n
 इयं यया (?) मातापितृनिन्दयाचार्यस्तुतिः प्रकरणसामर्थ्याद् वेदितव्या इयं चा [१ अक्ष् उन्च्लेअर्] अव्यवहिता (?) ।
 </details>
 
+<details><summary>भारुचिः (En - GPT 6.2 Sol.)</summary>
+
+This is to be understood, from the force of the context, as praise of the ācārya by disparagement of [the merely generative function of] the mother and father. And it is immediately connected [the last expression is damaged].
+</details>
+
 <details><summary>सर्वज्ञानारायणः (मन्वर्थनिबन्धः)</summary>
 
 कामसिद्धेरपि तत्रोद्देशात् कामादित्युक्तम् । संभूतिंजन्ममात्रम् ।

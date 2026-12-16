@@ -43,6 +43,11 @@ By means of this practice and meditation, he obtains the highest good—called �
 तर्ह्य् अस्य ब्राह्मणोपदिष्टविध्यनुष्ठानं श्रेयः प्राप्त्युपायभूतम् इदम् आह –
 </details>
 
+<details><summary>भारुचिः (En - GPT 6.2 Sol.)</summary>
+
+Now he states that the performance of the rules taught for the Brāhmaṇa is a means of attaining the highest good.
+</details>
+
 <details><summary>सर्वज्ञानारायणः (मन्वर्थनिबन्धः)</summary>
 
 विविक्ते शुद्धस्थाने । आत्मनोहितं आत्मनोहितसाधनम् । श्रेयोब्रह्म ।

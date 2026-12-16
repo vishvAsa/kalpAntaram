@@ -136,6 +136,18 @@ Kausumbha, Nālamastaka*, and leek,—among vegetables, these are not eatable.�
 इति वचनात् "द्विजातिमुख्यवृत्तीनाम्" [म्ध् ३.२८६] इति वचनात् ब्राह्मणाधिकार एव । पूर्वस्मिन्न् अभोज्यान्नप्रकरणे विशेषतो वा ब्राह्मणानाम् । इह तु **द्विजानाम्** इति वचनाद् वर्णत्रयाधिकार एवं च प्रकरणे भेदो युक्त इति । **अमेध्यप्रभवानि** च माषादीनि ।
 </details>
 
+<details><summary>भारुचिः (En - GPT 6.2 Sol.)</summary>
+
+Kavaka: katyuḍuka [the gloss is corrupt; a kind of fungus is meant]. “Inedible for the twice-born”: the reference to the twice-born is for the exclusion of Śūdras. He will conclude this section likewise, saying that the edible and inedible things for the twice-born have been stated completely. In the former section on unsuitable food taught in the fourth chapter, the Brāhmaṇa was mentioned:
+
+नाश्रोत्रियतते यज्ञे ग्रामयाजिहुत तथा ।  
+स्त्रिया क्लीबेन च हुते भुञ्जीत ब्राह्मणः क्वचित् ॥
+
+A Brāhmaṇa should never eat at a sacrifice performed by one not learned in the Veda, or where a village priest, a woman or an impotent man has made the offering (4.205). [The first line is corrupt; the meaning follows the commentary.]
+
+Because of that statement and the statement about the livelihoods of the foremost among the twice-born (3.286), the eligibility there is that of the Brāhmaṇa alone, or the former section on unsuitable food particularly concerns Brāhmaṇas. Here, however, from the words “of the twice-born,” all three varṇas are eligible. Thus the distinction between the two sections is justified. Things arising from impurity include māṣa and the like [the intended qualification of māṣa is uncertain].
+</details>
+
 <details><summary>विश्वास-टिप्पनी</summary>
 
 **गाजरं न॥**

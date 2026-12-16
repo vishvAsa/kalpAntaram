@@ -81,3 +81,8 @@ See Comparative notes for [Verse 8.290].
 
 कुशले प्राजके प्रा[जक एव दण्ड्यः । युग्यस्था]स् तु युग्यस्वामिप्रभृतिर्, यानास्वामिनो ऽपि सन्तः, अकुशले सति प्रत्येकं शतं शतं दण्ड्या भवेयुः । येन [प्राजको] ऽनाप्तः युग्यस्वामिनां देशान्तरा[दिगमनाय प्र]युक्तः, नान्यथा । शतं दण्डत्वं चाविवक्षितम् इति कृतव्याख्यानम् एतत् ॥ ८.२९३ ॥
 </details>
+
+<details><summary>भारुचिः (En - GPT 6.2 Sol.)</summary>
+
+When the driver is skilled, the driver himself is liable. But those in the vehicle, the owners of the draught animals and the rest, even though they do not own the vehicle, are each liable to a fine of a hundred when the driver is unskilled. For the incompetent driver has been employed by the owners of the draught animals to go to another district and the like, not otherwise. That the fine of a hundred is not intended restrictively has been explained.
+</details>

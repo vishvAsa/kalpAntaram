@@ -59,6 +59,11 @@ faith save their forefathers from the most terrible hell; he who performs the Ś
 श्राधाङ्गीकरणार्थो ऽयं यत्नः । एवं सति **यद् यद् ददातीत्य्** अनेनादरवचनेन पूर्वशास्त्राविरोधः श्राद्धस्तुतिपरत्वाद् अस्योपदेशसामर्थ्याद् विज्ञेयः ।
 </details>
 
+<details><summary>भारुचिः (En - GPT 6.2 Sol.)</summary>
+
+This effort of instruction is intended to make faith an auxiliary of the rite. This being so, from the expression of regard, “whatever he gives,” there is no contradiction with the previous teaching; this is to be understood from the force of the instruction, which is praise of the śrāddha.
+</details>
+
 <details><summary>सर्वज्ञानारायणः (मन्वर्थनिबन्धः)</summary>
 
 यद्यद्द्रमवस्त्राद्यपि ददाति मघात्रयोदश्यामेव । विधिवत् सम्यग्विधिना आनन्त्यमतिकालस्थायि अक्षयमनल्पतांगतम् ।

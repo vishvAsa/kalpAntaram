@@ -17,3 +17,8 @@ title = "196 ब्राह्म-दैवार्ष-गान्धर्�
 
 एतेषु पञ्चधेषु (?) भर्तुर् धनम् अभ्यनुज्ञायते ॥ ९.१९६ ॥
 </details>
+
+<details><summary>भारुचिः (En - GPT 6.2 Sol.)</summary>
+
+In these five forms the wealth is allowed to the husband.
+</details>

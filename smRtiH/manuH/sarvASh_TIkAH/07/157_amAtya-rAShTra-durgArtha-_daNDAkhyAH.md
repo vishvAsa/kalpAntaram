@@ -51,3 +51,8 @@ See Comparative notes for [Verse 7.155].
 
 इमा **अमात्यपुरराष्ट्रकोशदण्डाख्याः पञ्चापराः प्रत्येकं** द्वादशस्ववस्थिताः । एवं च द्वादशराजप्रकृतयः षष्टिर् अमात्यादिप्रकृतयः इति **संक्षेपेण द्विसप्ततिः** ॥ ७.१५७ ॥
 </details>
+
+<details><summary>भारुचिः (En - GPT 6.2 Sol.)</summary>
+
+These five further constituents, called minister, city, territory, treasury and army, exist in each of the twelve. Thus twelve royal constituents and sixty constituents beginning with ministers make seventy-two in brief.
+</details>

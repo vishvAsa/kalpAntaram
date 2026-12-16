@@ -82,3 +82,8 @@ may take grains from a non-Brāhmaṇa, and if accused of it, he should rightly 
 
 अयं च प्रतिषेधविषयाद् अक्षत्रियाद् राज्ञः, क्षत्रियाद् अपि वा, अलुब्धाच् छास्त्रवर्तिनः सकाशाद् अयं प्रतिग्रहो विज्ञेयः । उपाध्यायस् त्व् आह- क्षत्रियाद् एव राज्ञः [प्रतिग्रहः] प्राथमकल्पको ऽयम् । **कुप्यं** काष्ठमयं शय्यासनाद्य् असारम् । **धनं वा** गोहिरण्यादि याच्यम्, द्रव्यस्यायोगे क्षुदवसन्नात्मकालत्रापत्यधर्मतन्त्रेण ॥ १०.११३ ॥
 </details>
+
+<details><summary>भारुचिः (En - GPT 6.2 Sol.)</summary>
+
+And this acceptance is to be understood from a king outside the scope of the prohibition, even a non-Kṣatriya king or a Kṣatriya, not greedy and following the śāstra. But the teacher says: this is the first alternative, acceptance from a Kṣatriya king alone. Household goods are wooden beds, seats and the like of little value; or wealth, cows, gold and the like, is to be sought, where property is lacking, when the person himself, his wife and offspring are overcome by hunger and the continuity of dharma is endangered.
+</details>

@@ -58,3 +58,8 @@ is the *Niṣāda* or the *Pāraśava*.’
 
 यः शौद्र इति प्राग् अभिहितः । **यं ब्राह्मण** इति क्षत्रियवैश्ययोर् अपि प्रदर्शनार्थम् । तथा च पारशवग्रहणवान् स **पारयन्न् एव** जीवन्न् एव **शवः** । पुरुषार्थप्रयोजनविशिष्टकर्मणानभिसंबन्धित्वात् तस्य **पारशवः स्मृतः** ॥ ९.१७८ ॥
 </details>
+
+<details><summary>भारुचिः (En - GPT 6.2 Sol.)</summary>
+
+He who was previously designated śaudra. The mention “whom a Brahmin” is also illustrative of Kṣatriyas and Vaiśyas. Thus the one to whom the designation pāraśava applies is, while surviving, even while living, a corpse. Because he is not connected with particular rites having the purposes of human life as their aim, he is called pāraśava.
+</details>

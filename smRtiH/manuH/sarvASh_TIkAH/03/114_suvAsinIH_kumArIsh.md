@@ -94,6 +94,11 @@ relations, paternal and maternal, and also persons seeking for food, he shall fe
 तस्यायं नियमव्यतिक्रमदोषः स्मर्यते । तथा च निन्दावचनम् इदम् ।
 </details>
 
+<details><summary>भारुचिः (En - GPT 6.2 Sol.)</summary>
+
+When those newly married women and the others desire food, they are fed immediately afterwards. When they do not desire it, or in their absence, the boys and the others may eat as they wish.
+</details>
+
 <details><summary>सर्वज्ञानारायणः (मन्वर्थनिबन्धः)</summary>
 
 स्ववासिनी दत्ता वा स्त्री पितृगृहस्थास्वेषु ज्ञातिषु वसतीति । कुमाराः पञ्चवर्षन्यूनाः । अन्वगये । याज्ञवल्क्ये बालादीन्भोजयित्वातिथिभोजनोक्तेः । क्वचिदयद्वेत्येव पाठः ।

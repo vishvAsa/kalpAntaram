@@ -75,6 +75,11 @@ service of the Teacher, or by much wealth, or by knowledge (in exchange); there 
 ब्रह्मचारिपुत्रधर्मा ह्य् एते यावद्भाविनः, नोपनयनधर्माः ।
 </details>
 
+<details><summary>भारुचिः (En - GPT 6.2 Sol.)</summary>
+
+This verse is supplementary to the performance of the injunction of service toward the teacher and others. [Lacuna of four syllables.]
+</details>
+
 <details><summary>सर्वज्ञानारायणः (मन्वर्थनिबन्धः)</summary>
 
 यथावारि प्राप्नोति कुद्दालादिना खनन् अक्लेशेन तथा विद्यांशुश्रूषुः क्रमेणाधिगच्छतीति दृष्टान्तार्थः ।

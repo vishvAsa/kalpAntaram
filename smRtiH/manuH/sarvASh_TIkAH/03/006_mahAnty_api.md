@@ -80,6 +80,11 @@ for sacrificial performances; and one in which the Veda is unknown is to be avoi
 पर्युपसर्गपाठसामर्थ्याच् च न केवलं **स्त्रीसम्बन्धे**, भोजनादिष्व् अपि वर्जयेद् इति । तानि पुनः।
 </details>
 
+<details><summary>भारुचिः (En - GPT 6.2 Sol.)</summary>
+
+From the force of the prefix pari, they should be avoided not merely in marital connections but also in matters such as eating. These are:
+</details>
+
 <details><summary>राघवानन्दः (मन्वर्थचन्द्रिका)</summary>
 
 किंच भार्यामित्यनेन प्राप्तानि कन्योत्पादककुलानि वर्जनीयतयाह महान्तीतिद्वाभ्यां । धान्यतः धान्यादिभिः समृद्धानियुक्तानि । अविर्मेषः । स्त्रीसम्बन्धे स्त्रीकर्मकविवाहे ।  

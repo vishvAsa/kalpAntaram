@@ -55,3 +55,8 @@ See Comparative notes for [Verse 9.194].
 
 ऋज्वर्थः श्लोकः ॥ ९.१९५ ॥
 </details>
+
+<details><summary>भारुचिः (En - GPT 6.2 Sol.)</summary>
+
+The meaning of the verse is straightforward.
+</details>

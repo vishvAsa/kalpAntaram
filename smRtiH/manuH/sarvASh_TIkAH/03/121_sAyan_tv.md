@@ -134,6 +134,11 @@ Bali-offering should be made both morning and evening, even though the man himse
 वैश्वदेवं होमोपलक्षितं सायं प्रातर् विधीयते । गृहस्थस्य बलहरणं तु **पत्न्य्** एव सायं कुर्याद् अनग्निकम् अमन्त्रं च । लोके एवं बलिहरणं दृष्टम् । अपरस् तस्यारम्भप्रयोजनम् आह । कैश्चिद् गृहकारैः सायं प्रातर् वैश्वदेवम् आम्नातं यत इदं विधीयत इत्य् एवं च पञ्चमहायज्ञोक्ताच् छ्राद्धाद् तस्य मासिकस्य उपदिदिक्षयेदम् अधुनाह ।
 </details>
 
+<details><summary>भारुचिः (En - GPT 6.2 Sol.)</summary>
+
+The Vaiśvadeva, characterized by the oblation in fire, is prescribed evening and morning. But the householder's making of the bali offering in the evening should be performed by his wife herself, without fire and without mantras. Such making of the bali offering is observed in the world. Another states the purpose of undertaking this rule: the Vaiśvadeva evening and morning has been taught by certain Gṛhya authors, and therefore this is prescribed. Now, with the intention of teaching his monthly rite, distinct from the śrāddha mentioned among the five great sacrifices, he states the following:
+</details>
+
 <details><summary>सर्वज्ञानारायणः (मन्वर्थनिबन्धः)</summary>
 
 अत्र वैश्वदेवहोमेपत्याकृते नक्तंचरेभ्यैत्यैकस्मिन्बलौ दत्ते दैवसिकबल्यन्तरस्थाने पत्न्याअमन्त्रकैकबलिदानमुक्तम् । वैश्वदेवंहीति । वैश्वदेवं विश्वेदेवाः सर्वे देवाइन्द्रादयोविश्वेदेवान्तास्तेभ्यःकार्यं बलिकर्म सायंप्रातर्विधीयते न तु ब्रह्मयज्ञपितृयज्ञयोरिवास्यापि दिवैव क्रियाऽतःसायं पत्न्यैव नक्तंचरव्यतिरिक्तभूतयज्ञस्थाने देवतामनसोद्दिश्य कार्यमेतदित्यर्थः ।

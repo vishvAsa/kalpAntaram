@@ -56,6 +56,11 @@ described in Verse 22).”
 मन्वन्तराणां नामभिः सप्तानां स्मरणात् मन्त्राणां सप्ततोच्यते । मन्त्राणां देवनिन्दादीन्, ये च गणशः आख्यायन्ते वस्वादयः । एतांस् तु कर्मसिद्ध्यर्थम् असृजत् । तथोदकदानादिकर्मसिद्ध्यर्थम् ऋषि(ष्य)भिधानान् देवान् असृजत् ।
 </details>
 
+<details><summary>भारुचिः (En - GPT 6.2 Sol.)</summary>
+
+Since seven Manvantaras are remembered by their names, the number seven is stated of the Manus [reading manūn or manūnām conjectured for the corrupt mantrāṇām]. The gods [the following expression is corrupt], and those designated by groups, such as the Vasus, are meant. These were created for the accomplishment of rites. Similarly the gods or beings designated by the names of the seers were created for the accomplishment of rites such as the offering of water. [The syntax of the final sentence is uncertain.]
+</details>
+
 <details><summary>सर्वज्ञानारायणः (मन्वर्थनिबन्धः)</summary>
 
 एतैति । प्रजापतिःसर्गद्वारा परंपरया सप्तान्यान्प्रजापतीन् मनून्मनुनाम्नोऽसृजन् । सावर्णिमनुनाष्टमेन सह स्वायंभुवादन्ये स्वारोचिषादयः सप्तैत्यष्टमव्यवच्छेदार्थम् । तेनाऽन्येपि षण्मनवौपलक्ष्यन्ते । देवानिति । देवान् वस्वादीन् तेषांनिकायन् विमानानीति केचित् नितरांकायोयेषु तानि देवनिकायानि संघचारीणि विश्वादीनी त्यन्ये ।

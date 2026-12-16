@@ -73,3 +73,8 @@ undertaken.’
 
 धर्माधिकाराद् यस्य यत् प्रतिषिद्धं तत् तस्यैतस्याम् अवस्थायाम् अभ्यनुज्ञायते । यथा "ब्राह्मणस्यार्थेनाध्यापनम्" इत्य् एवमादिः पुत्रदा[रा]त्ययप्राप्तस्य स्थितौ । तथा च कृत्वोक्तं **दश जीवनहेतवः** इति । अपरे तु धृतिनिर्दिदृक्षया विद्यादीनां निर्देशं मन्यन्ते । यस्मान् न धृतिम् अन्तरेण विद्यादयो जीवनहेतवो भवन्ति । धृत्यनुगतास् त्व् एते जीवनाय पर्याप्ताः । अतः सर्वत्र धृतिः कर्तव्येति धृत्यर्थो ऽयम् उपदेशः ॥ १०.११६ ॥
 </details>
+
+<details><summary>भारुचिः (En - GPT 6.2 Sol.)</summary>
+
+From the subject of dharma, what is forbidden for a person is permitted for him in this condition, as in “teaching for wealth by a Brahmin” and the like, for the survival of one whose wife and children face destruction. And thus it was said, “ten means of livelihood.” Others think the mention of learning and the rest is with the intention of showing perseverance, since without perseverance learning and the rest do not become means of livelihood, but accompanied by perseverance they suffice for livelihood. Therefore perseverance is to be practised everywhere; this teaching is for the sake of perseverance.
+</details>

@@ -65,3 +65,12 @@ This verse is quoted in *Parāśaramādhava* (Vyavahāra, p. 396).
 
 **इति भारुचेः कृताव् अष्टमो ऽध्यायः ।**
 </details>
+
+<details><summary>भारुचिः (En - GPT 6.2 Sol.)</summary>
+
+This is a rule prescribing the fruit of the king's examining judicial matters in the manner stated, on the strength of the śāstra. Because of the common character of performing it, this is a conclusion of judicial procedure in respect of the earlier grounds of litigation, even though the four remaining heads of litigation, beginning with the duties of women and men, have not yet been concluded.
+
+इति भारुचेः कृताव् अष्टमो ऽध्यायः
+
+Thus ends the eighth chapter in the work of Bhāruci.
+</details>

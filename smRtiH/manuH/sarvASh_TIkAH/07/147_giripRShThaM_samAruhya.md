@@ -79,3 +79,8 @@ roof of his palace,—or in a forest, where there are no pillars, no windows and
 
 मन्त्र]पञ्चाङ्गं मन्त्र्येत् । तद् यथा कर्मणाम् आरम्भोपायः पुरुषद्रव्यसम्पद् देशकालविभागः विनिपातप्रतीकारः कार्यसिद्धिर् इति । तान् एकैकशः पृच्छेत् समस्तांश् च । हेतुभिः सर्वेषां मतिप्रविवेकं विद्यात् । अवाप्तार्थः कालं नातिपातयेन्, न च दीर्घमन्त्रः स्यात् । न च तेषां पक्षीयैर् मन्त्रं मन्त्रयेत् येषाम् अपकुर्यात् । गुप्तमन्त्रश् च स्यात् ॥ ७.१४७ ॥
 </details>
+
+<details><summary>भारुचिः (En - GPT 6.2 Sol.)</summary>
+
+He should deliberate on the five limbs of counsel, namely the means of commencing undertakings, the resources of men and materials, the distinction of place and time, the remedy of reverses, and the accomplishment of the undertaking. He should ask them individually and collectively; by their reasons he should know the distinctions in the understanding of all. Having obtained his purpose, he should not let the time pass, nor should his deliberations be lengthy. Nor should he deliberate with those belonging to the side of persons whom he would injure. He should keep his counsel secret.
+</details>

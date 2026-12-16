@@ -52,3 +52,8 @@ See Comparative notes for [Verse 7.45](http://www.wisdomlib.org/hinduism/book/ma
 
 दिवास्वप्नादिभ्यो ऽयं चतुष्को कष्टतर इति प्रसिद्धम् इतीदं व्याख्येयम् ॥ ७.५० ॥
 </details>
+
+<details><summary>भारुचिः (En - GPT 6.2 Sol.)</summary>
+
+This means that these four are more grievous than sleeping by day and the rest, as is well known.
+</details>

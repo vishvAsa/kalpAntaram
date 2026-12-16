@@ -64,3 +64,8 @@ See Comparative notes for [Verse 8.374].
 
 अनिच्छन्त्यां ब्राह्मण्याम् एवैतयोर् उभयदण्डः सामर्थ्याद् विज्ञेयः ॥ ८.३७४ ॥
 </details>
+
+<details><summary>भारुचिः (En - GPT 6.2 Sol.)</summary>
+
+The double punishment of these two is by implication to be understood to be in the case of an unwilling Brahmin woman alone.
+</details>

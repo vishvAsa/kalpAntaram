@@ -54,6 +54,11 @@ See Comparative notes for [Verse 10.6].
 निषादो नाम ब्राह्मणजातात् शूद्रात् प्रतिलोमो वेदितव्यह्, प्रतिलोमाधिकारसामर्थ्यात् । न तु ब्राह्मणजातः शूद्रायाम् । अनुलोमत्वात् । स निषादो ऽधिकृतायाम् एवायोगव्यां मार्गरवर्णं नाम्ना जनयति दासद्वितीयनामानम् । तस्य वृत्त्युपदेशः नौकर्मजीवनम् इति । **कैवर्तम् इति यं प्राहुस्** तृतीयेण नाम्ना **आर्यावर्तनिवासिनो** जानपदाः । आयोगवी पितृबाह्यतरा वेदितव्याः, निषादवत्, न तु शूद्रेण वैश्यायां जाता । तथा च दर्शयति ॥ १०.३४ ॥
 </details>
 
+<details><summary>भारुचिः (En - GPT 6.2 Sol.)</summary>
+
+The Niṣāda is to be understood as one born in reverse order from a Śūdra born of a Brahmin, owing to the governing subject of reverse order, not the one born from a Brahmin in a Śūdra woman, since he is born in proper order. That Niṣāda begets in the Āyogava woman who is the subject a varṇa named Mārgara, with the second name Dāśa. His livelihood is taught, “living by work with boats.” “Whom they call Kaivarta,” by a third name, the people dwelling in Āryāvarta. The Āyogavī is to be understood as more outside than her father, as in the case of the Niṣāda, not as one born from a Śūdra in a Vaiśya woman. And he shows this.
+</details>
+
 <details><summary>मानवार्यभाष्यम्</summary>
 
 सं०-अब संन्यास विधि का विधान करते हैं:-

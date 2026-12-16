@@ -55,3 +55,8 @@ when it is full of crops, and the king thereof is weak, while the attacking king
 
 प्रहृष्टपुष्टैः स्वकेवलकारणतः परस्य च विपरीते [सति] विगृह्य संधाय वा यायात् ॥ ७.१७१ ॥
 </details>
+
+<details><summary>भारुचिः (En - GPT 6.2 Sol.)</summary>
+
+When his own forces are cheerful and nourished and the causes on the other's side are the reverse, he should march after making war or peace. [The precise wording of the first clause is corrupt.]
+</details>

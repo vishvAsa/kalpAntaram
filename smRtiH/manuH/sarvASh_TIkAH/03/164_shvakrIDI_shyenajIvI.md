@@ -68,6 +68,11 @@ See Comparative notes for [Verse 3.150].
 **कन्यादूषको** वा चेत्य् उक्तम्, इतरस् त्व् अग्रेदिधिषुर् व्याख्यातः । **हिंस्रः** क्षुद्रजन्तुवधारभ्य(?) येन दूष्यते । अन्यस् तूक्त एव । **वृषलपुत्रः** अनुत्पन्नेतरभार्यापुत्रः शूद्रपुत्रतयोच्यते । **गणानां याजको** बहुयाज्ययाजकः लौकिकगणस्य वाचां (?) इत्यादिकर्मणा । "याजयन्ति च ये पूगान्" (म्ध् ३.१५१) इत्य् अत्र व्रात्ययाजको ऽभिहितः । लौकिकालौकिकगुणविभागेन वा द्विर्वचनम् अस्य । <u>अन्ये</u> **[१४१]** तु पुनरुक्तिभयाद् अन्यथा पठन्ति । "नृणां चैव व्येषकः (?)" इति । परिग्रहभृत्सामदीक्षाम् उदीक्षक इत्य् अर्थः । (?)
 </details>
 
+<details><summary>भारुचिः (En - GPT 6.2 Sol.)</summary>
+
+The violator of a maiden has been mentioned [uncertain], while the other, the agredidhiṣu, has been explained. A cruel man is one who is tainted by killing small creatures and the like [the beginning of the compound is corrupt]. The other has already been stated. A vṛṣalaputra is a son of a Śūdra woman so called when a son has not been born to another wife. One who officiates for groups is one who officiates for many sacrificers, in acts [the next words referring to a secular group are corrupt]. In “Those who officiate for associations” (3.151), the priest of Vrātyas was stated. Or the two statements are distinguished according to secular and non-secular qualifications. Others, fearing repetition, read differently, “नृणां चैव व्येषकः” [the word is corrupt], which they explain as a person who watches for the initiation of those receiving payment and maintaining dependants [the exact meaning is uncertain].
+</details>
+
 <details><summary>सर्वज्ञानारायणः (मन्वर्थनिबन्धः)</summary>
 
 श्वक्रीडी श्वभिः क्रीडन् । कन्यादूषकः कन्यायाअङ्गुल्यादिनाऽकन्यात्वापादकः । वृषलएव पुत्रोस्य सतु वृषलपुत्रः । गणानामनेकेषांक्रमेण ।

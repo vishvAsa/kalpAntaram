@@ -53,3 +53,8 @@ This verse is quoted in *Vīramitrodaya* (Rājanīti, p. 413), which explains �
 
 [**सर्वाः समुत्पन्नाह्** समीक्ष्य्]**आपदो भृशम्**, संयुक्तांश् च समस्तान् त्रीन् वा द्वौ वा वियुक्तांश् च प्रत्येकं **सर्वोपायान्** समादीन् **सृजेद्** विसृजेद् **बुधः** । न सहसा विषण्ण आसीतेत्य् अर्थः । स्वप्रकृतिभया[न्य् उप]क्षेपतस् तद् उपसंहरति ॥ ७.२१४ ॥
 </details>
+
+<details><summary>भारुचिः (En - GPT 6.2 Sol.)</summary>
+
+Having carefully examined all calamities that have arisen, the wise man should employ the means beginning with conciliation, combined, all of them or three or two, and separately, each one. He should not suddenly remain despondent: this is the meaning. Having introduced the dangers to his own constituent elements, he concludes it.
+</details>

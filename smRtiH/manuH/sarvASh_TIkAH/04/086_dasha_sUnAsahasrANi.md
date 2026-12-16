@@ -47,6 +47,11 @@ Manu.\]
 अक्षत्रियाद् राज्ञः प्रतिग्रहनिन्दैषा निवृत्त्यर्था । **दशसूनासमम्** इति परस्परस्य शुद्धता । तस्माद् यत्नाद् विज्ञेया राजनिन्दार्था वा । सूनाग्रहणं दशगुणोत्तरवृद्ध्यास्मिन्न् अपि पक्षे तेषाम् अपि निन्द्यतार्थसिद्धा । एवं सति
 </details>
 
+<details><summary>भारुचिः (En - GPT 6.2 Sol.)</summary>
+
+This is a censure of accepting gifts from a non-Kṣatriya king, for the sake of abstention. By “equal to ten slaughterhouses,” the relative [degree of impurity; transcript reads purity] of each is stated. Hence it is to be understood with care, or it is for the sake of censuring the king. Even on the view that mentioning slaughterhouses in this progressive tenfold increase concerns the king, the censurability of those others is established. Thus:
+</details>
+
 <details><summary>सर्वज्ञानारायणः (मन्वर्थनिबन्धः)</summary>
 
 दशसूनासहस्राणीत्युक्तार्थसङ्क्षेपः ।

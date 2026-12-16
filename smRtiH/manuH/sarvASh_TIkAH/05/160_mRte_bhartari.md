@@ -53,6 +53,11 @@ See Comparative notes for [Verse 5.154].
 एवम् एव प्रतिषेधं विदित्वापि –
 </details>
 
+<details><summary>भारुचिः (En - GPT 6.2 Sol.)</summary>
+
+Even having understood this prohibition, [if she does otherwise]:
+</details>
+
 <details><summary>सर्वज्ञानारायणः (मन्वर्थनिबन्धः)</summary>
 
 साध्वी मनसाप्यव्यभिचारिणी । अतः पुत्रेण विनाप्युत्तमलोकलाभान्न प्रजार्थमपि व्यभिचरेदित्यर्थः ।

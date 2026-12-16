@@ -89,6 +89,11 @@ head or his belly.’
 संहतोपदेशाद् असंहतयोर् अप्रतिषेधः । कण्डूयतेः प्रतिषेधात् स्पर्शनादिक्रियान्तराणाम् अप्रतिषेधः । आत्मग्रहणात् परस्य संहताभ्याम् अपि हस्ताभ्यां कण्डूयनाप्रतिषेधः । शिरोग्रहणाच् चान्यावयवकण्डूयनाप्रतिषेधः । संहताभ्याम् अप्य् आत्मनः न संस्पृशेद् एतद् उच्छिष्ट उपसंहतासंहताभ्याम् अपि पाणिभ्यां "न च स्नायाद् विना ततः" नित्यनैमित्तिकयोर् न तु दृष्टार्थेनानेन सामर्थ्याच् च । सर्वत्रैष (?) गुरुलघुभावो दर्शयितव्यः ।
 </details>
 
+<details><summary>भारुचिः (En - GPT 6.2 Sol.)</summary>
+
+Because joined hands are taught, there is no prohibition with respect to hands not joined. Since scratching is prohibited, other acts such as touching are not prohibited [by the first clause]. Because one's own head is mentioned, scratching another's head even with joined hands is not prohibited. Because the head is mentioned, scratching another limb of one's own with joined hands is not prohibited. He should not touch it when impure from eating, whether with joined or unjoined hands. “Nor bathe without it”: this concerns the obligatory bath and that performed on particular occasions, not the bath for a visible purpose, also by implication. Everywhere this relative gravity and lightness is to be shown.
+</details>
+
 <details><summary>सर्वज्ञानारायणः (मन्वर्थनिबन्धः)</summary>
 
 संहताभ्यांसंयुक्ताभ्यां एतच्छिरः । ततःशिरसोविना शिरोवर्जितांगैर्न स्नायादित्यर्थः । अशिरस्कंभवेत्स्नानंस्नानाशक्तौ तु कर्मणामित्यन्यत्रोक्तं ॥ तेनायंसशिरःस्नानशक्तविषयोनिषेधः ।

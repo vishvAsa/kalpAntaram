@@ -71,6 +71,11 @@ corpse being followed, purification comes after one day; in that of a Vaiśya on
 स्नानम् अनिस्(?)पयोघृतपाशनं च सर्वत्रापि कर्तव्यम् ।
 </details>
 
+<details><summary>भारुचिः (En - GPT 6.2 Sol.)</summary>
+
+Bathing, touching fire and consuming ghee are to be performed in every case [the reading of the list is slightly corrupt].
+</details>
+
 <details><summary>नन्दनः (नन्दिनी)</summary>
 
 अनुगम्यनीयमानेन शवेन सहगत्वा ।

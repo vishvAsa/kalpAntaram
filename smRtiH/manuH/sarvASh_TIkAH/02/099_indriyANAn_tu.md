@@ -56,6 +56,11 @@ roaming senses, it deprives him of his wisdom, and it is lost like the boat at s
 सर्वेन्द्रियसंयमस्तुत्यर्थो ऽयम् अर्थवादः प्रकरणसामर्थाद् विज्ञेयः । तत्संयमश् चोक्तप्रयोजन उपसंह्रियते । एवम् इन्द्रियसंयमात् प्रतिलब्धसमाधिर् ब्रह्मचारी ।
 </details>
 
+<details><summary>भारुचिः (En - GPT 6.2 Sol.)</summary>
+
+From the context this is to be understood as explanatory praise of the restraint of all the senses. That restraint, whose purpose has been stated, is summed up. Thus the student who has attained concentration by restraining the senses:
+</details>
+
 <details><summary>सर्वज्ञानारायणः (मन्वर्थनिबन्धः)</summary>
 
 क्षरति विषये सज्यते क्षरति प्रजासर्वाबहिः संबध्यते दृतेर्जलसेकार्थकृतस्य चर्मभाण्डस्य जलनिर्गमार्थंकृते अनेकसच्छिद्रधारारूपपादवतः एकेनापि पादेन यथासर्वजलसेकोभवतीत्यर्थः ।

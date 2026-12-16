@@ -71,6 +71,11 @@ carnivorous animals and others is pure.’
 आमस्य मांसस्य श्वाद्युच्छिष्टस्य शुचिवचनाद् अन्यस्योच्छिष्टस्योत्सर्ग एवं चण्डालादिसंस्पृष्टम् अपि द्रष्टव्यम् ।
 </details>
 
+<details><summary>भारुचिः (En - GPT 6.2 Sol.)</summary>
+
+By the declaration of the purity of raw flesh that is the leavings of dogs and the like, the general rule with regard to other leavings [is qualified]. Similarly, what has been touched by Caṇḍālas and the like should be understood.
+</details>
+
 <details><summary>सर्वज्ञानारायणः (मन्वर्थनिबन्धः)</summary>
 
 श्वभिर्हतस्य दन्ताघातादिना मृतस्य । क्रव्याद्भिर्व्याघ्राद्यैः । चाण्डालाद्यैर्हत्वा स्पृष्टस्य न तत्स्पर्शदोषः ।

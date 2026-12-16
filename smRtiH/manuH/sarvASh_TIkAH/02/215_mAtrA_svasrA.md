@@ -45,6 +45,11 @@ See Comparative notes for [Verse 2.213].
 एतस्माद् एव कारणात् दूरस्थः ।
 </details>
 
+<details><summary>भारुचिः (En - GPT 6.2 Sol.)</summary>
+
+For this very reason, while remaining at a distance:
+</details>
+
 <details><summary>सर्वज्ञानारायणः (मन्वर्थनिबन्धः)</summary>
 
 मात्रेत्यादौसहेत्यध्याहार्यम् । विविक्तासनएकान्तआसीनः ।

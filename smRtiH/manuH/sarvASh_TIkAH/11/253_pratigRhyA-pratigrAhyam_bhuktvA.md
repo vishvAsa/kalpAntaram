@@ -59,3 +59,8 @@ or food given by a person whose food should not be eaten, the means of removing 
 
 तरत्समन्दीयं प्रसिद्धम् ॥ ११.२५० ॥
 </details>
+
+<details><summary>भारुचिः (En - GPT 6.2 Sol.)</summary>
+
+The Taratsamandīya is well known.
+</details>

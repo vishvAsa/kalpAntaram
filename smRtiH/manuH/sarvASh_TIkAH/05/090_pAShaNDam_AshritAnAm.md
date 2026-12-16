@@ -154,6 +154,15 @@ See Comparative notes for [Verse 5.88].
 अत्र च व्यतिक्रमसाहचर्याद् उदकदानप्रतिषेधो यस्माद् अतः द्विजातिस्त्रीणाम् एतद् यथाप्रतिषेधं कल्पयितव्यम् । सुरापानव्यतिक्रमणम् अतश् चोदक्यालिङ्गं (?) पतितत्वाद् आसां विज्ञेयम् । ब्रह्महत्या सुवर्णस्तेयं च । तद् अपरस् त्व् आह – सत्य् अपि जात्यर्थाविशेषे "देवानाम् अश्नता हविः" (म्ध् ११.९५) इति लिङ्गात् पुंस एव ब्राह्मणस्य सुरापानप्रतिषेधो गम्यते नियमेन । स्त्रीणां तु क्षत्रियवैश्यवद् अनिषेध इत्य् अनेनाभिप्रायेण क्वचित् ब्राह्मणशब्दं पठन्ति (?) । एवं नियमपक्षे तद्व्यतिक्रमनिन्दैषा सर्वथा ज्ञेया । न तु पतितत्वेन । तथा च स्मृत्यन्तरम्- "सुरां मूल्येन मोहयित्वा ब्राह्मणीः कुलशीलचारित्रसम्पन्नाः शतचण्डीभिः (?) सह पाययेन् मात्रर्थम्" इति परिसङ्ख्या च । गौतमीये- "भ्रूणहनि हीनवणसेवायां स्त्री पतति" (ग्ध् २१.९) इत्य् अत्र चैतस्याम् विप्रतिपत्तौ निर्णये भगवन्तो भूमिदेवाः प्रमाणम् इति ।
 </details>
 
+<details><summary>भारुचिः (En - GPT 6.2 Sol.)</summary>
+
+Here too, from the association with acts of transgression, there is a prohibition of offering water; hence in the case of women of the twice-born varṇas this is to be construed according to the particular prohibitions. Transgression by drinking liquor and the indication relating to the menstruating woman are to be understood here from their condition of having fallen [the text is damaged]; likewise killing a Brāhmaṇa and stealing gold. Another says: even though the import of the species-designating word is common, from the indication “the one eating the oblation of the gods” (11.95), the specific prohibition on drinking liquor is understood to concern a male Brāhmaṇa. The women, like the Kṣatriya and Vaiśya, are not subject to that prohibition in the same way; with this intention the word Brāhmaṇa is read in certain places [reading uncertain]. Under the interpretation of a restriction, this is to be understood in any event as censure of transgression, not as declaring a state of having fallen. Accordingly another Smṛti states [the quotation is corrupt]:
+
+सुरां मूल्येन मोहयित्वा ब्राह्मणीः कुलशीलचारित्रसम्पन्नाः शतचण्डीभिः सह पाययेन् मात्रर्थम्.
+
+[Uncertain rendering:] Having procured liquor, one should cause Brāhmaṇa women endowed with good family, disposition and conduct to drink it, together with [a group whose designation is corrupt], for the stated purpose. And this is an exhaustive specification. In Gautama it is said, भ्रूणहनि हीनवर्णसेवायां स्त्री पतति, “A woman falls through killing a fetus and through association with an inferior varṇa” (Gautama Dharmasūtra 21.9). In determining this disagreement also, the venerable gods upon earth [learned Brāhmaṇas] are the authority.
+</details>
+
 <details><summary>सर्वज्ञानारायणः (मन्वर्थनिबन्धः)</summary>
 
 पाषण्ड्यं बौद्धादिदर्शनं तल्लिङ्गंवा आश्रितानां पुंसांस्त्रीणांचकामतश्चरन्तीनां सवर्णव्यभिचारिणीनामपि । गर्भद्रुहां गर्भनुत्पत्यर्थकृतौषधीनां । भर्तृद्रुहां भर्तृताडनादिकारिणीनां । सुरापीनामिति ब्राह्मणीविषयेणान्यदप्यन्यजातीयास्वपि महापातकमुपलक्ष्यते । वृथासंकरजातानामित्यादौ पुंल्लिङ्गमत्र च स्त्रीलिङ्गं योषितामितिपदं चाविवक्षितार्थम् ।

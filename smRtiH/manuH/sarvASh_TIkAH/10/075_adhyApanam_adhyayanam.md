@@ -54,3 +54,8 @@ See Comparative notes for [Verse 10.74].
 
 विध्यर्थम् एषाम् इहोपदेशः । प्रथमे ऽध्याये शास्त्रस्तुत्यर्थ उक्तः । अथ तु विधिर् एषां पूर्वशास्त्राद् एव विज्ञातुं शक्यस्, तत आपत्प्रकरणार्थम् एषाम् इहोपदेशो विज्ञेयः । इदानीं वर्गद्वयप्रविभागो दृष्टादृष्टार्थत्वाद् एषां प्रतिक्रियते ॥ १०.७५ ॥
 </details>
+
+<details><summary>भारुचिः (En - GPT 6.2 Sol.)</summary>
+
+Their teaching here is for the purpose of injunction; in the first chapter they were stated for the praise of the śāstra. But if their injunction can be understood from the earlier śāstra itself, then their teaching here is to be understood for the sake of the section on distress. Now the division of these into two groups is made, owing to their visible and unseen purposes.
+</details>

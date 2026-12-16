@@ -82,6 +82,13 @@ trees, so does one knowing the Veda burn all the evil in one’s self.’
 **आ**न्दो? (**आ**शब्दो?) नखाग्रपदे नाभिसम्बन्धः । **ह**शब्द ऐतिह्यार्थः (?) । **एव**शब्दो ऽवधारणे । वाक्यार्थं ब्रूमः । **आ नखाग्रेभ्यः** एष **तपस् तप्यते** **यः स्वाध्यायम् अधीत** । वेदम् **[९०]** अभ्यस्यतीत्य् अर्थः । एवं हि श्रूयते स्वाध्यायप्रशंसाप्रकरणे- "यदि ह वा अप्य् अभ्यक्तो (?) ऽलङ्कृतः मुखे शयने शयानः स्वाध्यायम् अधीत आहैव स नखाग्रेभ्यः तपस् तप्यते । य एवं विद्वान् स्वाध्यायम् अधीते," "तस्मात् स्वाध्यायो ऽध्येतव्यः" इति । स एषो ऽपरेण प्रकारेण स्तुत्यतिशयो वेदितव्यः प्रकृतस्य वेदाभ्यासस्य । येन विदुर् इन्द्रियत्वान् नखाग्रेणान्नास्ति स तालदुख्खं (?) यः **स्रग्वी** । विप्रतिषिद्धा चरणेनापि वेदो ऽध्येतव्य इति स्तुतिपरम् एतन् न विध्युपदेशनिदर्शनार्थं चैतत् **स्रग्वि**ग्रहणं सर्वाध्ययनव्यतिक्रमाणां वेदितव्यम् । तथा च ब्राह्मणम् उदाहृतम् । "वेदः कृत्स्नो ऽधिगन्तव्यः" (म्ध् २.१६५) इत्य् अनेन साङ्गवेदाध्ययनानुपूर्वम् अर्थात् प्राप्तम् इदं नियम्यते –
 </details>
 
+<details><summary>भारुचिः (En - GPT 6.2 Sol.)</summary>
+
+The word ā is connected with the word “tips of the nails” [transcript damaged]. The particle ha conveys traditional report, and eva denotes restriction. We state the meaning of the sentence: the man who recites his own Veda, that is, practises the Veda, performs austerity right down to the tips of his nails. For the following is heard in the section praising recitation: “यदि ह वा अप्य् अभ्यक्तो ऽलङ्कृतः सुखे शयने शयानः स्वाध्यायम् अधीत आ हैव स नखाग्रेभ्यः तपस् तप्यते य एवं विद्वान् स्वाध्यायम् अधीते” — “Even if anointed, adorned and lying on a comfortable bed, one who recites his own Veda, who recites it knowing thus, performs austerity right down to the tips of his nails”; and “तस्मात् स्वाध्यायो ऽध्येतव्यः” — “Therefore one's Veda should be recited.” [Conjecturally read sukhe for mukhe.]
+
+This is to be understood as another emphatic commendation of the practice of the Veda which is the topic. [The next clause about the nails and physical discomfort is damaged.] The intention of the statement that the Veda should be studied even while engaging in a prohibited practice is commendation, not the giving of an injunction. The mention of wearing a garland illustrates all the transgressions connected with study. Accordingly the Brāhmaṇa has been cited. By the statement “The entire Veda must be acquired” (2.165), the order of study of the Veda with its auxiliaries has been implied. The following regulates this:
+</details>
+
 <details><summary>राघवानन्दः (मन्वर्थचन्द्रिका)</summary>
 
 सत्यंवद धर्मंचर स्वाध्यायान्माप्रमदः इत्यादिश्रुतिं ब्रह्मचारिप्रकरणगतांप्रमाणयति वेदेति । अभ्यसेच्छब्दतोऽर्थतश्चावर्तयेत् तप्स्यन्तमितुमिच्छन् तपःस्थाने वेदाध्ययनमेवकुर्यादिति ।

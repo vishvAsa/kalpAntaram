@@ -64,6 +64,11 @@ any caste.’
 अतिपातिनि कार्ये ऽन्तर्वेश्मादिष्व् असदृशो ऽपि साक्ष्यं कुर्यात् । तथा च सति —
 </details>
 
+<details><summary>भारुचिः (En - GPT 6.2 Sol.)</summary>
+
+In an urgent matter occurring inside a house and the like, even one of a different standing may give testimony. This being so:
+</details>
+
 <details><summary>मानवार्यभाष्यम्</summary>
 
 पदा०-(विनीतैः, आशुगैः, लक्षणान्वितैः) शिक्षित, शीघ्र गामी, शुभचिन्हों से युक्त (तु) और (वर्णरूपोपसम्पन्नैः) दर्शनीय रूप रङ्ग वाले घोड़ों वा बैलों पर (मृशं, प्रतोदेन, अतुदन्) बार २ कोड़ा वा बेंत से न मारते हुए (नित्यं, व्रजेत) नित्य गमन करे ॥  

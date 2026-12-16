@@ -107,6 +107,11 @@ upon the Fire.
 नैष्ठिकब्रह्मचर्यविध्यर्थाव् इमौ श्लोकौ ।
 </details>
 
+<details><summary>भारुचिः (En - GPT 6.2 Sol.)</summary>
+
+These two verses are intended to prescribe lifelong brahmacarya.
+</details>
+
 <details><summary>सर्वज्ञानारायणः (मन्वर्थनिबन्धः)</summary>
 
 स्थानंऊर्ध्वावस्थांननियतं । आसनमुपवेशनं नियमेन विहारोभ्रमणमित्येतैस्तपोविशेषग्रहणमभिप्रैति साधयेत्तपःसिद्धिंकुर्यात् ।

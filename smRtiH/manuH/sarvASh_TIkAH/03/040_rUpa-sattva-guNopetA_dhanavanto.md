@@ -65,6 +65,11 @@ See Comparative notes for [Verse 3.39].
 पदार्थस्वाभाव्यम् एतद् विवाहस्तुतये ऽनूद्यते तच् च शास्त्रं प्रत्यक्षं धर्म्याधर्म्यव्यवस्थाम् अनुवदतो नातिशङ्क्यम् ।
 </details>
 
+<details><summary>भारुचिः (En - GPT 6.2 Sol.)</summary>
+
+This natural character of the things concerned is restated for the praise of the marriages. And when the śāstra thus restates the division between what is in accordance with dharma and what is contrary to it as something directly established, it should not be doubted excessively.
+</details>
+
 <details><summary>सर्वज्ञानारायणः (मन्वर्थनिबन्धः)</summary>
 
 सत्त्वगुणाः सात्त्विकाधर्माज्ञानादयः । पर्याप्तभोगाः प्राप्तकृत्स्नभोगाः ।

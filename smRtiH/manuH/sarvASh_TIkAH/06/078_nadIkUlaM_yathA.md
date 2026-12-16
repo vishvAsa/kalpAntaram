@@ -52,6 +52,11 @@ This second alternative (of leaving the body voluntarily has been put forward in
 यस् तावद् घटमानकस् तस्य कर्मक्षयात् अपराधिनो देहत्यागः, यथा वृक्षस्याबुद्धिपूर्वः पातः । यः पुनर् अभ्याससामर्थ्यात् प्राणमनोनिग्रहस् तस्य निस्तीर्णोपधस्य पश्यप्रकृतेर् धर्मविशेषोपष्कृतात्मनो महायोगयुक्तदीकस्य बुद्धिपूर्वो देहत्यागः शकुनिवद् जिज्ञेयः सांख्ययोगयोर् आशयो देहपातद्वयोपदेशो दृष्टान्तद्वयेन प्रदर्श्यते ॥ ६.७८ ॥
 </details>
 
+<details><summary>भारुचिः (En - GPT 6.2 Sol.)</summary>
+
+For one who is endeavoring in the practice, the relinquishment of the body, which is beyond his control through the exhaustion of karma, is like the unintentional fall of the tree. But for the one whose restraint of breath and mind arises through the efficacy of practice, who has overcome deception, whose nature is seeing [the wording is uncertain], whose self is endowed with particular dharma, whose understanding is united with great yoga, the intentional relinquishment of the body is to be understood as like that of the bird. The twofold account of the falling away of the body, in accordance with the intentions of Sāṃkhya and Yoga, is shown by the two illustrations.
+</details>
+
 <details><summary>नन्दनः (नन्दिनी)</summary>
 
 उक्तमेवार्थमुदाहरणार्थ दृष्टान्ताभ्यांप्रपञ्चयति नदीति । नदीकूलस्थोयथावृक्षोनदीकूलमात्मानंनमन्यते यथा वृक्षस्थःशकुनिर्वृक्षमात्मानंनमन्यते एवंदेहस्थोदेहीदेहमात्मानंनमन्यतैत्यभिप्रायः । कृच्छ्राद्ग्राहात्संसारात् ।

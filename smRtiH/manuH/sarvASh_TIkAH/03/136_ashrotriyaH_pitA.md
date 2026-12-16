@@ -37,6 +37,11 @@ This verse is intended to propound a doubt (as to which of the two is superior).
 अत्राचार्यविप्रतिपत्तौ मनुर् भगवान् आह ।
 </details>
 
+<details><summary>भारुचिः (En - GPT 6.2 Sol.)</summary>
+
+On the disagreement among teachers concerning this, the venerable Manu says:
+</details>
+
 <details><summary>सर्वज्ञानारायणः (मन्वर्थनिबन्धः)</summary>
 
 अश्रोत्रियोऽनधीतवेदः ।

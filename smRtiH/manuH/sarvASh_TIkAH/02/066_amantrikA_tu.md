@@ -96,6 +96,11 @@ Jātakarma and ending with Tonsure are to be done for women, without mantras; bu
 य एवं जातकर्मादीनां पुरुषस्य कालक्रमत्वाद् एष एव स्त्रीणाम् अपि द्रष्टव्यो मन्त्रहीनः । एवं चैतद् दर्शितं भवति । न समस्ते एव मन्त्रकर्मणी संस्कारसमर्थे । किं तर्हि । उपदेशसामर्थाद् आवृन्मात्रम् अपि (?) स्त्रीविषयम् (?) अमन्त्रकम् इति । नपुंसकस्य त्व् अनधिकार एव । "**अमन्त्रिका तु कार्येयं स्त्रीणाम् आवृद् अशेतषतः**" इति वचनाज् जातकर्मादिवत् ऊनवयसाम् (?) अमन्त्रकं प्राप्तं यतस् तत् प्रतिषिध्यते ।
 </details>
 
+<details><summary>भारुचिः (En - GPT 6.2 Sol.)</summary>
+
+The very time and order that apply to the birth rite and the other rites of a male are to be understood for women also, except that they are without mantras. Thus it is shown that it is not only mantra and action together that are capable of consecration; what then? From the force of the instruction, even the procedure alone, without mantras, is so capable in the case of women [the construction is uncertain]. In the case of a person of neuter sex there is simply ineligibility. Because of the words “For women this entire procedure should be performed without mantras,” an initiation without mantras might also be thought to apply, like the birth rite and the others [the wording regarding age is uncertain]. Hence that is prohibited in the next verse.
+</details>
+
 <details><summary>सर्वज्ञानारायणः (मन्वर्थनिबन्धः)</summary>
 
 प्राङ्नाभिवर्धनात्पुंसैत्यनुवर्ततेऽतःस्त्रीणामप्रामौ विधिः इयमावृज्जातकमीदि क्रियापरिपाटी गर्भाधानादेस्तत्पूर्वकर्मणः स्त्रीत्वानिश्चयेनामन्त्रकत्वायोगात् अशेषतः सकलाङ्गवती संस्कारार्थं बैजिकगार्भिकदोषहृत्याऋत्वाद्यधिकारसिद्ध्यर्थं यथाकालं दशम्यांनामधेयमित्यादिकालेपि कार्या संभवेन्येनापि स्वकाले च कर्तुं शक्तानां कालान्तरेपि नामकरणादीनां यथोक्तक्रमेणैवानुष्ठानमित्येतदर्थं यथाक्रममित्युक्तम् । अत्र शूद्रस्य विशेषानभिधानात् नामकरणगुणविधेञ्च स्त्रीणामेवामन्त्रकंसर्वकार्यमिति गम्यते ।

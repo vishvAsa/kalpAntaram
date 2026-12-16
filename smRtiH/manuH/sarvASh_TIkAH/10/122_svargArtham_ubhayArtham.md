@@ -84,3 +84,8 @@ See Comparative notes for [Verse 10.121].
 
 यतश् चैतद् एवम् अतः ।
 </details>
+
+<details><summary>भारुचिः (En - GPT 6.2 Sol.)</summary>
+
+[On the first line:] This service of Brahmins by a Śūdra, even though for the sake of livelihood, is for dharma. Thus this praise of it is appropriate. And because this is so—
+</details>

@@ -74,3 +74,8 @@ or destroy any articles, he should be made to pay the lowest amercement.’
 
 जानन्न् अजानन् वा हिंसयन् विनाशयन् दण्ड्यः । न त्व् अज्ञानत इति प्रमोक्तव्यः । तुष्ट्युत्पत्तिश् च तत्प्रतिसंस्कारेण निरन्वयविनाशे वा तथाविधस्यान्यस्य प्रतिपादनेन ॥ ८.२८७ ॥
 </details>
+
+<details><summary>भारुचिः (En - GPT 6.2 Sol.)</summary>
+
+Whether knowing or not knowing, one who injures or destroys is to be punished. He is not to be released on the ground of ignorance. Producing satisfaction is by repairing it or, when it is completely destroyed, by providing another of the same sort.
+</details>

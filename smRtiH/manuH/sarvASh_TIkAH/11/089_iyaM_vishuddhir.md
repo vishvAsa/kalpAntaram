@@ -61,3 +61,8 @@ slays a Brāhmaṇa becomes sinful”... The sages declare that he may be purifi
 
 कामतो ऽकामत इति कृतविचारः । तस्मान् न कामकृते प्रायश्चित्ताभावं दर्शयति, किं तर्हि प्रमादस्तुत्यर्थम् इदं कल्प्यते । इतरथा हि पूर्वापरविरोधः स्यात् । अथ वा प्रायश्चित्तगुरुत्वोपदेशपरम् इदं गुणतः कामतो वधे ब्राह्मणस्य । एवं च सर्वगुणविशेषापेक्षया सप्रत्ययाप्रत्ययवधापेक्षया च ब्रह्महत्याप्रायश्चित्तानि यथासंभवम् अर्थयोगापेक्षया प्रकल्प्यानि । अन्यानि चैवम् एव समार्थानि ॥ ११.८८ ॥
 </details>
+
+<details><summary>भारुचिः (En - GPT 6.2 Sol.)</summary>
+
+The distinction of wilful and unintentional has been considered. Hence he does not show the absence of expiation in a wilful act, but this is conceived for the praise of absence of intention [i.e. inadvertence]. Otherwise there would be contradiction between what precedes and follows. Or this is intended for teaching the gravity of expiation, by secondary usage, in the wilful killing of a Brahmin. Thus with regard to all distinctions of qualities and with regard to conscious and unconscious killing, the expiations for killing a Brahmin are to be determined according to possibility and the availability of means. And the others of like efficacy are likewise.
+</details>

@@ -74,3 +74,8 @@ See Comparative notes for [Verse 9.48].
 
 गर्दभस्याननुक्रान्तस्यापि पशुसामान्याद् अयम् एव धर्मः स्यात् ॥ ९.५५ ॥
 </details>
+
+<details><summary>भारुचिः (En - GPT 6.2 Sol.)</summary>
+
+Even for the donkey, although not enumerated, there would be this very dharma owing to the common character of animals.
+</details>

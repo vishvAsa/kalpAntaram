@@ -60,6 +60,11 @@ Or, what is meant is that, even though a certain means of accumulating wealth ma
 **अक्लेशेन शरीरस्य** यात्राप्रमाणो **धनसञ्चयः** कार्यो नाधिकृतनियम उच्यते । शास्त्रोक्तयात्राप्रमाणत्वं च कर्तव्यं यावान् नित्यकर्मावच्छित्यै पुत्रदारस्थित्यै धनसञ्चयः कल्प्यते, तावान् एवास्य स्यान् न ततो ऽधिकः । केन । **स्वैः कर्मभिर् अगर्हितैः** । स्वैः शास्त्रवद्भिर् (?) इत्य् अर्थः । यस्माद् उच्यते –
 </details>
 
+<details><summary>भारुचिः (En - GPT 6.2 Sol.)</summary>
+
+The accumulation of wealth should be in the measure required for maintenance, without causing hardship to the body; a restriction upon the eligible person is stated. Maintenance must also be in the measure stated by the treatise. As much accumulation of wealth as is necessary to prevent interruption of the obligatory rites and to maintain wife and children, so much alone should he have, not more than that. By what means? By his own blameless activities, that is, by those in accordance with the treatise. Because the following is stated.
+</details>
+
 <details><summary>सर्वज्ञानारायणः (मन्वर्थनिबन्धः)</summary>
 
 प्राणयात्रा प्राणधारणंखैः प्रतिग्रहादिभिर्गर्हितैरसत्प्रतिग्रहादिरहितैः । अक्लेशेनायासानुत्पादनेन शरीरस्य स्वदेहस्य धनस्य संचयंसंग्रहम् ।

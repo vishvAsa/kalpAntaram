@@ -110,6 +110,11 @@ water twice; on touching his hairless lips, on putting on clothes, on passing se
 अपर आचमनहेतवो ऽत्र वेदाध्यननस्य पुनर्ग्रहणम् आचमनस्य स्वाध्यायाङ्गत्व आचमनार्थम् । पूर्वत्र तु शुद्ध्यर्थम् उक्तम् । एवं च सति द्वाव् इमौ नियमौ सुचीनाम् असय्तस्य आचान्तौ अध्येतव्यम् इति । तेन त्व् एतेन त्व् एकतिष्यकालेषु भोजन आचमनम् उच्यते । ब्रह्मचारिणो भैक्षोपयोगकाल इह द्विर् उच्यते । अत्र च ब्रह्मचारिणस् तद् भोजनाङ्गं यत् पुनः कृत्वा मूत्रं पुरीषम् इत्य् अत्र तत्प्रयतार्थम्, इह त्व् इतरविधित्सार्थम् ।
 </details>
 
+<details><summary>भारुचिः (En - GPT 6.2 Sol.)</summary>
+
+Here are other occasions for sipping water. The repetition of Vedic study is intended to teach sipping water as a constituent of Vedic study, while previously it was stated for the purpose of purity. Thus these are two restrictions: even those already pure must study only after having sipped water. By this same reasoning, sipping water is stated on the occasions of eating [the wording is uncertain]. It is stated twice here concerning the time of a student's eating his alms. Of these, that which is a constituent of the student's meal in the statement “having urinated or defecated” is for his state of purity, while here it is for the purpose of prescribing the other act.
+</details>
+
 <details><summary>सर्वज्ञानारायणः (मन्वर्थनिबन्धः)</summary>
 
 क्षुत्वा क्षुतंकृत्वा निष्ठीव्य सश्लेष्मवक्त्रसंनिरस्य प्रयतोपिसन्नेकेनाचमनेनापरमप्याचामेदितिद्विराचमनमुक्तम् । अध्येष्यमाणैत्यध्ययनार्थप्रायत हेतुतया द्विराचमनंविहितम् ।

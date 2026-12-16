@@ -73,6 +73,11 @@ through mundane existence.’
 **उच्चावचेषु** गतिषूत्कृष्टापकृष्टेषु वा भूतानाम् उत्पत्तिस्थानेषु गतिसंभवम् **अस्यान्तरात्मनः** कर्माधिकारपुरुषस्य **ज्ञानयोगेन**, **ज्ञानं** शस्त्रं ज्ञायते ऽनेनेति कृत्वा, तदध्ययनविज्ञानसंबन्धेनाभ्यासयोगेन वा । तस्य **दुर्ज्ञानाम् अकृतात्मभिर्** अनधीताश्रुतशास्त्रैः । एवं हि प्रसंख्यानवान् नित्यम् अध्यात्मरतिर् उत्कृष्यते ॥ ६.७३ ॥
 </details>
 
+<details><summary>भारुचिः (En - GPT 6.2 Sol.)</summary>
+
+Among higher and lower courses, or among superior and inferior places of birth of living creatures, [he should perceive] the occurrence of the course of this inner self, the person eligible for action, by the yoga of knowledge. The treatise is called knowledge because through it things are known; [this yoga] is by the association of its study and understanding, or by the practice of yoga. Its course is difficult to know for those who have not disciplined themselves, who have not studied or heard the treatise. In this manner he who has discriminative contemplation and is always taking pleasure in the Self is raised to a superior condition.
+</details>
+
 <details><summary>सर्वज्ञानारायणः (मन्वर्थनिबन्धः)</summary>
 
 उच्चावचेष्वनेकविधेषु भूतेषु गतिंप्राप्तिंअस्य स्वीयस्यान्तरात्मनः ध्यानयोगेन ध्यानाभ्यासेन सम्यक्पश्येत् । अकृतात्मभिरसंस्कृतमनोभिः ।

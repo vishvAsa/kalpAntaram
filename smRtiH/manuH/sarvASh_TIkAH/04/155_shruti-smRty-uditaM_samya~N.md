@@ -87,6 +87,11 @@ which has been ordained in the Śruti and the Smṛti.’
 सर्वस्यास्य फलसिद्धिः ।
 </details>
 
+<details><summary>भारुचिः (En - GPT 6.2 Sol.)</summary>
+
+The accomplishment of the result of all this follows.
+</details>
+
 <details><summary>सर्वज्ञानारायणः (मन्वर्थनिबन्धः)</summary>
 
 श्रुतिस्मृत्युदितं सदाचारंच धर्ममूलंधर्मसाधनं स्वेषु स्ववर्णाश्रमकर्मसु निबद्धंसंबद्धं तत्कर्मानुगुणंसेवेत ।

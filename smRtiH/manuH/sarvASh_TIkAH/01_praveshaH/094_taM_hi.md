@@ -51,6 +51,13 @@ the Brāhmaṇas, for the guarding of the Vedas, for the satisfaction of Pitṛs
 उत्तमाङ्गोद्भवत्वविशेषणपरोपायम् अस्यादरार्थः आरम्भः । तं हि स्वयम्भूः ब्राह्मणं हिरण्यगर्भो नान्यप्रजापतिस् तदधिकृतः प्रजासृष्टौ स्वाद् आस्याद् असृजत् । तपश् च तप्त्वा नान्तरेणात्मासंयमम् अवज्ञायातत्पदार्थागौरवात् । आदितश् च । अन्यसृष्टेर् न । पश्चाद् अनादरेण । एवम् इदम् आदरोत्पादनप्रदर्शनार्थं विशेषणत्रयं प्रकृतार्थस्तुत्यै सम्पद्यते । कस्य पुनर् हेतोः । अयं हिरण्यगर्भ एवम् आदरं चकार । ब्राह्मणसृष्टौ हव्यकव्याभिवाह्याय तथातिथीनां प्रत्यक्षत्वात् तद्दानं साक्षाच् छक्यम् अनुष्ठातुम्, एवं देवपितरो न प्रत्यक्षा येन तेभ्यः साक्षाद् दीयत एतत् तयोस् तत्प्राप्तिसाधनत्वान् महाप्रयोजनत्वं ब्राह्मणसृष्टेः । किं च, सर्वस्यास्य च गुप्तये ब्राह्मणो हि जुह्वद् आहुतेर् आदित्यतृप्तिद्वारेण सर्वलोकानुग्रही च सम्पद्यत इत्य् उक्तम् । यस्माद् अतश् चायं महाप्रयोजनो युक्तं एवम्मरिणोत्पादयितुम् (?) । एवं चैतद् अतः.
 </details>
 
+<details><summary>भारुचिः (En - GPT 6.2 Sol.)</summary>
+
+This commencement serves to produce regard for him, and concerns the qualification of having arisen from the highest limb. Svayambhū, namely Hiraṇyagarbha, not another Prajāpati appointed by him for the creation of progeny, created that Brāhmaṇa from his own mouth. And he did so having performed austerity, not without self-restraint or with disregard, for that would imply lack of importance of the thing produced. And he created him first, not after the creation of others, as if without regard for him. Thus these three qualifications, intended to show that regard was taken in producing him, serve to praise the subject under consideration.
+
+For what reason did Hiraṇyagarbha take such care in creating the Brāhmaṇa? In order to convey the havya and kavya offerings. Whereas a gift to guests can be performed directly, because they are visible, gods and ancestors are not visible so that a gift can be given directly to them. Hence the creation of the Brāhmaṇa has a great purpose, inasmuch as he is the means for those two classes to obtain their offerings. And further, for the protection of all this. For the Brāhmaṇa, when offering oblations, also benefits all the worlds through the satisfaction of the sun by the oblation, as has been stated. Because he serves this great purpose, it was proper to produce him in this manner [final word corrupt]. And because this is so:
+</details>
+
 <details><summary>सर्वज्ञानारायणः (मन्वर्थनिबन्धः)</summary>
 
 अन्यदप्याह तंहीति । यतःस्वादास्यादादितोऽसृजत्तपस्तम्भाअतस्तपः प्रभावादपि प्रभुरसौ न त्ववमन्ये तपसा सृष्टाइत्यर्थः । हव्यंदेवभागः कव्यंपितृभागस्तद्रूपंयदभिवाह्यमभिवर्तनीयं तस्मै तदर्थतस्य देवपितृप्रापणयेति यावत् । गुप्तयेहोमजन्यवृष्टिद्वारा ।

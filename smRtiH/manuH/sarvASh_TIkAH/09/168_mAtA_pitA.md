@@ -135,3 +135,8 @@ called the *Dattaka*.’
 
 ये तु "माता पिता वा दद्याताम्" इति पठन्ति [तद् अयुक्त]म् उच्यते । समस्ताभ्यां दाननियमाद् अन्यतरापाये दत्तको न ग्राह्यः । "माता पिता वा" इत्य् अस्मिंस् तु विकल्पपक्षे समस्तयोर् दाननियमो नास्ति । **सदृशं** सवर्णम्, [जात्य्]आदितः ॥ ९.१६८ ॥
 </details>
+
+<details><summary>भारुचिः (En - GPT 6.2 Sol.)</summary>
+
+As for those who read माता पिता वा दद्याताम् (mother or father should give), this is declared improper. Because of the restriction concerning giving by both together, when one is absent, a given son is not to be accepted. But in this alternative reading “mother or father,” there is no restriction requiring the giving of both together. “Equal” means of the same varṇa, with respect to birth and the like.
+</details>

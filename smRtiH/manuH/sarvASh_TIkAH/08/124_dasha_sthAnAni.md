@@ -95,6 +95,11 @@ the tongue, the ears, the nose, the neck, the half of the foot, the thumb and th
 शरीरस्थानानि दश दण्डस्य, तानि पुनः — ॥ ८.१२५ ॥
 </details>
 
+<details><summary>भारुचिः (En - GPT 6.2 Sol.)</summary>
+
+There are ten bodily sites of punishment. They, in turn, are:
+</details>
+
 <details><summary>मानवार्यभाष्यम्</summary>
 
 पदा०-(हीनाङ्गान्) अङ्गहीन (अतिरिक्ताङ्गान्) अधिक अंग वाले (विद्याहीनान्) मूर्ख (वयोधिकान्) वृद्ध (च) और (रूपद्रव्यविहीनान्, जातिहीनान्, च) कुरूप, धनहीन तथा जाति हीन को (न, आक्षिपेत्) तिरस्कार न करे अर्थात् ऐसा वाक्य बोले जिससे उनका चित्त दुःखित हो ॥

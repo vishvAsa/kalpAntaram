@@ -87,6 +87,11 @@ leper, the outcast, the embryo-killer, one of doubtful birth, relatives of outca
 तस्मात् परीक्षिते दद्याज् जलतीरपुलिनादिषु । अपरीक्षितदेशेषु प्राप्तानां प्रतिषेधः । यस्मात्,
 </details>
 
+<details><summary>भारुचिः (En - GPT 6.2 Sol.)</summary>
+
+Hence one should give in a place that has been examined, on a riverbank, a sandy shore or the like. The prohibition concerns their presence in places that have not been examined. Because:
+</details>
+
 <details><summary>सर्वज्ञानारायणः (मन्वर्थनिबन्धः)</summary>
 
 वराहो ग्राम्यः षण्ढः क्लीबः ।

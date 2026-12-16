@@ -86,6 +86,25 @@ satisfies the gods with offerings of milk;—when he reads the Yajuṣ verses, w
 **य** इति । एवं ब्रह्मयज्ञाख्यं **स्वाध्यायम्** अरण्ये गमनाद्युक्तविधानेन संयतमनाः **शुचिः **सन् **यः **संवत्सरम् **अधीते **तस्यैष **पयोदधिघृतमधूनि नित्यं** ददातीति । एवं च नित्यत्वे ऽपि फलकामनया फलम् अप्य् अतो भवति दर्शपौर्णमास्वत् ॥ २.१०७ ॥
 </details>
 
+<details><summary>भारुचिः (En - GPT 6.2 Sol.)</summary>
+
+“Even” is to be understood here by implication [the text is damaged]. Even for a year, much more so throughout life; for this is a duty pertaining to one's class. The implication that study becomes fruitful even in a year is also a commendation of Brahmayajña.
+
+विधिना  
+नियतो द्विजः ।
+
+According to rule, a restrained twice-born man —
+
+That is, according to the rule already stated. The word “twice-born” is a restatement and serves to complete the quarter-verse.
+
+तस्य नित्यं क्षरत्य् एष  
+पयो दधि घृतं मधु ॥ २.१०७ ॥
+
+For him this [Brahmayajña] continually yields milk, curds, ghee and honey. [The source reads kṣaty; understood as a damaged form of kṣaraty, “yields.”]
+
+Milk and the other things: this may be an injunction of a result, or an explanatory statement of the result, intended to commend an injunction already established [the reading bādhita is uncertain]. Others interpret milk and the other items figuratively: milk in connection with purity and nourishment, ghee on account of the resemblance of unctuousness, and honey in connection with the essence of food [this passage is extensively corrupt]. The duties of the Vedic student taught in the section on studentship would not apply elsewhere, on account of the force of the context. Yet certain of them are intended to apply elsewhere, and that cannot be established without a further injunction of scripture. For that purpose the following is begun.
+</details>
+
 <details><summary>सर्वज्ञानारायणः (मन्वर्थनिबन्धः)</summary>
 
 यावज्जीवाध्ययनेनियतेप्यब्दमात्रेणैव लभ्यं फलमाहयदिति । नियतेन्द्रियःप्रत्याहारवान् पयःश्वेतवर्णसारूप्याद्धर्मःतद्वत्त्वादर्थोदधि तदुभयप्रभवत्वात्घृतंकामः मध्विति परमात्मनातद्विषयतया ब्रह्मविद्यायामधुशब्दप्रयोगः । अथातो सवामधुपवोवदति ।

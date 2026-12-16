@@ -27,3 +27,8 @@ title = "003 अराजके हि"
 
 हिरण्यगर्भः मात्स्यन्यायो मा भूत् । प्रजानाम् इति [रक्षाय] राजोत्पत्तिर् अनेन प्रदर्श्यते । पूर्वविधिस्तुतिर् इयम् ॥ ७.३ ॥
 </details>
+
+<details><summary>भारुचिः (En - GPT 6.2 Sol.)</summary>
+
+Hiraṇyagarbha [created him] so that the law of the fishes should not prevail. By this the creation of the king for the protection of the people is shown. This is praise of the previous injunction.
+</details>

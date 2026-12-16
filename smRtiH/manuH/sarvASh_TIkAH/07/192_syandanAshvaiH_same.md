@@ -62,3 +62,8 @@ they should he flanked by chariot-warriors; these last again should bo flanked b
 
 सामर्थ्यदर्शनार्थो ऽयम् उपदेशः ॥ ७.१९२ ॥
 </details>
+
+<details><summary>भारुचिः (En - GPT 6.2 Sol.)</summary>
+
+This instruction is for indicating their fitness.
+</details>

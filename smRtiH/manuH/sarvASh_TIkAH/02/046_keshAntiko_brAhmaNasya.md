@@ -81,6 +81,11 @@ the Mouth.
 दण्डप्रमाणनियमविधिर् अर्थप्राप्तस्य प्रमाणस्यान्तानुपदेशे (?) च क्षत्रियस्य ललाटान्तसम्मितो दण्डः सामर्थाद् द्रष्टव्यः ।
 </details>
 
+<details><summary>भारुचिः (En - GPT 6.2 Sol.)</summary>
+
+This is an injunction restricting the length of the staff, which otherwise would be determined by implication. Although the end point is not specified in the case of the forehead [reading uncertain], the Kṣatriya's staff is to be understood as corresponding to the end of his forehead, from the force of the expression.
+</details>
+
 <details><summary>सर्वज्ञानारायणः (मन्वर्थनिबन्धः)</summary>
 
 केशाएवान्तोऽवच्छेदोयस्य ललाटोपरस्थकेशपर्यन्तैत्यर्थः ललाटसंमितो ललाटादधोमितः ।

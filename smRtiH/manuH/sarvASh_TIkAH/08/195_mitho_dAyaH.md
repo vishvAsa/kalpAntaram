@@ -71,3 +71,8 @@ Do. (12-14).—‘When a dispute arises with regard to a deposit privately made,
 
 उपनिध्यर्थो ऽयं पुनरारम्भः । "यो यथा निक्षिपे[द् धस्ते" इति] पूर्वश्लोके निक्षेपप्रकरणोक्तं तदर्थ एव । अयं पुनर् उपनिध्यर्थत्वात् पुनरुक्तस् तेनैव विज्ञेयः । सामान्यविशेषप्रकॢप्त्या वानयोः स्लोकयोर् अपुनरुक्तता वर्णयितव्या ॥ ८.१९४ ॥
 </details>
+
+<details><summary>भारुचिः (En - GPT 6.2 Sol.)</summary>
+
+This is a repeated undertaking for the sake of the deposit for use. In the previous verse, “In whatever manner he places in the hand” (8.179), what was stated in the context of the deposit had that alone as its purpose. This one, however, because its purpose is the deposit for use, should be understood by that very rule already stated. Or the freedom of these two verses from repetition should be explained by the arrangement of general and particular rules.
+</details>

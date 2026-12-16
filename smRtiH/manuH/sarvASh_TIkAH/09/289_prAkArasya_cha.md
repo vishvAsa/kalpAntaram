@@ -49,3 +49,8 @@ demolishes a wall should be made to pay the first amercement.’
 
 पुरस्य राजकुलस्य दुर्गस्य वा । प्रवासनम् अत्रोभयथा राजकार्यविरोधापेक्षया विज्ञेयम् । एवं च सत्य् अत्र राज्ञः स्वतन्त्रसंरक्षणत्वाद् उपदेशस्य न नियोगेन व्यतिक्रमकारिणां वध उपदिश्यते ॥ ९.२८९ ॥
 </details>
+
+<details><summary>भारुचिः (En - GPT 6.2 Sol.)</summary>
+
+Of the city, royal residence or fort. Banishment here is to be understood in both senses, in consideration of opposition to royal affairs. Thus here, because the instruction concerns the protection of the king's own administration, death is not prescribed as obligatory for those who commit transgressions.
+</details>

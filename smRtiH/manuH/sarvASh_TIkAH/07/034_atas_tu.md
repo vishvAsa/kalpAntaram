@@ -43,3 +43,8 @@ is mad through passions......attachment to sensuous objects......who is not unif
 
 **अतो विपरीतस्य** राष्ट्रम् अपि संकुचति निर्गुणत्वात्, कुतो ऽन्यद् भविष्यति । सैषा दण्डप्रणयनस्तुतिः समाप्ता ॥ ७.३४ ॥
 </details>
+
+<details><summary>भारुचिः (En - GPT 6.2 Sol.)</summary>
+
+Hence the kingdom itself of one who behaves in the opposite manner contracts, because he lacks virtues; how could there be anything else? The praise of the application of punishment is concluded.
+</details>

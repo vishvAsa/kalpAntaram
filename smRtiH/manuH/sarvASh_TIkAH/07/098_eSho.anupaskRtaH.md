@@ -56,6 +56,11 @@ See Comparative notes for [Verse 7.96].
 अनुपस्कृतः अकृतः स्वभावसिद्धगुण इत्य् अर्थः । विगुणम् उपस्क्रियते गुणाधानार्थम् । उपसंहारार्थश्लोकः ॥ ७.९८ ॥
 </details>
 
+<details><summary>भारुचिः (En - GPT 6.2 Sol.)</summary>
+
+“Unadulterated” means not made, that is, possessing excellence established by its own nature. Something deficient in quality is improved for the sake of imparting quality. This verse serves to conclude the subject.
+</details>
+
 <details><summary>मानवार्यभाष्यम्</summary>
 
 पदा०-( कुटुम्बे ) ब्राह्मण के कुटुम्ब में ( अतिथिधर्मिणौ ) अतिथि के धर्म वाले ( वैश्यशूद्रौ, प्राप्तौ ) वैश्य, शूद्र आजायं तो ( तौ, अपि ) उनको भी ( आनृशंस्यं, प्रयोजयन् ) दया पूर्वक ( भृत्यैः, सह, भोजयेत् ) भृत्यों के साथ भोजन करावे ॥

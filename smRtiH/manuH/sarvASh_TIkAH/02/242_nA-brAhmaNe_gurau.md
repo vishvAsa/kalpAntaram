@@ -76,6 +76,11 @@ See Comparative notes for [Verse 2.241].
 शास्त्राद् अर्थाच् (?) चाप्राप्तस्य विधेर् अयं (?) प्रतिषेधः । य एवं च नैष्ठिकस्य एव दुश्शुश्रूषुगुरुर् (?) ब्राह्मण एव स्यान् न जातिमात्र एवं तर्हि अभिजन्मादिगुणवान् इति ।
 </details>
 
+<details><summary>भारुचिः (En - GPT 6.2 Sol.)</summary>
+
+This prohibits what is not established by the śāstra or by implication [uncertain]. Thus the teacher whom the naiṣṭhika is to serve should be a Brāhmaṇa alone, and not one who has merely the birth, but one possessing the qualifications beginning with good descent.
+</details>
+
 <details><summary>सर्वज्ञानारायणः (मन्वर्थनिबन्धः)</summary>
 
 तथाच क्षत्रियादावपि गुरौ यावज्जीवनिवासप्रसक्तौ इदमाह न ब्राह्मणेइति । नात्य-

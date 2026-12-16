@@ -50,6 +50,11 @@ This verse is quoted in *Smṛticandrikā* (Saṃskāra, p. 95).
 स्तुतिपरम् एतत् । किं चान्यत् । पूर्वत्रोक्तं ब्रह्मचारिणो ब्राह्मणस्याध्ययनं तत् पुनर् उक्तव्यतिरेकेण क्षत्रियवैश्याभ्याम् अप्राप्तं तद् विधीयते ।
 </details>
 
+<details><summary>भारुचिः (En - GPT 6.2 Sol.)</summary>
+
+This is intended as praise. And another matter: study by the brahmacārin from a Brāhmaṇa has previously been stated; study from a Kṣatriya or Vaiśya besides the stated case has not been established. That is now prescribed.
+</details>
+
 <details><summary>सर्वज्ञानारायणः (मन्वर्थनिबन्धः)</summary>
 
 कृत्यंकृत्यप्रकारः । साक्षादभिलषितफलः । अन्योयज्ञादिस्तेषु जीवत्सुउपधर्मः ।

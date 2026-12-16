@@ -56,3 +56,14 @@ See Comparative notes for [Verse 9.31].
 
 > **सर्वभूतप्रसूतिर् हि बीजलक्षणलक्षिता  ॥ ९.३५ ॥**
 </details>
+
+<details><summary>भारुचिः (En - GPT 6.2 Sol.)</summary>
+
+Because—
+
+सर्वभूतप्रसूतिर् हि बीजलक्षणलक्षिता ॥ ९.३५ ॥
+
+The offspring of all beings is marked by the characteristics of the seed.
+
+Thus—
+</details>

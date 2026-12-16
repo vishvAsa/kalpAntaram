@@ -93,3 +93,8 @@ a man or woman, he shall be fined not less than 500 or more than 1,000
 
 अत्र ह्रियमाणहर्तृजातिगुणापेक्षया विधिप्रपञ्चः कल्पनीयः॥ ८.३२२ ॥
 </details>
+
+<details><summary>भारुचिः (En - GPT 6.2 Sol.)</summary>
+
+Here the detailed application of the rule must be determined having regard to the birth and qualities of the person carried off and of the taker.
+</details>

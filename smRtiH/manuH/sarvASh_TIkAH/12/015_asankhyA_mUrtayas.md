@@ -62,3 +62,8 @@ Others explain that the ‘body’ of the Supreme Self is Primordial Matter, not
 
 **उच्चावचानि भूतानि सततं** [याः **असङ्ख्या मूर्तीश् चेष्टयन्ति** ताः] तस्य परमात्मनो **निष्पतन्ति शरीरतः** प्रधानाद् इत्य् उक्तम् । **मूर्तयः** कार्यकारणानि क्षेत्रज्ञस्य भोगसाधनानि । औपनिषदास् तु परमात्मानम् एव शरीरशब्देनाहुः ॥ १२.१५ ॥
 </details>
+
+<details><summary>भारुचिः (En - GPT 6.2 Sol.)</summary>
+
+The innumerable forms that continually set beings high and low in motion issue from the body of that Supreme Self, that is, from the primordial matter, as has been stated. The forms are the effects and instruments that are the means of enjoyment of the knower of the field. But the followers of the Upaniṣads designate the Supreme Self himself by the word body.
+</details>

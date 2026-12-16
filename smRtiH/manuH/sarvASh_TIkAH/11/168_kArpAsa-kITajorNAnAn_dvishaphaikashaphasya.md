@@ -56,3 +56,8 @@ he should subsist on milk for three days. For stealing birds or perfumes or medi
 
 पूर्ववद् अत्राप्य् अपेक्षा योजनीया । हस्त्यादीनां च सामान्यविहितम् अन्यद् द्रष्टव्यम् इति ॥ ११.१६७ ॥
 </details>
+
+<details><summary>भारुचिः (En - GPT 6.2 Sol.)</summary>
+
+Here too the considerations are to be applied as previously. And for elephants and the like another, generally prescribed expiation is to be regarded.
+</details>

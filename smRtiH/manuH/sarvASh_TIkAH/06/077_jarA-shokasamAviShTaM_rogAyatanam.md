@@ -88,6 +88,11 @@ artificial means is evanescent like a shadow and vanishes even as a bubble of wa
 इदानीं अपवर्गसाधनभूतवैराग्योद्भवविषयकायस्वरूपम् आह **अस्थिस्थूणं स्नायुबद्धम्** इति । **जराशोकसमाविष्टम्** इति । पृथिव्यादिभूतविकारमांसादिमयं शरीरम् इदं गृहकं त्यजेत् । रूपकभङ्ग्या चास्य गृहत्वं दर्शयति । अस्थीनि स्थूणा इव यस्य तदवष्टब्धत्वात् स्नायुभिर् बद्धं मांसरुधिराभ्याम् उपलिप्तं चर्मच्छादितं मूत्रपुरीषाभ्यां पूर्णम् अत एव दुर्गन्धिजरोपेताभ्याम् आक्रान्तं व्याधीनां आश्रयभूतम् आतुरं क्षुत्पिपासादिकातरं बाहुल्येन राजसं नश्वरम् इति ॥ ६.७६–७७ ॥
 </details>
 
+<details><summary>भारुचिः (En - GPT 6.2 Sol.)</summary>
+
+And because the means of relinquishment are distinct, he shows the two forms of that relinquishment through two illustrations.
+</details>
+
 <details><summary>सर्वज्ञानारायणः (मन्वर्थनिबन्धः)</summary>
 
 आतुरं दुःखवत् रजस्वलं रजोगुणेन दूषितम् ।

@@ -56,3 +56,8 @@ See Comparative notes for [Verse 7.3].
 
 कार्येणैतद् अर्थं दर्शयति । यस्माद् आधिपत्यैश्वर्यात् **सर्वभूतान्य् अभिभवति** स्वेन **तेजसा** अत इन्द्रादिदेवता**मात्राभ्यो निर्मित** इति स्तूयते ॥ ७.५ ॥
 </details>
+
+<details><summary>भारुचिः (En - GPT 6.2 Sol.)</summary>
+
+He shows this meaning through its effect. Since through the power of sovereignty he overpowers all beings with his own splendor, he is praised as fashioned from portions of the deities beginning with Indra.
+</details>

@@ -146,6 +146,11 @@ money to repay the debt, he shall liquidate it by giving grains, gold, or cattle
 मूलहिरण्यस्य पुनः क्रिया न वृद्धेः । कथम् । यो हि गृहीता मूलं वृद्धिं च दातुम् अशक्तः करणं साक्ष्यादि परिवर्तयितुम् इच्छेत्, स पूर्व**निर्जितां वृद्धिं** दत्वा मूलमात्रस्य **करणं परिवर्तयेत्** । न तत्र वृद्धिम् आरोपयेत् । यच् च दद्यात् तद् वृद्धितः शोधयेत्, न तु मूलतः । अयं च राज्ञ उपदेशः । पीडितस्य वृद्ध्या राज्ञैवाकारयितव्यम् ॥ ८.१५३ ॥
 </details>
 
+<details><summary>भारुचिः (En - GPT 6.2 Sol.)</summary>
+
+The renewal of the transaction is in respect of the principal gold, not of the interest. How? When the recipient is unable to pay the principal and interest and wishes to renew the evidence, witnesses and the like, he should pay the interest previously accrued and renew the evidence for the principal alone. He should not add the interest to it. And whatever he pays should be deducted from the interest, not from the principal. This is an instruction for the king. For the man distressed by interest, it is to be caused to be done by the king himself.
+</details>
+
 <details><summary>मानवार्यभाष्यम्</summary>
 
 पदा०-(लोके, चरितः, अधर्मः, सद्यः, गौरिव, न, फलति)

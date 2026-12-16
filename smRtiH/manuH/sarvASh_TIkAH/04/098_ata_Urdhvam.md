@@ -48,6 +48,11 @@ carry on the study of the Subsidiary Sciences.’
 उत्सर्गाद् ऊर्ध्वम् अयं प्रविभागः पृथक् ब्राह्मणस्यावचनात् छन्दोग्रहणं ब्राह्मणार्थम् अपि स्यात् । तस्मिन् श्लोकत्रये ऽपि विभक्तमन्त्रब्राह्मणसामर्थात् । क्वचिद् वेदे ।
 </details>
 
+<details><summary>भारुचिः (En - GPT 6.2 Sol.)</summary>
+
+This division is after the utsarga. Because the Brāhmaṇa portion is not mentioned separately, the mention of chandas may include the Brāhmaṇa also, since in those three verses the force of the distinction of mantra and Brāhmaṇa [is not present]. In some Veda [the sentence is incomplete].
+</details>
+
 <details><summary>सर्वज्ञानारायणः (मन्वर्थनिबन्धः)</summary>
 
 छन्दांसि वेदान् ।

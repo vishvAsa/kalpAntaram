@@ -54,3 +54,8 @@ Our answer is that the man has no *material body*,—and yet there can be no ‘
 
 अधर्मभूयस्त्वात् ।
 </details>
+
+<details><summary>भारुचिः (En - GPT 6.2 Sol.)</summary>
+
+Because of the predominance of demerit.
+</details>

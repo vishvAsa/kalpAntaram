@@ -86,3 +86,8 @@ See Comparative notes for [Verse 8.410].
 
 भार्यापुत्रग्रहणम् अत्र दासदृष्टान्तर्थं तत्समानत्वाद् एतत्प्रकरणे ऽस्वार्थम् । एवं च सति त्रयाणाम् अप्य् एषां निर्धनत्वं न परमार्थतः । किं तर्हि ततनुज्ञातद्र[व्य]व्यवहारार्थं विज्ञेयम् । कस्य पुनर् हेतोः । येन यद् उपार्ज्यते न तत् तस्माद् व्यावर्तयितुं शक्यते । अद्रव्यत्वे चैषां पुत्रादीनां कर्मभिर् असंबन्धः स्यात् । न चैतद् इष्टम्, शास्त्रशिष्टत्वात् तेषां कर्मणः । एवं च सति गौणम् एषां निर्धनत्वं विज्ञेयम् । उत्तरार्थं च ॥ ८.४१४ ॥
 </details>
+
+<details><summary>भारुचिः (En - GPT 6.2 Sol.)</summary>
+
+The mention of wife and son here is for the purpose of illustrating the slave, on account of their similarity to him; in this context it is not for their own sake. Thus the lack of wealth of all three is not in the primary sense. Rather, it is to be understood as concerning transactions in property with the permission of that person. For what reason? Because whatever is acquired cannot be separated from the one who acquires it. And if these persons, the son and the rest, had no property, they would have no connection with rites. And this is not accepted, since rites are prescribed for them by the śāstra. Hence their lack of wealth is to be understood in a secondary sense. This is also for the purpose of the following.
+</details>

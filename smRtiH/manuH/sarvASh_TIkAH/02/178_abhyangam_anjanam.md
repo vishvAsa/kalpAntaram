@@ -79,6 +79,11 @@ See Comparative notes for [Verse 2.177].
 **अभ्यङ्गाञ्जन**(?)प्रतिषेधो ऽयं निषेधाद् अञ्जनस्य सामर्थात् (?) । स्त्रीप्रतिषेधात् **काम**प्रतिषेधः । पुनर् अन्यार्थम् । अर्थप्राप्तानां चैषां प्रतिषेधः ।
 </details>
 
+<details><summary>भारुचिः (En - GPT 6.2 Sol.)</summary>
+
+This is a prohibition of anointing and collyrium; [the following reasoning is corrupt]. The prohibition of women implies prohibition of desire. The additional statement has another purpose. The prohibition concerns these things that might otherwise occur in practice.
+</details>
+
 <details><summary>सर्वज्ञानारायणः (मन्वर्थनिबन्धः)</summary>
 
 अभ्यङ्गंतैलादिप्रक्षणम् । स्त्रियमिति स्त्रीसंबन्धोनिषिद्धः । कामशब्देन तत्र तदभिलाषोनिषिध्यते ।

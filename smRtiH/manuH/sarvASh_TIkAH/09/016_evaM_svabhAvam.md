@@ -59,3 +59,8 @@ See Comparative notes for [Verse 9.14].
 
 व्यभिचारात्मकत्वम् आसां स्वभावतः । अतस् तं विदित्वा नित्यम् एता रक्ष्याः । न विश्वासाद् उपेक्षणीयाः गृहीतविनया इति कृत्वा ॥ ९.१६ ॥
 </details>
+
+<details><summary>भारुचिः (En - GPT 6.2 Sol.)</summary>
+
+Their natural disposition consists in transgression. Therefore, knowing it, these women are always to be protected, not to be neglected through trust, thinking that they have acquired discipline.
+</details>

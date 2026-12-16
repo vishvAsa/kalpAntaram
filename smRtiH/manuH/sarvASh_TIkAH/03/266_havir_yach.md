@@ -84,6 +84,11 @@ Saindhava and Trapusa are commended at Śrāddha.’
 उपन्यासार्थः श्लोकः ।
 </details>
 
+<details><summary>भारुचिः (En - GPT 6.2 Sol.)</summary>
+
+This verse introduces the topic.
+</details>
+
 <details><summary>सर्वज्ञानारायणः (मन्वर्थनिबन्धः)</summary>
 
 चिररात्राय मासाद्दिआदशवर्षपर्यन्तानेककालतृप्तये । आनन्त्यायानन्ताय कालाय तदूर्ध्वमपितृप्तये ।

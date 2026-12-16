@@ -62,3 +62,13 @@ This verse is quoted in *Vivādaratnākara* (p. 647), which explains ‘*tataḥ
 > वर्णाश्रमेभ्यस् त्व् इज्या तु लोके ऽस्मिन् या प्रवर्तते ।  
 > सर्वासां देवयोनीनां स्थितिहेतुः स वै स्मृतः ॥ इति ।
 </details>
+
+<details><summary>भारुचिः (En - GPT 6.2 Sol.)</summary>
+
+If punishment were to cease after destroying the king together with his kinsmen, what [little good] would have been gained! But punishment does not cease with this alone; it destroys the fortress and the other things too. It also destroys the gods and the rest who dwell in the intermediate space and in heaven. For the gods and the seers live on offerings from here; when owing to its improper application the country and the rest are ruined, the worship of them is interrupted, and the gods and others to whom offerings are not made are as though destroyed. Accordingly the Purāṇic authorities say:
+
+वर्णाश्रमेभ्यस् त्व् इज्या तु लोके ऽस्मिन् या प्रवर्तते ।  
+सर्वासां देवयोनीनां स्थितिहेतुः स वै स्मृतः ॥ इति ।
+
+The worship that is performed in this world by the varṇas and stages of life is declared to be the cause of the subsistence of all the classes of gods.
+</details>

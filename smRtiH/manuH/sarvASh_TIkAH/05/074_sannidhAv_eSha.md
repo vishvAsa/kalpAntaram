@@ -84,6 +84,11 @@ foreign land, he is not impure either for one day or for three days; he becomes 
 **सम्बन्धिनस्** ते **बान्धवा** निजेनोत्पत्तिकेन सम्बन्धेन भार्येणेत्य् अथ वा सपिण्डाः सम्बन्धिनः सोदका **बान्धवाः** । **बान्धव**शब्दो ह्य् अन्यत्रापि दृश्यते "मातुर् आप्तांश् च बान्धवान्" (म्ध् ५.१०२) इति ।
 </details>
 
+<details><summary>भारुचिः (En - GPT 6.2 Sol.)</summary>
+
+Relations and relatives are those associated by their own relationship arising from birth or by marriage. Or relations are sapiṇḍas, and relatives those sharing water offerings. For the word “relatives” is found elsewhere too: “the near relatives of the mother” (5.102).
+</details>
+
 <details><summary>सर्वज्ञानारायणः (मन्वर्थनिबन्धः)</summary>
 
 कल्पः प्रकारः । अयं वक्ष्यमाणः । संबन्धिनः सब्रह्मचारिसमानोदकायाः । बान्धवाज्ञातयः ।

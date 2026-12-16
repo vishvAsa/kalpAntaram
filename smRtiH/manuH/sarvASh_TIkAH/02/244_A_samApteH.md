@@ -65,6 +65,11 @@ See Comparative notes for [Verse 2.243].
 नैष्ठिकस्तुतिर् इयं फलविधिना ।
 </details>
 
+<details><summary>भारुचिः (En - GPT 6.2 Sol.)</summary>
+
+This is praise of the lifelong brahmacārin by prescribing the fruit.
+</details>
+
 <details><summary>सर्वज्ञानारायणः (मन्वर्थनिबन्धः)</summary>
 
 फलमाह आसमाप्तेरिति । अञ्जसाशीघ्रं ब्राह्मणोहिरण्यगर्भस्य शाश्वतमविच्युतम् ।

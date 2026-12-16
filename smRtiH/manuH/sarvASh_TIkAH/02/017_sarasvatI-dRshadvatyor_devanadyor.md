@@ -51,6 +51,11 @@ This verse is quoted in *Hemādri* (Vrata, p. 27),—in the *Vīramitrodaya* (Pa
 देवसम्परिग्रहाद् देवनिर्मितत्वं च देशस्तुत्यर्थं ब्रह्म चोत्पन्नं (?) महर्षीणाम् अत्र किल प्रतिभातम् इति ब्रह्मावर्तो देशः अर्थसञ्ज्ञया स्तूयते ।
 </details>
 
+<details><summary>भारुचिः (En - GPT 6.2 Sol.)</summary>
+
+Its having been fashioned by the gods is due to its having been accepted by the gods, and is for the praise of the region. The Veda is said to have manifested itself to the great seers here [reading uncertain]. Thus the region Brahmāvarta is praised by a significant name.
+</details>
+
 <details><summary>सर्वज्ञानारायणः (मन्वर्थनिबन्धः)</summary>
 
 उक्तंशिष्टाचारं व्यवस्थापयितुं शिष्टस्य निमित्तान्निवासदेशविशेषानाह सरस्वतीति । दननद्योर्देवैरपि सेव्ययोर्नद्योः देवनिर्मितं देवैरुत्तमदेशतया विहितम् । ब्रह्मावर्तंतेऽनुवर्तते यत्र स ब्रह्मावर्तः ।

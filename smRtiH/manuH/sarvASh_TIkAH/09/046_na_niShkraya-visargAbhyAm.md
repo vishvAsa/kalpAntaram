@@ -77,3 +77,8 @@ This verse is quoted in *Smṛtitattva* (II, p. 149), which explains ‘*niṣkr
 यतो ऽस्य बीज-नाशः - परस्यावश्यं-भावि--क्षेत्र-प्राधान्यात् ।  
 तथा च लोके ॥ ९.४६ ॥
 </details>
+
+<details><summary>भारुचिः (En - GPT 6.2 Sol.)</summary>
+
+By this he shows that another's wife cannot lawfully be made one's own through any purchase or acceptance. Therefore loss of the seed of the other is inevitable, because of the primacy of the field. And thus in the world—
+</details>

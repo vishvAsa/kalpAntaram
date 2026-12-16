@@ -54,6 +54,18 @@ He who acts resolutely, is gentle and tolerant, who does not associate with pers
 शिष्टकरणशीलो वा दिष्टकारीति पाठान्तरव्याख्या । इदानीं सद्भिः सह सर्वसम्बन्धोपदेशाद् अनापद्य् असत्प्रतिग्रहो न प्राप्तः इष्यते । यः (?) स्याद् इत्य् आरम्भः ।
 </details>
 
+<details><summary>भारुचिः (En - GPT 6.2 Sol.)</summary>
+
+Through [good] association, the firmness in action of the snātaka is stated as connected with a particular fruit. Accordingly Vyāsa:
+
+कर्मणा मनसा वाचा यद् अभीक्ष्णं विषेवते ।  
+तस्य न्यासो भरत्य् एनं तस्मात् कल्याणम् आचरेत् ॥
+
+Whatever one constantly practices by action, mind and speech, the impression of it supports him [reading corrupt]; therefore he should practice what is good.
+
+Or, according to the alternative reading, diṣṭakārī means one who habitually does the acts of the cultivated. Now, from the teaching of all connections with good men, acceptance of improper gifts in the absence of distress would not be established, although it is desired [in certain cases]. Hence the undertaking of the following.
+</details>
+
 <details><summary>सर्वज्ञानारायणः (मन्वर्थनिबन्धः)</summary>
 
 दृढकारी यद्धर्मसाधनंकर्तुंप्रवृत्तस्ततोनिवृतः मृदुर्दुर्वचाक् दान्तः क्लेशसहः । असं वसन्सहावसन्नदमदानाभ्यामिति दमशब्देन तपःक्लेशसहत्वाभिधायिना तपोलक्ष्यते । व्रतैर्निषिद्धानाचरणनियमैः । क्वचित्तथाव्रतैतिपाठस्तत्रातदृकगृहीतनियमैत्यर्थः ।

@@ -37,3 +37,8 @@ As a clod of earth, being thrown, becomes dissolved as soon as it gets into the 
 
 तच् च वेदस्य त्रिवृत्यर्थम् इदं दर्शयति ॥ ११.२६० ॥
 </details>
+
+<details><summary>भारुचिः (En - GPT 6.2 Sol.)</summary>
+
+Now he shows what is meant by the threefold character of the Veda:
+</details>

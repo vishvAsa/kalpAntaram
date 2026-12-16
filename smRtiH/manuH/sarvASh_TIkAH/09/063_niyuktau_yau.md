@@ -53,3 +53,8 @@ See Comparative notes for [Verse 9.60].
 
 विधवानियोगविधीनां सर्वेषां व्यतिक्रमनिन्दार्थवादो ऽयम् अविशेषाद् विज्ञेयः, न केवलम् अनन्तरश्लोकस्य नियोगार्थनिर्वृत्त्युत्तरकालप्रतिषेधस्य । एष तावद् एव कारणाद् विधवानियोगः । अस्य प्रतिषेधः ॥ ९.६३ ॥
 </details>
+
+<details><summary>भारुचिः (En - GPT 6.2 Sol.)</summary>
+
+This condemnatory explanatory statement of transgression of all the rules of appointment of a widow is to be understood without distinction, not merely of the prohibition of the immediately preceding verse concerning the time after the accomplishment of the purpose of appointment. So far is appointment of a widow for a particular reason. The prohibition of this follows.
+</details>

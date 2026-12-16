@@ -76,3 +76,8 @@ seq*.\]]
 
 चाण्डालादिभिः, तस्य शूद्रधर्मे ऽप्य् अनधिकारात् । अस्याभिप्रायः को हि शक्तो भगवतो धर्मस्य हेतुतः साधुत्वम् अवधारयितुम् । एवं हि हेत्वनवस्थानात् धर्मानवस्थानम् अपि प्रसज्येत । तथा चैतत् पुरस्तात् प्रत्याख्यातम् एव "अचिन्त्यस्याप्रमेयस्य" इत्य् अत्र । एवं च सति यथोपदेशं बीजयोन्योः प्राधान्यम् अभ्युपगन्तव्यम्, न त्व् अनुमानतः । उपदेशविषयाद् अन्यत्रापि यथा सुखदुःखयोर् धर्माधर्मोत्पत्ताव् इति । तथा च कृत्वा ॥ १०.६७ ॥
 </details>
+
+<details><summary>भारुचिः (En - GPT 6.2 Sol.)</summary>
+
+[After the first line:] Through the domestic sacrifices and the like, as the Pāraśava and others. [After the second:] As the Caṇḍāla and others, because of his lack of eligibility even for the dharma of a Śūdra. The intention is: who can determine from causes the propriety of the venerable dharma? For thus, because the cause is not fixed, the dharma too would be unsettled. And this has been refuted previously under “inconceivable and immeasurable.” Thus the predominance of seed and womb must be admitted according to the teaching, not by inference beyond the scope of the teaching, as in the production of pleasure and pain by dharma and adharma. And accordingly—
+</details>

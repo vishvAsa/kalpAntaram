@@ -49,3 +49,8 @@ This verse is quoted in *Vīramitrodaya* (Rājanīti, p. 326).
 
 साधुकारी चैव क्षयं गच्छति **दैवाद्**, अपरः **पूर्वक्ष्तेन** प्रमादेन तस्योभयथापि **क्षीणस्या**त्मसंवरणक्रियासनम्; यश् च परस्य शत्रुः स विजिगीषोर् मित्रं तस्मिन् क्षीणे तदनुरोधात् समर्थो ऽप्य् आसीत । एवं **द्विविधम् आसनम्** । "मोहात् पूर्वकृतेन वा" इत्य् अपरो हेतुपाठः ॥ ७.१६६ ॥
 </details>
+
+<details><summary>भारुचिः (En - GPT 6.2 Sol.)</summary>
+
+Even one who does good comes to diminution through fate, and another through a former lapse of negligence. For one diminished in either way, remaining in place is the activity of securing himself. The enemy of the other is the friend of the would-be conqueror. When that friend has diminished, out of consideration for him even one capable should remain in place. Thus remaining in place is twofold. मोहात् पूर्वकृतेन वा — “Through delusion or what was previously done” — is another reading of the cause.
+</details>

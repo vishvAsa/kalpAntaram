@@ -79,3 +79,8 @@ the father’s property; an Appointed Daughter’s also is equal to him; all the
 
 **जातो यथौरस** इत्य् एतद्गुणवतः क्षेत्रजस्य पित्र्यांशप्राप्त्यर्थं वचनम् । एवं च सति पूर्वोक्तायास् समांशताया अयम् अपवादः गुणवदपत्यतयारम्भसामर्थ्याद् विज्ञेयः । इतरथा हि पूर्वश्लोकार्थपत्तिसिद्धत्वाद् अनारभ्यम् एतत् स्यात् । एवं चात्र स्तुत्यर्थं प्रशंसावचनम् उपपद्यते इदं **क्षेत्रिकस्य तु तद्बीजं धर्मतः प्रसवश् च सः** इति । न चाकस्मात् प्रशंसावचनम् इदं भवितुम् अर्हति । तथा च ॥ ९.१४५ ॥
 </details>
+
+<details><summary>भारुचिः (En - GPT 6.2 Sol.)</summary>
+
+“Born like a bodily son” is a statement for obtaining the father's share by a field-born son possessed of such qualities. Thus, owing to the undertaking of a new rule, this is understood as an exception to the previously stated equality of shares, because of the offspring's possession of qualities. Otherwise, since it would be established by implication of the preceding verse, this would not need to be undertaken. And thus the statement of praise is appropriate here, “the seed and offspring belong according to dharma to the field-owner.” And this praise cannot be without a reason. Accordingly—
+</details>

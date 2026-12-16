@@ -71,3 +71,15 @@ different from these two, and is called the *Supreme* Self, who, being the infal
 
 **महच्**छब्देन तद् एवान्तःकरणं गृह्यते लिङ्गादिशब्दपर्यायः । **क्षेत्रज्ञस्** तु कामाधिकारपुरुषः सुखदुःखोपभोक्ता । **उच्चावचेषु भूतेष्व्** औत्तराधर्येण व्यवस्थितेष्व् इत्य् अर्थः । बहुलपर्यायो वायम् **उच्चावच**सब्दः । बहुष्व् इत्य् अर्थः, स्थितं तं परमात्मानं चेतनाचेतनव्यतिरिक्तम् उपरिष्टाद् वक्ष्यमाणम् । व्याप्य तिष्ठतः संश्रय इत्य् अर्थः । तथा च व्यासः-
 </details>
+
+<details><summary>भारुचिः (En - GPT 6.2 Sol.)</summary>
+
+By the word “great” that very internal organ is understood; it is synonymous with subtle body and the like. The knower of the field is the person entitled to pursue desired ends, who experiences pleasure and pain. “In beings high and low” means those arranged in ascending and descending order. Or the word uccāvaca is synonymous with numerous, meaning “in many.” “Him who is present” refers to the Supreme Self, distinct from the sentient and insentient, who will be described below. “They abide pervading” means that they have him as their support. Thus Vyāsa says:
+
+[द्वाव् इमौ पुरुषौ लोके क्षरश् चाक्षर एव च ।  
+क्षरः सर्वाणि भूतानि कूटस्थो ऽक्षर उच्यते ॥  
+उत्तमः पुरुषस् त्व् अन्यः परमात्मेत्य् उदाहृतः ।  
+यो लोकत्रयम् आविश्य बिभर्त्य् अव्यय ईश्वरः ॥ इति ॥ १२.१४ ॥
+
+There are these two persons in the world, the perishable and the imperishable. The perishable is all beings; the immutable is called the imperishable. But another is the highest Person, declared to be the Supreme Self, the imperishable Lord who, entering the three worlds, sustains them. (Bhagavadgītā 15.16–17.)
+</details>

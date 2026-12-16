@@ -56,3 +56,8 @@ This verse is quoted in *Vīramitrodaya* (Rājanīti, p. 328).
 
 **आयत्यां** तावद् गुणदोषौ सर्वकार्येषु विज्ञेयौ; शेषावधृतिर् अनुष्ठानं च तस्य राजतन्त्रानुग्रहाय दोषपरिहारेणेति एवं च तत्शत्रुनिबर्हणं कवचम् इव सर्वकार्यानुगतं नित्यं विजिगीषुणा चिन्त्यम् ॥ ७.१७९ ॥
 </details>
+
+<details><summary>भारुचिः (En - GPT 6.2 Sol.)</summary>
+
+First, advantages and disadvantages in the future are to be known in all affairs. The determination of what remains and its performance are for the benefit of the king's government, through the avoidance of faults. Thus the suppression of enemies, like armour extending over all affairs, is always to be considered by the would-be conqueror.
+</details>

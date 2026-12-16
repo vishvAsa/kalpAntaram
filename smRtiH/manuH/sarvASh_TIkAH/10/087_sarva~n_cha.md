@@ -52,3 +52,8 @@ See Comparative notes for [Verse 10.85].
 
 शाणादीनाम् अरक्तार्थ आरम्भः । तथौषधयो ऽविक्रेयाः ॥ १०.८७ ॥
 </details>
+
+<details><summary>भारुचिः (En - GPT 6.2 Sol.)</summary>
+
+The undertaking of the mention of hemp and the like is for undyed ones. Likewise medicinal plants may not be sold.
+</details>

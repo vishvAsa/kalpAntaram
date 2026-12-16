@@ -64,3 +64,8 @@ the revealed law, and for the breach of the rules laid down for the Accomplished
 
 **नित्यानां** प्रधानकर्मणाम् अग्निहोत्रादीनाम् अतिवर्तने **ऽभोजनम्** । श्रौतं च नानार्थत्वात् समुच्चीयते । गुणकर्मणां वा । **स्नातकव्रतलोपे** चानिर्दिष्टप्रायश्चित्तम् इदम् एव स्यात् ॥ ११.२०२ ॥
 </details>
+
+<details><summary>भारुचिः (En - GPT 6.2 Sol.)</summary>
+
+Fasting applies to the transgression of principal obligatory acts, such as the Agnihotra. The expiation enjoined by Śruti is combined with it, because their purposes differ. Or the statement refers to subsidiary acts. This is also the expiation for a breach of a graduate's vow for which no particular expiation has been prescribed.
+</details>

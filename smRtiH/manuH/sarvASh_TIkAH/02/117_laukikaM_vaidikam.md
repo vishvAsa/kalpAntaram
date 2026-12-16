@@ -105,6 +105,11 @@ whom one acquires knowledge, either temporal or scriptural or related to Dharma.
 लौकिकं पौरुषेयत्वाद् अन्नं विज्ञानवैदिकम् । मन्त्रब्राह्मणम् आध्यात्मिकमौनिवदन्तस् तत्त्वादरार्थं (?) पृथग्वचनम् । अथ वा वेदाव्यतिरिक्तास्वाध्यात्मविद्यासु भवम् आध्यत्मिकम् आयुर्वेदशास्त्रात्मकं वा किञ्चिद् ज्ञानं तद्धितार्थं यस् तद् आददीत तं पूर्वम् अभिवादयेत् । कुतः । स्वयोनिगुरुभ्य एवं च स्वयोनिगुरुविद्या गुरुसन्निधाव् एतच्छास्त्रम् अर्थवद् विज्ञेयम् । अन्ययोथा(?)ध्ययनप्रतिषेधद्वारेणान्यायाध्ययनं विधाय यत् स्तेनेति (??) ।
 </details>
 
+<details><summary>भारुचिः (En - GPT 6.2 Sol.)</summary>
+
+Worldly knowledge is human in origin [the intervening word is damaged]; Vedic knowledge is that of mantra and Brāhmaṇa. Knowledge of the Self concerns the doctrine of sages and the ultimate truth; its separate mention is for the sake of honour [uncertain]. Or knowledge pertaining to the Self may be that which belongs to disciplines distinct from the Veda that concern the Self, or some knowledge pertaining to the science of medicine. The person from whom he would acquire such knowledge he should first salute. From whom? From teachers of his own class. Thus this injunction is to be understood as having application in the presence of a teacher of his own class who imparts knowledge. Otherwise [the rule against improper study and the designation of the thief of knowledge would conflict; the wording is corrupt].
+</details>
+
 <details><summary>सर्वज्ञानारायणः (मन्वर्थनिबन्धः)</summary>
 
 लौकिकमौषधनीत्यादिविषयम् । वैदिकं यज्ञादिकर्मकाण्डविषयम् । आध्यात्मिकमात्मविषयम् । तं पूर्वमभिवादयेदाचार्यादिष्वसत्सु । अत्रापि ज्ञानप्रकर्षाधिक्यापेक्षया प्राथम्यमूह्यम् यथा आद्यापेक्षया द्वितीयस्य तदपेक्षया तृतीयस्य अभिवादनादिरूपम् ।

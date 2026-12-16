@@ -66,3 +66,8 @@ penance.’
 
 अन्यतमम् इति वर्तते । एवं चेच्छया प्रत्येकं गुरुप्रायश्चित्तोपदेशैर् अनिच्चया तस्य लघुत्वम् अर्थसिद्धम् पूर्वशास्त्राद् एव ॥ ११.१२४ ॥
 </details>
+
+<details><summary>भारुचिः (En - GPT 6.2 Sol.)</summary>
+
+“Any one” continues in force. And thus from the teachings of a grave expiation for each when wilfully performed, its lightness when unwillingly done is established by implication from the preceding śāstra itself.
+</details>

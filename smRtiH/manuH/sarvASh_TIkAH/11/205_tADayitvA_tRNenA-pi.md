@@ -58,6 +58,11 @@ See Comparative notes for [Verse 11.204].
 विवादश् च लौकिको वा कलहो विज्ञेयः, नेतरः, तस्य वादसंज्ञत्वात् ॥ ११.२०४ ॥
 </details>
 
+<details><summary>भारुचिः (En - GPT 6.2 Sol.)</summary>
+
+A dispute is to be understood as an ordinary worldly quarrel, not the other kind, for the latter is called a philosophical debate (vāda).
+</details>
+
 <details><summary>मानवार्यभाष्यम्</summary>
 
 प्रमाण करे अर्थात उनमें रद्द बदल न करे (च) और(प्रधानपुरुषैः, सह, एनं, रत्नैः, पूजयेत्) नूतन राजा के आमात्यादिकों सहित उसका रत्नों से पूजन करे अर्थात दीवान तथा वज़ीरों के सहित उस गद्दी पर बैठाये हुए राजा का रत्नों से सत्कार करे अर्थात उनको "खिलत" देवे ॥

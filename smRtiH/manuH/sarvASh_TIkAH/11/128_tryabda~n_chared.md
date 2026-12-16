@@ -76,6 +76,11 @@ See Comparative notes for [Verse 11.126].
 **जटिल**वचनं नियमार्थत्वाद् अन्येषां खट्वाङ्गीत्येवमादीनां निवृत्त्यर्थम् ॥ ११.१२७ ॥
 </details>
 
+<details><summary>भारुचिः (En - GPT 6.2 Sol.)</summary>
+
+The statement of wearing matted hair, having the purpose of restriction, is for excluding the other requirements, such as bearing a skull-topped staff.
+</details>
+
 <details><summary>मानवार्यभाष्यम्</summary>
 
 पदा०-(अवकृष्टस्य) निकृष्ट भृत्य को (वेतनं) वेतन=तनुख्रा (पणः) एक पण (देयः) देवे (उत्कृष्टस्य) उत्कृष्ट=अच्छा काम करने वाले सेवक को (षट्) छः पण=छ: गुना देवे (तथा) इसी प्रकार (षाण्मासिकः) छठे महीने (आच्छादः) एक जेड़ा वस्त्र और (मासिकः, धान्यद्रोणः) प्रत्येक महीने एक द्रोण धान्य देवे ॥

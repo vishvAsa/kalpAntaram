@@ -97,6 +97,11 @@ the east, with speech in check, not decrying the food, nor scattering it, with m
 स्त(स्न)पनमात्रम् अनर्थकम् इति यत् काम्यो ऽयं विधिर् इत्य् <u>एके</u> । अनुपदेशरूपैस् तु विधानाद् दिङ्मात्रस्तुतिर् अन्तरालप्रतिषेधार्थम् इत्य् <u>अपरे</u> । न च "इदं भैक्षाशनं भुङ्क्ते" इत्य् आख्यातान्तरेण निर्देशात् भैक्षाशनाङ्गत्वे ह्य् आयुष्यं प्राङ्मुखो नाश्नीयात् (?) इति ब्रूयात् । न त्व् एवम् अवोचद् यतस् तद् अजिज्ञापेयं (?) न भिक्षाशनाङ्गम् इदम् । अतश् च सार्वत्रिको ऽयं विधिर् इत्य् अवगम्यते । "निवेद्य गुरवे ऽश्नीयात्" (म्ध् २.५१) इत्य् उक्तम् । यतस् तद्विधिर् उपदिश्यत् ।
 </details>
 
+<details><summary>भारुचिः (En - GPT 6.2 Sol.)</summary>
+
+Some say that this is an injunction of acts undertaken for a desired result, since a mere [statement of the direction; reading corrupt] would be purposeless. Others say that, since the statements are not in the form of an injunction, they merely praise the directions, in order to prohibit the intermediate directions. And this is not subsidiary to the eating of alms, for it is stated with a different finite verb. If it were subsidiary to eating alms, he would say, for example, “Facing east, he should eat for long life.” [The source's verbal form is uncertain.] He has not said so; accordingly it is indicated that this is not subsidiary to eating alms. Hence this rule is understood to apply generally. It has been stated, “निवेद्य गुरवेऽश्नीयात्” — “Having presented it to the teacher, he should eat” (2.51). Therefore the procedure for that is taught.
+</details>
+
 <details><summary>सर्वज्ञानारायणः (मन्वर्थनिबन्धः)</summary>
 
 सर्वासुदिक्षुफलानिदर्शयति आयुष्यमिति । यत्प्रभुंक्ते तदायूष्यमायुषोहितमिति योज्यं यदुदङ्मुखोभुंक्ते ततश्रियं भुंक्तैत्यावर्तनीयं एवमृत्तमित्यत्रापि ऋतंयज्ञःसत्यंवा ।

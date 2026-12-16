@@ -76,3 +76,8 @@ See Comparative notes for [Verse 9.145].
 
 विधिजातापत्यस्तुतिर् इयम्, अविधिजातापत्यनिन्दया, पितृधनांशप्राप्त्यर्थम् । अन्यस् त्व् आह- यद् उक्तं "देवराद् वा सपिण्डाद् वा" नियुक्तासुतो रिक्थभाग् इति [तस्या]यं प्रतिषेधः । उक्तनिषिद्धत्वाच् च विकल्पेन रिक्थभाक्त्वं विज्ञेयम् । गुणोपेक्षया चान्यतरम् अध्यवसितव्यम् ॥ ९.१४७ ॥
 </details>
+
+<details><summary>भारुचिः (En - GPT 6.2 Sol.)</summary>
+
+This is praise of offspring born according to the rule through condemnation of offspring born contrary to the rule, for the sake of obtaining a share of the father's wealth. Another says: what was stated, “from a brother-in-law or sapiṇḍa,” that the son of the appointed woman shares in inheritance, is here prohibited. And since it has been prescribed and prohibited, the entitlement to a share in inheritance is to be understood as an alternative. And one of the two must be decided upon with regard to qualities.
+</details>

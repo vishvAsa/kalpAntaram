@@ -67,6 +67,20 @@ what is enjoined and by doing what is forbidden, and by not controlling the sens
 एवं च सति यथा वेदानभ्यासाचारवर्जनालस्यानि पूर्णायुषो मरणहेतव एवम् (?) अयं विशेषेण दोषो वक्ष्यमानास् तथा च लशुनादिगुरुत्वप्रदर्शनं तत्परिवर्जनादरार्थं विज्ञेयम् । सो ऽयम् अन्नदोषो ऽधुनोच्यते ।
 </details>
 
+<details><summary>भारुचिः (En - GPT 6.2 Sol.)</summary>
+
+The question was about those “thus performing their own dharma as prescribed” (5.2); the reply begins “through failure to practise the Vedas.” This is not consistent, since the question concerns those performing their own dharma. The resolution is this: the previously stated matter, practice of the Veda and so forth, is not exclusively [the whole of] one's dharma. What then? There is this other duty, the avoidance of the fault about to be stated [reading uncertain]. This dialogue, consisting of question and reply, is intended to teach its seriousness. Hence its separate treatment. The prohibited foods, garlic and the rest, have a gravity beyond the substances previously stated [reading uncertain], as is evident from the specific expiation taught:
+
+छत्राकं वड्वराहं च लशुनं ग्रामकुक्कुटम् ।  
+पलाण्डुं गृञ्जनं चैव मत्या जग्ध्वा पतेद् द्विजः ॥  
+अमत्यैतानि षड् जग्ध्वा कृच्छ्रं सान्तपनं चरेत् ।
+यतिचान्द्रायणम् वापि शेषेषूपवसेद् अहः ॥ इति । (MDह् ५.१९–२०)
+
+Having deliberately eaten mushrooms, the village pig, garlic, village fowl, onion or gṛñjana, a twice-born man falls. Having eaten these six unintentionally, he should perform the Sāntapana Kṛcchra or the ascetic's Cāndrāyaṇa; in the case of the rest he should fast for one day (5.19–20). [Read viḍvarāha for vaḍvarāha.]
+
+Thus, just as lack of practice of the Vedas, abandonment of conduct, and indolence are causes of death before one's full lifetime, so particularly is this fault about to be stated. The indication of the gravity of garlic and the rest should be understood as intended to induce care in avoiding them. Now this fault of food is stated.
+</details>
+
 <details><summary>सर्वज्ञानारायणः (मन्वर्थनिबन्धः)</summary>
 
 वृत्तेनाचरणेन । विप्रैतितस्य प्राधान्यादुक्तम् । वेदः श्रुतिः शास्त्रंधर्मशास्त्रम् । अत्रस्नातकव्रतमध्ये केषांचिदन्यत्रोक्तानामपि पुनरभिधानं स्नातकव्रतलोपनिमित्तैकाह्रग्रहभोजनप्रायश्चित्तप्राप्त्यर्थमिति द्रष्टव्यम् ।  

@@ -97,3 +97,8 @@ See Comparative notes for [Verse 11.234].
 
 ग्रहनक्षत्रवैषम्यनिमित्ता आपद् **दुस्तरा** । **दुरापं** चान्तर्धानावेशाकाशगमनाद्यैश्वर्यजीवितैव । **दुर्गं** च यद् दुरार्छं (?) स्वर्गादि । **यच् च दुष्करं** कृत्स्नसमुद्रपानमृतसंजीवनाद्य् अगस्त्यजमदग्निप्रभृतीनां तत् सर्वं तपसा शक्यम् इति । सेयम् उक्तस्य सामर्थ्येन प्रायश्चित्ततपःस्तुतिर् एव प्रकरणसामर्थ्याद् विज्ञेया । येन ॥ ११.२३५–२३६ ॥
 </details>
+
+<details><summary>भारुचिः (En - GPT 6.2 Sol.)</summary>
+
+A calamity caused by an adverse conjunction of planets and lunar mansions is hard to cross. Powers such as invisibility, entering another body, travelling through the sky, and long life, are hard to obtain. What is difficult to approach, such as heaven, is hard to reach. Drinking up the entire ocean, reviving the dead and the like, as performed by Agastya, Jamadagni and others, are hard to accomplish. All that is possible through austerity. Thus, in accordance with the meaning of what has been said, this is understood, from the context, as praise of the austerity of expiation. For:
+</details>

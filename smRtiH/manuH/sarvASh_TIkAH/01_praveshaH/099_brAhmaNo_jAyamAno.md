@@ -54,6 +54,18 @@ See Comparative notes for [Verse 1.94 (Brahmā created the Brāhmaṇas)].
 इत्य् एवं च धर्मकोशगोप्तुर् इत्थम्भूतस्य ।
 </details>
 
+<details><summary>भारुचिः (En - GPT 6.2 Sol.)</summary>
+
+The Brāhmaṇa at the very moment of being born: the particle hi expresses restriction. Where? On the earth. He becomes superior. To whom? The connection with the words “of all beings,” although separated, must be understood from the sense. For what reason is he superior to them [corrupt]? Does he possess kingship over them? He says no. How then? Because he is the protector of the treasury of dharma. This is to be understood as resulting from his teaching, expounding and officiating at sacrifices. Thus he will say:
+
+सर्वेषां ब्राह्मणो विद्याद् वृत्त्युपायान् स्वकर्मसु ।  
+प्रब्रूयाद् इतरेभ्यश् च स्वयं चैव तथा भवेत् ॥
+
+“The Brāhmaṇa should know the means of livelihood of all in their respective occupations; he should explain them to the others and should himself act accordingly” (10.2).
+
+And thus of this protector of the treasury of dharma, possessing such characteristics:
+</details>
+
 <details><summary>सर्वज्ञानारायणः (मन्वर्थनिबन्धः)</summary>
 
 ब्राह्मणैति । जायमानएव पृथिव्यां पृथिव्याधीश्वरोभूत्वा जायते । नतुक्षत्रियादिः । अतोसौ सर्वभूतानामीश्वरः । स्वेच्छयाआदेष्टा यतः उपदेशादिद्वारा धर्मस्य रूपस्यकोशस्य गुप्तयेऽसौ जनितः ।

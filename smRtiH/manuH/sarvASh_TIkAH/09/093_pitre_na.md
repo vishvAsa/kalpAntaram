@@ -66,3 +66,8 @@ living at her father’s house, before she has been betrothed to a man, has to b
 
 स्मृत्यन्तरेष्व् अयं श्लोको न त्व् अत्र समाम्नायते ॥ ९.९३ ॥
 </details>
+
+<details><summary>भारुचिः (En - GPT 6.2 Sol.)</summary>
+
+This verse occurs in other Smṛtis; it is not transmitted here. [It is nevertheless quoted in the supplied transcript.]
+</details>

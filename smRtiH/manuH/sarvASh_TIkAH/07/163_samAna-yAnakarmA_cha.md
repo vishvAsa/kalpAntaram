@@ -71,3 +71,8 @@ concluded under this consideration is called *Pratīkāra-sandhi*. When two part
 
 संभूय यानं यस्य स **समानयानकर्मा** संधिः । त्वम् इतो याहि अहम् इति यास्यामीत्य् असमानयानकर्मा **विपरीतः** संधिः । तथा कोशादिलाभेनैकस्य तदात्वयुक्तः इतरस्यायतियुक्तः । एवं चायं **द्विलक्षणः** संपद्यते **संधिः** ॥ ७.१६३ ॥
 </details>
+
+<details><summary>भारुचिः (En - GPT 6.2 Sol.)</summary>
+
+Peace in which there is marching in association is one involving a joint expedition. “You go from here, I shall go from here”: this is the opposite peace, not involving a joint expedition. Likewise, through gain of treasury and the like, it is connected with present advantage for one and future advantage for the other. Thus peace comes to have two characteristics.
+</details>

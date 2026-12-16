@@ -72,6 +72,11 @@ the physical body.’
 विप्रग्रहणं दर्शनार्थम् । त्रयाणां प्रकृतत्वात् । किं चान्यत् ।
 </details>
 
+<details><summary>भारुचिः (En - GPT 6.2 Sol.)</summary>
+
+The mention of the Brāhmaṇa is illustrative, because all three [twice-born varṇas] are under consideration. What else?
+</details>
+
 <details><summary>सर्वज्ञानारायणः (मन्वर्थनिबन्धः)</summary>
 
 केवलोत्पत्तिमात्रकारिणः पितुर्ब्रह्मपिता सावित्र्यामुत्पादयिता गरीयान् प्रेत्यमोक्षसाधनपर्यन्तयोग्यतापादकत्वादिह च सर्वकर्माधिकारापादकत्वात् । शाश्वतंचिरकालस्थायिफलम् क्वचित्ब्रह्मदात्रोरिति पाठः ।

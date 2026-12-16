@@ -76,6 +76,11 @@ sacrifice-seller, of the carpenter, of the leather-dealer, of the loose’woman 
 **स्तेनः** सुवर्णाद् अन्यद्रव्यापहारकः । पातकिनस् तूपरिषाद् वक्ष्यन्ते । **निगडो** वार्धुषिकः ।
 </details>
 
+<details><summary>भारुचिः (En - GPT 6.2 Sol.)</summary>
+
+A thief is one who appropriates an object other than gold; sinners guilty of the [major] offenses will be stated below. Nigaḍa is a usurer [the gloss is textually doubtful].
+</details>
+
 <details><summary>सर्वज्ञानारायणः (मन्वर्थनिबन्धः)</summary>
 
 स्तेनोऽल्पस्तेयवृत्तिः । गायनोगानवृत्तिः । एवं तक्षणः काष्ठादितक्षणवृत्तेः । वार्धुषकस्य धनवर्धनेन जीवतः । दीक्षितस्य अग्नीषोमीयवपायागात्प्राक् । कदर्यस्य क्षपणस्य । बद्धस्य रज्वादिना । निगडस्य निगडबद्धस्य ।

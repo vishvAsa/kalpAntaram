@@ -45,3 +45,8 @@ See Comparative notes for [Verse 9.264-266].
 एवं च सति ।
 **ये** तस्कराः प्रकरणे नोपगच्छन्ति राजशासनान्, **ये च मूलप्रणिहितास्** तस्करा नोपगच्छन्ति चण्डिका[यागा]दिषु । तांश् च तेभ्य एवागमय्य **हन्यात्** । एवम् अपि च वर्तमानश् चोरनिग्रहे ॥ ९.२६९ ॥
 </details>
+
+<details><summary>भारुचिः (En - GPT 6.2 Sol.)</summary>
+
+Those thieves who in the context do not come in response to the king's command, and those thieves set at the root of the matter who do not come to the worship of Caṇḍikā and the like, having learnt of them from those very men, he should kill. And even when acting thus in restraining thieves—
+</details>

@@ -131,3 +131,8 @@ See Comparative notes for [Verse 11.108].
 
 अविद्यमानायाम् अनन्तरदक्षिणायां चरितप्रायश्चित्तस्य सर्वस्वं दक्षिणा तच् चैकादशभ्यो गोरूपेभ्यः सर्वस्वम् अर्वाग् इति सामर्थ्याद् गम्यते । गावो ऽन्यद् वोभयं वा ॥ ११.११५ ॥
 </details>
+
+<details><summary>भारुचिः (En - GPT 6.2 Sol.)</summary>
+
+When the immediately preceding fee is not available, all the property of the one who has performed the expiation is the fee. And that his entire property is less than the eleven head of cattle is understood by implication. [It may be] cows, other property, or both.
+</details>

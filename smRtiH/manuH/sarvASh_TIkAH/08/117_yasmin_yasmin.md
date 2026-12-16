@@ -58,3 +58,8 @@ This verse is quoted in *Mitākṣarā* (on 2.77), to the effect that even thoug
 
 अर्धसमाप्ते निवर्तनम्, दण्डान्ते ऽपि कृते **अकृतं भवेत्** । एवं च सति पुनस् तत् परीक्ष्यं निवृत्तिवचनात् । तच् च पुनः —
 </details>
+
+<details><summary>भारुचिः (En - GPT 6.2 Sol.)</summary>
+
+Reversal when it is half completed; even when it has been completed up to the imposition of punishment, it should become as not done. Thus it must be examined again, from the statement of reversal. This, in turn:
+</details>

@@ -78,3 +78,8 @@ This verse is quoted in *Vīramitrodaya* (Rājanīti, p. 328);—‘and *in Nīt
 
 धनादिषु गन्धेन मित्रम् अपि शत्रुतां श्रयते, तथोदासीनशत्रौ तु का कथा । अत उक्तैर् उपायैस् तत्प्रवर्तनेने स्वान् प्रति भान्तम् आत्मानं मित्रादिभ्यो ऽधिकं कुर्यात्, न मित्रमुदासीनो वेत्य् आस्था कर्तव्या ॥ ७.१७७ ॥
 </details>
+
+<details><summary>भारुचिः (En - GPT 6.2 Sol.)</summary>
+
+Even a friend, through a scent of wealth and the like, takes to enmity; what then need be said of the neutral ruler and the enemy? Therefore by the stated means and by putting them into operation he should make himself distinguished among his own and superior to friends and the rest. Confidence should not be placed in someone merely on the ground that he is a friend or neutral ruler.
+</details>

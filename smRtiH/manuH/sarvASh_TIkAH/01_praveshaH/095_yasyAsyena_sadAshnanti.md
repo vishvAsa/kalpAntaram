@@ -43,6 +43,11 @@ See Comparative notes for [Verse 1.94 (Brahmā created the Brāhmaṇas)].
 अन्यप्राप्त्युपायासम्भवाद् धव्यकव्यानां देवपितृभिर् युक्तम् इदं विस्मयात् तत्स्तुतिवचनं "**किं भूतम् अधिकं ततः**" इति तज्जग्धान्नाशनेन वा देवपितॄणां प्रकल्प्य, पादेनेयं स्तुतिः । अस्मिन् पक्षे स्तुत्यब्राह्मणविशेषनार्थम् इदम् अधुना स्लोकद्वयम् आरभ्यते । एवं च न जातिमात्रापेक्षेयम् अस्मिन् प्रकरणे ब्राह्मणस्तुतिः, किं तर्हि । यादृग्गुनं ब्राह्मणं वक्ष्यामस् तदपेक्षेयं ब्राह्मणप्रशंसा ।
 </details>
 
+<details><summary>भारुचिः (En - GPT 6.2 Sol.)</summary>
+
+Because of the impossibility of another means by which gods and ancestors obtain the havya and kavya, the expression of praise, “What being is superior to him?” is appropriate as an expression of astonishment. Or this foot of the verse is praise based on the supposition that gods and ancestors eat the food which he has eaten. In this interpretation, the following two verses are now commenced to specify the Brāhmaṇa who is the object of praise. Thus the praise of the Brāhmaṇa in this section does not have regard to birth alone. What then? The praise of the Brāhmaṇa has regard to the Brāhmaṇa possessing the qualities that we shall state.
+</details>
+
 <details><summary>सर्वज्ञानारायणः (मन्वर्थनिबन्धः)</summary>
 
 यस्यास्येनेति । आस्येनाभ्यवहरणसाधनभूतेन ।

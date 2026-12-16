@@ -61,3 +61,8 @@ See Comparative notes for [Verse 10.6].
 
 **मूलव्यसनं** मारणवृत्तिर् इत्य् अर्थः । वध्यमारणं राजदेशाद् अनाथशवनिर्हरणं तद्वस्त्रादिग्रहणं प्रेतपिण्डभोजनम् इत्य् एवमादिवृत्तिः **पुल्कस्यां चण्डालेन जायते** ॥ १०.३८ ॥
 </details>
+
+<details><summary>भारुचिः (En - GPT 6.2 Sol.)</summary>
+
+“Destruction at the root” means the occupation of killing. One whose livelihood consists of such things as execution of those sentenced to death by the king's order, removal of unclaimed corpses, taking their clothes and the like, and eating the rice balls offered to the dead, is born by a Caṇḍāla in a Pulkasa woman.
+</details>

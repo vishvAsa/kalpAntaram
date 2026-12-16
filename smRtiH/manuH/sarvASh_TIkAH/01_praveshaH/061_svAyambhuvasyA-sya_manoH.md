@@ -47,6 +47,11 @@ The text proceeds to point out one such work common to the Manus:—“*They hav
 तान् मनुपुत्रान् (?) विशेषनामभिः प्रदर्शयति व्यवहार्थम् ।
 </details>
 
+<details><summary>भारुचिः (En - GPT 6.2 Sol.)</summary>
+
+He identifies those descendants of Manu [uncertain reading] by their particular names for the purposes of usage.
+</details>
+
 <details><summary>सर्वज्ञानारायणः (मन्वर्थनिबन्धः)</summary>
 
 स्वायंभुवस्येति । अस्य वंशभवाः अन्ये षण्मनवोपि स्वाइति अन्येप्युपलक्ष्याः पूर्ववत् ।

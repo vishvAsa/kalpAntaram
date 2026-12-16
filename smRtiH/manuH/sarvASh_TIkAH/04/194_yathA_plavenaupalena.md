@@ -45,6 +45,11 @@ The term, ‘*pratīcchaka*’ is to be explained as ‘*pratīcchām karoti*’
 कः अत्र (?) उपमानार्थः । यथा प्लव आत्मना निमज्जति तदारूढं धारयितुम् अशक्तः न्यायागतम् एभ्या (?) दीयमानं स नमन्नधो (?) गच्छति दातारं धारयितुम् असमर्थम् इत्य् अधुना प्रच्छन्नभावदोषतयैषा दुर्विज्ञानत्वात् तद्विभावम् इदं लक्षणम् आरभ्यते परिहारार्थम् ।
 </details>
 
+<details><summary>भारुचिः (En - GPT 6.2 Sol.)</summary>
+
+What is the meaning of the comparison? Just as the raft itself sinks and is incapable of supporting one who has mounted it, so what is lawfully acquired and given to them goes down [corrupt wording], being incapable of supporting the giver. Now because of the defect of their concealed disposition, they are difficult to recognize; the following definition is undertaken to make them known for the sake of avoiding them.
+</details>
+
 <details><summary>राघवानन्दः (मन्वर्थचन्द्रिका)</summary>
 
 औपलेनाश्मनिर्मितेन । प्रतीच्छकोधनंप्रति लुब्धोग्रहीता ।

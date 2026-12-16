@@ -77,6 +77,11 @@ See Comparative notes for [Verse 10.81].
 **कृष्ट्गोरक्ष**ग्रहणं च सर्ववैश्यवृत्तिप्रदर्शनार्थम् । स्वयं करणपक्षे चेयं ब्राह्मणस्य वैस्यवृत्तिर् उच्यते । अस्वयं कृता तु पूर्वम् उक्ता "ऋतामृताभ्यां जीवेत" इत्य् एवमादौ । एवं च वैश्यवृत्तेः प्रकरणभेद उपपद्यते । बहुलम् आसाम् इदम् अधुनोच्यते ॥ १०.८२ ॥
 </details>
 
+<details><summary>भारुचिः (En - GPT 6.2 Sol.)</summary>
+
+And the mention of agriculture and cattle keeping is for showing all the Vaiśya's means of livelihood. This Vaiśya livelihood of the Brahmin is stated on the assumption of doing it himself. But that not done by himself was stated earlier, in “he may live by ṛta and amṛta,” and the like. And thus the difference of the context of the Vaiśya livelihood is appropriate. Now this is stated in regard to the various occupations.
+</details>
+
 <details><summary>मानवार्यभाष्यम्</summary>
 
 पदा०-( यदा, सर्वभावेषु, भावेन, निःस्पृहः, भवति) जब

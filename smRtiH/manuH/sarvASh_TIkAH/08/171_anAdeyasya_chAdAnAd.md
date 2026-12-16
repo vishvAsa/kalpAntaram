@@ -63,3 +63,8 @@ See Comparative notes for [Verse 8.170].
 
 अत्र चादेयापरिवर्जननियमः शास्त्रसामर्थ्यात् । अतो वर्ज[नीयवर्जयितुः ॥ ८.१७० ॥
 </details>
+
+<details><summary>भारुचिः (En - GPT 6.2 Sol.)</summary>
+
+Here also, owing to the force of the treatise, there is a restriction against relinquishing what should be taken. Therefore, in the case of one who avoids what must be avoided [the sentence is interrupted by the next verse]:
+</details>

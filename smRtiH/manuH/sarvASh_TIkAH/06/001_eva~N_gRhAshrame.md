@@ -114,6 +114,11 @@ hair, to perform Agnihotra, to sleep on the bare ground, to wear black deer-skin
 उपन्यासार्थः श्लोकः ।
 </details>
 
+<details><summary>भारुचिः (En - GPT 6.2 Sol.)</summary>
+
+This verse serves as an introduction.
+</details>
+
 <details><summary>सर्वज्ञानारायणः (मन्वर्थनिबन्धः)</summary>
 
 क्रमप्राप्तौ वनस्थयतिधर्मो वक्तव्यौ तत्र वनस्थधर्मतावत्प्रक्रमते एवंगृहाश्रमैति । यथावद्वक्ष्यमाणविधिना वने वसेत् नियतस्तपःस्वाध्यायादिनियमाख्योयोगाङ्गयुक्तः । विजितेन्द्रियोब्रह्मचर्यरूपयमवान् । तेनैकदेशेन हिंसास्तेयापरिग्रहसत्यान्यपि यमान्तराणि गृह्यन्ते ।

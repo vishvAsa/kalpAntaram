@@ -56,6 +56,11 @@ This verse is quoted in *Vīramitrodaya* (Paribhāṣā, p. 68), which adds the 
 मूलकर्तनं गुणवादो ऽतिशयार्थः । कर्तारम् अपुनर्भावं नयति । एवं च सति –
 </details>
 
+<details><summary>भारुचिः (En - GPT 6.2 Sol.)</summary>
+
+“By dharma,” in the form of the established rule, known as restraint of oneself. “Upon adharma,” which consists in violating the established rule of the treatise. For what reason? “Seeing the downfall of sinful men devoid of dharma.” This is visible, and [what is] unseen is known from the treatise. What is the cause? Because:
+</details>
+
 <details><summary>सर्वज्ञानारायणः (मन्वर्थनिबन्धः)</summary>
 
 अधार्मिकोऽधर्मवृत्तिः । अनृतं मिथ्यावचनंधनम्मिवोपादेयम् ।

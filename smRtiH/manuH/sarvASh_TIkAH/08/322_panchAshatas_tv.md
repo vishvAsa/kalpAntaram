@@ -59,3 +59,8 @@ Do. (Vivādaratnākara, p. 323).—‘For the stealing of things sold by weight,
 
 अधिके पञ्चाशतो हस्तच्छेदः । ऊने ऽप्य् एकादशगुणो दण्डः ॥ ८.३२१ ॥
 </details>
+
+<details><summary>भारुचिः (En - GPT 6.2 Sol.)</summary>
+
+Where it exceeds fifty, there is cutting off of the hand; where it is less, the fine is elevenfold.
+</details>

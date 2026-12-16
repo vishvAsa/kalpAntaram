@@ -56,3 +56,8 @@ work for him for one day in the month; those who live by manual labour shall wor
 
 ये शिल्पमात्रोपजीविनस् तान् मासानुमासिकम् **एकैकम्** अहः कर्म कारयेत्, **आत्मोपजीविनश्** च ॥ ७.१३८ ॥
 </details>
+
+<details><summary>भारुचिः (En - GPT 6.2 Sol.)</summary>
+
+Those who maintain themselves solely by a craft he should cause to perform work for one day each month, as well as those who maintain themselves.
+</details>

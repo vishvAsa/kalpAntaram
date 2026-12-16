@@ -77,6 +77,11 @@ lapse of time, by cows walking over it, by sprinkling and scraping.’
 समस्तैर् व्यस्तैर् वा यथायोगं समाचारात् बहुभिः शुद्धिः ।
 </details>
 
+<details><summary>भारुचिः (En - GPT 6.2 Sol.)</summary>
+
+By all of these together, or separately as appropriate, in accordance with established conduct. Purification may be by several of these means.
+</details>
+
 <details><summary>सर्वज्ञानारायणः (मन्वर्थनिबन्धः)</summary>
 
 सेकेन जलस्य । उल्नेखनेन कुद्दालादिनोद्धरणेन । परिवासेन सर्वतोव्याप्य शयनेन पञ्चभिरुपघाताल्पबहुत्वापेक्षया व्यस्तैः समस्तैश्च ।

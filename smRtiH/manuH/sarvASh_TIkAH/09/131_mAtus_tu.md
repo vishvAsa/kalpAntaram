@@ -121,3 +121,8 @@ has been declared to belong to her unmarried daughter; if the daughter has been 
 
 अस्येशिन्य् एव सा । पुत्रिकापुत्रस् त्व् अपुत्रे मातामहे प्रमीते ऽखिलं धनं हरेत्, पुत्रिका वा । यदा पुत्रिकायां कृतायां मातामहस्य तु पुत्रो जायते दैवात् कथंचित्, तदा भ्रात्रंशस्यैव पुत्रिकापुत्र ईशत इति । अथ तु पुत्रिका कृता तथापि प्राक् प्रयाणात् प्तुर् न पितू रिक्थभागिनी ॥ ९.१३१ ॥
 </details>
+
+<details><summary>भारुचिः (En - GPT 6.2 Sol.)</summary>
+
+She alone is mistress of this. But the son of the appointed daughter, when the maternal grandfather dies without a son, should take the entire wealth, or the appointed daughter herself. When, after an appointed daughter has been made, a son somehow comes to be born to the maternal grandfather through fate, then the son of the appointed daughter is entitled only to a brother's share. But if she has been made an appointed daughter, even so, prior to the father's passing away she has no share in his estate. [The last sentence is somewhat damaged.]
+</details>

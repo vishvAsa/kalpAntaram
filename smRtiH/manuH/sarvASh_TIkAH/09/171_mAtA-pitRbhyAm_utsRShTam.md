@@ -78,3 +78,8 @@ him.’
 
 अन्यतरे प्रमीते ऽन्यतरोत्सर्ग उच्यते । इतरथा हि मातापित्रोर् जीवतोर् अन्यतरोत्सर्गे ऽपविद्धतास्य न युक्ता । अयम् अपि च सवर्ण एव ॥ ९.१७१ ॥
 </details>
+
+<details><summary>भारुचिः (En - GPT 6.2 Sol.)</summary>
+
+Abandonment by either is stated when the other is dead. Otherwise, when the mother and father are alive, if he is abandoned by one, his being an abandoned son is not proper. And he too is of the same varṇa.
+</details>

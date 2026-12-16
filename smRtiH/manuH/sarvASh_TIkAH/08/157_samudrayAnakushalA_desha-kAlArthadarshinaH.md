@@ -74,6 +74,11 @@ See Comparative notes for [Verse 8.156].
 तत्र ते वणिजो यां वृद्धिं स्थापयेयुः, सा प्रतीयेत, ये हि तत्र क्षयव्ययाध्वलाभद्रव्यसारज्ञाः । ऋणसंबन्धेन, अयम् अपरः प्रतिभुवो धर्मः शिष्यते ॥ ८.१५६ ॥
 </details>
 
+<details><summary>भारुचिः (En - GPT 6.2 Sol.)</summary>
+
+The interest that those merchants fix in that matter is to be accepted, for they know in that matter losses, expenditure, routes, profits and the value of goods. In connection with debts the following additional dharma of a surety is instructed.
+</details>
+
 <details><summary>मानवार्यभाष्यम्</summary>
 
 पदा०-(सत्यधर्मार्यवृत्तेषु) सत, धर्म, सदाचार (च) तथा (शौचे, एव, रमेत, सदा) शौच धर्म के पालन करने में सदा तत्पर रहे (धर्मेण, शिष्यान्, शिष्यात्) धर्मपूर्वक शिष्यों को शिक्षा देवे (च) और (वाकू, वाहु, उदर संयतः) वाणी, तथा उदर इनका संयम करे अर्थात् सदा सत्यभाषण करे, किसी दूसरे को कभी पीड़ा न दे और धर्मपूर्वक उपार्जन किये अन्न का भोजन करे, यह उक्त तीनों का संयम जानो ॥

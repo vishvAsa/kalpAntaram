@@ -52,3 +52,8 @@ above.—11.24.\]]
 
 परिसमाप्त एतस्मिन्न् अखिलप्रकरणे तत्रैव स्थितम् "अतः प्रवक्ष्यामि प्रायश्चित्तविधिं शुभम्" इति । यतः प्रायश्चित्ताभिधित्सया सामान्यतस् तन्निमित्तान्य् एव तावद् आदाव् उच्यन्ते ॥ ११.४२ ॥
 </details>
+
+<details><summary>भारुचिः (En - GPT 6.2 Sol.)</summary>
+
+When this entire section has been concluded, the statement “Hereafter I shall declare the auspicious rule of expiation” remains in force. Therefore, desiring to describe expiation, at the beginning its occasions alone are stated in general.
+</details>

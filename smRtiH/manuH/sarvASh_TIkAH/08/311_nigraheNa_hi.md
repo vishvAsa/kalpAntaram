@@ -75,3 +75,8 @@ See Comparative notes for [Verse 8.310].
 
 निर्बीजस्तुत्यर्थासंभवेन च यथाश्रुत उपकारो राज्ञो धर्मलक्षणस् तन्निग्रहात् प्रतीयते, निग्राह्यस्य च स्तेनस्य । तथा च "राजभिर् धृतदण्डा" इति वक्ष्यति । जानपदसंरक्षणाच् च धर्मसंबन्धः सिद्धः । यतः एवम् आत्मापरानुग्रहभूयस्त्वा[त् रक्षा] या न प्रमाद्यः पाप[निग्रहसाधु]संरक्षणार्थो राजेति । अथ त्व् एवासाम्येन प्रजासु वर्तमानं मोहात् कश्चित् क्षिपेत् । ततस् तेन ॥ ८.३१० ॥
 </details>
+
+<details><summary>भारुचिः (En - GPT 6.2 Sol.)</summary>
+
+And because a baseless praise is not possible, the benefit for the king in the form of dharma, as stated, is understood from that restraint, and [a benefit] for the thief who is to be restrained. Accordingly he will say, “those who have received punishment from kings.” And the association with dharma is established through the protection of the inhabitants of the countryside. Thus, because there is abundant benefit to oneself and others, the king, whose purpose is to restrain evildoers and protect good persons, must not neglect protection. But if through delusion someone reviles him who behaves impartially towards his subjects, then by him:
+</details>

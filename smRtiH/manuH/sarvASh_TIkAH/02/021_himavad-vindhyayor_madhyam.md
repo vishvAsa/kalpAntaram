@@ -71,6 +71,11 @@ See Comparative notes for [Verse 2.18 (The Practice of Good Men)].
 अत्र देशस्तुत्यर्थवादेनोक्तः प्रकरणात् तु द्रष्टव्यः । एवम् उत्तरेष्व् अपि श्लोकेष्व् एतद् बोद्धव्यम् उत्कृष्टदेशोपवर्णनप्रकरणमध्याभिधानाच् चास्य मध्यदेशं द्रष्टव्यम् अन्वर्थम् ।
 </details>
 
+<details><summary>भारुचिः (En - GPT 6.2 Sol.)</summary>
+
+This is to be understood from the context as said by way of an explanatory statement praising the region. The same is to be understood in the following verses. Since this is named in the middle of the section describing excellent regions, the designation Madhyadeśa, Middle Country, is to be regarded as significant.
+</details>
+
 <details><summary>सर्वज्ञानारायणः (मन्वर्थनिबन्धः)</summary>
 
 धर्मप्रसंगेन ततोपकृप्तान्यपि देशान्तराणि निवासार्थंदर्शयति । हिमवदिति । विनशनं यत्र सरस्वती विनष्टा मध्यः पृथिव्याजघनस्थानीयोदेशः ।

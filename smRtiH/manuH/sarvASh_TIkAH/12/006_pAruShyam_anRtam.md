@@ -52,3 +52,8 @@ in speech, or talks irrelevantly, is born among animals and birds.’
 
 सत्यानृतविपरीतोद्देशादि तथाख्यः । एतद्विपरीतास् तु शुभाः प्रियं सत्यं हितं स्वाध्यायश् चेति ॥ १२.६ ॥
 </details>
+
+<details><summary>भारुचिः (En - GPT 6.2 Sol.)</summary>
+
+It is so called on account of such things as the contrary representation of truth and falsehood. Their opposites are good: pleasant, true and beneficial speech, and Vedic recitation.
+</details>

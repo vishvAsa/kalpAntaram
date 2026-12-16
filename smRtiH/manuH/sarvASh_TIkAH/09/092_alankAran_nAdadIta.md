@@ -58,3 +58,8 @@ See Comparative notes for [Verse 9.90].
 
 अन्ये त्व् एवम् इमं श्लोकं पठन्ति- "नाददीत त्व् अलंकारं पित्र्यं कन्यास्वयंवरे, मातृकं भ्रातृदत्तं वा स्तेनः स्याद् यदि तं हरेत्" । एवं चापाठे पुरुषविषयः स्लोको भवति ॥ ९.९२ ॥
 </details>
+
+<details><summary>भारुचिः (En - GPT 6.2 Sol.)</summary>
+
+Others read this verse thus: नाददीत त्व् अलंकारं पित्र्यं कन्यास्वयंवरे । मातृकं भ्रातृदत्तं वा स्तेनः स्याद् यदि तं हरेत् (at the self-choice of a maiden, he should not take an ornament from her father, mother or brother; if he takes it he is a thief). And in that reading the verse concerns the man.
+</details>

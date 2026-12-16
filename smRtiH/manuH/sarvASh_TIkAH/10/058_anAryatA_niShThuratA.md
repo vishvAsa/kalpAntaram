@@ -47,3 +47,8 @@ See Comparative notes for [Verse 10.57].
 
 [अनार्यम् अन्त्यजम् अनार्य]बाष्यम् इमं वेतु [**अनार्यता**] **निष्ठुरता क्रूरता निष्क्रियात्मतेति** एवमादीनां कलुषयोनिलिङ्गानां निदर्शनार्थान्य् एतानि नान्यनिवृत्त्यर्थानि । एवं च सत्य् एवमादीनि **पुरुषं व्यञ्जयन्तीह लोके कलुषयोनिजं** मुख्यकुलसंभूतम् अपि । कस्य पुनर् हेतोः । बीजानुविधानात् तत्कार्याणाम् । तथा दर्शयति ॥ १०.५८ ॥
 </details>
+
+<details><summary>भारुचिः (En - GPT 6.2 Sol.)</summary>
+
+[Opening fragment corrupt:] Let him recognize this person who is not an Ārya, an Antyaja, of non-Ārya speech. These things, conduct unworthy of an Ārya, harshness, cruelty and neglect of rites, are for illustration of indications of tainted origin, not for excluding others. Thus such things reveal in the world a man of tainted origin, even one born in a principal family. For what reason? Because effects conform to their seed. He shows this accordingly.
+</details>

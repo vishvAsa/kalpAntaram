@@ -51,3 +51,8 @@ the Brāhmaṇas whatever is obtained in war, and to grant fearlessness to their
 
 यथा प्रजापालनब्राह्मणशुश्रूषणे राज्ञां विशिष्टो धर्म, एवं संग्रामेष्व् अनिवर्तित्वम् इत्य् अनिवृत्तिस्तुतिः ॥ ७.८८ ॥
 </details>
+
+<details><summary>भारुचिः (En - GPT 6.2 Sol.)</summary>
+
+As protection of the subjects and service of Brahmins are particular duties of kings, so is not turning back in battle. This is praise of not turning back.
+</details>

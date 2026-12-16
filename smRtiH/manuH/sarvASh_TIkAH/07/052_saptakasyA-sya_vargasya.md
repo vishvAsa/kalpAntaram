@@ -108,3 +108,20 @@ See Comparative notes for [Verse 7.45](http://www.wisdomlib.org/hinduism/book/ma
 
 भाग्यायत्तत्वाद् अर्थस्य च तेजस्विनो ऽर्थदूषणं न गणयन्ति । एवम् एवास्यापि क्रोधजस्य त्रिकस्य पूर्वं पूर्वं गरीय इति व्याख्यातम् ॥ ७.५२ ॥
 </details>
+
+<details><summary>भारुचिः (En - GPT 6.2 Sol.)</summary>
+
+Of drinking and gambling, drinking is more serious. For there are loss of consciousness, the state of madness in a man previously not mad, the state of a corpse in one not dead, exposure of the private parts, loss of learning and understanding, loss of friends, separation from the good, association with the bad, addiction to singing and the like which destroy wealth, and disclosure of secret counsel through the force of intoxication. These are the faults of drinking. At dice, on the other hand, a skilled gambler wins, and even the unskilled man's defeat is only occasional. Of the vices of gambling and women, gambling is more serious, since even the wealth won becomes a temptation, and there is enmity arising from it. Victory is common [to the parties], but defeat alone is loss of what one possessed. Through suppressing the urges to urinate and defecate, the bodily constitution is weakened; through habitual practice disease arises, and through mean persons and the like there is great distress. A gambler gambles even when his mother has died; when questioned by friends in difficulties he becomes angry with them too. These are the faults of gambling. But in the case of women there is the production of offspring, [a corrupt phrase concerning personal care and food], and constant recourse to dharma and wealth. A woman can also be employed in the king's interests or removed. Of addiction to women and hunting, addiction to women is more serious: neglect of affairs, disinclination for royal affairs among those addicted to women, loss of time, neglect of dharma, the accompanying faults of drinking, and addiction to dancing and the like which destroy wealth. In hunting, on the other hand, there is exercise, the removal of bile, phlegm, fat, sweat and the like, acquaintance with targets moving and stationary, acquisition of skill in the use of arms, and acquaintance with rural people. Thus each preceding one of the four desire-born vices is worse within its own group; therefore he should carefully avoid each preceding one of them. Of the three arising from anger, the infliction of punishment is more serious than harsh speech: bodily destruction through punishment cannot be undone, whereas the fire of anger arising from indignation at harsh speech can be quenched with the water of gifts and honours. Of harsh speech and injury to property, harsh speech is more serious: spirited men find no remedy for the disturbance of mind caused by harsh words. There is also the saying:
+
+स्थिरं स्वाधिम् इतं गाढं भित्त्वास्तिसंप्रवेशित  
+निःशल्यम् अङ्गान् कृन्तन्ति न वाचो हृदयाद् अपि ॥
+
+Though a deeply embedded [arrow], firmly lodged and piercing the bone, may be cut out from a limb so that it is free of the dart, words cannot be cut out of the heart. [First half corrupt.]
+
+संरोहति शरैर् विद्धं वनं परशुना हतम्  
+वाचा दुरुक्तं बीभत्सं न रोहति परिक्षतम् ॥
+
+A forest pierced with arrows or cut down with an axe grows again; a dreadful wound made by ill-spoken words does not heal.
+
+And because wealth depends on fortune, spirited men do not reckon injury to property as important. Thus it has also been explained that each preceding one of the three anger-born vices is more serious.
+</details>

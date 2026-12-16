@@ -140,3 +140,15 @@ who performs magic rites for encompassing the death of some person, one who misu
 
 याजनाधिकाराच् चाभिचाराहीनयोर् अपि याजनार्थं वचनम् । न त्व् आत्मार्थे प्रतिषेधः । एवं च श्रुतिर् "अहीनयाजनम् अकार्यम्" इति । अनभिचरणीयाभिचारे चैतत् प्रायश्चित्तम् । तथा चोक्तो ऽभिचरणीयाभिचारः, "वाक्शस्त्रं वै ब्राह्मणस्य तेन हन्याद् अरीन् द्विजः" इति ॥ ११.१९६ ॥
 </details>
+
+<details><summary>भारुचिः (En - GPT 6.2 Sol.)</summary>
+
+“Of others” means of those with whom one has no relationship. Thus it has been said:
+
+गुरोः प्रेतस्य शिष्यस् तु पितृमेधं समाचरन् ।  
+प्रेताहारैः समं तत्र दशरात्रेण शुध्यति ॥ इति ।
+
+A pupil performing the funeral rite of his deceased teacher becomes purified after ten nights, together with those who carry away the corpse.
+
+Because officiation at sacrifice is the subject, the statement concerning the imprecatory rite and the ahīna too concerns officiation; there is no prohibition of their performance for oneself. Thus the Śruti states, “Officiation at an ahīna should not be undertaken.” This expiation is for an imprecatory rite directed against someone against whom such a rite should not be performed. An imprecatory rite against one who may be its object has indeed been stated: “Speech is the weapon of a Brāhmaṇa; with it the twice-born man should strike his enemies.”
+</details>

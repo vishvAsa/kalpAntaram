@@ -49,3 +49,8 @@ See Comparative notes for [Verse 12.1].
 
 प्रतिज्ञाश्लोकः । **कर्म**शब्दश् च साधारणो ऽपि सन्न् अयम् अधर्मार्थप्रधानः प्रकरणाद् विज्ञेयः । तथा चोक्तं पुरस्ताद् इति ॥ १२.२ ॥
 </details>
+
+<details><summary>भारुचिः (En - GPT 6.2 Sol.)</summary>
+
+This is a verse stating the proposition. Although the word action is general, it is understood from the context to refer chiefly to demerit. This has been explained earlier.
+</details>

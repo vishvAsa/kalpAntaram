@@ -57,6 +57,11 @@ This verse is quoted in *Aparārka* (p. 224);—and in *Madanapārijāta* (p. 14
 लोके ऽपि चैतद् दृष्टम् ।
 </details>
 
+<details><summary>भारुचिः (En - GPT 6.2 Sol.)</summary>
+
+Who, having accomplished what is to be done, would especially intend, “I shall sacrifice, I shall give,” [and so forth] and engage in accepting gifts and the like? [The first sentence is corrupt.] This too is observed in the world.
+</details>
+
 <details><summary>सर्वज्ञानारायणः (मन्वर्थनिबन्धः)</summary>
 
 परवशं नित्यं पराधीनं कर्म दृष्टार्थम् ।

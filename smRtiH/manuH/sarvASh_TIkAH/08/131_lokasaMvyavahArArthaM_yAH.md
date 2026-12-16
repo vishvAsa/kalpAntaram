@@ -178,3 +178,8 @@ make one *Niṣka*.
 
 विशिष्टजातिपरिमाणस्य द्रव्यस्य संज्ञार्थ उपदेशो दण्डविशेषार्थः ॥ ८.१३१ ॥
 </details>
+
+<details><summary>भारुचिः (En - GPT 6.2 Sol.)</summary>
+
+The instruction for the names of substances of specific kind and quantity is for the differentiation of penalties.
+</details>

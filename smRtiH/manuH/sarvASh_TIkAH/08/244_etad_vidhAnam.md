@@ -43,3 +43,8 @@ This verse is quoted in *Vivādaratnākara* (p. 176);—and in
 
 उपसंहाराथः श्लोकः ॥ ८.२४३ ॥
 </details>
+
+<details><summary>भारुचिः (En - GPT 6.2 Sol.)</summary>
+
+The verse serves as a conclusion.
+</details>

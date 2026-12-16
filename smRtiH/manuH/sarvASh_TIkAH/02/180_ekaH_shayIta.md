@@ -61,6 +61,23 @@ couch and teeth-cleansing should be avoided; he should sleep alone, on kuśa-gra
 अस्य व्यतिक्रमस्य प्रायश्चित्तम् अप्रकरणे ऽप्य् आदरार्थम् ।
 </details>
 
+<details><summary>भारुचिः (En - GPT 6.2 Sol.)</summary>
+
+For what reason? [The next words are corrupt.]
+
+न रेतः स्कन्दयेत् क्वचित् ।
+
+He should never discharge his semen.
+
+The following is the explanatory statement for this:
+
+कामाद् धि स्कन्दयन् रेतो हिनस्ति व्रतम् आत्मनः ॥ २.१८० ॥
+
+For by intentionally discharging semen he destroys his own vow.
+
+The expiation for this transgression, though not in the section on expiations, is stated for the sake of emphasis.
+</details>
+
 <details><summary>सर्वज्ञानारायणः (मन्वर्थनिबन्धः)</summary>
 
 एकोन द्वितीयेन सहैकशय्यायाम् । सर्वत्र जनाकीर्णेपि क्वचिद्रम्यादावपि न स्कन्दयेत् । कामतः स्कन्दयन् कामतस्तु स्त्रियमदृष्ट्वापि स्कन्दनेन व्रतहानिः । व्रतं हिनस्त्यतः पुनरुपनयनंतस्येत्यर्थः ।

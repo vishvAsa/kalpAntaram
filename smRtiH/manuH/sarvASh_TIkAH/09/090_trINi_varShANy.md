@@ -70,3 +70,8 @@ remains unmarried in her father’s house, the guilt of embryo-killing falls upo
 
 कन्याया अयम् उपदेशः । सा च द्वादशवर्षर्तुं पश्यतीति स्मर्यते । यत एतस्मात् कालाद् ऊर्ध्वं वर्षत्रयं स्वयंवरात् ग्रहणं तस्याः । ऊर्ध्वं तु ॥ ९.९० ॥
 </details>
+
+<details><summary>भारुचिः (En - GPT 6.2 Sol.)</summary>
+
+This is instruction for the maiden. And she is remembered to see her season in the twelfth year. Hence after this time, for three years [she waits], and afterwards there is taking of her by self-choice. And afterwards—
+</details>

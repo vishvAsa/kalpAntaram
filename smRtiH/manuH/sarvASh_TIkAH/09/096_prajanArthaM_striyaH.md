@@ -51,3 +51,8 @@ This verse is quoted in *Vivādaratnākara* (p. 418), which adds that the term �
 
 एवम् अनयोः प्रजासहत्ववत् कर्मसहत्वं स्मर्यते । येनातस् तां न परित्यजेद् अधिकारानुग्रहाय ॥ ९.९६ ॥
 </details>
+
+<details><summary>भारुचिः (En - GPT 6.2 Sol.)</summary>
+
+Thus their joint participation in rites is remembered as with joint participation in offspring. Therefore he should not abandon her, for the sake of preserving eligibility.
+</details>

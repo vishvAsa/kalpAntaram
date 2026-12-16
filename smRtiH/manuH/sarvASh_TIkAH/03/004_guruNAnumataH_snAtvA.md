@@ -152,6 +152,11 @@ Veda both verbally and intelligently, he shall marry a girl endowed with good qu
 सत्याम् अपि वेदव्रतस्माप्तौ **गुरुणानुमतो** ऽनुज्ञातः स्नायात् । गुर्वभ्यनुज्ञातस्य स्नानाङ्गत्वात् । समावृत्तिश् च **यथाविधि** यथाशास्त्रं गुर्वनुज्ञयैव । **उद्वहेत द्विजो भार्याम्** । तथा च **गुरुनानुमत** इति वर्तते । **उद्वहेतेति** विवाहचोदनैषा । **सवर्णाम्** इति नियम उच्यते । सवर्णाजातिः सवर्णां ताम् अनन्यजातिं **लक्षणान्विताम्** । इत्य् अयम् अदृष्टा जगत एव शास्त्रार्थवत्त्वाद् या दृष्टप्रयोजनपरो नियमः । अथ वा वैधव्यपुत्रनप्रनाडिकया दुष्टप्रयोजन एव लक्षणान्वयो वा देशः । इदानीं सवर्णोपदेशाद् अविशेषेण सवर्णस्त्रीमात्रोद्वाहे प्राप्त इदम् आरभ्यते नियमार्थम् ।
 </details>
 
+<details><summary>भारुचिः (En - GPT 6.2 Sol.)</summary>
+
+Even when the Vedic vows are completed, he should bathe with the teacher's permission, having been authorized, since being permitted by the teacher is a constituent of the ritual bath. The return home also is according to rule, according to the śāstra, with the teacher's permission itself. The twice-born man should marry a wife; the words “with the teacher's permission” also continue to apply. “He should marry” is the injunction of marriage. “Of the same varṇa” states a restriction. She who is of the same varṇa is savarṇā; that woman, not of a different jāti, endowed with characteristics. This rule is for an unseen purpose, from the fact that the śāstra itself has a purpose, or for an observable purpose. Alternatively the possession of characteristics has an observable purpose through the avoidance of widowhood and through offspring [the text is damaged]. Now, because through the instruction concerning a woman of the same varṇa marriage with any woman of that varṇa without distinction would be established, the following is undertaken for a restrictive purpose:
+</details>
+
 <details><summary>सर्वज्ञानारायणः (मन्वर्थनिबन्धः)</summary>
 
 गुरुणेत्या दिना व्रतर्तकर्तव्यंसंक्षिप्तोक्तम् । स्नात्वा व्रतविद्यासमापननिमित्तंवैधर्म्यस्नानं गुरुकुलएव कृत्वा समावृत्तः गुरुगृहात्पितृगृहानागतः । यथाविधि स्वगृह्योक्तहोमादिकर्मपूर्वकं स्नात्वेत्यन्वयः । लक्षणमंत्रैवध्यादिचिन्हम् ।

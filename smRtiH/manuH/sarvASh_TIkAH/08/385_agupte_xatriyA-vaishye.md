@@ -63,3 +63,8 @@ See Comparative notes for [Verse 8.382].
 
 **क्षत्रियाम्** इति । **अगुप्ते** इति । वैश्यां क्षत्रियां शूद्रां रक्षितां ब्राह्मनो व्रजन् पञ्चशतानि दण्ड्यः स्यात् । चाण्डालादिस्त्रियं गच्छन् पुनः सहस्रं दण्ड्यः ॥ ८.३८४–३८५ ॥
 </details>
+
+<details><summary>भारुचिः (En - GPT 6.2 Sol.)</summary>
+
+The lowest of all is the Caṇḍāla, an outcast from the varṇas. His woman is meant. This punishment is for intercourse with a woman of the lowest birth. And since there is no other prescription, this punishment would apply without distinction to guarded and unguarded women. Or, owing to the governing context, it would be for an unguarded woman alone; for a guarded woman a greater punishment is to be imposed.
+</details>

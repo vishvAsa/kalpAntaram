@@ -77,6 +77,11 @@ desisting from accepting presents, studying the Veda, charitable, devoted to the
 अविक्रियाग्रहणार्थं स्वाध्यायग्रहणम् । दान्तं स्वशास्त्रेण वैखानसेन प्रतिग्रहादयश् चास्य प्रतिषिध्यन्ते नित्यार्थं तु कदाश्रमानुष्ठानसाधनम् ।
 </details>
 
+<details><summary>भारुचिः (En - GPT 6.2 Sol.)</summary>
+
+The mention of Vedic recitation is intended to indicate that it is not to be modified [reading uncertain]. By his own Vaikhānasa treatise he is enjoined to be restrained, and acceptance of gifts and the like are prohibited for him. “Always” concerns the means of performing the duties of that stage of life [the last phrase is damaged].
+</details>
+
 <details><summary>सर्वज्ञानारायणः (मन्वर्थनिबन्धः)</summary>
 
 स्वाध्याये जपादौ । दान्तोजितमनाः । मैत्रोमैत्रीपरः । सर्वत्र समाहितः । आत्मविषयनिहितचित्तः । दाता नित्यं सततंदानशीलः । अनादाता अप्रत्युपलब्धिशीलः आदातृत्वशून्यः । सर्वभूतानुकम्पकः सर्व भूतदुःखप्रहरणेच्छावान् ।

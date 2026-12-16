@@ -73,6 +73,11 @@ observances;—transgression thereof leads to the trickling away of Knowledge an
 असमाधिग्रस्तव्येति यतस् तत्समाध्यर्थम् इदम् आदरणीयम् इति च । संयमः स्वार्थं चेति (??) । इन्द्रियम् अधुना प्ररूपयति ।
 </details>
 
+<details><summary>भारुचिः (En - GPT 6.2 Sol.)</summary>
+
+Because these acts are not to be undertaken without concentration [reading uncertain], it is said that this restraint is to be respected for the purpose of attaining that concentration. Restraint also has a purpose of its own [final phrase uncertain]. Now he defines [mastery of] the senses.
+</details>
+
 <details><summary>सर्वज्ञानारायणः (मन्वर्थनिबन्धः)</summary>
 
 वेदाः अध्ययनानि त्यागाः दानानि नियमाः स्नातकव्रतादीनि तपांसि कृच्छ्रादीनि विप्रदुष्टभावस्य विषयप्रसक्तौ ।

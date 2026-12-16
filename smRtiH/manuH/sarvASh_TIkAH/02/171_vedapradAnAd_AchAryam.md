@@ -94,6 +94,17 @@ actions of the boy.’
 नीयते ऽनेन पित्र्ये कर्मण्य् उदयादि तत्साधनम् इति **निनयनं** **स्वधा**शब्द एवं च मन्त्रो ऽसौ प्रतिप्रसवसामर्थ्यात् गम्यते । तथा च कृत्वायम् उदितानुवादः क्रियते विहितार्थस्तुत्यै ।
 </details>
 
+<details><summary>भारुचिः (En - GPT 6.2 Sol.)</summary>
+
+And they call the Sāvitrī, which serves as a means of consecrating the brahmacārin, his mother. Thus:
+
+न ह्य् अस्मिन् युज्यते कर्म किंचिद् आ मौञ्जिबन्धनात् ॥ २.१७१ ॥
+
+For no [Vedic] act is appropriate for him until the tying of the muñja girdle.
+
+Such as study. This is another form of commendation of the topic. Accordingly he states an exception to the prohibition on uttering [the Veda] in the case of svadhā [transition uncertain].
+</details>
+
 <details><summary>सर्वज्ञानारायणः (मन्वर्थनिबन्धः)</summary>
 
 पितामातेतिनिरुक्तं तत्कथमाचार्यस्तथेत्यतआह वेदप्रदानादिति । प्रत्यवायनिर्वर्तनंहि रक्षणं तच्चाचार्येणापि वेदानधिगमजन्यप्रत्यवायरक्षणात् कृतमिति भवत्यसौपितेत्यर्थः । प्रत्यवायमाह न ह्यस्मिन्निति । अस्मिन्बाले ।

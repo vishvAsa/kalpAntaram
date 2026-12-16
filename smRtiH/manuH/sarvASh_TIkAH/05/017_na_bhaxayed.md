@@ -85,6 +85,11 @@ should not be eaten: the cow, the camel, the ass, the horse, the elephant, the l
 **एकचराः** सर्पादयः **अज्ञाताश् च** तज्जातीनाम् अतो **मृगद्विजाः** शिष्टैर् अन्यैर् वा वाहगोचरैः (?) **भक्ष्येष्व्** अप्रतिषिद्धेष्व् **अपीत्य्** अर्थः । समुद्दिष्टा इव **समुद्दिष्टाः** । प्रतिषेधभक्षणाद् अशनचिह्नेन परिहर्तव्यतयाविज्ञाता सन्दिग्धा तथा **पञ्चनखाश्** चेत्य् एवं पञ्चनखे चापि भक्षणप्रतिप्रसवार्थम् इदम् आह –
 </details>
 
+<details><summary>भारुचिः (En - GPT 6.2 Sol.)</summary>
+
+Solitary creatures are snakes and the like. Unfamiliar beasts and birds are those of whose species one has no knowledge from cultured people or others acquainted with the relevant domain [reading uncertain]. “Even among edible creatures” means even among those not prohibited. “Mentioned” is understood in the sense of apparently mentioned: they are doubtful, their identifying marks being unknown, so that they should be avoided because of the prohibition on eating [reading uncertain]. Likewise the five-clawed animals. Now he states an exception permitting the eating of certain five-clawed animals.
+</details>
+
 <details><summary>सर्वज्ञानारायणः (मन्वर्थनिबन्धः)</summary>
 
 एकचरान् संघचारिजातीयान्दैवादेकाकिनश्चरतः भक्ष्येषु समुद्दिष्टान् गणितानपि । अज्ञा तांश्चाप्रसिद्धान्मृगद्विजान द्विजाः पक्षिणः । सर्वान् पञ्चनखान् वक्ष्यमाणव्यतिरिक्तान ।

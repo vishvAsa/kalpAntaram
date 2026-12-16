@@ -60,3 +60,8 @@ or a mongoose or a dog or a serpent or a cat or a rat,—it will be unfit for st
 
 <u>अपरे</u> तु पशुयागम् एव "पशुना यजेत" इत्य् अत्र सामान्यचोदनायाः विभागस्य च <u>पायामेसो ऽनुब्रूहि</u> (?) इत्य् अस्मान् मन्त्रवणाद् यथा छागः प्रतीयते, एवम् इहापि कुतस्चित् सामर्थ्यात् छागस् तावत् प्रतिपादनीय इति । पूर्वस् त्व् अविशेषचोदनार्थो ज्यायान् अत्र दृश्यते नेतरः सामर्थदर्शनाभावात् । सर्वानध्यायविकल्पार्थं त्व् इदम् अधुनोच्यते ।
 </details>
+
+<details><summary>भारुचिः (En - GPT 6.2 Sol.)</summary>
+
+Some understand by “animal” the seven domestic animals, specifying the cow, sheep, goat, horse, mule, ass and man, and the seven wild animals [the list is damaged]. Others, however, say that just as from the general injunction in the animal sacrifice, “he should sacrifice with an animal,” and from the differentiation [of the victim], the goat is understood from the wording of the mantra [the mantra itself is corrupt], so here too by some implication the goat in particular is to be understood. But the former interpretation, that the injunction is without such specification, appears superior here, not the latter, because there is no such implication to be observed. [An editorial note mentions a verse peculiar to Bhāruci's recension; no separate verse is supplied here.] Now the following is stated for the sake of optionality of all suspensions of study.
+</details>

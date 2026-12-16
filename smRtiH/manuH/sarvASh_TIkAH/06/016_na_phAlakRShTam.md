@@ -53,6 +53,11 @@ sugar-cane and *Priyaṅgu*,—these are the village-grown substances.’
 अयं प्रतिषेधो **फालकृष्टानां** तथाफालकृष्टानाम् अपि ग्रामजातानाम् आरण्यानाम् ॥ ६.१६ ॥
 </details>
 
+<details><summary>भारुचिः (En - GPT 6.2 Sol.)</summary>
+
+This is a prohibition of foods produced by the plow; likewise even those not produced by the plow if they are of village origin, [as distinguished from] those of the forest.
+</details>
+
 <details><summary>सर्वज्ञानारायणः (मन्वर्थनिबन्धः)</summary>
 
 फालकृष्टानि बनजान्यपि । न ग्रामजातान्यफालकृष्टान्यपि । आर्त्तोरेगी फलादीनीति व्रीह्यादेरप्युपलक्षणम् ।

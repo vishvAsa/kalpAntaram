@@ -51,6 +51,25 @@ This verse is quoted in *Aparārka* (p. 1027).
 भृगुर् भगवान् श्रोतॄन् स्वशिष्यान् एवम् आह- तथा चायम् एव धर्मशास्त्रप्रवचने प्रथमे ऽध्याये ऽधिकृत्य स्मर्यते-
 </details>
 
+<details><summary>भारुचिः (En - GPT 6.2 Sol.)</summary>
+
+The venerable Bhṛgu thus addresses his listeners, who are his own pupils. Accordingly this very person is mentioned as having been authorised to expound the Dharmaśāstra in the first chapter:
+
+एतद् वो ऽयं भृगुः शास्त्रं श्रावयिष्यत्य् अशेषतः ।
+एतद् धि मत्तो ऽधिजगे सर्वम् एषो ऽखिलं मुनिः ॥ इति । *MDह् १.५९)
+
+This Bhṛgu will cause you to hear this Śāstra in its entirety; for this sage has learnt all of it, completely, from me. (Manu 1.59.)
+
+If this is the conclusion of the duties, what then is the purpose of the following verses? They are for the meditation upon the Supreme Self. Accordingly what concerns the self alone will be stated in what follows; no further duties will be stated, because they have already been stated. Thus the previous verse is intended to conclude all the duties that have been stated, not the Śāstra itself. He will conclude the Śāstra later, together with the teaching concerning the self, whose subject is the Supreme Self and whose purpose is meditation:
+
+इत्य् एतन् मानवं शास्त्रं भृगुप्रोक्तं पठन् द्विजः ।  
+भवत्य् आचारवान् नित्यं यथेष्टां चाप्नुयाद् गतिम् ॥ इति । १२.१२६
+
+Thus a twice-born man studying this Śāstra of Manu declared by Bhṛgu always becomes possessed of good conduct and attains his desired course. (Manu 12.126.)
+
+It is not merely that which was stated at the conclusion of dharma that is the secret of dharma, in the words “Thus the divine, blessed Lord, desiring the welfare of the worlds,” and so forth; but this further discernment whose subject is the Supreme Self, in the form of meditation upon the self, is declared to be the secret of dharma.
+</details>
+
 <details><summary>मानवार्यभाष्यम्</summary>
 
 पदा०-(उपस्थं, उदरं, जिह्वा, हस्तौ, पादौ, च, पञ्चमं) उपस्थेन्द्रिय उदर, जिह्वा, हाथ तथा पांचवें पैर (च) और (चक्षुः, नासा, च, कर्णौ, च, धनं, देहः, तथा, एव, च) चक्षु, नासिका, कान, धन तथा शरीर, यह दश दण्ड के स्थान क्षत्रियादि तीनों वर्णों को कथन किये हैं-इन सब के (अनुबन्धं, देशकालौ, च, तत्त्वतः, परिज्ञाय) प्रकरण तथा देश, काल को यथार्थतया जानकर (च) और (सारापराधौ) अपराधी के अपराध तथा बल को (आलोक्य) जांचकर (दण्ड्येषु, दण्डं, पातयेत्) राजा दण्ड योग्यों को दण्ड देवे, अधर्म से नहीं, क्योंकि:—

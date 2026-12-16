@@ -88,6 +88,11 @@ embryo-killer, harlot, weapon-maker, oil-presser, wine-seller, goldsmith, writer
 **मृष्यन्ति ये चोपपतिम्** इत्य् अस्य शौलूषस्य चायम् विशेषः । भार्यापण्यो हि लोभात् स्त्रियं प्रेषयति । इतरस् तु वक्ष्यते ऽथ वा शैलूषो नट इत्य् उक्तः । अस्मिंश् च पक्षे पुनरुक्तदोषो नास्ति ।
 </details>
 
+<details><summary>भारुचिः (En - GPT 6.2 Sol.)</summary>
+
+This is the distinction between one who tolerates a paramour and a śailūṣa: one who makes his wife an object of commerce sends out his wife out of greed; but the other will be stated [uncertain]. Or, as stated, a śailūṣa is an actor. On this view there is no fault of repetition.
+</details>
+
 <details><summary>सर्वज्ञानारायणः (मन्वर्थनिबन्धः)</summary>
 
 मृष्यन्ति न तान्भज्यन्तीत्यर्थः । प्रेतान्नं शवान्नमनिर्दशमनिर्गताशौचम् । अतुष्टिकरंसविचिकित्सया ।

@@ -53,6 +53,11 @@ by force, they should be employed in such work as will not leave them time for t
 पूर्वापरविरोधः शास्त्रे न न्याय्यो भिन्नप्रकरणे ऽपि, किं पुनर् एकप्रकरणे । यत एव[ं न कश्चिद्] योषितः शक्तः प्रसह्य परिरक्षितुम् इतीदं वक्ष्यमाणोपय(?)स्तुत्यर्थम् । एवं च पूर्वं स्त्रीसंरक्षणोपदेशो न विरुध्यते ॥ ९.१० ॥
 </details>
 
+<details><summary>भारुचिः (En - GPT 6.2 Sol.)</summary>
+
+A contradiction between what precedes and what follows in a śāstra is not proper even when the contexts differ; how much less in one context. Therefore the statement that no one is able forcibly to protect women is for the purpose of praising the means about to be stated. Thus the previous instruction concerning protection of women does not conflict with it.
+</details>
+
 <details><summary>मानवार्यभाष्यम्</summary>
 
 सं०-अब हिंसा का निषेध कथन करते हैं :-

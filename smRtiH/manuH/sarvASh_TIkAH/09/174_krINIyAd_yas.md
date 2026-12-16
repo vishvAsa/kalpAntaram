@@ -65,3 +65,8 @@ parents.’
 वर्णतो हि कल्पनायाम् असमवर्णग्रहणे न्यायविरोधः ।  
 अन्यस् तु ब्राह्मणविषयम् एव न्यायविरोधम् आह ॥ ९.१७४ ॥
 </details>
+
+<details><summary>भारुचिः (En - GPT 6.2 Sol.)</summary>
+
+Others say that the purchased son's equality or inequality is to be construed in respect of qualities. For if it is construed in respect of varṇa, when there is acceptance of one of a different varṇa there is conflict with the rule. Another says that the conflict with the rule is confined to the case of a Brahmin.
+</details>

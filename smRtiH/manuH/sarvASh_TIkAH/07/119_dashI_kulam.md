@@ -56,3 +56,8 @@ This verse is quoted in *Vīramitrodaya* (Rājanīti, p. 251), which adds the fo
 
 अधिपतीनाम् इयं वृत्तिकल्पना श्लोक[द्वयेन] ॥ ७.११८–१९ ॥
 </details>
+
+<details><summary>भारुचिः (En - GPT 6.2 Sol.)</summary>
+
+The provision of a livelihood for the heads is stated in these two verses.
+</details>

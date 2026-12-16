@@ -69,3 +69,8 @@ for the Śūdra; not gaining a living by that means, he shall become a trader, o
 
 एवं च सति क्षत्रियवैश्याराधनं वृत्तिर् एव केवलया शूद्रस्य ॥ १०.१२१ ॥
 </details>
+
+<details><summary>भारुचिः (En - GPT 6.2 Sol.)</summary>
+
+[After the first clause:] “In distress” continues in force. [After the second:] If he desires to serve the Kṣatriya, in his absence [the last clause follows]. Thus service to Kṣatriya and Vaiśya is merely livelihood for the Śūdra.
+</details>

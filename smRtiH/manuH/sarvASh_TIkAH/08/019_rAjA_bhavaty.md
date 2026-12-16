@@ -59,6 +59,11 @@ the King is guiltless and the judges free from blame; the guilt falls on the off
 एवं सम्यग्व्यवहारदर्शने,सर्वम् इदं साधु संपद्यत इति अर्थप्राप्तो ऽप्य् अयम् अर्थो वाक्यस्वाभाव्याद् अनूद्यते ॥ ८.१९ ॥
 </details>
 
+<details><summary>भारुचिः (En - GPT 6.2 Sol.)</summary>
+
+Thus, when cases are properly examined, all this turns out well. Although this meaning is already obtained by implication, it is repeated owing to the nature of the sentence.
+</details>
+
 <details><summary>मानवार्यभाष्यम्</summary>
 
 पदा०-( आशु, बुद्धिवृद्धिकराणि ) शीघ्र ही शुभ बुद्धि को बढ़ाने ( धन्यानि ) धर्मानुकूल धन संचय के उपायों की शिक्षा देने वाले ( च ) और ( हितानि, च ) अपने हितकारक  

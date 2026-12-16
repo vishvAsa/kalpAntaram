@@ -67,6 +67,11 @@ or cremating a dead body; one who carries it, and applies fire to it, becomes pu
 ऋज्वर्थः श्लोकः ।
 </details>
 
+<details><summary>भारुचिः (En - GPT 6.2 Sol.)</summary>
+
+The verse has a straightforward meaning.
+</details>
+
 <details><summary>सर्वज्ञानारायणः (मन्वर्थनिबन्धः)</summary>
 
 निर्हत्य दाहार्थन्निहरꣳणान्यतमं दाहंवा कृत्वा । बन्धुवत् धनमगृहीत्वा त्र्यहमात्रेण तद्गृहवासे नचेत्तस्मिन्नित्येकाहे वक्ष्यमाणत्वात् । मातुश्च बान्धवान् चकारात्पितुश्वासगोत्रबन्धून् तथा आप्तानागन्तुना संबन्धेन प्राप्तान्स्यालादीन् ।

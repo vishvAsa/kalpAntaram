@@ -58,6 +58,11 @@ they should be respected by the man desiring his own welfare; when loved and fon
 दानात् प्रीतिर् भवति कन्यायाः । भर्तुश् च सालङ्कारायां भार्यायाम् । एवं च सति –
 </details>
 
+<details><summary>भारुचिः (En - GPT 6.2 Sol.)</summary>
+
+By the word “and,” this should be done especially at marriages also. How may the following condition arise?
+</details>
+
 <details><summary>सर्वज्ञानारायणः (मन्वर्थनिबन्धः)</summary>
 
 उत्सवेषु विवाहादिषु । सत्कारेण वाचिकप्रशंसया । सत्कारेष्विति पाठे इतरेषां समाने प्रकृतैत्यर्थः ।

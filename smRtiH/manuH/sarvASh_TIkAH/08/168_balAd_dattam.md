@@ -109,3 +109,8 @@ force, makes no evidence.’
 
 **बलात्** तावद् **दत्तं** वृद्धिकामेन धनं क्षेत्राध्याधिभोगकामेन च तन् निवर्त्यं राज्ञा । **बलाच्** च **भुक्तम्** आधिद्रव्यं प्रतिषिद्धेन सता तद् आधिभोगान्वेषणेन निवर्त्यम् । अथ वा नाधिद्र्व्यम् अपि गृहादि बलाद् भुक्तं दशवर्षभोगेनैतद् अपहर्तिष्यामीत्य् अनया भुद्ध्या । **बलाद् यच् चापि लेखितं** पत्रे सर्वांश् चैवं प्रकारान् अन्यान् अप्य् अर्थान् साक्षित्वप्रतिभूकुलग्रहणकालावधिद्वैगुण्यकरणान निर्वर्त्यम् **मनुर्** आह ॥ ८.१६७ ॥
 </details>
+
+<details><summary>भारुचिः (En - GPT 6.2 Sol.)</summary>
+
+First, wealth given by force by one who desires interest and by one who desires the enjoyment of a field or other pledge is to be annulled by the king. And when the property pledged is enjoyed by force by one prohibited from doing so, it is to be reversed by examination of the enjoyment of the pledge. Alternatively, even a house or the like that is not pledged may be enjoyed by force with the idea, “I shall take it away through ten years' enjoyment.” And whatever has been put into a document by force, and all other matters of that sort, such as making witnesses, sureties, taking hold of a family, fixing the time and doubling the amount, Manu says are to be reversed.
+</details>

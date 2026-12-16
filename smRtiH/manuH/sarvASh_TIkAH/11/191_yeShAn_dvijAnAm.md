@@ -75,3 +75,8 @@ the *Uddālaka* penance. Let him subsist, during two months, on barley-gruel, du
 
 त्रयः कृच्छ्राः, आद्यत्वात् प्राजापत्याः । कृच्छ्रातिकृच्छ्रपराका इत्य् अपरे ॥ ११.१९० ॥
 </details>
+
+<details><summary>भारुचिः (En - GPT 6.2 Sol.)</summary>
+
+The three kṛcchras are Prājāpatya, because that is the first-mentioned kind. Others say that they are kṛcchra, atikṛcchra and parāka.
+</details>

@@ -58,6 +58,17 @@ See Comparative notes for [Verse 3.13].
 एष शौनकस्मृतिशेषो निन्दार्थवादः । ब्राह्मणग्रहणार्थव्त्त्वाय (?) च । सर्वा शौनकस्मृतिर् ब्राह्मणविषयैव कल्पनीया । क्रमोद्वाहे च सति –
 </details>
 
+<details><summary>भारुचिः (En - GPT 6.2 Sol.)</summary>
+
+This half-verse is to be explained as supplementary to the three preceding rules. “Placing upon the bed” is understood from the force of the context as marriage or union.
+
+जनयित्वा सुतं तस्यां ब्राह्मण्याद् एव हीयते ॥ ३.१७ ॥
+
+Having begotten a son in her, he is deprived of his Brāhmaṇa condition.
+
+This is a condemnation supplementary to the Smṛti of Śaunaka. In order for the mention of the Brāhmaṇa to be meaningful, the whole Smṛti of Śaunaka is to be construed as concerning a Brāhmaṇa alone. And when marriage has taken place in the stated order:
+</details>
+
 <details><summary>सर्वज्ञानारायणः (मन्वर्थनिबन्धः)</summary>
 
 प्रसंगाद्विविनायामापि शूद्रायांमैथुने दोषमाह शूद्रामिति । आरोप्येति कारणेन कार्यमैथुनमुक्तम् । अधोगतिं नरकं । ब्राह्मण्यात् ब्राह्मणकर्मणः ।

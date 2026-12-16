@@ -50,3 +50,8 @@ This verse is quoted in *Vīramitrodaya* (Rājanīti, p. 328).
 
 उपसंहारार्थः श्लोकः ॥ ७.१८० ॥
 </details>
+
+<details><summary>भारुचिः (En - GPT 6.2 Sol.)</summary>
+
+The verse serves as a conclusion.
+</details>

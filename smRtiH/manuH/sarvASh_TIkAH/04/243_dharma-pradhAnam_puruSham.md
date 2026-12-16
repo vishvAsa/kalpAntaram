@@ -58,6 +58,11 @@ context.
 कः । धर्मः । अतश् च – तम् अप्य् अत्र सहायं सर्वापत्सु प्रत्यहं यत् किल्बि[१ अक्ष् उन्च्लेअर्] दानेनार्थिभ्यः धर्मः शनैः सञ्चिनुयाद् इत्य् अत्रैव स्थितं धर्मसम्बन्धविशेषणार्थम् अधुनेदम् आह –
 </details>
 
+<details><summary>भारुचिः (En - GPT 6.2 Sol.)</summary>
+
+What leads him? Dharma. Therefore, [he should accumulate] that companion in all adversities by giving something to supplicants every day [reading corrupt]. The matter remains as stated in “he should slowly accumulate dharma.” Now, in order to qualify the connections conducive to dharma, he says the following:
+</details>
+
 <details><summary>सर्वज्ञानारायणः (मन्वर्थनिबन्धः)</summary>
 
 तपसा चान्द्रायणादिना । नयति धर्मः स्वशरीरिणं आकाशवतक चिदप्यप्रतिहतदेहम् ।

@@ -68,3 +68,8 @@ See Comparative notes for [Verse 9.77].
 
 उक्तेषु निमित्तेष्व् अधिविन्नाया निर्गतायाः क्रोधेन, त्यागः श्रुतिकर्माधिकाराविरोधे **कुलसंनिधौ**, असंभोगो वा त्यागः संनिरोधो वा तस्याः । अपरे तु प्रजाकर्मसहत्वनिवृत्त्यर्थम् इदं त्यागवचनं कथयन्ति श्रौतकर्माविरोधेन ॥ ९.८३ ॥
 </details>
+
+<details><summary>भारुचिः (En - GPT 6.2 Sol.)</summary>
+
+Of a woman superseded for the causes stated, who goes out in anger, abandonment in the presence of the family is when it does not conflict with eligibility for Śrauta rites; or abandonment means abstention from intercourse, or her confinement. Others explain this statement of abandonment as for ending joint participation in offspring and rites, without conflict with Śrauta rites.
+</details>

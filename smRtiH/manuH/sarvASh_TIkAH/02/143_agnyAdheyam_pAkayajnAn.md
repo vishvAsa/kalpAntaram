@@ -70,6 +70,11 @@ purposes of the obligatory rites, (3) the *Viśesavṛta, i.e*., one who is appo
 गुरुप्रकरणे ऋत्विक्सञ्ज्ञो चादेशस् तेषां गुरुत्वज्ञापनार्थः । गुरूणां तद् उच्यते प्रत्युत्थानाभिवादनादि, तद् एषाम् अपि यथा स्याद् इति । इदानीं सर्वगुरुभ्य आचार्यस्य ज्यायस् त्व् अध्या(ज्ञा)पनार्थम् इयं स्तुतिः ।
 </details>
 
+<details><summary>भारुचिः (En - GPT 6.2 Sol.)</summary>
+
+The prescription of the designation ṛtvij in the section concerning gurus serves to make their character as gurus known. What is said with regard to gurus, such as rising and saluting, is thus to apply to them also. Now the following is praise intended to make known the superiority of the ācārya over all the gurus.
+</details>
+
 <details><summary>सर्वज्ञानारायणः (मन्वर्थनिबन्धः)</summary>
 
 पाकयज्ञान्पक्वहविःसंपाद्यानहविर्यज्ञान् दर्शपूर्णमासादीन् । एतच्चैकदेशकरणेपि । तथाच प्रयोगमध्यैकत्विगशक्तावनुप्रविष्टस्यापि ऋत्विकृत्वस्यात् अतौक्तंवृतैति ।

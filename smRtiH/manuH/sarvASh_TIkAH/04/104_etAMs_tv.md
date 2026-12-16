@@ -58,6 +58,11 @@ See Comparative notes for [Verse 4.103].
 **एतांस् तु** विदुः दादन् (?) । सन्ध्याकाले यदा पश्येत् तदानध्यायः । अधिकाराद् आकालिकम् एवानर्थक्याच् चान्यत्र । वर्षाभ्यो ऽयम् अनध्यायो गम्यते । तेषु विद्यादिषु (?) सन्ध्याकाले वर्षास्व् अन्यत्र वाकालिक उक्तः । अतः सम्ध्याकाले पुनर् विधीयमानो ऽनर्थकः स्यात् तस्मात् वर्षास्व् अनधिकारो निवर्तते । आकालिकाधिकार एष्व् (?) अनुवर्तते इत्य् उच्यते । अथ वास्त्य् एवात्रानृताव् इति ग्रहणाद् उभयार्थं करिष्यामस् तथा च सति । चकार उपरिपरिकल्पः । अनृताप्रदर्शने चेति केचित् । वयं पुनः पूर्वश्लोकशेषतया मकं(?) कल्पयामः अनुवादादिष्टकालविशेषणार्थम् (?) ।
 </details>
 
+<details><summary>भारुचिः (En - GPT 6.2 Sol.)</summary>
+
+These are to be understood [corrupt words]. When he sees them at twilight, there is suspension of study. From the governing subject it is the suspension for the appropriate period alone, and because otherwise it would be useless. This suspension is understood to apply beyond the rainy season [uncertain reading]. On the occasion of these phenomena, lightning and the rest, at twilight, in the rains or otherwise, the suspension for the appropriate period has been stated. Thus if it were prescribed again at twilight, it would be useless. Therefore the restriction to the rainy season ceases. The governing subject of suspension for the appropriate period continues here; this is stated. Or from the very mention of “out of season” we shall make it refer to both. Thus the conjunction is to be supplied in the latter clause. Some read “and on the appearance [of clouds] out of season.” We, however, construe it as a continuation of the previous verse, by way of reiteration, to specify the intended time [uncertain wording].
+</details>
+
 <details><summary>सर्वज्ञानारायणः (मन्वर्थनिबन्धः)</summary>
 
 यौक्तकालिकोनध्यायस्तं तदैव विद्याद्यानेतान्विद्युदादींन्त्रीन् संप्लृतानमहोल्काअसंप्लुताः । प्रादुष्कृताग्निषु उद्धृताग्निहोत्रेषु कालेष्वभ्युदितानुत्पन्नान् विद्यादुपलभेत । तथानृतौ वर्षातोन्वृतावभ्रदर्शने वृष्टिहेतुमेघदर्शने आकालिकोनध्यायः सोपि प्रादुष्कृताग्निकालएव ।

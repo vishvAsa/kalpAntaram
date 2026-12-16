@@ -69,3 +69,8 @@ should perform expiatory penances; thus do the people and his own self become ap
 
 एवं च सतीयं पापकृद्वरणना षड्भिः श्लोकैः प्रायश्चित्तानुष्ठानप्रशंसार्था विज्ञेयेति । अधुना त्व् अभिहितकारणानि प्रायश्चित्तान्य् उच्यन्ते ॥ ११.५२ ॥
 </details>
+
+<details><summary>भारुचिः (En - GPT 6.2 Sol.)</summary>
+
+[After the first line:] It was stated that it is not for eligibility or another purpose, because [the second line follows]. Thus this description of sinners in six verses is to be understood as for the praise of the performance of expiation. Now the expiations whose causes have been mentioned are stated.
+</details>

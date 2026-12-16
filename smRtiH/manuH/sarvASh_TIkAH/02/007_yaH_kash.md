@@ -68,6 +68,17 @@ This verse is quoted in *Hemādri* (Śrāddha, p. 20.7.)
 > कथं (?) च कृत्वा ।
 </details>
 
+<details><summary>भारुचिः (En - GPT 6.2 Sol.)</summary>
+
+Because this is so, the authority of Smṛti, as distinguished from what is of human origin, is properly said to rest upon its relation to a knower of the Veda. In that case, let recollection of the Veda not be a separate means of knowledge; what fault is there? No. If its relation to a knower of the Veda is given, its authority would not have to be separately stated, since it would be established by the Veda's own authority.
+
+An objection: its authority is established by the absence of an object distinct from that of the Veda. The reply is this. We say that all this is declared in the Veda in the form of indications supplied by the Veda. Is the objection answered in this way? Yes. How? Things such as the Agnihotra are taught directly by the Veda. Are those taught by Smṛti likewise directly taught? No; they are inferred from indications. Thus Smṛti has the status of a separate means of knowledge, as in ordinary experience. Just as inference, the cognition of an unperceived fire from directly perceived smoke, is a distinct means of knowledge, so the Smṛti scripture is the means of knowing from a directly perceived Vedic indication the acts such as Aṣṭakā, restraints and observances which are not directly stated. Just as inference is distinct from direct perception, so it must be distinct from the Vedic scripture which is directly apprehended. Hence what we said, that it is all declared in the Veda, means by an indication from the Veda, not directly as in the case of Agnihotra and the like.
+
+In this connection an illustration of recollection of what should and should not be done, arising from Vedic indications, is given. “धन्वन्निव प्रपा असि” — “You are like a watering place in a desert,” is an indication of the recollection that a public watering place is to be made. [The next example, apparently concerning a prohibited act, is too corrupt to reconstruct with confidence.] The same is to be understood everywhere. If it is objected that the arising of Smṛti from Vedic indications is unjustified because such an indication is not seen in every case, let effort be made to find it. It is possible to infer what has not been seen from what has been seen and what has not been seen [the text repeats this phrase]; the seen is not to be discarded on account of what has not been seen. The Vedic indications of all the dharmas taught by Smṛti are directly apparent to one who knows the meanings of all the Vedic scriptures. They may be intelligible even to one who has studied three Vedas; how much less so to one who has studied a single Veda! He accordingly says, “सर्ववेदमयो हि सः” — “For he is constituted by all the Vedas” [commentarial variant]. Who is meant? Manu, who is possessed of all knowledge by his cultivation of knowledge of the meanings of all Vedic scripture, can declare all the dharmas of Smṛti; no other person is his equal.
+
+How is this to be done? [Reading uncertain.]
+</details>
+
 <details><summary>रामचन्द्रः (मनुभावार्थचन्द्रिका)</summary>
 
 यः कश्चिद्धर्मः कस्यचिद्विप्रादेः धर्मः मनुना परिकीर्तितः सः सर्वः धर्मः वेदेऽभिहितः उक्त सवेदः सर्वज्ञानमयः सर्वजानातीत्यर्थः । यद्वा समनुः सर्वज्ञानमयः ।

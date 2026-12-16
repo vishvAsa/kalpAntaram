@@ -48,6 +48,11 @@ Out of those two pieces (of the egg) he formed Heaven and Earth, and, between th
 जगदाधारसमुद्रं पृथिव्याभूतं वा सप्तधा निविष्टं महदादिस् तत्त्वसृष्टौ च सत्यां महाभूताण्डसृष्टिर् न च महदादितत्त्वसर्ग उक्तो यतस् तद्विवक्षयेदम् आरभ्यते । पूर्वम् एव च महाभूताण्डस्वशरीरसर्गात् ।
 </details>
 
+<details><summary>भारुचिः (En - GPT 6.2 Sol.)</summary>
+
+The ocean which supports the world, or [the region] constituted by the element earth, is arranged sevenfold. [The connection is uncertain.] The creation of the egg composed of the great elements presupposes the creation of mahat and the other principles, and the creation of those principles has not yet been stated. Therefore the following passage is begun with the intention of stating it. It occurred before the creation of the egg of the great elements and of his own body.
+</details>
+
 <details><summary>सर्वज्ञानारायणः (मन्वर्थनिबन्धः)</summary>
 
 ताभ्यामिति । शकलाभ्यामधः शकलाद्भूमिमूर्ध्वशकलाद्दिवम् । शकलस्य लोकावच्छेदकतया प्रकृतितविवक्षया पञ्चमी । व्योमान्तरिक्षलोकं दिशःकाष्ठाअष्टौ निर्मितवान् । अपांस्थानंसमुद्रम् ।

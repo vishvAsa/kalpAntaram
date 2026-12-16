@@ -73,6 +73,11 @@ the buyer, the seller, and the cooker—all these are *slayers*......the eater i
 अविधिना भक्षयितुर् इदं चापरविधिभक्षणपरिहारार्थं प्रसङ्ख्यानम् अर्थवादरूपम् अधुनोच्यते ।
 </details>
 
+<details><summary>भारुचिः (En - GPT 6.2 Sol.)</summary>
+
+Although all these verses are intended to induce abstention from injury, including [the discussion of] tigers and the like, from the purport of the context they should be understood to concern the prohibition of eating meat contrary to the rule. For by him who eats meat contrary to the rule the killing of the animal is effectively performed. The animal is killed for the meat alone. Thus the censure of eating meat contrary to the rule results in praise of eating it according to the rule. And because:
+</details>
+
 <details><summary>सर्वज्ञानारायणः (मन्वर्थनिबन्धः)</summary>
 
 ध्यायति चिन्तयति । रतिमिच्छाम् ।

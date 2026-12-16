@@ -84,6 +84,11 @@ evils of one’s deeds,—all these Renunciation burns up.’
 **तोय**ग्रहणं दृष्टान्तार्थम् । **नदीवेगादीनां** शुद्धिहेतूनां नयै(चेत्?) चोदकम् इतरथा स्थावराच् छुचितरम् इति यतस् तेन नदीपुलिनानाम् अशुचिबहुलानां (?) शुद्धिर् उच्यते । एवं "**रजसा स्त्री मनोदुष्टा**" । कर्मदुष्टायास् तु प्रायश्चित्तं वक्ष्यति । प्रतिषिद्धकर्म **सन्न्यासेन** चाकार्यम् अकुर्वतो **द्विजोत्तमस्य** शुद्धिर् न दर्शनार्थं द्विजोत्तमग्रहनम् । अथ वा प्रसिद्धसन्न्यासविषयं चेदं शास्त्रसामर्थ्याद् विज्ञेयम् । इदं चापरम् उक्तानां ज्ञानादीनां शुद्धिसाधनानां विषयार्थम् उपदिश्यते ।
 </details>
 
+<details><summary>भारुचिः (En - GPT 6.2 Sol.)</summary>
+
+The mention of water is illustrative. In the case of such means of purification as the river's current, water in motion is purer than stationary water [reading uncertain]; consequently the purification of river beds or banks subject to much impurity is stated through it. Likewise “a woman defiled in mind by her menstrual flow.” But for one defiled by her act he will prescribe an expiation. The purification of the foremost twice-born man, who does not do what ought not to be done, is through abandonment of prohibited acts. [The subsequent clause about the mention of the foremost twice-born is uncertain.] Or this refers to the well-known state of renunciation, as is understood from the purport of the treatise. And this further statement is taught to show the domains of the previously stated means of purification, knowledge and the rest.
+</details>
+
 <details><summary>सर्वज्ञानारायणः (मन्वर्थनिबन्धः)</summary>
 
 शोध्यं बहिर्द्रव्यं देहश्च । नदी ग्राममलवहा । मनोदुष्टा मनसा पुरुषान्तररक्ता रजसा रजोन्तरप्रवृत्त्या । सन्यासेन पारिव्राज्येन द्विजोत्तमोविप्रः ।

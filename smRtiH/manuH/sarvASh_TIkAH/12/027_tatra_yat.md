@@ -56,3 +56,8 @@ This verse is quoted in *Aparārka* (p. 999), which has the following notes:—�
 
 कर्मप्रवृत्त्येयं समासतः सत्त्ववृत्तिर् आत्मसंवेद्योच्यते ॥ १२.२७ ॥
 </details>
+
+<details><summary>भारुचिः (En - GPT 6.2 Sol.)</summary>
+
+The operation of sattva, directly experienced in oneself, is thus stated concisely through the activity in which one engages.
+</details>

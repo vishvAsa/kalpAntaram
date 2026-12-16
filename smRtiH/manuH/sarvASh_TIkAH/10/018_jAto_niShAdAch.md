@@ -76,6 +76,11 @@ See Comparative notes for [Verse 10.6].
 अयं निषादो ऽस्मिञ् छ्लोके न शूद्रायां ब्राह्मणाज् जातो यथोक्तः । प्रतिलोमाधिकारसामर्थ्यात् । इतरथा हि ब्राह्मणजातः शूद्रायां यो निषाद उक्तः तस्माच् छूद्रायां जातस्यानुलोम्यात् पुल्कसत्वम् अयुक्तम्, प्रतिलोमत्वात् पुल्कसजातेर् इति । एवम् एव,
 </details>
 
+<details><summary>भारुचिः (En - GPT 6.2 Sol.)</summary>
+
+[On the first:] Excluded from both, he belongs to another jāti. Similarly [the second clause follows]. This Niṣāda in the verse is not the one previously stated to be born from a Brahmin in a Śūdra woman, because of the force of the governing subject of reverse order. Otherwise, for the offspring in a Śūdra woman of the Niṣāda stated to be born of a Brahmin in a Śūdra woman, Pulkasa status would be improper, because of birth in proper order, since the Pulkasa jāti is born in reverse order. Similarly—
+</details>
+
 <details><summary>मानवार्यभाष्यम्</summary>
 
 पदा०-( सद्यः, प्रक्षालकः, वा, स्याव ) वानप्रस्थ तत्काल

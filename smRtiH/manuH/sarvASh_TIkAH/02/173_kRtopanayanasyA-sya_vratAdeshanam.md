@@ -100,6 +100,13 @@ of all instruct him regarding cleanliness, course of conduct, fire-tending, the 
 उपनयनानन्तरम् **अस्य व्रतादेशनं** यथा वेदम् आदिष्टवेदव्रतस्य च यद् वेदव्रताचरणं तद् ब्रह्माध्यायिनाम् अयं क्रम आचारो वा विधिपूर्वम् इत्य् एतन्नियमार्थम् । अधुना यान्य् उपनयनोपदिष्टानि ब्रह्मचारिनश् चर्मसूत्रमेखलादण्डवसनानि तेषां यावद् ब्रह्मचर्यं धारणे प्राप्त इदम् आरभ्यते –
 </details>
 
+<details><summary>भारुचिः (En - GPT 6.2 Sol.)</summary>
+
+[Editorial note in the transcript: this verse is cited in the commentary on 4.80, where the first quarter has the variant “न चाप्य् अनुपनीतस्य” — “And not for one who has not undergone upanayana.” The reading is uncertain.]
+
+After upanayana, instruction in the vows appropriate to his Veda, and the observance of the Vedic vow by him who has been instructed in it, are the sequence or customary practice of students of Brahman. “According to rule” is meant to regulate this. Now, the hide, thread, girdle, staff and garments prescribed for the brahmacārin at upanayana would naturally be worn throughout brahmacarya; the following is undertaken in this connection:
+</details>
+
 <details><summary>सर्वज्ञानारायणः (मन्वर्थनिबन्धः)</summary>
 
 व्रतादेशनंमधुमांसभक्षणादिनियमोपदेशः । यद्वा व्रतंयच्च भक्षणादि आदेशनंचान्द्रायणादिप्रायश्चित्तोपदेशैति विभज्य व्याख्येयम् । क्रमेणनत्वन्त्यभागस्य पूर्वमध्ययनेन ।

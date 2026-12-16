@@ -66,3 +66,8 @@ admitted the loan should be made to pay by such methods as are conciliatory and 
 
 प्रतिपन्नार्थम् अधमर्णं सान्त्वनादिभिर् उपायैर् उत्तमर्णचोदितो दापयेत् । नास्य तन्त्रोत्सादनं कुर्याद् इत्य् एवम् अर्थम् उपायनिर्देशः । धर्मः प्रथमः । एवं चोभयोर् अप्य् अविरोधाद् राज्ञानुग्रहो ऽनुष्ठितो भवति । ते च सामान्यत उक्ताः दापनोपाया विशेषतो निर्दिश्यन्ते ॥ ८.४८ ॥
 </details>
+
+<details><summary>भारुचिः (En - GPT 6.2 Sol.)</summary>
+
+Urged by the creditor, he should make the debtor who acknowledges the debt pay by such means as conciliation. The enumeration of means is for the purpose that he should not destroy the debtor's means of support. Dharma is first. Thus, because there is no opposition to either of them, the king has performed an act of favour. Those means of causing payment, stated generally, are now specified in detail.
+</details>

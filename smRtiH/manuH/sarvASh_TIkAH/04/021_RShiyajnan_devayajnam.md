@@ -74,6 +74,11 @@ perform the five sacrifices.’
 वैश्वदेवादिकानां महायज्ञानाम् अभ्यासार्थ आरम्भ इति <u>केचित्</u> । तत् पुनर् युक्तम् अयुक्तं वेति विचारणीयम् । <u>वयं</u> पुनर् ब्रूमः । शेषविध्यर्थ एषां पुनर् उपन्यासस्तुत्यर्थो वा । तथा च प्रदर्शयिष्यामः ।
 </details>
 
+<details><summary>भारुचिः (En - GPT 6.2 Sol.)</summary>
+
+Some say this undertaking is for the repetition of the great sacrifices, the Vaiśvadeva and the rest. Whether this is proper or improper must be examined. We say, however, that they are mentioned again for the sake of injunctions concerning their remaining details, or for the sake of praise. We shall show this.
+</details>
+
 <details><summary>सर्वज्ञानारायणः (मन्वर्थनिबन्धः)</summary>
 
 ऋषियज्ञंब्रह्मयज्ञम् । एषांवेदोदितत्वेन प्राप्तावपि पुनर्वचनमवतारणार्थं । तच्चोत्तरश्लोकैः प्रकारान्तरेणापि तत्संपादनकथनार्थम् ।

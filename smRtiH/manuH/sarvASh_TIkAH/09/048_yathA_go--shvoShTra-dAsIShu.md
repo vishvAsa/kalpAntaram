@@ -61,3 +61,8 @@ seed grow without the soil, hence the child belongs to both—say some people.�
 
 एवम्,
 </details>
+
+<details><summary>भारुचिः (En - GPT 6.2 Sol.)</summary>
+
+Thus—
+</details>

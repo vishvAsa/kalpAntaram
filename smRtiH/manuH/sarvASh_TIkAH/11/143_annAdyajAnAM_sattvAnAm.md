@@ -62,3 +62,8 @@ sweets and such things, or in liquids, or elsewhere, or in flowers or fruits,—
 
 पूर्वओ ऽस्थिमदनस्थिमद्विधिर् अन्नादिजातेभ्यो ऽन्यत्र विज्ञेयः, अस्यारम्भसामर्थ्यात् ॥ ११.१४२ ॥
 </details>
+
+<details><summary>भारुचिः (En - GPT 6.2 Sol.)</summary>
+
+The previous rule for creatures possessing bones and those without bones is to be understood as other than for those born from food and the like, owing to the force of undertaking this.
+</details>

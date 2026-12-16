@@ -58,3 +58,8 @@ See Comparative notes for [Verses 8.4-7].
 
 एतानि व्यवहार[व]स्तूनि प्रधानभूतानि । तद्भेदानाम् आनन्त्याद् अशक्यो ह्य् अशेषतो निर्देशः कर्तुम् । **भूयिष्ठ**वचनाच् चैव तद्व्यवहारवस्तुबहुत्वं गम्यते । अनुक्तानाम् अपि शास्त्रानुसारिण्या प्रज्ञया **धर्मं शाश्वतम् आश्रित्य** कार्यनिर्णयं **कुर्यात्** । पितृपितामहादिप्रवर्तितम् अप्य् उत्सृज्यान्याय्यम् यत् कार[णात्] प्रायेण कृतानुसारी लोकः, विशेषेण तु राजान इति । अतो ऽयम् "आस्थीयते यत्न" इति, सामान्यश् चायम् उपदेशः । विशेषास् त्व् अस्य विषये वक्ष्यन्ते ॥ ८.८ ॥
 </details>
+
+<details><summary>भारुचिः (En - GPT 6.2 Sol.)</summary>
+
+These matters of litigation are principal. Because their subdivisions are infinite, it is impossible to specify them without remainder. And from the expression “for the most part,” the multiplicity of matters of litigation is understood. Even of those not stated, he should decide the affair with an understanding following the treatise, resorting to eternal dharma, abandoning what is unjust even if instituted by fathers, grandfathers and the like, because people generally follow what has been done before, and kings especially. Therefore there is this effort [to establish the rule]. This is a general instruction; its particulars will be stated in their respective contexts.
+</details>

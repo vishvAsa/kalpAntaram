@@ -83,3 +83,8 @@ See Comparative notes for [Verse 8.410].
 
 यथैवाध्यापनादि ब्राह्मणादीनां निसर्गजम् एवं शूद्रस्य [दास्यम्] । यथैतत् तेन कर्तव्यम् इत्य् उक्तम् एव शास्त्रे ॥ ८.४१२ ॥
 </details>
+
+<details><summary>भारुचिः (En - GPT 6.2 Sol.)</summary>
+
+Just as teaching and the like are natural to the Brahmin and the others, so is service to the Śūdra. That this is to be done by him has already been stated in the śāstra.
+</details>

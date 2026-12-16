@@ -64,3 +64,8 @@ desire sons, hoping that one of them may repair to Gayā and bring about their s
 
 गम्यमानस्य नामधेयगतस्यार्थरूपस्यात्र प्रमाणभावो नामधेयनिर्वचनेन प्रदर्शितः । यतश् चैतद् एवम् अतः कार्यसामान्यात् ॥ ९.१३८ ॥
 </details>
+
+<details><summary>भारुचिः (En - GPT 6.2 Sol.)</summary>
+
+The authoritative character of the meaning understood in the designation is shown here by the derivation of the designation. And since this is so, owing to the common purpose—
+</details>

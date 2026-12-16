@@ -96,3 +96,8 @@ should subsist on milk for seven days. If a Kṣatriya eats the leavings of a Ś
 
 पतिग्रहणे च तत्स्त्रीग्रहणे द्विजातिनिर्देशसामर्थ्याद् एव सिद्धे पुनस् तद्ग्रहणं सर्ववर्णार्थम् इदं विज्ञेयम् । एषु **सप्तरात्रं यवान् पिबेत्** । अत्र च पानोपदेशाद् यवैः पिष्टैर् यवागुर् उपदिस्यते, येन द्रवद्रव्यसाधना हि पानक्रिया । अभोज्यश् च स्नातकव्रतकाध्याये व्याख्यातः ॥ ११.१५१ ॥
 </details>
+
+<details><summary>भारुचिः (En - GPT 6.2 Sol.)</summary>
+
+In the mention of husband and his wife, what is established from the implication of the designation of the twice-born is mentioned again: this is to be understood for all varṇas [sentence corrupt]. In these cases he should drink barley for seven nights. Here from the teaching of drinking, gruel with ground barley is taught, since the act of drinking has a liquid substance as its means. And the person whose food is not to be eaten has been explained in the chapter on the vows of a graduate.
+</details>

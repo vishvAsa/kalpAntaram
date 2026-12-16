@@ -44,6 +44,11 @@ He who, ‘*though young*’—is of young age—and yet carries on his study,�
 एवं च सति –
 </details>
 
+<details><summary>भारुचिः (En - GPT 6.2 Sol.)</summary>
+
+This being so:
+</details>
+
 <details><summary>सर्वज्ञानारायणः (मन्वर्थनिबन्धः)</summary>
 
 स्थविरंस्थविरपदवाच्यम् । येन वयोबाहुल्यादिना हेतुना ।

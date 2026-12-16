@@ -60,3 +60,8 @@ This verse is quoted in *Aparārka* (p. 1027).
 
 उपसंहारश्लोको निःश्रेयसार्थानां कर्मणां वेदाभ्यासादीनाम् । तथा च तदुपघातार्थम् उक्तम् । "नैःश्रेयसं कर्मविधिं विप्रस्येदं निबोधत" (म्ध् १२.८२) इति <u>केचित्</u> । वयं तु पुनः कृत्स्नधर्मोपसंहारार्थम् एवेमम् आचक्ष्महे । येन नात ऊर्ध्वं केवलधर्म् (?) वक्ष्यन्ते । तथा चानन्तरश्लोकः ॥ १२.११५–११६ ॥
 </details>
+
+<details><summary>भारुचिः (En - GPT 6.2 Sol.)</summary>
+
+This is a verse concluding the actions intended for the highest good, beginning with Vedic study. Accordingly some say it has been stated for the sake of bringing that topic to a conclusion [reading uncertain], in connection with “Learn this injunction of action of a Brāhmaṇa which produces the highest good” (Manu 12.82). We, however, explain this as intended to conclude the entirety of dharma, because after this the duties as such will not be stated. Accordingly there is the immediately following verse:
+</details>

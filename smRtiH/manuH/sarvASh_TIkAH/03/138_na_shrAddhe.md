@@ -75,6 +75,11 @@ shall not receive a friend; for the purpose of making friends he shall make pres
 अरिमित्रयोः श्राद्धदानप्रतिषेधार्थम् इदम् । शास्त्रात् प्राप्तयोर् अयं प्रतिषेधः । श्रोत्रियत्वादिगुणसम्पदस्यार्थवादो भवति ।
 </details>
 
+<details><summary>भारुचिः (En - GPT 6.2 Sol.)</summary>
+
+This is intended to prohibit giving śrāddha offerings to an enemy and a friend. It prohibits these two whose eligibility would otherwise be established by the śāstra. It is an explanatory statement regarding possession of the qualifications beginning with śrotriya status.
+</details>
+
 <details><summary>सर्वज्ञानारायणः (मन्वर्थनिबन्धः)</summary>
 
 मित्रमिति सौजन्यरूपमैत्रसिद्धयर्थमित्यर्थः । नारिमित्यनेनवैरिणोश्राद्धभोजनीयतानिषिद्धा नमित्रमितिमैत्रीनिमित्तकत्वाभावोप्यग्निसाक्षिककृतवैधमैत्री कर्मणोमित्रस्य ।

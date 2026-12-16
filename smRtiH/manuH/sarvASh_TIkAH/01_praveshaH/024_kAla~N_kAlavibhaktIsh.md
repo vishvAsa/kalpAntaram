@@ -61,6 +61,11 @@ reads ‘*vibhaktim*’ for ‘*vibhaktiḥ*.’
 कालादिषु कानिचिद् यज्ञसिद्ध्यर्थानि कानिचित् । सुखानुभवप्रयोजनानि कानिचिद् उभयार्थानि वेदितव्यानि ।
 </details>
 
+<details><summary>भारुचिः (En - GPT 6.2 Sol.)</summary>
+
+Among time and the other things, some are for the accomplishment of sacrifice, some have the experience of pleasure as their purpose, and some are to be understood as serving both purposes.
+</details>
+
 <details><summary>सर्वज्ञानारायणः (मन्वर्थनिबन्धः)</summary>
 
 कालमिति ॥ कालंसामान्यकालात्मानं पुरुषं कालविभक्तीः कालविभागकल्पाद्यभिमानिदेवताः नक्षत्राण्यश्विन्यादीनि समानि समवस्थानोनि विषमाणि विषमस्थानानि ।

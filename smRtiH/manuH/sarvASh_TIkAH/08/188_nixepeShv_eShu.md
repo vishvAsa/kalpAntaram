@@ -68,6 +68,11 @@ deposit- the *Yācita*, the *Anvāhita*, the *Nyāsa* and the *Nikṣepa*.’
 तदीयं द्रव्यं रूपतः परिमाणतश् च **समुद्र** एव निक्षेपो धारयितव्यः । न च समुद्रो निक्षेपः प्रत्यर्पित इत्य् एतावता निक्षेपधारी मुच्यते, यदि तस्मान् न किंचित् संहरति प्र[ति]मुद्राकरणेनापस्रावणादिना वान्[येन्]ओपायेन । अपरे ऽपि वर्णयन्ति समुद्रयानरूढानां निक्षेपधारी यानव्यापत्तौ सति यदि किंचिद् आत्मीयं न संहरत्य् अर्थं नाभियोज्यो भवति निक्षेप्तुः । एतद् उक्तं भवति । परित्यज्यात्मीयं निक्षेपरक्षणे यत्नः करणीय इति ॥ ८.१८७ ॥
 </details>
 
+<details><summary>भारुचिः (En - GPT 6.2 Sol.)</summary>
+
+His property, in form and in quantity, must be kept as a sealed deposit. The custodian is not released merely because the deposit is returned sealed, if [read: unless] he has taken nothing from it by replacing its seal, drawing out its contents or some other means. Others explain: in regard to persons who have embarked on a sea voyage, when the vessel meets with disaster, if the custodian of the deposit has not saved any of his own property, he is not liable to prosecution by the depositor. This is what is said: an effort must be made to protect the deposit, even abandoning one's own property.
+</details>
+
 <details><summary>मानवार्यभाष्यम्</summary>
 
 सं०-अत्र "बैडालव्रतिक"तथा "बकव्रती"को फल कथन करतेहैं:-

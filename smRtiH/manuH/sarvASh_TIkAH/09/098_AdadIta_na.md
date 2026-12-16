@@ -55,3 +55,8 @@ marriage, a gift, with a view to meet the father’s wishes, should be made by t
 
 **न शूद्रो ऽपीति** वचनात् शुल्कग्रहणं दोषवद् इत्य् एतद् दर्शयति । न तु शूद्रस्य प्रतिषेधः ॥ ९.९८ ॥
 </details>
+
+<details><summary>भारुचिः (En - GPT 6.2 Sol.)</summary>
+
+By the expression “even a Śūdra,” he shows that the taking of a bride-price is faulty; but this is not a prohibition for a Śūdra.
+</details>

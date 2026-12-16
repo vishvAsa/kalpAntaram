@@ -50,6 +50,11 @@ Unless he be in trouble, he shall not, without cause, touch his cavities. He sha
 स्वनिगदव्याख्यातः श्लोकः ।
 </details>
 
+<details><summary>भारुचिः (En - GPT 6.2 Sol.)</summary>
+
+The verse is explained by its own wording.
+</details>
+
 <details><summary>सर्वज्ञानारायणः (मन्वर्थनिबन्धः)</summary>
 
 अनांतुरः कण्डूत्यादिपीडाभावे । तथा ऽनिमित्ततआचमनादिनिमित्तव्यतिरेकेण । खानि इन्द्रियस्थानानि नाभ्यूर्ध्वस्थान्यपि न स्पृशेत् । रहस्यान्युपस्थादिस्थितानि वर्जयेत् । स्पृशेन्नित्यमेवातुरत्वेपि ।

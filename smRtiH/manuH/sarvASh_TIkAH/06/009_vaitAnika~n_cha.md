@@ -140,6 +140,11 @@ the morning, give food to ascetics, guests and students and eat the remainder. T
 होमसाधनप्रदर्शनार्थम् **अग्निहोत्र**ग्रहणम् ॥ ६.९ ॥
 </details>
 
+<details><summary>भारुचिः (En - GPT 6.2 Sol.)</summary>
+
+The mention of Agnihotra is to indicate the means of offering.
+</details>
+
 <details><summary>सर्वज्ञानारायणः (मन्वर्थनिबन्धः)</summary>
 
 वैतानिकं विततेष्वग्निषुकार्यमग्निहोत्रहोमं । दर्श पर्वदर्शारुयं पर्वकृत्यमस्कंदयन्नपातयन् । योगतौद्योगतः ।

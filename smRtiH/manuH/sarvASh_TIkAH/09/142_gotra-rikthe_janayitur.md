@@ -103,3 +103,8 @@ See Comparative notes for [Verse 9.141].
 
 गोत्ररिक्थे पिण्डदानं च जनयितुर् दत्त्रिमो न गृह्णीयात् । यस्मै तु दीयते ऽसौ तदीये तस्य गोत्ररिक्थे स्याताम् । पिण्डदानं च तत्संनियोगेन । यस्माद् गोत्रानुगः पिण्डः । अत एतस्मात् कारणाद् **व्यपैति दधतः स्वधा** पिण्डदानोपलक्षणम् । **स्वधा** सा च **व्यपैति जनयितुः**, तेन तस्यान्यस्मै दत्तत्वात् । अन्यस् त्व् आह- "गोत्ररिक्थे जनयितुर् न हरेद् अन्यस्मै दीयमानो ऽपि" । तथा द्व्यामुष्यायणो ऽसौ संपद्यते । गौतमस् तं विसेषयित्वाह- "पिण्डगोत्रर्षिस्[अंबन्धा रिक्थं भजेरन्" इति स एव] गोत्ररिक्थे भजेतेति ॥ ९.१४२ ॥
 </details>
+
+<details><summary>भारुचिः (En - GPT 6.2 Sol.)</summary>
+
+The adopted son should not take the gotra and inheritance or the giving of the ball of food of the begetter. But his gotra and inheritance should be those of him to whom he is given; and the giving of the ball of food through the arrangement with him. Because the ball of food follows the gotra, for this reason the svadhā of the giver ceases; svadhā is indicative of the giving of the ball of food. That svadhā of the begetter ceases because the son has been given by him to another. Another says, “he should not take the gotra and estate of the begetter even while being given to another.” Thus he becomes a son of two fathers (dvyāmuṣyāyaṇa). Gautama, distinguishing him, says, “those related by balls of food, gotra and seers should divide the inheritance”; he alone should share the gotra and estate. [The account of the alternative is damaged.]
+</details>

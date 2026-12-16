@@ -95,6 +95,11 @@ became assigned to whichever thing at the beginning of creation, that thing take
 **हिम्स्राहिंस्रे मृदुक्रूरे ऋतानृते** चेत्येवमादि यत् कर्म द्वन्द्वशः प्रसिद्धं समानार्थं प्राणिनिकायभेदाश्रयं तत् तेषां **धर्माधर्माव्** उपादाय भवति, नाकस्मिकम् । तथा च – निर्बीजः कर्म प्रतिपत्तिप्रपञ्चः प्राणिनाम् । एवम् अयं श्लोको व्यत्यस्तपदार्थसम्बन्धाच् च प्रगुणीकृत्याध्याहारेण व्याघातः प्रकृतार्थानुग्रहाय । किं पुनर् अत्रोदाहरणम् इदम् [इतीदम्] उच्यते ।
 </details>
 
+<details><summary>भारुचिः (En - GPT 6.2 Sol.)</summary>
+
+Injurious and non-injurious, gentle and cruel, true and false, and so forth: whatever activity is commonly known in pairs of opposites, and has the different classes of living beings as its support, arises for them on the basis of dharma and adharma; it does not arise accidentally. Otherwise the diverse activities acquired by creatures would be without a seed [cause; the transcript has an uncertain connective]. Thus the connection of the words in this verse, being displaced, is made orderly by supplying what is understood, so as to remove contradiction and preserve the meaning of the subject under discussion. What then is an example of this? It is stated as follows.
+</details>
+
 <details><summary>सर्वज्ञानारायणः (मन्वर्थनिबन्धः)</summary>
 
 नकेवलं तादृशमेवकर्म किंतुधर्माधर्मसाधने अप्येवमित्याह हिंस्त्रारहिंस्त्रैरिति । हिंस्रंकर्मव्याघ्रादेः अहिंस्रंशशादेः मृदु दुःखीजनकम्र्कंरदुःखजनकं धर्माधर्मो धर्माधर्मसाधने कर्मणी आत्मप्रतिकूले ऋतंसत्यंस्वर्गादिहेतुः अनृतंमिथ्या यद्यस्य सोऽदधात् व्यदधात् कर्तव्यतया सर्गे सर्गादौ तत्तत्जातीयंसतजातीयःत्वयमीश्वरेच्छांविना प्राविशत्प्राप्नोति ।

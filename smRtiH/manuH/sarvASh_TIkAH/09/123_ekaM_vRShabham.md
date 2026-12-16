@@ -76,6 +76,11 @@ other than that of the father, seniority is determined by their moral character;
 पूर्वस्यां जातः **पूर्वजः** कनीयान् उच्यते न पूर्वजातः । एवं च सत्य् एतद् अत्र समञ्जसं ज्येष्ठग्रहणं भवति । ततो ऽपि **अज्येष्ठ**[**वृषा** एकशः] **तदूनानाम्** । तस्माद् ऊनास् तदूनाः न व्यस्तः, किं तर्हि स्वमातृतः । तथा च सति मातृतो ज्यैष्ठ्यम् अत्र पुत्राणाम्, न जन्मतः॥ ९.१२३ ॥
 </details>
 
+<details><summary>भारुचिः (En - GPT 6.2 Sol.)</summary>
+
+“Born of the former” means the younger son born of the former wife, not the one born earlier. Thus the mention of the elder is consistent here. And after that, bulls other than the best, one each for those inferior to him. Those inferior to him, not individually [in order of birth], but according to their own mothers. Thus here the seniority of the sons is according to the mother, not according to birth.
+</details>
+
 <details><summary>मानवार्यभाष्यम्</summary>
 
 पदा०-(यः, एकपत्नीनां, अनुत्तमं, धर्मः) स्त्रियों का पतिव्रता होना सर्वोत्तम धर्म है (तं) उस सर्वोत्तम धर्म को (काङ्क्षन्ती) इच्छा करती हुई स्त्री, पति के मरने पर (आमरणात् क्षान्ता, नियता) क्षमा युक्त तथा नियमवाली होकर मरण पर्यन्त (ब्रह्मचारिणी, आसीत) ब्रह्मचारिणी रहे अर्थात् कभी भी दूसरे की इच्छा वाली न हो ॥

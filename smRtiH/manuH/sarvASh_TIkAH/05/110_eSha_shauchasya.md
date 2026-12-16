@@ -53,6 +53,11 @@ This verse is quoted in *Hemādri* (Śrāddha, p. 805).
 प्रसिद्धार्थः श्लोकः ।
 </details>
 
+<details><summary>भारुचिः (En - GPT 6.2 Sol.)</summary>
+
+The meaning of the verse is well known.
+</details>
+
 <details><summary>सर्वज्ञानारायणः (मन्वर्थनिबन्धः)</summary>
 
 शारीरस्य बाह्यद्रव्यविषयस्येत्यपि । द्रव्याणां बाह्यानां नानाविधानां प्रकारविशेषोपाधिभिन्नानांतत्तदुपाधिभेदनियतयाःशुद्धेः ।

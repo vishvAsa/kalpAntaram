@@ -76,3 +76,8 @@ meanness, harshness of speech, and love,—these Prajāpati gave to women.’
 
 अतश् च युक्तास् ताः प्रयत्नतो रक्षितुम् एवं स्वभावत्वात् । तत्र तु **शय्या** भावो नाधिकरणं सुप्यते ऽस्याम् इति । एवम् आसनालंकारकामक्रोधाः, माक्ये भावप्रत्ययाभावे ऽपि । **अनार्यता द्रोहभाव** इत्य् अत्र स्वशब्देनैव भाव उपदिष्टः । चरणं चर्या **कुचर्या** उत्सिता चर्या । सर्व एते भावाः । एवम् "स्वभावं ज्ञात्वासाम्" इति प्रकृतत्वाद् अस्य । एवं च सति तन्निन्दावचनं रक्षार्थम् ॥ ९.१७ ॥
 </details>
+
+<details><summary>भारुचिः (En - GPT 6.2 Sol.)</summary>
+
+Thus it is proper to protect them diligently because of their having such a nature. Here śayyā means the state of sleeping, not a locus in which one sleeps. Similarly sitting, adornment, desire and anger, though the expression lacks an abstract suffix. In “ignobility” and “a disposition to injure,” a state is directly expressed by its own word. Acting is caryā; bad conduct is reprehensible action. All of these are states. This is so because of the context, “having understood their nature.” Thus the condemnatory statement concerning them is for protection.
+</details>

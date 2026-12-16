@@ -81,3 +81,8 @@ they were used by the *devas*, gods, in the discrimination of difficult cases.�
 
 अप्य् अन्ये महर्षयः । तथा च व्यासो "यस् ते हरति पुष्करम्" इति शपथाख्यानकं प्रोवाच । एवं च सत्यधर्मपरिहारापेक्षया —
 </details>
+
+<details><summary>भारुचिः (En - GPT 6.2 Sol.)</summary>
+
+Other great sages too [did so]. Thus Vyāsa related the story of the oath beginning यस् ते हरति पुष्करम्, “he who steals your lotus.” Thus, with regard to the preservation of the dharma of truth:
+</details>

@@ -65,3 +65,8 @@ the woman’s husband is alive is called *Kṣetraja*; and when begotten after h
 
 निगदव्याख्यातः श्लोकः ॥ ९.१६७ ॥
 </details>
+
+<details><summary>भारुचिः (En - GPT 6.2 Sol.)</summary>
+
+The verse is explained by its very wording.
+</details>

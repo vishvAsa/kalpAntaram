@@ -35,3 +35,8 @@ This verse is quoted in *Vivādaratnākara* (p. 625), which adds the following n
 
 ब्राह्मणो **धर्मजीवनः** । स ह्य् अनुपकृत्य जीवति । यतस् तस्यापि स्वधर्मस्थापनार्थं दण्डो ऽपराधानुरूपः प्रणेयः ॥ ९.२७३ ॥
 </details>
+
+<details><summary>भारुचिः (En - GPT 6.2 Sol.)</summary>
+
+A Brahmin lives by dharma, for he lives without rendering a reciprocal service. Hence upon him also punishment in accordance with the offence is to be inflicted, for the purpose of establishing him in his own dharma.
+</details>

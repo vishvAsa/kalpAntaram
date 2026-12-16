@@ -55,3 +55,8 @@ This verse is quoted in *Aparārka* (p. 12.)
 
 अतो वेद एव स्वतन्त्रो ऽनुशासने ऽन्यनिरपेक्षो भूत्वा, भूयः प्रमाणशास्त्रानुविधानाच् च । तन्मूलं धर्मशास्त्रम्, न त्व् अन्यानि तद्विधानि । पुरुषकृतयः कर्तृसमाख्याताः । यतश् चैतद् एवम् अतः ॥ १२.९६ ॥
 </details>
+
+<details><summary>भारुचिः (En - GPT 6.2 Sol.)</summary>
+
+Hence the Veda alone is independent in instruction, being independent of anything else, and because of conformity with the authoritative Śāstra. The Dharmaśāstra is rooted in it, but the other works of that kind are not; they are human compositions, designated by the names of their authors. Because this is so:
+</details>

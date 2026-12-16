@@ -25,6 +25,11 @@ title = "115 अनेन विधिना"
 केचित् तु त्रिभिर् वर्षैर् इति पठन्ति । तद् अयुक्तम् । अधस्ताद् अत्रैव प्रायश्चित्तप्रकरणे मासत्रयग्रहणात् । सर्वोपपातकेषु चैतद् एव व्रतं कुर्युर् इति वक्ष्यति चान्द्रायणवैकल्पिकम् अवकीर्णिवर्जम् । एवं च वर्षत्रयेणास्यासमानविधित्वाद् अन्याय्यकल्पनेयम् ॥ ११.१०६–११४ ॥
 </details>
 
+<details><summary>भारुचिः (En - GPT 6.2 Sol.)</summary>
+
+But some read “in three years.” That is improper, because below, in this very section on expiation, three months are mentioned. And he will say that they should perform this very vow for all subsidiary fall-producing sins, as an alternative to Cāndrāyaṇa, excepting the student who has violated celibacy. Thus, because with three years its procedure would not be comparable, this supposition is improper.
+</details>
+
 <details><summary>मानवार्यभाष्यम्</summary>
 
 सं०-अब राज्यमबन्ध कथन करते हैं:—

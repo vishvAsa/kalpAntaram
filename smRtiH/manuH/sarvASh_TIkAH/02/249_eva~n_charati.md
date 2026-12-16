@@ -76,6 +76,17 @@ the Brahmic Region.’
 इति मनुशास्त्रे भृगुप्रोक्तसंहिताविवरणे भारुचिकृते द्वितीयो ऽध्यायः ॥**
 </details>
 
+<details><summary>भारुचिः (En - GPT 6.2 Sol.)</summary>
+
+This is a commendation of the prescribed brahmacarya by stating its fruit.
+
+श्री श्री श्रीः — Auspiciousness, auspiciousness, auspiciousness.
+
+इति मनुशास्त्रे भृगुप्रोक्तसंहिताविवरणे भारुचिकृते द्वितीयो ऽध्यायः ॥
+
+Thus ends the second adhyāya in the elucidation of the Saṃhitā taught by Bhṛgu, in the Manuśāstra, composed by Bhāruci.
+</details>
+
 <details><summary>सर्वज्ञानारायणः (मन्वर्थनिबन्धः)</summary>
 
 एवन्नैष्ठिकधर्मेण । विप्रपदंविप्रस्यैव नैष्ठिकधर्मोनान्येषामित्येतदर्थम् । अविप्लुतः अभग्नव्रतः । ब्रह्मलोकंप्रागुक्तं प्राप्योत्तमंस्थानं मोक्षास्पदंगच्छत्यतएव नेह संसारे पुनराजायतैति ।  

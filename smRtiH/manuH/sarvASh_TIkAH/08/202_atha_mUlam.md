@@ -83,3 +83,8 @@ price openly.’
 
 अभियोगकाले च तस्य यदि मूल्यम् आहर्तुं शक्यं [न] स्यात् विक्रेतुर् अभावात्, अतस् तस्य प्रकाशक्रयेण शुद्धस्यादण्डत्वं युक्तम् । अपि च देशान्तराद् आगतैः पापकारिभिः निःशङ्कं राजसंनिधाव् अप्रविकाशं विक्रियते द्रव्यम्, तत्र च यदि मूल्यस्यानाहार्यत्वात् प्रकाशक्रयशुद्धे विक्रये क्रेतुर् दोषः स्यात्, एवं च सति राज्ञः सर्वदिक्को व्यवहारः साधूनाम् अपि विच्छिद्येत । न चैतद् इष्टम् । अतः क्रेतुर्न् अत्र नास्ति दोषः । नाष्टिकस् तु कारणतः स्वम् अर्थं प्रज्ञापयन् कथम् इव न लभते स्वधनम्- अतस् तस्य धनलाभो युक्तः । इतरस्य चादोषत्वाद् अदण्ड्यत्वं युक्तम् । अस्वामिविक्रयव्यवहारसाधर्म्यात् तत्प्रकरणम् एवायम् उच्यते ॥ ८.२०१ ॥
 </details>
+
+<details><summary>भारुचिः (En - GPT 6.2 Sol.)</summary>
+
+At the time of the claim, if it should not be possible to recover the price owing to the absence of the seller, then it is appropriate that one who is cleared by his open purchase should not be punished. Moreover, evildoers who have come from another district sell property without hesitation, without concealing it, in the presence of the king. If, where the purchase is cleared by being open and the price cannot be recovered, there were fault on the part of the purchaser, then the transactions of the king's realm in all directions, even those of good people, would be interrupted. That is not intended. Therefore the purchaser is not at fault in this case. But how could the person who has lost the property, establishing his own claim by evidence, not obtain his own wealth? Thus it is appropriate that he obtains the wealth, and that the other, because he is without fault, is not liable to punishment. Because of the similarity to litigation concerning sale by a non-owner, the following is stated in that very context.
+</details>

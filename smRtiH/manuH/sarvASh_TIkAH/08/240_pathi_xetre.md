@@ -97,3 +97,8 @@ the crops that may haves been grazed by a cow, his Pitṛs and deities do not ac
 
 यष्टिपातेन खादयन् पालः शतदण्डार्हः स्यात्, **विपालं** च **पशुं वारयेत्** । अदण्डश् च स्यात् पशुपालः तदसंनिधानात् । अन्यस् त्व् अत्रार्थः सह पालेन **सपालः** क्षेत्रिकः न पशुर् अत्रोच्यते । पूर्ववच्छतदण्डार्हः स्यात् । उभयापराधात्, क्षेत्रिकेण तावत् किम् इति क्षेत्रं स्वम् अनावृतम् इति, तस्माद् उभयापराधाद् उभयोर् दण्डः । गौतमीये ऽपि चोक्तम् "पथि क्षेत्रे ऽनावृते पालक्षेत्रिकयोः" इति ॥ ८.२३९ ॥
 </details>
+
+<details><summary>भारुचिः (En - GPT 6.2 Sol.)</summary>
+
+A keeper who causes an animal to eat by directing it with the fall of his staff is liable to a fine of a hundred; and one should drive away an animal without a keeper. The keeper of cattle is not to be punished when he is absent. Another meaning here is that *sapāla* (with the keeper) refers to the owner of the field, not to the animal. As before, he should be liable to a fine of a hundred. Because both have offended—for why, first, did the owner of the field leave his field unenclosed?—there is a fine for both on account of the fault of both. In Gautama also it is said, पथि क्षेत्रे ऽनावृते पालक्षेत्रिकयोः, “on a road, in an unenclosed field, [the penalty applies] to the keeper and the owner of the field.”
+</details>

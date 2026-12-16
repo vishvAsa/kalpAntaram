@@ -75,3 +75,8 @@ See Comparative notes for [Verse 7.60].
 
 कार्यपरिमाणेनाइषां राज्ञः सचिवानां संग्रहः स्यात् । यत्कारणं कार्यसमावेशाद् अन्येनोपयोगेन हि कश्चिद् विषादं गच्छेत्, समर्थो ऽपि च प्रमाद्यति ॥ ७.६१ ॥
 </details>
+
+<details><summary>भारुचिः (En - GPT 6.2 Sol.)</summary>
+
+The king's assistants should be recruited according to the extent of his work. For one man, through the pressure of affairs and employment in other tasks, may become despondent; even a competent man makes mistakes.
+</details>

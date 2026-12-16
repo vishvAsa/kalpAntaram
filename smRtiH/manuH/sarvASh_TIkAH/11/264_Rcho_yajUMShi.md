@@ -58,3 +58,8 @@ If we read ‘*anyāni*’ for ‘*ādyāni*,’ the meaning is ‘those also th
 
 **ऋचः** प्रसिद्धाः । **यजूंष्**याद्यानि संहितागतानि न तु ब्राह्मणमधे ऽधीतानि पदक्रमान्वितानि । "ययोर् ओजसा स्कभिता रजांसि" इत्य् एवमादीनि **सामानि** पुनर् **विविधानि** ग्रामारण्यार्चिकस्तौभिकानि ॥ ११.२६१ ॥
 </details>
+
+<details><summary>भारुचिः (En - GPT 6.2 Sol.)</summary>
+
+The Ṛcs are well known. The Yajuses and the others are those included in the Saṃhitās, not those studied amidst the Brāhmaṇas [reading uncertain], accompanied by the pada and krama recitations. The Sāmans, such as those beginning ययोर् ओजसा स्कभिता रजांसि (“By the power of whom the spaces are supported”), are various, belonging to the village and forest Ārcikas and to the Stobhas.
+</details>

@@ -99,6 +99,11 @@ See Comparative notes for [Verse 3.150].
 मात्रादीनां परित्यागे कारणं वक्ष्यति । तेन विना यस् तेषां परित्यक्ता स चाभोजनीयः । ऋज्व् अन्यत् ।
 </details>
 
+<details><summary>भारुचिः (En - GPT 6.2 Sol.)</summary>
+
+He will state the cause for abandoning the mother and the others. One who abandons them without that cause is not to be fed. The remainder is straightforward.
+</details>
+
 <details><summary>सर्वज्ञानारायणः (मन्वर्थनिबन्धः)</summary>
 
 अकारणात्पातित्यंविना । गुरोराचार्यस्य ब्राह्मैरध्ययनाध्यापनैः । योनैर्योनिसम्बन्धैवैवाहिकैः । पतितैः सावित्रीपतितैः व्रात्यैः ।

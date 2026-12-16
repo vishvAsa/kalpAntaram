@@ -222,3 +222,8 @@ during his previous lives, and Human Effort is what he does during the present l
 
 यत् तावन् मानुषं फलं तत्पुरुषकर्मायत्तम् एव कृष्यादयः । अपि च प्राप्यते दैवात् पुत्रजन्मादिफलम् । तद् अपि दृष्टद्वारम् एव । अतो दृष्टम् एवोपायम् आश्रित्य सर्वकार्ये प्रयतितव्यम् । न दैवपरमो भूत्वासीत निरीह इति ॥ ७.२०५ ॥
 </details>
+
+<details><summary>भारुचिः (En - GPT 6.2 Sol.)</summary>
+
+First, a human result, such as agriculture and the rest, depends upon human action itself. Moreover, a result such as the birth of a son is obtained through fate, but that too has a visible means. Therefore, resorting to the visible means alone, one should endeavour in every affair; he should not remain inactive, devoted entirely to fate.
+</details>

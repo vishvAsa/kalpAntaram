@@ -164,3 +164,8 @@ reason) drink hot milk during twelve days and nights, and pour oblations into th
 
 सरस्वतीं यजेरन्न् "अहं रुद्रेभिर् वसुभिश् चरामि" इत्य् अनेनाष्टर्चेन सूक्तेन । त्रिर् अभ्यासश् चरोः । अनाश्रितबहुत्वविशेषाच् चोदनाया, यथा "वसन्ताय कपिञ्जलान् आलभते" इति ॥ ८.१०६ ॥
 </details>
+
+<details><summary>भारुचिः (En - GPT 6.2 Sol.)</summary>
+
+They should sacrifice to Sarasvatī with the hymn of eight verses beginning अहं रुद्रेभिर् वसुभिश् चरामि, “I move with the Rudras and the Vasus.” The cooked oblation is repeated three times, because the injunction does not specify any particular plurality, as in वसन्ताय कपिञ्जलान् आलभते, “he immolates partridges for Spring.”
+</details>

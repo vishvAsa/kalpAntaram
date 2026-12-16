@@ -80,3 +80,8 @@ This verse is quoted in *Vyavahāra-Bālambhaṭṭī* (p. 1034).
 
 धर्म्ये वर्त्मनीत्य् अन्योन्याव्यभिचारलक्षणे तिष्ठतोर् दम्पत्योः संयोगे जीवति पत्यौ संनिहिते वा विप्रयोगे च मृते प्रोषिते वा तयोर् धर्मान् वक्ष्यामि नियोगवृत्तिनियमादीन् । शाश्वतग्रहणं चानयोर् अनुष्ठानस्तुत्यर्थम् । इदं तावत् प्राक् प्रसिद्धम् एव ॥ ९.१ ॥
 </details>
+
+<details><summary>भारुचिः (En - GPT 6.2 Sol.)</summary>
+
+“Standing upon the path of dharma” means of the husband and wife abiding in the characteristic of not transgressing against one another. “In union” means when the husband is alive or present; “in separation,” when he is dead or absent on a journey. I shall declare the dharmas of both, appointment to beget offspring, rules of livelihood and the like. And the mention of their being eternal is for the sake of praising their observance. The following is already established from before.
+</details>

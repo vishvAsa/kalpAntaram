@@ -55,3 +55,8 @@ he should be brought home and made to work; but the Brāhmaṇa should be made t
 
 यथोक्तं दण्डप्रकारम् अशक्नुवन्तो निर्धनत्वात् क्षत्रियादयो दण्डानुरूपाणि कर्माणि कुर्युः । ब्राह्मणस् तु स्वधर्मानुरोधेन **शनैः शनैर्** दण्डनीयः । तद् एतद् उक्तम् अप्य् अधुना पुनर् उच्यते दण्डविषयार्थम् । पूर्वं तु कुसीदप्रकरणे तद्गतम् ॥ ९.२२९ ॥
 </details>
+
+<details><summary>भारुचिः (En - GPT 6.2 Sol.)</summary>
+
+Kṣatriyas and the rest unable to pay the kind of fine stated, because they have no wealth, should perform work corresponding to the fine. But a Brahmin should be made to pay the fine little by little in conformity with his own dharma. Though this has been stated, it is now said again for the purpose of applying it to fines; formerly it belonged to the section on loans at interest.
+</details>

@@ -118,6 +118,11 @@ in connection with a sacrificial performance, if a cause for impurity arises, it
 सर्वलोकविनयाधानार्थम् आधिपत्यप्रदम् ऐन्द्रस्थानं राज्ञां गुणात् सम्बन्धनोपायेन (?) तस्य सद्यःशौचम् । देवादेवाधिष्ठाने नेतरथा चेति स्तुत्यर्थवादः सद्यःशौचविध्यर्थः । **[२३७]** एवं प्रक्रियाणां सत्रिणां च ब्रह्मभूतत्वाद् इति पूर्ववद् व्याख्येयम् । यतश् चैतद् एवम् अतः –
 </details>
 
+<details><summary>भारुचिः (En - GPT 6.2 Sol.)</summary>
+
+Indra's position confers sovereignty for the purpose of disciplining the whole world. Through the relation of kings to it by virtue of their qualities, purification is immediate [reading uncertain]. Not otherwise than when there is the presiding presence of the deity: this is an explanatory statement of praise for the rule of immediate purification. Similarly, with regard to those engaged in the rites and those participating in sacrificial sessions, because they are identified with Brahman, the statement is to be explained as before. And since this is so:
+</details>
+
 <details><summary>सर्वज्ञानारायणः (मन्वर्थनिबन्धः)</summary>
 
 न राज्ञां राजकर्मणि न व्रतिनां व्रते न सत्रिणां सत्रैति स्मृत्यन्तरेभिधानात् । राजब्रह्मचारियजमानानां व्यवहारदर्शनाद्यसाधारणराजकार्याध्ययनसंध्योपासनादिब्रह्मचारिकृत्ययागतदङ्गमन्त्रपाठादियजमानकृत्येष्वेवाशौचाभावः । अघदोषआशौचकृतमनधिकारित्वम् । सत्रं यज्ञं तद्वतां यजमानानामित्यर्थः । ऐन्द्रं स्थानं परलोकमूपासीनाअकाङ्क्षमाणाएतत्कर्मकुर्वन्तोब्रह्मभूता ब्रह्मवच्छुद्धाः । ब्रह्मपूताइतिपाठे ब्रह्मवत्पूताइत्यर्थः ।

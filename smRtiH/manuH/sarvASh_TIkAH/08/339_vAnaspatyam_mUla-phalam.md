@@ -96,3 +96,8 @@ like...... vegetables, green roots, grass or flowers... a fine of five times the
 
 अग्निग्रहणाच् च लिङ्गात् सर्वम् एतद् यज्ञार्थम् अप्रत्यवायकरम् । तथा च वक्ष्यति- "आहरेत् त्रीणि वा द्वे वा" इति । तस्करप्रतिग्रहादिकर्तुर् ब्राह्मणस्य विजानतश् चोरसमत्वप्रदर्शनार्थम् इदम् आह दण्डार्थम् ॥ ८.३३८ ॥
 </details>
+
+<details><summary>भारुचिः (En - GPT 6.2 Sol.)</summary>
+
+By the indication of the mention of fire, all this is free from evil consequences when done for sacrifice. Accordingly he will say, आहरेत् त्रीणि वा द्वे वा (he may take three or two). In order to show the equality with a thief of a Brahmin who knowingly receives from a thief and the like, he says the following for the purpose of punishment.
+</details>

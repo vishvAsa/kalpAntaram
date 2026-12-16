@@ -59,3 +59,8 @@ See Comparative notes for [Verse 10.1].
 
 वृत्तये उपायान् विद्यात् । अथ वा वृत्तिं च विद्याधर्मप्राप्त्युपायांश् च । सर्वग्रहणं चाधिकाराद् वर्णद्वयापेक्षम् एव । अथ वा अस्योभयस्याप्य् अर्थवादः ॥ १०.२ ॥
 </details>
+
+<details><summary>भारुचिः (En - GPT 6.2 Sol.)</summary>
+
+He should know the means of livelihood. Or he should know livelihood and the means of acquiring learning and dharma. And owing to the governing context, the mention of “all” has reference to the two other varṇas alone. Or the following is an explanatory statement of both these.
+</details>

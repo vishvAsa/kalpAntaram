@@ -46,3 +46,8 @@ This verse is quoted in *Vīramitrodaya* (Rājanīti, p. 19), where ‘*tejovṛ
 
 एवंवृत्तो हि राजा कण्टकोद्धारणेन प्रतापानुरागाव् आत्मन्य् उत्पादयन् सकलमहीमण्डलाधिपत्येनान्त्येन युज्यते । **इन्द्रा**दिलोकपालवृत्ततां राज्ञः केनचित् सामान्येन प्रदर्श्यते ॥ ९.३०३ ॥
 </details>
+
+<details><summary>भारुचिः (En - GPT 6.2 Sol.)</summary>
+
+For a king of such conduct, producing in himself majesty and the affection of the subjects by removing thorns, is connected with the ultimate sovereignty over the entire circle of the earth. The king's having the conduct of Indra and the other guardians of the world is shown by some similarity.
+</details>

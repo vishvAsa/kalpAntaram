@@ -76,3 +76,11 @@ together; they recognise authority other than the Vedas and live in the North an
 
 इति यद् उक्तं तस्य प्रपञ्चो ऽयम् । शूद्रवत् कर्मानधिकारः । क्रियालोपे चात्र हेतुः **ब्राह्मणादर्शनेन चेति** । तदभावात् प्रायश्चित्ताभावम् आह । अथ वोभयार्थं ब्राह्मणादर्शनं क्रियालोपहेतुः प्रायश्चित्ताभावहेतुश् च । अपकर्षहेतुप्रदर्शनं च परिहारार्थम् । यतस् ते प्रदर्श्यन्ते ॥ १०.४३ ॥
 </details>
+
+<details><summary>भारुचिः (En - GPT 6.2 Sol.)</summary>
+
+य्वभिचारेण वर्णानाम् अवेद्यावेदनेन च ।  
+स्वकर्मणां च त्यागेन जायते वर्णसंकरः ॥ १०.२४ ॥
+
+This is the elaboration of what was said: “Through transgression by varṇas, marriage to women who should not be married, and abandonment of their own duties, mixture of varṇas arises” (10.24). They have lack of eligibility for rites like a Śūdra. The cause of the loss of rites is here stated to be “and through not seeing Brahmins.” He states the absence of expiation because of their absence. Or not seeing Brahmins is for both purposes, the cause of loss of rites and the cause of absence of expiation. The demonstration of the cause of degradation is for its avoidance. Hence they are shown.
+</details>

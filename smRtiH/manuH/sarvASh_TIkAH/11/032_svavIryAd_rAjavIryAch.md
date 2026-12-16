@@ -64,3 +64,8 @@ See Comparative notes for [Verse 11.31].
 
 केन पुनर् उपायेन । यतस् तद् आह ॥ ११.३१ ॥
 </details>
+
+<details><summary>भारुचिः (En - GPT 6.2 Sol.)</summary>
+
+But by what means? Therefore he states it.
+</details>

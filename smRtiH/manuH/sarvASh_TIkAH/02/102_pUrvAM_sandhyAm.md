@@ -101,6 +101,11 @@ Twilight have their sins removed;... whatever sin is committed during the day, b
 **पूर्वाम्** इति । **पूर्वां सन्ध्यां तिष्ठन् **सावित्रीं **जपन्** सञ्चितं प्रतनु रात्र्युत्पन्नं पापम् अपनुदति सर्वापनोदने प्रायश्चित्तकाण्डानर्थक्यात् । एवं **पश्चिम**सन्ध्यायाम् उपविष्टो जपन् **दिवाकृत**पापम् **अपहन्ति** ॥ २.१०२ ॥
 </details>
 
+<details><summary>भारुचिः (En - GPT 6.2 Sol.)</summary>
+
+[The source encloses this verse in brackets. Its explanatory discussion is included in the preceding commentary.]
+</details>
+
 <details><summary>सर्वज्ञानारायणः (मन्वर्थनिबन्धः)</summary>
 
 जपस्तिष्ठन् तिष्ठञ्जपन् मलंपापंमलिनीकरणरूपं । एतच्च सायमकदर्शनकालं प्रातश्च नक्षत्रदर्शनकालं आरभ्य कार्यंसज्योतिषोदर्शनादिति गोतमोक्तेः ।

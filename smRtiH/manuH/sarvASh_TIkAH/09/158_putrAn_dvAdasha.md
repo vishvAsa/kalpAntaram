@@ -78,3 +78,8 @@ wife through another man, the son of an Appointed Daughter, the son of the unmar
 
 दायविभागप्रकरणापेक्षः पुत्राणाम् अयम् उपदेशो ऽत्र । सूत्रस्थानीयस्येदं भाष्यं तत्स्वरूपनिर्देशार्थं भवति ॥ ९.१५८ ॥
 </details>
+
+<details><summary>भारुचिः (En - GPT 6.2 Sol.)</summary>
+
+This instruction concerning sons here has reference to the section on division of inheritance. Of this statement in the form of a sūtra, the following is an explanation for the sake of setting out their nature.
+</details>

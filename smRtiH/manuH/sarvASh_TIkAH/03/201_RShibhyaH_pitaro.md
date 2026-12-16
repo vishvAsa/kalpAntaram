@@ -41,6 +41,11 @@ The entire series of purely laudatory descriptions has now come to an end.—(20
 अष्टौ श्लोकाः पितॄणाम् उत्पत्त्यर्थाः स्तुतित्वम् आपद्यन्ते प्रकरणसामर्थात् न्यायाविरोधेन व्याख्येयाः । अनधिकृतानां च **दैत्यादीनां** परिकीर्तनात् । न चेत् **सोमपादीनाम्** अपि विप्रादिग्रहणेन ग्रहणम् अर्थवादो गम्यते । एवन्नामानश् च पितरो वेदेषु पठ्यन्त इत्य् अत एतेषां विविधैर् नामभिः परिकीर्तितम् । न चैते पितरः कदापि तदुत्पन्नस्थानाधिकारनित्यत्वात् । कर्मसिद्धये तु साधनभावेन नित्यं व्यवस्थितानाम् इयम् उत्पत्तिस् तत्र कथं तावत् स्तुत्यर्था । विधिप्ररोचनायोच्यते । कथम् । देवादीनाम् एव तावत् पितरः श्राद्धेन पूजनीयाः । किं पुनर् मनुष्याणाम् इति । तत्पूजायै त्व् अधुना कर्मणो गुणविधिर् उच्यते ।
 </details>
 
+<details><summary>भारुचिः (En - GPT 6.2 Sol.)</summary>
+
+The eight verses about the origin of the ancestors have the character of praise, owing to the force of the context. They must be explained without contradiction to reason, also because Daityas and others who are not eligible are enumerated. Otherwise it would not be understood that this is an explanatory statement and that the Somapas and others are included by the mention of Brāhmaṇas and the other classes. Ancestors bearing such names are recited in the Vedas; for this reason they are enumerated under their various names. These ancestors are not produced at any particular time, since the offices and positions assigned to them are permanent. Their origin is here declared, although they are permanently established as means to the accomplishment of rites. How is this intended as praise? It is stated to encourage observance of the injunction: even the ancestors of the gods and others must be worshipped by śrāddha; how much more those of men! For their worship a rule regarding an auxiliary of the rite is now stated.
+</details>
+
 <details><summary>सर्वज्ञानारायणः (मन्वर्थनिबन्धः)</summary>
 
 चरं जङ्गमम् । स्थाणु स्थावरम् ।

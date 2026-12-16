@@ -57,3 +57,8 @@ amicably, without resorting to stratagems. Or, he shall explore the depositary�
 
 अविदितं स्वयं प्रयच्छतो यदि तद्गतः कश्चित् कर्णेजपात् संशयः स्यात्, तत **अच्छलेनैव** तस्य **वृत्तिं विचार्य**, तदधिगमो विज्ञेयः, निक्षेपधारिणा प्रज्ञाय ॥ ८.१८६ ॥
 </details>
+
+<details><summary>भारुचिः (En - GPT 6.2 Sol.)</summary>
+
+When a man himself delivers what was not known, if there is some doubt concerning it through the whispering of someone in the ear, then, without deceit, having considered his conduct, the recovery of that is to be understood, the custodian of the deposit having been informed. [The concluding construction is uncertain.]
+</details>

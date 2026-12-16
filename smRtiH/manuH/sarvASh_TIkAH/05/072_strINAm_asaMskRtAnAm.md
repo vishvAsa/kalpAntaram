@@ -124,6 +124,11 @@ days for her relations on both sides. In the case of girls, betrothed or not bet
 **असङ्कृतानाम्** अचूडानाम् अव्रतानाम् ऊर्ध्वं चूडाकरणात् **त्र्यहाच् छुध्यन्ति** च **बान्धवाः** सम्बन्धिनः सामर्थ्यात् । अयं तु नानामप्रभानां (नासनाभीनां?) **यथोक्तेनैव** **शुध्यन्ति न तु सनाभयः** । सोदर्या दशरात्रेणेति कृतविवाहानां पुनस् तासां भार्यत्वम् अनुभवन्तीनां यथोक्तो विधिर् ज्ञेयः । तथा च गृह्यशास्त्रम् उदकानाम् इतरे कुर्वीरंस् ताम् च तेषाम् इति गौतमो ऽप्य् आह "उदकदानं सपिण्डैः कृतजटस्य । तत् स्त्रीणां च । एके प्रत्तानाम्" (ग्ध् १४.३४–३६) इति ।
 </details>
 
+<details><summary>भारुचिः (En - GPT 6.2 Sol.)</summary>
+
+Women whose sacraments have not been performed are those without the tonsure and the vow. After tonsure, the relatives become pure after three days; from the purport of the statement these are the relatives by relationship. But this applies to those who are not of the same navel [the transcript is corrupt]; it is not the rule for those of the same navel. Uterine brothers become pure after ten nights. In the case of those whose marriage has been performed and who have attained the condition of being wives, the rule already stated is to be understood. Accordingly the Gṛhya treatise states that the others should make their offerings of water, and she theirs [reading uncertain]. Gautama also says: उदकदानं सपिण्डैः कृतजटस्य । तत् स्त्रीणां च । एके प्रत्तानाम्, “The sapiṇḍas make the offering of water for one whose tonsure has been performed. That applies to women too; according to some, even to those who have been given in marriage” (Gautama Dharmasūtra 14.34–36).
+</details>
+
 <details><summary>सर्वज्ञानारायणः (मन्वर्थनिबन्धः)</summary>
 
 असंस्कृतानां अपरिणीतानां वाग्दत्तानां । बान्धवाः पतिपक्षाः । यथोक्तेन त्र्यहेण कल्पेन प्रकारेण वाग्दत्तानामेव स्त्रीणां सनाभयोज्ञातयः ।

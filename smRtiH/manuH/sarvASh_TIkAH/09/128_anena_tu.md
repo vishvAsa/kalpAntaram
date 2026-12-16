@@ -48,3 +48,8 @@ See Comparative notes for [Verse 9.127].
 
 प्रजापतिर् हि प्रजाविधिज्ञः । यतः स एवोदाहृतः ॥ ९.१२८ ॥
 </details>
+
+<details><summary>भारुचिः (En - GPT 6.2 Sol.)</summary>
+
+For Prajāpati knows the procedure of procreation. Therefore he himself is cited.
+</details>

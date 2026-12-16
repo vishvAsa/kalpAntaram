@@ -74,3 +74,10 @@ End of Discourse XI.
 
 **इति भारुचेः कृतौ मनुशास्त्रविवरण एकादशो ऽध्यायः ॥**
 </details>
+
+<details><summary>भारुचिः (En - GPT 6.2 Sol.)</summary>
+
+The Brahman of three syllabic elements is the syllable Om, comprising the three sounds. He who knows it is a knower of the Veda. Thus the Brāhmaṇa says, तद् यथा शङ्कुना सर्वाणि पर्णानि (“Just as all leaves [are held together] by a pin”), and so forth. Its meditation has been taught earlier. Thus the Brāhmaṇa says, ओम् इत्य् एतद् अक्षरम् उद्गीथम् उपासीत (“One should meditate upon this syllable Om as the Udgītha”). [The missing initial vowel in the transcript is restored.]
+
+Thus ends the eleventh chapter of the Manuśāstravivaraṇa, the work of Bhāruci.
+</details>

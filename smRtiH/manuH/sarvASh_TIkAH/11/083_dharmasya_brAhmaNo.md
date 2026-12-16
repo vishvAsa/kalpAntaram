@@ -45,6 +45,11 @@ See Comparative notes for [Verse 11.72].
 "शिष्ट्वा वा भूमिदेवानां नरदेवसमागमे" यजमानर्त्विजां "स्वम् एनो ऽवभृथस्नातो हयमेधे विमुच्यते" इत्य् अस्य विधेर् अर्थवादः ॥ ११.८२ ॥
 </details>
 
+<details><summary>भारुचिः (En - GPT 6.2 Sol.)</summary>
+
+This is the explanatory statement of the injunction, “Having declared in an assembly of the gods on earth and the god among men”—the sacrificer and priests—“having bathed at the concluding bath of the horse sacrifice, he is released from his sin.”
+</details>
+
 <details><summary>मानवार्यभाष्यम्</summary>
 
 पदा०-(आप्तैः) राजा राज्य के मामाणिक मन्त्रियों द्वारा (सांवत्सरिकं, बलिं, राष्ट्रात्, आहारयेत्) सांवत्सरिकबलि=वार्षिक मालगुज़ारी मंगावे (च) और (लोके, आम्नायपरः, स्यात्) लोगों में वेदानुकूल व्यवहार करे तथा (नृषु, पितृवत्, वर्त्तेत) प्रजा में पिता के तुल्य वर्त्ते अर्थात् पिता के समान स्नेह करे ॥

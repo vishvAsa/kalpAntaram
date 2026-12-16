@@ -114,6 +114,11 @@ relations, good character, and auspicious marks, and who is free from disease.�
 विधिप्रतिषेधयोर् विधानाद् उभयत्राभ्युदयः अनुवादो वान्यतरस्य विकल्पः । उभयवर्जितानाम् –
 </details>
 
+<details><summary>भारुचिः (En - GPT 6.2 Sol.)</summary>
+
+Because both injunction and prohibition have been prescribed, there is prosperity in both [observing the positive qualities and avoiding the negative ones]. Alternatively, the repetition of one of the two gives an option. Even among those free from both [the sets of faults]:
+</details>
+
 <details><summary>सर्वज्ञानारायणः (मन्वर्थनिबन्धः)</summary>
 
 अव्यङ्गाङ्गीं अङ्गेष्वपि यस्यानाव्यङ्गत्वं अङ्गाङ्गेष्वपि नखादिषु यस्यावैकल्यं नास्तीत्यर्थः । तथा विभीषणनाम्त्वाभावेपि सौम्यंशांतंनाम यस्याःसाविवाह्याः । तथा विभीषणानामनियेधःप्रत्यवायाधिक्यार्थः । तनवःसूक्ष्माः केशाःशिरोरुहाः । अत्र येषु दृष्टविरोधित्वंदोषाणांतेषु सत्स्वपि विवाहे भार्यात्वसिद्धिर्यत्र दृष्ट विरोधा दर्शनं तद्दोषवत्याविवाहे भार्यात्वमेव न सिद्ध्यतीति कश्चित् तन्नु प्रमाणाभावात् नक्षत्रनामत्वादार्वाप भार्यात्वासिद्धि प्रसंगेन व्यवहारविरोधाच्चायुक्तम् । केवलंनिषेधादृष्टे विरोधशून्ये दोषेषु परिणेतुः पापोत्पत्तिमात्रमनुमन्तुंयुक्तमिति ।

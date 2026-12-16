@@ -65,6 +65,11 @@ rites prescribed by Śruti and Smṛti, he shall perform with oils extracted fro
 आरण्यान्य् एवैतानि श्यामाकादीनि गृह्यन्ते ॥ ६.१३ ॥
 </details>
 
+<details><summary>भारुचिः (En - GPT 6.2 Sol.)</summary>
+
+These are understood to be only the forest-grown things, such as śyāmāka.
+</details>
+
 <details><summary>सर्वज्ञानारायणः (मन्वर्थनिबन्धः)</summary>
 
 स्थलजानि वास्‍तुकादीनि औदकानि हिलमोचिकादीनि शाकानि फलसंभवान् वन्यफलजान् ।

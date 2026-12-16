@@ -60,3 +60,8 @@ the same mother, but from diverse fathers, their shares shall be determined by t
 
 ज्येष्ठांशापवादार्थो ऽयम् आरम्भः । एवं च ज्येष्ठापत्यतया तदंशाधिको भागो न स्यात्, गुणवतो ऽपि कनीयसोत्पन्नत्वात् क्षेत्रजत्वाच् च । नाप्य् अर्धांशः, किं तर्हि "समस् तत्र विभागः स्यात्" । केन, पितृव्येन पितुः कनीयसोत्पादकेनेति । अयं च नियुक्तासुतः क्षेत्रजो विज्ञेयः । अनियुक्तासुतस्य त्व् अनंशार्हत्वम् एव वक्ष्यते । ज्येष्ठपुत्रस्य तु गुणवतः पितुर् इव सोद्धारो धणांश इत्य् एतद् अपि च सामर्थ्याद् गम्यते ॥ ९.१२० ॥
 </details>
+
+<details><summary>भारुचिः (En - GPT 6.2 Sol.)</summary>
+
+This is undertaken as an exception to the share of the eldest. Thus because he is the offspring of the eldest, he would not have a share greater than the latter's share, even though possessed of qualities, since he is produced by the younger and is a field-born son (kṣetraja). Nor does he have a half-share; rather, “the division there shall be equal.” With whom? With his paternal uncle, the younger brother of his father who produced him. And this son born of a woman appointed is to be understood as a field-born son. For the son of a woman not appointed, lack of entitlement to a share itself will be stated. But for the eldest son possessed of qualities, a share of wealth with the preferential portion, like that of his father, is also understood by implication.
+</details>

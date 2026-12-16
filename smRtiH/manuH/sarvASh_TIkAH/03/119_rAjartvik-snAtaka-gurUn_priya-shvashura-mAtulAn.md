@@ -162,6 +162,27 @@ entertainment: the Teacher, the Priest, the Accomplished Student, the Bridegroom
 पञ्चमाध्यायगतौ श्लोकाव् एतौ । एतयोः सङ्ख्ये नीलकण्ठीयव्याख्यानुसारं १४–१५, कृष्णमाचार्यसंस्कराणानुसारं तु १७–१८ । विदुरः कृष्णाय यदि मधुपर्कम् अदास्यत् उद्योगपर्वणि तत्प्रसङ्गो बाढभविष्यत् । परं तु तत्र कुत्रापि श्लोकाव् इमौ न स्तः । कथम् एतत् सङ्गमनीयम् इत्य् अत्र दोषज्ञा एव प्रमाणम् ]]
 </details>
 
+<details><summary>भारुचिः (En - GPT 6.2 Sol.)</summary>
+
+The word king is observed in the sense of a Kṣatriya in general, because of the statement “राज्ञो बलार्थिनः षष्ठे” — “For a king desiring strength, in the sixth year” (2.37). In the case of a Kṣatriya who possesses the qualities arising from consecration, protection, lordship and power, the statements “राजाश्वमेधेन यजेत” — “A king should sacrifice with the Aśvamedha,” and “राजा राजसूयेन यजेत” — “A king should sacrifice with the Rājasūya,” apply. The word king is also observed in connection with a non-Kṣatriya by virtue of his activity and qualifications, in “न शूद्रराज्ये निवसेत्” — “He should not dwell in a kingdom ruled by a Śūdra” (4.61). Which is intended here? The Kṣatriya possessing the qualities of consecration and the like, by the force of the context. Then the expression in its order, “he should honour with madhuparka,” prescribes the time for again giving the honour to the person who has already received it: “again after a year has elapsed,” that is, after the completion of a year. Some read parisaṃvatsarān. On their interpretation, these are persons for whom a year has elapsed, such as kings [wording damaged]. Thus [he should honour] the officiating priest to be mentioned. “He should honour with madhuparka” is common to the preceding [objects]. The ācārya should honour the snātaka, his pupil, immediately after his return, in accordance with the passage beginning “Having advanced in accordance with his own dharma” (3.3). Otherwise, since all these beginning with the officiating priest are snātakas, mentioning the officiating priest and the others separately would be inappropriate.
+
+The pupil should honour the teacher; “the dear one” is the son-in-law, whom the father-in-law honours when he comes for the marriage of the daughter. Others take the word priya as qualifying the father-in-law and maternal uncle: “dear fathers-in-law and maternal uncles.” They have no authority for this here, and the madhuparka honour for the son-in-law, established in all the Smṛtiśāstras, would not be stated. Gautama does not read priya, and additionally mentions the paternal uncle: “ऋत्विगाचार्यश्वशुरपितृव्यमातुलानाम् उपस्थाने मधुपर्कः” — “Madhuparka on the arrival of the officiating priest, ācārya, father-in-law, paternal uncle and maternal uncle” (5.27). But in the Gṛhya text the son-in-law himself is included by the word priya, and the father-in-law by the word vivāhya. Thus the son-in-law should honour his father-in-law, and the sister's son his maternal uncle. The mention of the paternal uncle, although not made expressly, follows from the mention of the maternal uncle, because of similarity of relationship and the context. This mutual relation of giving and receiving the madhuparka is for the twice-born alone. Others, however, accept eligibility of all varṇas, and cite a statement of Vyāsa for this: “तदर्हम् आसनं तस्मै” — “A seat appropriate to him,” [the rest of the first line is corrupt], and “मधुपर्कं च गां चैव तस्मै भगवते स्वयम्” — “And the madhuparka and a cow to that venerable person himself.” The meaning is that Vidura gave these to Vāsudeva. That, however, is without mantras. They say that the madhuparka for twice-born men is accompanied by mantras. Whether this is correct or incorrect, the venerable gods on earth [Brāhmaṇas] are fit to determine.
+
+[Editorial note from the supplied transcript:] In the Sabhāparvan of the Mahābhārata, the presentation of the madhuparka to Nārada by Yudhiṣṭhira is described as follows:
+
+अभ्यवादयत प्रीत्या विनयावनतस् तदा ।  
+तदर्हम् आसनं तस्मै संप्रदाय यथाविधि ॥
+
+Then, bowing with humility, he saluted him affectionately and gave him a suitable seat in accordance with the rule.
+
+गां चैव मधुपर्कं च संप्रदायार्घ्यम् एव च ।  
+अर्चयामास रत्नैश् च सर्वकामैश् च धर्मवित् ॥
+
+Having given a cow, madhuparka and arghya, the knower of dharma honoured him also with jewels and all desirable things.
+
+These two verses occur in the fifth chapter. Their numbers according to Nīlakaṇṭha's commentary are 14–15, and according to Kṛṣṇamācārya's edition 17–18. If Vidura had given the madhuparka to Kṛṣṇa, the context would most likely be in the Udyogaparvan. But these two verses are not found anywhere there. How this is to be reconciled is a matter on which experts competent to discern textual faults are the authority. [End of editorial note.]
+</details>
+
 <details><summary>सर्वज्ञानारायणः (मन्वर्थनिबन्धः)</summary>
 
 राजा स्वदेशनृपतिः क्षत्रियः स्नातकोविद्याव्रतस्नातकः गुरुराचार्यः उपाध्यायोवा प्रियोमित्रं । परिसंवत्सरात्संवत्सरंविहायातिवाह्य संवत्सरादूर्ध्वस्वगृहआगमने पुनर्मधुपर्केणार्हयेत् । संवत्सरमध्ये तु नावृत्त्यामधुपर्कः ।

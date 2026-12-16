@@ -89,6 +89,11 @@ Prāṇas, to be made by the Śālīna, the Yāyāvara and the Ātmayājin.’
 ये सर्वप्रकारस्य यज्ञस्य शास्त्रजाश् ते नाधिकृतत्वाद् अनीहमानास् तान् । महायज्ञात् सततं यावज्जीवम् "**इन्द्रियाग्निषु (?) जुह्वति**" । किं पुनस् तदास्तिक्यश्राद्धाभिनिवेशो वा ग्रहेण तन्मयाम् आहुतिमयं चास्य प्रपञ्चो वृत्तिस्थाने भवति \
 </details>
 
+<details><summary>भारुचिः (En - GPT 6.2 Sol.)</summary>
+
+Those who know the treatise concerning sacrifice in all its forms, being ineligible [for external sacrifice], do not engage in those great sacrifices. They offer them continually, throughout life, in the fires of the senses [wording in the commentary uncertain]. What is that? Absorption in faith and trust, or apprehension [corrupt], and the offering consisting of that; an exposition of this takes the place of external activity.
+</details>
+
 <details><summary>सर्वज्ञानारायणः (मन्वर्थनिबन्धः)</summary>
 
 यज्ञशास्त्रविद्वैति प्रशस्तमहायज्ञेभ्यः एषामुत्कर्ष कथनार्थम् । अनीहमाना अचेष्टमानाः । इन्द्रियेष्विति पञ्चानांबुद्धीन्द्रियाणां विषयेभ्यः प्रत्याहारान्कुर्वन्तोविषयाणामिन्द्रियेषु प्रवेशनात्पञ्चमहायज्ञांत्संपादयन्तीत्यर्थः ।

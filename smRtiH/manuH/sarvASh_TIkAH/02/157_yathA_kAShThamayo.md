@@ -65,6 +65,11 @@ is expressed in slightly different words (12. 30. 40 ff.) and with added similes
 किं च –
 </details>
 
+<details><summary>भारुचिः (En - GPT 6.2 Sol.)</summary>
+
+And further:
+</details>
+
 <details><summary>सर्वज्ञानारायणः (मन्वर्थनिबन्धः)</summary>
 
 काष्ठमयोहस्तीति लेशतोपि तदन्वयाभावः चर्ममये मृगे लेशतोऽन्वयासंभवात् नाममात्रंविभ्रति । अतोयदिप्रेकार्यं तदनधीयानेन कुर्यादित्यर्थः ।

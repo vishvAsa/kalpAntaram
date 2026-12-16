@@ -63,3 +63,8 @@ what is condemned, and by not controlling the senses, man falls.’
 
 इन्द्रियप्रसङ्गः प्रतिषिद्धसेवनं धर्मस्यासेवनं शिष्टाकरणम् । प्रतिषिद्धसेवनाच् छिष्टाकरणाच् चाकृतप्रायश्चित्ताः सन्तः पापाः संयान्ति संसारान् । कुतः पुनर् हेतोः, येनाविद्वांसस् ते, प्रायश्चित्तस्याकरणात् प्रतिव्यतिक्रमम् । अत एव च **नराधमा** इत्य् उक्तम् । तत्र प्रतिषिद्धसेविनां तावद् अकृतप्रायश्चित्तानां कर्मविपाकप्रदर्शनार्थम् इदम् आरभ्यते प्रकरणं प्रायश्चित्तानुष्ठानशेषतया ॥ १२.५२ ॥
 </details>
+
+<details><summary>भारुचिः (En - GPT 6.2 Sol.)</summary>
+
+Attachment to the senses is the practice of what is forbidden; failure to practise dharma is the omission of what is enjoined. From practising what is forbidden and omitting what is enjoined, being persons who have not performed expiation, they are sinful and enter into courses of transmigration. For what further reason? Because they are ignorant, not performing expiation for each transgression. Hence too they are called the lowest of men. First, in order to show the ripening of the actions of those who practise what is forbidden and have not performed expiation, this section is begun, as subsidiary to the performance of expiation.
+</details>

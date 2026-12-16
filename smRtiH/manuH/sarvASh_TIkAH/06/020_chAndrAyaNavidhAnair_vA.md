@@ -52,6 +52,11 @@ fortnight; or he may eat according to the rules of the *Cāndrāyaṇa*.’
 [लेखोऽव्यक्तः।]
 </details>
 
+<details><summary>भारुचिः (En - GPT 6.2 Sol.)</summary>
+
+[The commentary is illegible in the supplied transcript.]
+</details>
+
 <details><summary>सर्वज्ञानारायणः (मन्वर्थनिबन्धः)</summary>
 
 शुक्लेकृष्णेचेतिमासमित्यर्थः । पक्षान्तयोःदर्शपौर्णमास्यांच । कथितांतप्तां । सकृदेकदैव ।

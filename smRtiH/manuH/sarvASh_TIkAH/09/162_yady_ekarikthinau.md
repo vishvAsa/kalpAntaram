@@ -93,3 +93,8 @@ adjust their shares according to their fathers; let each take the wealth due to 
 
 [और]से सति क्षेत्रजो भव्तीति सामर्थात् वक्तव्यम्, क्षेत्रजे वा सत्य् औरस इति । एवं च सत्य् अनियुक्तासुत एवायं विज्ञेयो गुणतः । तथा हि [यदा पुत्रिण्यां क्षेत्रजो जायेत यदा वोत्पादिते क्षेत्रज औरसो जायेत तदा त]द्धनस्य तयोर् अयं विभागः । यद् यस्य पित्र्यम् इति । एतेन दर्शनेनानियुक्तासुतादय इतरत्रानंशार्हत्वाद् बीजिनो ऽंशं लभन्ते । अन्यस् त्व् आह यदि जातापत्यो ऽथर्वणपक्षक्रियया पुनः सर्वं कृत्वा पुत्रान् उत्पादयेत्, तयोश् च बीजिक्षेत्रिणोर् धनं स्त्रीगतं स्यात्, तयोर् एष विभागः ॥ ९.१६२ ॥
 </details>
+
+<details><summary>भारुचिः (En - GPT 6.2 Sol.)</summary>
+
+By implication it must be said that the field-born son arises when there is a bodily son, or that there is a bodily son when there is a field-born son. Thus he is to be understood in a secondary sense as the son of a woman not appointed. For when a field-born son is born to a woman already having a son, or when a bodily son is born after the begetting of a field-born son, this is the division of that wealth between the two: “what is the inheritance of his own father.” According to this view, sons of women not appointed and the like, because they are not entitled to a share elsewhere, obtain a share of the seed-giver's property. Another says: if a man who has offspring, having performed everything again by means of the Atharvan procedure, begets sons, and the wealth of the seed-giver and field-owner, those two, is held by the woman, this is the division between the two. [The passage concerning the Atharvan procedure is obscure.]
+</details>

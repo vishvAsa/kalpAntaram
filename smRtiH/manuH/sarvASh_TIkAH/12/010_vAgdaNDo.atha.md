@@ -39,3 +39,8 @@ This verse is quoted in *Nirṇayasindhu* (p. 454);—in *Aparārka* (p. 951);�
 
 त्र्यधिष्ठाना एव दण्डास् त्रयः ॥ १२.१० ॥
 </details>
+
+<details><summary>भारुचिः (En - GPT 6.2 Sol.)</summary>
+
+The three restraints have precisely these three bases.
+</details>

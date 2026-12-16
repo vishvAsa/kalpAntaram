@@ -44,6 +44,18 @@ regarding *Dharma*,’—the affix ‘*tasi*’ (in ‘*dharmataḥ*’) being a
 उत्पत्तिमात्रम् एव विनापि संस्कारैर् ब्राह्मणस्य मूर्तिर् धर्मस्य शाश्वती संस्कार[१ अक्ष् मिस्सिन्ग्]त्वाख्याने ब्राह्मणस् तु त्रय्याख्यस्य धरणं साधारणम् अपि स(?)पूर्वाभ्यां हेतुभ्याम् उपसंहृतम् । ब्राह्मणस्तुतौ सम्पद्यते कारणम् । प्रवचनातिशयापेक्षया वेदम् असाधारणं भवति । सर्वस्यैवास्य सर्गस्य धर्मतो ऽनुशासितृत्वेन ब्राह्मणः प्रभुर् नान्यथा ब्राह्मणस्तुतिप्रयोजनं च प्रकरणं ते [प्रकरणान्ते?] दर्शयिष्याम इति यतश् चैतद् एव । तस्मात्
 </details>
 
+<details><summary>भारुचिः (En - GPT 6.2 Sol.)</summary>
+
+Origin from the highest limb and priority are common to the Brāhmaṇa [class]. A reference to the austerity connected with his origin follows [corrupt passage], and to many thousands of years [remainder unclear]. Thus among all beings—stationary beings, reptiles, wild animals, domestic animals and human beings—the Brāhmaṇas are distinguished. Why say more?
+
+उत्पत्तिर् एव विप्रस्य मूर्तिर् धर्मस्य शाश्वती ।  
+स हि धर्मार्थम् उत्पन्नो ब्रह्मभूयाय कल्पते ॥
+
+“The very birth of the Brāhmaṇa is the eternal embodiment of dharma. For he is born for the sake of dharma and is fitted to attain the state of Brahman” (1.98).
+
+The mere birth of the Brāhmaṇa, even without sacraments, is an eternal embodiment of dharma. In connection with the statement of his sacramental qualification [damaged], the preservation of what is called the threefold Veda, although shared [with others], is added to the two preceding reasons. It serves as a reason in praise of the Brāhmaṇa. With reference to his special function of teaching, the Veda becomes his distinctive province. The Brāhmaṇa is lord of this entire creation in his capacity as instructor according to dharma, not otherwise. We shall show the purpose of the section praising the Brāhmaṇa at the end of the section [conjectural reading]. This being so, therefore:
+</details>
+
 <details><summary>सर्वज्ञानारायणः (मन्वर्थनिबन्धः)</summary>
 
 ततःकिमतआह उत्तमाङ्गेति । तादृङ्मेध्यतमंब्रह्ममुखोद्भवत्वात् । तत्रापि प्रथमजन्म रूपपात्त ज्यैष्ठ्यात् वेदस्य च क्षत्रियाद्यपेक्षाया सम्यग्धूधारणात् । सर्गस्य सृज्यमानस्र्य । धर्मतोन बलतः । प्रभुर्यथेष्टविनियोग कारी ।

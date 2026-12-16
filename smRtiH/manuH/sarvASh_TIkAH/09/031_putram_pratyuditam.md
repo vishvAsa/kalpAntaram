@@ -68,3 +68,8 @@ Do. (p. 581).—‘The declaration of the Veda is that the child belongs to the 
 
 यथा विश्वजन्य् ऽसौ तथेदम् उच्यते ॥ ९.३१ ॥
 </details>
+
+<details><summary>भारुचिः (En - GPT 6.2 Sol.)</summary>
+
+The following is stated as to how it is applicable to all people.
+</details>

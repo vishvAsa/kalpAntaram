@@ -56,6 +56,11 @@ than the one cited by Medhātithi is found in Manu 3. 234—‘*Vṛatasṭhamap
 न च सिद्धम् एवेदं पूर्वत्र "यस्यास्येन सदाश्नन्ति" (म्ध् १.९५) इत्येवमाद्यैः । तदपेक्षं हि तद् विज्ञेयं प्रतिषेधविधित्वाद् अस्य ब्राह्मणस्तुतिप्रकरणोपदेशसामर्थ्याच् च । तस्येत्य् उपसंह्र्त्य ब्रह्मचारिणो वृत्तिम् इदम् अन्यत् तत्प्रकरण एवोच्यते ऽस्य ।
 </details>
 
+<details><summary>भारुचिः (En - GPT 6.2 Sol.)</summary>
+
+This is not already established by earlier passages such as “Through whose mouth they always eat” (1.95). For that should be understood with reference to the present rule, because this is a prohibitory injunction and because the other teaching occurs in a section praising the Brāhmaṇa. Having thus concluded the brahmacārin's mode of subsistence, he states another matter in the very same section:
+</details>
+
 <details><summary>सर्वज्ञानारायणः (मन्वर्थनिबन्धः)</summary>
 
 एतत्कर्मश्राद्धान्नाशनम् । केचित्त्वेतत्पदेनैकान्नाशनमात्रपरामर्शैत्याहुः ।

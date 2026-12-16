@@ -79,3 +79,8 @@ opinion, ignoring the true state of the case, resembles a blind man who, regardl
 
 न केवलं विब्रुवन् किल्बिषी भवति, किं तर्हि अब्रुवन्न् अपि । अतो न "सभ्यैर् अयम् उपेक्षणीयो ऽन्यथा पश्यन् राजप्रकृतो ऽयं करोत्य् एवम्, तद् एवं न वयम्" इति नात्रौदासीन्याद् यूयम् उच्यध्वम् ॥ ८.१३ ॥
 </details>
+
+<details><summary>भारुचिः (En - GPT 6.2 Sol.)</summary>
+
+Either the assessors should not accept from the king the office of examining judicial affairs, or, having accepted that office, they should state what is proper, namely the truth. For not only does one who speaks falsely become guilty, but also one who says nothing. Therefore the assessors should not disregard one who judges incorrectly, thinking, “It is this man appointed by the king who does so, not we.” You are not released [from guilt] in this matter by remaining indifferent.
+</details>

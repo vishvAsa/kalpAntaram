@@ -56,3 +56,8 @@ offers himself, or is offered by his kinsmen, as a son to a stranger.’
 
 सवर्ण एव स्यात्, न तथेतरः ॥ ९.१७७ ॥
 </details>
+
+<details><summary>भारुचिः (En - GPT 6.2 Sol.)</summary>
+
+He should be of the same varṇa alone, not otherwise.
+</details>

@@ -59,3 +59,8 @@ improper presents if one dwells in the cow-pen for one month, subsisting on milk
 
 **असत्प्रतिग्रहस्य** विशेषविधिः ॥ ११.१९३ ॥
 </details>
+
+<details><summary>भारुचिः (En - GPT 6.2 Sol.)</summary>
+
+This is the particular rule for the acceptance of an improper gift.
+</details>

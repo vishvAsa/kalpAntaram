@@ -106,6 +106,11 @@ get inhabited either by importing men from other countries or by overflowings fr
 जाङ्ल्गलं नानाविधधान्यमूलफलपुष्पतृणेन्धनहेतुम् । **सस्यसंपन्नं** दुर्भिक्षरहितम् । **आर्यप्रायं** ब्राह्मणभूयिष्ठं धर्मादिपरिपालननिमित्तम् । **अनाविलं** श्वापदसरीसृपतस्करदंशमशकादिभिर् अनाकुलम् । **रम्यं** सर्वर्तुकुसुमसमृद्धपादपोद्यानादिभिः । **आनतसामन्तं** प्रह्वीभूतविनतसामन्तम् । **स्वाजीव्यं** प्रसन्नसलिलजलाशयम् अतिविशंकटगृहप्रासादमालिनम् । एभिश् च जाङ्गलादिभिर् अन्यैश् च देशगुणैः संपन्नं **देशम् आवसेत्** ॥ ७.६९ ॥
 </details>
 
+<details><summary>भारुचिः (En - GPT 6.2 Sol.)</summary>
+
+A dry country is a source of various grains, roots, fruits, flowers, grasses and fuel. Rich in crops means free from famine. Predominantly Ārya means predominantly Brahmin, conducive to the protection of dharma and the rest. Undisturbed means not troubled by wild beasts, reptiles, thieves, gnats, mosquitoes and the like. Delightful through gardens and trees abounding in flowers in every season. Having submissive neighbouring rulers means having neighbouring rulers bowed down and obedient. Affording good livelihood means possessing reservoirs of clear water and adorned with very spacious houses and palaces. He should inhabit a country furnished with these and other qualities of a country.
+</details>
+
 <details><summary>मानवार्यभाष्यम्</summary>
 
 पदा०-(पाञ्चयज्ञिके, पित्र्यर्थे) पञ्चमहायज्ञों की संख्या में वर्णित पितृयज्ञ के निमित्त (एकं, अपि, विप्रं, आशयेत्) एक ही सुपात्र ब्राह्मण को भोजन करावे (च) और (अत्र, वैश्वदेवं, प्रति) वैश्वदेव कर्म के निमित्त (कञ्चित्, एव, द्विजं) किसी ब्राह्मण को (न, आशयेत्) भोजन न करावे ॥  

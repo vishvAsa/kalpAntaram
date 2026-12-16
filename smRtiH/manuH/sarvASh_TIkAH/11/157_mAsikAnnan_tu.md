@@ -69,3 +69,8 @@ fast for three days; and he must remain in water for a whole day afterwards.’
 
 स्वयंप्रार्थनया प्रार्थितस्यैतत् प्रायश्चित्तं **मासिकान्न**भोजने । यस्माद् उक्तम् "कामम् अभ्यर्थितो ऽश्नीयात्" इत्य् एवमादि इतरथा हि विहितप्रतिषेधः प्रसज्येत । तथा चोक्तम्, "व्रतस्थम् अपि दौहित्रं कामं श्राद्धं नियोजयेत्" इति । एवं सत्य् अस्मात् प्रायस्चित्तोपदेशात् विशेषप्रतिषेधो ऽयं विज्ञेयः । नात्यन्तप्रतिषेधः ॥ ११.१५६ ॥
 </details>
+
+<details><summary>भारुचिः (En - GPT 6.2 Sol.)</summary>
+
+This expiation for eating the food of a monthly śrāddha is for one who has secured the invitation by his own solicitation. For it was said, “At will, when requested, he may eat,” and the like; otherwise there would result a prohibition of something prescribed. And accordingly it was said, “At will he may appoint even a daughter's son observing the vow at a śrāddha.” Thus from this teaching of expiation a specific prohibition is to be understood, not an absolute prohibition.
+</details>

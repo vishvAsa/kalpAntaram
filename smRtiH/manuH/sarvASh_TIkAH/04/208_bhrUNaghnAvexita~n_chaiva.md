@@ -96,6 +96,11 @@ the paramour living in the house of his ladylove, or one who permits his wife’
 **ब्रह्मघ्नो**(भ्रूणघ?)ग्रहणं च तत्समप्रदर्शनार्थम् **ईक्षण**प्रतिषेधाच् च तत्स्पर्शनम् अप्य् अशुचिकरं सुतराम् इत्य् एतद् अर्थसिद्धम् । **उदक्या**ग्रहणं च सर्वदाशुचीनां सूतिकाद्यानां रजस्वलासंस्पृष्टप्रतिषेधाच् च तद्दृष्टस्य प्रतिषेधः । **पतत्रि**ग्रहणं च काकाद्यशुचिपक्षिग्राहकम् सन्निधानाद् विज्ञेयम् ।
 </details>
 
+<details><summary>भारुचिः (En - GPT 6.2 Sol.)</summary>
+
+The mention of the killer of a fetus [variant: killer of a Brāhmaṇa] is for the sake of indicating those similar to him. From the prohibition of looking, it is established by implication all the more that his touching renders it impure. The mention of a menstruating woman indicates all those who are impure [in such circumstances], women in confinement and the rest; from the prohibition of what has been touched by a menstruating woman, the prohibition of what has been looked upon by her [follows; the source's wording is uncertain]. The mention of birds includes impure birds such as crows, as is understood from the proximity [of the other terms].
+</details>
+
 <details><summary>सर्वज्ञानारायणः (मन्वर्थनिबन्धः)</summary>
 
 भ्रूणहपदंमहापातकिवरम् । पतितेक्षितमिति याज्ञवल्क्येनोक्तत्वात् । संस्पृष्टंचापीतिचकाराद्दृष्टं । पतत्रिणा अनिन्दितेनापि पक्षिणा अवलीढं चञ्च्वास्पृष्टम् । संस्पृष्टमेवचेति अवलीढंचेत्यपीति ।

@@ -51,6 +51,11 @@ knowledge in the fertile soil of the true pupil, except on the days unfit for st
 आदरार्थं नित्यग्रहणम् । अनध्यायाध्ययनवर्जनः प्रयत्नतो यथा स्याद् इति । अथ वा नित्यग्रहणं वारिषिकाद् अध्ययनाद् अन्यत्रापि वक्ष्यमाणः अनध्यायप्रकरणार्थं तत्रैव –
 </details>
 
+<details><summary>भारुचिः (En - GPT 6.2 Sol.)</summary>
+
+The mention of “always” is for emphasis, so that the avoidance of study on forbidden occasions may be done carefully. Alternatively, the mention of “always” is for the sake of the section on prohibited occasions to follow, also outside the annual period of study. In that very connection:
+</details>
+
 <details><summary>सर्वज्ञानारायणः (मन्वर्थनिबन्धः)</summary>
 
 अधीयानोगुरोः । स्वतोवा पठन् ।

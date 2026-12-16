@@ -56,3 +56,8 @@ This verse is quoted in *Mitākṣarā* (3.58) which explains ‘Vedābhyāsa’
 
 **यथोक्तान्य् अपि कर्माणि परिहायेत्य्** अयम् अर्थवादः, आत्मज्ञानशमवेदाभ्यासस्तुतये । न हि नित्यानां कर्मणां परित्यागो ऽस्त्य् आत्मेच्छया । शास्त्रतस् तु परित्यागः पाक्षिकः पुरुषमेधादिष्व् अनुत्यागेन । तदभावपक्ष अनधिकृतपुरुषविषयम् एतत् त्रयम् ॥ १२.९२ ॥
 </details>
+
+<details><summary>भारुचिः (En - GPT 6.2 Sol.)</summary>
+
+“Even relinquishing the acts as stated” is a laudatory statement intended to praise knowledge of the self, tranquillity and study of the Veda. For there is no abandonment of obligatory actions merely at one's own pleasure. But abandonment according to Śāstra is an alternative, through subsequent renunciation in the Puruṣamedha and the like. In the case where that [eligibility for ritual] is absent, these three concern the person who is not qualified for the other acts.
+</details>

@@ -57,3 +57,8 @@ See Comparative notes for [Verse 10.46].
 
 निषादप्रभवा बाह्याः निषादशब्देन गृह्यन्ते सामर्थ्यात् । तथा च कृतव्याख्यानम् एतत् पुरस्ताद् इति ॥ १०.४८ ॥
 </details>
+
+<details><summary>भारुचिः (En - GPT 6.2 Sol.)</summary>
+
+Outsiders originating from Niṣādas are taken by the word Niṣāda by implication. And this has been explained previously.
+</details>

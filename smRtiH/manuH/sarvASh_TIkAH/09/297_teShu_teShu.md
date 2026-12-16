@@ -49,3 +49,14 @@ See Comparative notes for [Verse 9.294].
 
 भवति हि तत् कार्यं राज्ञो, यत्र लघीयान् अपि प्रकृति पदार्थो गरीयान् भवति । तस्मात् सर्व एवैते सर्वदा समीक्षितव्याः तत्पुरुषाश् च । एवमर्थश् चायं पुनर् इहोपदेशो राजप्रकृतीनाम्, यस्मात् प्रायेण हि राज्यकण्टका अमात्यादिप्रकृतिसंश्रया एव भवन्ति । राजवल्लभामात्यमहिषीकुमाराद्याश्रितास् ते हि राजोष्मणा निःशङ्का सन्तः सुतरां जनपदं मुष्णन्ति ॥ ९.२९७ ॥
 </details>
+
+<details><summary>भारुचिः (En - GPT 6.2 Sol.)</summary>
+
+Because it is restricted to its own object, like the senses. Thus—
+
+येन यत् साध्यते कार्यं तत् तस्मिञ् छ्रेष्ठम् उच्यते ॥ ९.२९७ ॥
+
+That by which a particular undertaking is accomplished is called foremost in it.
+
+For there is an undertaking of the king in which even a constituent of lesser weight becomes one of greater weight. Hence all these are to be examined at all times, and the persons connected with them. And for this purpose there is a renewed instruction here concerning the constituents of the kingdom, since generally the thorns of the kingdom indeed have the constituents, the ministers and the rest, as their support. For, relying on the favourites of the king, ministers, queens, princes and the like, fearless because of the heat of royal power, they all the more plunder the country.
+</details>

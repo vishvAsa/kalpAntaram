@@ -75,6 +75,17 @@ purifies seven generations below and seven above, and also oneself; the Ārṣa-
 **दैवोढाज **इति । दैवविवाहोत्पन्नः पुत्रः **सप्त परान् **पित्रादीन् **सप्त अवरान्** पुत्रादीन् पापान् मोचयति । आर्षविवाहोत्पन्नश् च **त्रीन् **पुत्रादीन् **त्रींश् **च पुत्रादीन् । तथा प्राजापत्यविवाहोढाजोत्पन्नश् च **षट् **पुत्रादीन् **षट्** पित्रादींश् च ॥ ३.३८ ॥
 </details>
 
+<details><summary>भारुचिः (En - GPT 6.2 Sol.)</summary>
+
+And likewise this one:
+
+षट् षट् कायोढजः सुतः ॥ ३.३८ ॥
+
+A son born to one married by the Kāya [Prājāpatya] procedure, six each.
+
+An objection: this is improper, the mention after the Ārṣa of something which is actually more meritorious than it. Thus the Prājāpatya ought to be stated immediately after the Daiva, and the number six has been approved by Manu. It is true that this is so. This indeed should be stated [in that order], but the instruction is in this form with reference to the later or relevant rule beginning “Of five, three are consonant with dharma” (3.25). With reference to that rule for the Kṣatriyas and others, the Prājāpatya is mentioned after the Ārṣa. Having thus praised each in respect of offspring separately, he praises them again collectively:
+</details>
+
 <details><summary>सर्वज्ञानारायणः (मन्वर्थनिबन्धः)</summary>
 
 देवादिषु तु ताद्विवाहूओढास्त्री जातपुत्रिका पुत्रमादाय फलमुक्तं दैवोढाजासुतैत्यादिना दैवविवाहेन याऊढा तस्यांया पुत्रिका जाता तस्याःपुत्रैत्यर्थः । अर्थाच्च तत्राप्यौरसे ततोऽधिकंफलं क्षेत्रजेत्वल्पमित्युन्नेयम् । कायःप्राजापत्यः अत्र च स्मृत्यन्तरेष्वधिकपुरुषपावनोक्तिरभिसन्धिशुद्ध्यादिनोपपाद्या । आसुरादिषु तु विवाहेषु जाताःपितृमात्रस्य पुन्नामनरकतारकहेतवोनान्येषांपावयितारैत्यर्थसिद्धित्वान्नोक्तम् ।

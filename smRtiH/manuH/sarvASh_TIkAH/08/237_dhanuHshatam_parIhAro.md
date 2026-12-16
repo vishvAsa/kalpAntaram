@@ -65,3 +65,8 @@ village-people, and in consonance with the extent of land available and the orde
 
 यो देशो ग्रामनगरयोः समन्ततो गवां सुखप्रचारस्थानासनार्थम् अनुप्तसस्यकार्यः ॥ ८.२३६ ॥
 </details>
+
+<details><summary>भारुचिः (En - GPT 6.2 Sol.)</summary>
+
+This is a tract of land around the village or city intended for cattle to graze at ease, stand and rest, which should not be sown with crops.
+</details>

@@ -82,3 +82,8 @@ This verse is quoted in *Aparārka* (p. 1033);—and in *Mitākṣarā* (3.58).
 
 अत्र च निवृत्ते कर्मणि ज्ञानोपदेशात् प्रवृत्ते कर्मण्य् अज्ञानसंकल्पो निमित्तत्वेनार्थाद् गम्यते । इदानीं कारणभिन्नयोः फलभेदं शास्ति सुतरां द्वैविध्यप्रदर्शकम् ॥ १२.८९ ॥
 </details>
+
+<details><summary>भारुचिः (En - GPT 6.2 Sol.)</summary>
+
+Even action preceded by knowledge is impaired by intention directed toward its fruit; how much more action preceded by ignorance! Because knowledge is enjoined in action tending toward cessation, ignorance and intention are implicitly understood to be the causes in action tending toward activity. Now he teaches the difference in fruit of the two, whose causes differ, which shows their twofold character still more clearly.
+</details>

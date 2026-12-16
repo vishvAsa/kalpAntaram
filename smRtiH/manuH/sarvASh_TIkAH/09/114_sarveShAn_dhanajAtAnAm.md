@@ -71,3 +71,8 @@ of kine and horses:—the goats, the sheep, the house belong to the youngest;—
 
 धनजाताद् धनजाताद् यच् छ्रेष्ठं यच् चैकम् अपि सातिशयं सर्वस्माच् च धनजाताद् दशभागः । एतज् ज्येष्ठस्योद्धृत्य पूर्ववद् अन्यत् समधा विभजेरन् । यत्रैव च ज्येष्ठो महागुणः इतरे च गुणहीनाः तत्रायं विधिः सामर्थ्याद् विज्ञेयः । तथा चोत्तरश्लोके चैतम् अर्थं स्फुटीकरिष्यत्य् एव । अपरे तु "दशतश् चाप्नुयाद् वरान्" इति द्वितिया(?)बहुवचनं पठन्ति । गा अश्वान् वा तथा चैतद् दश पशव एव स्मृत्यन्तरे विशेषिताः "दशकं पशूनां नैकशफद्विपदानाम्" इति ॥ ९.११४ ॥
 </details>
+
+<details><summary>भारुचिः (En - GPT 6.2 Sol.)</summary>
+
+From each class of wealth, the best; whatever single article is particularly excellent; and a tenth part of the entire class of wealth. Having taken this out for the eldest, they should divide the rest equally as before. Where the eldest has great qualities and the others are deficient in qualities, this rule is understood by implication. And in the next verse he will make this meaning clear. Others read दशतश् चाप्नुयाद् वरान् (he should obtain the best ones out of ten), with an accusative plural, namely cows or horses. And accordingly these ten are specified as animals in another Smṛti, दशकं पशूनां नैकशफद्विपदानाम् (a tenth of animals, not of single-hoofed or two-footed creatures).
+</details>

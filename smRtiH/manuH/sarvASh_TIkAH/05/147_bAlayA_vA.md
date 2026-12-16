@@ -60,6 +60,11 @@ the woman).’
 अस्वातन्त्र्योपदेशो ऽयम् अस्याधर्मेणात्मसंस्कारात् (?) प्राग् अपि चोभास् त्वाभावे (?)
 </details>
 
+<details><summary>भारुचिः (En - GPT 6.2 Sol.)</summary>
+
+This teaching of non-independence concerns her even before [the sacrament; the intervening words are corrupt], and in the absence of both [the following statement explains the guardianship].
+</details>
+
 <details><summary>सर्वज्ञानारायणः (मन्वर्थनिबन्धः)</summary>
 
 योषिता स्वातन्त्र्येण भर्त्राद्यननुक़्ज्ञया किंचिदणुमात्रमपि न कार्यं कार्यम् ।

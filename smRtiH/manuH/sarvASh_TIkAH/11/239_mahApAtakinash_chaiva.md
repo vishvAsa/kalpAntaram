@@ -50,3 +50,8 @@ See Comparative notes for [Verse 11.234].
 
 विनष्टकिल्बिषाणां च प्रतिबन्धाभावाद् विहितकर्मानुष्ठानतपसा सर्वार्थेन यथोक्ता सिद्धिः । किं चान्यत् ॥ ११.२३७ ॥
 </details>
+
+<details><summary>भारुचिः (En - GPT 6.2 Sol.)</summary>
+
+When their guilt has been destroyed, there being no obstacle, the accomplishment of all the purposes described comes through the austerity of performing the prescribed acts. And further:
+</details>

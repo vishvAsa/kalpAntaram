@@ -283,6 +283,11 @@ hence that day is sacred; hence one should give away vessels full of sesamum, al
 **प्राङ्नाभिवर्धनाद्** इति उक्तजातकर्मकालोपलक्षणम् एतत् । पुङ्ग्रहणं तु नपुंसकनिवृत्त्यर्थम् । स्त्रीणाम् अमन्त्रकम् अवभृतं (??) वक्ष्यति । अथ वा पुङ्ग्रहणम् अविवक्षितम् । जातेर् अधिकारात् ज्वरितं ज्वरम् उक्तं वा (?) । दिनान्ते भोजयेन् नरम् इति । यद् वा मन्त्रम् अर्हतीति **मन्त्रवत्** । किं तत् । **प्राशनम्** । कस्य । कुमारस्य । केषाम् । **हिरण्यमधुसर्पिषाम्** । घृतस्यैकस्यैवेत्य् एके । इतः प्रभृति (?) गृह्योक्तानां विधीनां सामान्यानुक्रमणं प्रामाण्यार्थम् आम्नातानां (?) च प्राप्त्यर्थम् इष्यते ऽभ्यधिकविध्युपसङ्ग्रहः शाखान्तराविरुद्धः श्रुतिवद् अत्र ।
 </details>
 
+<details><summary>भारुचिः (En - GPT 6.2 Sol.)</summary>
+
+“Before the cutting of the umbilical cord” indicates the stated time of the birth rite. The mention of the male is for excluding one of neuter sex. For females he will prescribe the rite without mantras [the designation of the rite in the transcript is corrupt]. Or the mention of the male is not intended to restrict the injunction. [The illustration about an expression denoting a class, followed by a reference to fever, is damaged.] As in the statement, “One should feed a man at the end of the day.” Or, that which deserves to be accompanied by a mantra is mantravat. What is that? The feeding. Of whom? Of the child. With what? With gold, honey and clarified butter. Some say that the clarified butter alone is meant [the scope of “alone” is uncertain]. From this point onwards the rules taught in the Gṛhya scriptures are generally set forth in order to establish their authority, and for the application of those transmitted [reading uncertain]. The inclusion of additional rules which do not conflict with another Vedic branch is admitted here, just as in Śruti.
+</details>
+
 <details><summary>सर्वज्ञानारायणः (मन्वर्थनिबन्धः)</summary>
 
 वर्धनं छेदनं जातकर्म तन्नामकंकर्म मन्त्रवन्मेध्यं तदेव सवितेत्यादि मन्त्रयुक्तंयदद्धिरण्यसंसृष्टानांमधुसर्पिषां अस्य शिशोःप्राशनंतदपि प्रागेव नाभिज्छेदात् एतच्च गृह्यसूत्रेषु जातकर्म जातसाक्षाद्विएतदङ्गंमनुर्मन्यते पुंसो न नपुंसकस्य स्त्रीणांतु वक्ष्यते ।

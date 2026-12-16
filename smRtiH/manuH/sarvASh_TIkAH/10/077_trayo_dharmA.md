@@ -81,6 +81,11 @@ sacrificing, making gilts, living by arms, and protecting of living beings; of t
 अत्र च धर्मशब्दो वृत्तिकर्मविषय एव द्रष्टव्यः, तन्निर्देशसामर्थ्यात् । एवं च सति इज्याध्ययनदानानि तस्यादृष्टार्थानि [न] प्रतिषिध्यन्ते । तथा च तानि वक्ष्यति । अत्र चाधिकाराद् वेदाध्यापनं प्रतिषिध्यते क्षत्रियस्य सहाङ्गैः न तु धनुर्वेदादीनाम् ॥ १०.७७ ॥
 </details>
 
+<details><summary>भारुचिः (En - GPT 6.2 Sol.)</summary>
+
+Here the word dharma is to be regarded as referring only to acts of livelihood, owing to the force of the designation of those. Thus sacrificing, study and giving, which have an unseen purpose for him, are not forbidden. And he will state them. Here, from the governing subject, teaching the Veda with its auxiliaries is forbidden for the Kṣatriya, not teaching archery and the like.
+</details>
+
 <details><summary>मानवार्यभाष्यम्</summary>
 
 पदा०-(अहिंसया, इन्द्रियासङ्गैः) हिंसा का त्याग करने वाले तथा इन्द्रियों को विषयों में न फंसाने वाले (वैदिकैः, एव, कर्मभिः) वैदिककर्मों के करने (च) और (उग्रैः, तपसः,

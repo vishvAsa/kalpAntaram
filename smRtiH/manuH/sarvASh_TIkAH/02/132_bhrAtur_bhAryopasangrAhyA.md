@@ -56,6 +56,11 @@ mother-in-law, there should be no clasping of the feet.’
 **ज्ञातियोषित्**सन्निधौ **भ्रातृ**शब्दो ऽयम् एकमातृकम् । सन्दर्भान्तरं दर्शयति । **भ्रातुर् भार्योपसङ्ग्राह्या** पादयोः । स्मृत्यन्तरसमाचाराभ्यां गुरुप्रकरणे ऽप्य् (?) अज्येष्ठस्य भ्रातुस् तद्विशेषणं **सर्वर्णाहन्य् अह्न्य् अपि** प्रोषितं प्रत्यागतेन च **ज्ञातिसम्बन्धियोषितस्** तु प्रोषितं प्रत्यागतेनैव प्रत्युत्थानाभिवादनं इति विकल्पकत्वान् नित्यम् ।
 </details>
 
+<details><summary>भारुचिः (En - GPT 6.2 Sol.)</summary>
+
+In the presence of the mention of the wives of relatives, the word “brother” here refers to one born of the same mother. He indicates another class of cases. “A brother's wife should be clasped,” that is, at the feet. From other Smṛti and established custom, even in a section concerning elders the brother [may be] one who is not senior [uncertain]; the qualification is that she is of the same varṇa, and the act is to be done every day. But as for women who are relatives and connected by marriage, rising and saluting them is prescribed precisely on returning from a journey, whereas [the ordinary act of respect is] regular, by reason of the alternative [the conclusion is uncertain].
+</details>
+
 <details><summary>सर्वज्ञानारायणः (मन्वर्थनिबन्धः)</summary>
 
 भ्रातृभार्या ज्येष्ठाउपसंग्राह्याअभिवाद्या । विप्रोष्य प्रवासंकृत्वा । ज्ञातिस्त्रियः सपिण्डस्त्रियः संबन्धिस्त्रियः । एतास्वपिब्लोच्क्ज्येष्ठास्वेवैतत् ।

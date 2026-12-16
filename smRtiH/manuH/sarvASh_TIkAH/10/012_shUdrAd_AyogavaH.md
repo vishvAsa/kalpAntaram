@@ -53,6 +53,11 @@ See Comparative notes for [Verse 10.6].
 एवं प्रातिलोम्येन शूद्राद् वैश्यायाम् आयोगवः, क्षत्रियायां क्षत्ता, ब्राह्मण्यां चण्डाल इति । अत्र तु श्लोके वैश्यराजन्ययोर् वर्णनिर्देशात् स्त्रीलिङ्गम् अविवक्षितम् । तदविवक्षा च पद्यग्रन्थानुविधानेन, इतरथा हि स्त्रीलिङ्गापाठे श्लोकभङ्गः स्याद् इति । एवम् एतान् प्रतिलोमान् उक्त्वा तद्विशेषविव्क्षयेदम् अधुनोच्यते ॥ १०.१२ ॥
 </details>
 
+<details><summary>भारुचिः (En - GPT 6.2 Sol.)</summary>
+
+Thus in reverse order from a Śūdra in a Vaiśya woman is an Āyogava, in a Kṣatriya woman a Kṣattṛ, in a Brahmin woman a Caṇḍāla. But in this verse, since Vaiśya and Rājanya are designations of varṇas, the feminine gender is not intended. The absence of that intention is due to conformity with the metrical composition, since otherwise, by reading the feminine form, the metre would be broken. Having thus stated those born in reverse order, he now states this with the intention of specifying a distinction among them.
+</details>
+
 <details><summary>मानवार्यभाष्यम्</summary>
 
 पदा०-(वन्यं, तत्, मेध्यतरं, हविः, देवताभ्यः, तु, हुत्वा) वन में उत्पन्न हुआ अतिपवित्र हविष्यान्न को देवताओं के निमित्त हवन करके (च) पुनः (शेषं, लवणं, स्वयंकृतं, आत्मनि, युञ्जीत) यज्ञ से बचे हुए अन्न में लवण मिलाकर आप भोजन करे ।

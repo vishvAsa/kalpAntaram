@@ -57,6 +57,17 @@ See Comparative notes for [Verse 5.154].
 प्रयाणाद् ऊर्ध्वम् –
 </details>
 
+<details><summary>भारुचिः (En - GPT 6.2 Sol.)</summary>
+
+Even when she serves one of superior standing, she:
+
+निन्द्यैव लोके भवति परपूर्वेति चोच्यते ॥ ५.१६३ ॥
+
+—becomes blameworthy in the world and is called a woman formerly belonging to another.
+
+This is not the only fault; this other consequence of infidelity is all the more serious.
+</details>
+
 <details><summary>सर्वज्ञानारायणः (मन्वर्थनिबन्धः)</summary>
 
 नच यस्मै दत्ता तस्यापकृष्टकुलत्वे उत्कृष्टकुलभर्त्राश्रयणंकार्यमित्याह पतिमिति । वर्तमानभर्तुः परोऽन्यः पूर्वोभर्ता यस्याः सा परपूर्वा ।

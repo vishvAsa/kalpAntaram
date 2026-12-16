@@ -104,3 +104,15 @@ See Comparative notes for [Verse 11.11-12].
 
 ननु शूद्रधनेन यागप्रतिषेधं वक्ष्यति, "न यज्ञार्थं धनंशूद्रात्" इत्य् एवमादिभिः । [भि]क्षित्वा तत्र प्रतिषेधः, इदं च परादानं पदार्थान्तरम् । यतो न विरोधः । अथ वा शूद्रधनैर् एव केवलैस् तत्र प्रतिषेधः, इह तु द्वित्रिमात्राङ्गवैकल्ये ऽसंभवद्वित्तस्य तत आदाय यागो युक्तः । वचनाद् वात्रैवं भविष्यति, निमित्ते भेदे सति । न वचनस्यातिभारो ऽस्त्य् उपदेशपरत्वाच् छस्त्रस्य । इदानीं ब्राह्मणक्षत्रियाभ्याम् इदम् आदानम् उच्यते, असंभवति शूद्रे ॥ ११.१२ ॥
 </details>
+
+<details><summary>भारुचिः (En - GPT 6.2 Sol.)</summary>
+
+[On the first line:] From the context of requisites, three or two requisites are connected. The taking of more requisites is because of his lower jāti. Its explanatory statement follows. And thus Vyāsa says:
+
+यज्ञाय सृष्टानि धनानि धात्रा यष्टा सृष्टः पुरुषो रक्षिता च ।  
+तस्मात् सर्वं यज्ञ एवोपयोज्यं धनं न कामाय एतत् प्रशस्तम् ॥
+
+“Wealth was created by the Creator for sacrifice, and man was created as sacrificer and protector. Therefore all wealth should be employed in sacrifice alone, not for desire: this is praised.”
+
+Objection: he will state the prohibition of sacrificing with a Śūdra's wealth in “Not wealth from a Śūdra for sacrifice,” and the like. There the prohibition is of obtaining by begging; this taking from others is another matter. Hence there is no contradiction. Or there the prohibition concerns a sacrifice solely with the wealth of a Śūdra; here, when there is deficiency of only two or three requisites for one for whom wealth is unavailable, sacrifice after taking from him is appropriate. Or because of the statement it will be so here, when there is a difference in the occasion. There is no excessive burden on the statement, since the śāstra has the purpose of teaching. Now this taking from a Brahmin and Kṣatriya is stated, when it is not possible from a Śūdra.
+</details>

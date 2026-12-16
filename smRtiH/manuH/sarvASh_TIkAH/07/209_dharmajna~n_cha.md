@@ -22,3 +22,8 @@ title = "209 धर्मज्ञञ् च"
 
 भूमिहिरण्याभ्यां मित्रं ज्याय इति शोकद्वयेन तत्स्तुतिर् मित्रोपसंग्रहार्था ॥ ७.२०८–०९ ॥
 </details>
+
+<details><summary>भारुचिः (En - GPT 6.2 Sol.)</summary>
+
+Friendship is superior to land and gold: in two verses there is praise of it, for the acquisition of a friend.
+</details>

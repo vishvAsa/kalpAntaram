@@ -70,6 +70,18 @@ One fails to see the logic of the argument that, because the first lecture conta
 > इष्टं हि विदुषां लोके समासव्यासधारणम् ॥ इति ।
 </details>
 
+<details><summary>भारुचिः (En - GPT 6.2 Sol.)</summary>
+
+**Bhāruci's commentary on 1.111–118**
+
+From “The origination of the world” onward these are the verses constituting the table of contents. They have the purpose of demonstrating the value of the treatise: this treatise, which contains so many matters, is therefore to be studied. Or they have the purpose of ensuring that a hearer, to whom the nature of the treatise has been shown, understands it without confusion through a brief statement first, known as the table of contents, and a detailed statement afterwards. This serves the human purpose. Therefore the teaching by both brief and detailed exposition is appropriate for that very purpose. Thus a verse of Vyāsa says:
+
+विस्तीर्य हि महाग्रन्थम् ऋषिः संक्षेपम् अब्रवीत् ।  
+इष्टं हि विदुषां लोके समासव्यासधारणम् ॥ इति ।
+
+“Having expounded the great text in detail, the sage gave a brief account; for the learned in the world desire to retain both the brief and the detailed expositions.”
+</details>
+
 <details><summary>सर्वज्ञानारायणः (मन्वर्थनिबन्धः)</summary>
 
 देशधर्मानिस्तद्देशासाधारणधर्मानिस्तत्र प्रसङ्गेन न तु कण्ठरवेण । एवंजातिधर्मान् ब्राह्मणादिजातिधर्मान् । कुलधर्मान् तत्तदसाधारणगोत्रधर्मान् । पाषण्डधर्मानुपषण्डान् प्रतियेन्यैःकार्याधर्माः तेपाषण्डधर्मानिस्तागणधर्मानैगमादिगणधर्मानिस्तान्प्रति तैर्वा कर्तव्यस्तान् ।

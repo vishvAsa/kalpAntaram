@@ -60,6 +60,11 @@ See Comparative notes for [Verse 5.165].
 इदम् अन्यया सहाधिकारान्तरम् उच्यते । न त्व् अधीनत्वाधिकारान्तरशेषः प्रतिप्रसवः । यदा त्व् असमर्थः प्रजनने कर्मानुष्ठाने वा तदास्य सहायाभावाद् वानप्रस्थे पारिव्राज्ये वाधिकारः स्याद् विप्रतिषेधः । तथा च श्रुतिः "जरया ह वा एतस्मान्म् (?) उच्यते" इत्य् अर्थलोपेन । अपरे त्य् आहुः- अत्र यदेति कल्पिष्यते । एतेन यावज्जीवहोमश्रुतेर् अविरोधः शुद्धो भविष्यति ।
 </details>
 
+<details><summary>भारुचिः (En - GPT 6.2 Sol.)</summary>
+
+Here a different eligibility for the rites together with another woman is stated, not an exception subsidiary to a different eligibility based on his dependence [the phrase is uncertain]. But when he is incapable of procreation or performance of rites, then because of the absence of a companion he may be eligible for the condition of a forest-dweller or renunciation, on account of conflict of the rules. Accordingly there is the Śruti जरया ह वा एतस्मान् मुच्यते, “indeed, by old age he is released from this” [mucyate conjecturally restored], because the purpose is lost. Others say that the condition “when” is to be supplied here. By this, the absence of conflict with the Śruti enjoining offerings throughout life will become clear.
+</details>
+
 <details><summary>सर्वज्ञानारायणः (मन्वर्थनिबन्धः)</summary>
 
 अन्त्यकर्मण्यौर्ध्वदेहिकेकर्मणि । पुनराधानमेव चेत्याहिताग्निर्नानग्नस्तिष्ठेदित्यर्थः ।

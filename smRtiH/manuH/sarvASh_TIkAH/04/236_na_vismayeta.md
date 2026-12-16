@@ -59,6 +59,11 @@ See Comparative notes for [Verse 4.234].
 **वदेद् इष्ट्वा च** ज्योतिष्टोमादिभिर् यज्ञैर् **नानृतम्** इत्य् अस्य विशेषार्थः पुनर् आरम्भः । तथा च प्रायश्चित्तान्यत्वसिद्धिर् अत्र विज्ञेया । स्नातकव्रतलोपस्य प्रायश्चित्तासिद्धिः । अस्य व्यतिक्रमे निन्दार्थवादः ।
 </details>
 
+<details><summary>भारुचिः (En - GPT 6.2 Sol.)</summary>
+
+“Having sacrificed with the Jyotiṣṭoma and other sacrifices, he should not speak a falsehood”: the undertaking again is for the purpose of specifying [this case]. Accordingly a distinct expiation is to be understood here. [The clause on the expiation for lapse of a snātaka's vow is uncertain.] The following explanatory statement censures the transgression of this.
+</details>
+
 <details><summary>सर्वज्ञानारायणः (मन्वर्थनिबन्धः)</summary>
 
 नविस्मयेतअभिमानंन कुर्यात् । इष्ट्वा सोमयागंकृत्वा नानृतंवदेत् । आर्तोप्यतिपीडितोपि अपवदेत् निन्देत् ।

@@ -50,3 +50,8 @@ See Comparative notes for [Verse 10.77].
 
 वृत्तिकर्मप्रति[षेधो वैश्या]नाम् । इज्यादीनां पूर्ववद् इहाप्य् अप्रतिषेधो विज्ञेयः । तथा च तानि वक्ष्यति ॥ १०.७८ ॥
 </details>
+
+<details><summary>भारुचिः (En - GPT 6.2 Sol.)</summary>
+
+This is the prohibition of the acts of livelihood for Vaiśyas. As before, absence of prohibition of sacrificing and the like is to be understood here also. And he will state them.
+</details>

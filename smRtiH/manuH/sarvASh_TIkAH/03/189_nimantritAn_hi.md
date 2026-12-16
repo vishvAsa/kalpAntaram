@@ -60,6 +60,11 @@ should keep pure.
 अनतिक्रमस्तुत्यर्थः श्लोकः ।
 </details>
 
+<details><summary>भारुचिः (En - GPT 6.2 Sol.)</summary>
+
+The verse praises observance without transgression.
+</details>
+
 <details><summary>सर्वज्ञानारायणः (मन्वर्थनिबन्धः)</summary>
 
 निमन्त्रितान् । हीत्युक्तविधिशेषः । उपनिष्ठन्ति तिष्ठत्सु तत्समीपे तिष्ठन्ति । अनुगच्छन्ति निमन्त्रितेन साकम् ।

@@ -65,3 +65,8 @@ See Comparative notes for [Verse 9.204].
 
 अर्थात् कामस्य दानम् अनुजानाति ॥ ९.२०८ ॥
 </details>
+
+<details><summary>भारुचिः (En - GPT 6.2 Sol.)</summary>
+
+By implication he permits giving by one who wishes to give.
+</details>

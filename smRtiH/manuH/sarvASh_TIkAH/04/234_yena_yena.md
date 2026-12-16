@@ -75,6 +75,11 @@ best to do his duty.’
 श्रद्धास्तुतिप्रकरणे हीमम् अपि दृष्टं "दानधर्मं निषेवेत नित्यम् ऐष्टिकपौर्तिकम् परितुष्टेन भावेन" (म्ध् ४.२२७) इति यतो अस्य प्रभावप्रसादस्य श्रद्धाकार्यस्य श्राद्धाख्यस्य वा स्तुत्यर्थम् इदं प्रक्रियते । तद् अनुष्ठाय दानकाले **येन भावेनेत्य्** एवमादिभावं श्रद्धापूर्वं प्रतिगहीतृपूजार्थः चित्तप्रसादो न तु श्रद्धैव वा प्रतिग्रहीतृपूजार्थाभावः । तस्याश् चाधममध्यमोत्तमत्वात् तदनुरूपफलसम्बन्धेनेयं स्तुतिः । <u>अपरे</u> तु सत्त्वरजस्तमःसम्बन्धेनेदं सन्नयन्ति । एवं च सति अन्तःकरणसाधनं कर्मप्रधानकर्मबाह्यादेर् द्रव्योपसर्जनम् इत्य् उक्तं भवति । तथा च सत्य् अयं वाक्यार्थः । परया श्रद्धया चित्तं देयं येन ।
 </details>
 
+<details><summary>भारुचिः (En - GPT 6.2 Sol.)</summary>
+
+In the section on the praise of faith this too is observed: “he should constantly practice the dharma of giving in connection with iṣṭa and pūrta, with a satisfied disposition” (4.227). Thus this is undertaken to praise this purity of disposition, which is an effect of faith or is itself known as faith. Having performed that [dharma], at the time of giving, the disposition spoken of as “with whatever disposition,” and so forth, is clarity of mind preceded by faith, for the purpose of honoring the receiver of the gift; or faith itself is the disposition for honoring the receiver. Since it is of inferior, middling or superior degree, this praise connects it with a corresponding result. Others construe this in connection with sattva, rajas and tamas. Thus it is stated that the inner instrument is the means of the act, and that the material object and other external accessories are subordinate to that principal act. Thus the meaning of the sentence is that one should give with the mind possessed of the highest faith, because:
+</details>
+
 <details><summary>सर्वज्ञानारायणः (मन्वर्थनिबन्धः)</summary>
 
 येनयेन भावेन सात्त्विकराजसादिना तेन भावेन तादृक्भावयोग्येन देवादिदेहेन प्रतिपूजितस्तत्तल्लोके ।

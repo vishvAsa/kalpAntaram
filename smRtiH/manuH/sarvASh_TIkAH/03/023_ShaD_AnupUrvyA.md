@@ -113,6 +113,11 @@ as authorised by the Father; the remaining (which are unrighteous) may be author
 इयं च ऋत्विका(ज्वर्था) स्मृतिः । तेषाम् अपि षण्णाम् ।
 </details>
 
+<details><summary>भारुचिः (En - GPT 6.2 Sol.)</summary>
+
+This is a Smṛti for [a particular purpose; the expression ṛtvikā(jvarthā) is corrupt]. Of those six also:
+</details>
+
 <details><summary>सर्वज्ञानारायणः (मन्वर्थनिबन्धः)</summary>
 
 धर्म्याः धर्मादनपेताः । गुणदोषौविवाहमात्रेण प्रसूतिंविनापि तच्च प्रशस्तत्वाप्रशस्तवांभिधानार्थमभिहितमिति विशेषतोनोक्तम् । प्रसवे सन्ततौ ।

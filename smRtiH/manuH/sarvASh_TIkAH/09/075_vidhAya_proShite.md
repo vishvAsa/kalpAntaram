@@ -61,3 +61,8 @@ See Comparative notes for [Verse 9.74].
 
 एतस्याम् अवस्थायाम् अगर्हितशिल्पजीवनम् अभ्यनुज्ञायते तस्या जालिकादिकरणम् । एतेन विधवाया अजातपुत्राया वृत्त्युपायो व्याख्यातः । **गर्हितं** च वस्त्रनिर्णेजनादि । प्रवासप्रयोजनविशेषेण तदाजीवनापेक्षया कालविकल्पम् इदानीं दर्शयति ॥ ९.७५ ॥
 </details>
+
+<details><summary>भारुचिः (En - GPT 6.2 Sol.)</summary>
+
+In this condition subsistence by an uncensured craft is permitted to her, such as making nets and the like. By this the means of livelihood of a widow who has not borne a son is explained. Censured work includes washing garments and the like. Now, with reference to her means of livelihood, he shows the alternatives of time according to the particular purpose of the journey abroad.
+</details>

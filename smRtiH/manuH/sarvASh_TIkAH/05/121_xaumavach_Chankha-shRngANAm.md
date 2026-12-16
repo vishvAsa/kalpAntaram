@@ -80,6 +80,11 @@ fire and sun’s rays; they are not defiled by the touch of semen or of a dead b
 **तृणादीनां** संहतानां प्रोक्षणसिद्धम् उत्तरविवक्षार्थः पुनर् आरम्भः । **मार्जनोपाञ्जनेन** प्रथमप्रवेशोपघाते च क्वचित् पुनःपाकश् चैष उपघातापेक्षः अत्यन्तोपहतानाम् अपुनस्त्यागे ऽनुपहतानां **प्रोक्षणम्** ।
 </details>
 
+<details><summary>भारुचिः (En - GPT 6.2 Sol.)</summary>
+
+Even though the conch has the general character of [an object born of water; reading uncertain], because of this particular prescription, this rule alone should apply; the earlier rule does not apply in this case.
+</details>
+
 <details><summary>सर्वज्ञानारायणः (मन्वर्थनिबन्धः)</summary>
 
 क्षौमवद्गौरसर्षपकल्कसहितजलैः शङ्खशृङ्गाणां सलेपबहूपघाते । अस्थिमयस्य हस्त्या दिदन्तमयस्य क्षौमवदेव गोमूत्रोदकाभ्यां प्रोक्षणेन ।

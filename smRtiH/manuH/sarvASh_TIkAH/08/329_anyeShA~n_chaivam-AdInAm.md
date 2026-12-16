@@ -115,3 +115,8 @@ animals, clothes and such things, or large objects, the fine shall be not less t
 
 अथोक्तानां द्रव्याणां मूल्याद् द्विगुणो दमश् चतुर्भिः श्लोकैर् उच्यते । सूत्रादिश्लोकगणे चात्र यद् भस्मनो मृदश् च ग्रहणं तत्सर्वप्रदर्शनार्थं विज्ञयते । तथा च निगमयति "अन्येषां चैवमादीनाम्" इति ॥ ८.३२५–२८ ॥
 </details>
+
+<details><summary>भारुचिः (En - GPT 6.2 Sol.)</summary>
+
+Now the fine of twice the value of the articles stated is declared in four verses. In this group of verses beginning with thread, the mention of ashes and earth is to be understood as illustrative of all such things. Accordingly he concludes with “and others of this kind.”
+</details>

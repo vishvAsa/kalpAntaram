@@ -69,3 +69,8 @@ This verse is quoted in *Vīramitrodaya* (Rājanīti, p. 413).
 
 सर्वपरित्यागेनाप्य् **आत्मा सततं रक्ष्य** इति । येन शक्यो ऽप्य् अयं धर्मविरुद्धम् अपि दारपरित्यागं कृत्वा भूयो राजत्वम् आपन्नो महद्धर्मानुष्ठानं कर्तुम् । अस्य दारोद्वाहेनर्ते तु राज्ञो नान्यस्य दारपरित्यागेनात्मसंरक्षणं कर्तुं युक्तम् । परित्यज्य हि दारान् किम् अन्यद् असौ करिष्यति सत्कर्म येनात्मानं पापयिष्यति लोकसंक्रोशं वा विधास्यति । तथा चोक्तम् "लोकसंक्रुष्टम् एव च" इति । आहितविज्ञानेन विन[ष्टधनेनापि धर्म् ऽस्तीत्य् उ]पासनादिभिर् अनेन, न राजधर्मोपदेशमात्रेण ॥ ७.२१३ ॥
 </details>
+
+<details><summary>भारुचिः (En - GPT 6.2 Sol.)</summary>
+
+One should always protect oneself even by abandoning everything. For this man, even having performed the abandonment of his wife, though contrary to dharma, and again obtained kingship, is capable of performing great dharma. Except in the case of this king, [the clause referring to marriage is uncertain], it is not appropriate for any other man to protect himself by abandoning his wife. For having abandoned his wife, what other good deed will he perform whereby he will benefit himself [uncertain reading], or will he not bring about the reproach of the world? Accordingly it has been said, लोकसंक्रुष्टम् एव च — “And that which is reproached by the world.” For one whose knowledge has been cultivated, even with wealth destroyed, there is dharma through worship and the like; this is not merely an instruction concerning royal duties [the final portion is corrupt and partly restored].
+</details>

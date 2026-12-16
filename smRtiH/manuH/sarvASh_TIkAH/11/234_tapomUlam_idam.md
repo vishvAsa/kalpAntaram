@@ -52,3 +52,8 @@ to do,—all that may be accomplished by devotion.’
 
 देवस्य तावत् सुखस्याणिमादेः, मानुषस्य च शब्दाद्युपभोगस्य, गन्धर्वविध्याधरादिसुखस्य च **तप** एवेत्य् अवस्था कारणम् ॥ ११.२३२ ॥
 </details>
+
+<details><summary>भारुचिः (En - GPT 6.2 Sol.)</summary>
+
+For divine happiness, such as the power of becoming minute, for human happiness, such as the enjoyment of sound and the other objects, and for the happiness of Gandharvas, Vidyādharas and the like, austerity alone is the cause in each stage.
+</details>

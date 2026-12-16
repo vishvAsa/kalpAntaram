@@ -106,3 +106,8 @@ See Comparative notes for [Verse 8.362].
 
 **रह** इति चैतद् विशेषणं सर्वशेषम् ॥ ८.३६२ ॥
 </details>
+
+<details><summary>भारुचिः (En - GPT 6.2 Sol.)</summary>
+
+The qualification “in private” is a supplement to all these.
+</details>

@@ -81,6 +81,11 @@ articles in good array, to maintain saving habits, to be careful with her domest
 पारीणह्यम् आसनशयनोपधानास्त्रणादि "पत्नी हि पारीणह्यस्येशे" इति श्रुतेः ॥ ९.११ ॥
 </details>
 
+<details><summary>भारुचिः (En - GPT 6.2 Sol.)</summary>
+
+Pārīṇahya means seats, beds, pillows, coverings and the like, because of the Śruti, पत्नी हि पारीणह्यस्येशे (for the wife rules over the household equipment).
+</details>
+
 <details><summary>मानवार्यभाष्यम्</summary>
 
 पदा०-( बालया,वा,युवत्या,वा, वृद्ध्या, वा, अपि, योषिता) अपि, कार्यं) कोई भी कार्य (स्वातन्त्र्येण,न, कर्त्तव्यं) स्वतन्त्रता पूर्वक न करे ॥

@@ -52,3 +52,8 @@ This verse is quoted in *Vivādaratnākara* (p. 642), which explains ‘*dāśa*
 
 निगदव्याख्यातः श्लोकः ॥ ८.४०७ ॥
 </details>
+
+<details><summary>भारुचिः (En - GPT 6.2 Sol.)</summary>
+
+The verse is explained by its very wording. [The commentary numbers this 8.407.]
+</details>

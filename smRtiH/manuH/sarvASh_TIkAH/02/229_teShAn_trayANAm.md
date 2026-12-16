@@ -70,6 +70,11 @@ nothing until permitted by them.’
 स्मृतिमात्रम् एतन् न त्व् अन्यधर्माचारप्रतिषेधः, तदुपदेशसामर्थ्यात् । यतश् चैतति –
 </details>
 
+<details><summary>भारुचिः (En - GPT 6.2 Sol.)</summary>
+
+This is merely a statement of Smṛti [in praise of service], not a prohibition of the practice of another dharma, because of the force of the scriptural teaching of such duties. And because this is so:
+</details>
+
 <details><summary>सर्वज्ञानारायणः (मन्वर्थनिबन्धः)</summary>
 
 यतस्तच्छुश्रूषया परंतपतस्तेषांशुश्रूषाया असंभवएव तैरनुज्ञातोन्वंधर्मंकुर्यात् ।

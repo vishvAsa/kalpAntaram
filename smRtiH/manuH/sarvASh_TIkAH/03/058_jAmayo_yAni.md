@@ -53,6 +53,17 @@ down by malignant spirits; such houses neither shine nor prosper; and they are d
 तद् असंस्कारवर्धनेन ।
 </details>
 
+<details><summary>भारुचिः (En - GPT 6.2 Sol.)</summary>
+
+That is, not honoured by their father-in-law and kinsmen,
+
+तानि कृत्याहतानीव विनश्यन्ति समन्ततः ॥ ३.५८ ॥
+
+perish altogether as if struck down by a destructive magical rite.
+
+Through increase of the lack of proper care for them [wording uncertain].
+</details>
+
 <details><summary>सर्वज्ञानारायणः (मन्वर्थनिबन्धः)</summary>
 
 गेहानि स्थानानि ।

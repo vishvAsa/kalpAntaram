@@ -68,3 +68,8 @@ begetter.”—They quote also the following—“Having considered myself forme
 
 पौनर्भवशौद्रौ द्वौ परित्यज्य नव पुत्रा **अन्यबीजजाः** उच्यन्ते । तेषाम् औरसेनानिरस्तानां बीजिनां सति संभवे भागित्व[म् । येषां तु] बीजी न ज्ञायेत यथा गूढोत्पन्नकानीनसहोढानां तेषाम् उभयत्राभागित्वे केवलं प्रजीवनमात्रम् एभ्यो दीयते, तच् चानृशंसावचनात् सर्वेषाम् [अभ्यनु]ज्ञातम् । औरसप्रशंसार्थो ऽयं श्लोकः इत्य् अपरे, येन किंचिद् अपि न विधीयते प्रतिषिध्यते वा । अथ वा प्रतिनिध्[एः प्रध्]आनासमानकार्यत्वप्रदर्शनार्थो ऽयं श्लोकः ॥ ९.१८१ ॥
 </details>
+
+<details><summary>भारुचिः (En - GPT 6.2 Sol.)</summary>
+
+Leaving aside the two, the son of a remarried woman and the son of a Śūdra woman, nine sons are said to be born of another's seed. Of these, those not displaced by a bodily son share in the property of the seed-givers when possible. But in the case of those whose seed-giver is not known, such as the secretly born, the maiden's son and the son taken with his mother in marriage, when they have no share in either place, mere subsistence is given to them; and that is permitted for all by the statement concerning compassion. Others say that this verse is for praising the bodily son, by which nothing whatever is prescribed or prohibited. Or the verse is for showing that a substitute does not perform a function equal to the principal.
+</details>

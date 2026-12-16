@@ -139,6 +139,16 @@ who has died through weapons should be performed on the fourteenth day of the Ma
 इति वचनात् । पूर्वाह्णप्राप्तिर् अस्ति श्राद्धे । <u>ननु</u> चेदम् अप्रसिद्धोदाहरणम् । "यथा चैवापरः पक्षः पूर्वपक्षाद् विशिष्यते" [म्ध् ३.२७८] इति शुक्लपक्षात् कृष्ण इति तथेतरा इति नेदम् अस्य प्रापकं कृष्णपक्षसन्निधाव् अस्योपदेशाच् छुक्लपक्षप्रसिद्धिर् नास्मात् । एवं तर्ह्य् अग्रन्थस्मरणानुवादे (?) ऽयम् अस्य दृष्टान्तार्थः । अथैतस्माद् एवोभयसिद्धिः सामर्थ्याद् विज्ञायते । गौतमीये च सग्रन्थकम् एवेदं स्मरणं द्रष्टव्यम् । दशब्राह्मणसन्निधाने वेत्य् एवं च । तदपेक्षम् इदं भविष्यति ।
 </details>
 
+<details><summary>भारुचिः (En - GPT 6.2 Sol.)</summary>
+
+When the sacrificer has the ability, the instruction regarding the special days beginning with the tenth, as compared to the earlier lunar days, serves to obtain a particular merit from the offering. From the statement:
+
+यथा चैवापरः पक्षः पूर्वपक्षाद् विशिष्यते ।  
+तथा श्राद्धस्य पूर्वाह्णाद् अपराह्णो विशिष्यते ॥
+
+“Just as the latter fortnight surpasses the former, so the afternoon surpasses the forenoon for śrāddha” (3.278), the possibility of performing a śrāddha in the forenoon is established. Objection: this is an illustration of something not established. “Just as the latter fortnight surpasses the former” means the dark fortnight as compared to the bright fortnight; but “not so the others” does not establish this, because the instruction occurs in the context of the dark fortnight and therefore the bright fortnight is not established by it. The answer is that this illustration refers back to a remembered rule not set down in the text. Or the establishment of both may be understood from the force of this statement itself. And in Gautama this remembered rule is to be understood as recorded in a text. Or when ten Brāhmaṇas are present; this statement will thus be dependent on that. [The last connection is uncertain.]
+</details>
+
 <details><summary>सर्वज्ञानारायणः (मन्वर्थनिबन्धः)</summary>
 
 अमावास्याश्राद्धमवश्यंपितृतृप्तिबाहुल्यार्थतायां तुष्णपक्षे दिनान्तरेऽपि कार्यं तत्रापि दशम्यादिदिनचतुष्टयमधिकफलमित्यर्थः । चतुर्दशीवर्जनमशस्त्रहतानां । यथाचेति विशिष्यतैति वचनात् । अपरपक्षेऽ पराण्हेचा संभवे पूर्वपक्षे पूर्वाह्णे च कार्यमिति लभ्यते ।

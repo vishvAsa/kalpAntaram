@@ -53,3 +53,8 @@ are Brāhmaṇas who recite the Veda at the first and the last parts of the nigh
 
 श्रोत्रियस्याधिकक्षेमप्रयोजनार्थास् त्रयः श्लोकाः ॥ ७.१३४–३६ ॥
 </details>
+
+<details><summary>भारुचिः (En - GPT 6.2 Sol.)</summary>
+
+The three verses are intended to provide for the greater security and welfare of the Śrotriya.
+</details>

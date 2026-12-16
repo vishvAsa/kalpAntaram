@@ -50,6 +50,11 @@ live separate from her father, mother, son, brother, father-in-law, mother-in-la
 अयं चापरस् तद्धर्मः –
 </details>
 
+<details><summary>भारुचिः (En - GPT 6.2 Sol.)</summary>
+
+And the following is another duty of hers.
+</details>
+
 <details><summary>सर्वज्ञानारायणः (मन्वर्थनिबन्धः)</summary>
 
 गर्ह्यंकुर्यात् व्यभिचारेण उभे कुले पितुर्भर्तुश्च ।

@@ -60,3 +60,8 @@ by fasting for three days and reciting the *Puruṣa-hymn* and, at the same time
 
 मासीति वर्तते सकृद् इति च । "हविष्पान्तम्" इत्य् एकोनविंशर्चम् । "न तम् अंहो न दुरितम्" इत्य् अष्टर्चम् । "इति वा इतिमे मनः" इति द्वादशर्चम् "सहस्रशीर्षा पुरुषः" इति पौरुषं सूक्तं षोडशर्चम् ॥ ११.२४८ ॥
 </details>
+
+<details><summary>भारुचिः (En - GPT 6.2 Sol.)</summary>
+
+“For a month” continues to apply, and so does “once.” Haviṣpāntam is the hymn of nineteen verses; न तम् अंहो न दुरितम् (“Neither distress nor evil [reaches] him”) is of eight verses; इति वा इति मे मनः (“Thus, indeed, is my mind”) is of twelve verses; and the Puruṣa hymn beginning सहस्रशीर्षा पुरुषः (“The Puruṣa has a thousand heads”) is of sixteen verses.
+</details>

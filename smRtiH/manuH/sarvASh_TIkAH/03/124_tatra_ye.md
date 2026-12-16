@@ -66,6 +66,11 @@ This verse is quoted in *Hemādri* (Śrāddha, p. 377).
 उपन्यासार्थः श्लोकः ।
 </details>
 
+<details><summary>भारुचिः (En - GPT 6.2 Sol.)</summary>
+
+The verse serves as an introduction.
+</details>
+
 <details><summary>सर्वज्ञानारायणः (मन्वर्थनिबन्धः)</summary>
 
 द्विजसत्तमाइति भृगुणा मुनीनांसंबोधनम् । प्रयत्नतैति क्वचित्पाठः । द्विजोत्तमाः । द्विजेषूत्तमवर्णाब्राह्मणाइति यावत् ।

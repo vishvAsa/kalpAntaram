@@ -57,3 +57,8 @@ councillors against the laws, there justice is slain by injustice. If the king h
 
 **धर्म** इति] तस्य वेधो ऽन्यथादर्शनम् । तत्फलं तु धर्मव्यवस्थाभङ्गहेतोर् अधिकृतब्राह्मणस्येदम् उच्यते । **शल्यं चास्य न कृन्तन्ति विद्धास् तत्र सभासदः**- शल्यम् इव शल्यप्रतिष्ठाहेतुत्वात् अस्य [यदि] न कृन्तन्त्य् एते पुन[ः] सभासदः विद्धाः सन्तः प्राग् एव । यतश् चैतद् एवम् अतो ऽसम्यक् प्रवर्तमानो राजा प्रकृतो वा ब्राह्मणस् सभ्यैर् नानुमन्तव्यः, व्यतिक्रमाद् धर्मवेधभयात् ॥ ८.१२ ॥
 </details>
+
+<details><summary>भारुचिः (En - GPT 6.2 Sol.)</summary>
+
+The wounding of dharma is judging otherwise than it truly is. Its result is stated here with reference to the appointed Brāhmaṇa, who causes the disruption of the established order of dharma. “And they do not cut out its thorn, the members of that assembly are wounded”: it is like a thorn because it causes the infliction of pain. If they do not cut it out, these members of the assembly themselves are already wounded. Since this is so, neither the king nor the appointed Brāhmaṇa, when acting improperly, should be acquiesced in by the assessors, for fear of wounding dharma through transgression.
+</details>

@@ -70,6 +70,11 @@ eat only such fruits as ripen in their own time; or he may use stone for breakin
 अग्निपक्वभुक् कालपक्वभुग् अश्मकुत्तभुग् इत्य् एते दन्तोलूखलिकाः ॥ ६.१७ ॥
 </details>
 
+<details><summary>भारुचिः (En - GPT 6.2 Sol.)</summary>
+
+The eater of food cooked by fire, the eater of food ripened by time, and the eater of food crushed with stones: these are [distinguished from] those whose teeth serve as a mortar [the wording appears to lack the distinction].
+</details>
+
 <details><summary>सर्वज्ञानारायणः (मन्वर्थनिबन्धः)</summary>
 
 कालपक्कं परिणामपक्कं । अश्मकुट्टोऽश्मन्यश्मना तुषमोक्षंकृत्वाऽश्नन् । दन्तोलूखलिकः स्वदन्तैरेव तुषमोक्षंकृत्वा भुञ्जानः । अत्रचान्यतरस्यैव परिग्रहः कार्यः तत्राप्युत्तरोत्तरस्य श्रेष्ठत्वमितिक्रमोत्किफलम् ।

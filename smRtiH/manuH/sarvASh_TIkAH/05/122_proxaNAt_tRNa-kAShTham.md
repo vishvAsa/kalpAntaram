@@ -128,6 +128,11 @@ purified by smearing; if he dwells in it, then it should be burnt or demolished.
 > संस्पृष्टं नैव शुध्येत पुनःपाकेन मृन्मयम् ॥ इति ॥ ५.१२२ ॥
 </details>
 
+<details><summary>भारुचिः (En - GPT 6.2 Sol.)</summary>
+
+The sprinkling of compact things such as grass is already established. The statement is undertaken again with the intention of teaching the subsequent matters. Sweeping and plastering are for first entering a house and in certain cases of defilement. And this firing again depends upon defilement; for those severely defiled, unless they have to be discarded, [there is firing again], and for those not defiled, sprinkling.
+</details>
+
 <details><summary>सर्वज्ञानारायणः (मन्वर्थनिबन्धः)</summary>
 
 तृणानि काष्ठानि बहूनि पलालस्य तृणत्वेपि पृथग्ग्रहणं तल्लुग्नधान्यानामपि तावन्मात्रेण शुद्धिरित्येतदर्थम् । मार्जनम् संमार्जन्या मृद्भागकाष्ठभागयोः । उपाञ्जनं सजातीयेन लेपोभूमिकुड्यभागयोः । पुनः पाकेन चाण्डालादिमद्यादिस्पर्शव्यतिरिक्तलेपोपघाते मृन्मयं स्थाल्यादि ।

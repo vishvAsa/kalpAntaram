@@ -115,6 +115,11 @@ or death should occur, the Brāhmaṇa shall remain impure till the expiry of th
 इदम् अप्य् अयुक्तं स्मृत्यन्तराद् व्याकरणीयम् । न सूतकं दशाहे समानजातीयम् असमानजातीयं चोपनिपतितं मरणदशाहे वा । किं तर्हि । समानजातीयम् एवैतन् निर्दिश्यते । तथा च गौतमः- "तच् चेद् अन्तः पुनर् आपतेच् छेषेण शुध्येरन्" (ग्ध् १४.६) इति । तद्ग्रहणे ऽधिकृतापेक्षम् अत्र व्याकरणीयम् । अन्ये तूभयम् उभयत्र व्याख्यां नयन्ति (?) शङ्खवचनाद् "अथ चेद् अन्तरा जायेत म्रियेत वा" इति ।
 </details>
 
+<details><summary>भारुचिः (En - GPT 6.2 Sol.)</summary>
+
+This too, if not appropriately understood, is to be explained on the basis of other Smṛti. The reference is not to an impurity of a different kind, such as birth occurring within the ten days of death, or the converse; rather, only one of the same kind is specified. Accordingly Gautama says, तच् चेद् अन्तः पुनर् आपतेच् छेषेण शुध्येरन्, “If that should occur again within the period, they become pure by the remainder” (Gautama Dharmasūtra 14.6). The reference of “that” is here to be explained in relation to the subject of the section. Others interpret both in both circumstances, because of the statement of Śaṅkha, अथ चेद् अन्तरा जायेत म्रियेत वा, “Now if in the meantime one should be born or die.”
+</details>
+
 <details><summary>सर्वज्ञानारायणः (मन्वर्थनिबन्धः)</summary>
 
 अन्तर्दशाहे पुनर्मरणमेकं दशाहाशौचमध्ये तादृङ्मरणानन्तरं पुनर्जन्मंतु तादृग्जनने जननान्तरं तयदि पूर्वाशौचदशमदिनात्प्राक्पतेत्तदा यावत्पूर्वाशौचमनिर्दशमनतीतं तावदेवाशुचिः । पुनर्मरणं पुनर्जन्मचपुन र्मरणजन्मनी । अत्रापिदशाहपदंसम्पूर्णाशौचोपलक्षणं तेन क्षत्रियादीनामपिस्वस्वाशौचमादायाऐवमेव व्यवस्था । किंचात्र सर्वत्र विष्णुवादिस्मृतिदर्शनात्पूर्वाशौचशेषदिनआशौचान्तरपाते दशाहोर्ध्वमपि दिनद्वयमाशौचं तद्विवसीयाष्टमयामे त्वाशौचान्तरपाते दिनत्रयमिति प्रपञ्चितंचैतच्छुद्धिदीपिकायाम् विस्तरभयान्नात्र लिख्यते ।

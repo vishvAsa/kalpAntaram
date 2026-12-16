@@ -69,3 +69,8 @@ may inherit his property, by the desire of his father; on the death of the fathe
 
 शूद्रं प्रति पितुर् अनुज्ञावचनाद् ब्राह्मणादीनां स्नेहाद् रागाद् वा दायं प्रत्य् अनुज्ञानं नास्ति ॥ ९.१७९ ॥
 </details>
+
+<details><summary>भारुचिः (En - GPT 6.2 Sol.)</summary>
+
+Because there is the statement of permission of the father with regard to the Śūdra, there is no permission for Brahmins and the rest to give a share in inheritance out of affection or attachment.
+</details>

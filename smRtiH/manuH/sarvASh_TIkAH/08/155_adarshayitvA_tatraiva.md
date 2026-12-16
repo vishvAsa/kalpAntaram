@@ -88,3 +88,8 @@ See Comparative notes for [Verse 8.154].
 
 अशक्तस्य काकिणिम् अपि दातुं सह वृद्ध्या पुनः क्रिया ॥ ८.१५४ ॥
 </details>
+
+<details><summary>भारुचिः (En - GPT 6.2 Sol.)</summary>
+
+For one incapable of paying even a kākiṇī, there is renewal of the transaction together with the interest.
+</details>

@@ -63,6 +63,11 @@ free, he should request the teacher with the words, *Teach*,
 अयम् अध्ययनकाले ऽन्यदा च गुरुसन्निधौ विधिः । अयं चान्यस् तत्कालः (?) ।
 </details>
 
+<details><summary>भारुचिः (En - GPT 6.2 Sol.)</summary>
+
+This rule applies at the time of study and at other times in the presence of the teacher. The following is another rule for that occasion [uncertain]:
+</details>
+
 <details><summary>सर्वज्ञानारायणः (मन्वर्थनिबन्धः)</summary>
 
 शरीरनियमोवृथा चेष्टा बुद्धीन्द्रियाणिपञ्च मनश्चनियम्य स्वस्वविषयव्यावृत्तानि कृत्वा गुरुसमीपावस्थाने सर्वदैतद्विधेयं विशेषतःस्वाध्यायकाले ।

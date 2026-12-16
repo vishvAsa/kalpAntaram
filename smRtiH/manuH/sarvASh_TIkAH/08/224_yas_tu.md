@@ -58,3 +58,8 @@ secret blemish, without making the blemish known, the King shall visit him with 
 
 धर्मप्रजानिरोधिना रोगेण गृहीता स्पृष्टमैथुना वा दोषवती । ताम् **अनाख्याय दोषवतीं** प्रयच्छतो दण्डः, "नोन्मत्ताया" इति पूर्वोक्तश्लोकेनैव गतार्थो, यतः वयम् अत्र नाधीयामहे । अथ वानुवादपक्षः केनचित् कारणेन तस्यास्य च शक्यते दर्शयितुम्, यतो युक्तम् अध्ययनम् [इहापि ॥ ८.२२३ ॥
 </details>
+
+<details><summary>भारुचिः (En - GPT 6.2 Sol.)</summary>
+
+A maiden with a defect is one seized by a disease obstructing dharma or offspring, or one who has experienced intercourse. The punishment of one who gives a maiden having a defect without declaring it has already been conveyed by the earlier verse, “not in the case of one who is insane” (8.204). Therefore we do not recite it here. Alternatively, for some reason it is possible to demonstrate that this verse and that one have the relation of repetition [with an additional purpose], so that its recitation here also is appropriate.
+</details>

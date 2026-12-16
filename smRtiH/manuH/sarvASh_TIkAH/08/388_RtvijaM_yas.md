@@ -89,3 +89,8 @@ seq.\]]
 
 ऋज्वर्थः श्लोकः ॥ ८.३८६ ॥
 </details>
+
+<details><summary>भारुचिः (En - GPT 6.2 Sol.)</summary>
+
+The meaning of the verse is straightforward.
+</details>

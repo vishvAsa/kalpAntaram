@@ -177,6 +177,11 @@ Evening Prayers, while the sun is still visible, he should go on repeating the G
 वक्ष्यमाणसन्ध्योपासनानुवादः प्राक्कृतविधिस्तुत्यर्थः । तद् उक्तम् "**वेदविद् विप्रो वेदपुण्येन युज्यते**" इति । वेदत्रयनिष्कर्षम् (?) । इदम् एव यो वेद स **वेदविद्** अत्रोच्यते, प्रकरणसामर्थ्यात् । "**वेदपुण्येन युज्यते**" इति वेदत्रयाध्ययनेन वेदं पुण्येनेति एतत्(?) । एवं च नायं सन्ध्योपासनविधिः । तथा हि । प्रकृतार्थोपरोधः स्यात् । अप्रकरणप्रक्रिया च न युक्ता, प्रकरणोपरोधात् (?) तत्सधर्मकं तदुपरिष्टाद् वक्ष्यते । पुनश् च तत्स्मृतेर् एवोच्यते ।
 </details>
 
+<details><summary>भारुचिः (En - GPT 6.2 Sol.)</summary>
+
+This is a restatement of the worship at the twilights which is to be taught later, for the praise of the injunction already given. It is said, “वेदविद्विप्रो वेदपुण्येन युज्यते” — “A Brāhmaṇa who knows the Veda becomes endowed with the merit of the Veda.” It is the very man who knows this essence of the three Vedas who is here called a knower of the Veda, by the force of the context. “Becomes endowed with the merit of the Veda” means with the merit derived from study of the three Vedas [wording uncertain]. Thus this is not an injunction of worship at the twilights. For otherwise the matter under discussion would be interrupted, and the introduction of a subject foreign to the context is improper. Later he will set forth that worship together with its rules. Once more, a matter already taught in Smṛti is stated here.
+</details>
+
 <details><summary>सर्वज्ञानारायणः (मन्वर्थनिबन्धः)</summary>
 
 प्रसंगादन्यदप्येतैः कार्यमाह एतदिति । वेदविदिति वेदाध्ययनवान् ननु गायत्रीमात्रसारोपीति श्रुतिदर्शनादनधीत वेदोपि वेदपुण्येन कृत्स्नवेदाध्ययनफलेन ।

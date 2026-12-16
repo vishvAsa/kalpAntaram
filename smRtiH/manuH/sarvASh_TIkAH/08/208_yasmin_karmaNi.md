@@ -83,3 +83,8 @@ It is quoted in *Kṛtyakalapataru* (90a), which explains ‘*pratyaṃśadakṣ
 
 प्रत्यङ्गदक्षिणाः सर्वदा संशय्यन्ते । किम् अमीषाम् ऋत्विजां प्रतिग्रहनियमश् चातुर्विद्यविनियुक्तपादिकब्राह्मणवत्, उत पदार्थस्वरूपस्वाभाव्यात् तदर्थेनेति न्यायविकल्पो ऽनूद्यते । तादर्थ्यपक्षं चाश्रित्यैतद् अधुनोच्यते ॥ ८.२०७ ॥
 </details>
+
+<details><summary>भारुचिः (En - GPT 6.2 Sol.)</summary>
+
+Doubt always arises in regard to fees for individual subsidiary acts: is there a rule restricting acceptance to the particular priest, as with a Brāhmaṇa assigned a quarter-share on the basis of the four branches of learning, or, from the inherent nature of the object, are they for that particular purpose? The alternative of reasoning is reiterated. Now resorting to the view that they are for that purpose, the following is stated.
+</details>

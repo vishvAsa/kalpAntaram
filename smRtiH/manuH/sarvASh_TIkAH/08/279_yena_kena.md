@@ -98,3 +98,8 @@ Brāhmaṇa, that very limb of his shall be cut off; such shall be the atonement
 
 अयम् उक्तस्य विशेषप्रपञ्चस्य सामान्यनिर्देशः । श्रेष्ठं द्विजातिम्[आत्रम् इति] निदर्शनाच् च पूर्ववर्णस्य हिंसायाम् उत्तरेणाप्य् एतद् विज्ञेयम् । न केवलं शूद्रस्य पूर्वापराधे । अस्य सामान्यश्लोकस्य चत्वारो वक्ष्यमाणाः श्लोकाः प्रपञ्चाः ॥ ८.२७७–७८ ॥
 </details>
+
+<details><summary>भारुचिः (En - GPT 6.2 Sol.)</summary>
+
+This is a general statement of the particulars already stated. Since “one of superior standing,” namely a twice-born man in general, is illustrative, this should also be understood in the case of injury to one of a preceding varṇa by one of a succeeding varṇa, not merely in the case of a Śūdra's offence against a preceding varṇa. The four verses to be stated are an elaboration of this general verse.
+</details>

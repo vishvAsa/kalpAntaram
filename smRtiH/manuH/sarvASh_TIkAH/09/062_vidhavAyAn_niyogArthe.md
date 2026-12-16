@@ -47,3 +47,8 @@ See Comparative notes for [Verse 9.60].
 
 एतस्माच् च ज्येष्ठनियोगो विज्ञायते । तथा च परिभाषोक्ता- "ज्येष्ठो यवीयसो भार्याम्" इति । उभयोश् च देवरशब्देन ग्रहणं युक्तम् "देवराद् वा सपिण्डाद् वा" इत्य् अत्र । अस्य प्रतिषेधविधेर् अर्थवादः ॥ ९.६२ ॥
 </details>
+
+<details><summary>भारुचिः (En - GPT 6.2 Sol.)</summary>
+
+And from this appointment of the elder is understood. Accordingly the general rule was stated, “the elder, his younger brother's wife.” And the inclusion of both by the word devara in “from a brother-in-law or a sapiṇḍa” is proper. The explanatory statement of this prohibitory rule follows.
+</details>

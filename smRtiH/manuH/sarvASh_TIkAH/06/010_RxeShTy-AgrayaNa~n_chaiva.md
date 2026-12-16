@@ -53,6 +53,11 @@ pertaining to the two solstices;—and in *Parāśaramādhava* (Ācāra, p. 528)
 वैतानिकम् इति श्लोके स्मार्तानाम् एव प्रवृत्तिर् दर्शपौर्णमासादिशब्दे स्तुत्यर्थम् उच्यते । श्रौतानां तु नित्यानां चरुपुरोडाशादीनां व्रीह्यादिनियतत्वाद् असामर्थ्यस्मृतिर् व्रीह्यादिनिर्वर्तने ॥ ६.१० ॥
 </details>
 
+<details><summary>भारुचिः (En - GPT 6.2 Sol.)</summary>
+
+In the verse mentioning the extended sacrificial fires, it is only the rites taught in Smṛti that are to be undertaken; the terms denoting the new-moon and full-moon sacrifices and the like are used for the sake of praise. As for the obligatory Śrauta rites, since the caru, puroḍāśa and the like are restricted to rice and other specified grains, there is a Smṛti statement concerning inability to procure rice and the like [reading uncertain].
+</details>
+
 <details><summary>सर्वज्ञानारायणः (मन्वर्थनिबन्धः)</summary>
 
 ऋक्षेष्ट्योऽग्निर्व्वाकामयेतेत्यादितैत्तिरीयकेकृत्तिकादिनक्षत्रेष्टयआम्नाताः तुरायणं संवत्सरं सवनविधाइष्टीरित्यादिनापस्तम्बेनोक्तं । दक्षस्यायनं दाक्षायणयज्ञेन स्वर्गकामोयजेतेतितैत्तिरीयआम्नातम् । अत्र यद्यपि वन्यैरेवाकृष्टपच्यैर्नीवारादिभिःपुरोडाशादि तथापि दर्शादेघृतंविना दाक्षायणादीनांक्षीरंविनाऽसिद्धेर्गवामपि परिग्रहः ।

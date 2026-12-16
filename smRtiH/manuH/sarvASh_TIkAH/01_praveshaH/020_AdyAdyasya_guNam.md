@@ -85,6 +85,13 @@ succeeding and whatever it is and in whatever form and place, so many qualities 
 *अर्थनिवृत्तिम् उक्त्वा सञ्ज्ञादिवृत्तिम् इदानीम् आह* ।
 </details>
 
+<details><summary>भारुचिः (En - GPT 6.2 Sol.)</summary>
+
+The order intended here is not that of the elements beginning with earth. Rather it begins with space. For he will say “आकाशं जायते तस्मात्” — “From that space arises” (1.75; the source offers variant readings). Space is first; sound is its quality. Subsequent to it is air, whose quality is touch; it also possesses sound through association. Accordingly air has two qualities. In this manner each particular element, or entity constituted by an element, which completes a particular number in the sequence, second or third and so on, has that number of qualities: two, three, four or five. Thus, although the elements individually possess one quality, their acquisition of several qualities through association and the like is to be understood.
+
+Having described the production of things, he now describes the production of their names and the like.
+</details>
+
 <details><summary>सर्वज्ञानारायणः (मन्वर्थनिबन्धः)</summary>
 
 आद्याद्यस्येति । तेषामिति योग्यतया महान्ति भूतानीति प्रागुपक्रान्तानि महाभूतानि परामृशति । आकाशवायुतेजो जलक्षितिक्रमेणोत्पत्तेस्तत्क्रमेणाद्यस्याद्यस्य पूर्वस्य पूर्वस्य गुणंशब्दस्पर्शरूपरसगन्धान्यतमरूपं परःपर आप्नोति स्वगुणेन च युज्यत इत्यर्थः योयोयावतिथोयावत्पूरणः सतावद्गुणः प्रथमएक गुणोऽन्येः क्रमेण द्वयादिगुणा इत्यर्थः ।

@@ -56,3 +56,8 @@ equally;—or the eldest may have two shares,—and the rest one each.’
 
 एवं यथोक्तन्यायाविरोधेनोद्धृत्य शिष्टस्य समो विभागः ॥ ९.११६ ॥
 </details>
+
+<details><summary>भारुचिः (En - GPT 6.2 Sol.)</summary>
+
+Having taken it out in this manner without conflict with the rule stated, there is equal division of what remains.
+</details>

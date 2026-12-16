@@ -154,6 +154,11 @@ connections with outcasts becomes equal to him, either in five days, or ten days
 यानाशनासनैर् न **संवत्सरेण**, किं तर्हि सद्य एव । ऊर्ध्वं तस्मात् कालाद् अर्वाग् वा संवत्सराद् यानाशनासनमाग्रेणेति सामर्थ्याद् इदं वचनीयम् । अथ वास्यान्यो ऽर्थः स्मृत्यन्तराद् उच्यते । व्यवहितकल्पनया **संवत्सरेण पतति यानाशनासनात्** । **न तु याजनाध्यापनाद् यौनात्**, किं तर्हि एभिर् याजनादिभिः सद्यः पतति । स्मृत्यन्तरदर्शनात् । संपर्कसादृश्येन च पतनं कल्पयितव्यम् । तदीयं च तस्य प्रायश्चित्तम् । तथा च दर्शयति ॥ ११.१७८–१७९ ॥
 </details>
 
+<details><summary>भारुचिः (En - GPT 6.2 Sol.)</summary>
+
+By travelling, eating and sitting together not in a year, but immediately [or only after a longer time, see alternative below]. That is to be stated by implication whether it is beyond that time or less than a year by mere travelling, eating or sitting together [the text is uncertain]. Or another meaning of it is stated from another Smṛti, by construing the separated words: he falls in a year through travelling, eating or sitting together, but not through officiating, teaching or marital relationship [in a year]; rather, through officiating and the others he falls immediately, owing to the evidence of another Smṛti. And falling is to be determined in conformity with the nature of the association. And the corresponding expiation is for that person. He shows this accordingly.
+</details>
+
 <details><summary>मानवार्यभाष्यम्</summary>
 
 पदा०-(आयतिं, सर्वकार्याणां) सब कार्यों के भावी गुण दोष (तदात्वं, च) वर्त्तमान् समय के कर्तव्य कर्म (च) और (अतीतानां, सर्वेषां, गुणदोषौ, च, तत्त्वतः, विचारयेत्) तथा व्यतीत हुए कर्मों में गुण दोषों के तत्त्व को भी विचारे कि किसके कर्म का क्या २ फल होगा ॥ सं०-अब विचार पूर्वक कार्य्य करने का फल कथन करते हैं:-

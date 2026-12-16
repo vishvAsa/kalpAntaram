@@ -62,3 +62,8 @@ See Comparative notes for [Verse 9.298].
 
 **पीडनानि** जगताम् अशनिपातदुर्भिक्षादीनि । स्वकृतानि **व्यसनानि** त्रयाणि देहदैवात्मगतानि क्षयहेतूनि । **ज्ञात्वा** लोकस्य **गुरुलाघ्वतः**, ततो दण्डगुरुत्वलघुत्वं **समाचरेत्** नृपतिर् नाविशेषेण । एवं च राजधर्मेषु वर्तमानो यावज्जीवम् ॥ ९.२९९ ॥
 </details>
+
+<details><summary>भारुचिः (En - GPT 6.2 Sol.)</summary>
+
+Afflictions of people are falls of lightning, famine and the like. Calamities are of three kinds, arising in one's own activity, in the body, through providence and in oneself [the classification is uncertain], causes of decline. Having understood their greatness and smallness for the people, the king should then employ great or small punishments, not without distinction. And thus, remaining in the royal dharmas for as long as he lives—
+</details>

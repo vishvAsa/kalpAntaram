@@ -37,3 +37,8 @@ This verse is quoted in *Vivādaratnākara* (p. 618).
 
 येन चोपायेन [प्रजापरिपालनं राज्ञो भवति स इदानीम् उच्यते । एवमर्थश् च पूर्व उपसंहारो विज्ञेयः ॥ ९.२५१ ॥
 </details>
+
+<details><summary>भारुचिः (En - GPT 6.2 Sol.)</summary>
+
+And the means whereby the protection of the subjects by the king occurs is now stated. For this purpose the previous conclusion is to be understood.
+</details>

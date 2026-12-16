@@ -22,6 +22,11 @@ title = "154 अभिवादयेद् वृद्धांश्"
 उत्तरार्थम् आचारस्य पुनर्वचनम् ।
 </details>
 
+<details><summary>भारुचिः (En - GPT 6.2 Sol.)</summary>
+
+Conduct is stated again for the sake of what follows.
+</details>
+
 <details><summary>सर्वज्ञानारायणः (मन्वर्थनिबन्धः)</summary>
 
 वृद्धान् विद्यादिवृद्धान् । पृष्ठतोन्वियात् न त्वयतः ।

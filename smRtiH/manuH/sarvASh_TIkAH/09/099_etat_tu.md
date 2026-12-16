@@ -59,3 +59,8 @@ See Comparative notes for [Verse 9.98].
 
 अनेन दानम् अन्यत्र नास्ति । प्रकृतापेक्षम् एतत् ॥ ९.९९ ॥
 </details>
+
+<details><summary>भारुचिः (En - GPT 6.2 Sol.)</summary>
+
+By this there is no giving elsewhere. This has reference to the subject in question.
+</details>

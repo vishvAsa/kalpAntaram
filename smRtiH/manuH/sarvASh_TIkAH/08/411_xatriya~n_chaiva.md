@@ -79,3 +79,8 @@ See Comparative notes for [Verse 8.410].
 
 न तु दासकर्मणा वासोभाण्डधावनादिना । येन दासकर्मप्रतिषेधार्थो [कारयन्] इमौ स्वानि कर्माण्य् आनृशंस्येन भरणीयाव् एव ॥ ८.४०९ ॥
 </details>
+
+<details><summary>भारुचिः (En - GPT 6.2 Sol.)</summary>
+
+But not through the work of a slave, such as washing garments and vessels. Thus the purpose is to prohibit the work of slaves. These two are indeed to be maintained out of compassion, being caused to perform their own occupations.
+</details>

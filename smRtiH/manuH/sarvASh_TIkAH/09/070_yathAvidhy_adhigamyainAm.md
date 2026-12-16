@@ -65,3 +65,8 @@ See Comparative notes for [Verse 9.69].
 
 **यथाविध्यधिगम्यैनां** विधिवद् ऊढाम् । **शुक्लवस्त्राम्** इति नियमः । **शुचिव्रतां** मनोवागादिसंयताम् । **मिथो भजेताप्रसवात् सकृत् सकृद् ऋताव् ऋतौ** । कायसामान्याद् विधवानियोगे ऽप्य् एवम् एव स्यात् । पूर्वं च घृता[क्तत्वादि यद् उक्तं] तद् इह सर्वं स्यात्, समानत्वान् नियोगस्य ॥ ९.७० ॥
 </details>
+
+<details><summary>भारुचिः (En - GPT 6.2 Sol.)</summary>
+
+Having duly married her. “Wearing white garments” is a restriction; “observing a pure vow” means restrained in mind, speech and the like. He should approach her once in each season until childbirth. Owing to the common purpose, this would be so also in the appointment of a widow. And all that was said formerly concerning anointing with ghee and the like would apply here, owing to the common character of appointment.
+</details>

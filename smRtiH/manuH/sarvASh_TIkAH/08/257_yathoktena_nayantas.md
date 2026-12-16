@@ -61,3 +61,8 @@ See Comparative notes for [Verse 8.253].
 
 स्तुतिः प्ररोचनार्था । दण्डश् च यथोक्तः । विपरीतनयनं त्व् अन्येन व्यवहारान्तरेण ज्ञातव्यम् ॥ ८.२५६ ॥
 </details>
+
+<details><summary>भारुचिः (En - GPT 6.2 Sol.)</summary>
+
+Praise for the sake of encouragement. The penalty is as stated. But the incorrect tracing must be ascertained through another judicial proceeding.
+</details>

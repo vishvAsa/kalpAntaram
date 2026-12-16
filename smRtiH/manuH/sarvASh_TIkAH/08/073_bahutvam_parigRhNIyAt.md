@@ -80,3 +80,8 @@ majority should be accepted; when the number is equal on both sides, the testimo
 
 विधिविप्रतिपत्ताव् एष एव न्यायः । अनुमाने यथोक्ते, क्वचिच् च शपथाद्य् अपि वक्ष्यति- "असाक्षिकेषु त्व् अर्थेषु । । । शपथेनापि लम्भयेत्" इति । अपि च "जागर्ति भगवान् धर्मः" । स एव साम्ये ऽपि सति केनचित् कारणेनात्मानं दर्शयति । **द्विजोत्तमान्** इति चेदं लिङ्गं ब्राह्मणानां साक्षित्वे तथा चोक्तम् "आप्ताः सर्वेषु वर्णेषु" इति । न चैतद् उक्तवर्णानुवादार्थं **सर्व**ग्रहणम् । किं तर्हि ब्राह्मणवर्णावबोधार्थम् । तथा च कृत्वैवमादीनि लिङ्गानि श्रोत्रियप्रतिषेधस्य ॥ ८.७३ ॥
 </details>
+
+<details><summary>भारुचिः (En - GPT 6.2 Sol.)</summary>
+
+In case of disagreement concerning a prescription, the same rule applies. The method of inference is as stated; in some cases he will also state the oath and the rest: असाक्षिकेषु त्व् अर्थेषु, “but in matters without witnesses,” and शपथेनापि लम्भयेत्, “he should establish it even by an oath” (8.109). Moreover, “the venerable Dharma is awake”; even when there is equality it manifests itself through some cause. The expression “foremost of the twice-born” is an indication that Brāhmaṇas may give testimony. Accordingly it was said, “trustworthy persons among all the varṇas” (8.63). And the mention of all is not to reiterate the varṇas stated, but to indicate the Brāhmaṇa varṇa. Thus such statements are indications of the meaning of the prohibition of the Śrotriya [specifically].
+</details>

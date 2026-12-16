@@ -78,3 +78,8 @@ always honour women; O Bhārata, when the woman is loved and also held in restra
 
 एषो ऽस्याभिप्रायः- सर्वदोषावस्कन्नानाम् अपि हि स्त्रीणां प्रजननायोगान् महाप्रयोजनत्वे सत्य् अयुक्तस् तासां परित्यागः प्रायश्चित्तप्रत्याहरणीयत्वात् । तथा च वक्ष्यति संयतां वासयेद् गृहे, "यत् पुंसः परदारेषु तच् चैनं चारयेद् व्रतम्" इति वचनात् । न चाकस्मात् स्तुतिः प्रवर्तत इति कृत्वावश्यम् एतद् अभ्युपगन्तव्यम् ॥ ९.२६ ॥
 </details>
+
+<details><summary>भारुचिः (En - GPT 6.2 Sol.)</summary>
+
+His intention is this: even women afflicted with all faults have a great purpose because of their connection with procreation, and therefore it is improper to abandon them because they can be restored by expiation. Accordingly he will say, “he should keep her restrained in the house,” because of the statement, यत् पुंसः परदारेषु तच् चैनं चारयेद् व्रतम् (the vow prescribed for a man in relation to other men's wives, that very vow he should cause her to observe). And since praise does not proceed without a reason, this must necessarily be accepted.
+</details>

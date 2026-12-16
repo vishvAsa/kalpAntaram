@@ -78,6 +78,11 @@ marries illegally—all these are outcasts.’
 **परिवेत्ता** तावच् छास्त्रातिक्र्मात् **परिवित्तिर्** विघ्नहेतुत्वात् । कनीयसः कर्मानुष्ठाने कन्या च प्रत्यवायहेतुर् येन पतेद् एवं यो **दातृयाजकौ** च प्रतिषिद्धार्थानुष्ठानसहकारितया पञ्चश[१ अक्ष् उन्च्लेअर्; पञ्चमौ?] **दातृयाजक**ग्रहणात् सर्वकार्येषु साहित्यप्रतिषेधो ऽनुमीयते । तथा चेन् निबन्धन एवायं शिष्टप्रतिवादः । पुरुषस्य भवन्ति ये सभायाः कलुषे कर्मणि धर्मसञ्चये वा अवगच्छति तांस् तदन्तरात्मा नियतं ते ऽपि नरास् तदंशभाज इति । (?)
 </details>
 
+<details><summary>भारुचिः (En - GPT 6.2 Sol.)</summary>
+
+The younger brother incurs this through transgressing the treatise, and the elder through being the cause of an impediment. The maiden is a cause of the fault incurred in the younger brother's performance of the rite, and thus she falls. So too the giver and the officiant, through assisting in the performance of what is forbidden. From the mention of these two, as the fourth and fifth, a prohibition against assistance in all such acts is inferred. There is accordingly this statement of the learned in a written authority: “Those who are associates of a man in an impure act or in the accumulation of merit—his inner self knows them; surely those men also partake of his share.” [The quotation is uncertain in the transcript.]
+</details>
+
 <details><summary>सर्वज्ञानारायणः (मन्वर्थनिबन्धः)</summary>
 
 यया कन्यया दाता कन्यायाः याजकस्तत्र ब्रह्मत्वेनात्विज्यकारी दातृसहितो याजकः पञ्चमोयेषांते दातृयाजकपञ्चमाः । याजकोऽत्रपरिवेत्तुर्दर्शपूर्णमासयागेष्वृत्विगित्येके ।

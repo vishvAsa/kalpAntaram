@@ -132,6 +132,11 @@ the property as the additional share for the eldest who happens to be well-behav
 **ज्येष्ठस्य** विंशतिभागः **सर्वद्रव्येषु च यद् वरम्** । **मध्यमस्य ततो ऽर्धं** चत्वारिंशद् भागः । वरद्रव्यानन्तरश् चोद्धारो मध्यमस्य । एवं चतुर्थस् त्व् अशीतिभागो यवीयसः सर्वद्रव्येभ्यश् च हीनः उद्धारः । "द्रव्येभ्यश् च वरं वरम्" इत्य् अस्मिन् पाठे मध्यमकनिष्ठयोस् तदनुरूपैवांशकल्पना विज्ञेया । एवं च मध्यगा उद्धृत्य यद् अन्यच् छिष्यते तस्य समो विभागः कार्यः । त्रयाणां चायं समगुणानां विभागविधिः, त्रयाणाम् उद्धारदर्शनात् । अयम् अपरो विभागः ॥ ९.११२ ॥
 </details>
 
+<details><summary>भारुचिः (En - GPT 6.2 Sol.)</summary>
+
+Of the eldest, a twentieth part and that which is best among all the articles. Of the middle, half of that, a fortieth part; and the preferential portion of the middle is the article next to the best. Thus the fourth, an eightieth part, is of the youngest, and his preferential article is inferior to the other articles. In the reading द्रव्येभ्यश् च वरं वरम् (and the best respectively from the articles), the corresponding determination of the portions of the middle and youngest is to be understood. Thus after taking out the preferential portions, the remainder should be divided equally. This is the rule of division for three who are equal in qualities, because preferential portions for three are seen. The following is another division.
+</details>
+
 <details><summary>मानवार्यभाष्यम्</summary>
 
 पदा०-(स्त्री, बाल्ये, पितुः, वशे) स्त्री बाल्यावस्था में पिता के अधीन ( यौवने, पाणिग्राहस्य ) युवावस्था में पति के अधीन और ( प्रेते, भर्तरि, पुत्राणां ) पति के न रहने पर पुत्रों के

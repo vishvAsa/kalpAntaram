@@ -53,3 +53,8 @@ This verse is quoted in *Vivādaratnākara* (p. 218)—and in
 
 सीम्नि गुरुत्वाद् अर्थस्य कदाचिद् दशवर्षाणि नाभियोगं कुर्युः । अतस् तत्र ऽन भोगेन प्रणश्यति" इत्य् उक्तम् । क्षेत्रादिषु [त्व्] अत्यल्पत्वाद् अर्थस्य "यत् किंचिद् दशवर्षानि" इत्य् अयम् एव पक्ष आश्रीयते । अत एषां **सामन्तप्रत्ययो** निर्णय उच्यते । यथैवान्येषां द्रव्याणां साक्षिप्रत्ययो निर्णयः, एवम् अमीषाम् अपीति ॥ ८.२६१ ॥
 </details>
+
+<details><summary>भारुचिः (En - GPT 6.2 Sol.)</summary>
+
+Regarding a boundary, because of the greatness of the matter, sometimes people do not institute a claim for ten years. Hence it was stated there, “it is not lost through enjoyment.” But in the case of fields and the rest, because of the smallness of the matter, the rule “whatever for ten years” is resorted to. Hence the determination of these is said to depend upon neighbours. Just as the determination of other goods is dependent on witnesses, so it is in the case of these also.
+</details>

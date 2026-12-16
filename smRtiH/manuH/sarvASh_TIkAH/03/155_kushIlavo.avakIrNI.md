@@ -78,6 +78,11 @@ See Comparative notes for [Verse 3.150].
 **वृषलीपतिः** प्रासादवासी येन केवलो ज्ञेयः । स चोक्तः पुनस् तद् एते नौरविमाहिषकौ (?) व्याख्यातौ । **पौनर्भवो** वक्ष्यमाणः । **उपपतिर्** जारो गुणापेक्षया ।
 </details>
 
+<details><summary>भारुचिः (En - GPT 6.2 Sol.)</summary>
+
+The husband of a vṛṣalī [is to be understood as one having such a wife alone; the expression prāsādavāsī is corrupt]. This has already been stated. [The following reference to other terms is damaged.] The paunarbhava will be stated subsequently. Upapati means the paramour, with reference to his characteristic.
+</details>
+
 <details><summary>सर्वज्ञानारायणः (मन्वर्थनिबन्धः)</summary>
 
 कुशीलवोनटनृत्तिः । अवकीर्णीव्रतमध्ये स्खलितब्रह्मचर्यः । पुनर्भूपुत्रःपौनर्भवः । गृहेभार्यायाम् ।

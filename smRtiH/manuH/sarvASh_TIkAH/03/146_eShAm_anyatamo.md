@@ -77,6 +77,11 @@ the offerings to Gods and Pitṛs, he attains endless and imperishable results;�
 अधिकृतब्राह्मणाक्षेपम् इदं प्रशंसावचनम् । तदभावे तु,
 </details>
 
+<details><summary>भारुचिः (En - GPT 6.2 Sol.)</summary>
+
+The mention of the Bahvṛca and the others is not for the sake of a sequence in which the later is an alternative in the absence of the former. What then? The teaching of these śrotriyas is in regular sequence because the Vedas begin with the Ṛgveda in mantras and explanatory statements. Accordingly it has been said, “If any one of these eats the śrāddha of a man, having been honoured.”
+</details>
+
 <details><summary>सर्वज्ञानारायणः (मन्वर्थनिबन्धः)</summary>
 
 शाश्वती चिरस्थायिनी साप्तपौरुषी पिण्डतत्तल्लेपभागितया सप्तमपुरुषपर्यन्तगामिनी ।

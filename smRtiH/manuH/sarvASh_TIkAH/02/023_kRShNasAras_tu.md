@@ -117,6 +117,11 @@ See Comparative notes for [Verse 2.18 (The Practice of Good Men)].
 **म्लेच्छदेश** इत्य् अनधिकृतपुरुषदेशो न यज्ञानाम् अधिकरणत्वम् अर्हतीत्य् अर्थः । एवं च तत्र निवासप्रतिषेधो ऽव्यर्थम् उक्त एव द्रष्टव्यः ।
 </details>
 
+<details><summary>भारुचिः (En - GPT 6.2 Sol.)</summary>
+
+The land of the Mlecchas means the land of persons not eligible for sacrifice. It is not fit to be the locus of sacrifices. Thus the prohibition of residence there, which is already implied, is not to be regarded as purposeless.
+</details>
+
 <details><summary>सर्वज्ञानारायणः (मन्वर्थनिबन्धः)</summary>
 
 स्वभावतोन त्वन्येननीतः सआर्यावर्तात् बहिर्भूतोपि याज्ञिकोयज्ञार्हः अतः परोयो म्लेच्छानांयज्ञानुष्ठानानर्हाणामेव निवासदेशः एतेनाचारशिक्षानिवास यज्ञानुष्ठानोचितादेशाःक्रमादुक्ताः ।

@@ -79,6 +79,11 @@ be made triplicated; turned round three times; its knots should he three or five
 **मुञ्जाभाव**ग्रहणसाहचर्याद् इतरयोर् अपि ग्राहकं प्रदर्शनार्थं वा, आदिशब्दलोपो वा । मुञ्जादीनाम् अभावे "**मुञ्जाभावे तु कर्तव्या कुशाश्मन्तक्बल्वजैः**" इति यथासख्येनैषाम् अभावविकल्पः । "**त्रिवृता ग्रन्थिनैकेन**" इत्य् अत्र त्रिवृत्त्वं ग्रन्थिविशेषणम् । केवलायास् तु पूर्वोक्तं "**त्रिभिः पञ्चभिर् एव वा**" इति न ग्रन्थीनां वर्णमेखलासु यथासङ्ख्यं वचनसामर्थ्यात् । किं तर्हि । (?) सर्वासु विकल्पेन । स्यस्त्र (?) चैतद् अभाववैकल्पिकेषु केवलसूच्यमानं विशेषणं पूर्वास्व् अपि द्रष्टव्यम् ।
 </details>
 
+<details><summary>भारुचिः (En - GPT 6.2 Sol.)</summary>
+
+By association, the mention of the absence of muñja comprehends the absence of the other two materials also; or it is merely illustrative, or the word ādi, “and the like,” is to be supplied. In the absence of muñja and the others, the words “In the absence of muñja, it should be made of kuśa, aśmantaka and balvaja” prescribe the alternatives in the respective order in the case of their absence. In the words “threefold, with one knot,” the threefold character is a qualification of the knot [the source's grammatical interpretation is retained]. The words concerning the girdle alone have already been stated. “With three or five”: the assignment of the numbers of knots to the girdles of the varṇas in corresponding order is not intended, because of the force of the expression. What then? They are optional for all of them. And this qualification which is expressly stated only in connection with the substitutes for the absent materials is to be understood as applying to the preceding girdles too [one clause is corrupt].
+</details>
+
 <details><summary>सर्वज्ञानारायणः (मन्वर्थनिबन्धः)</summary>
 
 अश्मन्तकाइतिउलपः मुञ्जालाभैति विशेषनिर्देशात् मौर्वीशाण्यलाभे क्षत्रियवैश्याभ्यां अन्यःतत्सदृशः प्रतिनिधिः वाचनिकएवोपादेयः केचित्तु प्रतिनिधौ त्रित्वदर्शनात् वर्णक्रमेणान्वयमाहुः । तथा च मुञ्जाद्यलाभैत्यादिपंदेलुमंद्रष्टव्यं सा च मौञ्जी त्रिगुणवलिता त्रिवृता कटौ त्रिवेष्टनेन धार्यात्रिभिरपि च वेष्टनैरेकोय्रन्थिः त्रयोवा पञ्च वा वाशब्दोविप्रादिक्रमेणान्वयनिरासार्थः । केचित्प्रवरसङ्ख्याव्यवस्थया ग्रन्थिविकल्प इत्याहुः एतच्च प्रति

@@ -65,3 +65,8 @@ See Comparative notes for [Verse 9.48].
 
 एवं च सति **फलं त्व् अनभिसंधायेति** वचनात् ।
 </details>
+
+<details><summary>भारुचिः (En - GPT 6.2 Sol.)</summary>
+
+Thus, owing to the expression “when the fruit is not agreed upon”—
+</details>

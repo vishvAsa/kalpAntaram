@@ -95,3 +95,8 @@ See Comparative notes for [Verse 10.85].
 
 तिलानां विक्रयप्रतिषेधाद् अयं तेषां विशेषाश्रयो विक्रयप्रतिप्रसवः । शुद्धग्रहणं मिश्रीकृतान्यद्रव्यप्रतिषेधार्थम् (?) । अथ वा **तिल**शब्दस्यावधारणार्थत्वं दर्शयति, एवं च नेदम् अन्यप्रदर्शनार्थम्, कारणस्य समानत्वाद् इति । **धर्मार्थं** नित्यकर्मसङ्गे पुत्रदारात्ययप्राप्तौ । **अचिरस्थितान्** इत्य् अर्घप्रतीक्षणप्रतिषेधः । अस्यार्थवादः ॥ १०.९० ॥
 </details>
+
+<details><summary>भारुचिः (En - GPT 6.2 Sol.)</summary>
+
+Since the sale of sesame is forbidden, this is permission again for its sale in a particular case. The mention of pure is for forbidding mixture with other substances. Or it shows that the word sesame has an exclusive meaning, and thus this is not for indicating others, although the reason is the same. For the sake of dharma, when obligatory rites are obstructed or destruction of wife and children threatens. “Not long stored” is a prohibition of waiting for a higher price. Its explanatory statement follows.
+</details>

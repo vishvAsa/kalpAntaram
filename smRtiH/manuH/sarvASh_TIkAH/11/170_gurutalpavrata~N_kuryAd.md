@@ -110,3 +110,8 @@ a uterine sister, with women of the lowest castes, with women of the same *gotra
 
 अकुमारीष्व् अपि चण्डालादिस्त्रीषु चान्यद् अपि प्रायश्चित्तम् वक्ष्यति । "चण्डालान्त्यस्त्रियो गत्वा" इत्य् एवमादि ॥ ११.१६८–१६९ ॥
 </details>
+
+<details><summary>भारुचिः (En - GPT 6.2 Sol.)</summary>
+
+For women who are not maidens also, Caṇḍāla women and the like, he will state another expiation, “Having approached women of those having the Caṇḍāla as the last,” and the like.
+</details>

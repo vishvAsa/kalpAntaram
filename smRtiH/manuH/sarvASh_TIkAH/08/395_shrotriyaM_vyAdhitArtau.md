@@ -62,3 +62,8 @@ to the Brāhmaṇas; a field furnished with Brāhmaṇas is the source of prospe
 
 **श्रोत्रियः** शास्त्रप्रसिद्ध्या ब्राह्मणो गृह्यते । व्याधितार्तबालवृद्धाकिंचना अश्रोत्रिया अपि सन्तः । **महाउलीनम्**, [सगुणकुलजातम्], **आर्यं च राजा संपूजयेत् सदा** । प्रकरणात् कराग्रहेण ग्रासाच्छादनेन वा स्थित्यर्थेन । कराग्रहणादिकेन तपस्विश्रोत्रियप्रसङ्गाच् चायं व्यवहारमध्ये कारुधर्म उच्यते ॥ ८.३९३ ॥
 </details>
+
+<details><summary>भारुचिः (En - GPT 6.2 Sol.)</summary>
+
+A Brahmin is understood by Śrotriya according to the established usage of the śāstra. The sick, afflicted, young, aged and destitute may be non-Śrotriyas. One of a great family means one born in a family possessed of good qualities; and the honourable man the king should always honour. From the context, this is by not collecting tax or by providing food and clothing for maintenance. And because of the connection with ascetics and Śrotriyas in connection with exemption from taxation and the like, the following duty of artisans is stated in the midst of judicial procedure.
+</details>

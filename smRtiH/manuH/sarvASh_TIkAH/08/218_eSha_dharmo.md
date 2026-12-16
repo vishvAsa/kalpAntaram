@@ -53,3 +53,8 @@ The first half of the verse sums up the foregoing section and the latter introdu
 
 उपसंहारोपन्यासार्थः श्लोकः ॥ ८.२१७ ॥
 </details>
+
+<details><summary>भारुचिः (En - GPT 6.2 Sol.)</summary>
+
+The verse is intended as a conclusion and introduction.
+</details>

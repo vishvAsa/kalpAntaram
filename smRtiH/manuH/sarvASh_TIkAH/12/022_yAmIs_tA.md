@@ -47,3 +47,8 @@ The purport of these four verses is as follows:—It is only when there is a lar
 
 पुनर् अस्य कर्मजस्य शरीरस्य प्रतिपत्त्यर्थं ता एव पञ्चभूतमात्रा अब्येति । येन न ताभिर् विना पुरुषस्योपभोगः संभवति ॥ १२.२२ ॥
 </details>
+
+<details><summary>भारुचिः (En - GPT 6.2 Sol.)</summary>
+
+He approaches those very five elementary constituents again for the acquisition of his body born of action. For experience on the part of the person is impossible without them.
+</details>

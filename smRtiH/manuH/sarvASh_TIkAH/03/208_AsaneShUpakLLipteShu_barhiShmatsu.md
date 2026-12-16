@@ -72,6 +72,11 @@ character, and excellent conduct, who may have arrived at the same time and have
 एवम् –
 </details>
 
+<details><summary>भारुचिः (En - GPT 6.2 Sol.)</summary>
+
+Thus:
+</details>
+
 <details><summary>सर्वज्ञानारायणः (मन्वर्थनिबन्धः)</summary>
 
 बर्हिष्मत्सु कुशावत्सु उपस्पृष्टोदकान् स्नातान् ।

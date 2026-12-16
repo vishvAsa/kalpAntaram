@@ -7311,3 +7311,8 @@ He it is who, interpenetrating all beings, with his five forms, makes them, revo
 
 तदुपभोगाय वा । अश्वप्रशासिता सर्वेषाम् इत्य् अवगम्यते । यथोक्तस्योपासनायोगस्योपसंहारम् अधुना प्रदर्शयन्न् इदं तत्फलम् आचष्टे ॥ १२.१२४ ॥
 </details>
+
+<details><summary>भारुचिः (En - GPT 6.2 Sol.)</summary>
+
+With the forms designated as the great elements, for the exhaustion of their own actions and afflictions. By birth, growth and decay, the living beings [he causes to transmigrate], or for their experience of those fruits. Thus he is understood to be the ruler of all. Now showing the conclusion of the mode of meditation as described, he states its fruit:
+</details>

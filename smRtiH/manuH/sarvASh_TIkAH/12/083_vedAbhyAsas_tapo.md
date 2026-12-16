@@ -53,6 +53,11 @@ sacrifices, Celibacy, Austerity, Self-control, Faith, Fasting and Independence a
 केचित् त्व् अत्र पूर्वपादे **दानं** पठन्ति, अपरे **ध्यानम्** । तत्र वेदाभ्यासो नाम साङ्गोपाङ्ग[सो]सोपनिषत्कस्य वेदस्य नित्यकर्माविरोधेनाभ्यासो गृह्यते । **तपः**शब्देन च नित्यकर्माण्य् अभिधीयन्ते । चान्द्रायणादीनि च । **ज्ञानं** कर्माङ्गदेवतानिचिन्तन **इन्द्रियसंयमो ऽहिंसा गुरुसेवा** च यथोक्ताः ॥ १२.८३ ॥
 </details>
 
+<details><summary>भारुचिः (En - GPT 6.2 Sol.)</summary>
+
+Some here read “giving” in the first half of the verse, and others “meditation.” Study of the Veda means repetition of the Veda together with its Aṅgas, Upāṅgas and Upaniṣads, without conflict with obligatory duties. Obligatory acts, and Cāndrāyaṇa and the like, are designated by the word austerity. Knowledge is contemplation of the deities of the subsidiary elements of ritual. Restraint of the senses, non-injury and service to the teacher are as previously stated.
+</details>
+
 <details><summary>मानवार्यभाष्यम्</summary>
 
 पदा०–(साक्ष्ये, अनृतं, वदन्) साक्ष्य=गवाही में झूठ बोलने वाला पुरुष (वारुणैः भृशं, पाशैः, बध्यते) वरुण के अति कठिन पाशों में बंधकर (त्रिवशः) परतन्त्र हुआ (शतं, आजातीः) सौजन्म पर्यन्त अतिदारुण दुःख भोगता है (तस्मात्) इसलिये (साक्ष्यं ऋतं, वदेत्) साक्ष्य को सत्य कहे अर्थात् गवाही में सदा सत्य भाषण करे ॥

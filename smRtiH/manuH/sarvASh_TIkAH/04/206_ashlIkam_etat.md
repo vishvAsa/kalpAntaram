@@ -58,6 +58,11 @@ is suffering from white leprosy, or of one who has married a girl after puberty,
 **अश्रीकं** अश्रीघ्रम् (अश्लाघ्ज्यम्?) एतेषां भोजनम् । केन प्रकारेण । **साधूनां** शिष्टानां (?) मतेन । **यत्र** हि **जुह्वत्य् अमी हविः** । ग्रामयाजकाः पर्युदस्ताः मन्तस् तद्धोमे । अत्र ये त्व **अश्लीलं** पठन्ति तेषां जुगुप्सितम् अश्लीलम् । तथा चोच्यते । "अश्लीलं परुषवादिता शिष्टैः शिष्टानां **प्रतीपम् एतत्** प्रतीकूलम् अशिष्टम् इति अर्थः । कस्य । **देवानाम्** । अर्थवादः पूर्वस्य (?) । "**तस्मात् तत् परिवर्जयेत्**" इत्य् एतद् धि वाक्यारम्भफलप्रसङ्गाच् च धर्मम् एवाभोज्यप्रकरणे दर्शयति । तत् चतुर्विधं परिग्रहस्वभावसंसर्गकालक्र्तम् ।
 </details>
 
+<details><summary>भारुचिः (En - GPT 6.2 Sol.)</summary>
+
+Aśrīkam means uncommendable [variant conjecture], with reference to eating their food. In what manner? In the opinion of the good, the cultivated. Where indeed these persons offer the oblation: village priests and the others excluded [the construction is damaged]. As for those who read aślīlam, for them it means disgusting, improper. Accordingly it is said, “impropriety is harsh speaking,” by the cultivated [the quotation's delimitation is uncertain]. In the eyes of the cultivated, this is contrary, adverse, uncultivated, is the meaning. To whom? To the gods. This is an explanatory passage belonging to the preceding statement. “Therefore he should avoid it”: from the implication of the result of undertaking this statement, it shows the dharma concerning what may not be eaten in the section on inedible foods. This is fourfold, caused by ownership or acquisition, inherent nature, association, and time.
+</details>
+
 <details><summary>सर्वज्ञानारायणः (मन्वर्थनिबन्धः)</summary>
 
 आश्वीलं पापकरम् । जुह्वति हावयन्तिवा । अमीअश्रोत्रियाद्याः । प्रतीपं विपरीतं अनिष्टमितियावत् ।

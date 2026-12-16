@@ -69,6 +69,11 @@ See Comparative notes for [Verse 3.12].
 कथं पुनर् अयं श्लोकः क्रमविधिस्तुत्यै भवति येनासवर्णा सवर्णया समानी करोति तथा च सङ्ख्यानिर्देशः । "**ताश् च स्वा चाग्रजन्मनः**" इत्य् एवमाद्या एवं च दृष्टान्तार्थं शूद्रेपादानम् । **शूदैव भार्या शूद्रस्य** यथा तथा द्विजातीनाम् अप्य् एता यथोक्ता भवन्ति एवं सवर्णासामेनेतरास्तुता भवन्ति । एवं च स्वार्थं प्रवृत्ताव् अप्रत्यवायः निवृत्तौ वाभ्युदयः । "निवृत्तिस् तु महाफला" (म्ध् ५.५६) इति वचनात् । प्रथमकल्पासम्भवे चानुकल्प इदानीम्म् भार्याग्रहणस्योच्यते ।
 </details>
 
+<details><summary>भारुचिः (En - GPT 6.2 Sol.)</summary>
+
+How does this verse serve to praise the injunction concerning order, when it places a woman of a different varṇa on an equality with a woman of the same varṇa, and specifies their number, as in “those and a woman of his own varṇa are wives of a Brāhmaṇa”? The mention of the Śūdra is for illustration. Just as a woman of Śūdra varṇa alone is the wife of a Śūdra, so for the twice-born also these wives are such as have been stated. Thus the others are commended by comparison with the wife of the same varṇa [uncertain]. And when the action is pursued for one's own purpose there is no fault, or from abstaining from it there is prosperity, in accordance with the statement “निवृत्तिस् तु महाफला” — “Abstention, however, has great fruit” (5.56). Now, in the absence of the primary procedure, a secondary procedure for taking a wife is stated:
+</details>
+
 <details><summary>सर्वज्ञानारायणः (मन्वर्थनिबन्धः)</summary>
 
 तदाह शूद्रैवेति । स्वा स्वजातीया ।

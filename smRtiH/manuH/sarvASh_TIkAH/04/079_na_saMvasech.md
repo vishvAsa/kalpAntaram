@@ -87,6 +87,11 @@ extending from five to twenty years—for him the expiation has been prescribed 
 **न संवशेद्** इति । पतितचाण्डालपुल्कसाल्पबुद्धिगर्हितान्त्यावसायिभिः ग्रामन्तरनिवासिभिर् अपि कार्त्यार्थम् एकप्रदेशे मुहूर्तम् अपि नासीतेति । “नाधर्मिके वसेद् ग्रामे” इत्यादिभ्यो भेदः । पतितादयश् च दशमैकादशाध्याये वक्ष्यन्ते ॥ ४.७९ ॥
 </details>
 
+<details><summary>भारुचिः (En - GPT 6.2 Sol.)</summary>
+
+These verses concern the restraints and observances of a snātaka. Because their meaning is straightforward, they have not been explained.
+</details>
+
 <details><summary>सर्वज्ञानारायणः (मन्वर्थनिबन्धः)</summary>
 
 संवसेदेकगृहे अवलिप्तैर्गर्वितैः । अन्त्यैः कैवर्ताद्यैः । अन्त्यावसायिभिः सूतमागधाद्यैः ।

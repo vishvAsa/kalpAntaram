@@ -73,6 +73,29 @@ teaches a portion of the Veda, is the *Upādhyāya*.’
 **एकदेशम्** इति । वेदभागं वेदाङ्गानि वा शिक्षाकल्पनिरुक्तव्याकरणज्योतिषछन्दांसि यो जीविकार्थम् अर्पणपूर्वम् **अध्यापयति स उपाध्याय उच्यते **॥ १.१४१ ॥
 </details>
 
+<details><summary>भारुचिः (En - GPT 6.2 Sol.)</summary>
+
+That is, the mantras alone, the Brāhmaṇa alone, or a part thereof [the transcript reads a defective abrāhmanamātram].
+
+वेदाङ्गान्य् अपि वा पुनः ।
+
+Or again the auxiliaries of the Veda —
+
+That is, without the Veda itself. Why? From the force of the undertaking of this injunction. It may be all of them together, separately, or a portion of them.
+
+यो ऽध्यापयति वृत्त्यर्थम्
+
+He who teaches for the sake of his livelihood —
+
+Not for the sake of dharma. Thus the distinction between the ācārya and the other in respect of teaching part of the Veda for dharma, or teaching the entire Veda for livelihood, and the resulting relative status as an ācārya, is prescribed in scripture [the sentence is corrupt; the precise comparative relation is uncertain].
+
+उपाध्यायः स उच्यते ॥ २.१४१ ॥
+
+He is called an upādhyāya.
+
+The purpose of prescribing the designation has been stated.
+</details>
+
 <details><summary>सर्वज्ञानारायणः (मन्वर्थनिबन्धः)</summary>
 
 एकदेशंवेदस्य वेदाङ्गमात्रं वा धर्मार्थमध्यापयति अपरिभाषितवृत्त्यभिसंधानेन वा कृत्स्नमपि वेदमध्यापयति स उपाध्यायैत्यर्थः । योऽध्यापयतीत्यावृत्त्या योज्यम् । तेन सामान्यतोवृत्त्यर्थे वेदाध्यापनंलभ्यते १४१

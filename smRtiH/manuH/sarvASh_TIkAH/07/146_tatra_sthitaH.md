@@ -67,3 +67,8 @@ in the Court, he shall see the aged men, the ministers and his dependants and al
 
 **मन्त्रि]भिः सह** । नित्यवृत्तं राज्ञः श्लोकद्वयेनोच्यते ॥ ७.१४५–४६ ॥
 </details>
+
+<details><summary>भारुचिः (En - GPT 6.2 Sol.)</summary>
+
+With the ministers. The daily conduct of the king is stated in two verses.
+</details>

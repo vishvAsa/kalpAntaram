@@ -73,6 +73,11 @@ never approaches another man, she attains fame in this world and rejoices in the
 पितुर् अभावे भ्रात्रादिभा(हा?)दिन्वलुदेयेत्य् (?) दर्शयति । "**संस्थितं च न लङ्घयेत्**" इत्य् अनेनोर्ध्वं पत्युर् अव्यभिचारम् आह । वांयाना(?) प्रभृत्य् अस्याः पारतन्त्र्यं पत्यौ न विवाहात् (?) ।
 </details>
 
+<details><summary>भारुचिः (En - GPT 6.2 Sol.)</summary>
+
+He shows that in the absence of the father she is to be given by her brother and others [the text is damaged]. By the words “and when he has died she should not transgress against him,” he teaches fidelity after the husband's death. Her dependence upon the husband is from the verbal giving onward, not merely from the performance of the wedding [conjectural reading of the damaged final sentence].
+</details>
+
 <details><summary>सर्वज्ञानारायणः (मन्वर्थनिबन्धः)</summary>
 
 भ्रातावेतिदानाधिकार्यन्तरोपलक्षणम् । अनुमतेपितुरितिप्रायिकत्वात् । तंसंस्थितं मृतंच न लङ्घयेन्न व्यभिचरेत् ।

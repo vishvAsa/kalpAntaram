@@ -58,3 +58,8 @@ punishment with care.’
 
 संसत एतद्राजवृत्तं नित्यम् अभ्यससीयं ॥ ७.१४० ॥
 </details>
+
+<details><summary>भारुचिः (En - GPT 6.2 Sol.)</summary>
+
+This conduct of a king is praised and should constantly be practised. [The first expression is corrupt.]
+</details>

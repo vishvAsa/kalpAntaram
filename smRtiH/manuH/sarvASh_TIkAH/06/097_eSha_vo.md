@@ -96,3 +96,12 @@ that ‘*brāhmaṇa*’ stands for all twice-born men,—while it itself favour
 
 **ऋजुविमलस्य कृतौ मनुशास्त्रविवरणे षष्ठो ऽध्यायः ।**
 </details>
+
+<details><summary>भारुचिः (En - GPT 6.2 Sol.)</summary>
+
+Authoritative tradition [establishes the particular rule] even though they all share twice-born status. Accordingly the secret Brāhmaṇa of the Vājasaneyins has this import: ब्राह्मणाः प्रव्रजन्ति, “Brāhmaṇas renounce,” and so forth. Thus the dharma of the varṇas and stages of life has been stated. Now expiation, whose occasion is the transgression thereof, should be stated; nevertheless it is not stated, because the dharma of rulers, which is the means of its protection, has not yet been declared. Thus he who, having faith, attends upon the guru according to the treatise, because he does not transgress, is not eligible for expiation at all; the other refrains through fear of the king's punishment. But for one who transgresses the rule of both these, king and teacher, the instruction of expiation is appropriate. Hence, from the order of the subjects themselves, setting expiations aside for the moment, the duties of kings are first taught.
+
+ऋजुविमलस्य कृतौ मनुशास्त्रविवरणे षष्ठो ऽध्यायः.
+
+Thus ends the sixth adhyāya in the Manuśāstravivaraṇa, the work of Ṛjuvimala. [The colophon of the supplied transcript names Ṛjuvimala here; this is retained as transmitted.]
+</details>

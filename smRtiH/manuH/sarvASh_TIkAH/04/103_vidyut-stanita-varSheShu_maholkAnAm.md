@@ -73,6 +73,11 @@ appearance of lightning, thunder and rain, out of season, three days shall he re
 न सर्वस्मिन् काले । अशनिसन्निपाते ।
 </details>
 
+<details><summary>भारुचिः (En - GPT 6.2 Sol.)</summary>
+
+Not at all times [indefinitely]. When a thunderbolt falls [the sentence is incomplete].
+</details>
+
 <details><summary>सर्वज्ञानारायणः (मन्वर्थनिबन्धः)</summary>
 
 विद्युदादित्रयस्य सन्ध्याकालादन्यदासंप्लवे मिलितानांत्रयाणामुत्पत्तौ तथा महोल्कानांसंप्लवे विद्युदाद्यन्यतरेण सह युगपत्पाते आकालिकं यत्र काले निमित्तमुत्पन्नं दिनान्तरेतत्कालोत्पत्तिपर्यन्तम् । एतच्च वर्षाव्यतिरिक्तकालएव ।

@@ -73,3 +73,8 @@ members do not extract the dart from the wounds, they are hit by it themselves. 
 
 तस्मात् सभ्यैर् नोदासीनैर् भवितव्यम् । न साक्षिणः कुर्वन्तीति सभ्या मुच्यन्ते ॥ ८.१४ ॥
 </details>
+
+<details><summary>भारुचिः (En - GPT 6.2 Sol.)</summary>
+
+The established rule is destroyed by disorder, consisting of acquiescence in contradictions between what precedes and follows and the like; truth is destroyed by false witnesses. Therefore the assessors must not remain indifferent. They are not freed [from guilt on the ground] that the witnesses are the ones who do it.
+</details>

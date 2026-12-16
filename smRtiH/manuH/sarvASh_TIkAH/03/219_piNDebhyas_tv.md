@@ -67,6 +67,11 @@ This verse is quoted in *Śrāddhakriyākaumudī* (p. 326);—and in *Hemādri* 
 सत्याम् अप्य् अविशेषेण दानचोदनायां लिङ्गप्रसिद्ध्या जीवति पितरि यजमानस्य प्रेतेभ्यः । पितुर् ऊर्ध्वं त्रिभ्यो युक्तो निर्वापः । एवं हि नित्यस्य कर्मणः उपरिलोकः कल्पितो भविष्यति । आ सप्तमाच् च समानपिण्डता सा चैवम् अर्थवती भविष्यति । तथा हि, केवलाशौचविधेः समयार्थता स्याद् यद्य् अपि न चतुर्थं पिण्डो गच्छतीति । नैवात्र चतुर्थस्य पिण्डदानं पितुर् ऊर्ध्वं तथा च वक्ष्यति- "त्रयाणाम् उदकं कार्यं त्रिषु पिण्डः प्रवर्तते" (म्ध् ९.१८६) । एवं च शास्त्रान्तरम्- **[१५०]** "पितापुत्रौ चेदानीं साग्नी स्यायाम् । येभ्य एव पिता दद्यात् तेभ्यः पुत्रो ददाति हि" ।
 </details>
 
+<details><summary>भारुचिः (En - GPT 6.2 Sol.)</summary>
+
+Fourteen verses have not been explained because their meaning is clear. Here the mention of the Piṇḍapitṛyajña, a Śrauta rite, is for the purpose of prescribing its employment in the śrāddha rite [reading damaged]; alternatively, the Piṇḍapitṛyajña of even one who has established the sacred fires is performed in the domestic fire. Thus the author of the Sūtra says आहिताग्नेर् अप्य् एवम् आहुः, “They say the same even of one who has established the fires.”
+</details>
+
 <details><summary>सर्वज्ञानारायणः (मन्वर्थनिबन्धः)</summary>
 
 अत्राद्यपक्षे कर्त्तव्यान्तरमाह पिण्डेभ्यैति । पिण्डेभ्यःसकाशात् मात्रामवयवं अनुपूर्वशः पित्रादिक्रमात् । तानेव पित्र्यान्तु वैश्वदेविकान् विधिवदाचमनादिपूर्वकं । पूर्वेभोजनात् धियमाणे जीवति पूर्वेषां ततः पूर्वेषांत्रयाणां एतच्च सुतस्य सान्नित्वेपिण्डपितृयज्ञस्य तदनन्तरंच पार्वणस्यावश्यकंकर्त्तव्यत्वात् । तस्यपितरि जीवति क्रियाप्रकारौक्तः ।

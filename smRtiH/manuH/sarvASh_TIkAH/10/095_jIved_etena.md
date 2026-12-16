@@ -69,3 +69,8 @@ caste.’
 
 ज्यायस्या वृत्तेः प्रतिषेधाद् अत्रानुवादः । **न त्व् एव ज्यायसीं वृत्तिम्** इति यद् उक्तं तस्य प्रतिषेधस्य निन्दार्थवादः ॥ १०.९५ ॥
 </details>
+
+<details><summary>भारुचिः (En - GPT 6.2 Sol.)</summary>
+
+[On the first line:] “All” is a renewed permission for the forbidden goods for one unable to live by the earlier occupation. [On the second:] Since the superior occupation has been forbidden, this is a restatement. What was stated, “but not the superior occupation,” is an explanatory censure of that forbidden act.
+</details>

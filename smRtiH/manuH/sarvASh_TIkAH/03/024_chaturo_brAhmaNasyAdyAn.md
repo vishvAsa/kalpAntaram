@@ -73,6 +73,11 @@ See Comparative notes for [Verse 3.23].
 इयम् अपरा पुनर् अभ्युदयप्रदर्शनार्था ।
 </details>
 
+<details><summary>भारुचिः (En - GPT 6.2 Sol.)</summary>
+
+This is another [Smṛti], intended to show the resulting prosperity.
+</details>
+
 <details><summary>सर्वज्ञानारायणः (मन्वर्थनिबन्धः)</summary>
 
 प्रशस्तानुत्तमसन्ततिहेतुतया । अत्र ब्राह्मणस्य चत्वारैति प्रथमःकल्पः । षडित्यनुकल्पः । एकंक्षत्रियस्य राक्षसएकैति कल्पः । सप्रजापत्याच्याश्चत्वारैत्यनुकल्पः । एवंवैश्यशूद्रयोर्ज्ञेयम् ।

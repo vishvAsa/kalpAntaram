@@ -52,6 +52,11 @@ See Comparative notes for [Verse 4.167].
 अन्यैर् इति व्याग्राटादिभिर् (?) इत्य् अर्थः ।
 </details>
 
+<details><summary>भारुचिः (En - GPT 6.2 Sol.)</summary>
+
+“By others” means tigers and the like [reading uncertain].
+</details>
+
 <details><summary>सर्वज्ञानारायणः (मन्वर्थनिबन्धः)</summary>
 
 संगृह्णाति संगृहीतुंशक्नोति । अमुत्र नरके । अद्यते भक्ष्यते ।

@@ -45,6 +45,11 @@ Those Twice-born men who perform the duty exactly in the form in which it has be
 **कथं**शब्दः क्षेपेण मृत्युना भवितव्यम् । एवम् आचारतां तेषां यस्माद् अत्रोक्तम् "आचाराल् लभते ह्य् आयुः" (म्ध् ४.१५६) इत्येवमादीति । कथं (?) पुनर् अजरामरा वेदशास्त्रविदो, यत एवं वक्ति । नेत्य् उच्यते । दृष्टविरोधाच् छाव (?) कर्मोपदेशात् शास्त्रविरोधाच् च । किं तर्हि । वेदशास्त्रोपदिष्टाद् आयुषः प्राग् एव धर्ममरणम् अयुक्तम् अकालमृत्युसञ्ज्ञकम् । तथा च ये मृत्यव एकशतम् इतीदम् अथर्ववेदलिङ्गम् अकालमृत्यूनाम् । एवं च **कथं मृत्युः प्रभवतीति** पूर्णायुषः । एवम् आयुर्निमित्तसामग्र्य इति ।
 </details>
 
+<details><summary>भारुचिः (En - GPT 6.2 Sol.)</summary>
+
+The word “how” is used in the sense of an objection: death ought not to occur among those who conduct themselves thus, because here it has been said, आचाराल् लभते ह्य् आयुः, “for from conduct one obtains longevity” (4.156), and so forth. But are those who know the Vedic treatise free from old age and immortal, that he speaks thus? No, it is said, because of contradiction with observation, because of the teaching of rites for the dead [uncertain reading], and because of contradiction with the treatise. What then? Death before the lifetime taught in the Vedic treatise is inappropriate; it is designated premature death. Accordingly, the Atharvavedic indication that there are a hundred and one deaths refers to premature deaths. Thus the meaning of “how does death prevail?” concerns those who would otherwise have their full lifetime, given the assemblage of causes of longevity.
+</details>
+
 <details><summary>सर्वज्ञानारायणः (मन्वर्थनिबन्धः)</summary>
 
 कथंमृत्युरिति कस्मिन्स्नातकव्रते त्यक्ते मृत्युभयमित्यर्थः । वेदशास्त्रविदामिति स्वधर्मज्ञानसाधनोपदर्शनेन तत्ज्ञानंदर्शितम् ।

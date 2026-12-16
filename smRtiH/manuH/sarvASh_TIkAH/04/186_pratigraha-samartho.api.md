@@ -56,6 +56,11 @@ not accept them, he obtains those spacious regions which are meant for the extre
 "यात्रामात्रप्रसिद्ध्यर्थम्" (म्ध् ४.३) इत्य् अत्रोक्तम् अपि तद् एतत् पुनर् उच्यते । कृतकरणीयस्य विशेषप्रतिषेधार्थं विशेषतो वक्ष्ये । दास्य (?) इत्य् एवं च सति सत्प्रतिग्रहाद् अपि वृत्तिनियमस्याभ्युदयविशेषार्था उत्तरार्थं वा प्रतिग्रहविशेषाभिधित्सया । तथा च दर्शयति ।
 </details>
 
+<details><summary>भारुचिः (En - GPT 6.2 Sol.)</summary>
+
+Although it has been said in “for the sake of securing mere maintenance” (4.3), this is stated again for the sake of a particular prohibition in the case of one who has accomplished what is to be done. “I shall give” [text damaged]. Thus the restriction of livelihood even from proper gifts is for the sake of particular prosperity, or this is for the sake of what follows, with the intention of stating a particular kind of gift. Accordingly he shows it.
+</details>
+
 <details><summary>सर्वज्ञानारायणः (मन्वर्थनिबन्धः)</summary>
 
 प्रसङ्गं पुनःपुनःकरणम् । ब्राह्मंवेदाध्ययनकृतम् ।

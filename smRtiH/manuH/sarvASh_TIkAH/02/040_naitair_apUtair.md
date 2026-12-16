@@ -103,6 +103,13 @@ Vedic (tutorial), or marital or commercial,—should he ever held with them by a
 उक्तो ब्राह्मणादीनाम् उपनयनकालः । साम्प्रतं सम्बन्धनद्रव्याकृतिनियमव्याख्यापयिषयेदम् (?) आरब्यते ।
 </details>
 
+<details><summary>भारुचिः (En - GPT 6.2 Sol.)</summary>
+
+[Commentary damaged.] Purification may be by an expiation taught by Śruti or Smṛti. The words concerning association with Brāhmaṇas are explained in relation to entering into such relationships [reading uncertain]. The mention of association may also be for indicating relationships through acceptance of gifts, birth and the like [conjectural interpretation].
+
+The time of initiation of the Brāhmaṇa and others has been stated. Now the following is introduced with the intention of explaining the restrictions concerning the materials and forms of the things connected with it.
+</details>
+
 <details><summary>सर्वज्ञानारायणः (मन्वर्थनिबन्धः)</summary>
 
 विधिवशं व्रात्याहोमादिनायेनपूतास्तैः ब्राह्मानवैदिकानध्यापनादिसंबन्धान्यौनानकन्यादानप्रतिग्रहरूपान् ब्राह्मणैति वचनं क्षत्रादेस्तत्संबन्धे तादृग्दोषाभावकथनार्थं ब्राह्मणैरित्यपिपाठे तद्दोषाधिक्योपदर्शनार्थं तदिति ग्राह्यम् ।

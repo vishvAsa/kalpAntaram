@@ -41,3 +41,8 @@ Though this matter has already been asserted in Discourse II, yet it is repeated
 
 **एतद्** एव पितृमनुष्यात्मकत्वन्तर्या (?) एवं **विदित्वा त्रयीनिष्कर्षं** प्रणवव्याहृतिसावित्र्याख्यम् **अन्वहं** **क्रमशः पूर्वं** वेदाध्ययनं त्रिर् **अभ्यस्य** ततो यं कञ्चिद् **वेदम् अधीयते** । विद्यासंशयकारणम् एवाधिक्रियमाणे देवपितृमानुष्यात्मकं ब्रह्मलोकत्रयावजयाय (?) तस्याध्ययनेनैवं गुणवतः कल्पितं भवति । अन्या सम्पादशिष्यवौ (?) । आचार्यप्रकरणे एवायम् अर्थो वक्तव्यः सन्न् अर्थवादोपजिजीविषया पूर्वस्य प्रतिषेधो ऽपीहोक्त इति ।
 </details>
+
+<details><summary>भारुचिः (En - GPT 6.2 Sol.)</summary>
+
+Knowing thus this very character of [the Vedas] as relating to ancestors and men and so forth, they first repeat three times, in order, every day, the essence of the three Vedas, known as the Praṇava, the Vyāhṛtis and the Sāvitrī, before the study of the Veda; thereafter they study whichever Veda [is theirs]. In the subject under consideration it is a cause of knowledge [the following term is corrupt], consisting of the divine, ancestral and human elements, for the conquest of the three worlds. Through its recitation, the recitation of the Veda is thus made to possess this quality. [The next expression is corrupt.] Although this matter should be stated in the section on the teacher, it is stated here, in dependence on the explanatory statement, together with the preceding prohibition.
+</details>

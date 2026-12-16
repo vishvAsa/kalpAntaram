@@ -186,3 +186,8 @@ lawfully wedded wife is the body-born son.’
 
 या यस्य स्वर्णा सा तस्य **क्षेत्रम्** । तस्याम् उत्पन्नः **प्राथमकल्पिक औरसो** ऽपि **विज्ञेयः** । क्षत्रियवैश्ययोस् तु जाता न संपूर्णलक्षणा औरसाः सुताः । अतस् तेषाम् [विभा]गो न्यायविरोधेन कल्पयितव्यः । अपरे तु क्षत्रियवैश्याव् एवाउरसौ क्षेत्रजादिभ्यो ज्यायांसौ मन्यन्ते ॥ ९.१६६ ॥
 </details>
+
+<details><summary>भारुचिः (En - GPT 6.2 Sol.)</summary>
+
+She who is of his own varṇa is his field. The bodily son born in her is to be understood as the first and principal kind. But those born of Kṣatriya or Vaiśya women are not bodily sons possessing all the characteristics. Hence their division is to be determined without conflict with the rule. Others consider the bodily sons by Kṣatriya and Vaiśya women to be superior to field-born sons and the rest.
+</details>

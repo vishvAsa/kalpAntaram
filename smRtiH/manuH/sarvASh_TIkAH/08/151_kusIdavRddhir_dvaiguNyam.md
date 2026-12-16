@@ -250,3 +250,8 @@ gold and silver—and for agricultural products and for insect-products (silk, e
 
 **वृद्धिर् द्वैगुण्यं नात्येति** । कालमहत्त्वे ऽपि सति । **सकृद् आहिता** पुरुषान्तरम् असंक्रान्ता, संक्रमिते तु धने प्रयोक्त्रान्यत्र पुनर्वर्धत एव, गृहीतृदोषाद् अप्रतिपादनेन पूर्वं प्रयोक्तुर् धनस्य । हिरण्ये तावद् एवम् । **धान्ये** तु फलकाले **शद**काले प्रतिवर्षं भागशो वर्धमानं तत् प्रयुक्तं धान्यं **नातिक्रामति पञ्चताम्** । हिरण्यवद् द्वैगुणे प्राप्ते इदं तत्प्रतिषेधार्थं पञ्चगुणत्वम् आरभ्यते । एवं **शदे** पञ्चतां परिवर्तमानो **नातिक्रामति** । एवं **लवे** प्रयुक्त ऽव्याद्यूर्णाजानां लवकाले लवकाले भागशो वर्धते तत्प्रयुक्तम् । **वाह्ये** तु बलीवर्दादाव् एष एव न्यायः ॥ ८.१५० ॥
 </details>
+
+<details><summary>भारुचिः (En - GPT 6.2 Sol.)</summary>
+
+Interest does not exceed double even when the time is long. “Once fixed” means not transferred to another person. But when the wealth is transferred by the lender elsewhere, it again increases because, through the fault of the recipient in not repaying it, the lender's wealth [had been withheld] previously. So much in regard to gold. But in grain, when the grain lent increases by a share each year at the time of the fruit and produce, it does not exceed fivefold. When a twofold limit like that for gold is applicable, the fivefold limit is undertaken for the sake of excluding it. Likewise in produce, as it turns over, it does not exceed fivefold. Likewise in fleece: the wool of sheep and other animals that has been lent increases by a share at each shearing time. The same rule applies to beasts of burden, such as bulls.
+</details>

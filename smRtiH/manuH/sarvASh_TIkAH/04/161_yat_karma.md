@@ -44,6 +44,11 @@ This verse is quoted in *Aparārka* (p. 224), which explains ‘*Karma*’ as �
 विहितकर्मविशेषम् एतद् विपरीतवन् मनश् चानुष्ठीयमानं यद् अप्रत्यवायाय । तद्विषयस्तुत्यर्थं भावप्रसादस्य ।
 </details>
 
+<details><summary>भारुचिः (En - GPT 6.2 Sol.)</summary>
+
+This specifies acts already prescribed. Whatever [prescribed act] is being performed with a contrary state of mind [does not lead to the desired end; the wording is uncertain], and whatever is not productive of fault [is to be done]. This is for the sake of commending purity of disposition in respect of those acts.
+</details>
+
 <details><summary>सर्वज्ञानारायणः (मन्वर्थनिबन्धः)</summary>
 
 परितोषोधर्मसाधनं ममैतदिति बुद्ध्याप्रीतिः । एतच्च बहुषु धर्मप्रकारेपु मध्ये द्रष्टव्यं एतदेव स्वस्यच प्रियमात्मनैति । प्रागुक्तविपरीतं यत्र न कदाचित्परितोषः ।

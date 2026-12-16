@@ -58,3 +58,8 @@ impotent or outcast husband, takes another lord,—the son born from her is call
 
 सवर्णः पौनर्भवो ऽसवर्णो ऽपि वा, असवर्णस् तु गुणतः ॥ ९.१७५ ॥
 </details>
+
+<details><summary>भारुचिः (En - GPT 6.2 Sol.)</summary>
+
+A son of a remarried woman is of the same varṇa or not of the same varṇa; but the inequality is with reference to qualities.
+</details>

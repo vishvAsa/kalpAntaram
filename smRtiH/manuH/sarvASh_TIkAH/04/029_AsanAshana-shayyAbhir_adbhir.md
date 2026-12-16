@@ -70,6 +70,11 @@ himself alone; one shall not needlessly kill animals;—no Brāhmaṇa should re
 पाषण्डापवादार्थम् अतीतार्थस्य पुनर्वचनम् । अतस् तत्प्रतिषेधार्थम् इदम् आरभ्यते ।
 </details>
 
+<details><summary>भारुचिः (En - GPT 6.2 Sol.)</summary>
+
+The matter previously stated is repeated for the sake of an exception concerning pāṣaṇḍins. Hence the following prohibition is undertaken.
+</details>
+
 <details><summary>सर्वज्ञानारायणः (मन्वर्थनिबन्धः)</summary>
 
 अशनमशनीयम् ।

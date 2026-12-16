@@ -83,3 +83,8 @@ learned should not suffer corporal punishment, or imprisonment, or fine or banis
 
 प्रकरणात् सुवर्णस्तेयदण्डो ऽयम् । यदि त्व् अन्यत्रापि कार्यसामान्यात् कुप्यते ततो ऽयं सर्वव्यतिक्रमेषु प्रकरणानुक्रमेण दण्डः पित्रादीनां विज्ञेयः । गुरुत्वात् परिपालनीयत्वं येनैषाम् अत्यन्तम् । अतो ऽदण्ड्याशङ्कानिवृत्त्यर्थम् एषाम् इदं दण्डवचनम् । अन्ये त्व् अर्थवादम् इमं स्तेयदण्डस्यान्यपुरुषविषयस्य कल्पयन्ति । तद् अयुक्तम्, उत्तरश्लोके राजदण्डविरोधात् ॥ ८.३३४ ॥
 </details>
+
+<details><summary>भारुचिः (En - GPT 6.2 Sol.)</summary>
+
+From the context this is the punishment for theft of gold. But if it is also applied elsewhere owing to similarity of purpose, then in all transgressions this punishment of the father and the rest is to be understood in accordance with the sequence of the respective contexts. Since they are eminently to be protected on account of their venerability, this statement of their punishment is intended to remove the apprehension that they are not liable to punishment. Others construe this as an explanatory statement concerning the punishment of theft, which relates to other persons. That is improper, because it conflicts with the punishment of the king in the next verse.
+</details>

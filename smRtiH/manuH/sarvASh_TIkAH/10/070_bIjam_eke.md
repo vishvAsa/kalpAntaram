@@ -72,3 +72,8 @@ seq*.\]]
 
 यद् अप्य् एकान्तत आहुः तद् अप्य् असाधु । यस्मात् क्षेत्रे वैगुण्ये ऽपि सति क्षत्रियावैश्ययोर् ब्राःमणक्षत्रियाभ्यां च गर्ह्यास् त्रयो ऽधिकृताश् च यथासंभवं कर्मभिर् दृश्यन्ते । तत्रैवम् एकान्तत्रये ऽपि दोषदर्शनाद् इयम् एव स्थितिः यथोक्ता विज्ञेयेति । अथ वा "सुबीजम् एव सुक्षेत्रे" इतीयम् उत्कर्षापेक्षा व्यवस्थोच्यते । पूर्वा तु यथाविषयम् उपदेशसामर्थ्याद् विज्ञेया । उभयप्राधान्यम् एव च परिगृह्येमाव् अन्वयव्यतिरेकाव् उच्येते ॥ १०.७० ॥
 </details>
+
+<details><summary>भारुचिः (En - GPT 6.2 Sol.)</summary>
+
+[After the first clause:] That is improper. Similarly that [in the second clause], because defects are seen in both absolute positions. [After the last:] What they say absolutely is also improper, because even with deficiency of field in Kṣatriya and Vaiśya women, the three born by Brahmins and Kṣatriyas, though censured, are seen to be entitled to rites as applicable. Thus, because defects are seen in all three absolute positions, this very settled rule as stated is to be understood. Or the settlement “only good seed in a good field” is stated with regard to superiority. The earlier settlement is to be understood according to the respective subject from the force of the teaching. And having accepted the predominance of both, he states these two, the positive and negative concomitances.
+</details>

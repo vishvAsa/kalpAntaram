@@ -71,3 +71,8 @@ This verse is quoted in *Parāśaramādhava* (Ācāra, p. 553).
 
 **त्रिदण्डम् एतं निक्षिप्य** स्वात्मन्य् उपसंहृत्य **सर्वभूतेष्व्** अवस्थितम् उपघातहेतुत्वेन **मानवः सिद्धिं निगच्छतीति** विवक्षितम् इति । इदं त्रिदण्डोपसंहरस्य करणं दर्सयति । कामक्रोधसंयमपूर्वकस् त्रिदण्ड्ōपसंहारः क्र्तो भवति । तदुपसंहाराच् च ततो ऽनन्तरं **सिद्धिं निगच्छतीत्य्** अयम् अस्य फलनिर्देसः । **मानव**ग्रहणाच् च पुरुषधर्मत्वं त्रिदण्डोपसंहारस्य दर्शयति । इदानीं कामक्रोधसंयमेन यस्य त्रिदण्डोपसंहारात् सिद्धिः, तं सर्वधर्माधिकारपुरुषं प्रदर्शयितुकाम इदम् आह ॥ १२.११ ॥
 </details>
+
+<details><summary>भारुचिः (En - GPT 6.2 Sol.)</summary>
+
+“Having laid aside this threefold rod” means having withdrawn into his own self that which is directed toward all beings as a means of injuring them. The intended meaning is that the man attains perfection. This shows the means of withdrawing the threefold rod. Its withdrawal is accomplished with the prior restraint of desire and anger. That, immediately after such withdrawal, he attains perfection, is the statement of its fruit. By mentioning man he shows that withdrawing the threefold rod is a duty of man as such. Now, wishing to show that person who is entitled to all dharmas and attains perfection through the withdrawal of the threefold rod by restraining desire and anger, he says:
+</details>

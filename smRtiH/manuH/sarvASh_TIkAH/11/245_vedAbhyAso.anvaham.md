@@ -66,3 +66,8 @@ who is tolerant and addicted to the performance of the Great Sacrifices.’
 
 प्रायश्चित्तप्रकरणे नित्यकर्मप्रशंसना कस्माद् युज्यत इति । यतः एतेषाम् अपि पापक्षयहेतुत्वं विज्ञेयम् । न केवलम् उत्कर्षार्थम् एवेति । अपरे त्व् आहुः- अनिर्दिष्टप्रायश्चित्तानाम् एनसां प्रत्ययकृतानाम् अप्रत्ययकृतानां चेतन[भूतान्]आम् एतत् प्रायश्चित्तम् इति । अत्र दृष्टान्तम् आह ॥ ११.२४३ ॥
 </details>
+
+<details><summary>भारुचिः (En - GPT 6.2 Sol.)</summary>
+
+Why is praise of obligatory acts proper in a section on expiation? Because these too are to be understood as means of destroying sin, not merely as means to excellence. Others say that this is the expiation for faults whose expiation has not been specified, whether committed knowingly or unknowingly, by conscious beings. In this connection he gives an illustration:
+</details>

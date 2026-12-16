@@ -95,3 +95,8 @@ thousand cows for the expiation of his sin; he shall give a hundred for killing 
 
 क्षत्रियादीनाम् अपरः प्रायश्चित्तविधिर् वैकल्पिक उपपातकप्रायश्चित्ताच् चान्द्रायणात् । येन स्त्रीशूद्रविट्क्षत्रवध उपपातकमध्य उपदिष्टः । सदसद्विभागापेक्षया च क्षत्रियादीनाम् इदं वैकल्पिकम् अन्यत् प्रायश्चित्तं पूर्वोक्तात् । तथा चोक्तम्, **वैश्य ऽष्टमो ऽंशो वृत्तस्थ** इति । इदं परम् अधुना क्षत्रियादिवध एव क्षत्रियादिप्रायश्चित्तम् उपदिश्यते, पूर्वश्लोकोपदिष्टप्रायश्चित्ताद् वैकल्पिकम् ॥ ११.१२५ ॥
 </details>
+
+<details><summary>भारुचिः (En - GPT 6.2 Sol.)</summary>
+
+Another injunction of expiation for killing a Kṣatriya and the others, an alternative to the expiation for a subsidiary fall-producing sin, Cāndrāyaṇa, since killing a woman, Śūdra, Vaiśya or Kṣatriya is taught among subsidiary fall-producing sins. And with reference to the distinction of good and bad conduct, this is another alternative expiation for a Kṣatriya and the others, apart from that previously stated. Accordingly it was said, “For a Vaiśya of good conduct, an eighth part.” Now, in the very case of killing a Kṣatriya and the others, this further expiation for killing them is taught, an alternative to the expiation taught in the preceding verse.
+</details>

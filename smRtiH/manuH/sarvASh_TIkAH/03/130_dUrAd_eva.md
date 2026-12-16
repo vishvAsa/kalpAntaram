@@ -65,6 +65,11 @@ specially at the time of the Śrāddha.’
 अभिजन्मगुणसम्प्राप्त्यर्थो ऽयं श्लोकः ।
 </details>
 
+<details><summary>भारुचिः (En - GPT 6.2 Sol.)</summary>
+
+This verse has the purpose of establishing the qualifications of family descent and the others.
+</details>
+
 <details><summary>सर्वज्ञानारायणः (मन्वर्थनिबन्धः)</summary>
 
 दूराद्दूरयामस्थमपि परीक्षेतोनुसंदध्यात् । तीर्थमवतरणवर्त्म सोतिथिःस्मृतैति प्रसंगाद्वेदज्ञस्य वैश्वदेवांतागतस्यापि अतिथित्वभावौक्तः । यत्तुनपृच्छेद्वोत्रचरणमिति स्मृत्यन्तरौक्तम् तत्साक्षात्प्रश्ननिषेधार्थं । नतुप्रकारान्तरेणापि तद्ज्ञाननिषेधे तात्पर्यम् ।

@@ -53,3 +53,8 @@ This verse is quoted in *Vīramitrodaya* (Rājanīti, p. 397).
 
 मित्रदुःखगतप्रत्यागतयोर् **युक्ततरो** भूत्वा सुतरां न विश्वसेत् ॥ ७.१८६ ॥
 </details>
+
+<details><summary>भारुचिः (En - GPT 6.2 Sol.)</summary>
+
+Being particularly cautious with a friend who has suffered distress and gone away and returned [reading uncertain], he should all the more not trust him.
+</details>

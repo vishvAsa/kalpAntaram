@@ -52,6 +52,11 @@ what is agreeable and beneficial to them;—he should do nothing without their p
 किं चान्यत् ।
 </details>
 
+<details><summary>भारुचिः (En - GPT 6.2 Sol.)</summary>
+
+And another matter:
+</details>
+
 <details><summary>सर्वज्ञानारायणः (मन्वर्थनिबन्धः)</summary>
 
 नान्यत् तच्छुश्रूषाविरोधिनाचरेत् । हितमप्रियमप्युदर्क शुद्धं ।

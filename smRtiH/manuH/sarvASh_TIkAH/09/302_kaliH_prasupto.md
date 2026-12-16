@@ -50,3 +50,8 @@ When he actually acts with a view to attaining success, in accordance with the s
 
 अनुत्थानशीलः **प्रसुप्तो भवति**, यो जानानश् चोत्कर्षोपायम् अनुतिष्ठेत् **स जाग्रद्** भवति । व्यवसितकर्मप्रयोगस् **त्रेता**युगं भवति । अनुतिष्ठंश् च सर्वकर्माणि यथाशास्त्रं कर्मफलसंपदा **कृतयुगं** भवति । एवं च राजनिमित्तत्वात् सर्वारम्भाणां युक्ता तद्वृत्तस्तुतिः ॥ ९.३०२ ॥
 </details>
+
+<details><summary>भारुचिः (En - GPT 6.2 Sol.)</summary>
+
+One whose habit is not to undertake work is asleep. One who, knowing the means of advancement, applies himself to it is awake. One whose employment in activities has been resolved upon is Tretā. And performing all activities according to the śāstra, through accomplishment of the fruits of activities, he becomes the Kṛta age. And thus, because the king is the cause of all undertakings, praise of his conduct is fitting.
+</details>

@@ -51,3 +51,8 @@ See Comparative notes for [Verse 9.143].
 
 **नियुक्तायाम् अपि** "घृताक्तो वाग्यतः" इति वचनाद् विध्यतिक्रमजातो न रिक्थभागः स्यात् । येन पतितेन पतिताभ्यां वासाव् उत्पादितः । उभयोर् नियमश्रवणात् तद्व्यतिक्रमनिन्दैषा वेदितस्या॥ ९.१४४ ॥
 </details>
+
+<details><summary>भारुचिः (En - GPT 6.2 Sol.)</summary>
+
+Even in the case of an appointed woman, owing to the statement “anointed with ghee, restrained in speech,” one born through transgression of the rule should not share in the inheritance, because he was begotten by a fallen man or by two fallen persons. Because the restriction is heard for both, this is to be understood as condemnation of transgression by both.
+</details>

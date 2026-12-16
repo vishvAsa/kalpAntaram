@@ -64,6 +64,11 @@ See Comparative notes for [Verse 2.18 (The Practice of Good Men)].
 आर्या वर्तन्ते ऽस्मिन्न् इत्य् आर्यसञ्ज्ञयैवं देशस्तुतिः ।
 </details>
 
+<details><summary>भारुचिः (En - GPT 6.2 Sol.)</summary>
+
+Since the Āryas live in it, the region is praised by the very designation Ārya.
+</details>
+
 <details><summary>नन्दनः (नन्दिनी)</summary>
 
 आर्याअस्मिन्वर्तन्तैत्यार्यावर्तः । हिमवद्विन्ध्ययोरित्यादिश्लोकद्वयेऽप्येतद्देशप्रसूतस्येति श्लोकस्यानुषङ्गः । एतेषुब्रह्मावर्तादिष्वाचारविप्रतिषेधेपूर्वपूर्वदेशाचारोबलीयानित्यवगन्तव्यम् ।

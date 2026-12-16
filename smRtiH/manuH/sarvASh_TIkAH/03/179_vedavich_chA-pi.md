@@ -60,6 +60,11 @@ by water.’
 **वेदविद् अपीति** द्रष्टव्यम् असत्प्रतिग्रहसंयोगाच् चायं प्रतिषेधो वेदितव्यः लिङ्गतः ।
 </details>
 
+<details><summary>भारुचिः (En - GPT 6.2 Sol.)</summary>
+
+It is to be understood as “even one who knows the Veda.” This prohibition concerning association with improper acceptance of gifts is to be known from the indication in the verse.
+</details>
+
 <details><summary>सर्वज्ञानारायणः (मन्वर्थनिबन्धः)</summary>
 
 वेदविच्चापीतिप्रसङ्गादुक्तम् । वेदविदपि किमुतान्यः । अस्य शूद्रयाजकस्य । केचिदस्येति शूद्रस्य परामर्शैत्याहुः । तदसञ्जसम् । शूद्रस्य तत्राधिकाराभावप्रयोगात्पौनरुक्त्यंस्यात् । तस्मात्तद्याजकस्येत्यस्येति पदम् । आमपात्रमाममृत्पात्रम् ।

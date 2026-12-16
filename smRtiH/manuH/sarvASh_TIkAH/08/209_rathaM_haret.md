@@ -61,3 +61,8 @@ in the preceding verse, the answer being that wherever the texts prescribe a cer
 
 क्रतौ नानाशाखास्व् अवस्थितानाम् अङ्गदक्षिणानां बह्वीनां प्रदर्शनार्थः श्लोकः । एवं तावद् आधाने प्रधानर्त्विग्दक्षिणा अनः सोमिकेष्व् अपि ॥ ८.२०८ ॥
 </details>
+
+<details><summary>भारुचिः (En - GPT 6.2 Sol.)</summary>
+
+The verse illustrates the many fees for subsidiary acts found in different Vedic branches at the sacrifice. Thus, in the establishment of the fires these are the fees of the principal priests; a cart also in the Soma rites.
+</details>

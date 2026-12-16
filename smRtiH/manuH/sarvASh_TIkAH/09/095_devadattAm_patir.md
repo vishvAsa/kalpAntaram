@@ -96,3 +96,8 @@ gods is the teaching of the Law; he (who does not treat her well) falsifies the 
 
 स्वप्रयत्नाद् ऋते पित्रोपनीता देवदत्ता भवति, स्वव्यापारपाप्ता वा । उपदेशप्रयोजनं तां साध्वीं द्विषतीम् अपि द्वेष्यां च सतीं बिभृयात् । येनेदृश्या सहधर्मचारिण्या यजमानेन हविः प्रत्तं देवताभिः प्रतिगृह्यते । प्रसवशुद्धा च सा देवपितृमौष्याणाम् अनृण्ये हि निमित्तम् भवति । यतस् ताम् ईदृशीं द्वेष्यतादिभिर् अपि कारणैर् न परित्यजेत् । येन ॥ ९.९५ ॥
 </details>
+
+<details><summary>भारुचिः (En - GPT 6.2 Sol.)</summary>
+
+One brought by his father without effort of his own is given by the gods, or one obtained by his own activity. The purpose of the instruction is that he should maintain that virtuous woman even if she hates him or is hateful to him, since the oblation offered by the sacrificer in conjunction with such a woman who practises dharma with him is accepted by the deities. And when pure in offspring she is the means of freedom from the debt to the gods, ancestors and men. Thus he should not abandon such a woman even on account of her being hateful and the like. Because—
+</details>

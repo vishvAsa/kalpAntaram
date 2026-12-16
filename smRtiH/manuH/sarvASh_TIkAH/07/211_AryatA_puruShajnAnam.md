@@ -126,3 +126,8 @@ and Rand, the preceding is superior to the succeeding; Gold and Friend superior 
 
 **उदय**शब्दः समुदायवाची फलर्थस् तु न युज्यते, सामर्थ्यात् । अस्योपदेशप्रयोजनम्- एभिर् गुणैर् युक्तम् उदासीनं संश्रित्य कामं यथोक्तलक्षणेनाप्य् अरिणा विरुध्येत यात्राफलार्थम् । येनैवंगुण उदासीनः संश्रयकार्यं कर्तुं समर्थो भवति । अनेवंगुणस् तूदासीनो ऽप्य् अमित्रीभवति शत्रूपजापाद् अदृढप्रज्ञया तस्य ॥ ७.२११ ॥
 </details>
+
+<details><summary>भारुचिः (En - GPT 6.2 Sol.)</summary>
+
+The word “rise” (*udaya*) denotes an aggregate; the meaning “result” is not suitable, because of the implication. The purpose of the instruction is that, having resorted to a neutral ruler endowed with these qualities, he may even oppose an enemy of the previously described characteristics for the sake of the result of an expedition. For a neutral ruler of such qualities is capable of accomplishing the affair for which refuge is sought. But a neutral ruler not possessed of these qualities becomes an enemy himself through the enemy's persuasion, on account of the instability of his understanding.
+</details>

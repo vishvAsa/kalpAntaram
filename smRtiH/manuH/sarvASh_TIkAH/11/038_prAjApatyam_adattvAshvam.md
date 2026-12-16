@@ -49,3 +49,8 @@ In connection with the Fire-laying rite, a horse is to be given as the ‘fee.�
 
 **ब्राह्मण**ग्रहणाच् च क्षत्रियवैश्ययोः प्राजापत्याश्वदाने न नियमः । ब्राह्मणस्याप्य् अश्वदानं विभवापेक्षत्वाद् अनित्यं दर्सयति । समुच्चयन्यायत्वाच् च दक्षिणानाम् अश्वः समुच्चीयते । अग्न्याधेयदक्षिणादानसंबन्धेन चेदम् अन्यद् उच्यते । समग्रदक्षिणा यज्ञाः स्युः । एवं च सति दक्षिणावैगुण्ये दोषम् आह ॥ ११.३७ ॥
 </details>
+
+<details><summary>भारुचिः (En - GPT 6.2 Sol.)</summary>
+
+From the mention of the Brahmin there is no restriction regarding giving the horse sacred to Prajāpati for the Kṣatriya and Vaiśya. Even for a Brahmin he shows that giving a horse is not invariable because it depends upon his means. And because the combination of the fees is reasonable, the horse is included with them. And in connection with the giving of the fee for establishing the fires this other matter is said: sacrifices should be accompanied by full fees. Thus he states the fault when the fee is deficient.
+</details>

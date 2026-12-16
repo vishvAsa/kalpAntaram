@@ -53,6 +53,17 @@ See Comparative notes for [Verse 2.225].
 यत एतद् एवं कर्तव्यं नान्यद् इत्य् अर्थवादः (?) । किं च तेषां प्रियं शुश्रूषा । यद् अयम् आह
 </details>
 
+<details><summary>भारुचिः (En - GPT 6.2 Sol.)</summary>
+
+Not only should they not be treated with contempt; besides this, he should do what pleases them. The mention of the pleasing serves to indicate the beneficial. The latter part of the verse is the commendation of this:
+
+तेष्व् एव त्रिषु तुष्टेषु तपः सर्वं समाप्यते ॥ २.२२८ ॥
+
+When those three are satisfied, all austerity is accomplished.
+
+This is an explanatory commendation to show that this is to be done above all else [uncertain]. And what is pleasing to them is service. For he says:
+</details>
+
 <details><summary>सर्वज्ञानारायणः (मन्वर्थनिबन्धः)</summary>
 
 एतनुकर्तव्यमित्याह तयोरिति । आचार्यस्य चाध्यापनोपकारनिष्कृत्यर्थम् । चकाराद्भातुरपि ज्येष्ठस्यात्मतुल्यत्वात् । तेषुहि त्रिष्विति । त्रयाणामवश्याराध्यत्वात्तपः सम्यक्प्राप्यते तच्छुश्रूषायाएव सर्वातशायिरूपत्वात् ।

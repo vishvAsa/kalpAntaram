@@ -76,6 +76,11 @@ belonging to the same *Gotra* as himself he shall support her, treating her as h
 मातृषवसृमातुलदुहित्रोस् त्व् "असपिण्डास् च याः मातुः" इत्य् अनेन सिद्धे प्रतिषेधे पैतृषवस्रेय्याः प्रतिषेधार्थं पुनर् इह ग्रहणम् । अनुवादार्थो वायं श्लोको वर्णनीयः, "असपिण्डा च या मातुः" इत्य् अनेनैव सिद्धात्वाद् इति ॥ ११.१७०–१७१ ॥
 </details>
 
+<details><summary>भारुचिः (En - GPT 6.2 Sol.)</summary>
+
+When the prohibition regarding the daughters of the maternal aunt and maternal uncle has been established by “those who are not Sapiṇḍas of the mother,” the renewed mention here is for the purpose of prohibiting the daughter of the paternal aunt. Or this verse is to be described as a restatement, because it is established by “and she who is not a Sapiṇḍa of the mother” itself.
+</details>
+
 <details><summary>मानवार्यभाष्यम्</summary>
 
 जाने (तथा) तथा (आत्मानं, अत्युच्छ्रितं, मन्यत) अपने को अत्यन्त बलिष्ठ देखे (तदा) तब (विग्रहं, कुर्वीत) "विग्रह" करे ॥

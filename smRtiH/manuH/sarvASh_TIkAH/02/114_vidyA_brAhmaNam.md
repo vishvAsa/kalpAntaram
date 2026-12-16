@@ -85,6 +85,11 @@ the Vedas, the Dharma, the Purāṇas and the subsidiary sciences to one who is 
 **असूयक**ग्रहणं सर्वेषाम् अपात्रीकरणे हेतूनां प्रदर्शनार्थम् । क्व तर्हि देयेयम् ।
 </details>
 
+<details><summary>भारुचिः (En - GPT 6.2 Sol.)</summary>
+
+The mention of the fault-finder serves to indicate all the causes of unfitness to receive knowledge. To whom, then, should it be given?
+</details>
+
 <details><summary>सर्वज्ञानारायणः (मन्वर्थनिबन्धः)</summary>
 
 विद्याह वै ब्राह्मणमाजगाम गोपाय मांशेवधिष्टेहमस्मि । असूयकायान्नृजवेयताय नमाब्रूयावीर्यवती तथास्याम् । यमेव विद्याश्शुचिमप्रमत्तं मेधाविनंब्रह्मचर्योपपन्नम् यस्तेन द्रुह्येतकतमच्चनाहतस्मै माब्रूयानिधिपाय ब्रह्मन्निति श्रुतिवाक्यद्वयंवाकयान्तररचनयाप्रबध्यास्मिन्नर्थे प्रमाणमाह विद्येति । शेवधिर्निधिः ।

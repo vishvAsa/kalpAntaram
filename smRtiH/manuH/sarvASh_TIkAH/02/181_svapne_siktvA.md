@@ -73,6 +73,11 @@ semen during a dream shall bathe, look at the Sun and repeat the Gāyatrī a hun
 **ब्रह्मचारि**ग्रहणं प्रकरणाच् च तस्यैवेदम् । व्यतिक्रमे प्रायश्चित्तं नेतरेषाम् । नियमास् तु तस्य –
 </details>
 
+<details><summary>भारुचिः (En - GPT 6.2 Sol.)</summary>
+
+Because the brahmacārin is mentioned and is the subject of the section, this expiation for transgression is for him alone, not for others. His observances are as follows:
+</details>
+
 <details><summary>सर्वज्ञानारायणः (मन्वर्थनिबन्धः)</summary>
 
 अकामतःस्त्रियमनुध्यायपि सुप्तः सकृद्गन्धपुष्पादिनार्चयित्वा त्रिजपेत् । अत्र प्रायश्चित्तोक्तिःप्रसङ्गात् । एतच्चान्येषामपि वनस्थादीनांब्रह्मचर्यनियमप्रवृत्तानाम् ।

@@ -127,6 +127,11 @@ four castes should be known as the *mleccha deśa*; other than this is Āryāvar
 अयम् अपि देशस्तुत्यर्थः श्लोकः । <u>एवं च नान्यत्र देशे असदाचारतोक्ता न भवति</u> (?) ।
 </details>
 
+<details><summary>भारुचिः (En - GPT 6.2 Sol.)</summary>
+
+This verse also is for the praise of the region. It does not state that conduct in another region is bad conduct [conjectural resolution of the double negative].
+</details>
+
 <details><summary>सर्वज्ञानारायणः (मन्वर्थनिबन्धः)</summary>
 
 आचार आचर्यमाणोधर्मः पारंपर्येपित्रादिपरंपराक्रमेणागतोन त्वधुनातनेन केनचिदनुष्ठितः । अन्तरालाः संकरजाताः । सदाचारः सद्दिराचीर्णोधर्मैत्युच्यते ।

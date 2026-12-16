@@ -69,6 +69,11 @@ sugar, clothes, skins, or flesh,—the thief must fast for three days.’
 तृणादीनां सारापेक्षया प्रायश्चित्तम् । सत्य् अपि च पेयत्वे पय आदीन्य् अपि भक्ष्यभोज्यान्तर्भूतानि द्रष्टव्यानि । **शुष्कान्नं** पर्पटकादि । **गुड**ग्रहणं सर्वगुडविकारार्थम् । **चेल**ग्रहणं शाणक्षौमदुकूलाद्यर्थम् । कार्पासादीनां त्व् अन्यत् प्रायश्चित्तं वक्ष्यति ॥ ११.१६५ ॥
 </details>
 
+<details><summary>भारुचिः (En - GPT 6.2 Sol.)</summary>
+
+The expiation is with reference to the value of grass and the others. And even though drinkable, milk and the like are to be regarded as included in things to chew and eat. Dried food is thin cakes and the like. The mention of molasses is for all its products. The mention of cloth is for hemp, linen, fine cloth and the like. But for cotton and the like he will state another expiation.
+</details>
+
 <details><summary>मानवार्यभाष्यम्</summary>
 
 भाष्य-शत्रु के जयरूप कार्य्य के लिये उचित काल अथवा

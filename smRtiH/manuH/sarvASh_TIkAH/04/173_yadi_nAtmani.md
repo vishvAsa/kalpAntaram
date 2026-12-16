@@ -70,6 +70,11 @@ This verse is quoted in *Vīramitrodaya* (Paribhāṣā, p. 68)—which adds ‘
 धर्माधर्मव्यवस्थाप्रामाण्यवच्छास्त्रस्य तत्प्रामाण्यात् । तथा च लोकवादः – अनुमानं चायुर्वेदशास्त्रतः लोकतश् च वचनीयः । मूलविनाशश् च व्याख्यातः पूर्वश्लोके ।
 </details>
 
+<details><summary>भारुचिः (En - GPT 6.2 Sol.)</summary>
+
+From not observing the result here, the undesirable act is not to be regarded as fruitless [conjectural reading]. Rather, through the enjoyment of undesirable fruits in his sons and grandsons the undesirable act gradually ripens. This is an explanatory statement, because otherwise there would follow the fault of obtaining what one has not done and destruction of what one has done, and contradiction with the treatise. By showing the connection of sons and the rest with undesirable fruit, this is a deterrent for the sake of abstaining from what should not be done. Accordingly one should not act, disregarding the treatise, by violating its established rule. For the violation of the established rule, which inheres principally in the self of the performer [the following statement concerning growth and impossibility of its effect is corrupt]. The word tāvat is to be explained with the expectancy indicated by a movement of the head [uncertain].
+</details>
+
 <details><summary>राघवानन्दः (मन्वर्थचन्द्रिका)</summary>
 
 कर्तर्यदृश्यमानमपि कृतं पुत्रादिषु फलतीत्याह यदीति अवश्यमेव भोक्तव्यंकृतंकर्म शुभाशुभमितिसमरणात्नात्मनि तच्छरीरावच्छेदेन फलति चेत्पुत्रपौत्रादिरूपशरीरप्राप्तावपि फलति । वाचनिकातिरिक्तफलस्यान्यत्रासंभवात् । न चैतद्वचनंव्यर्थमर्थवादेनाप्युपपत्तेः अतएव प्रियेषुस्वेषु सुकृतमप्रियेषु तु दुष्कृतमित्याद्यपि स्तुतिवादोहानौतूपायनमित्यादिसूत्रेणिरर्टङ्कः ।

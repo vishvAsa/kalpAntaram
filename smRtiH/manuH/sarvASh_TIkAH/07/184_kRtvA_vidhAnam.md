@@ -26,3 +26,8 @@ title = "184 कृत्वा विधानम्"
 
 प्रकृत्युपसंग्रहो ऽर्थमानाभ्यां लुब्धक्रुद्धाभिरक्षणं विशेषतः पार्ष्णिग्राहसंधानं जनप[दस्थापनं **मूले विधानम्**] । **यात्रिकं च** हस्त्यश्वादि । ये च परविषये दूष्यास् ते यातुर् **आस्पदा** भवन्ति, तांश् चात्मीकृत्य चारणं च परविषयप्रवृत्तिविज्ञानाय **सम्यग् विधाय** यथा चैतद् एवम् ॥ ७.१८४ ॥
 </details>
+
+<details><summary>भारुचिः (En - GPT 6.2 Sol.)</summary>
+
+The securing of the constituent elements by wealth and honours, particularly the protection of the greedy and angry, making peace with the enemy in the rear, and establishing the country securely, are arrangements at the base. The provisions for the expedition are elephants, horses and the like. Those disaffected in another's territory become the foothold of the man marching; having secured their allegiance and having duly arranged observation for knowledge of activity in the other territory, and this being so:
+</details>

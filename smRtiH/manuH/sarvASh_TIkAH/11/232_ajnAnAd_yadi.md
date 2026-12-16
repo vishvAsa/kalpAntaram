@@ -60,3 +60,8 @@ See Comparative notes for [Verse 11.228](http://www.wisdomlib.org/hinduism/book/
 
 ज्ञानकृतस्याप्य् अकुशलस्य निवृत्त्या शुद्धिः, किं पुनर् अज्ञानकृतस्येत्य् अनेन दर्शयति ॥ ११.२३० ॥
 </details>
+
+<details><summary>भारुचिः (En - GPT 6.2 Sol.)</summary>
+
+By this he shows that even an evil act knowingly committed is purified by desisting, how much more one committed unknowingly.
+</details>

@@ -59,3 +59,8 @@ See Comparative notes for [Verse 8.181-182].
 
 अथ प्राड्विवाकविज्ञातं पश्चान् नियो[जितं न दद्यात्] तत उभयं निगृह्य पूर्वं द्वितीयं च दाप्यः ॥ ८.१८२ ॥
 </details>
+
+<details><summary>भारुचिः (En - GPT 6.2 Sol.)</summary>
+
+If he returns that second deposit according to the manner in which it was deposited, there is nothing of which he is accused by others.
+</details>

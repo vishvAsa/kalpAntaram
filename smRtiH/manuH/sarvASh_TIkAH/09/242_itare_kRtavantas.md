@@ -61,3 +61,8 @@ See Comparative notes for [Verse 9.235].
 
 एतान्य् एव महापातकानि कृतवन्तः क्षत्रियादयो ऽकामतः सर्वस्वहरणं कार्याः पूर्वोक्तं वोत्तमसाहसं दण्ड्याः । एवं ब्राह्मणस्य प्रायश्चित्तम् अकु[र्व]तो ऽकामतो मध्यमसाहसो दण्डः, कामतो विवासनम् । क्षत्रियवैश्ययोर् अकामत उत्तमसाहसः सर्वस्वहरणं वा । कामतश् च वधः । शूद्रस्य त्व् अकामतः सर्वस्वहरणम् अङ्कनं च । कामतस् तु वधः ॥ ९.२४२ ॥
 </details>
+
+<details><summary>भारुचिः (En - GPT 6.2 Sol.)</summary>
+
+The Kṣatriyas and the rest who have committed these very grave sins unintentionally are to be subjected to confiscation of all their property, or are liable to the highest sāhasa fine stated before. Thus for the Brahmin not performing expiation, when he has acted unintentionally the fine is the middle sāhasa, when intentionally banishment. For Kṣatriya and Vaiśya, when unintentionally, the highest sāhasa or confiscation of all property, and when intentionally, corporal punishment. For the Śūdra, however, when unintentionally there are confiscation of all property and branding, and when intentionally, corporal punishment.
+</details>

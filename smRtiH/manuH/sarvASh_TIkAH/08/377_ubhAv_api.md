@@ -74,3 +74,8 @@ See Comparative notes for [Verse 8.374].
 
 अयं तु **कटाग्निना** दाहः शूद्रदण्डस्य वैकल्पिकस् ततो ज्ञेयः ॥ ८.३७६ ॥
 </details>
+
+<details><summary>भारुचिः (En - GPT 6.2 Sol.)</summary>
+
+This burning with a fire of straw is to be understood as an alternative to the punishment of a Śūdra.
+</details>

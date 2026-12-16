@@ -55,6 +55,11 @@ broke, not because the indwelling Brahmā willed it, hut because of its full *de
 **तस्मिन्न् अण्डे स भगवान् उषित्वा** [२ अक्ष् मिस्सिन्ग्] यकं कालं **परिवत्सरम्** । परिवत्सरशब्दो गर्भवृष्टिकालप्रदर्शनार्थः । नेतरपुरुषवत् पराधीनः । किं तर्हि । **स्वयम् एव** स्वेच्छयेत्य् अर्थः । ततो ऽनन्तरं गर्भवासकाले परिसमाप्ते **तद् अण्डम् अकरोद् द्विधा** । कथम् । **आत्मनो ध्यानात्** । आत्मनस् तत्रावस्थानकालपरिसमाप्तिम् अर्थलक्षणाद् बुद्ध्वा तद् अण्डम् औतराधर्येण द्विशकलम् अकरोत् ।
 </details>
 
+<details><summary>भारुचिः (En - GPT 6.2 Sol.)</summary>
+
+“That Lord, having dwelt in the egg” for a period of [two syllables missing] one year. The word parivatsara is intended to show the period of gestation [reading uncertain]. He is not dependent on another like other persons. Rather, “himself” means by his own will. Then, after the period of dwelling in the womb had been completed, he made that egg into two. How? “Through his own contemplation.” Having understood from the relevant indication that the period of his remaining there was complete, he divided the egg into two halves, one above and the other below.
+</details>
+
 <details><summary>सर्वज्ञानारायणः (मन्वर्थनिबन्धः)</summary>
 
 तस्मिन्निति । सएव तस्मिन्नण्डे परिवत्सरंवत्सरमभिव्याप्य स्वयमेवद्विधाकरोदात्मनोध्यानादात्मसंबन्धिनोधरणाविशेषात् ।

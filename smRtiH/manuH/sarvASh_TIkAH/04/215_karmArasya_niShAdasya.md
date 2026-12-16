@@ -67,6 +67,11 @@ the maleless woman;—of multitudes, of villages, of the accused and of those wh
 **कर्मारस्येति** । **कर्मारस्य **निषादवेणयोश् च दशमाध्यायवक्ष्यमाणयोः नटगायनव्यतिरिक्तस्यापि च **रङ्गावतरणजीविनः **सुवर्णकारशस्त्रविक्रयिणोश् चान्नं नाश्नीयात् ॥ ४.२१५ ॥
 </details>
 
+<details><summary>भारुचिः (En - GPT 6.2 Sol.)</summary>
+
+All these, engaged in those occupations, even while being Brāhmaṇas and the rest, are prohibited by these words, because of the force of a prohibition concerning what would otherwise be possible. Above one engaged in performance on the stage [and in] the profession of a śailūṣa was spoken of by that word. Here, however, even that man who has the occupation of entering the stage, and the singer or performer [reading uncertain], is censured. A dancer has previously been mentioned; here a dancer and others [of that kind] are included.
+</details>
+
 <details><summary>सर्वज्ञानारायणः (मन्वर्थनिबन्धः)</summary>
 
 कर्मारोलोहकारवृत्तिः । निषादोजालवृत्तिः । रङ्गावतारकोवाद्यादिप्रदर्शनवृत्तिः । वैणोवेणुषिटकादिकर ग्वृत्तिः । शस्त्रं खङ्गादि ।

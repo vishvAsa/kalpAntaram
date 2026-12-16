@@ -57,6 +57,11 @@ See Comparative notes for [Verse 5.24].
 चिरं पर्युषितान्नम् अपि **यवगोधूमयोर्** विकाराणाम् **अस्नेहाक्तानाम्** अयं भक्षणप्रतिप्रसवः । पूर्वेणाप्राप्तत्वाद् आरभ्यते ।
 </details>
 
+<details><summary>भारुचिः (En - GPT 6.2 Sol.)</summary>
+
+This is an exception permitting barley and wheat preparations even when stale for a long time and not mixed with fat. It is undertaken because this permission was not obtained through the previous statement.
+</details>
+
 <details><summary>सर्वज्ञानारायणः (मन्वर्थनिबन्धः)</summary>
 
 चिरस्थितंपर्युषितमस्नेहाक्तमप्याद्यं भोज्यं यवगोधूमयोर्विकारजातमित्यर्थः ।

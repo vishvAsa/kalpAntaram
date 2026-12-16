@@ -58,6 +58,11 @@ with his eyes, nor with his limbs; such should be the conduct of the cultured.�
 निगदव्याख्यातः श्लोकः । इदम् अन्यत् सद्धर्मप्रतिपत्तये कारणम् अन्धुनोच्यते ।
 </details>
 
+<details><summary>भारुचिः (En - GPT 6.2 Sol.)</summary>
+
+The verse is explained by its wording. Another means for acquiring good dharma is now stated.
+</details>
+
 <details><summary>सर्वज्ञानारायणः (मन्वर्थनिबन्धः)</summary>
 
 पाणिपादनेत्रवाक्चापलानि वृथाहस्तकरणोत्प्लवनकुतूहलित्वासंबद्धप्रापाः । अनृजुर्वक्रमतिः । परद्रोहाथैर्यत्कर्म तद्धीस्तत्परः ।

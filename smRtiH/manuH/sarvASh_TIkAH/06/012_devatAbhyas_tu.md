@@ -51,6 +51,11 @@ This verse is quoted in *Mitākṣarā* (on 3.46), which explains that the salt 
 तच्छेषवृत्तितास्य नियम्यते ॥ ६.१२ ॥
 </details>
 
+<details><summary>भारुचिः (En - GPT 6.2 Sol.)</summary>
+
+It is prescribed that he should subsist upon the remainder thereof.
+</details>
+
 <details><summary>सर्वज्ञानारायणः (मन्वर्थनिबन्धः)</summary>
 
 देवताभ्योहुत्वाग्रयणेष्टौ मेध्यतरं ग्राम्यापेक्षयापि मेध्यत्वात् । स्वयंकृतं लवणं वृक्षादिक्षारकृतम् ।

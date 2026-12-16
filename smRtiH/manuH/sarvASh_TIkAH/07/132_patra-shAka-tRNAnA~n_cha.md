@@ -55,3 +55,8 @@ medicinal herbs, liquids and condiments, flowers, roots, fruits, leaves, vegetab
 
 यथोक्तानां द्रुमादीनां लाभात् षड्भागादानम् ॥ ७.१३१–३२ ॥
 </details>
+
+<details><summary>भारुचिः (En - GPT 6.2 Sol.)</summary>
+
+The taking of a sixth share of the gain from the stated trees and the like.
+</details>

@@ -53,6 +53,11 @@ of sticking to their own duty; he himself should stick to his own Dharma’
 अधार्यमाणे न्यायन् दण्डे वर्णनिमित्ता धर्मा **दुष्येयुः** । ये च धर्मार्थकाम**सेतवः** ते च **भुद्येरन्** । किं बहुना, कः शक्नोति भगवन्तं दण्डं धर्मनामानं व्यवस्थाकारिणं बहुगुणत्वात् स्तोतुम् ॥ ७.२४ ॥
 </details>
 
+<details><summary>भारुचिः (En - GPT 6.2 Sol.)</summary>
+
+When just punishment is not maintained, the dharmas arising from varṇa would become corrupted, and the boundaries of dharma, wealth and desire would be broken. What need of saying much? Who is able to praise venerable punishment, designated dharma, the maker of established order, because of its many virtues!
+</details>
+
 <details><summary>मानवार्यभाष्यम्</summary>
 
 भाष्य-ब्राह्मणों को जल के साथ ही अर्थात् अर्घ्य जलादि

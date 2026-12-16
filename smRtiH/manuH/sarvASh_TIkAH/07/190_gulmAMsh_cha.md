@@ -93,3 +93,8 @@ This verse is quoted in *Parāśaramādhava* (Ācāra, p. 402);—and in
 
 विशेषतो गुलेष्व् एवंगुणाह् स्थाप्याः । ततो हि भयम् उत्पन्नं महते ऽनर्थाय भवति स्वबलेन ॥ ७.१९० ॥
 </details>
+
+<details><summary>भारुचिः (En - GPT 6.2 Sol.)</summary>
+
+Men possessing such qualities should particularly be stationed in the units. For danger arising there through one's own force becomes a great calamity.
+</details>

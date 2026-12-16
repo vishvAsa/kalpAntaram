@@ -72,3 +72,8 @@ See Comparative notes for [Verse 7.45].
 
 **पैशुनं** हेडकत्वं तच् च क्रोधात् क्रियते । एवं **साहसं** च । तच् च साधोर् नीचे कर्मणि नियोगः, कर्मोपरोधो वा निष्कारणम् । **द्रोह** उपांशुवधः, तन्त्रोपरोधो वा जीवत एव । **ईर्ष्या** विषयसाधारणत्वव्यावृत्तीच्छा । **असूया** परतुणोपघातार्था वाक्प्रवृत्तिश् चेष्टा वा, जिह्विकाधरविक्षेपहस्ताभिनयैः । **अर्थदूषणम्** अदानम् अपहरणं वा । **वाग्दण्डजपारुष्यं** प्रसिद्धार्थम् । एवं **क्रोधजो ऽपि गणो ऽष्टकः** ॥ ७.४८ ॥
 </details>
+
+<details><summary>भारुचिः (En - GPT 6.2 Sol.)</summary>
+
+Tale-bearing is malicious denunciation, which is practised from anger. So too violence: this is the employment of a good man in a base task, or the obstruction of his work without cause. Treachery is secret killing, or the obstruction of a man's affairs while he is still alive. Jealousy is the wish to prevent another from sharing an object. Envy is speech or activity directed to disparaging another's qualities, through gestures with the tongue, lip or hands. Injury to property is withholding or taking it away. Harshness arising from speech and punishment has a well-known meaning. Thus the anger-born group also consists of eight.
+</details>

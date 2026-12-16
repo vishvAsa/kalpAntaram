@@ -99,6 +99,11 @@ the pupil should with bis permission take the Bath, after having offered to him 
 गुर्वर्थविध्यर्थश्लोकः । क्षेत्रादीनां ग्रहणं सर्वद्रव्यप्रदर्शनार्थम् । सपरिसङ्ख्यैषा ।
 </details>
 
+<details><summary>भारुचिः (En - GPT 6.2 Sol.)</summary>
+
+The verse prescribes the teacher's fee. The mention of a field and the others illustrates all kinds of property. This is an enumeration accompanied by exclusion [parisaṃkhyā].
+</details>
+
 <details><summary>सर्वज्ञानारायणः (मन्वर्थनिबन्धः)</summary>
 
 तदेवाह । क्षेत्रमिति । अन्ततः पूर्वोलाभे प्रीतिप्रीतिहेतुं धान्याद्यावप्यन्ततैति यथायोगमनुषञ्जनीयम् ।

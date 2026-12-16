@@ -61,6 +61,11 @@ to the girl’s guardian has been prescribed with a view to securing a special e
 आसुरस्य् वैकल्पिकशुल्कग्रहणप्रतिषेधो ऽयम् ।
 </details>
 
+<details><summary>भारुचिः (En - GPT 6.2 Sol.)</summary>
+
+This is a prohibition of the optional acceptance of the bride-price in the Āsura form.
+</details>
+
 <details><summary>सर्वज्ञानारायणः (मन्वर्थनिबन्धः)</summary>
 
 लोभेन लोभात् । नत्वार्थधर्मबुद्ध्या ।

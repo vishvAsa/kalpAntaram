@@ -27,6 +27,11 @@ title = "041 मधुपर्के च"
 एवं च सति न केवलम् अप्रत्यवायकरस् तद्वधः । किं तर्हि । भृ(ह)त्यैव प्रधानक्रियाङ्गभावेनोभयेषां यजमानस्य पशूनां च यथा यज्ञ एवं मधुपर्के चेति स्तुतिपरम् एतद् अर्घ्यपशुमांसभक्षणस्यैवं सामर्थ्याद् विज्ञेयम् । यथा च तद्वधतयानुग्राही (?) यज्ञादिषु तथेदम् अपरं शास्त्रम् –
 </details>
 
+<details><summary>भारुचिः (En - GPT 6.2 Sol.)</summary>
+
+Thus the killing is not merely free of fault; rather it contributes to the welfare of both sacrificer and animals by constituting a subsidiary of the principal act [reading uncertain]. As at a sacrifice, so also at the madhuparka: from the purport of the statement it is understood as praise of the eating of the meat of an animal offered in honor. Just as the animal is benefited by its killing at sacrifices and the like, so the following is another statement of the treatise.
+</details>
+
 <details><summary>सर्वज्ञानारायणः (मन्वर्थनिबन्धः)</summary>
 
 उपसंहरति मधुपर्केचेति । यज्ञे पशुबन्धसौत्रामणीसोमेषु । पितृकर्मण्यष्टकायां । दैवतकर्मणि आश्वलायनगृह्यायुक्तपशुकल्पे अत्रैव ब्राह्मणेन हिंस्यादित्येवकारेण व्यवच्छिद्यापि नान्यत्रेति पुनर्वदन्नभ्यासे भूयांसमर्थंमन्यन्तैतिन्यायेन निमित्तान्तरेण पार्वणादावपि हिंसायाऽतिशयितप्रत्यवायहेतुतांदर्शयति ।

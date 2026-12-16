@@ -73,6 +73,11 @@ See Comparative notes for [Verses 9.122-123].
 ऋज्वर्थः श्लोकः । एतद् एकीयमतम्, मनुस् तु भगवान् आह ॥ ९.१२४ ॥
 </details>
 
+<details><summary>भारुचिः (En - GPT 6.2 Sol.)</summary>
+
+The meaning of the verse is straightforward. This is the view of some. But the venerable Manu says—
+</details>
+
 <details><summary>मानवार्यभाष्यम्</summary>
 
 पदा०-(कुमारब्रह्मचारिणां, विप्राणां, अनेकानि, सहस्राणि कुमारब्रह्मचारी ब्राह्मणों के कई हज़ार समुदाय (कुलसन्तति, अकृत्वा, दिवं, गतानि) कुल के निमित्त सन्तान उत्पन्न किये बिना ही स्वर्ग को गये हैं ॥

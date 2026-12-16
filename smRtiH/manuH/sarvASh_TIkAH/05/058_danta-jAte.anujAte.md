@@ -141,6 +141,11 @@ days; if the dead is a child less than two years old, the impurity attaches to t
 **दन्तजातानुजाते च** [अनुजातो] दन्तजाताद् बालतर इत्य् अर्थः । **कृतचौले** । **च**शब्दात् कृतोपनयनादौ च **संस्थिते** अशुद्धिशास्त्रलक्षणाद् अलौकिकाः (?) **बान्धवा** इत्य् अनेन सपिण्डा एवोच्यन्ते । तथा चोत्तरश्लोके विशेषयिष्यति "**सूतके च तथोच्यते**" इत्य् अस्य समानत्वाद् अप्रकृतस्याप्य् उपन्यासः । तद् इदानीम् अशुद्धिं दर्शयति –
 </details>
 
+<details><summary>भारुचिः (En - GPT 6.2 Sol.)</summary>
+
+Dantajāta and anujāta: anujāta means one younger than a child whose teeth have appeared. “One whose tonsure has been performed”: by the conjunction, when one whose initiation and so forth have been performed has died. Since impurity is a matter defined by the treatise, by the term “relatives” here are designated specifically the sapiṇḍas, not [all relatives in the ordinary sense]. And he will specify this in the next verse. “Likewise in the case of a birth, it is said”: because of the similarity, this is introduced even though it is not the principal subject under consideration. Now he shows the impurity.
+</details>
+
 <details><summary>सर्वज्ञानारायणः (मन्वर्थनिबन्धः)</summary>
 
 दन्तजाते जातदन्ते । अनुजाते जातदन्तादनुपश्चाज्जाते अजातदन्तैत्यर्थः । कृतचौलैचेति चकारादुपनीतेच संस्थितेमृते सर्वे बान्धवाः सपिण्डसमानोदकाः । सूतके बान्धवस्य जन्मनि । तथोच्यतैत्यशुद्धाः सर्वेबान्धवाइत्यर्थः ।  

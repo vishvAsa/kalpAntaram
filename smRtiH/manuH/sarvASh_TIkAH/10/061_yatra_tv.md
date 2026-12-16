@@ -52,3 +52,8 @@ See Comparative notes for [Verse 10.57].
 
 राज्ञो रक्षणार्थम् इदं निन्दावचनं विज्ञेयम्, विपर्ययस्तुत्यर्थम् । इदानीम् एषां कर्मस्व् अनधिकृतानां शुद्धिहेतुर् अयम् उच्यत उत्कर्षार्थम् ॥ १०.६१ ॥
 </details>
+
+<details><summary>भारुचिः (En - GPT 6.2 Sol.)</summary>
+
+This statement of censure is to be understood as for the king's protection [against mixture], and for praising the contrary. Now the means of purification of these persons not entitled to rites is stated for the purpose of elevation.
+</details>

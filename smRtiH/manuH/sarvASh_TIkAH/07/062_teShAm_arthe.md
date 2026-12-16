@@ -64,3 +64,8 @@ See Comparative notes for [Verse 7.60].
 
 **तेषाम् अर्थे** शुचयो ऽर्थस्यायव्यययोः स्थाप्याः । दृष्टकर्मतयाविषादिनः **शूरा** बलाध्यक्षा भीरवस् तु भोजनादौ नियोक्तव्याः । सर्वे चैते **दक्षाः** कर्याः, ते हि द्वन्द्वोपनिपातान् अपरिगणय्योत्थानशीलतया स्वामिनः कार्यकालं नातिपातयन्ति ॥ ७.६२ ॥
 </details>
+
+<details><summary>भारुचिः (En - GPT 6.2 Sol.)</summary>
+
+In their financial affairs, pure men should be stationed over income and expenditure. Courageous men, not despondent because they have seen action, should be commanders of the army; the timid should be employed in matters of food and the like. All these should be diligent, for, being disposed to exert themselves without regard to the onset of opposing conditions, they do not allow the time for their master's work to pass.
+</details>

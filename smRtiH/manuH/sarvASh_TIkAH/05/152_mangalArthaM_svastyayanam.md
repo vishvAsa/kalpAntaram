@@ -68,6 +68,11 @@ It is quoted in *Smṛtitattva*, (p. 130) which adds the following notes:—‘*
 **स्वस्त्ययनं** विवाहस् तत्र यो मन्त्रप्रयोगः स **मङ्गलार्थं** न स्वत्वहेतुः । येन सत्त्वे सति वाग्दानेन मङ्गलप्रयुक्तिर् इयं युक्ता (?) "दशास्याम् पुत्रान् आ धेहि पतिम् एकादशं कृधि" (र्व् १०.८५.४५) इत्येवमादिप्रजापतेर् मन्त्रहोमाभ्यां विवाहेषु स्वीकृतायां वाग्दानेन युज्यते । इतश् च तं शुश्रूषेत जीवन्तं "संस्थितं च न लङ्घयेत्" (म्ध् ५.१५१) येन –
 </details>
 
+<details><summary>भारुचिः (En - GPT 6.2 Sol.)</summary>
+
+The svastyayana is the marriage ceremony; the application of mantras there is for auspiciousness, not the cause of the relation of possession. Since that relation is already established by verbal giving, this application for auspiciousness is appropriate. The mantras and offerings to Prajāpati in marriages, beginning with दशास्याम् पुत्रान् आ धेहि पतिम् एकादशं कृधि, “Place ten sons in her; make the husband the eleventh” (Ṛgveda 10.85.45), are appropriately employed when she has been accepted by verbal giving. And for this reason she should serve him while alive, “and when he has died she should not transgress against him” (5.151), because:
+</details>
+
 <details><summary>सर्वज्ञानारायणः (मन्वर्थनिबन्धः)</summary>
 
 अत्र केनाप्यधिकारिणा यदि न दत्ता बलाद्धोमादिना ब्राह्मणेन स्त्री संस्क्रियते तदापि विप्रस्य तत्रस्वाम्यमस्तीति प्रसङ्गाद्दर्शयतिमङ्गलार्थमिति । यत्पुण्याहवाचनादि स्वस्त्यनं तन्न स्वाम्यकारकं मङ्गलार्थत्वेनान्यार्थत्वान्मनवेतल्पमितिभुतेः कन्यायामन्वक्षितत्वेमजापतिदैवतत्वात्कन्याविवाहे योहोम्यरूपोयज्ञः सप्त-

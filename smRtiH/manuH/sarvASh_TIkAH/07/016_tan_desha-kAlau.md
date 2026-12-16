@@ -85,3 +85,8 @@ each man gets into the habit of following his own Dharma. The person who follows
 
 ग्रामारण्यबाह्याभ्यन्तररथ्यादिर् **देशः** । दिवा नक्तं बालो युवा स्थविर इति **कालः** । **शक्तिः** शरीरगतार्थगता च । **विद्या** त्रयी शाङ्गोपाङ्गा । एतदपेक्षया दण्डः प्रणेयः । अन्यथा प्रणीतो ऽनर्थम् उत्पादयति, अर्थं च न करोतीति दण्डस्तुत्यर्थो ऽयम् अनुवादः । दण्डपातनविधिं तूपरिष्टाद् वक्ष्यत्य् अपराधं प्रतिज्ञायेति ॥ ७.१६ ॥
 </details>
+
+<details><summary>भारुचिः (En - GPT 6.2 Sol.)</summary>
+
+Place is the village, forest, outside or inside, a street and the like. Time is day or night, or the condition of a child, a young man, an elderly man. Capacity pertains to the body and to wealth. Learning is the threefold Veda together with its limbs and subsidiary limbs. Punishment is to be applied in consideration of these. Otherwise, when applied, it produces harm and does not accomplish its purpose. Thus this is a repetition intended to praise punishment. He will state the rule for the infliction of punishment later, having ascertained the offense.
+</details>

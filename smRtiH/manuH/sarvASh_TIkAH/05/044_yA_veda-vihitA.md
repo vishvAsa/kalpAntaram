@@ -63,6 +63,17 @@ See Comparative notes for [Verse 5.42].
 कथं पुनस् तुल्ये प्राणिव्यपादने लौकिक्या अधर्मः शास्त्रीयाया धर्म इत्य् अत आह **येति **। **या **शास्त्रनोदिता **हिंसा **स्थावरजङ्गमे **ऽस्मिन् **जगति अनादिकालप्रवृत्तां तां हिंसाकार्याभावाद् **अहिंसाम् एव विद्यात् **। अतो नान्यप्रमाणको धर्मो **वेदाद् **एव **निर्बभौ** प्रकाशताम् गतः । एवं च नात्र कुतार्किकवितर्का आक्रमन्ते ॥ ५.४४ ॥
 </details>
 
+<details><summary>भारुचिः (En - GPT 6.2 Sol.)</summary>
+
+Because the harmful effect of injury is absent, and because it is approved [reading uncertain].
+
+वेदाद् धर्मो हि निर्बभौ ॥ ५.४४ ॥
+
+—for dharma sprang from the Veda.
+
+Not from another source of knowledge. Accordingly, through the distinction of domains between the performance and the definition of injury known from Vedic and Smṛti testimony, authority is to be determined [the precise expression is damaged]. Here injury does not consist merely in causing another to suffer, nor does the mere absence of another's suffering define non-injury, because exceptions are seen in both cases. Even an action benefiting another which is accompanied by pain may be said to be truly non-injury [reading uncertain]. Otherwise the lack of efficacy of the treatises with regard to the various doctrinal assertions would follow, and that is not admitted. Thus the statement “for dharma sprang from the Veda” is appropriate. The following is another verse intended to prohibit injury; from the context it is an explanatory statement for the prohibition of eating meat contrary to the rule.
+</details>
+
 <details><summary>सर्वज्ञानारायणः (मन्वर्थनिबन्धः)</summary>
 
 नियता सर्वैरनुष्ठीयमाना । अहिंसामेव तां तामेवाहिंसां अहिंसासाम्याभिधानेएवकार स्यानुपयोगात् । निर्बभौ प्रकाशंगतः ।

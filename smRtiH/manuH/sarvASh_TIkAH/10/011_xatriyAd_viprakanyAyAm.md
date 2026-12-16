@@ -59,6 +59,11 @@ See Comparative notes for [Verse 10.6].
 प्रातिलोम्येन यथाक्रमं क्षत्रियाद् ब्राह्मण्यां सूतः । विस्यात् क्षत्रियायां मागधः। ब्राह्मण्यां वैदेहकः ॥ १०.११ ॥
 </details>
 
+<details><summary>भारुचिः (En - GPT 6.2 Sol.)</summary>
+
+In reverse order, respectively, from a Kṣatriya in a Brahmin woman a Sūta; from a Vaiśya in a Kṣatriya woman a Māgadha; in a Brahmin woman a Vaidehaka.
+</details>
+
 <details><summary>मानवार्यभाष्यम्</summary>
 
 पदा०-(स्वयं, आहृतैः, मेध्यैः, वासन्तशारदैः, मुन्यन्नैः) वसन्त ऋतु=चैत्र, वैशाख और शरदऋतु=कार, कार्त्तिक में उत्पन्न हुए मुनि अन्नों को स्वयं लाकर (पुरोडाशान्, चरून्, चैव) पुरोडाश और चरू बना (विधिवत्, पृथक्, निर्वपेत्) विधिपूर्वक पृथक् २ रख कर होम करे ॥

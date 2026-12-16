@@ -62,3 +62,8 @@ very limb shall be taken away from him such is the law ordained by Manu.’
 
 यस्याङ्गस्य हस्तस्य वा पादस्य वा बलम् आश्रित्य स्तेनः स्तेये प्रवर्तते तत् तद् एवास्य छेत्तव्यम् । तद् यथा । ग्रन्थिच्छेदको हस्तबलं हस्ताच्छेदकः पादबलम् । यश् च दण्डितो ऽपि पौनह् पुन्येन वर्तते अपरिगणय्य पूर्वदण्डं तस्यायम् अङ्गच्छेद् उच्यते । तद् उक्तम् "वधदण्डम् अतः परम्" इति । एवं च क्वचिच् छेदनविधानम् अर्थवद् भवति । यथा सति छेदने हस्तच्छेदनम् अस्य ॥ ८.३३३ ॥
 </details>
+
+<details><summary>भारुचिः (En - GPT 6.2 Sol.)</summary>
+
+Whichever limb, whether hand or foot, the thief relies on for its strength in proceeding with theft, that very limb is to be cut off. For instance, the cutter of knots relies on the strength of the hand, and another offender on the strength of the foot [the second designation is damaged]. And this cutting off of a limb is stated for one who, even after being punished, repeatedly acts without regard for the former punishment. That was stated by वधदण्डम् अतः परम् (thereafter corporal punishment). And thus the prescription of cutting in particular cases becomes meaningful, for instance, when cutting is due, cutting off his hand.
+</details>

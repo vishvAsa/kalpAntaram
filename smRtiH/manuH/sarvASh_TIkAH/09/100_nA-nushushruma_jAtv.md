@@ -45,3 +45,8 @@ See Comparative notes for [Verse 9.98].
 
 एवं च सति शुल्कदोषान् नियोगो ऽपि सपिण्डे नास्ति । अतो देवराभावपक्षे नियतः प्रजनविभागः ॥ ९.१०० ॥
 </details>
+
+<details><summary>भारुचिः (En - GPT 6.2 Sol.)</summary>
+
+Thus, because of the fault of the bride-price, there is also no appointment to a sapiṇḍa. Hence in the case of absence of a brother-in-law, the arrangement for procreation is restricted. [The construction is uncertain.]
+</details>

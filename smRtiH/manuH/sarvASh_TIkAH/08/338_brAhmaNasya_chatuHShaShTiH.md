@@ -132,3 +132,8 @@ also makes a difference; for knowing persons, the punishment is specially severe
 
 उक्तशेषाणां च द्रव्याणाम् अपहरणे एष दण्डः स्यात् । एतेषाम् एव वा स्तेयाभ्यासे सुवर्ण[स्तेये वा । विदुषो ऽतिर]मे दण्डभूयस्त्वम् । एवं राज्ञो ऽपि स्यात् । तथायं पूर्वशेषत्वाद् अर्थवाद एष, न दण्डविधिः । यदि चास्यार्थवादत्वं भवति ततो वाग्दण्डपारुष्यादिषु [यत् यत्] दण्डालपत्वम् उक्तं तत् समञ्जसं भवति । अथ श्रुतिसामर्थ्याद् यथोपदेशम् अयं दण्डविकल्प इष्यते, यथा प्रकाशरहस्यप्रायश्चित्तेषु ततो ऽस्य विधित्वम् । एवं च सति ब्राह्मणदण्डविकल्पश् च वृद्धस्वाध्याय्यपक्षया (?) वेदितव्यः, यथान्यत्र । स्तेयापवादार्थं त्व् इदम् अधुनोच्यते ॥ ८.३३७ ॥
 </details>
+
+<details><summary>भारुचिः (En - GPT 6.2 Sol.)</summary>
+
+For the taking of the remaining articles also, this is to be the punishment. Or it applies on repetition of theft of these very articles, or in theft of gold. There is greater punishment for the transgression of one who knows; thus it would also apply to the king. Since this is a supplement to the preceding statement, it is an explanatory statement and not a rule prescribing punishment. And if it has the character of an explanatory statement, the smallness of the punishments stated for verbal and bodily assault and the like is consistent. But if, on the strength of the express wording, this alternative of punishment is accepted in accordance with the instruction, as in the public and secret expiations, then it is a rule. And thus the alternative of the punishment of a Brahmin is to be understood with reference to the case of one advanced in Vedic study, as elsewhere. Now the following is stated as an exception to theft.
+</details>

@@ -49,3 +49,8 @@ See Comparative notes for [Verse 9.235].
 
 नैते राज्ञा धृतदणा इति कृत्वा ज्ञातिसंबन्धिभिः परिग्राह्याः । एवं च सति व्याध्यादियोगे ऽप्य् एषु दया न कर्तव्या । ज्यैष्ठ्यादिगुणयोगे च नैते नमस्कार्याः, प्रत्युत्थानादिभिः । एष एव चात्र वचनसामर्थ्याद् धर्मो विज्ञेयः । न तु स्वातन्त्र्येण दया विनयो वा पूर्वोपदिष्ट इति ॥ ९.२३९ ॥
 </details>
+
+<details><summary>भारुचिः (En - GPT 6.2 Sol.)</summary>
+
+The relatives and connections should not accept them on the ground that they have undergone punishment by the king. Thus even when they are afflicted with illness and the like, compassion is not to be shown to them. And even though they possess qualities such as seniority, they are not to be saluted by rising and the like. And here this alone is to be understood as dharma by the force of the statement, not the compassion or respect independently prescribed before.
+</details>

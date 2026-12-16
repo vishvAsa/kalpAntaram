@@ -70,3 +70,8 @@ cowdung, and butter,—having eaten these, if one fasts on the following day, it
 
 कृच्छ्रसाध्यत्वात् कृच्छ्रप्रतिमो[चन]वचनात् वा कृच्छ्रम् ॥ ११.२१०–२११ ॥
 </details>
+
+<details><summary>भारुचिः (En - GPT 6.2 Sol.)</summary>
+
+It is called kṛcchra either because it is accomplished with difficulty or because it is stated to release one from distress. [Conjectural reading.]
+</details>

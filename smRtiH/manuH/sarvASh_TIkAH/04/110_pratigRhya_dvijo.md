@@ -67,6 +67,11 @@ things connected with Śrāddhas,—on accepting the gift of these, it is unfit 
 एकोद्दिष्टं नवश्राद्धं यत्रैकवन् मन्त्राणाम् ऊहस् तदा मन्त्रणं **प्रतिगृह्य** **विद्वान्** अपीति शब्दलोपः । <u>केचित्</u> त्व् आहुः- न त्र्यहम् । किं तर्हि ।
 </details>
 
+<details><summary>भारुचिः (En - GPT 6.2 Sol.)</summary>
+
+The ekoddiṣṭa is a śrāddha for one recently deceased, in which there is modification of the mantras into the singular. Having accepted an invitation to it, even a learned man [should desist]; there is omission of the word “even.” Some, however, say, not for three days; how then?
+</details>
+
 <details><summary>सर्वज्ञानारायणः (मन्वर्थनिबन्धः)</summary>
 
 एकोद्दिष्टनिकेतनंप्रेतश्राद्धामन्त्रणंप्रतिगृह्य तदा मन्त्रणादि त्र्यहंराज्ञश्चन्द्रस्य राहोःसकाशात् । सूतके प्रसवेराहुच्छायाभिभूतस्य पुनरुद्भवे राहोश्चेति चकारोभिन्नक्रमोराज्ञश्चेत्यर्थः । तेन यदितरराहुसूतक-

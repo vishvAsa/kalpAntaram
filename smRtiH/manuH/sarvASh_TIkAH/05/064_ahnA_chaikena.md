@@ -95,6 +95,11 @@ village till the stars become visible; and at night, till the appearance of the 
 **शवस्पृशः** प्रेतहाराः, न तत्स्पृष्टाः । तेषां सचेलस्नानं वक्ष्यति । दिवाकीर्तिश्लोके (म्ध् ५.८५) श्लोकबन्धानुविधानेन चापयशो (?) दशरात्रम् इदम् उपदिष्टं शवस्पृशां विज्ञेयम् । तथा चोत्तरश्लोके वक्ष्यति "प्रेतहारैः समं तत्र दशरात्रेण शुध्यति" (म्ध् ५.६५) । "**त्र्यहात् तूदकदायिनः**" इति वर्षेषूदकदायिषु सत्सु तत्र केवलोदकदायिन एव ससमानोदका गृह्यन्ते, नान्ये सामर्थ्यात् ।
 </details>
 
+<details><summary>भारुचिः (En - GPT 6.2 Sol.)</summary>
+
+“Those who touch the corpse” means those who carry the corpse, not merely those who have touched it. He will prescribe for the latter a bath with their clothes on. And according to the construction of the verse concerning the Divākīrti (5.85), [a textual variant concerning] ten nights for those who touch the corpse is to be understood. Accordingly in the next verse he will say, “he becomes pure after ten nights together with the bearers of the corpse” (5.65). “But those who give water after three days”: of the persons who give water, from the purport of the statement only samānodakas who merely give water are understood here, not the others.
+</details>
+
 <details><summary>सर्वज्ञानारायणः (मन्वर्थनिबन्धः)</summary>
 
 अन्हैकेनरात्र्याअहोरात्रेणेत्यर्थः । त्रिरात्रैस्त्रिभिर्नवरात्रेणेत्येवंदशभिर्दिनै : शवस्पृशोधनाभिसंधिनाशवस्पृशोवहनादिकर्तारोविशुद्ध्यन्ति । एतदाशौचमुक्तम् । प्रायश्चित्तंतु स्मृत्यन्तरोक्तम् । उदकदायिनः समानोदकाः । समानोदकमरणे त्र्यहाच्छुध्यन्ति ।

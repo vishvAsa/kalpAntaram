@@ -68,6 +68,11 @@ the *keśānta*.’
 **केशान्तो** नाम स्मार्तस् तस्य संस्कारश् चूडाकरणादीषद् भेदो गृह्यकारैर् उपदिष्टः स चास्मिन् काल एकवेदब्रह्मचारिणो व्रतस्नातस्य युज्यते । यावद् ग्रहणं ब्रह्मचारिणश् च मेधाविन एवान्येषां न चैतच् छक्यते वक्तुम् इतरेषाम् अयं नास्तीति नित्यत्वात् संस्कारान्तो ऽनेन न्याये नैतेषाम् अपि ब्रह्मचारिणां केशान्तः समावृत्त्यनन्तरम् अवश्यं भावी प्रकल्प्यकालो विज्ञेय इति । येषां तु नास्त्य् एवायम्, (?) तेषां स्मृत्यन्तरविरोध इत्य् एते चत्वारिंशत् संस्कारा इति । "प्राङ् नाभिवर्धनात् पुंसः" (म्ध् २.२९) इत्य् एतत् पुङ्ग्रहणं स्त्रीनपुंसकनिवृत्त्यर्थम् उक्तम् । एवं च जातकर्मादिभिः संस्कारैः स्त्रीणाम् अनधिकारे प्रप्त इदं तदधिकारार्थम् आरभ्यते ।}
 </details>
 
+<details><summary>भारुचिः (En - GPT 6.2 Sol.)</summary>
+
+Keśānta is a sacrament taught by Smṛti, differing slightly from the rite of making the tuft and taught by the authors of the Gṛhya scriptures. It is appropriate at this time for a student of one Veda who has taken the bath at the completion of his vow; and for an especially intelligent student whose studentship lasts until his acquisition of the Veda, [the remaining qualification is uncertain]. But it cannot be said that the rite does not apply to the others, because the sacrament is obligatory. According to this principle, the Keśānta of these students also is necessarily to be regarded as having an assigned time after Samāvartana. Those who assert that it does not apply at all to certain persons would contradict another Smṛti, namely the statement that there are forty sacraments. In “प्राङ्नाभिवर्धनात्पुंसः” — “For a male before the cutting of the umbilical cord” (2.29), it was said that the mention of the male excludes women and persons of neuter sex. Thus, when ineligibility of women for the birth rite and the other sacraments would follow, the following is introduced for establishing their eligibility.
+</details>
+
 <details><summary>नन्दनः (नन्दिनी)</summary>
 
 षोडशे जन्मनआरभ्य । ततोद्यधिके चतुर्विंशे ।

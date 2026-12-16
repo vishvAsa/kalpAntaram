@@ -90,3 +90,8 @@ and subsist on grains unseparated from the husk for one year.’
 
 एवं च मृतस्य शुद्धिर् विज्ञेया । तया च सुरायाग्निवर्णत्वम् अनुगृहीतं भवति । **मोहाद्** इति चात्र यद् उक्तम्, तत् पूर्वत्रार्थनिर्देशलिङ्गम्, यद् उक्तम् "प्रायश्चित्तीयतां प्राप्य मोहात् पूर्वकृतेन वा" इति, अत्र मोहस्य स्वशब्देनैवोपदेशात् ॥ ११.८९ ॥
 </details>
+
+<details><summary>भारुचिः (En - GPT 6.2 Sol.)</summary>
+
+Thus purification of the deceased is to be understood. And the quality of being hot as fire of that Surā is thereby supported. And what is said here, “through delusion,” is an indication of the meaning designated previously, in “having become liable to expiation through delusion or something previously done,” since here delusion is taught by its own word.
+</details>

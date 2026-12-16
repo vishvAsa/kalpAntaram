@@ -67,6 +67,11 @@ sense that where one uses the term ‘*Brāhmaṇaparivrājaka*’, the Brāhma�
 **क्षत्रियादीनां** च **वीर्यादि**ग्रहणं प्रकृतार्थस्तुत्यर्थम् अप्रकरणाद् वीर्यादीनां दृष्टान्तत्वेन । एवं च व्यवस्थिते प्रकरणार्थे,
 </details>
 
+<details><summary>भारुचिः (En - GPT 6.2 Sol.)</summary>
+
+The mention of prowess and the like among Kṣatriyas and the others is for the praise of the subject under consideration. Since these are not the topic of the section, prowess and the other factors are mentioned by way of illustration. The subject of the section having thus been established:
+</details>
+
 <details><summary>सर्वज्ञानारायणः (मन्वर्थनिबन्धः)</summary>
 
 ज्ञानतोज्ञानाधिक्येन ।

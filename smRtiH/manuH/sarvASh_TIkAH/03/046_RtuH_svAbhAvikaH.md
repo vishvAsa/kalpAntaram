@@ -67,6 +67,11 @@ See Comparative notes for [Verse 3.45].
 **स्वाभाविको** नाम **ऋतुः स्त्रीणां** यो न द्रव्यरागरोगैः (?) प्रवर्तते चतुर्भिर् इतरैः प्रथमैर् अशुचिभिः सार्धं सद्विगर्हितैर् इति निन्दार्थवादो निवृत्त्यर्थः ।
 </details>
 
+<details><summary>भारुचिः (En - GPT 6.2 Sol.)</summary>
+
+The natural fertile period of women is that which is not brought about by substances, passion or disease [the compound is uncertain]. Together with the other four, the first ones which are impure and condemned by the good [the missing or displaced portion of the verse is presupposed here], this is an explanatory condemnation for the purpose of abstention.
+</details>
+
 <details><summary>सर्वज्ञानारायणः (मन्वर्थनिबन्धः)</summary>
 
 स्वाभाविकः स्त्रीभावनियतः कस्याश्चिदाधिक्यमपि व्याध्यादिना शोणिताधिक्येन भवतीत्यर्थः । इतरैरगर्हितैर्निन्दितैश्चतुर्भिः सहेति वदन्नवशिष्टान्यहानि द्वादशेति दर्शयति रात्रयैति वचनमुपगमयोग्यद्दादशाहोरात्रेषु रात्रावेव गमनंन दिवेति कथयितुं । अहोभिरिति त्वहोरात्रोपलक्षणम् ।

@@ -59,3 +59,8 @@ See Comparative notes for [Verse 10.101].
 
 जीवितात्यये सर्वान्नाभ्यनुज्ञानार्थाः पञ्चश्लोकाः परकृत्यर्थवादाः विज्ञेयाः ॥ १०.१०४–०८ ॥
 </details>
+
+<details><summary>भारुचिः (En - GPT 6.2 Sol.)</summary>
+
+The five verses are to be understood as explanatory accounts of others' actions for permitting every kind of food when life is endangered.
+</details>

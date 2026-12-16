@@ -51,3 +51,8 @@ incantations or medicinal herbs, and those who perform malevolent rites, should 
 
 क्रूराभिन्नदुष्टयोर् वर्णलोपेन गुणवृत्त्योच्यन्ते । "केलान्" इत्य् अपरः पाठः, ते चातिकामुकाः केलीजीवि[नः । "कैलान्" इत्य् अपरे] पठन्ति- सङ्केतकारिणः । **पाषण्डस्थांश् च मानवान्** श्रुतिस्मृतिबाह्येष्व् आश्रमलिङ्गेषु व्यवस्थितान् । [**विकर्मस्थो**] ऽधिकारविरोधेन कर्मस्थः [इति] शब्दस् सतन्त्रः, शौण्डिकविशेषणा[र्थो व(आ)] । सर्वान् एतान् **निर्वासयेत् पुरात्** । प्रवासनकार्यस्य चविशेषाद् राष्ट्राद् अप्य् एते ऽर्थतो निर्वास्याः । अत्र च कितवप्रसङ्गेन कुशीलवादीनाम् अपि प्रतिषेधः क्रियते । येन ॥ ९.२२५ ॥
 </details>
+
+<details><summary>भारुचिः (En - GPT 6.2 Sol.)</summary>
+
+Cruel and wicked persons are designated by a secondary usage through omission of letters. [The grammatical observation is obscure.] The alternative reading is केलान्; these are those excessively given to pleasure, who make a living by amorous play. Others read कैलान्: those who arrange assignations. Men adhering to heterodox paths are those established in the insignia of āśramas outside Śruti and Smṛti. “One engaging in improper activities” is one engaged in work contrary to eligibility; the word stands independently, or qualifies the seller of intoxicants. All these he should banish from the city. And owing to the common purpose of banishment, they are by implication to be banished also from the kingdom. Here, in connection with gamblers, there is also prohibition of entertainers and the rest. Because—
+</details>

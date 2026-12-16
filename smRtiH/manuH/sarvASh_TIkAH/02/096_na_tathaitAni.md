@@ -88,6 +88,11 @@ is disgusted with birth, with death and with mental and physical ailments. The i
 यथोपदेशप्रसङ्ख्यानेनेत्य् अधिकृतप्रसङ्ख्यानस्तुतिः । तथा चार्थवत् प्रसङ्ख्यानम् अनया स्तुत्या गम्यते एवं च सतीन्द्रियसंयमोपदेशसहकारेण प्रसङ्ख्यानोपदेशस्याप्य् अर्थवत्त्वं विज्ञेयम् । **[६८]** कस्मात् पुनर् अत्रेवम् अतिमहान् प्रयत्नः क्रियते, यस्मान् न केवलम् इन्द्रियसंयमः साक्षाद् अदृष्टप्रयोजनं शास्त्रसामर्थ्याद् भवति । किं तर्हि । विहितकर्मानुष्ठानसमाधिप्रणाडिकया च पुरुषार्थकारी । तथा चैतद् दर्शयति ।
 </details>
 
+<details><summary>भारुचिः (En - GPT 6.2 Sol.)</summary>
+
+“By knowledge” means by discriminative reflection in accordance with the instruction. This is praise of the discriminative reflection under consideration. Thus through this praise discriminative reflection is understood to have a purpose. The purpose of the instruction in discriminative reflection, as an auxiliary to the injunction of restraint of the senses, is thus to be understood. Why is such great effort made here? Because restraint of the senses does not merely have a direct unseen purpose owing to the force of the scripture. What then? It also serves a human end indirectly through concentration in the performance of the prescribed acts. And this is shown:
+</details>
+
 <details><summary>सर्वज्ञानारायणः (मन्वर्थनिबन्धः)</summary>
 
 न चैवमुपभोगमात्रेणेन्द्रियजयमिति ग्राह्यमित्याह न तथेति । एतानीन्द्रियाणि विषयेषु वर्तमानानि पूर्वपूर्वजन्मसंस्कारवशात् प्रदुष्टानि दोषजनकानि ज्ञानेनात्मनः शरीरादिव्यतिरिक्तस्य ज्ञानेन विषयदोषभावनेन च नित्यम् ।

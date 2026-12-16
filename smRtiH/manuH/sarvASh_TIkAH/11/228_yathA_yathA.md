@@ -42,3 +42,8 @@ See Comparative notes for [Verse 11.228].
 
 **यथा यथेति** । मनुष्यः पापं कृत्वा तेन पापेन स्वयम् एव यथा यथा ख्यापयति मयेदं दुष्टं कर्म कृतम् इति निन्दति तथा तथा तं शरीरस्थं क्षेत्रज्ञं पुण्यपापयोः तदाश्रयत्वात् तेन पापेन जीर्णचर्मेव सर्पस् तस्मात् पापात् प्रमुच्यते इति ख्यापनार्थवादः॥ ११.२२७ ॥
 </details>
+
+<details><summary>भारुचिः (En - GPT 6.2 Sol.)</summary>
+
+The person dwelling in the body is figuratively designated by the word for the body, on account of its being his abode, as with a platform. For merit and sin have their abode in the self. And thus:
+</details>

@@ -57,3 +57,8 @@ any Brāhmaṇa in his realm to perish from want, nor any other loading a pious 
 
 इमे अधिके यागदाने राज्ञो विधीयेते । नित्यवद् एवानयोर् अप्य् अकरणे प्रत्यवाय एव ॥ ७.७९ ॥
 </details>
+
+<details><summary>भारुचिः (En - GPT 6.2 Sol.)</summary>
+
+These additional sacrifices and gifts are prescribed for the king. As in the case of obligatory acts, there is fault in the omission of these two also.
+</details>

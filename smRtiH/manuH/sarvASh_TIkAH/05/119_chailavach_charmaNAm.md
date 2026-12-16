@@ -101,6 +101,11 @@ grains should be sprinkled with water.’
 यच् **चैलानाम्** (?) उच्यते तत् कार्यसामान्यात् तालपत्रमयादीनाम् अपि स्याच् **छाकादीनाम्** अपि **चैलवद्** इति सिद्धे **धान्य**ग्रहणात् वाक्यताम् अपेक्ष्यत् (?) तच् **छाकादीनाम्** आत्मनस् तुष्ट्याशौचम् इति कल्प्यम् । अयम् अपि समाचारात् प्रायोगिक एव । उपघाते तु स्मृत्यन्तरं समाचारो वान्वेषणीयः ।
 </details>
 
+<details><summary>भारुचिः (En - GPT 6.2 Sol.)</summary>
+
+What is stated for cloth also applies, because of a common purpose, to things made of palm leaves and the like. Even if it were established that vegetables and the like should be purified as cloth is, owing to the mention of grain, the wording is to be considered [the sentence is damaged]. The purification of vegetables and the like should be construed as determined by satisfaction of one's own mind. This too, from established practice, is for ordinary ritual use. In cases of specific defilement, another Smṛti or established conduct should be investigated.
+</details>
+
 <details><summary>राघवानन्दः (मन्वर्थचन्द्रिका)</summary>
 
 किंच चैलवद्बहुत्वे प्रोक्षणं अल्पत्वे क्षालनं वैदलानांवंशदलादिनिर्मितानाम् ।

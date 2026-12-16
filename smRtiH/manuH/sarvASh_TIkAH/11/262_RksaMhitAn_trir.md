@@ -48,3 +48,8 @@ Sāmaveda, or thrice recites one of these three Vedas, and fasts,—that is the 
 
 अस्येयं स्तुतिः प्रवृत्त्यर्था ॥ ११.२५९ ॥
 </details>
+
+<details><summary>भारुचिः (En - GPT 6.2 Sol.)</summary>
+
+This praise of it is for the sake of encouraging performance.
+</details>

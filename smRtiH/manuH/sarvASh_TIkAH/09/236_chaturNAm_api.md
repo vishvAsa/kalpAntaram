@@ -71,3 +71,8 @@ See Comparative notes for [Verse 9.235].
 
 **चतुर्णाम् अपीति** वचनात् तत्संबन्धी पञ्चमो गृह्यते । स्त्रीबालब्राह्मणवधे [व]धदण्ड उक्तः । **चतुर्णाम् अपि चैतेषाम्** इत्य् अत्र श्लोक [अङ्क]न[ं] धनदण्डश् च । तद् एतत् पातकानुरूपं कार्यम् । शूद्रस्य तु ब्रह्महत्याप्रायश्चित्तम् अकुर्वतो दण्डद्वयम् ॥ ९.२३६ ॥
 </details>
+
+<details><summary>भारुचिः (En - GPT 6.2 Sol.)</summary>
+
+From the expression “all four” the fifth, one associated with them, is included. In the case of killing a woman, child or Brahmin, the punishment of death was stated. In this verse “all four of these,” branding and a fine are prescribed. And these are to be inflicted according to the grave sin. But for a Śūdra who does not perform the expiation for slaying a Brahmin there is the double punishment.
+</details>

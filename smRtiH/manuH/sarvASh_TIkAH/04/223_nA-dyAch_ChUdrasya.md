@@ -117,6 +117,11 @@ strength and vigour.’
 श्राद्धग्रहणम् अत्र सत्यवचनादीनां सर्वत्र शूद्रधर्माणां प्रदर्शनार्थं सामर्थ्यात् गम्यते । येन नान्यधर्मपरिवर्जितस्य शूद्रस्य श्राद्धम् एकभोज्यान्नतां कर्तुम् उत्सहते यतस् तद्ग्रहणं सच्छूद्रोपलक्षणार्थम् एवं विज्ञेयम् इतरस्माद् असच्छूद्राद् आगमम् एवाददीत न पक्वान्नम् एकरात्रिकम् एव च तन् न बाह्यवृतौ च न विद्यमानस्य बलाबलपरीक्षा प्रति केनाधुनेदं (?) श्रद्दास्तुत्यर्थम् आह –
 </details>
 
+<details><summary>भारुचिः (En - GPT 6.2 Sol.)</summary>
+
+The mention of faith here is understood by implication as indicating all the dharmas of a Śūdra, such as speaking the truth, in every case. For faith alone in a Śūdra who is devoid of the other dharmas cannot make his food fit to be eaten. Thus its mention is to be understood as indicating a good Śūdra. From another, a bad Śūdra, he should take only uncooked food, not cooked, and that only sufficient for one night, not when there is [another] means of livelihood. [The following expression concerning examination of relative strength is damaged.] Now, for the sake of praising faith, he says:
+</details>
+
 <details><summary>सर्वज्ञानारायणः (मन्वर्थनिबन्धः)</summary>
 
 अश्राद्धिनः श्रद्धारहितस्य एकरात्रिकमेकाहपर्याप्तम् । एवं श्राद्धिनः पायसादिपकमाममपि बहुदिवसवृत्तियोग्याह्रामितिलभ्यते । केचित्तु श्राद्धकर्मशीलोत्र श्राद्धीत्याहुः । तत्राग्रे श्रद्धास्तुतिरसंगतिरिति हेयमेवैतत् ।

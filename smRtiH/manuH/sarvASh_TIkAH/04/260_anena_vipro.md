@@ -86,3 +86,12 @@ the night and the twilights offers prayers, becomes purified by Brahman and beco
 **इति चतुर्थो ऽध्यायः \  
 मनुशास्त्रविवरणम्**
 </details>
+
+<details><summary>भारुचिः (En - GPT 6.2 Sol.)</summary>
+
+“By this conduct, a Brāhmaṇa”: he includes the yamas and niyamas taught in the section on the snātaka. By the mention of one who knows the Vedic treatise, knowledge and action are included. And by implication it is said that these two, knowledge and action, are efficacious only when there is association with these dharmas of the snātaka, not otherwise. This is a sentence of praise concerning the performance of the dharmas of the snātaka. Or this is said independently of knowledge of the Supreme Self. How? Because even apart from the [sacrificial] acts, knowledge of the Supreme Self accompanied by the acts of a snātaka is efficacious for attaining Brahman, since that has been taught in Śruti. Even so, this is intended to praise those [acts].
+
+इति चतुर्थो ऽध्यायः.
+
+Thus ends the fourth adhyāya.
+</details>

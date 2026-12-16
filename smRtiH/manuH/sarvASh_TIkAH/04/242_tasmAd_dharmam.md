@@ -58,6 +58,11 @@ See Comparative notes for [Verse 4.241].
 यतश् च ।
 </details>
 
+<details><summary>भारुचिः (En - GPT 6.2 Sol.)</summary>
+
+And because of this, therefore not for the sake of his mother and the rest [alone should he accumulate wealth].
+</details>
+
 <details><summary>सर्वज्ञानारायणः (मन्वर्थनिबन्धः)</summary>
 
 शनैरितिनात्यन्तमात्मानमवसादयेदित्यर्थः ।

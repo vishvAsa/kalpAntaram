@@ -102,6 +102,15 @@ repeating Mantras, or attending a sacrificial session, or carrying fuel, flowers
 **दूरस्थ** इति । **दूरस्थः** सन् परहस्तपुष्पप्रेषणेनाचार्यं नार्चयेत्, नाप्य् एनं प्रत्युपजातक्रोधम्, न च भार्याणां समीपस्थम् **अर्चयेत् **। **यानासनस्थश् च** यदा भवति तदा अवतीर्यैनम् **अभिवादयेत्** । यानासनस्थास् चैवैनं प्रत्युत्थायाभिवादयेत् । अनेन चावरुह्याभिवादयेत् । तत्र नीचयानासनात् अनुत्थायाप्य् अवरोहणं सम्भवति एतद् उक्तं प्रत्युत्थायाभिवादयेत् । गन्त्रीगवादियानासनस्थस्यापि चोत्थानं सम्भवति अत उक्तम् **अवरुह्याभिवादयेद्** इति ॥ २.२०२ ॥
 </details>
 
+<details><summary>भारुचिः (En - GPT 6.2 Sol.)</summary>
+
+This concerns the sending of perfumes, garlands and so forth. He should not do it with disregard. How then? He should go and worship in person. “Not when angry,” that is, angry with another person. With regard to the teacher, [the next words concerning unbelief and degradation are damaged]. “In the presence of a woman” means in the presence of the teacher's wife.
+
+यानासनस्थश् चैवैनम् अवरुह्याभिवादयेत् ॥ २.२०२ ॥
+
+If on a vehicle or seat, he should descend and salute him.
+</details>
+
 <details><summary>सर्वज्ञानारायणः (मन्वर्थनिबन्धः)</summary>
 
 दूरस्थःपरहस्तप्रेषितप्रणामबुद्ध्यादिना नार्चयेत् । क्रुद्धःक्रोधनिषेधाप्रतिसंधाने दैवादुत्पन्नक्रोधः न स्त्रियाः अन्तिके स्त्रिया सहैकान्त आसीनमभिवादनादिना नार्चयेत् । पूर्वंयानासनस्थेन प्रत्युत्थानाभिवादनमुक्तम् । विशेषोविधीयत इत्यत्र यानस्थेनैव प्रत्युत्थानमभिवादनं च कार्यमिति प्रसङ्गेन विशेषमाह यानासनस्थैति । ते प्रत्युत्थानाभिवादनेअवरुह्यैव कार्येइत्यत्र विशेषैत्यर्थः ।

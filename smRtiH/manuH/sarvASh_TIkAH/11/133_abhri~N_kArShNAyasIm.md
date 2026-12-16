@@ -68,3 +68,8 @@ bar; for killing a eunuch, lead and tin; for killing a boar, a jar of clarified 
 
 पलालेनास्य माषकस्य च समुच्चय आनन्तर्यसामर्थ्याद् विज्ञेयः । नाभ्र्या । पलालं चार्थात् गवे गोपतये वा ब्राह्मणाय ॥ ११.१३२ ॥
 </details>
+
+<details><summary>भारुचिः (En - GPT 6.2 Sol.)</summary>
+
+The combination of this māṣaka with straw is to be understood by the force of proximity, not with the spade. And the straw is by implication for a cow or for a Brahmin who owns a cow.
+</details>

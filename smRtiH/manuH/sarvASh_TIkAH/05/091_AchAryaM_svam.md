@@ -85,6 +85,11 @@ perform such acts as the burning of the dead body; if he does do it, he shall pe
 अन्यं निवृत्य तु वियुज्यत इत्य् एतद् व्रतिनो ऽन्यप्रेतनिर्हरणप्रतिषेधवाक्यम् अर्थाद् विज्ञेयम् । **स्व**ग्रहणाच् च "गुरोर् गुरौ सन्निहिते गुरुवद् वृत्तिम् आचरेत्" (म्ध् २.२०५) इत्य् अनेनापि । यद् अपि व्यवहिते गुरुगुरौ प्राप्तं तद् अनेन प्रतिषिद्धं भवति ।
 </details>
 
+<details><summary>भारुचिः (En - GPT 6.2 Sol.)</summary>
+
+If he carries out another's corpse, he is separated from it. This is understood by implication as a statement prohibiting the bearer of a vow from carrying out another person's corpse. And from the mention of “his own,” even what might otherwise follow through the rule गुरोर् गुरौ संनिहिते गुरुवद् वृत्तिम् आचरेत्, “in the presence of the guru's guru he should conduct himself as toward the guru” (2.205), in the case of the more remote guru's guru, is hereby prohibited.
+</details>
+
 <details><summary>सर्वज्ञानारायणः (मन्वर्थनिबन्धः)</summary>
 
 आचार्यमुपनायकं । उपाध्यायं वेदाध्यापकं । गुरुं वेदार्थव्याख्यातारं । निर्हृत्य निर्हरणदाहादितेषांकृत्वा । एतच्चान्यस्मिन्कर्तर्यसति । अर्थादन्यस्मिन्सति तथाचार्यादिभ्योम्यस्य निर्हरणादिकरणे व्रतलोपस्तथाच पुनः संस्कारः ।

@@ -37,6 +37,11 @@ See 5.132.
 सामान्यनिर्देशे ऽपि सति अस्मिन् यः प्रजापतेः कालविभागाश्रयान् मुख्(य्)अस्य मेध्यत्वेन संस्तुतिर् उत्तरत्र ब्राह्मणोत्पत्तिस्तुत्यर्थम् । तथा च दर्शयति ।
 </details>
 
+<details><summary>भारुचिः (En - GPT 6.2 Sol.)</summary>
+
+Although the expression is general, the praise here of the mouth of Prajāpati as pure, with reference to the division [of the body; transcript reads kālavibhāga], serves subsequently to praise the birth of the Brāhmaṇa. Thus he demonstrates:
+</details>
+
 <details><summary>सर्वज्ञानारायणः (मन्वर्थनिबन्धः)</summary>
 
 चतुर्वर्णकार्यमुक्त्वा प्रकृतशास्त्राध्यापकत्वेन ब्राह्मणान्नियन्तुंतत्प्रशंसा मुपक्रमते ऊर्ध्वना भेरिति । कृत्स्नएव पुरुषोमेध्यस्तवस्य नाभेरूर्ध्व मेध्यतरं तस्मातपि मुखं मेध्यतममित्यर्थः ।

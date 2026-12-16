@@ -65,6 +65,11 @@ those who have renounced domestic life, and those who are not
 अभाव अदेशान्तरस्थो गृह्यते । तस्य पूर्वम् एकरात्रम् ऐकरात्रिकी शुद्धिर् उक्ता- "नृणाम् अकृतचौऌआनाम् अशुद्धिर् नैशिकी स्मृता" इति (म्ध् ५.६७) । इह तु तस्य च सद्यःशौचम् उच्यते । वैकल्पिकं बालक(त?)रस्येदम् । तथा चोक्तम् "दन्तजाते ऽनुजाते च" (म्ध् ५.५८) इति । **देशान्तरस्थे चेति** । अबाले ऽपि सद्यःशौचम् । कालभेदेन संवत्सरात् पूर्वम् इह त्व अनिर्दशे ऽपि देशान्तरस्थे सद्यःशौचम् उच्यते । त्र्यहाकृदकदायिना (?) इति पृथक् पिण्डानां सन्निमरणे त्र्यह उक्तं केषाम् एवायम् अपरः सद्यःशौचविधिर् आम्नायते । वैकल्पिकोवत्तस् (?) साध्यायापेक्षया ।
 </details>
 
+<details><summary>भारुचिः (En - GPT 6.2 Sol.)</summary>
+
+A child not situated in another country is understood in the first case [reading uncertain]. For him, one night was previously stated: “for men whose tonsure has not been performed, purification is declared to take one night” (5.67). Here immediate purification is stated for him too. This is an alternative for a particularly young child. Accordingly it was said, “when one whose teeth have appeared and one younger than that” (5.58). “And one situated in another country”: even in the case of one who is not a child, there is immediate purification. Previously, with the distinction of periods, it was stated for after the year; here immediate purification is stated even before the ten days have elapsed for a person in another country. Three days have been stated for those who give water and for the death of those sharing separate piṇḍas. For certain of these, this other rule of immediate purification is taught. It is an alternative dependent on conduct and Vedic study [reading uncertain].
+</details>
+
 <details><summary>सर्वज्ञानारायणः (मन्वर्थनिबन्धः)</summary>
 
 अत्र बालमरणे विशेषमाह बालैति । यदि सपिण्डेदेशान्तरस्थोबालोऽकृतचौलोम्रियते यदि वाबालएव पृथक्पिण्डः समानोदकमातुलतत्पुल्यस्यालादिः सबन्धी म्रियते तदा सचैलस्नानमात्रमित्यर्थः । बालपदस्योभयत्रान्वयार्थं चकारद्वयम् । इहच दशाहप्रक्रमेण तदतिक्रमे संवत्सरमध्ये श्रवणे तन्त्रिभागत्र्यहाशौचविधानात्तदनुसारेणगुणोत्कर्षादिकृतचतुरहाद्याशौचान्तश्रवणेपि तन्त्रिभागेनाशौचव्यवस्थाग्राह्या तेषांदशाहाशौचस्थानपतितत्वात् ।

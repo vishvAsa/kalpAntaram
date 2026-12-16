@@ -57,6 +57,11 @@ See Comparative notes for [Verse 3.110].
 **अतिथिधर्मेण** त्व् एवम् आगतो भवति यदि दूराद् अपरिज्ञातः अपत्यधनः (?) कालोपगतश् च तथा **भुक्तवत्सु ब्राह्मणेषु तं भोजयेत्** । पूर्वापवादो ऽयम् ।
 </details>
 
+<details><summary>भारुचिः (En - GPT 6.2 Sol.)</summary>
+
+He arrives in the manner of a guest if he has come from a distance, is not known, is [without means; the expression apatyadhanaḥ is corrupt], and has come at the proper time. He should feed him after the Brāhmaṇas have eaten. This is an exception to the previous rule.
+</details>
+
 <details><summary>राघवानन्दः (मन्वर्थचन्द्रिका)</summary>
 
 तद्धर्मेण क्षत्रियाद्युपस्थितौ का गतिस्तेषु संभवप्रकारमाह यदिदिति त्रिभिः । अतिथिधर्मेणेति युक्तार्थे तृतीया । एकरात्रमित्यादिविशेषणविशिष्टः । कामं यथेष्टम् ।

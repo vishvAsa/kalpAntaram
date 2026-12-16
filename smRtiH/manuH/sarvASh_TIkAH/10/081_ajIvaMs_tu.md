@@ -80,3 +80,8 @@ his subsistence in the mode prescribed for the caste next to him in rank; or he 
 
 धर्मात्मकुटुम्बा[व]सादे अयम् **अजीवन्** भवति, यतः एतस्याम् अवस्थायाम् उत्सृज्य स्वकर्म क्षत्रियवृत्तिर् ग्रामनगरदेशाद् - रकषणम् (?) अस्य स्यात् । अपरे त्व् एकपुरुषोत्थानेन राजत्वम् आहुः । एवं च प्रत्यनन्तरहेतुवचनाद् अस्येषत्प्रत्यवायता गम्यते । क्रमभेदे च प्रत्यवायगौरवम् ॥ १०.८१ ॥
 </details>
+
+<details><summary>भारुचिः (En - GPT 6.2 Sol.)</summary>
+
+He becomes one unable to live when there is distress to himself in his dharma and to his household. Therefore in this condition abandoning his own occupation he should have the livelihood of a Kṣatriya, protection of a village, town, country and the like. Others say kingship is acquired by the effort of one man alone. Thus from the statement of the reason, “immediately next,” the slightness of his evil consequence is understood; and if the order is violated, the greater weight of the evil consequence.
+</details>

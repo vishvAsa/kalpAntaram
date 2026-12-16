@@ -94,3 +94,8 @@ with better qualities.’
 
 न संवसेद् इत्य् उपगमनिवृत्तिः न निर्वासनम् । पातके ऽपि तस्याः [तन् न] युक्तं "निरुन्ध्याद् एकवेश्मनि" इति तत्र प्रायश्चित्तोपदेशात् । अन्यस् तु त्यागम् एवाह । एवं च सति त्यजतो नातिदोषः कारणोपदेशात् । न त्व् अन्यत्र । सर्वश् च स्त्रीत्यागः प्राग् अग्न्याधेयात् विज्ञेयः, नोत्तरत्र, तया सार्धम् अस्य प्रजाकर्मसहत्वोपदेशाद् इति कश्चित् ॥ ९.७७ ॥
 </details>
+
+<details><summary>भारुचिः (En - GPT 6.2 Sol.)</summary>
+
+“Should not live with her” is abstention from intercourse, not banishment. Even in the case of a grave sin on her part that is not appropriate, because there is a teaching of expiation in that connection, “he should confine her in one house.” Another says that it is abandonment itself. Thus there is no excessive fault in abandoning her because a reason has been stated, but not otherwise. One says that every abandonment of a wife is to be understood as prior to establishment of the sacred fires, not afterwards, because of the teaching of her joint participation with him in offspring and rites.
+</details>

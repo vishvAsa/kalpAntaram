@@ -60,3 +60,8 @@ This verse is quoted in *Mitākṣarā* (3.220) in the same sense as the above.
 
 चैलांशको शिङ्गुरुकः । यत एतद् एवं अतश् "चरितव्यम् अतो नित्यं प्रायश्चित्तं विशुद्धये" इत्य् उक्तम्, मा भूद् अकृतप्रायश्चित्तस्येयान् कर्मफलविपाको बहुकालो ऽनिष्ट इति । "बहून् वर्षगणान् घोरान् नरकान् प्राप्य तत्क्षयात्" इति । चैतद् अनुवर्तते । निन्दितकर्माभ्यासफलम् इदानीं पुनः स्पृशति ॥ १२.७१–७२ ॥
 </details>
+
+<details><summary>भारुचिः (En - GPT 6.2 Sol.)</summary>
+
+The Cailāṃśaka is a Śiṅguruka [a name for a kind of ghost]. Because this is so, it was said, “Therefore expiation should always be performed for purification,” lest for one who has not performed expiation there be such an undesirable ripening of the fruits of acts lasting for a long time. The statement “Having reached terrible hells for many series of years, upon the exhaustion of that” continues to apply here too. Now he again touches upon the fruit of the habitual performance of censured action.
+</details>

@@ -70,6 +70,11 @@ for ‘*Yaḥ sadācāravān*.’)
 कः कृतकरणीयः विशेषतो यक्ष्यो दास्य इत्य् एवम् (?) अभिप्रायः । प्रतिग्रहादिषु प्रवर्तेत ।
 </details>
 
+<details><summary>भारुचिः (En - GPT 6.2 Sol.)</summary>
+
+These four verses are intended to praise the performance of good conduct; from the nature of the sentences they are to be understood in either way. In the first chapter the praise of conduct was stated in order to praise the treatise, “conduct is the highest dharma” (1.108) and so forth. Here, however, in the section prescribing conduct, the praise is to be understood as having its own purpose, arising from the context.
+</details>
+
 <details><summary>सर्वज्ञानारायणः (मन्वर्थनिबन्धः)</summary>
 
 लक्षणं एतज्जन्मशुभसूचकं कुलरेखादि । सदाचारः समीचीनाचारः तत्राचारे श्रद्दधानः । अनसूयः परगुणसहनः ।

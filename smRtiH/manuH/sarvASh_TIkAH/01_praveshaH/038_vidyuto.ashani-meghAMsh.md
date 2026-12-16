@@ -50,6 +50,11 @@ differs from the former in being curved in the form of a bow;—‘*Meteors*,’
 विद्युदादीन्य् औत्पातिकस्य कर्मणः प्रदर्शनार्थानि । किं चान्यत् ।
 </details>
 
+<details><summary>भारुचिः (En - GPT 6.2 Sol.)</summary>
+
+Lightning and the other phenomena are intended to indicate the rites relating to portents (autpātika). And what else?
+</details>
+
 <details><summary>सर्वज्ञानारायणः (मन्वर्थनिबन्धः)</summary>
 
 विद्युतोविद्युदधिष्ठात्रीर्देवताम् । एवमुत्तरेषु । रोहितमृज्विन्द्रधनुः । निर्घातोव्योममङ्गुरः । ज्योतींषिनक्षत्रादीनि । उच्चावचानि नानाभेदानि ।

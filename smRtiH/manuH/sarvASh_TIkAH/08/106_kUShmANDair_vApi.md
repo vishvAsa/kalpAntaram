@@ -101,3 +101,8 @@ See Comparative notes for [Verse 8.105].
 
 अग्निग्रहणं जुहोतिसिद्धम् अप्य् अग्निविशेषार्थं विज्ञेयम् । इदं च पूर्वप्रायश्चित्तवैकल्पिकम् । उत्तरे च —
 </details>
+
+<details><summary>भारुचिः (En - GPT 6.2 Sol.)</summary>
+
+Although the mention of fire is already established by the verb “offers,” it is understood as specifying a particular fire. And this is an alternative to the preceding expiation. The following two verses [concern witnesses]:
+</details>

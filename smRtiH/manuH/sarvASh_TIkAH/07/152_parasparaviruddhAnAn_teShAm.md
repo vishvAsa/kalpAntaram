@@ -52,3 +52,8 @@ detriment to the other two factors.’
 
 मन्त्रिणां धर्मार्थकामानां वा, परस्परविरोधे तेषां बलाबलव्यपेक्षा । **कन्यानां संप्रदानं** स्वकार्यसिद्धिवशेन चिन्त्यम् । **कुमाराणां रक्षणम्**, तव वयम् इत्य् एवं वादिभिः सत्त्रिभिः दर्मम् अर्थं च ग्राहयितव्यम् । नवं हि द्रव्यं येन येनार्थजातेनोपदिह्यते तद् तद् एवाचूषति । एवम् अयं नवबुद्धिर् यद् यद् उच्यते तत् तत् प्रतिपद्यते । व्यसनेभ्यश् चैनम् उपायतो निवर्तयेयुर् इति नित्यानुशासनाच् च कालेन गुणसंपन्नं यौवराज्ये स्थापयेत्, निर्गुणान् अन्यान् प्रत्यन्तेष्य् निक्षिपेत्- इत्य् एवमादिनाभियोगातिशयेन राज्ञा पुत्ररक्षणं प्रत्यहं चिन्त्यम् ॥ ७.१५२ ॥
 </details>
+
+<details><summary>भारुचिः (En - GPT 6.2 Sol.)</summary>
+
+Of ministers, or of dharma, wealth and desire: in their mutual opposition, consideration of their relative strength. The giving away of daughters is to be considered with reference to the accomplishment of his own affairs. The protection of sons: dharma and wealth should be impressed upon them by trustworthy associates saying, “We are yours.” For a new vessel absorbs whatever substance it is treated with. So a youth whose understanding is fresh accepts whatever is said to him. They should by appropriate means turn him away from vices. Through constant instruction, in time he should install the one endowed with qualities in the position of crown prince and place the other unqualified sons on the frontiers. By such great application, the king should consider the protection of his sons each day.
+</details>

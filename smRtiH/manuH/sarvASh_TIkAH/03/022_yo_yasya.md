@@ -62,6 +62,11 @@ keeping with the form of marriage.’
 विवक्षितधर्मोपन्यासार्थः श्लोकः । **ये यस्य धर्मास्** ते उच्यन्ते ।
 </details>
 
+<details><summary>भारुचिः (En - GPT 6.2 Sol.)</summary>
+
+The verse introduces the dharmas intended to be stated. Those which are the dharmas of each are stated:
+</details>
+
 <details><summary>नन्दनः (नन्दिनी)</summary>
 
 योविवाहोयस्य वर्णस्य धर्म्यो यस्यविवाहस्य यौ च गुणदोषौ । प्रसवेपुत्रे ।

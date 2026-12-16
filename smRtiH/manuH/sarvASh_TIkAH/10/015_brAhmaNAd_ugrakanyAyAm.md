@@ -32,3 +32,8 @@ title = "015 ब्राह्मणाद् उग्रकन्याया
 
 ब्राह्मणजात एव न मातृजातिर् भवति । यथा च ब्राह्मणादिभ्यः क्षत्रियाद्यास्व् अनुलोमजाता मातृनामानो भवन्ति मातृदोषविगर्हणया, एवं शूद्रादिभ्यो वैश्याद्यासु जाताः प्रतिलोमाः पितृदोषविगर्हणयापि च न तज्जातीया भवन्ति, किं तर्ह्य् उभयजातिविवर्जिता जात्यन्तरम् । यतस् तान् दर्शयति ॥ १०.१५ ॥
 </details>
+
+<details><summary>भारुचिः (En - GPT 6.2 Sol.)</summary>
+
+[On the first clause:] Not the mother's jāti, but another jāti. [On the second:] One born is to be understood. “From a Brahmin” continues in force. First it is thus for women born in proper order because of their superiority. As there is another jāti in women born in proper order, he also shows it in women born in reverse order. [On the last clause:] Although born from a Brahmin, he does not belong to the mother's jāti. And just as those born in proper order from Brahmins and others in Kṣatriya women and others have the maternal name due to censure of the mother's defect, so those born in reverse order of Śūdras and others in Vaiśya women and others, even with censure due to the father's defect, do not belong to that jāti; rather, excluded from both jātis, they constitute another jāti. He therefore shows them.
+</details>

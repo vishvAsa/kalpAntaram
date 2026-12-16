@@ -50,3 +50,8 @@ See Comparative notes for [Verse 12.32].
 
 समासनिर्देशो गतेर् गुणनिमित्तायाः ॥ १२.४० ॥
 </details>
+
+<details><summary>भारुचिः (En - GPT 6.2 Sol.)</summary>
+
+This is the concise statement of the course caused by the qualities.
+</details>

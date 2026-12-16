@@ -46,3 +46,8 @@ See Comparative notes for [Verse 9.31].
 
 एवं च सति प्रत्यक्षतः ।
 </details>
+
+<details><summary>भारुचिः (En - GPT 6.2 Sol.)</summary>
+
+Thus, from perception—
+</details>

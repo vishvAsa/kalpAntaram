@@ -75,3 +75,8 @@ See Comparative notes for [Verse 7.45](http://www.wisdomlib.org/hinduism/book/ma
 
 व्यसननिन्देयं सामान्यतस् तत्परिहारार्थम् । यद्य् अपि मृत्युव्यसने सर्वहरे, तथाप्य् अयम् अनयोर् विशेषः- मृत्युर् अस्मिन्न् एव लोके सर्वहरः, व्यसनं पुनर् उभयोर् अपि लोकयोर् इति । अथ वा यथाश्रुत एवास्य श्लोकस्यार्थो वचनीयः । एवं च ब्रुवता कामक्रोधजानां पुरुषधर्माणां व्यसनीभूतानां प्रतिषेध उक्तो भवति, न त्व् ईषद् आसेवनेन । येनाभ्यस्यामाना ह्य् एते व्यसनीभूता धर्मार्थप्राणहरा भवन्ति राज्यतन्त्रशैथिल्यन् । अपि चात्यन्तासेवनम् अप्य् उक्तम्, राज्ञ शक्यं चेति । यतो व्यसनाख्यानाम् एषां प्रतिषेधः । एवम् अव्यसनस्य राज्ञो गुणवत्सहायसंपदर्थम् अमात्यलक्षणम् इदम् अधुनोच्यते ॥ ७.५३ ॥
 </details>
+
+<details><summary>भारुचिः (En - GPT 6.2 Sol.)</summary>
+
+This is condemnation of vice generally, for its abandonment. Though death and vice both take everything away, there is this distinction: death takes everything away in this world alone, while vice does so in both worlds. Alternatively the verse is to be explained in its literal meaning. In saying this, the prohibition concerns human activities born of desire and anger when they have become addictions, not their slight practice. For, when habitually practised and become addictions, they take away dharma, wealth and life through the weakening of the government of the kingdom. Moreover complete abandonment has also been stated and is possible for a king [reading uncertain]. Hence the prohibition of these things called vices. Now, for a king free from vice to acquire competent assistants, the characteristics of ministers are stated.
+</details>

@@ -90,6 +90,11 @@ trying to attain the other three purposes, and he shall follow the path of liber
 **अर्थकामौ** धर्मानुबन्धिनौ स्याताम् । तेन (तौ?) सत्य् अपि त्रिवर्गपरिग्रहधर्मं चाप्य् असुखोदर्कं वर्जयेद् असुखोदर्कम् असमर्थस्य स्वशरीरोपरोधिनी नेष्यते येन **[१९५]** त्रियात्मयोग्यस्य धनम् अपेक्ष्यते । दृष्टार्थवद् अदृष्टार्थे ऽपि शास्त्रशिष्टत्वाच् च आत्मसंरक्षणस्य लोकसङ्क्रुष्टो धर्मस् तत्सादृश्यवादार्थं यज्ञ[आ]चर्यते ऽथ वा सर्वम् अप्य् एतत् सिद्धम् । लोकसङ्क्रुष्टार्थं तु पुनर् आरभ्यते । स चेद् ज्यायान् गोवधो यथा यज्ञाङ्गप्रतिरोधे वा सोमविक्रयिणं ब्रह्मचर्यपुंश्चल्याक्रोशस् तु प्रतिषिध्यते । विधानसामर्थ्यात् तस्य शुक्ल(?)वचनप्रतिषेधाद् वा न कर्तव्यः । अपरे तु परदारम् उदाहरन्ति सत्यवचने वा प्राणिविनाशं प्रायश्चित्तोपदेशाद् "वाग्देवत्यैस् तु चरुभिः" (म्ध् ८.१०५) इत्येवमादि । एवं च सति –
 </details>
 
+<details><summary>भारुचिः (En - GPT 6.2 Sol.)</summary>
+
+Wealth and desire should be connected with dharma. Thus even though the three ends are accepted, he should abandon dharma that ends in unhappiness. Dharma that impedes his own body when he is incapable is not intended, because wealth appropriate to the three [ends] is required; because self-preservation is taught in the treatise, even in an unseen matter, as it is in a visible matter. Dharma censured by the world [the clause concerning its similarity to dharma and sacrifice is corrupt]. Or all this is already established; the undertaking again is for the sake of the rule concerning what is censured by the world. Is the more serious case the killing of a cow, as when it is an impediment to the accessories of the sacrifice? Or reviling the seller of Soma, and [an expression in the sacrifice concerning] a student and a promiscuous woman, is prohibited. By the implication of the rule, or by the prohibition of [the relevant] speech, it is not to be done. Others cite another man's wife as an example [context uncertain], or the destruction of a living being by speaking the truth, from the teaching of expiation, “with cooked offerings belonging to the deity of speech” (8.105), and the like. This being so:
+</details>
+
 <details><summary>सर्वज्ञानारायणः (मन्वर्थनिबन्धः)</summary>
 
 धर्मवर्जितौ धर्मविरोधिनौ । असुखोदर्कंयावान्धर्मस्तदधिकप्रत्यवायाविनाकृतं यथावातरोगिणौपवासादि तीक्ष्णव्रतानुष्ठानमित्यादि । लोकविक्रुष्टंलोकनिन्दितं । कलियुगेसुराग्रहादि ।

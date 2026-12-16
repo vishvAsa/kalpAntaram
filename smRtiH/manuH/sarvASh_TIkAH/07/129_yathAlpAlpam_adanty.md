@@ -59,3 +59,8 @@ See Comparative notes for [Verse 7.128].
 
 करादानविधिस्तुत्यर्थो दृष्टान्तश्लोकः ॥ ७.१२९ ॥
 </details>
+
+<details><summary>भारुचिः (En - GPT 6.2 Sol.)</summary>
+
+An illustrative verse for the praise of the prescription of taking taxes.
+</details>

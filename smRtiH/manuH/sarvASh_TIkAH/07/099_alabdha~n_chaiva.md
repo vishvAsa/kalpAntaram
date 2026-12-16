@@ -70,3 +70,8 @@ facilitating the augmentation of what has been acquired and the proper consignme
 
 [**लिप्सेता**]लिप्समानः संतुष्टः सन् राजा सपत्नैर् महद्भिर् दायादैर् वर्धमानैर् उच्छिद्येताल्पतन्त्रत्वाद्, अर्जितं चारक्षन् केवलेनार्जितक्लेशेन फलरहितेन संक्षिप्यते, **रक्षितं** च सम्यग् अवर्धयन् क्षीयते । तदुपयुञ्जानो ऽन्यस्याभावात् तदार्जितं रक्षितं वर्धितं च यन् महता यत्नत्रयेण तदप्रयच्छन् पात्रेभ्यः परलोकाद् धीयते । निष्का[मतयास्यैव यत्न]त्रयसाध्यं क्लेशत्रयम् आपद्यते ॥ ७.९९ ॥
 </details>
+
+<details><summary>भारुचिः (En - GPT 6.2 Sol.)</summary>
+
+A king who does not desire acquisitions but remains content may be destroyed by great and growing rivals and claimants, owing to the smallness of his establishment. Not protecting what he has acquired, he comes to grief with the mere hardship of acquiring it, devoid of result. Not duly increasing what has been protected, he diminishes, since he uses it and has nothing else. Not giving to recipients that which has been acquired, protected and increased with the three great efforts, he is deprived of the other world. He incurs, through want of [proper] desire [reading restored in part], only the three hardships to be accomplished through these three efforts.
+</details>

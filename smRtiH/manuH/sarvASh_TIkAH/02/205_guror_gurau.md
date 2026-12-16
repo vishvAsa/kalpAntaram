@@ -75,6 +75,17 @@ behaviour towards him is prescribed to be like that towards the Teacher.’
 विद्यागुरुमातृपितृसन्निधाने विकल्प उक्तस् तेन **स्वान् गुरून्** इत्य् एतद् अन्यत्र माता पितृभ्याम् इति गम्यते । पितृव्यादौ गुराव् इति ।
 </details>
 
+<details><summary>भारुचिः (En - GPT 6.2 Sol.)</summary>
+
+Not, however, [merely on the basis of the relationship] to the teacher of his teacher wherever he may be situated [the words are corrupt].
+
+न चानिसृष्टो गुरुणा स्वान् गुरून् अभिवादयेत् ॥ २.२०५ ॥
+
+And he should not salute his own elders without his teacher's permission.
+
+An option has been stated where the teacher of knowledge, the mother and the father are present together. Hence “his own elders” is understood as referring to others than his mother and father, such as his paternal uncle and the like.
+</details>
+
 <details><summary>सर्वज्ञानारायणः (मन्वर्थनिबन्धः)</summary>
 
 गुरुवत् गुरुतुल्यां वृत्तिम् । अत्र गुरुशब्दोगौरवविषययावदुपाध्यायादिपरः । नचेति । आचार्यगृहे वसन्गुरुणाआचार्येणानिसृष्टोननुज्ञातो नस्वानगुरून्मान्यानुपाध्यायादीन् अभिवादयेत् ।

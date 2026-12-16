@@ -67,3 +67,8 @@ constitute the monthly wage; to be paid on calculating after six months, or four
 
 भक्तपर्कॢप्तिः श्लोकद्वयेन । पणद्रोणयोः परिमाणं वक्ष्यति ॥ ७.१२६ ॥
 </details>
+
+<details><summary>भारुचिः (En - GPT 6.2 Sol.)</summary>
+
+The arrangement of maintenance is stated in two verses. He will state the measure of the paṇa and droṇa.
+</details>

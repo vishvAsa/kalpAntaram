@@ -83,3 +83,8 @@ See Comparative notes for [Verse 11.94].
 
 इति लिङ्गात् सत्य् अपि जात्यर्थविशेषे स्त्रीणाम् अप्रतिषेधः । एवं च सत्य् अनेनाप्रतिषेधदर्शनेन क्वचिद् ब्राह्मण्यः पिबन्ति । यथा च स्त्रीपुंसयोः सत्य् अप्य् एकजातित्वे प्रायश्चित्तभेदः, एवम् अयम् अपि प्रतिषेधविशेषो विज्ञेयः । यथा "अश्विनं भक्षयन्ति" इति च सुराग्रहे सौत्रामण्यां कर्माङ्गत्वाद् अदोषः, मांसवत्, एवं वाजपेये त्व् इति । अयम् अपरो ऽर्थवादस् सुराप्रतिषेधविधेः ॥ ११.९४ ॥
 </details>
+
+<details><summary>भारुचिः (En - GPT 6.2 Sol.)</summary>
+
+From this indication, even with the distinction of the meaning of jāti, there is no prohibition for women. Thus by this demonstration of absence of prohibition, in certain places Brahmin women drink. And as even with identity of jāti in woman and man there is difference of expiation, so this distinction of prohibition is to be understood. As in “They consume that belonging to the Aśvins,” in the cup of Surā at the Sautrāmaṇī, owing to its being a requisite of the rite, there is no fault, like meat; similarly at the Vājapeya. This is another explanatory statement of the injunction of prohibition of Surā.
+</details>

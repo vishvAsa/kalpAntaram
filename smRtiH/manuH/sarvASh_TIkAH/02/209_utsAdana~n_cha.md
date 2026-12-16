@@ -60,6 +60,11 @@ See Comparative notes for [Verse 2.208].
 "गुरुसुतो ऽपि गुरुवन् मानम् अर्हति" (म्ध् २.२०८) इत्य् अस्यापवादो ऽयं विज्ञेयः । एतद् एव च ज्ञापकम् । गुरोर् एतानि कार्याणि पूर्वशास्त्रानुप्दिष्टान्य् अपि सन्तीति । तथा च गुणप्रबन्धाभावेनाप्य् अत्यर्थम् इदं निवृत्तौ प्रधानतः तस्य साक्षाच् छ्रवणाद् इतरत्र गुणतो ऽनुमानात् । एवं च यत् कैश्चिद् उच्यते । अधाहारार्थं (?) वाक्यम् इति । तदसनात् (?) गुरूपदिष्टश्रुश्रूषाविधिर् (?) उक्तव्यतिरिक्तम् अन्यत्र न प्राप्नोति । इष्यते च । स्याद् इत्य् आरम्भः ।
 </details>
 
+<details><summary>भारुचिः (En - GPT 6.2 Sol.)</summary>
+
+This is to be understood as an exception to “The teacher's son also deserves honour like the teacher” (2.208). This itself indicates that these acts, though not prescribed in the preceding śāstra, should be performed for the teacher. [The next sentence concerning the relation of subordinate and principal rules is difficult;] what is directly heard in the case of the principal person is inferred for the other from the subordinate character [of his rule]. Thus the statement made by some that the sentence is intended for supplying words [uncertain] does not stand. The rule enjoining service toward the teacher would not apply elsewhere beyond those cases already stated, but it is desired that it should do so; hence the undertaking:
+</details>
+
 <details><summary>सर्वज्ञानारायणः (मन्वर्थनिबन्धः)</summary>
 
 उत्सादनमुद्वर्तनम् । गुरुपुत्रस्य पूर्वश्लोकोक्तलक्षणवतः । अवनेजनंक्षालनम् । अर्थादभिवादनमपिनिषिद्धमेव ।

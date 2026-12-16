@@ -86,3 +86,8 @@ the insane, the idiot, the blind, the outcast, the outcast’s child and the rel
 
 इत्य् अनेन पीठसर्पिपंग्वादयो ऽपि गृह्यन्ते सामर्थ्यात् ॥ ९.२०१ ॥
 </details>
+
+<details><summary>भारुचिः (En - GPT 6.2 Sol.)</summary>
+
+By this, those who move about on a seat, the lame and others are also included by implication.
+</details>

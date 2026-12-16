@@ -143,6 +143,11 @@ been given away with water and verbally,—hut has not gone through the ceremoni
 कन्यातो अन्यद् अपि देयद्रव्यं दाता प्रतिग्रहीत्रे । एवं च सति **त्रीण्य् एतानि सतां सकृत्** । अतश् च स पुनर्दानासंभवस् तस्याः । तथा च न बीजप्राधान्यं परपरिग्रीतायाम् । कथम् ॥ ९.४७ ॥
 </details>
 
+<details><summary>भारुचिः (En - GPT 6.2 Sol.)</summary>
+
+The giver gives to the recipient other property to be given as well as the maiden. Thus these three occur once among the good. Hence her being given again is impossible. Thus there is no primacy of seed in a woman taken in possession by another. How?
+</details>
+
 <details><summary>मानवार्यभाष्यम्</summary>
 
 पदा०-(तु) और (उपसम्पन्ने, श्रोत्रिये) समीप स्थि

@@ -138,6 +138,11 @@ without any mantra.’
 **द्विज**ग्रहणं प्रकृतत्वात् तेषाम् अनुवादः पादपूरणार्थः । **नित्य**ग्रहणं सर्वावस्थानुगतजातिधर्मं दर्शयति । <u>अपरे</u> पुनर् **द्विज**ग्रहणस्येदं प्रयोजनम् आहुर् **नित्य**ग्रहणं चादरार्थं कल्पयन्ति । <u>अन्ये</u> पुनर् इदम् अनर्थकं समाहितग्रहणम्, भुञ्जानस्य चेन्द्रियसंयमं (?) दर्शयति । क्रोधाद्यसत्पुरुषधर्मत्यागं (?) वा । तथा चास्याश्नतः प्रसादो ऽयं विधीयते ।
 </details>
 
+<details><summary>भारुचिः (En - GPT 6.2 Sol.)</summary>
+
+Because the twice-born are the subject under discussion, their mention is a restatement for completing the metrical quarter. The word “always” shows that this is a duty of jāti which applies in all conditions. Others state that this is the purpose of the mention of the twice-born and understand the mention of “always” as indicating especial regard. Others again [the clause concerning the significance of samāhita is uncertain] say that the mention of composure indicates restraint of the senses of the man eating, or the abandonment of anger and other qualities of bad men. Accordingly the following serenity of disposition of the man eating is prescribed.
+</details>
+
 <details><summary>सर्वज्ञानारायणः (मन्वर्थनिबन्धः)</summary>
 
 समाहितः वैश्वानरोपासनादिरूपचित्तसमाधिमान् भुक्त्वाचोपस्पृशेदाचामेत तथाप्राणादि क्रियाशक्त्यधिष्ठातृदेवतानामाप्यायनस्यप्राणाहूतिभिः कृतत्वात् बुद्धिशून्यात्मकबुद्धीन्द्रियाधिष्ठातृदेवतानां आप्यायनार्थं खानि बुद्धीन्द्रियाधिष्ठानच्छिद्राण्यद्भिः सहितेन हस्तेनोपस्पृशेदित्याचमनाङ्गं खस्पर्शनादन्यत् भोजनाङ्गमेतद्विहितं आचमनाङ्गंतु वक्ष्यति । एतच्चोपस्पृशेद्व्यादि गृहस्थादीनामपीति कथयितुं नित्यमित्युक्तं सर्वदायावज्जीवमित्यर्थः ।

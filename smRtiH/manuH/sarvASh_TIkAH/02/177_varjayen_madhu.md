@@ -155,6 +155,11 @@ shall not cleanse his teeth; the leavings of his teacher also he shall use as a 
 **मध्व्**आदीनाम् अत्रोपभोग[ः?] स्तुत्यर्थः ? । **शुक्तं** परुषवचनम् । हिंसा च ज्ञाशुष्कस्य (?) गतरसस्य प्रकरणे प्रतिषिद्धत्वाद् इमानि वचांसि प्रतियोरन्ने(?) पञ्चरसं (?) प्रतिषेधो ऽर्थत्वात् भवति । तथा च श्रौतम् (सूत्रम्?): शुक्ता वाचः" (ग्ध् २.१९) इति । किं चान्यत् –
 </details>
 
+<details><summary>भारुचिः (En - GPT 6.2 Sol.)</summary>
+
+Here the enjoyment of honey and the like is [the matter prohibited; the transcript is uncertain]. Śukta means harsh speech. Since injury [and certain other things] has already been prohibited in the section [the intervening words are corrupt], the prohibition concerns these kinds of speech [uncertain]. Accordingly the Sūtra says, “शुक्ता वाचः” — “Harsh words” (Gautama 2.19, as cited). What else?
+</details>
+
 <details><summary>सर्वज्ञानारायणः (मन्वर्थनिबन्धः)</summary>
 
 वर्जयेन्नोपयुञ्जीत । माल्यंपुष्पं । रसाउत्कटरसाः गुणादयः शृङ्गारादयैत्यन्ये । सर्वाणिशुक्तानिनध्यादीन्यपि । शुक्तमिति शुक्तमम्लं कालवशेन द्रव्यातरेण वाऽम्लतांगतम् । न त्वत्र शुक्तवागपि ग्राह्याप्रवृत्तिनिमित्त भेदात् ।

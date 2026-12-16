@@ -71,6 +71,11 @@ are not elders who do not pass a just, sentence; that is not just sentence where
 **त्रि**ग्रहणान् नावेदविदस् ते स्युः; दण्डापूपिकया चत्वारो ऽपि न विरुद्ध्यन्ते । **राज्ञश् च** सहायं **प्रकृतो विद्वान्** इ[त्य् अनु]वाद उत्तरार्थः । **ब्रह्मणस् तां सभां विदुः** । <u>केचित्</u> तु ब्राह्मण इति पठन्ति । <u>तद् अयुक्तम्</u> । उक्तत्वाद् अस्य जातेः- "तदा नियुञ्ज्याद् विद्वांसं ब्राह्मणं कार्यकर्शने" इति पूर्वत्र । **ब्रह्मणो** ग्रहणं सभास्तुत्यर्थं युक्त[ं, ब्रह्म]सभेति । अथ वा "विनीतः प्रविशेत् सभाम्" इत्य् उक्तं यत्, तदुपलक्षणार्थम् इदम् उक्तम् । **यद्मिन् देश निषीदन्ति** इत्य् एवमादि लौकिकसभानिवृत्त्यर्थम् ॥ ८.११ ॥
 </details>
 
+<details><summary>भारुचिः (En - GPT 6.2 Sol.)</summary>
+
+From the mention of three, they should not be men ignorant of the Veda; by the principle of the stick and cakes (*daṇḍāpūpikā*), four are not excluded either. The expression “the learned man appointed as the king's assistant” is a repetition for the sake of what follows. “They know it as the assembly of Brahman.” Some read “of a Brāhmaṇa.” This is improper because his caste was already stated earlier: तदा नियुञ्ज्याद् विद्वांसं ब्राह्मणं कार्यदर्शने, “then he should appoint a learned Brāhmaṇa to examine cases.” The mention of Brahman is appropriate as praise of the assembly, as the assembly of Brahman. Alternatively, it is stated as an indication of what was meant by “he should enter the assembly humbly”; “the place where they sit” and so forth exclude an ordinary worldly assembly.
+</details>
+
 <details><summary>मानवार्यभाष्यम्</summary>
 
 पदा०-(स्वाध्यायभूमिं, अशुद्धां) वेदाध्ययन का स्थान अशुद्ध होजाय अर्थात् कोई बाह्य विघ्न हो (च) अथवा (आत्मानं अशुचिं) आत्मा में कोई व्यग्रता आजाय अर्थात् किसी प्रकार के दुःख में प्रसित होजाय तो (द्विजः) द्विज (नित्यं) नित्य (द्वौ, एव, अनध्यायौ) इन दो अनध्यायों को (प्रयत्नतः वर्जयेत्) अवश्य त्याग दे अर्थात् उस समय वेदाध्ययन न करे ।  

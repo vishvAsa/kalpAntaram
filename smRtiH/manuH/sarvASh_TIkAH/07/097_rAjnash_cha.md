@@ -57,3 +57,8 @@ See Comparative notes for [Verse 7.96].
 
 उद्धारोपरिष्ठद्रव्यं **सर्वयोधेभ्यो** राज्ञा आदेयम् । वैदिकी श्रुतिर् "महेन्द्रम् उद्धारम् उदहरत् वृत्रं हत्वा" इत्यादि । अपृथग्जितं समूहजितं यत्, ततः सर्वयोधेभ्यो युद्धव्यायामक्लेशानुरूपं देयम् ॥ ७.९७ ॥
 </details>
+
+<details><summary>भारुचिः (En - GPT 6.2 Sol.)</summary>
+
+The property remaining after the special share is to be given by the king to all the warriors [the transcript reads “to be taken”; context suggests giving]. The Vedic revelation is महेन्द्रम् उद्धारम् उदहरत् वृत्रं हत्वा — “Having slain Vṛtra, he took out the special share of Mahendra,” and so forth. Of what has been won not separately but collectively, a gift should be made to all the warriors in proportion to the exertion and hardship of fighting.
+</details>

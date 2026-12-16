@@ -57,6 +57,11 @@ under impurity: nor shall he dwell with them.’
 अनश्नतश् चात्रावसता चाशोचशुद्धिर् वा सदो (?) ऽनश्नता चानन्तरश्लोकोक्तस् त्र्यहः । अश्नतस् तु तदीयम् अन्नं ततश् च दशाह एव ।
 </details>
 
+<details><summary>भारुचिः (En - GPT 6.2 Sol.)</summary>
+
+For one who does not eat and does not reside there, purification from the impurity is immediate or after [one day; the reading is damaged]. For one who does not eat [but resides there], there are the three days stated in the preceding verse. But for one who eats their food, there are ten days alone.
+</details>
+
 <details><summary>सर्वज्ञानारायणः (मन्वर्थनिबन्धः)</summary>
 
 यद्यन्नमत्ति निर्हत्य वा उभयथा दशाहेन । तदन्नाशनतद्गृहवासयोरकरणे निर्हरणाद्यकरणे चैकाहैति विवेकः ।

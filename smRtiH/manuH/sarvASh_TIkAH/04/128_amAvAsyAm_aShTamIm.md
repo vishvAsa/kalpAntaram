@@ -87,3 +87,8 @@ moonless day, full moon day, the day on which the sun passes from one sign to th
 
 पर्वकालेन तु कालातिक्रमाद् युक्तः पर्वसु परिहारार्थः । पाठो यम् अपि – "**ऋतौ स्नातको द्विजः**" इति । तथा चोक्तम् – "पर्ववजं व्रजेच् चैनाम्" (म्ध् ३.४५) इत्य् अतश् च । "**अनृतौ**" इत्य् अयम् अन्यः पाठः उत्सृज्यते, व्यर्थानर्थसमानार्थम्, आर्षं न वचो यत इति ।
 </details>
+
+<details><summary>भारुचिः (En - GPT 6.2 Sol.)</summary>
+
+Because the appropriate time [of the season] passes owing to the time of a parvan, the rule for avoidance on the parvans is appropriate. This too is the reading, “a twice-born snātaka, even in the season.” Accordingly it has been said, पर्ववजं व्रजेच् चैनाम्, “He should approach her except on the parvans” (3.45; read parvavarjaṃ). The other reading “out of season” is thus to be abandoned, because it has a superfluous and pointless meaning, and is not the statement of the seer.
+</details>

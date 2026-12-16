@@ -49,3 +49,8 @@ See Comparative notes for [Verse 11.19].
 
 क्षुदवसन्नात्मकभृत्यस्याइतद् उच्यते विशेषेण ॥ ११.२१ ॥
 </details>
+
+<details><summary>भारुचिः (En - GPT 6.2 Sol.)</summary>
+
+This is said particularly of one whose own person and dependants are overcome by hunger.
+</details>

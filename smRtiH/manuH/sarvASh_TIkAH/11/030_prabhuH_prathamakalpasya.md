@@ -59,3 +59,8 @@ See Comparative notes for [Verse 1.75].
 
 तस्मात् परेण यत्नेन नित्यकर्मार्थम् उद्यच्छतस् तद् अशक्ताव् एतद् भवेत् । न सति सामर्थ्य इति । यश् च धर्मतन्त्रसङ्गे सति परापहरणादिषु प्रवर्तमानः केनचिद् राजपुरुषेण कथंचिद् बाध्येत, ततो बाध्यमानो ऽप्य् असौ ॥ ११.२९ ॥
 </details>
+
+<details><summary>भारुचिः (En - GPT 6.2 Sol.)</summary>
+
+Therefore this should take place when one exerting himself with the greatest effort for an obligatory rite is unable to perform it, not when he is able. And one who, when the continuity of dharma is obstructed, proceeds to take from others and the like, and is somehow hindered by some royal officer, even when hindered thus—
+</details>

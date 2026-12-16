@@ -95,6 +95,11 @@ going on.’
 अस्यार्थवादः ।
 </details>
 
+<details><summary>भारुचिः (En - GPT 6.2 Sol.)</summary>
+
+As for the words “looking at and touching women,” these prohibit him from looking and touching [with a particular intention; the intervening expression is corrupt]. The purpose of undertaking this injunction has been stated.
+</details>
+
 <details><summary>सर्वज्ञानारायणः (मन्वर्थनिबन्धः)</summary>
 
 जनवादंवार्तादिकथनं स्त्रीणांमातृसेक़्तुल्याभ्योऽन्यासामकामतोषि प्रेक्षणमालम्भंच उपघातंमनोदुःखकरणम् ।

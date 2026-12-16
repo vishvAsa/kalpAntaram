@@ -62,3 +62,8 @@ See Comparative notes for [Verse 8.215].
 
 आर्तः स्वस्थो वा यथोदितं कर्म न कुर्वन्, न कारयन् वा, अल्पोनस्यापि वेतनं न लभेत ॥ ८.२१६ ॥
 </details>
+
+<details><summary>भारुचिः (En - GPT 6.2 Sol.)</summary>
+
+Whether distressed or well, a man who does not perform the work as stated, or does not cause it to be performed, should not obtain wages even if only a little is deficient.
+</details>

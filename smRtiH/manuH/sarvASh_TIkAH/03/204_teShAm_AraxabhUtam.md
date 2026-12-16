@@ -71,6 +71,11 @@ Pitṛs.’
 इष्टन् दैवतम् उद्दिश्य **दैवं पूर्वं** नियोक्तव्यम् अविशेषाद् वा सर्वदैवतम् **आरक्षभूतं** चेत् पित्र्यस्य तत् । एवम् एवं (?) च सति,
 </details>
 
+<details><summary>भारुचिः (En - GPT 6.2 Sol.)</summary>
+
+The divine rite is to be appointed first with reference to the desired deity; or, because there is no distinction, with reference to all deities, as a protection for the ancestral rite. This being so:
+</details>
+
 <details><summary>सर्वज्ञानारायणः (मन्वर्थनिबन्धः)</summary>
 
 तेषांपितॄणामारक्षः । समन्ततोरक्षाहेतुः ।

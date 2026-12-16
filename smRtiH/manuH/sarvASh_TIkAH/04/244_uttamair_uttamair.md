@@ -79,6 +79,11 @@ It is quoted in *Saṃskāramayūkha* (p. 75);—and in *Smṛticandrikā* (Sa�
 न केवलं विशिष्टप्रतिग्रहीतृभिर् एव पुरुषैः स्नातकस्य सम्बन्धो ऽपेक्षितव्यः । किं तर्हि । सर्वसम्बन्धा यौनादयः सर्वेषाम् एवैतेषाम् उत्कर्षानिमित्तत्वाद् अविशेषवचनेष्व् एह (?) एकजातेन चैतद् अभिजनादिगुणसम्पदोत्तमार्थं विज्ञेयम् । तदभावे तु समैर् अपि स्यान् न त्व् आपद्य् अपि हीनैः । तथा च सतीदं युक्तम् अत्र प्रशंसावचनम् ।
 </details>
 
+<details><summary>भारुचिः (En - GPT 6.2 Sol.)</summary>
+
+It is not merely a connection with men who are particularly worthy recipients of gifts that is to be sought by a snātaka. Rather, all connections, those through marriage and the rest; since all of these are causes of excellence, where the statement is general [the following words are uncertain], and within the same birth-group, this is to be understood as referring to superiority in the possession of qualities such as lineage. In the absence of such persons, connections may be formed even with equals, but not with inferior persons even in distress. Thus the following statement of praise is appropriate here.
+</details>
+
 <details><summary>सर्वज्ञानारायणः (मन्वर्थनिबन्धः)</summary>
 
 सबन्धान्विवाहायाजनमैत्र्यादीन् ।

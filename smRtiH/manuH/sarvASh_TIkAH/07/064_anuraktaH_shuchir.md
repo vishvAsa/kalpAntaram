@@ -168,3 +168,8 @@ See Comparative notes for [Verse 7.63].
 
 **अनुरक्तो** ऽहार्यो भवति । **शुचिर्** अर्थे स्त्रीषु चाभेद्यो भवति । **दक्षो** देशकालौ नातिक्रामति । **स्मृतिमान्** स्वामिसंदेशम् अपरिमुषितस्मृतिप्रसङ्गेन कथयति । **देशकालवित्** सर्वत्र कार्यसाधकः । **वपुष्मान्** अनाधृष्यो भवति, प्रियदर्शनत्वाच् च ग्राह्यवाक् । **वीतभीः** स्वामिसंदेशं परुषम् अप्य् अवितथम् आचष्टे । पौनः पुन्येन । **वाग्मी** संदेशस्योत्तरप्रतिवचनसमर्थो भवति । किमर्थम् अयं दूतलक्षणादरोपदेश एवं क्रियते ॥ ७.६४ ॥
 </details>
+
+<details><summary>भारुचिः (En - GPT 6.2 Sol.)</summary>
+
+The devoted man cannot be bought. The pure man cannot be corrupted through property or women. The diligent man does not miss the proper place and time. The man with a good memory relates his master's message without having his memory impaired. He who knows place and time accomplishes affairs everywhere. A man of good appearance is not treated contemptuously and, being pleasant to look at, has his words received favourably. The fearless man delivers even a harsh message of his master without falsification, repeatedly. The eloquent man is capable of answering a reply to the message. Why is this instruction of the envoy's characteristics given so carefully?
+</details>

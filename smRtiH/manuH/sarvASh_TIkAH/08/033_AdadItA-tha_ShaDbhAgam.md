@@ -79,6 +79,11 @@ been lost, he shall report it to the King; and he shall take it only after he ha
 ऊर्ध्वम् एव त्र्यब्दाद् अधिगतस्वामिकम्, न तु सर्वं प्रत्यर्पयेत् । किं तर्हि उद्धृतषड्भागादिभागं प्रत्यर्पयेत् । षड्भागादिग्रहणव्यवस्था च गुणापेक्षया संरक्षणश्रमव्यपेक्षया च नियम्यते ॥ ८.३३ ॥
 </details>
 
+<details><summary>भारुचिः (En - GPT 6.2 Sol.)</summary>
+
+When the owner has been found, even after three years, he should not return all of it. Rather, he should return it after deducting the sixth share and the rest. The determination of the taking of the sixth share and so forth is regulated in view of the qualities [of the property] and the effort expended in protecting it.
+</details>
+
 <details><summary>मानवार्यभाष्यम्</summary>
 
 पदा०-( शक्तः, स्नातकः, विप्रः ) स्नातक ब्राह्मण समर्थ होने पर ( कथंचन, क्षुधा, न, सीदेत ) किसी प्रकार लोभ वा आलस्यवश हो क्षुधा से पीड़ित न रहे (च) और (विभवे, सति) धनादि ऐश्वर्य के विद्यमान होने पर (जीर्णमलवद्वासा, न, भवेत) फटे टूटे वा मलिन वस्त्र धारण न करे ॥

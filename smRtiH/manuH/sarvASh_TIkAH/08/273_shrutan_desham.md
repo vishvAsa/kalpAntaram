@@ -102,3 +102,8 @@ nature, learning, livelihood and country,—the punishment is a fine of 3
 
 सत्य् अपि शूद्रप्रकरणे सर्वेषां ब्राह्मणादीनाम् अयं विधिर् ज्ञेयः सामर्थात् ॥ ८.२७२ ॥
 </details>
+
+<details><summary>भारुचिः (En - GPT 6.2 Sol.)</summary>
+
+Although the context concerns a Śūdra, by implication this rule is to be understood as applying to all beginning with Brāhmaṇas.
+</details>

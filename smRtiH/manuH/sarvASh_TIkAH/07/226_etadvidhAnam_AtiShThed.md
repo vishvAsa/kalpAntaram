@@ -60,3 +60,10 @@ This verse is quoted in *Mitākṣarā* (on 1.330);—and in *Vīramitrodaya* (R
 
 **सप्तमो ऽध्यायः ॥**
 </details>
+
+<details><summary>भारुचिः (En - GPT 6.2 Sol.)</summary>
+
+Beginning with “having exercised and bathed,” the eleven verses intended for recreation and the protection of oneself are well known and therefore are not explained. Thus the king, having duly arranged the government of his kingdom and made provision for his own protection, should examine judicial affairs for the accomplishment of the affairs of his subjects.
+
+Thus ends the seventh adhyāya in the *Manuśāstravivaraṇa*, the work of Ṛjuvimala. [The colophon names Ṛjuvimala, as transmitted; the work is attributed to Bhāruci in the title of the supplied transcript.]
+</details>

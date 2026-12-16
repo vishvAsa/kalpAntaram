@@ -86,6 +86,11 @@ master and mistress of the house shall not refuse him; if there is no food, they
 अस्यार्थस्यानुष्ठानप्ररोचनाय दृष्टादृष्टोपकारसम्बन्धेनायं स्तुत्यर्थवादः पदार्थस्वाभाव्यात् क्रियते ।
 </details>
 
+<details><summary>भारुचिः (En - GPT 6.2 Sol.)</summary>
+
+The undertaking of this rule concerns one who was previously excluded. How is this understood? From the purpose of instituting the rule. Otherwise, as in the morning, the rule giving a guest of the characteristics already stated the qualification of not being turned away would be established in the evening also, because the householder has the obligation of performing Vaiśvadeva twice. This rule would therefore be unnecessary. It is nevertheless stated [as necessary]. Consequently the meaning of the verse is precisely as stated. Now it is elucidated: “A guest should not be turned away in the evening,” even a resident of the same village, or one who has come for companionship, owing to his destitution. For he is sūryoḍha, brought there by the sun as it sets, caused to arrive at that time. Therefore in the evening, because of the sequence of the rules and the prohibition, he should not be driven away by the gṛhamedhin. He who has the domestic observances, the five great sacrifices, is a gṛhamedhin, a householder. Arriving at the time of eating, or at an unsuitable time, after eating or while the sun has not yet set, whether deficient in qualities, endowed with some qualities or with all of them, whether a resident of the same village or one who comes for companionship — even such a guest should not stay in his house without having eaten, although previously excluded. Again [this is supported] by the Śruti relating to Vaiśvānara: the guest coming in the evening when the household is at rest becomes Vaiśvānara; therefore without his permission [lacuna of two syllables] he should not offer the oblation, for he is the highest deity for him. Now, even when a gift has been made to the guest, this rule is undertaken to prohibit the householder from eating differently from the guest at either of the two times:
+</details>
+
 <details><summary>सर्वज्ञानारायणः (मन्वर्थनिबन्धः)</summary>
 
 अप्रणोद्योऽनिराकार्यः । सूर्योढोयद्देहमधिष्ठाय सूर्यश्वरति ससूर्योढः । सच सायंयदागच्छति सभवति । अतएव श्रुतावेषहवै सएकातिथिरित्येकशब्देन सूर्येपरामृष्टैकातिथित्वं तस्योक्ता तस्मादाहुर्न

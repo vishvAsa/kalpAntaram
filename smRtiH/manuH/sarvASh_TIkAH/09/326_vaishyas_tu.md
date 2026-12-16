@@ -68,3 +68,8 @@ constitute the three-fold duty of the Vaiśya; trade, cattle-tending and agricul
 
 आनन्तर्यार्थो विशेषार्थश् चायम् उपदेशः । अस्यार्थवादः ॥ ९.३२६ ॥
 </details>
+
+<details><summary>भारुचिः (En - GPT 6.2 Sol.)</summary>
+
+This instruction is for the purpose of immediate succession and a particular rule. Its explanatory statement follows.
+</details>

@@ -54,3 +54,8 @@ kingdom he shall apportion the livelihood of his dependents; or he may provide t
 
 वस्त्रसंस्काराद्युपलेपनभोजनादिलक्षणेत्य् अर्थः॥ ७.१२५ ॥
 </details>
+
+<details><summary>भारुचिः (En - GPT 6.2 Sol.)</summary>
+
+It consists of clothing, personal care, anointing, food and the like.
+</details>

@@ -74,6 +74,11 @@ See Comparative notes for [Verse 8.25].
 आकरणं **आकारः** शरीरेन्द्रियविकरः । अस्य सामान्यवचनस्यायं विशेषः । **आकारैः** तैश् तद्विकारैर् इङ्गितादिभिः व्य्वहाराद् अन्यत्रापि चापराभिप्रायो लोके **गृह्यते** । एवं व्यवहारकाले ऽप्य् अधिकृतैर् अद्विष्टैर् अरक्तैश् च निपुणतो दत्तप्रणिधानैर् ग्राह्यम् । एवं च पूर्वश्लोकशेष एवायं विज्ञेयः ॥ ८.२६ ॥
 </details>
 
+<details><summary>भारुचिः (En - GPT 6.2 Sol.)</summary>
+
+Appearance is the alteration of the body and senses. This is the particular application of that general expression. By appearances, namely those alterations, and by gestures and the rest, the intention of another is apprehended in the world even outside litigation. Similarly, at the time of litigation it must be apprehended accurately by the appointed men, free from aversion and attachment, who have applied their attention. Thus this verse is to be understood as supplementary to the preceding verse.
+</details>
+
 <details><summary>मानवार्यभाष्यम्</summary>
 
 पदा०-(स्तेन, गायनयोः, तक्षणः, वार्धुषिकस्य)

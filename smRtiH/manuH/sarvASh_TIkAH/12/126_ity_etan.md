@@ -62,3 +62,10 @@ And if he is so, ‘*he shall attain whatever state he way desire*.’—126
 
 **[इति भारुचिकृतं मनुशास्त्रविवरणं समाप्तम् ]**
 </details>
+
+<details><summary>भारुचिः (En - GPT 6.2 Sol.)</summary>
+
+For one being awakened by the Śāstra necessarily becomes possessed of good conduct in the course of time, even if he is not amenable to instruction; how much more one who is amenable to instruction, since in the world it is seen that, when the cause is present, its fruit necessarily arises. And from practising it comes the attainment of the desired ends. [The supplied transcript restores portions of this final sentence in brackets.]
+
+[Thus the Manuśāstravivaraṇa composed by Bhāruci is complete.]
+</details>

@@ -86,3 +86,8 @@ care, allows them to perish, or loses them through his negligence, he shall make
 
 गोपप्रमादेन ॥ ८.२३१ ॥
 </details>
+
+<details><summary>भारुचिः (En - GPT 6.2 Sol.)</summary>
+
+That is, through negligence on the part of the cowherd.
+</details>

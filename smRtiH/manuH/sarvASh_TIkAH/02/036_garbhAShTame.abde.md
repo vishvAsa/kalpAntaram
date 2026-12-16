@@ -125,6 +125,19 @@ or in his eighth year from conception; the Kṣattnya in the eleventh and the Va
 > नित्य उपनयनकाल उक्तः । काम्य इदानीम् उच्यते ।
 </details>
 
+<details><summary>भारुचिः (En - GPT 6.2 Sol.)</summary>
+
+What is the purpose of this? The instruction is introduced so that the enumeration of the years for the initiation of the twice-born may be made beginning with the year of conception, and not, as in ordinary reckoning, beginning from birth [one word uncertain].
+
+The year associated with conception is denoted by the word garbha. The eighth is that which completes eight. That in which the year associated with conception is the first of the eight is the meaning of the compound garbhāṣṭama [the literal construction in the transcript is uncertain]. In that year he should perform it. What? The initiation. Its derivation is this: the sacrament by which one is led near the teacher, the observances, the Veda, the restraints and disciplines, or the deities, is upanayana. It is an instrumental formation. Upanayana and aupanāyana have the same meaning, the derivative suffix being used for the sake of satisfying the metre. In the Gṛhya scripture, the eighth year from conception is optional. But here the eighth is primarily intended, since he states the indication: “गायत्रेण छन्दसा ब्राह्मणमुपनयेऽष्टाक्षरा वै गायत्र्यग्निस्तद्देवत्यम्” — “I initiate the Brāhmaṇa with the Gāyatrī metre; the Gāyatrī has eight syllables, and Agni is its deity” [citation wording uncertain]. Hence the sacrament of initiation in this very year is the primary rule.
+
+By mentioning an uninitiated person as a Brāhmaṇa, he shows that Brāhmaṇa status cannot be brought about by initiation and the other sacraments, for the fault of infinite regress would follow in performing them. What then? He will say, “सर्ववर्णासु तुल्यासु पत्नीष्वक्षतयोनिषु” — “Among all the varṇas, with wives equal in varṇa and of unviolated virginity” (10.5). Thus it is proper that jāti is the ground of eligibility for the sacraments, not that Brāhmaṇa status arises from the sacraments.
+
+Likewise “of a king in the eleventh from conception” is associated with the Triṣṭubh metre, and “of a Vaiśya in the twelfth from conception” with the Jagatī metre. What is under consideration? Initiation. The author of the Gṛhya scripture says that for all there is the Gāyatrī optionally [the exact wording of the cited rule is uncertain].
+
+The time of obligatory initiation has been stated. Now the time for initiation undertaken for a particular desired result is stated.
+</details>
+
 <details><summary>सर्वज्ञानारायणः (मन्वर्थनिबन्धः)</summary>
 
 तन्मातुर्गर्भग्रहणदिनादष्टमे तत्रापि उपनयनंपित्राकार्यमसंभवेन्येनापि कारयितव्यमित्येतदर्थमुपनयनमिति प्रयोजनव्यापारः पित्रादीनांदर्शितः राज्ञः कर्तव्यः ।

@@ -81,3 +81,8 @@ may he placed on the deposition of neighbours. If the statements of the neighbou
 
 [न कुतश्चिल् लिङ्ग्]ओत्पत्ताव् उभयथा लिङ्गानुस्मृतौ च साक्षिप्रत्ययः ॥ ८.२५२ ॥
 </details>
+
+<details><summary>भारुचिः (En - GPT 6.2 Sol.)</summary>
+
+When no sign has arisen from any source [uncertain restored reading], or when signs are remembered in both ways, it depends on witnesses.
+</details>

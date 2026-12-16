@@ -50,3 +50,8 @@ seq*.\]]
 
 चतुर्थम् अप्य् आददानो भागम् अन्यय्यम् आपदि रक्षाधिकृतो राजा **क्षत्रियः प्रजा रक्षन् किल्बिषात् प्रतिमुच्यते**, अन्याय्यभागग्रहणादेः । एवं च सति क्षत्रियचतुर्थभागादानम् अर्थवादः प्रजासंरक्षणस्य । येन ॥ १०.११८ ॥
 </details>
+
+<details><summary>भारुचिः (En - GPT 6.2 Sol.)</summary>
+
+Even taking a fourth, an improper share, in distress, the Kṣatriya king charged with protection, protecting his subjects, is released from sin due to taking an improper share and the like. Thus the taking of a fourth share by a Kṣatriya is explanatory praise of protecting subjects. Because—
+</details>

@@ -58,3 +58,8 @@ See Comparative notes for [Verse 8.215].
 
 प्रतीतार्थः श्लोकः ॥ ८.२१५ ॥
 </details>
+
+<details><summary>भारुचिः (En - GPT 6.2 Sol.)</summary>
+
+The meaning of the verse is readily understood.
+</details>

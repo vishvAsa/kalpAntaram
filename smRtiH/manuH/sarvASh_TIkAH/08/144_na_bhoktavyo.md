@@ -91,6 +91,11 @@ See Comparative notes for [Verse 8.143].
 विज्ञातारश् च । राज्ञा दण्डः स्यात् । इदं शास्त्रं भोगक्षय एवाधौ समर्थं भवति नान्यत्र । अन्यस् त्व् आह- द्विगुणीभूते ऽर्थे स्वामिनानुज्ञातम् आधिं भुञ्जानो मूलहिरण्येनैव भुञ्जीत । मूलहिरण्यम् एव वा परिगणय्याप्रतिपद्यमानमूल्येन परितोषयेत् । एवं च द्विगुणीभूते हिरण्ये ऽयम् आधिभोगप्रतिषेधः, पूर्वस्मिंश् चार्थ आदाव् एव ॥ ८.१४३ ॥
 </details>
 
+<details><summary>भारुचिः (En - GPT 6.2 Sol.)</summary>
+
+This first portion is what has already been stated in the preceding verse, for the sake of the subsequent statement. “Or he should satisfy him by its value”: the person who made the pledge, by the increment representing the daily enjoyment of the property, having learned from experts the diminution in a copper vessel and the like. One who uses it secretly incurs even a visible fault, as he says, “otherwise he becomes a thief of the pledge.” And when there are persons who know it, he will be liable to punishment by the king. This rule is applicable only where the pledge deteriorates through enjoyment, not elsewhere. Another says: when the sum has doubled, one enjoying a pledge with the owner's permission should enjoy it against the principal alone, or, reckoning the principal alone, should satisfy one who does not acknowledge the payment by the value. Thus on this interpretation the prohibition of enjoyment applies after the gold has doubled; on the previous interpretation it applies from the very beginning.
+</details>
+
 <details><summary>मानवार्यभाष्यम्</summary>
 
 पदा०-(यत्कर्म, कुर्वतः) जिस कर्म के करने से (अस्य, अन्तरात्मनः, परितोषः, स्याव) गृहस्थ का अन्तरात्मा प्रसन्न हो (तत्, प्रयत्नेन, कुर्वीत) वह कर्म यत्नपूर्वक करे (तु) और (विपरीतं, वर्जयेत्) विपरीत कर्मों को छोड़दे ॥

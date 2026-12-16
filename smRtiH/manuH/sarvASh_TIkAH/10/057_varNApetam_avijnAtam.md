@@ -70,6 +70,11 @@ from his deeds (then the same as Manu 58 and 59).’
 **वर्णेभ्यो** ब्राह्मणादिभ्यो [**ऽपेतम्** अ]नार्यं **कर्मभिः स्वैः कलुषयोन्य्**अनुरूपैर् इत्य् अर्थः । कानि पुनस् तानि । यत इदम् उच्यते ॥ १०.५७ ॥
 </details>
 
+<details><summary>भारुचिः (En - GPT 6.2 Sol.)</summary>
+
+Departed from the varṇas, Brahmins and the others; one who is not an Ārya is to be discerned by his own actions conforming to his tainted origin. What then are they? Therefore this is stated.
+</details>
+
 <details><summary>मानवार्यभाष्यम्</summary>
 
 सं०-अब संन्यासी के भिक्षा मांगने का समय विधान करते हैः-

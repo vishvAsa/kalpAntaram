@@ -48,3 +48,8 @@ See Comparative notes for [Verse 9.235].
 
 ललाटे ऽङ्कनप्रतिषेधविधौ ललाटग्रहणात् ॥ ९.२३७ ॥
 </details>
+
+<details><summary>भारुचिः (En - GPT 6.2 Sol.)</summary>
+
+On the forehead, because of the mention of the forehead in the rule prohibiting branding.
+</details>

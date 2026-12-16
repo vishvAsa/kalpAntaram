@@ -124,6 +124,11 @@ ownership, he obtains what had been lost and recovered. If he fails to prove his
 परेण त्र्यब्दान् नष्टस्वामिकस्य धनस्य राज्ञो भोगानुज्ञा, नापहरणम् अस्य । येनोर्ध्वम् अपि त्र्यब्दात् स्वामिन्य् आगते न युक्तं तद् अपहर्तुम्, न हि शक्यं न्यायविरोधेन शास्त्रविरोधेन चार्थकल्पनायां परस्वग्रहणम् अभ्यनुज्ञातुम् । न चार्वाक् त्र्यब्दाद् धरेत् स्वामीत्य् अनेनोर्ध्वं त्र्यब्दात् स्वामिनो ऽस्वामित्वम् इत्य् उच्यते । किं तर्हि परेण नृपतिर् हरेद् इत्य् अस्य भोगो ऽतिसर्गविधेर् वा संबन्धो ऽनूद्यते वाक्यस्वाभाव्यात् । एवं च सत्य् ऊर्ध्वम् अपि त्र्यब्दाद् आगत्य —
 </details>
 
+<details><summary>भारुचिः (En - GPT 6.2 Sol.)</summary>
+
+After three years there is permission for the king to use property whose owner is lost, not to appropriate it. For even after three years, if the owner arrives, it is not proper to appropriate it; in interpreting the meaning it is not possible to permit the taking of another's property contrary to reason and to the treatise. Nor does “within three years the owner may take it” state that after three years the owner is no longer the owner. Rather, owing to the nature of the sentence, a connection with the prescription permitting enjoyment or disposal is reiterated in the words “thereafter the king may take it.” Thus even after three years, if a person arrives:
+</details>
+
 <details><summary>मानवार्यभाष्यम्</summary>
 
 पदा०-(वेदविद्याव्रतस्नातान्) विद्यास्नातक, व्रतस्नातक, विद्याव्रतस्नातक तथा (श्रोत्रियान्) श्रोत्रिय (गृहमेधिनः) गृहस्थों को (हव्यकव्येन, पूजयेत्) हव्य कव्य से पूजे (च) और (विपरीतान्) इनमे विपरीतों को (वर्जयेत्) त्याग देवे ॥  

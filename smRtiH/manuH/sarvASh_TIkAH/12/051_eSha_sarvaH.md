@@ -59,3 +59,8 @@ See Comparative notes for [Verse 12.32].
 
 ये ऽप्य् अत्र न कीर्तितास् ते ऽप्य् उक्तसादृश्यास् त्रैविध्यान्तर्भूता एव वेदितव्याः, इत्य् उपसंहारश्लोको ऽयम् ॥ १२.५१ ॥
 </details>
+
+<details><summary>भारुचिः (En - GPT 6.2 Sol.)</summary>
+
+Even those not mentioned here, on account of their resemblance to those mentioned, are to be understood as included in these threefold divisions. This is the concluding verse.
+</details>

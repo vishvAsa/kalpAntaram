@@ -50,3 +50,8 @@ True; but they have been only named; it is now that they are going to have their
 
 **मानव**ग्रहणं सर्ववर्णार्थम् । **देवादि**ग्रहणं चाधर्मक्षयोपायस्तुत्यर्थम् ॥ ११.२०९ ॥
 </details>
+
+<details><summary>भारुचिः (En - GPT 6.2 Sol.)</summary>
+
+The mention of man (mānava) is intended for all classes. The mention of the gods and others praises the means of destroying demerit.
+</details>

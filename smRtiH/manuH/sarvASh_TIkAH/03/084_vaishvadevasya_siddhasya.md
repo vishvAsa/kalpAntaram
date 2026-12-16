@@ -110,6 +110,11 @@ outcasts, as also for birds, one shall offer food outside, on the ground.’
 **वैश्वदेव**शब्देनात्र पाक उपदिश्यते । **सिद्धस्येति** वचनात् विश्वेदेवा देवता यस्य सो ऽयं वैश्वदेवः सर्वदेवार्थात् पाक उच्यते ।
 </details>
 
+<details><summary>भारुचिः (En - GPT 6.2 Sol.)</summary>
+
+By the word Vaiśvadeva the cooked food is taught here, because of the word “prepared.” That whose deities are the Viśvedevas is Vaiśvadeva; because it is for all the gods, the cooked offering is so called.
+</details>
+
 <details><summary>सर्वज्ञानारायणः (मन्वर्थनिबन्धः)</summary>
 
 नित्यश्राद्धमुक्त्वा वैश्वदेवाभिधानादयमेव क्रियाक्रमोमनोरपेक्षितैति लक्ष्यते । वैश्वदेवस्य विश्वदेवयोग्यस्य क्षारलवणादिव्यतिरिक्तस्यान्नस्य । गृह्ये वैवाहिकेऽग्नौसिद्धस्येत्यन्वयः । तत्र होमस्य पूर्वमेव विहितत्वात् ।

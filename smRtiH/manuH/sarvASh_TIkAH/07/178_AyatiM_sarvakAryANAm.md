@@ -48,3 +48,10 @@ This verse is quoted in *Vīramitrodaya* (Rājanīti, p. 328).
 
 अनेकमुखत्वात् कार्याणां क्षणिकत्वाच् च तस्यां तस्याम् अवस्थायां तत्तत्कार्यम् आपद्यत इति सामान्यतः सर्वकार्यावधारणं दर्शयति ॥ ७.१७८ ॥
 </details>
+
+<details><summary>भारुचिः (En - GPT 6.2 Sol.)</summary>
+
+Because affairs have many aspects and are momentary [changing with each moment], this or that affair arises in this or that condition. Thus he shows in general the determination of all affairs.
+
+And this is so, because:
+</details>

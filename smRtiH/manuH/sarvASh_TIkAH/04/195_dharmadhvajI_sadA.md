@@ -99,6 +99,18 @@ This verse is quoted in *Aparārka* (p. 170);—in *Mitākṣarā* (on 1.130);�
 <u>तद् अयुक्तं</u> पूर्वश्लोकेनैवार्थस्योक्तत्वात् । पुनस् तदर्थेन श्लोकेन नार्थः । न च समाम्नाये ऽपि श्रूयत इति ।
 </details>
 
+<details><summary>भारुचिः (En - GPT 6.2 Sol.)</summary>
+
+Because of his association with that act or quality, or because of some common mode of behavior, he is thus spoken of for the sake of censure. Others read a second verse at this place for the very same purpose:
+
+यस्य धर्मध्वजो नित्यं शक्रध्वज इवोच्छ्रितः ।  
+प्रच्छन्नानि च पापानि बैडालं नाम तद् व्रतम् ॥ इति ।
+
+One whose banner of dharma is always raised like the banner of Śakra, and whose sins are concealed—this is the vow called that of the cat.
+
+That is improper because the meaning has already been stated by the preceding verse. There is no purpose in another verse having that meaning, and it is not heard in the transmitted text either.
+</details>
+
 <details><summary>सर्वज्ञानारायणः (मन्वर्थनिबन्धः)</summary>
 
 धर्मध्वजी धर्मप्रकाशनशीलः । सदाअतिधनत्वेपि लुब्धः । लोकानांदम्भकोहिंस्रोधनग्रहणेन हिंस्रोवधादिहिंसारतिः । सर्वाभिसंधकः सर्वेषु पित्रादिष्वपि स्वोपकाराभिसंधिनैवोपकर्ता ।

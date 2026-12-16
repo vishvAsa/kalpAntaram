@@ -73,3 +73,8 @@ means of witnesses.’
 
 एकस्य साक्षित्व प्रतिषेधाद् द्वयोर् अपि साक्षित्वं त्रित्वापवादाद् भविष्यति, अन् केवलं त्रयाणाम् ॥ ८.६० ॥
 </details>
+
+<details><summary>भारुचिः (En - GPT 6.2 Sol.)</summary>
+
+Because the testimony of one is prohibited, even two may serve as witnesses as an exception to the requirement of three, not only three.
+</details>

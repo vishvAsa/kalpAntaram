@@ -62,6 +62,11 @@ meteor-shower, or earthquake, or fire-calamity till the same time next day;—du
 अद्भुतानि दिव्यन्तरिक्षभौमान्य् अथर्ववेदाद् उपलब्धव्यानि यजुर्वेदे च केषाञ्चिद् एतानि सूत्रकारैर् उपदिष्टानि ।
 </details>
 
+<details><summary>भारुचिः (En - GPT 6.2 Sol.)</summary>
+
+The extraordinary phenomena, celestial, atmospheric and terrestrial, are to be ascertained from the Atharvaveda; in the Yajurveda too these have been taught by the authors of Sūtras for certain [schools].
+</details>
+
 <details><summary>सर्वज्ञानारायणः (मन्वर्थनिबन्धः)</summary>
 
 उपप्लुते आकुलिते अग्निकारितेग्निदाहशङ्कया । संभ्रमे भये एषु श्राद्धिकप्रतिग्रहादिषु पञ्चस्वाकालिकं यावद्दिनान्तरीयतत्कालप्राप्तिः । सर्वाद्भुतेषु तन्दुलोत्पतनाद्युत्पातेषु दण्डलोष्टताडनाद्युत्पातेषु ।

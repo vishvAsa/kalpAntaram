@@ -56,3 +56,8 @@ This verse is quoted in *Vivādaratnākara* (p. 641).
 
 न किंचिद् वक्तव्यं स्फुटत्वाच् छ्लोकस्य ॥ ८.४०७ ॥
 </details>
+
+<details><summary>भारुचिः (En - GPT 6.2 Sol.)</summary>
+
+Nothing need be said, because of the clearness of the verse.
+</details>

@@ -56,3 +56,8 @@ It is only when one has got rid of all notions of ‘I’ and ‘mine,’—expr
 
 फलविधि एष आगमोपपत्तिभ्यां विज्ञेयः । न फलार्थवादः । एवम् इदं परमात्मयोगप्रसंख्यानोपासनाफलम् उपसंहृत्य शास्त्रम् अधुनोपसंहरति ॥ १२.१२५ ॥
 </details>
+
+<details><summary>भारुचिः (En - GPT 6.2 Sol.)</summary>
+
+The Supreme Self as described, established [in all beings]; having seen him by one's own self, one meditates upon him as taught throughout one's life. This is to be understood, from tradition and reasoning, as an injunction of the fruit, not a mere laudatory statement concerning the fruit. Thus, having concluded the fruit of meditation and discernment in the practice directed toward the Supreme Self, he now concludes the Śāstra:
+</details>

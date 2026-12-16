@@ -83,6 +83,11 @@ meteors, on earthquake, at fiery portents, at the junction of two seasons,—the
 अशूद्राणाम् अपि । [एद्. अत्र ग्रन्थपात इव] वृषलश् च व्याख्यातः पूर्वत्र । **उदके मध्यरात्रौ** **च** विसर्जयन्न् **उच्छिष्टः** (?) **श्राद्धं** भुक्त्वैव **मनसापि न चिन्तयेत्** । अविकल्पार्थम् इदम् आदरवचनम् । न त्व् अनेनान्येष्व् अनध्यायेषु मनोवृत्त्याध्ययनम् अनुज्ञायते ।
 </details>
 
+<details><summary>भारुचिः (En - GPT 6.2 Sol.)</summary>
+
+Even those who are not Śūdras [the editor notes a lacuna in the text]. Vṛṣala has been explained earlier. In water, at midnight, while discharging [excrement and urine], while impure from eating, and having eaten at a śrāddha, he should not even think of it in his mind. This statement of emphasis is intended to exclude an option. But by this, mental recitation is not permitted on other occasions of suspension of study.
+</details>
+
 <details><summary>सर्वज्ञानारायणः (मन्वर्थनिबन्धः)</summary>
 
 उदके जलमध्ये मध्यरात्रे रात्रेर्मध्यमदण्डदशकंमध्ये विण्मूत्रे विष्ठायांमूत्रे वा विषये विसर्जने त्यागे चकाराद्वेतसि उच्छिष्टभक्षणात् श्राद्धभुक्तदन्नभुक् । अत्र मनसा चिन्तनस्य निषेधात् अन्यत्र मानसोच्चारणे दोषाभावोऽगम्यते ।

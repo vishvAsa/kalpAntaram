@@ -164,3 +164,12 @@ See Comparative notes for [Verse 9.60].
 
 एवं नियोगम् उक्त्वा दूषयितुम् आह “**नान्यस्मिन् विधवा नारी नियोक्तव्या कदाचन**” इति । विधवा नारी अन्यस्मिन् देवरादौ न नियोजनीया, यस्मात् ते देवरादौ नियोजयन्तो ऽनादिधर्मम् एकपत्नीव्रतं प्रतिषेधं नाशयेयुः ॥ ९.६४ ॥
 </details>
+
+<details><summary>भारुचिः (En - GPT 6.2 Sol.)</summary>
+
+नोद्वाहिकेषु मन्त्रेषु नियोगः कीर्त्यते क्वचित् ।
+
+In the marriage mantras appointment is nowhere mentioned—
+
+By indication or direct statement.
+</details>

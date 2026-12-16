@@ -80,3 +80,8 @@ See Comparative notes for [Verse 10.81].
 
 कृष्यपवादो ऽयम् इतरवैश्यवृत्तिस्तुत्यर्थम् (?), कृषेर् उपदेशसामर्थ्याद् एतद् विज्ञायते । इतरथानुपदेशार्हेव सा प्रसज्येत । "निन्दितं न समाचरेत्" इत्य् अनेनाकरेण भूमिविलेखनप्रतिषेधार्थो ऽर्थवादः । न चैतन्याद् भुवः यथा भूमिशयानाम् । अपरे त्व् आहुः- एतस्माद् एव नखाग्रेणापि भूमिविलेखनं न कर्तव्यम् इति ॥ १०.८४ ॥
 </details>
+
+<details><summary>भारुचिः (En - GPT 6.2 Sol.)</summary>
+
+This reproach of agriculture is for praise of the other Vaiśya livelihoods, as is understood from the force of the teaching of agriculture. Otherwise it would appear not fit to be taught. The explanatory statement is for prohibiting scratching the earth through the rule “one should not practise what is censured,” not because the earth itself possesses consciousness as the creatures lying in the earth do. Others say that from this very rule scratching the earth even with the tip of a nail should not be done.
+</details>

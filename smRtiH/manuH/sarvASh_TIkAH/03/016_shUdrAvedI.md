@@ -75,6 +75,11 @@ See Comparative notes for [Verse 3.13].
 एतद् एव श्लोकार्धं पूर्वविधित्रयशेषतयैव व्याख्येयम् । **शयनारोहणं** च विवाहः सम्प्रयोगो वा सामर्थाद् विज्ञेयः ।
 </details>
 
+<details><summary>भारुचिः (En - GPT 6.2 Sol.)</summary>
+
+According to Atri: first, the opinion of Gautama is explained as supplementary to the prohibition of a Śūdra woman, as in the previous verse [the source has Gautama here, apparently in reference to the son of Utathya]. “According to Śaunaka, when a son is born”: this too is another Smṛti. What is its meaning? According to Śaunaka, even if he has married a Śūdra woman he should not approach her, for fear of a son's birth. If he approaches during the fertile period also, [he may approach] the other women after offspring has been born, in accordance with the order of marriage [uncertain]. Alternatively, [the falling occurs] through the offspring of the offspring of the Śūdra woman herself. He will say, “शूद्रापत्यैश् च केवलैः” — “And through offspring exclusively by Śūdra women” (3.68). These Smṛtis are not inconsistent with the Smṛti permitting a Śūdra woman [the construction is uncertain], since in this manner a Śūdra woman is permitted by Manu and others. And further:
+</details>
+
 <details><summary>सर्वज्ञानारायणः (मन्वर्थनिबन्धः)</summary>
 
 अथ गोत्रविशेषनियतं दोषमाह शूद्रावेदीति । शूद्रावेदी शूद्रापरिणेता अत्रेःसंज्ञकस्य मुनेर्मते सन्तत्यनुत्पत्त्यापि पतति द्विजातिकर्मभ्योहानिःपतनमिति । गौतमौक्पातिश्ययोगी भवति । उतथ्यतनयोगौतमस्तद्रोत्रजस्येति सुतोत्पत्त्येत्यनेन व्यवहितेनान्वितम् । शौनकस्येत्यपि तदपत्यतयेत्यनेनान्वितम् । तेन गौतमगोत्रस्य पुत्रोत्पत्त्या शौनकभृग्वादीनांतु पौत्रोत्पत्त्या शूद्रतुल्यत्वहेतुर्द्विजातिधर्महानिरूपंपात्यमित्यर्थः । एतच्च तत्तद्गोत्रकर्तॄणांतेन तेन प्रकारेण पूर्वपात्यित्यस्योत्पन्नतयात्तैरेव नियमितम् । एतत्व भविष्ये शूद्रामारोप्यशय्यायांतुपातितोन्निभंब्भूवह । उतथ्यःपुत्रजननात्पतितत्वमवाप्तवान् ॥ पुत्रस्य पुत्रमासाद्य शौनकःशूद्रतां गतः । भृग्वादयोप्येवमेव पतितत्वमवाप्मुयुः ॥ अत्र च भृग्वादयैत्यादिपदादत्रिगौतमव्यतिरिक्तानांसर्वेषांग्रहणं केचिच्चात्रेस्तनयस्येति षष्ठ्यर्थेव्याचक्षते । एवमुत्तरेष्वपि तत्तु व्याख्यानंव्यवस्थितार्थानभिधानेन शूद्रावेदनस्यादोषत्वमापादयन्निषेधविधानार्थक्यस्य प्रसंजकतया हेयमेव ।

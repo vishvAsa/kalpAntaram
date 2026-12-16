@@ -69,6 +69,11 @@ This verse is quoted in *Vīramitrodaya* (Saṃskāra, p. 460).
 न्यायतः सावित्र्यध्ययनमात्रेणापि परितुष्येत् सामर्थ्ये ऽप्य् अध्येतुं ब्रह्मचारी न चान्यो येन वेदत्रयम् अप्य् अधीयीत । एवं च न्यायाध्ययनप्रशंसैषा, न तु सावित्र्यध्ययनमात्रोपदेशः, कृत्स्नवेदाध्ययननिर्णयस्मरणात् । तथा च वक्ष्यति "वेदः कृत्स्नो ऽधिगन्तव्यः" (म्ध् २.१६५) इति । **सावित्री**ग्रहणं चेतरेषु प्रदर्शनार्थम् उक्तम् । नायन्ता च(?) कृत्वैतत् त्रिकं ब्रह्मणो मुखम् अभिहितम् इति । एवम् अध्ययनधर्मम् अभिधाय ब्रह्मचारिधर्मम् अनुशास्ति (?) ।
 </details>
 
+<details><summary>भारुचिः (En - GPT 6.2 Sol.)</summary>
+
+A Vedic student should be content even with study of the Sāvitrī alone if it is acquired properly, rather than study the three Vedas in another manner, even if he is capable of studying. Thus this is praise of proper study, not an injunction to study the Sāvitrī alone, because study of the entire Veda is definitely prescribed. He will say: “वेदः कृत्स्नोऽधिगन्तव्यः” — “The whole Veda is to be acquired” (2.165). And the mention of the Sāvitrī serves to illustrate the other texts, as already stated. The triad has been called the mouth of Brahman [the preceding words are uncertain]. Having stated the duty of study, he now teaches the duties of the student.
+</details>
+
 <details><summary>सर्वज्ञानारायणः (मन्वर्थनिबन्धः)</summary>
 
 अनेन वृत्तहीन बहुतरविद्यापेक्ष्यापि वृत्तवदल्पविद्याल्वीकार्येतिप्रसंगादाह । वेदस्यैकांशाखामधीत्य सावित्रीमात्रंसारत्वेनोपादाय तज्जपादि मात्रपरोपि सुयन्त्रितो वृत्तस्थः श्रेयान् न त्रिवेदीपि वेदत्रयाध्ययनजपादिमानपि । अयन्त्रितः सर्वाशी सर्वविक्रयीति ।

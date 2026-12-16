@@ -192,3 +192,8 @@ is performed; hut there is none for sins committed intentionally; even if there 
 
 श्रौतस्मार्तम् इज्याध्ययनादि **विहितम्**; **निन्दितं** च प्रतिषिद्धं **समाचरन्** हिंसानृतस्तेयादि, **प्रसक्तश् चेन्द्रियार्थेष्व्** अभिप्रेतपुरुषार्थसाधनेषु शब्दादिषु, **प्रायश्चित्तीयते नरः** । **नर**ग्रहणाद् वा सर्ववर्णधर्मो ऽयं गम्यते । ननु चेन्द्रियार्थप्रसङ्गस्य निन्दितग्रहणेनैव गृहीतत्वात् पुनरारंभो न न्याज्ज्य इति । अस्य परिहारः । येष्व् अस्याः प्रतिषेध **इन्द्रियार्थेषु** यथा मांसाशने ऽन्यायतः क्षत्रियादिस्त्रीपरिग्रहादौ च, तेष्व् अपि प्रकर्षे[ण] सक्तिप्रतिषेधार्थम् अस्य पृथग्ग्रहणं युक्तम् । कथम्, असौ **प्रायश्चित्तीयते** इति । यत इदम् उच्यते ॥ ११.४३ ॥
 </details>
+
+<details><summary>भारुचिः (En - GPT 6.2 Sol.)</summary>
+
+Prescribed acts, Vedic and Smṛti, sacrificing, study and the like; and practising what is censured, prohibited, injury, falsehood, theft and the like; and being excessively attached to the objects of the senses, sound and the like, means of obtaining the desired human end; a man becomes liable to expiation. Or from the mention of man this is understood as the dharma of all varṇas. Objection: because attachment to the objects of the senses is included by the very mention of what is censured, its renewed statement is not reasonable. The answer is that even in those objects of the senses for which there is no prohibition, such as eating meat [as allowed] and taking Kṣatriya women and the like, the separate mention is appropriate for forbidding excessive attachment. [The reading before “objects” is uncertain.] How is he liable to expiation? Therefore this is said.
+</details>

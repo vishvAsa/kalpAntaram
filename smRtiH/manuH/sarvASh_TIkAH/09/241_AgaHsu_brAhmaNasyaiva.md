@@ -60,3 +60,8 @@ See Comparative notes for [Verse 9.235].
 
 अकामत इत्य् उत्तरश्लोके वक्ष्यति । तद् इहापि विज्ञेयम् । एवं च सत्य् एतेष्व् एवागस्सु ब्राह्मणो मध्यमसाहसं दण्ड्यः । कामं विवास्यो राष्ट्रात् । एवं निग्रहद्वयं विकल्पेनास्य स्यात्, वृत्तस्वाध्यायापेक्षया ॥ ९.२४१ ॥
 </details>
+
+<details><summary>भारुचिः (En - GPT 6.2 Sol.)</summary>
+
+“Unintentionally” he will say in the next verse. That is to be understood here also. Thus in these very offences the Brahmin is liable to the middle sāhasa fine, but if he commits them intentionally he is to be banished from the kingdom. [The text kāmaṃ is read in relation to intentional action.] Thus the two forms of restraint would apply to him as alternatives, in consideration of conduct and Vedic study.
+</details>

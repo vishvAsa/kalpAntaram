@@ -54,6 +54,11 @@ See Comparative notes for [Verse 4.5].
 **उञ्छशिलम्** इति द्वन्द्वैकवद्भावः पदार्थद्वयविषयः । **अमृतादि**शब्दाश् **चायाचित**लाभादिष्व् अर्थेषु केनचित् सामान्येन व्याकरणीयाः । याचितप्रतिग्रहवचनात् तत्सहचरिते याजनाध्यापने ऽप्य् अत्र गृह्येते । तथा च वक्ष्यति "चतुर्थस् तु ब्रह्मसत्रेण जीवति" इति । "**सेवा श्ववृत्तिर् व्याख्याता**" इति ब्राह्मणापेक्षम् एतत् प्रकरणाद् विज्ञेयम् । उक्तम् हि "द्विजातिमुख्यवृत्तीनां विधानं श्रूयताम्" (म्ध् ३.२८६) इति । यतो नेतरवर्णविषयम् । तथा च गौतमः- "सर्वे चोत्तरोत्तरं परिचरेयुः" (ग्ध् १०.६५) इत्य् आह । प्रकृत्यपेक्षार्थश् चायं ब्राह्मणस्य सेवाप्रतिषेधः । अनापदीति । तथा च प्रकरणम् उक्तम् अनापदीति । एभिश् च वृत्तिपदार्थैर् यथा योगशास्त्रविहितस्य कर्मणः कर्तव्यापेक्षया ।
 </details>
 
+<details><summary>भारुचिः (En - GPT 6.2 Sol.)</summary>
+
+The expression uñchaśila is a coordinative compound in the singular, referring to two things. The terms amṛta and the rest, applied to unsolicited acquisition and the other objects, must be explained on the basis of some common property. From the mention of solicited gifts, officiating at sacrifices and teaching, which accompany the acceptance of gifts, are also included here. Accordingly, he will say चतुर्थस् तु ब्रह्मसत्रेण जीवति, “the fourth lives by the sacrifice of Brahman” (4.9). The explanation “service is the livelihood of a dog” is to be understood, from the context, with reference to a Brāhmaṇa. For it has been said, द्विजातिमुख्यवृत्तीनां विधानं श्रूयताम्, “hear the regulations concerning the livelihoods of the foremost of the twice-born” (3.286). Thus it does not concern the other varṇas. Accordingly Gautama says, सर्वे चोत्तरोत्तरं परिचरेयुः, “all should serve each successively higher group” (Gautama Dharmasūtra 10.65). This prohibition of service for a Brāhmaṇa is also qualified by his normal circumstances: “in the absence of distress.” That has been stated in the context. By these means of livelihood, with due regard to the performance of acts prescribed by the treatise, as appropriate [the sentence continues into the next verse]:
+</details>
+
 <details><summary>सर्वज्ञानारायणः (मन्वर्थनिबन्धः)</summary>
 
 श्ववृत्तिः शुनएव वृत्तिः तांपरिवर्जयेत् । प्राणरक्षामान्रस्यान्यतः संभवे तदभावे तु तामपिब्राह्मणः कुर्यादित्येतदर्थं ब्राह्मणवृत्ते र्मध्येभिधानम् । अत्र चोत्तरोत्तरापेक्षया पूर्वापूर्वा वृत्तिःश्रेष्ठेति वक्ष्यति ।

@@ -57,6 +57,11 @@ without a wife.’
 न्यायप्राप्तानुवादः श्लोकः । एवं च स तस्याः स्वामित्वाद् युक्त एवाग्निहोत्रेण संस्कारः तथैतत् पुनर् आदरार्थम् उदाह्रियते ।
 </details>
 
+<details><summary>भारुचिः (En - GPT 6.2 Sol.)</summary>
+
+The verse is a restatement of what is established by reason. Thus, because of his relation of husband to her, consecration by the Agnihotra fires is indeed appropriate. It is nevertheless cited again for the sake of emphasis.
+</details>
+
 <details><summary>सर्वज्ञानारायणः (मन्वर्थनिबन्धः)</summary>
 
 एवंवृत्तां साध्वीं सवर्णां पूर्वमारिणीं स्वस्मात्पूर्वमृतां दाहयेत्तस्याः पुत्रेण कर्त्रा । अग्निहोत्रेण स्वीयेन यज्ञपात्रैस्तद्गात्रोचितैः ।

@@ -100,6 +100,13 @@ employment of the means of realising the three ends of spiritual merit, wealth a
 <u>सत्यम्</u> । स्त्रीधर्मा एव ते । इमे तु वक्ष्यमाणाः स्त्रीपुंसयोः । तथा च सति प्रतिज्ञेयं पुरुषस्य् स्त्रियाश् चैवेति । शास्त्रानुक्रमण्यां चैवम् एवोक्तम् । "साक्षिप्रश्नविधानं च धर्मः स्त्रीपुंसयोस् तथा" इति । पुनश् च व्यवहारानुक्रण्याम् अष्टमे ऽध्याये समस्तयोर् एव निर्देशः । "स्त्रीपुंधर्मो विभागश् च" इति । अथ वोत्तरार्थम् एतत् स्यात् । एवं च सति यद् उक्तम् आसां स्त्रीधर्मेषु पारतन्त्र्यं तत् कुतः स्याद् इत्य् अत इदं तत्संबन्धेनोच्यते ॥ ९.२ ॥
 </details>
 
+<details><summary>भारुचिः (En - GPT 6.2 Sol.)</summary>
+
+Objection: Their dependence has already been concluded in the fifth chapter, among the duties of women.
+
+True. Those, however, are the duties of women alone; these that are to be stated are of women and men. Thus this undertaking, “of a man and a woman,” is appropriate. And in the table of contents of the śāstra it is said in this very manner: साक्षिप्रश्नविधानं च धर्मः स्त्रीपुंसयोस् तथा (the procedure for questioning witnesses, and likewise the dharma of women and men). Again, in the enumeration of judicial procedures in the eighth chapter, there is mention of them both together, स्त्रीपुंधर्मो विभागश् च (the dharma of women and men, and partition). Or this may be for the sake of what follows. Thus, what is said among the duties of women as their dependence—upon whom is it to be? The following is said in connection with it.
+</details>
+
 <details><summary>मानवार्यभाष्यम्</summary>
 
 को मृत्यु किस प्रकार दबा लेता है अर्थात् मनुधर्मशास्त्र के अनुसार आचरण करने वाले पुरुष को मृत्यु कैसे मार लेजाता है ? ॥ सं०-अब भगवान् मनु ऋषियों के उक्त कथन का उत्तर देते हैं:-

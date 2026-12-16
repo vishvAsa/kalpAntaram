@@ -67,3 +67,8 @@ caste shall perform the *Sāntapana* penance; he who has done so unawares shall 
 
 सान्तपनं कृच्छ्रं प्राजापत्यं च वक्ष्यति ॥ ११.१२३ ॥
 </details>
+
+<details><summary>भारुचिः (En - GPT 6.2 Sol.)</summary>
+
+He will state the Sāntapana Kṛcchra and the Prājāpatya.
+</details>

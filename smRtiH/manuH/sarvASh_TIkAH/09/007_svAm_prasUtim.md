@@ -94,6 +94,18 @@ See Comparative notes for [Verse 9.5].
 स्वधर्मं श्रौतं येनासंकीर्णापत्यस्याधानादिभिर् अधिकारः भवति गौणं वा तद् इति वक्ष्यामः । नामधेयं च स्त्रियाः संरक्षणार्थवादी कुर्वन्न् इदम् आह ॥ ९.७ ॥
 </details>
 
+<details><summary>भारुचिः (En - GPT 6.2 Sol.)</summary>
+
+“His own offspring” means the purity of his children; by protecting his wife he protects that, and so with the remainder. Conduct means customary conduct, namely that the wife is to be protected. And family means the ancestors. And himself, when dead, through the rites of offerings of balls of food and water by offspring of unmixed descent, and while alive, through avoiding mixture of offspring. And another Smṛti says:
+
+अभिरूपाः कुले जाता विद्याशीलसमन्विताः ।  
+सत्पुत्रशिष्यास् त्रायन्ते मातरं पितरं गुरुम् ॥
+
+Good sons and pupils, well formed, born in a family and endowed with learning and good conduct, deliver the mother, father and teacher.
+
+“His own dharma” means the Śrauta dharma, for one whose offspring is unmixed has eligibility for the establishment of the fires and the like, or eligibility in a secondary sense, as we shall say. And making the designation of the woman an explanatory statement for the sake of her protection, he says the following.
+</details>
+
 <details><summary>मानवार्यभाष्यम्</summary>
 
 पदा०-(स्वेषु, तिष्ठत्सु) अपनी जाती बालों के होने पर

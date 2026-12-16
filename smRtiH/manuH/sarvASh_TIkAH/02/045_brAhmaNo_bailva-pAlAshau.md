@@ -106,6 +106,11 @@ The ‘sacrificial trees have been enumerated in Brahma-purāṇa, as follows:�
 शास्त्रत इत्य् अर्थः । समुदाये च बहुवचनम् । प्रतिवर्णं तु दण्डद्वयं तद्धितोपविष्टं विकल्पेन । न चोभयपदप्राधान्यद्वन्द्वस्य दृष्टार्थत्वाच् । दण्डधारणस्य द्रव्यनियमवद् दण्डयोर् **[५५]** यथाश्रुतः (?) स्यात् प्रतिवर्णम् इति । द्वन्द्वोपदेशाभिछन्दो ऽनुविधानेनात्र । कथं गम्यते । गृह्यस्मृतिसदा(?)चाराभ्यां सामर्थाच् च । विकल्पः स्याच् छास्त्रान्तरात् । तथा च तेन तमः तदभाव ऋत्विगाचार्याव् इति द्रष्टव्या नियमवच् चादृष्टत्वम् । एकदण्डधारणे ऽप्य् अविरुद्धत्वम् । उपरिष्टाच् च दण्डगुणविधिष्व् एकवचननिर्देशो(शे?) विकल्पः ।
 </details>
 
+<details><summary>भारुचिः (En - GPT 6.2 Sol.)</summary>
+
+“According to dharma” means according to scripture. The plural is used with regard to the aggregate. For each varṇa, however, the two staffs taught by the derivative forms are optional. An objection: since both members are predominant in the dvandva compound and the wearing of a staff has a perceptible purpose, should not the carrying of both staffs, as stated, apply to each varṇa, just as the prescribed material applies? [The wording of the question is damaged.] The employment of the dvandva here accords with the requirements of the metre. How is this known? From the Gṛhya scripture, good conduct and implication. There is an option in accordance with another scripture. [The following illustration involving ṛtvij and ācārya is corrupt.] The restriction may have an unseen purpose, like the restriction of materials; there is no inconsistency in carrying one staff alone. Further, the singular employed below in the injunctions concerning the qualities of the staff indicates the option.
+</details>
+
 <details><summary>सर्वज्ञानारायणः (मन्वर्थनिबन्धः)</summary>
 
 धर्मतः कुलशीलानुरोधेन द्वयोर्द्वयोरन्यतरोबिल्वादिर्यस्य कुले यःपरिगृहीतैत्यर्थः । अतएवात्रन विकल्पोप्तवर्णोपि न द्विदिसमुच्चयः शङ्क्यः प्रतिगृह्नेप्सितं दण्डमिति वक्ष्यमाणत्वात् औदुम्बरः काष्ठसाहचर्यान्न ताम्रमयः ।

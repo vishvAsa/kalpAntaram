@@ -108,3 +108,8 @@ This verse is quoted in *Rājanītiratnākara* (p. 2 b).
 
 **सिद्धिस्** तु **परमा** राज्ञः स्वीकृतसर्वराजमण्डलस्यानन्तरं सकलमहीमण्डलाधिपत्ये सति निरतिशया धर्मार्थसुखत्रिवर्गाभ्युदयप्राप्तिर् अपरामात्यादिप्रकृतिसम्पत् ॥ ७.१ ॥
 </details>
+
+<details><summary>भारुचिः (En - GPT 6.2 Sol.)</summary>
+
+The highest success of a king is the attainment, once the whole circle of kings has been brought under his control and he has attained sovereignty over the entire circle of the earth, of unsurpassed prosperity in the three goals—dharma, wealth and pleasure—and the excellence of the constituents of his state, beginning with his ministers [the word aparāmātyādi is uncertain].
+</details>

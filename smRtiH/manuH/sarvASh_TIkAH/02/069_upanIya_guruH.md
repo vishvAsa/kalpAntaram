@@ -82,6 +82,11 @@ Bathing, Living on alms, Attending on the Teacher till death, and in his absence
 परिज्ञात**शौचाचाराग्निकार्यसन्ध्योपसनो** हि वेदाध्ययनसमर्थः । तदर्थेन व्रतदर्शने ऽधिकरिष्यते, नोपनयनानन्तरम् एवोदित (?) इत्य् आदरार्थं वचनं युक्तं चैतच् छौचस्य नित्यानुगतत्वाद् आदरानुवचनम् । अग्निकार्यादीनि हि स्वकाल एव भवन्ति (?) । न च सम्भवन्त्यां प्रकृतार्थस्तुताव् अपूर्वस्य (?) कल्पना न्याय्या । प्रकृतार्थदानं हि तथा स्याद् इति गुरोर् अयम् उपदेशः । एवं च गुरुणा नियमेन शिक्षयितव्यो (?) नान्येनेति गृहीतशौचाराग्निकार्यसन्ध्योपासनश् च ब्रह्मचारी यथासमादिष्टवेदव्रतत्वाद् अधिकृतवेदाध्ययनः सन्,
 </details>
 
+<details><summary>भारुचिः (En - GPT 6.2 Sol.)</summary>
+
+For one who has learned purity, conduct, service to the fire and worship at the twilights is capable of Vedic study. For that purpose he is to be admitted to instruction in the observances. This does not mean that immediately after initiation all the acts mentioned are to be performed [the precise wording is uncertain]. The expression is appropriate as indicating special regard, because purity accompanies the person at all times. For service to the fire and the other acts take place only at their proper times. When praise of the subject under discussion is possible, it is not proper to posit a new prescription [wording uncertain]. Otherwise the subject under discussion would be impaired [reading uncertain]. This is an instruction to the teacher. Thus the pupil is to be taught by the teacher by rule, not by another [conjectural reading]. The Vedic student who has learned purity, conduct, service to the fire and worship at the twilights, and who is eligible for Vedic study because he has been instructed in the Vedic observances according to rule:
+</details>
+
 <details><summary>सर्वज्ञानारायणः (मन्वर्थनिबन्धः)</summary>
 
 शौचंमृज्जलपरिमाणनियमादिविशिष्टं आदितःपूर्वआचारं अभिवादनादि अग्निकार्य समिदाधानं सन्ध्योपासनं सन्ध्यात्रयस्याचरणम् ।

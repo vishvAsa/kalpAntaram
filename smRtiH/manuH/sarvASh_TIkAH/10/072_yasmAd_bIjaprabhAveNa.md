@@ -66,3 +66,8 @@ seq*.\]]
 
 इत्य् आहुः एतच् चैकान्तपरिग्रहे सत्य् उक्तदोषं बीजप्राधान्यं पुनर् निगमनायैतज् ज्ञापयति । बीजयोन्योः बीजोत्कृष्टजातिः प्रशस्यत इति । तथा च सत्य् अनुलोमान् उत्कृष्टान् एव सतः स्तौति क्षत्रियावैश्याजान् शूद्रावर्जम् । अयं च बीजयोन्योर् एवम् आत्मेति ॥ १० ७२ ॥
 </details>
+
+<details><summary>भारुचिः (En - GPT 6.2 Sol.)</summary>
+
+[On the first line:] Seed and power: bījaprabhāva is a collective coordinative compound, of neuter gender. Seed is as stated; power is the manifestation in oneself of a special dharma firmly established. Through that seed and power, though born of animals, they became seers. [On the second clause:] Ṛṣyaśṛṅga and the others. Because this is so [the last clause follows], they say. And this again makes known for the conclusion the predominance of seed whose defect when taken absolutely has been stated. Of seed and womb, the jāti superior in seed is praised. And thus he praises those born in proper order, who are indeed superior, born in Kṣatriya and Vaiśya women, excluding the Śūdra woman. And thus is the nature of seed and womb.
+</details>

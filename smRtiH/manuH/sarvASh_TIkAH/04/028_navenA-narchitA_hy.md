@@ -42,6 +42,11 @@ By pointing out the evils arising from the omission of the said rites, the text 
 इदम् अप्य् अनेनानौपासनयैव परिप्रापणीयम् इति स्तुतिपरम् एतद् उपदेशपरं वेत्य् एतद् उक्तम् । अन्ये तु "अग्निहोत्रं च जुहुयात्" (म्ध् ४.२५) इत्येवमादिम(?) श्लोकानाम् अर्थम् आहुः । अग्निहोत्रादीनां श्रुतौ नित्यत्वस्य प्रत्यक्षतो ऽनुप्रवेशाद् इह मानुस(?)नवान्नादनेन सह चतुर्भिः श्लोकैर् **[१६८]** नित्यतैषाम् उच्यते । तत् त्व् एतं न्याय्यम् अन्याय्यम् एवेति विचारणीयम् । महायज्ञप्रसङ्गेन नृयज्ञस्य शेषवक्तव्यतयेदम् आरभ्यते ।
 </details>
 
+<details><summary>भारुचिः (En - GPT 6.2 Sol.)</summary>
+
+This too is to be accomplished by him through meditation alone. It has been said that this is praise or a teaching. Others explain the verses beginning “he should offer the Agnihotra” (4.25) thus: since the obligatory character of the Agnihotra and the rest enters explicitly in revelation, their obligatory character is stated here by the four verses, together with [the prohibition of] eating new grain. Whether this is correct or incorrect is to be considered. In connection with the great sacrifices, the following is undertaken because a remaining detail of the sacrifice to men is to be stated.
+</details>
+
 <details><summary>सर्वज्ञानारायणः (मन्वर्थनिबन्धः)</summary>
 
 नर्वन चान्नेनअस्याआग्रयणपशुयागावकृत्वा नवान्नमांसभक्षिणः पशुहव्येन पशुरुपद्दविषागर्थोभिलाषः ।

@@ -66,3 +66,8 @@ words of the Veda.’
 
 अष्टाभिः श्लोकैर् उक्तापि सती वैश्यवृत्तिर् विशेषार्थं पुनर् अभिधीयते । स च विशेषो ऽयम्- **न च वैश्यस्य कामः स्यान् न रक्षेयं पशून्** इति । एवं च सत्य् अस्यान्याभ्यो वृत्तिभ्यः पशुरक्षणवृत्तिर् एव धर्म्येति विज्ञायते । **मणिमुक्ता**दिग्रहणं च सर्वद्रव्यदर्शनार्थम् । तथा च सति नास्य किंचिद् अपि अक्रेयम् इति गम्यते । अन्यच् च हिरण्यादिदानं परिहाप्यान्नं विशेषतो दद्यात्, **सर्वभूतानाम्** इति वचनाति । न केवलं गुणवद्ब्राह्मणेभ्यः । शूद्रस्या[पि वृत्तिर् इदान्]ईम् उच्यते धर्म्या च ॥ ९.३२९–३३ ॥
 </details>
+
+<details><summary>भारुचिः (En - GPT 6.2 Sol.)</summary>
+
+Although the occupation of the Vaiśya has been stated in eight verses, it is stated again for the sake of a particular matter. And this is that particular matter: “a Vaiśya should not desire, 'I will not protect animals.'” Thus, among his other occupations, the occupation of protecting animals is understood to be the occupation particularly in accordance with dharma. The mention of gems, pearls and the like is for illustrating all articles. Thus it is understood that there is nothing whatsoever which cannot be purchased by him. And leaving aside the giving of gold and the like, he should particularly give food, because of the expression “to all beings,” not to Brahmins possessed of qualities alone. Now the occupation of the Śūdra also, and his dharma, are stated.
+</details>

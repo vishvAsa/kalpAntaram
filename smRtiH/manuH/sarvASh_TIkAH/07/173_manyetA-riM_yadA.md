@@ -56,3 +56,8 @@ shall have recourse to the division of his army, when he finds that his rear-gua
 
 बलवताभिभूतो ऽशक्ये संधाने दुर्गापाश्रयो द्विधा कृत्वासीत ॥ ७.१७३ ॥
 </details>
+
+<details><summary>भारुचिः (En - GPT 6.2 Sol.)</summary>
+
+When overcome by a powerful ruler, and peace cannot be made, he should take refuge in a fort and remain having divided [his force] in two.
+</details>

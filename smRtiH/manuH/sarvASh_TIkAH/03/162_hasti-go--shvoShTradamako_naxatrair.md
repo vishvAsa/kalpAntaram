@@ -60,6 +60,11 @@ See Comparative notes for [Verse 3.150].
 **युद्धाचार्यश्** चास्त्रकुशलः (?) ।
 </details>
 
+<details><summary>भारुचिः (En - GPT 6.2 Sol.)</summary>
+
+A teacher of warfare is one skilled in weapons [uncertain].
+</details>
+
 <details><summary>सर्वज्ञानारायणः (मन्वर्थनिबन्धः)</summary>
 
 हस्त्यादीनांदमकस्तद्दमनेन जीवनः । नक्षत्रैर्ज्योतिषवृत्या । युद्धाचार्यः शस्त्रनियुद्धाद्युपायोपदेष्टा ।

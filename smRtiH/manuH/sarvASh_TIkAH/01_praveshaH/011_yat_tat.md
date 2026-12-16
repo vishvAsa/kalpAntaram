@@ -133,6 +133,11 @@ different interpretation of verses 3-1l.
 एवम् असाव् अशरीरो ऽपि सर्वसाक्षी भगवान् विशिष्टशरीरगर्भम् अण्डं निर्ममे ॥
 </details>
 
+<details><summary>भारुचिः (En - GPT 6.2 Sol.)</summary>
+
+The pronominal expressions yat and tat, used for general reference and specification, indicate in general a cause distinct from pradhāna and puruṣa. Of what is it the cause? Of the world, through the operation of that which sets pradhāna into motion. What kind of cause? “Unmanifest.” Here the word api, “also,” is understood from the force of the expression: both unmanifest and manifest, that is, having a body and not having a body. “Eternal” is its qualification. It is eternally a cause, never a non-cause, or [in respect of] a part [uncertain]. “Whose nature is existent and non-existent”: its nature comprises existence and non-existence; it has the nature of existence because its effects are observed. Because of its complete imperceptibility it is also figuratively described as having the nature of non-existence, like a hare's horn. It is the Supreme Brahman. That Person produced by it, whose body is composed of the elements, is celebrated in the world as Brahmā because he has Brahman as his source. [The transcript's transition is difficult.] This verse is to be explained as concerning pradhāna; others, however, declare it to concern the Supreme Self. Thus this Lord, though bodiless and the witness of all, fashioned the egg containing a particular body.
+</details>
+
 <details><summary>सर्वज्ञानारायणः (मन्वर्थनिबन्धः)</summary>
 
 यत्तदिति । कारणंविश्वस्य हेतुर्व्यक्तंसदानुपलभ्यरूपं नित्यमनाशि सदसदात्मकंवर्तमानावर्तमानात्मकंसर्वस्य तत्रोपादेयत्वेन स्थितेः तेन परमेश्वरेण प्रधानेन च विसृष्टोयः पुरुषः सब्रह्मा कीर्त्यते ।

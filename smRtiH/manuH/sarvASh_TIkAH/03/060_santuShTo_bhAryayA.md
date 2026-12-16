@@ -45,3 +45,14 @@ This verse is quoted in *Vivādaratnākara* (p. 421);—and in
 
 परस्परचिन्तानुप्रवेशेन जायापत्योर् यथा –
 </details>
+
+<details><summary>भारुचिः (En - GPT 6.2 Sol.)</summary>
+
+From giving, affection arises in the girl, and in the husband toward his wife when she is adorned. This being so:
+
+यस्मिन्न् एव कुले नित्यं कल्याणं तत्र वै ध्रुवम् ॥ ३.६० ॥
+
+In the family in which this is always the case, welfare is indeed assured.
+
+Through husband and wife entering into one another's concerns, as follows:
+</details>

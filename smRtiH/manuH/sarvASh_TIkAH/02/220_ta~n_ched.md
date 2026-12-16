@@ -127,6 +127,11 @@ forestalled by sunset, who has bad nails, who has black teeth...... are sinners.
 पूर्वसन्ध्याव्यतिक्रमे पश्चिमसन्ध्याव्यतिक्रमे रात्रौ भुक्तित्यागो जपश् च । तथा च गौतमः- "सूर्याभ्युदितो ब्रह्मचारी तिष्ठेद् अहर् भुञ्जानो ऽभ्यस्तमितश् च रात्रिं जपन् सावित्रीम्" (ग्ध् २३.२१) इति । अपरे त्व् आहुः । "**जपन् उपवसेद् दिनम्**" इति उभयसन्ध्याव्यतिक्रमे पश्चिमसन्ध्या व्यतिक्रमे ऽपि प्रत्येकं तच् चानेन स्मृत्यन्तरेण न सम्बध्यते । इदं चान्यत् प्रकृतार्थसामर्थ्याभिधानाय तदुपो[द्]बलकं शिष्यते ।
 </details>
 
+<details><summary>भारुचिः (En - GPT 6.2 Sol.)</summary>
+
+In transgressing the morning twilight and in transgressing the evening twilight, there is abstention from food and recitation [by day and] by night respectively. Accordingly Gautama says: “सूर्याभ्युदितो ब्रह्मचारी तिष्ठेद् अहर् अभुञ्जानो ऽभ्यस्तमितश् च रात्रिं जपन् सावित्रीम्” — “The brahmacārin upon whom the sun rises should stand without eating during the day; and he upon whom it sets should do so during the night, reciting the Sāvitrī” (23.21, as cited; read abhuñjāno for the corrupt bhuñjāno, in accordance with the sense). Others say that the words “he should fast for a day while reciting” apply in the case of transgression of both twilights, and also to transgression of the evening twilight individually. But this does not agree with the other Smṛti. The following, which reinforces the subject under consideration, is taught to express its force:
+</details>
+
 <details><summary>सर्वज्ञानारायणः (मन्वर्थनिबन्धः)</summary>
 
 शयानमित्यकृतसंध्यतामुपलक्षयति । कामकारतोज्ञानेन कामनया वा अविज्ञानादकामतश्चेत्यपि तेन ज्ञानतोऽज्ञानतोवा एतदेव प्रायश्चित्तमित्यर्थः । जपन्नित्यत्रानादेशे तु सावित्रीतिसावित्र्येव जप्य्रा । अभ्युदितोदिनमभिनिर्मुक्तोरात्रिमिति विवेकः । अभ्युदितोहरभुञ्जानो अभ्यस्तमितश्चरात्रिं जपन्सावित्रीमिति स्मृतेः ।

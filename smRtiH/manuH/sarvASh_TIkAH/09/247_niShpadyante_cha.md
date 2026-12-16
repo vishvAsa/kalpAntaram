@@ -76,3 +76,8 @@ See Comparative notes for [Verse 9.243].
 
 दण्डविनियोगस्तुतिश्लोकौ ॥ ९.२४६–४७ ॥
 </details>
+
+<details><summary>भारुचिः (En - GPT 6.2 Sol.)</summary>
+
+These two verses praise the disposition of fines.
+</details>

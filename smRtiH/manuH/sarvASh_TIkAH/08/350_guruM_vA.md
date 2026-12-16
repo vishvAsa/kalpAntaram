@@ -157,3 +157,8 @@ struck, or kills one who is advancing to kill, one does not commit any offence.�
 
 "आचार्यं च प्रवक्तारं पितरं मातरं गुरुम्" इत्य् एवमादिभिः शास्त्रैर् अत्यन्तापकारिणो ऽप्य् एते गुर्वादयो न वध्याः इत्य् उक्तं यतः इदं पूर्वविध्यर्थव्[आदार्थम् । गु]र्वादयो ऽप्य् आततायिनो ऽनेन निमित्तेन वध्याः स्युर् अत्यन्तावध्याः सन्तः, किं पुनस् तेभ्यो ऽन्य इत्य् अतिशयार्थवादो यथा लोके ॥ ८.३४९ ॥
 </details>
+
+<details><summary>भारुचिः (En - GPT 6.2 Sol.)</summary>
+
+By teachings beginning with आचार्यं च प्रवक्तारं पितरं मातरं गुरुम् (the teacher, the expounder, the father, the mother and the guru), it has been said that gurus and the rest, even when extremely harmful, are not to be killed. Therefore this is an explanatory statement concerning the preceding rule. Even the guru and the rest, though normally absolutely exempt from being killed, would on this occasion be liable to be killed if they are aggressors; how much more so others than they. This is an explanatory statement by way of emphasis, as in ordinary usage.
+</details>

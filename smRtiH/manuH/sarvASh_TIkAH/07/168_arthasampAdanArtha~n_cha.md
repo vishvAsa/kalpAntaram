@@ -69,3 +69,8 @@ should seek shelter inside his forts, whence ho should make vigorous efforts, an
 
 महता परेण पीड्यमानस्य संश्रयः तत्संश्रितश् चैनं सर्वयत्नैस् तथात्मकार्यं संपादयेत् । **साधुष्व् अव्यपदेशा**र्थं पापिनापि । संश्रयकारणेनापदा संश्रयेत् । तत्संश्रितो हि समानानाम् अभिभवनीयस् तदा भवति ॥ ७.१६८ ॥
 </details>
+
+<details><summary>भारुचिः (En - GPT 6.2 Sol.)</summary>
+
+One afflicted by a great enemy seeks refuge; the one who is his refuge should with every effort accomplish his undertaking in that manner. For the sake of a good designation among the virtuous, even a sinful man, in a calamity which is the cause of seeking refuge, should seek refuge. For having resorted to such a man, he then becomes one who cannot be overcome by his equals [read in the sense implied by the context; the transcript lacks an explicit negative].
+</details>

@@ -55,6 +55,11 @@ gives him birth in knowledge.’
 प्रकरणान्तरेणेयम् अन्या प्रकृतार्थस्तुतिः ।
 </details>
 
+<details><summary>भारुचिः (En - GPT 6.2 Sol.)</summary>
+
+This is another commendation of the matter under consideration by means of a different aspect of the subject.
+</details>
+
 <details><summary>सर्वज्ञानारायणः (मन्वर्थनिबन्धः)</summary>
 
 यज्जातीयजन्मगौरवेण धर्मेण तत्तद्विष्ये कर्तव्येन हेतुभूतेन विधिवदुपनयनविधिना सावित्र्या मातृभूतया सासत्या सत्यलोकप्राप्तिहेतुः अजराअजरत्वंदेवत्वं तत्प्राप्तिहेतुत्वात् अमराअमृतवस्य मोक्षत्वस्यहेतुः ।

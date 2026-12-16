@@ -71,3 +71,8 @@ also property; it is punishment that protects pleasure; hence is punishment call
 स नेता यस्मात् तद्भयाद् एव कार्याणि सम्याङ् नीयन्ते ।  
 स एव **शासिता** येन तदपेक्षयैव वासना शासनीभवति । स एव **पतिभूर्** वर्णाश्रमव्यतिक्रमे प्रतिभूर् इव प्रतिभूः ॥ ७.१७ ॥
 </details>
+
+<details><summary>भारुचिः (En - GPT 6.2 Sol.)</summary>
+
+Punishment itself is the king, since it is the cause of kingship. It itself is the person, because it brings even the strongest men under control, making them powerless like women [the author's comparison]. It is the leader, since through fear of it alone affairs are conducted properly. It itself is the ruler, since with regard to it alone even a disposition becomes subject to rule [reading uncertain]. It is the guarantor, as though guaranteeing against the transgression of the dharma of varṇa and stage of life.
+</details>

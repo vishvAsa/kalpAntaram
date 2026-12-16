@@ -64,3 +64,8 @@ See Comparative notes for [Verse 11.234].
 
 प्रायश्चित्तप्रकरणे ऽस्योपदेशाद् विज्ञायते दृष्टार्थेष्व् अपि नियमः शुद्धिहेतुः, किं पुनर् विहितप्रायश्चित्तानुष्ठानानाम् । तथा चोक्तं ज्ञानस्य शुद्धिहेतुत्वम्, "ज्ञानं तपो ऽग्निर् आहारः," "बुद्धिर् ज्ञानेन शुध्यति" इति च । तस्य चार्थप्राप्तस्यात्र विशुद्ध्यर्थ उपदेशो विज्ञेयः ॥ ११.२३३ ॥
 </details>
+
+<details><summary>भारुचिः (En - GPT 6.2 Sol.)</summary>
+
+From its being taught in the section on expiation, it is understood that restraint even in activities with visible purposes is a cause of purification; how much more the performance of prescribed expiations. And knowledge has been stated to cause purification: “Knowledge, austerity, fire, food”; and “The intellect is purified by knowledge.” Here the instruction for purification is understood to be of what is already established by implication.
+</details>

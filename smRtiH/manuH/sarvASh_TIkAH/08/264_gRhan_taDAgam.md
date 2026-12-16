@@ -76,3 +76,8 @@ See Comparative notes for [Verse 8.253].
 
 ज्ञानाज्ञानहरणे ऽयं दण्डः ॥ ८.२६३ ॥
 </details>
+
+<details><summary>भारुचिः (En - GPT 6.2 Sol.)</summary>
+
+This is the penalty for taking knowingly and unknowingly.
+</details>

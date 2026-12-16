@@ -55,6 +55,11 @@ Such a man does not obtain happiness in this world.—(170).
 शास्त्रव्यवस्थाभङ्गरूपे । कस्य हेतोः –
 </details>
 
+<details><summary>भारुचिः (En - GPT 6.2 Sol.)</summary>
+
+This being so:
+</details>
+
 <details><summary>राघवानन्दः (मन्वर्थचन्द्रिका)</summary>
 
 ( ४ ) राघववानन्दः । हिंसाप्रकरणमुपसंहरति नेति । असृगिति द्वितीयान्तम् ।

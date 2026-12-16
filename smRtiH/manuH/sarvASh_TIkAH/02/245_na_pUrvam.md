@@ -98,6 +98,11 @@ syllable,—there is nothing on earth by giving which he would be free from the 
 **न पूर्वं गुरवे किञ्चिद् उपकुर्वीत** । दुःखम् उत्पाद्य इति वाक्यशेषः । एवं दुःखम् (?) उत्पाद्याध्ययनप्रतिषेधो ऽयं न [सर्वप्रतिषेधः?] । सर्वप्रतिषेधे तूक्तशास्त्रविरोधाह् स्यात् । अर्थदाध्याप्यो "धर्मार्थौ यत्र न स्याताम्" [म्ध् २.११२] इति च । प्रकरणाच् च शिष्योपदेशो ऽप्य् अयम् विरोधे (?) ऽपि यो ऽप्य् अयम् उपदेशो (?) मन्तव्यः । अथ वापि तद्दानप्रतिषेधो ऽयं गुर्वर्थस्तुत्यर्थः । उक्तसामर्थात् । इदानीं गुर्वर्थं दर्शयति ।
 </details>
 
+<details><summary>भारुचिः (En - GPT 6.2 Sol.)</summary>
+
+To “He should not confer anything upon his teacher beforehand,” the words “by causing distress” are to be supplied. Thus it prohibits study [or payment in connection with it] involving the production of distress, not everything. If everything were prohibited, there would be contradiction with the stated śāstra that one who gives wealth may be taught (2.109), and with “Where there is neither dharma nor wealth” (2.112). Though from the context this is instruction to the pupil, it is to be understood accordingly in the event of an apparent contradiction [the construction is damaged]. Alternatively, this prohibition of giving is intended to commend the teacher's fee, because of the force of what has been stated. He now specifies the teacher's fee:
+</details>
+
 <details><summary>सर्वज्ञानारायणः (मन्वर्थनिबन्धः)</summary>
 
 अध्ययनात्प्राग्गुरवे नोपकुर्वीताध्ययनाभिसंबन्धिना न किंचिद्दद्यात् । एतन्नैष्ठिकोपकुर्वाणकयोस्तुल्यम् । अन्यथा भृतकाध्ययनप्राप्तिप्रसंगात् । अत्रप्रसंगादुपकुर्वाणस्य दक्षिणादानकालौक्तः स्नास्यं स्त्विति गुरुणाज्ञप्तःस्नास्यन्शक्त्या गुर्वर्थमाहरेत् ।

@@ -37,3 +37,8 @@ I am now going to fully describe the results,—good, middling and bad—proceed
 
 प्रतिज्ञाश्लोकः ॥ १२.३० ॥
 </details>
+
+<details><summary>भारुचिः (En - GPT 6.2 Sol.)</summary>
+
+This is a verse stating the proposition.
+</details>

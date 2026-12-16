@@ -59,3 +59,8 @@ See Comparative notes for [Verse 8.190].
 
 पूर्वव्यतिक्रमकारिणो दण्डार्थो ऽयम् आरम्भः विकल्पेन । तथा ब्राह्मणं तु — ॥ ८.१९० ॥
 </details>
+
+<details><summary>भारुचिः (En - GPT 6.2 Sol.)</summary>
+
+This undertaking is for the purpose of specifying punishment, as an alternative, for one who commits the transgression previously stated. Similarly in the case of a Brāhmaṇa, however:
+</details>

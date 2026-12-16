@@ -95,6 +95,11 @@ Study beginning with the Praṇava; thus does he fulfil the Brahmic Sacrifice;�
 **सावित्री**ग्रहणम् इतरप्रदर्शनार्थम् इत्य् उक्तम् । ब्रह्मयज्ञविधानं चैतत् सधर्मकं विज्ञेयम्, ननु (?) प्रकृतस्यापि सन्ध्योपासनस्य देशविधिः । **सावित्रीम् अपीति** लिङ्गाद् वक्ष्यमाणप्रकरणसामर्थ्याच् चेति । नैत्यकश् चायं विधिर् ब्रह्मयज्ञाख्यः । कस्मात् ।
 </details>
 
+<details><summary>भारुचिः (En - GPT 6.2 Sol.)</summary>
+
+It has been said that the mention of the Sāvitrī serves to indicate the other texts. This is to be understood as the injunction of the Brahmayajña, together with its accompanying duties, and not as a prescription of the place for the worship of the twilights now under consideration. This is indicated by the words “the Sāvitrī also” and by the force of the subject to be discussed subsequently. This injunction called Brahmayajña is also obligatory every day. Why?
+</details>
+
 <details><summary>सर्वज्ञानारायणः (मन्वर्थनिबन्धः)</summary>
 
 अथब्रह्मयज्ञविधिमाहअपामिति । नियतः शुचिः नैत्यकेविधिं ब्रह्मयज्ञविधिंब्रह्मयज्ञेनयक्ष्यमाणैत्यादिश्रुतावुक्तं । आरण्यंग्रामाद्वहिः सावित्रीमपीत्यन्वाध्ययनाशक्तावुपकरणाद्वा पूर्वमगृहीतवेदस्य ब्रह्मचारिणोनुकल्पः । आदिक्रमेण स्वशाखायांनित्यपाठोमुख्योबृह्मयज्ञः । समाहितोनान्यचेताः ।

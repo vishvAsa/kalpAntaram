@@ -89,3 +89,8 @@ See Comparative notes for [Verse 8.61].
 
 श्रोत्रियस्य साक्षित्वे प्रतिषेधाद् ब्राह्मणस्याश्रोत्रियस्यास्ति साक्षित्वम् इति गम्यते । अन्त्यजस्य प्रतिषेधाद् धीनोत्कृष्टानाम् अपि शूद्राणां ग्रहणं प्रतीयते ॥ ८.६२ ॥
 </details>
+
+<details><summary>भारुचिः (En - GPT 6.2 Sol.)</summary>
+
+Since the giving of testimony by a Śrotriya is prohibited, it is understood that a Brāhmaṇa who is not a Śrotriya may give testimony. From the prohibition of an Antyaja, Śūdras of both lower and higher standing are understood to be included.
+</details>

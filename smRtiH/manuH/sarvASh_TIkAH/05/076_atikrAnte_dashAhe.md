@@ -56,6 +56,17 @@ the full period of impurity.
 दशाहातिक्रमे एकसंवत्सरात् त्रिरात्रम् ऊर्ध्वं तु संवत्सरात् सद्यः शौचम् ।
 </details>
 
+<details><summary>भारुचिः (En - GPT 6.2 Sol.)</summary>
+
+Under the ten-night alternative, and similarly elsewhere as appropriate.
+
+संवत्सरे व्यतीते तु स्पृष्ट्वैवापि विशुध्यति ॥ ५.७६ ॥
+
+But when a year has elapsed, he becomes pure merely by touching water.
+
+After ten days have elapsed and up to a year, three nights; beyond a year, immediate purification.
+</details>
+
 <details><summary>सर्वज्ञानारायणः (मन्वर्थनिबन्धः)</summary>
 
 अतिक्रान्ते दशाहैतितु दशाहपदनोपलक्षकं । अतिक्रान्ते श्रृणुयादित्यनुषङ्गः एवंव्यतीतैत्यत्रापि । स्पृष्ट्वापः स्नात्वा । एतद्दशाहाशौचिनांसपिण्डनाम् । समानोदकादीनांत्वाशौचमध्ये श्रवणे । आशौचशेषेणैवेति विगर्तत्वित्यत्र सिद्धम् ।

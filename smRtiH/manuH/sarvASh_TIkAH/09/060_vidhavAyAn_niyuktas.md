@@ -95,3 +95,8 @@ taken her bath, her brother-in-law, desiring an offspring for his deceased broth
 
 **विधवा**ग्रहणस्य दर्शनर्थत्वाद् अविधव्याम् अपि नियोगो न [निषिद्ध इति] विज्ञायते । वक्ष्यति हि "यद्य् अर्थिता तु दारैः स्यात् क्लीबादीनां कथंचन" इति । एवं च पाण्डोर् अविधवानियोगाद् एवापत्योत्पत्तिः स्मर्यते । दिवा च प्रतिषेधान् **निशीत्य्** अयम् अन्धकारोपदेशः, तथा च व्यासोपगमः स्मर्यते ॥ ९.६० ॥
 </details>
+
+<details><summary>भारुचिः (En - GPT 6.2 Sol.)</summary>
+
+Because the mention of a widow is illustrative, appointment in the case of a woman who is not a widow is also understood not to be prohibited. For he will say, यद्य् अर्थिता तु दारैः स्यात् क्लीबादीनां कथंचन (but if there should somehow be a desire of the wives of impotent men and the like). And thus the birth of Pāṇḍu's children is remembered precisely through appointment of women who were not widows. Since the daytime is excluded, “at night” is an instruction concerning darkness; accordingly the intercourse of Vyāsa is remembered.
+</details>

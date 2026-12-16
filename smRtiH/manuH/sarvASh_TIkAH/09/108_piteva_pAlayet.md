@@ -51,3 +51,8 @@ See Comparative notes for [Verse 9.105].
 
 येनैवंगुणः,
 </details>
+
+<details><summary>भारुचिः (En - GPT 6.2 Sol.)</summary>
+
+For he who is of such qualities—
+</details>

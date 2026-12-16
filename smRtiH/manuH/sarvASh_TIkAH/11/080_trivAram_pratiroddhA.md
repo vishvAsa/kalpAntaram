@@ -79,3 +79,8 @@ See Comparative notes for [Verse 11.72].
 
 इत्य् एतद् उक्तार्थम् । अस्येदानीम् उपसंहारो, यथायोगं प्रायश्चित्तम् अनुषक्तव्यः ॥ ११.७९ ॥
 </details>
+
+<details><summary>भारुचिः (En - GPT 6.2 Sol.)</summary>
+
+[On the first clause:] When a Brahmin's property is taken away, for its recovery. If he does not recover it he is not released, is the meaning, while proceeding without deception. [On the second:] Even without resisting on at least three occasions, in the first very effort for recovering a Brahmin's stolen property. [On the third:] This has the meaning stated. Now the conclusion of this, that the expiation should be undertaken according to the circumstances.
+</details>

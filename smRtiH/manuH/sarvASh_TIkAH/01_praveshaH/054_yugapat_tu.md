@@ -56,6 +56,11 @@ second explanation put forward by Medhātithi;—according to the other explanat
 हिरण्यगर्भजगदुपसंहारप्रदर्शनप्रसङ्गेनाधुना संसार्यात्मन उत्क्रान्तिं दर्शयति ।
 </details>
 
+<details><summary>भारुचिः (En - GPT 6.2 Sol.)</summary>
+
+In connection with the demonstration of Hiraṇyagarbha's withdrawal of the world, he now shows the departure of the transmigrating self.
+</details>
+
 <details><summary>सर्वज्ञानारायणः (मन्वर्थनिबन्धः)</summary>
 
 यदास्येदृशः स्वापस्तदाह युगपच्चेति । युगपत समकाले भुवनचतुष्टयंयदा लीयते तदास्यास्वपतोपि स्वापौच्यतैत्यर्थः । यदाऽयंसर्वभूतानामात्माधिष्ठान सुखदुःखप्रायवृत्तिजनकरजोगुणविरहेण निर्वृतो निवृत्ताज्ञानावरणः ।

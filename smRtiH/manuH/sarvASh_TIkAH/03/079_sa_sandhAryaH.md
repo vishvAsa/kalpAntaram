@@ -76,6 +76,11 @@ Buhler and Burnell).
 फलविधिना स्तुतिः पञ्चमहायज्ञानुष्ठानस्य ।
 </details>
 
+<details><summary>भारुचिः (En - GPT 6.2 Sol.)</summary>
+
+This is praise of performance of the five great sacrifices through prescription of the fruit.
+</details>
+
 <details><summary>सर्वज्ञानारायणः (मन्वर्थनिबन्धः)</summary>
 
 अक्षयंचिरभोग्यं । अधार्योधारयितुमशक्यः ।

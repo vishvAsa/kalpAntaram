@@ -75,3 +75,8 @@ some only two—Peace (including Duplicity and Shelter) and War (including March
 
 अत्र हिरण्यादिनिबन्धन उभयानुग्र्हार्थः **संधिः** । तद्विपरीत **विग्रहः** । एकत्राभ्युच्चयो **यानम्** । उपेक्षणम् **आसनम्** । संधिविग्रहो[पादानं **द्वैधीभावः** । परा]र्पणं **संश्रयः** । एतान् **षड्गुणांश् चिन्तयेत् सदा** । एतेषां षण्णां यस्मिन् गुणे व्यवस्थितो मन्येताहं शक्ष्यामि दुर्गं कारयितुं हस्तिनो बन्धयितुं खनिं खानयितुं वणिक्[पथं प्रयोजयितुं शून्यनिवेशनं] कारयितुं कृषिं प्रयोजयितुं दारुवनं छेदयितुम् अदेवमातृकाणि च क्षेत्राणि बन्धयितुम् इत्य् एवमादीनि, परस्य च व्याहन्तुं वृद्धिविघातार्थम्, तद्गुणम् उपेयात् ॥ ७.१६० ॥
 </details>
+
+<details><summary>भारुचिः (En - GPT 6.2 Sol.)</summary>
+
+Here peace is a bond involving gold and the like for the benefit of both; war is the opposite. Marching is proceeding towards one place [reading uncertain]; remaining in place is inaction. The adoption of both peace and war is dual policy; committing oneself to another is seeking refuge. He should always consider these six policies. Of these six, whichever policy he thinks that by adopting he will be able to construct a fort, capture elephants, dig mines, establish trade routes, settle unoccupied places, promote agriculture, cut timber forests, make fields independent of rainfall and the like, and impede the corresponding acts of another for the obstruction of his growth, he should adopt that policy. [Some phrases restored in brackets in the transcript.]
+</details>

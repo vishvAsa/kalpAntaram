@@ -71,6 +71,11 @@ water-offerings.’
 व्रतिनः सतो यो बन्धुः प्रैति न तस्मै दद्याद् उदकम् आ व्रतसमाप्तेः । पूर्वेषां च प्रतिषेधः । येनोक्तं "नित्यं स्नात्वा शुचिः कुर्याद् देवर्षिपितृतर्पणम्" (म्ध् ८.१७६) इति । **समाप्तेर् उदकं** कृत्वा सर्वप्रेतेभ्यस् **त्रिरात्रेणैव शुध्यति** । तत्र वृत्या ।
 </details>
 
+<details><summary>भारुचिः (En - GPT 6.2 Sol.)</summary>
+
+A relative of one who is observing a vow dies; he should not give water to him until the completion of the vow. And there is a prohibition concerning the earlier [dead relatives during the vow]. For it has been said, “Having bathed daily and become pure, he should offer water to the gods, seers and ancestors” (the transcript cites 8.176). After completion, having made water offerings to all the deceased, he becomes pure after three nights. There, with regard to those to whom the offering is not to be made:
+</details>
+
 <details><summary>सर्वज्ञानारायणः (मन्वर्थनिबन्धः)</summary>
 
 आदिष्टमाचार्येण ब्रह्मचार्यस्यपेशानेत्यादिना ब्रह्मचर्यव्रतं यस्यसआदिष्टी सपितर्यपि मृते नोदकर्मर्थादाशौचमपिनकुर्यात् । समाप्तेत्विति । समाप्ते तु ब्रह्मचर्ये यद्यनतीतवत्सरंपितृमरणंशृणुयात्तदा शौचमुदकदानंच प्रेतोद्देशेन त्रिरात्रंब्रह्मचारिणा कार्यं । ततः प्राक्सपिण्डने कृते प्रेतत्वाभावान्नौतदुदकदानमित्यर्थासिद्धम् । एतेन व्रतिनोव्रतकालआपादितवादाशौचस्य तदाशौचात्ययकालप्राप्तकालमाशौचंकालान्तरेपिनास्तीतियाज्ञ्मितिदर्शितम् । एतच्च युक्तिसिद्धमपि स्पष्टार्थमुक्तम् । उदककरणोत्तरकालीनत्वाच्चिरात्रपूरणस्योदकंकृत्वेत्युक्तम् ।

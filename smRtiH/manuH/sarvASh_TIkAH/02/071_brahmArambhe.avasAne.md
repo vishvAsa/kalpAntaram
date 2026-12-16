@@ -117,6 +117,11 @@ Veda, looking at the teacher’s face, keeping the hands in control, placed over
 उत्तरश्लोकार्थः पूर्वश्लोकाभिहितस्य **ब्रह्माञ्जलेः** प्ररूपणार्थः । अलौकिकत्वाद् अस्य युक्तं शास्त्रलक्षणत्वम् । ब्रह्मारम्भावसानयोः पादोपसङ्ग्रहणम् उक्तम् । गुरोस् तद्विशेषणार्थो ऽयं विधिर् उच्यते ।
 </details>
 
+<details><summary>भारुचिः (En - GPT 6.2 Sol.)</summary>
+
+The latter part of the verse is for defining the brahmāñjali mentioned in the preceding verse. Because it is not a worldly practice, it is proper that it should be defined by scripture. The clasping of the feet of the teacher at the beginning and the conclusion of the Vedic recitation has been stated. The following rule is taught for the purpose of specifying its manner.
+</details>
+
 <details><summary>सर्वज्ञानारायणः (मन्वर्थनिबन्धः)</summary>
 
 सदाप्रत्यहंसंहत्य हस्तौ हस्ततले संमील्य ।

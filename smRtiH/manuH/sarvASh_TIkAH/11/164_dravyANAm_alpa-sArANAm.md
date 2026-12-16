@@ -57,6 +57,11 @@ penance should he performed.’
 अल्पसाराणाम् अल्पमूल्यानाम् अल्पोपभोगानां वा । भक्ष्यभोज्यादिष्व् अन्यस्य द्रव्यजातस्य गृहीतत्वात् त्रपुसीसादीनाम् इदं ग्रहणं विज्ञेयम् ॥ ११.१६३ ॥
 </details>
 
+<details><summary>भारुचिः (En - GPT 6.2 Sol.)</summary>
+
+“Of little value” means of little price or of little use. Since another class of goods is taken among things to chew, food and the like, this mention is to be understood as of tin, lead and the like.
+</details>
+
 <details><summary>मानवार्यभाष्यम्</summary>
 
 पदा०-(तु) और (राजा, सन्धि, द्विविधं, विद्याव) राजा का जाने (उभे, एव, यानासने) यान, आसन भी दो २ प्रकार के जाने (च) तथा (द्विविधः, संश्रयः, स्मृतः) संश्रय भी दो प्रकार

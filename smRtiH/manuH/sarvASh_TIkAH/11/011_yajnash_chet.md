@@ -30,3 +30,8 @@ title = "011 यज्ञश् चेत्"
 कुतः पुनस् तद् इति,  
 यतस् तद् आह ॥ ११.१० ॥
 </details>
+
+<details><summary>भारुचिः (En - GPT 6.2 Sol.)</summary>
+
+Even when he begs for the purpose, if the requisites of the sacrifice are incomplete, he will state taking from others. “By one requisite” means the supplying of any requisite of sacrifice, even a little one. This is particularly for a Brahmin, is the meaning, on that occasion. Thus taking from others is permitted also for Kṣatriya and Vaiśya men who habitually sacrifice, because it is said “particularly a Brahmin.” “When the king is righteous”: a knower of dharma, who knows this. By introducing this circumstance it is stated in the śāstra that when there is a king of this quality, this taking from others is taught. But why is it so? Therefore he says it.
+</details>

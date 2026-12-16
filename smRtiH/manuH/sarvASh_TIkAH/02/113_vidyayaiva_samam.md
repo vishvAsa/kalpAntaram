@@ -97,6 +97,15 @@ See Comparative notes for [Verse 2.112].
 एवं च **विद्ययेति** । वरम् अदत्तविद्येनैव विद्याध्यापन्शीलेन मर्तव्यं न पुनः कष्टायाम् अप्य् **आपदि** उक्ताध्याप्याभावे ऽपि **एनां **विद्यां** इरिणे** ऊषर इव धर्मादिफलोत्पादन्शून्ये वपेत् । अनेन चैतद् दर्शयति यद् अवश्यं दातव्या विद्येति । अन्यथा कामं विद्ययैव सह मर्तव्यम् इत्य् एतद् अभावसंसुचनम् आचार्यसम्बन्धेनोपपद्यते । तथा च श्रुतिः- “यो ह वै विद्याम् अधीत्यार्थिने न ब्रूयात् स कार्यहा स्यात्” इति । अस्य प्रतिषेधस्य पुराकल्परूपो ऽयम् अर्थवादः ॥ २.११३ ॥
 </details>
 
+<details><summary>भारुचिः (En - GPT 6.2 Sol.)</summary>
+
+For in distress there would be a fault in dying without imparting knowledge [the wording is damaged]. Consequently the expression “विद्ययैव समं कामं मर्तव्यम्” — “He should rather die together with his knowledge” — is fitting. Similarly in common speech: “कामं विषमपि भक्षय मा चास्य गृहे भुङ्क्ष्व” — “Rather eat even poison, but do not eat in this man's house.” And a Brāhmaṇa states [quotation partially corrupt]:
+
+यो ह वै विद्यामधीत्यार्थिने न संप्रदद्यात् । स [कार्यभा?] स्यात् । अध्यापयेन्महदेतद् [अस्पष्टम्] वाचो विकारं यत्कवयो वदन्ति । अस्मिन्योगे सर्वमिदं प्रतिष्ठितम् । य एवं विदुरमृतास्ते भवन्ति ।
+
+“He who, having studied knowledge, does not impart it to one who seeks it, would become [unclear]. He should teach this great [unclear] modification of speech of which the sages speak. In this connection all this is established. Those who know thus become immortal.” Thus this Smṛti restates the meaning of Śruti [the closing words are corrupt].
+</details>
+
 <details><summary>सर्वज्ञानारायणः (मन्वर्थनिबन्धः)</summary>
 
 ब्रह्मवादिना वेदवादिना घोरायामापदि दुर्भिक्षादौ अर्थकामनया इरिणे ऊषरेविद्यासन्तानानुपालनासमर्थे ।

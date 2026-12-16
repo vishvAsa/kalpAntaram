@@ -27,3 +27,8 @@ title = "009 शक्तः परजने"
 
 एवं च सत्य् एतद् अर्थाद् गम्यते स्वजनोपरोधेन परेभ्यो न देयम् । **स्वजनं** च पुत्रदारादिं वक्ष्यति । अन्यथा हि स्वजनातिक्रमेण यो ददाति दातुस् तस्यासौ **मध्यापातः**, मधुन इवापतः आपात आस्वादः संनिपात रमणीयो यशः; सुखं यशो ऽर्थिनां यद्य् अपि भवति, तथाप्य् असौ **विषास्वाद** इव ज्ञेयो ऽप्य् एव । कटुरसत्वेनात्र प्रत्यवायोत्पत्त्या । तथा च दर्सयति **स धर्मप्रतिरूपको** दातुर् अधर्म इत्य् अर्थः । कुतः । नियमातिक्रमात् । अस्य निन्दार्थवादो निवृत्त्यर्थः ॥ ११.८ ॥
 </details>
+
+<details><summary>भारुचिः (En - GPT 6.2 Sol.)</summary>
+
+Thus it is understood by implication that gifts should not be given to others by distressing one's own people. And he will state one's own people, wife and children and the like. Otherwise for the giver who gives by neglecting his own people, that has the initial effect of honey, like honey at first; initial effect means taste or contact. Though pleasant fame may bring pleasure to those desiring fame, nevertheless it is to be known as a taste of poison, because of its bitter flavour here due to the arising of an evil consequence. Accordingly he shows “it is a semblance of dharma,” meaning adharma for the giver. Why? Because of transgressing the restriction. Its explanatory censure is for inducing abstention.
+</details>

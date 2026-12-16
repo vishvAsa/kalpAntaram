@@ -71,3 +71,8 @@ he partakers of inheritance; the body-born son, the son of the appointed daughte
 
 एवं च पूर्वस्मिन् पूर्वस्मिन् सति उत्तरोत्तरः रजीवनमात्रेणांशेन युज्यते । एतस्माच् च यस्मात् पूर्वस्य पूर्वस्य ज्यायस्त्वं गोत्रभाक्त्वं च ज्ञातिकार्यं च कानीनादिभिर् अपि कार्यम् । एषाम् इदानीं लक्षणम् उच्यते ॥ ९.१६५ ॥
 </details>
+
+<details><summary>भारुचिः (En - GPT 6.2 Sol.)</summary>
+
+Thus, where each preceding one exists, each succeeding one is connected with a share consisting of mere maintenance. And from this, owing to the superiority of each preceding one, and from participation in the gotra, the duties of a kinsman also are to be performed even by those beginning with the son of an unmarried maiden. Now their characteristics are stated.
+</details>

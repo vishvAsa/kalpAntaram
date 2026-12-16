@@ -57,6 +57,11 @@ This is quoted in *Aparārka* (p. 938), as an exception to what has gone in the 
 कारणात् पूर्वप्रतिषेधविषये प्रतिप्रसवो ऽयं विज्ञेयः । एवं च ब्राह्मणस्य श्रेयसो ऽपि ब्राह्मणाद् एतद् अनुज्ञातं भवति ॥ ११.१७ ॥
 </details>
 
+<details><summary>भारुचिः (En - GPT 6.2 Sol.)</summary>
+
+[After the first line:] Never, even in the condition stated. Thus a fortiori the prohibition is to be understood for the Vaiśya and Śūdra also. There is no prohibition of a Brahmin taking a Brahmin's property; and accordingly it was said, “from one continually receiving and not giving” (11.14). [On Dasyu and non-performer:] Though both are Brahmins. [After the final clause:] Because of the occasion this is to be understood as renewed permission within the sphere of the previous prohibition. Thus this is permitted even to a Brahmin from a superior Brahmin.
+</details>
+
 <details><summary>मानवार्यभाष्यम्</summary>
 
 पदा०-(दण्डः, सर्वाः, प्रजाः, शास्ति) दण्ड सम्पूर्ण प्रजा का शासन करता (दण्डः, एव, अभिरक्षाति) दण्ड ही रक्षा करता और (दण्डः, सुप्तेषु, जागर्ति) दण्ड ही सब के सोते हुए जागता है, इसलिये (दण्डं, धर्मं, बुधाः, विदुः) दण्ड को ही विद्वान् लोग धर्म जानते हैं ॥

@@ -56,3 +56,8 @@ See Comparative notes for [Verse 9.286].
 
 अपरिच्छिन्नार्धानां द्रव्याणाम् अज्ञाततया कार्यवत्तां वावेद्क्ष्य क्रेतुर् यो ऽन्यथा विक्रीणीते भावदोषेण तस्य [वि]क्रेतुर् द्रव्यापेक्षया प्रथममध्यमौ कल्प्यौ । अथ वा क्रेतरि प्रथमः कार्यः विक्रेतुर् मध्यमः ॥ ९.२८७ ॥
 </details>
+
+<details><summary>भारुचिः (En - GPT 6.2 Sol.)</summary>
+
+If one, through ignorance concerning goods whose price is not determined, or observing that the buyer has a need for them, sells otherwise than he should, because of a defect in price, the first and middle fines for that seller are to be determined according to the article. Or the first is to be imposed upon the buyer and the middle upon the seller.
+</details>

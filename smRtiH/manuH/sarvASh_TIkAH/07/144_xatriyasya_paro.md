@@ -42,3 +42,8 @@ See the Texts under 112.
 
 **युक्तश् चैवाप्रमत्तश्** चा[स्खलितबुद्धिर्] यस्य । प्रजारक्षणविध्यर्थवादार्थास् त्रयः श्लोकाः ॥ ७.१४२–४४ ॥
 </details>
+
+<details><summary>भारुचिः (En - GPT 6.2 Sol.)</summary>
+
+“Attentive and not negligent”: one whose understanding does not falter. The three verses are for the prescription of protecting subjects and its explanatory praise.
+</details>

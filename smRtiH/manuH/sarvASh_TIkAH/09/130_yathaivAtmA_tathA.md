@@ -55,3 +55,8 @@ himself on a wedded wife of equal caste to be a legitimate son of the body. They
 
 पितरि प्रेते सपुत्रा अपुत्रा वा पुत्रिका धनं हरेत् तदीयम् ॥ ९.१३० ॥
 </details>
+
+<details><summary>भारुचिः (En - GPT 6.2 Sol.)</summary>
+
+When the father is dead, the appointed daughter, whether with or without a son, may take that wealth of his.
+</details>

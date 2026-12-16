@@ -78,3 +78,8 @@ evidence or by means of a forged seal, should he fined with the highest amerceme
 
 [ते]षां राज्यतन्त्रविरोधे वर्तमानानां नियमतो वधः । द्विट्सेविनश् छमागतिकाः ॥ ९.२३२ ॥
 </details>
+
+<details><summary>भारुचिः (En - GPT 6.2 Sol.)</summary>
+
+For those engaged in opposition to the administration of the kingdom, there is death as a rule. Those who serve the enemy are those who have gone over in deceit. [Reading uncertain.]
+</details>

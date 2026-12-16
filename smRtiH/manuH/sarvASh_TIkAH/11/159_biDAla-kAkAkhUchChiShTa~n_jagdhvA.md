@@ -58,3 +58,8 @@ dog, he must fast for one day and then drink the five bovine products.’
 
 एकाहम् अविसेषोपदेशात् । एतेषाम् उच्छिष्टभक्षण एतत्प्रायश्चित्तम् । एवं च काकादीनां प्रतिषिद्धानि धर्मशास्त्रे उच्छिष्टमूत्रपुरीषमांसभक्षणानि श्लोकत्रयेण । विड्वराहश्लोके मूत्रपुरीषप्रतिषेधः, क्रव्यादसूकरश्लोके मांसभक्षणस्य, बिडालकाकाखूच्छिष्टम् इत्य् अत्रोच्छिष्टस्य । एवं च सति य एकत्रोपदिष्टा अन्यत्र श्लोके नोपदिश्यन्ते कुक्कुटादयस्, तेषां साहचर्याच् छ्लोकत्रये ऽपि ग्रहणं विज्ञेयम् । तच् चैतद् एवम् अतः ॥ ११.१५८ ॥
 </details>
+
+<details><summary>भारुचिः (En - GPT 6.2 Sol.)</summary>
+
+For one day, owing to the teaching without qualification. This expiation is for eating the leftovers of these. Thus the consumption of leftovers, urine, excrement and flesh of crows and the others is forbidden in the Dharmaśāstra in three verses: in the verse on the village pig, the prohibition of urine and excrement; in the verse on carnivorous animals and pigs, that of eating flesh; in “the leftovers of a cat, crow and rat,” that of leftovers. Thus those taught in one verse who are not taught in another, chickens and the others, are to be understood as included in all three verses owing to association. And this being so—
+</details>

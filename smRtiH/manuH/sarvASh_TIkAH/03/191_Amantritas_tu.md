@@ -58,6 +58,11 @@ to his bed a Śūdra woman, he throws his forefathers into her ordure for three 
 **वृषली**शब्देन ब्राह्मण्य् एव निन्द्यते । यस्माद् वृषस्यन्ती भर्तारं चलयति ब्रह्मचर्याद् उभयोर् दोषे ऽपि तत् सर्वं धनत्वाद् व्रतभङ्गस्य युक्ता तन्निन्दा । अभुक्तवतश् चायं नियमव्यतिक्रमदोषः । भुक्तवतस् तु वक्ष्यति "श्राद्धभुग् वृषलीतल्पम्" (म्ध् ३.२५०) इति ।
 </details>
 
+<details><summary>भारुचिः (En - GPT 6.2 Sol.)</summary>
+
+Here even a Brāhmaṇa woman is censured by the word vṛṣalī, because, being sexually desirous, she causes her husband to depart from celibacy. Although the fault belongs to both, this condemnation of her is fitting owing to the gravity of breaking the vow. This is the fault of violating the restraint before eating. Concerning the person who has already eaten, he will say श्राद्धभुग् वृषलीतल्पम् (3.250), “the eater of a śrāddha who approaches the bed of a vṛṣalī.”
+</details>
+
 <details><summary>सर्वज्ञानारायणः (मन्वर्थनिबन्धः)</summary>
 
 वृषल्या शूद्रया मोदेतेरत्यनुगुणं चुम्बनादिकर्माणि कुरुते । ब्राह्मणयातु सहं न तादृशोदोषैति तात्पर्यम् । दातुर्यावद्दुष्कृतं तावन् नतु तदेवान्यकृतस्यान्यत्राप्रतिसंक्रमात् ।

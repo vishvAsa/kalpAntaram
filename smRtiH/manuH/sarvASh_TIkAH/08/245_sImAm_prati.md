@@ -93,3 +93,8 @@ at the time of foundation, and it should be marked by visible and invisible sign
 
 उपन्यासश् चित्तप्रणिधानार्थः । **ज्येष्ठमासे** सेतवः, सीमाव्यवच्छेदहेतवः, सुविज्ञाता भवन्ति ॥ ८.२४४ ॥
 </details>
+
+<details><summary>भारुचिः (En - GPT 6.2 Sol.)</summary>
+
+The introduction is for the purpose of directing attention. In the month of Jyeṣṭha, the landmarks, the means of delimiting the boundary, become easily discernible.
+</details>

@@ -64,6 +64,11 @@ hand including the thumb; the Kṣatriya girl should hold an arrow, the Vaiśya 
 कस्यचिद् द्विजातेर् उद्वोढुः पूर्ववद् **उत्कृष्टवेदन** इति चेदं सर्वविवाहशेषः । कृतोद्वाहस्येदानीम् अर्थप्राप्त उपगमे तन्नियमार्थम् आरभ्यते –
 </details>
 
+<details><summary>भारुचिः (En - GPT 6.2 Sol.)</summary>
+
+When marrying a man of some twice-born varṇa, as before. This is supplementary to the rule of all the forms of marriage. Now, when approaching his wife would otherwise be available to a man who has married, the following is undertaken to regulate it:
+</details>
+
 <details><summary>सर्वज्ञानारायणः (मन्वर्थनिबन्धः)</summary>
 
 क्षत्रियाधृतंशरं वैश्यया च धृतंप्रतोदं पाणिग्रहणमन्त्रैर्वै रोगृह्णीयात् । शूद्राविवाहे तु शूद्रा वरस्य वसनाञ्चलममन्त्रकंपरिगृह्णीयात् । शूद्रामप्येके मन्त्रवर्जमितिस्मृतेः । उत्कृष्टः स्ववर्णोत्कृष्टवर्णः । एतेन क्षत्रियेण वैश्यायाः शूद्रायाश्च वैश्येन च शूद्राविवाहेऽयमेव क्रमैति कथितम् ।

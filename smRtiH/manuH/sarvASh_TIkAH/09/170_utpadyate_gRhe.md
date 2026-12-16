@@ -65,3 +65,8 @@ son, who is born in the house of kinsmen secretly.’
 
 अविज्ञातबीजिनो मातृजातीयो गूढोत्पन्नो विज्ञेयः । तथा च व्यासदर्शनम् ॥ ९.१७० ॥
 </details>
+
+<details><summary>भारुचिः (En - GPT 6.2 Sol.)</summary>
+
+The secretly born son, whose seed-giver is unknown, is to be understood as of the birth of his mother. And such is the view of Vyāsa.
+</details>

@@ -64,6 +64,17 @@ See Comparative notes for [Verse 1.108 (On morality \[right behaviour\])].
 इत्य् अनेन पुनर् जायते विगुणाद् अपि कर्मणो ऽनित्याद् अस्ति फलम् इति । यद् अत्रार्थत्वं तद्विद्वांसो ज्ञातुम् अर्हत्य् उभयत्र दृष्टान्तोपपतेः ।
 </details>
 
+<details><summary>भारुचिः (En - GPT 6.2 Sol.)</summary>
+
+From this it is understood that conduct is the basis for entitlement to Śrauta and Smārta rites. For the rite does not bear fruit because of the defect in the performance of the rite [uncertain reading].
+
+आचारेण तु संयुक्तः संपूर्णफलभाग् भवेत् ॥ १.१०९ ॥
+
+But he who is endowed with conduct obtains the complete fruit.
+
+From this again it is understood that even an act which is defective, and is non-obligatory, has a fruit [the precise reading is uncertain]. The learned should ascertain what the meaning here is, since an illustrative justification is possible in either case.
+</details>
+
 <details><summary>सर्वज्ञानारायणः (मन्वर्थनिबन्धः)</summary>
 
 आचारादिति । विच्युतःसम्यगकर्ता वेदफलंवैदिककर्मफलंसंपूर्णनाश्नुते व्यङ्गात्तादृक्फलसिद्धेः अतएवाह आचारेणत्विति ।

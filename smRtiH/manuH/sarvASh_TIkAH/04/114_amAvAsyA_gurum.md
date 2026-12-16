@@ -50,6 +50,11 @@ reward either in this world or in the other; by study on those days, I here is d
 विशेषवचनाद् अविकल्पो ऽनध्ययस्य चतुर्दश्यादिषु गम्यते । तथा शखलिखितौ नित्यानधायं पर्वस्व् आहतुः (?) ।
 </details>
 
+<details><summary>भारुचिः (En - GPT 6.2 Sol.)</summary>
+
+From the particular statement it is understood that there is no option concerning suspension of study on the fourteenth and the other days. Accordingly Śaṅkha and Likhita too state an obligatory suspension of study on the parvans [uncertain reading].
+</details>
+
 <details><summary>सर्वज्ञानारायणः (मन्वर्थनिबन्धः)</summary>
 
 अमावास्या तत्र पाठेन ब्रह्म वेदं घ्नन्ति ।

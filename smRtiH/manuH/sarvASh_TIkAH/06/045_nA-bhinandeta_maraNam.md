@@ -80,6 +80,21 @@ This verse is quoted in *Aparārka* (p. 953), which explains ‘*nirveśam*’ a
 > **कालम् एव प्रतीक्षेत निर्वेशं भृतको यथा ॥ ६.४५ ॥**
 </details>
 
+<details><summary>भारुचिः (En - GPT 6.2 Sol.)</summary>
+
+Through distress at the onslaught of afflictions [the ending is corrupt].
+
+नाभिनन्देत जीवितम् ।
+
+—nor should he welcome life,
+
+Through attachment or affection arising from [the condition of] knowledge [reading uncertain].
+
+कालम् एव प्रतीक्षेत निर्वेशं भृतको यथा ॥ ६.४५ ॥
+
+He should await his time alone, like a servant awaiting his wages.
+</details>
+
 <details><summary>सर्वज्ञानारायणः (मन्वर्थनिबन्धः)</summary>
 
 अभिनन्देताशंसेत् । कालं स्वतःसिद्धंजीवनकालं प्रतीक्षेतानुपालयेत् । निर्देशमाज्ञां । निर्वेशमितिपाठे निर्वेशं भृतिं भृतिशोधनावाधिमितियावत् ।

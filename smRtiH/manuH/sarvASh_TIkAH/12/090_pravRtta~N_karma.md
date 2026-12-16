@@ -206,3 +206,8 @@ This verse is quoted in *Aparārka* (p. 1033).
 
 वायुशरीर आकाशशरीरो वा सूक्ष्मो भवति । तथा चोक्तम्- "तद् ब्रह्मपरम् अभ्येति वायुभूतः स्वसूर्तिमान्" ॥ अथ वा मोक्षम् अन्येनोपायेनेमं शास्ति पञ्चभूतात्ययशब्देन । इदानीं ध्यानस्य ज्ञानस्य वा स्तुत्य् अर्थम् इदम् आरभ्यते ।
 </details>
+
+<details><summary>भारुचिः (En - GPT 6.2 Sol.)</summary>
+
+One becomes subtle, having air or ether as one's body. Accordingly it was said, तद् ब्रह्मपरम् अभ्येति वायुभूतः स्वसूर्तिमान् (“Having become of the nature of air, possessing his own form [reading uncertain], he attains that supreme Brahman”). Or he teaches liberation by another means, expressed by the words “passing beyond the five elements.” Now this is begun for the praise of meditation or knowledge:
+</details>

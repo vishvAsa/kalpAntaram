@@ -114,3 +114,8 @@ Under this explanation, the syntactical connection of the participle ‘*pretya*
 
 **या वेदबाह्याः स्मृतय** आगमा इत्य् अर्थः । पुरुषदृष्टिप्रभवाः । तदीयेषु शास्त्रेषु **याश् च काश् च** [**कुदृष्टयः**] **सर्वास् ता निष्फलाः प्रेत्या**धिकारविरोधेन तत्कर्मविधानात् । अधिकारमूलो धर्मो यतः, तदभावात् **तमोनिष्ठा हि ताः स्मृताः** । यतश् च ॥ १२.९५ ॥
 </details>
+
+<details><summary>भारुचिः (En - GPT 6.2 Sol.)</summary>
+
+The Smṛtis which are outside the Veda mean traditions arising from human opinions. Whatever erroneous doctrines there are in their Śāstras, all are fruitless after death, because they prescribe acts contrary to the conditions of qualification. Since dharma has qualification as its root, in the absence of that, they are considered to be founded upon darkness. And because:
+</details>

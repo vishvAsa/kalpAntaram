@@ -55,6 +55,11 @@ through air is produced fire; then through heat water is formed; hence one becom
 एवं च सति ।
 </details>
 
+<details><summary>भारुचिः (En - GPT 6.2 Sol.)</summary>
+
+Accordingly:
+</details>
+
 <details><summary>सर्वज्ञानारायणः (मन्वर्थनिबन्धः)</summary>
 
 धातूनां लोहादीनां इन्द्रियाणांदोषाः स्वस्वविषयाभिषङ्गाः ।

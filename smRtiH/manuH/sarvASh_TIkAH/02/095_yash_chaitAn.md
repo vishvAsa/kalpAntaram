@@ -70,6 +70,11 @@ See Comparative notes for [Verse 2.93].
 तस्माद् एवं शमसुखधर्मार्थी प्रसङ्ख्यानपरः स्यात् । विषयासन्निधानेनैव सङ्गलक्षणेन संयमोपदेशे ऽर्थसिद्धिः । एवं च किं प्रसङ्ख्यानेन कदर्थेनेति, यत इदम् आरभ्यते ।
 </details>
 
+<details><summary>भारुचिः (En - GPT 6.2 Sol.)</summary>
+
+Therefore one desirous of tranquillity, happiness and dharma should be intent upon discriminative reflection. An objection: the purpose of the injunction of restraint, which consists in [the removal of] attachment, is accomplished solely through the absence of sense objects. In that case, what is the use of troubling oneself with discriminative reflection? Hence the following is introduced.
+</details>
+
 <details><summary>सर्वज्ञानारायणः (मन्वर्थनिबन्धः)</summary>
 
 केवलान् कृत्स्नान् विशिष्यते विशिष्टफलत्वात् ।

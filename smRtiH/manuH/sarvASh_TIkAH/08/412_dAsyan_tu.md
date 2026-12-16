@@ -67,3 +67,8 @@ See Comparative notes for [Verse 8.410].
 
 द्विजग्रहणाच् चात्र ब्राह्मणो ऽपि समानत्वा[द् । न] चैते इच्छन्तो ऽनिच्छन्तो वा दास्यं कारयितव्याः । एतावांस् तु विशेषः । अनिच्छतां करणे ऽयं दण्डः । इच्छतां तु करणे कल्पयितव्यः । एवम् अर्थं च राजधर्मेषूक्तम् इदम् इति ॥ ८.४१० ॥
 </details>
+
+<details><summary>भारुचिः (En - GPT 6.2 Sol.)</summary>
+
+From the mention of the twice-born, a Brahmin is also included here, because of equality. Nor are these men to be made to perform slave service, whether willing or unwilling. But there is this difference: when the unwilling are made to do so, this is the punishment; when the willing are made to do so, a punishment is to be determined. And for this very purpose this is said among the duties of the king.
+</details>

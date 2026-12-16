@@ -51,3 +51,8 @@ usurers. They quote the following—“He who, acquiring property cheap, gives i
 
 आपत्कल्पे ऽपीत्य् अर्थः । एवं च सति दण्डापूपिकया प्रकृताव् अपि ब्राह्मणस्य वृद्धेर् अत्यन्तप्रतिषेधः, अस्वयंकरणपक्षे ऽपि । तथा मन्त्रे वार्धुषिकापवादः श्रूयते, "किं ते कृण्वन्ति कीकटेषु गावः" इत्य् एवमादि । अथ वेतरवृत्तिस्तुत्यर्थो ऽयं श्लोकः, क्रमार्थो वा । एवं च सत्य् अन्यास्व् आपत्कल्पवृत्तिष्व् अपि विद्यमानासु नैनं अनुतिष्ठेत् स्वयम् । किं तर्हि तदभावे । गुरुत्वाद् अस्याः । तथा च मन्त्रवर्ण इत्य् उक्तम् ॥ १०.११७ ॥
 </details>
+
+<details><summary>भारुचिः (En - GPT 6.2 Sol.)</summary>
+
+Even in the rules of distress, is the meaning. Thus a fortiori there is an absolute prohibition of interest for the Brahmin in normal circumstances, even on the alternative of not doing it himself. And in a mantra censure of the usurer is heard, “What do the cows do for you among the Kīkaṭas?” and the like. Or this verse is for the praise of other livelihoods, or for establishing the order. Thus, even when other livelihoods under the rules of distress exist, he should not himself undertake this one, but in their absence, owing to its gravity. And thus the text of the mantra has been stated.
+</details>

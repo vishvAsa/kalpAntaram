@@ -76,6 +76,11 @@ the oilsman, the clothes-washer, the woman in her courses, and of the man who ha
 कृतव्याख्यान एष श्लोकः ।
 </details>
 
+<details><summary>भारुचिः (En - GPT 6.2 Sol.)</summary>
+
+This verse has already been explained.
+</details>
+
 <details><summary>सर्वज्ञानारायणः (मन्वर्थनिबन्धः)</summary>
 
 श्ववतां श्वपोषकाणाम् । शौण्डिकानां मद्यसंधायकानाम् । चैलनिर्णेजकस्य वस्त्रक्षालनवृत्तेः । रजकस्य वस्त्ररञ्जनकर्तुः । नृशंसस्य वृत्त्यर्थनरस्तोत्रकर्तुः । यस्य गृहे भार्यायामुपपतिः ।

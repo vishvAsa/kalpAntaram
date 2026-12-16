@@ -79,3 +79,8 @@ See Comparative notes for [Verse 8.404].
 
 दीर्घे यातव्ये ऽध्वनि कल्प्यस् तरः क्षयलाभान् अवेक्ष्य । तथा नदीवैपुल्यम् अपेक्ष्य पारगमने । ऋज्व् अन्यत् ॥ ८.४०४ ॥
 </details>
+
+<details><summary>भारुचिः (En - GPT 6.2 Sol.)</summary>
+
+Where a long journey is to be made, the ferry charge is to be determined having regard to loss and gain. Likewise, in going to the other shore, having regard to the breadth of the river. The remainder is straightforward.
+</details>

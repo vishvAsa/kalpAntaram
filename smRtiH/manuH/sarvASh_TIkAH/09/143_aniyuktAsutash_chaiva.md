@@ -125,3 +125,8 @@ not authorised, by one or many persons, are not entitled to inherit,—they bein
 
 **अनियुक्तासुतश् चैवे**[ति देवराज् जातो] ज्येष्ठभार्यायाम् इत्य् अर्थः । एवं च सति नियुक्तासुतस्य तत्र समांशत्वम् उक्तं विज्ञेयम् । **पुत्रिण्य् आप्तश् च देवराद्** इत्य् एतद् अनपत्याय्[आ एव देवरोत्पन्नस्य नान्योत्पन्नस्य भागहर]त्वम् । देवराद् अपि किम्, उतान्यस्माद् इत्य् "अपि"शब्दलोपः सामर्थ्याद् विज्ञेयः । **देवर**ग्रहणं चोभयविशेषः । अस्यार्थवादः यस्मात् तौ **जारजात**[**ककामजौ** इति] कथंचिन् निन्देयम् उभयोः, येन तन्निन्दावचनम् उभयत्र युज्यते, अविधिनोत्पन्नत्वाद् उभयोः ॥ ९.१४३ ॥
 </details>
+
+<details><summary>भारुचिः (En - GPT 6.2 Sol.)</summary>
+
+“The son of a woman not appointed” means one born from the brother-in-law on the wife of the elder. Thus equality of shares of the son of a woman appointed in that case has been stated. “And obtained from a brother-in-law by one who already has a son”: this means that only the son of a woman without offspring, begotten by the brother-in-law, not one begotten by another, takes a share. “Even from a brother-in-law,” or from another: the omission of the word “even” is understood by implication. The mention of the brother-in-law qualifies both. Its explanatory statement is “because the two are born of a paramour and born of desire”: this condemnation somehow applies to both, since both were born without the prescribed rule.
+</details>

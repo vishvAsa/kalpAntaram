@@ -93,3 +93,8 @@ or ironically—in regard to defective limbs or sense-organs or diseases,—he s
 
 कार्षापणावरत्वं चापराधं परिज्ञाय स्थाप्यम् । तथा च विहितदण्डापवादः शास्त्रोक्त एवानुबन्धं परिज्ञायेत्य् एवमादि ॥ ८.२७३ ॥
 </details>
+
+<details><summary>भारुचिः (En - GPT 6.2 Sol.)</summary>
+
+The minimum of a kārṣāpaṇa is to be established having ascertained the offence. Thus the exception to the prescribed punishment is the very one stated in the treatise beginning with “having ascertained the cause” (8.127).
+</details>

@@ -53,3 +53,8 @@ This verse is quoted in *Vivādaratnākara* (p. 386), which adds the following n
 
 भिक्षुकादीनाम् असत्य् अपि कारणे संभाषणं गृहेष्व् अभ्यनुज्ञायते । ताभिः सह तीर्थादिषु तु विजनेषु सत्य् अपि कारणे भिक्षुकादयो नाभिभाषेरन्, शङ्कास्थानेषु ॥ ८.३५९ ॥
 </details>
+
+<details><summary>भारुचिः (En - GPT 6.2 Sol.)</summary>
+
+Conversation of mendicants and the rest in houses is permitted even without a particular reason. But mendicants and the rest should not speak with them at secluded places such as bathing places, even if there is a reason, since these are places of suspicion.
+</details>

@@ -93,6 +93,11 @@ from the right sources, he may heg from all the four castes.’
 **प्रयतश्** चित्तवाक्चक्षुर्भिः । अयं भैक्षचरणस्य द्विजातिभ्य आद्यः कल्पः । तस्य विशेषणम् ।
 </details>
 
+<details><summary>भारुचिः (En - GPT 6.2 Sol.)</summary>
+
+“Restrained” in mind, speech and sight. This is the primary procedure for going for alms among the twice-born. Its qualification follows:
+</details>
+
 <details><summary>सर्वज्ञानारायणः (मन्वर्थनिबन्धः)</summary>
 
 प्रशस्तानांलब्धोत्कर्षाणां स्वकर्मसु ब्रह्मचारिकर्मसु ।

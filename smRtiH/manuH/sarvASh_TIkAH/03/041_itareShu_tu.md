@@ -58,6 +58,11 @@ See Comparative notes for [Verse 3.39].
 **ब्रह्मद्विषो** वेदाध्ययनद्विषः ब्राह्मणद्विषो वा ब्रह्मब्राह्मणयोर् एकार्थत्वात् । **धर्मस्** तु विहितार्थानुष्ठानदिषः ब्राह्मादिषु स्तुत्यपेक्षम् इदम् औपरिष्टेषु विवाहेषु निन्दावचनम् । इतरथा हि क्षत्रियादिधर्मापेक्षया तद्विधानम् अनर्थकं स्याद् आसुरगान्धर्वयोस् तु ब्राह्मणस्य विकल्पः । उभयशास्त्रानुग्रहाय क्षत्रादीनां च विवाहप्रशंसैषा । एवम् एव शास्त्रचोदना सामर्याद् विज्ञेया । यतश् चैतद् एवम् अतः –
 </details>
 
+<details><summary>भारुचिः (En - GPT 6.2 Sol.)</summary>
+
+Those who hate Brahman are those who hate Vedic study, or those who hate Brāhmaṇas, because Brahman and Brāhmaṇa can have a common meaning. Those who hate dharma are those who hate performing the prescribed matters. This expression of blame concerning the latter forms of marriage is relative to the praise of the forms beginning with Brāhma. Otherwise their prescription with reference to the duties of the Kṣatriya and others would be meaningless. In the case of a Brāhmaṇa there is an option concerning the Āsura and Gāndharva. This also commends the forms of marriage for the Kṣatriya and others, so as to sustain both śāstric statements. It should be understood precisely thus, from the force of the śāstric injunction. Since this is so:
+</details>
+
 <details><summary>सर्वज्ञानारायणः (मन्वर्थनिबन्धः)</summary>
 
 शिष्टेष्वनशिष्टेषु । अपदिष्टेष्विति यावत् । नृशंसोहिंसः ।

@@ -97,3 +97,8 @@ have no property; whatever they earn is the property of those to whom they belon
 
 वैश्यशूद्रौ वाणिज्यादिस्वकर्माकुर्वाणौ बलाद् राज्ञा कारयितव्यौ । अकुर्वाणौ च दण्डदण्ड्यौ स्याताम् । एवमर्थश् च राजधर्मे[षु पु]न[रारम्भः] ॥ ८.४०८ ॥
 </details>
+
+<details><summary>भारुचिः (En - GPT 6.2 Sol.)</summary>
+
+The Vaiśya and Śūdra who do not perform their own occupations, trade and the like, should be made to perform them by the king forcibly. And if they do not, they should be liable to fines. For this purpose this is undertaken again among the duties of the king.
+</details>

@@ -58,3 +58,8 @@ This verse is quoted in *Vivādaratnākara* (p. 328), which adds the following n
 
 माषो मुख्यत्वाद् अविशेषाभिधाने सति हिरण्यस्य स्यात् ॥ ८.३१८ ॥
 </details>
+
+<details><summary>भारुचिः (En - GPT 6.2 Sol.)</summary>
+
+In the absence of a specification, the māṣa should be of gold, since that is the primary meaning.
+</details>

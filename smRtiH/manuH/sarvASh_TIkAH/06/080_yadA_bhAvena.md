@@ -51,6 +51,11 @@ This verse is quoted in *Yatidharmasaṅgraha* (p. 48).
 **इह** शमसुखं **प्रेत्य च** ब्रह्मलोकप्राप्तिसुखम् । शाश्वतम् इतीयं स्तुतिः भूतार्थानुवादो वा ॥ ६.८० ॥
 </details>
 
+<details><summary>भारुचिः (En - GPT 6.2 Sol.)</summary>
+
+Here the happiness of tranquility, and after death the happiness of attaining the world of Brahman. “Eternal” is praise, or the restatement of a fact.
+</details>
+
 <details><summary>सर्वज्ञानारायणः (मन्वर्थनिबन्धः)</summary>
 
 यदा भावेन मनसा सर्वभावेषु सर्वपदार्थेषु निःस्पृहो भवति । इहच जीवन्मुक्तिकाले ।

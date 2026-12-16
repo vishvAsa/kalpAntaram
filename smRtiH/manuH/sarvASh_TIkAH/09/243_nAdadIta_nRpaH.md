@@ -55,3 +55,8 @@ the outcast, the King shall have it handed over to the Assembly.’
 
 यत एतद् एवम् अतः ।
 </details>
+
+<details><summary>भारुचिः (En - GPT 6.2 Sol.)</summary>
+
+Since this is so—
+</details>

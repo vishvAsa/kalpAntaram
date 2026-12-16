@@ -67,3 +67,8 @@ staff and the alms-begging shall be omitted.’
 
 निगदव्याख्यातः श्लोकः ॥ ११.१५० ॥
 </details>
+
+<details><summary>भारुचिः (En - GPT 6.2 Sol.)</summary>
+
+The verse is explained by its very words.
+</details>

@@ -50,6 +50,11 @@ The commentators are at some pains to explain the incongruity of the inter-posit
 इदानीं कर्मत्वे निमित्तत्वे सत्य् एवं संसारस्यानादित्वाद् यत्र कुत्रचिद् उत्पन्नस्यात्मनः सर्वप्राणभृज् जातिधर्मं (मः) पूर्वाभ्यासात् प्रातः स प्रतिषिध्यते ।
 </details>
 
+<details><summary>भारुचिः (En - GPT 6.2 Sol.)</summary>
+
+Now, given that karma is thus the cause and that transmigration is beginningless, [the supposition] that the self, born in one place or another, would acquire the characteristic of every kind of living being because of previous habituation is excluded [the text is uncertain].
+</details>
+
 <details><summary>सर्वज्ञानारायणः (मन्वर्थनिबन्धः)</summary>
 
 अण्व्यैति । दशार्धानांपञ्चानांभूतानांया अण्व्यःसूक्ष्मामात्राः अवयवाः विनाशिन्यः प्राप्तस्वप्रकृतिलयास्तन्मात्ररूपास्ताभिःसार्धंविश्वंकारणोत्पत्तिक्रमेण संभवति ।

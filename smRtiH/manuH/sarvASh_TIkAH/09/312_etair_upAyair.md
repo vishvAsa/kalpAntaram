@@ -48,3 +48,8 @@ This verse is quoted in *Vīramitrodaya* (Rājanīti, p. 20), which adds the fol
 
 अष्टाभिः श्लोकैर् उक्तम् अपि राजवृत्तम् अर्थनिर्मलत्वाय पुनर् उक्तम् । दण्ड्येषु दण्डपातनं यथापराधं कुर्वन् लोकपालवत् समः प्रजासु यथा स्याद् इति दण्डप्रकरणे पुनर् आदरार्थम् उच्यत इति ॥ ९.३०४–१२ ॥
 </details>
+
+<details><summary>भारुचिः (En - GPT 6.2 Sol.)</summary>
+
+Though the conduct of the king has been stated in eight verses, it is stated again for the clarity of its meaning. So that, inflicting punishment upon those liable to it according to the offence, he may be equal towards the subjects like the guardians of the world, it is said again in the section on punishment for the sake of diligence.
+</details>

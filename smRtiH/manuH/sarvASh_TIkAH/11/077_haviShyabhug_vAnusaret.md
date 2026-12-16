@@ -107,6 +107,11 @@ See Comparative notes for [Verse 11.72].
 त्रयोदश ब्रह्महत्याप्रयश्चित्तानि सामर्थ्याद् यथाधिकारं चतुर्णाम् अपि वर्णानां विकल्पतो विज्ञेयानि । येन साक्षाद् अत्र विकल्पः श्रूयते वाशब्दास्रयः । असामर्थ्याद् अप्य् अयं समुच्चयासंभवे विकल्पः । स्वकाभिप्रायणस्य श्रुतिप्रतिषिद्धस्यापि प्रयस्चित्ताद् अन्यत्र सामर्थ्यम् । इदानीं द्वादसवार्षिअप्रायस्चित्तस्य गुणविध्यर्थम् आरभ्यते ॥ ११.७५–७६ ॥
 </details>
 
+<details><summary>भारुचिः (En - GPT 6.2 Sol.)</summary>
+
+The thirteen expiations for killing a Brahmin are by implication to be understood as alternatives for all four varṇas according to their eligibility, because the option is expressly heard here, resting on the word “or.” Also from inability, when combination is impossible, there is option. The efficacy of taking one's own life, though prohibited by Śruti outside expiation, is [here to be understood]. Now this is undertaken for enjoining the requisites of the twelve-year expiation.
+</details>
+
 <details><summary>मानवार्यभाष्यम्</summary>
 
 दशसहस्राणि ) किले के भीतर सौ धनुर्धारी दशहज़ार योद्धाओं के साथ युद्ध करसक्ते हैं ( तस्मात ) इसलिये ( दुर्गं विधीयते ) किला बनाने का विधान है अर्थात् राजा को किला अवश्य बनाना चाहिये ॥  

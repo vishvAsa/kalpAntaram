@@ -84,6 +84,11 @@ Teacher;—except on a stone-slab, a boat, or a conveyance.’
 न तु गुरुमूढदत्वा (?) गुरुगुरोर् यत्र तत्रस्थस्येति ।
 </details>
 
+<details><summary>भारुचिः (En - GPT 6.2 Sol.)</summary>
+
+This is intended as an exception to the prohibition in the words “He should not sit with his teacher” (2.203). The eleven verses intended for the improvement of the pupil are explained by their wording itself. Where there is a relation to a teacher in a similar undertaking, because of similarity of purpose, this conduct of a pupil may be understood as applying also [to one who is not directly his pupil; wording damaged]. Now the conduct prescribed toward one's teacher does not already apply to the teacher of one's teacher, because of the absence of a rule. But it is desired that such conduct should apply toward that teacher also; hence the following is undertaken:
+</details>
+
 <details><summary>सर्वज्ञानारायणः (मन्वर्थनिबन्धः)</summary>
 
 गोश्वोष्ट्रयुक्ते याने रथादौ स्रस्तरे तृणसंचये कटेषु तृणादिनिर्मितेषु बृहदासनेषु फलकेकाष्ठपट्टे एतद्द्ग्रस्त्यादेरपि प्रकीर्णयानस्योपलक्षणम् । अत्रासीतेति वचनमन्यत्र शय्यादौ सहासननिषेधार्थम् ।

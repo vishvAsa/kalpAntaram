@@ -176,6 +176,11 @@ the ‘Apostate’ as Yājñavalkya.)
 किमर्थम् इदं प्राथमकल्पकोपनयनकालव्यतिरेकेणैषाम् एतद् अन्यत्र न प्राप्नोतीतीष्यते । स्याद् इत्य् आरम्भः । किम् अयम् आङ् (?) अभिविधाव् अथ मर्यादायाम् । कश् चात्र विशेषः । यद्य् अभिविधौ सह गर्भषोडशेन । अथ मर्यादायाम्, तद् वर्जयित्वाभिविधेन तर्हि गायत्रछन्दो ऽनुगमाद् ब्राह्मणस्य तस्याश् च द्वैगुण्यसम्पादनं षोडशाब्दे [१ अक्ष् उन्च्लेअर्]नैकत्र **सावित्री** **नातिवर्तते** । सावित्र्यनुवचनसाधनम् उपनयनं सावित्रीत्य् उच्यते । गणतः सा इयं तं कालं न जहाति । अधिकारयोग्याम् आचष्टे । एवं द्वाविंशतेः क्षत्रबन्धोर् आगतं(?) न पठ्यते पादाधिक्यभयात् । तदर्थस् तु प्रतीयते प्रकरणसामर्थ्यात् । **आ चतुर्विंशतेर् विश** (?) इत्य् अधिकृ(?)स्याप्य् आङः पुनराम्नानं पादपूरणार्थम् ।
 </details>
 
+<details><summary>भारुचिः (En - GPT 6.2 Sol.)</summary>
+
+Why is this stated? It might otherwise be thought that the rite was not applicable to them beyond the time of the primary rule of initiation. It is desired that it should be applicable, hence the introduction. Does the preposition ā express inclusion of the limit, or exclusion of the limit? What is the difference? If inclusive, the sixteenth year from conception is included; if exclusive, that year is excluded. If inclusive, the correspondence with the Gāyatrī metre for the Brāhmaṇa and its doubling are established in the sixteenth year [one expression is corrupt]. “The Sāvitrī does not pass beyond”: the initiation which is a means of reciting the Sāvitrī is referred to as the Sāvitrī. In respect of the reckoning, it does not abandon that time; it declares that the person is eligible. Likewise in the case of the Kṣatriya up to the twenty-second, the relevant words are not read because of the fear of making the metrical quarter too long [the exact omitted expression is uncertain]. Their meaning is understood from the context. “And up to the twenty-fourth of the Vaiśya”: repetition of the preposition ā, though already applicable, is for completion of the metrical quarter.
+</details>
+
 <details><summary>सर्वज्ञानारायणः (मन्वर्थनिबन्धः)</summary>
 
 यथोक्तसमयौपनयनाशक्तौ षोडशाब्द समाप्तिपर्यन्तं ब्राह्मणस्य सावित्री नातिवर्तते नातिक्रान्तकालाभवति । आङत्राभिविधौ तच्छब्दः पादाक्षरवद्वद्समवाय उपनयनमिति हारोतवचने गायत्री त्रिष्टुब्जगतीनां क्रमात् ब्राह्मणादिवर्णसंबन्धिनां छन्दसांपादाक्षरसंख्यै र्बद्वैरपनयनस्य विधेर्मुख्यासंभवे च तद्वैगुण्यस्य काले युक्तत्वे क्षत्रबन्धोःक्षत्रजातेः ।

@@ -59,3 +59,8 @@ See Comparative notes for [Verse 7.155].
 
 **सामादिभिश्** चतुर्भिः **समस्तैर् व्यस्तैर्** वा **पौरुषेण नयेन** वा केवलेन दण्डेन वा । केवलेन दण्डेनेति समासिकः षाड्गुण्यक्रम उच्यते ॥ ७.१५९ ॥
 </details>
+
+<details><summary>भारुचिः (En - GPT 6.2 Sol.)</summary>
+
+By the four beginning with conciliation, together or separately; or by prowess, by policy, or by punishment alone. With regard to punishment alone, the sequence of the six policies is stated briefly [reading uncertain].
+</details>

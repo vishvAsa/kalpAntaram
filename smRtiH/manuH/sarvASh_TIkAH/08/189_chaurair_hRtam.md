@@ -69,3 +69,8 @@ the fault of some one, that person should be made to pay the value of the deposi
 
 चोरादिभ्यो ऽपि नाशे ऽयम् एव समुद्रयानविधिर् व्याख्यात इति । यतः पूर्व एव श्लोकार्थो ज्यायान् ॥ ८.१८८ ॥
 </details>
+
+<details><summary>भारुचिः (En - GPT 6.2 Sol.)</summary>
+
+The same rule concerning a sea voyage has been explained in the case of loss through thieves and the like. Therefore the first meaning of the preceding verse is preferable.
+</details>

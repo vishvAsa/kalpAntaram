@@ -49,6 +49,11 @@ For these reasons, righteousness should not be forsaken.—(1 74).
 **अधर्मेनेति । अधर्मेण **परस्वहरणादिना सम्प्रति धनवृद्ध्यादियुक्तो भवति । तदनन्तरं तद्धनाद्युपभोगद्वारेण सुखान्य् अनुभवति, तदनुभावाच् च सुखित्वादिना शत्रून् अभिभवति, ततो ऽस्मिन्न् एव जन्मनि सर्वनाशं नश्यति मृतो वा अपुनर्भवं नरकम् उपैति ॥ ४.१७४ ॥
 </details>
 
+<details><summary>भारुचिः (En - GPT 6.2 Sol.)</summary>
+
+“Then sees good things”: his personal activity not being obstructed, according to the purpose, by the nature of things. “Then conquers his rivals”: he attains the second human end, cessation of evil arising from his prosperity, from the direct perception of that inherent nature. After the time of his death [the following occurs]. “But perishes together with his roots”: just as the distinction of dharma and adharma is authoritative, so is that [result] because of the authority of the treatise. Accordingly an everyday saying and an inference from the treatise on medicine and from the world are to be stated. The destruction of the roots was explained in the preceding verse.
+</details>
+
 <details><summary>सर्वज्ञानारायणः (मन्वर्थनिबन्धः)</summary>
 
 अस्मिन्नेव तावद्रोगादिदुःखं जनयतिकथंचिदुत्कटधर्मप्रतिरोधेन साक्षाद्दुःखजनननाशक्तौ पुत्रपौत्रादिद्वारेण रोगाद्युत्पादनद्वारापि दुःखंजनयतीत्यर्थः ।

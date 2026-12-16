@@ -43,3 +43,8 @@ These two verses (57 and 58) describe the actual state of things, for the purpos
 
 एतस्यां च व्यवस्थायां सत्याम् ।
 </details>
+
+<details><summary>भारुचिः (En - GPT 6.2 Sol.)</summary>
+
+And when this arrangement is established—
+</details>

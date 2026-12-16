@@ -64,3 +64,8 @@ See Comparative notes for [Verse 10.6].
 
 मातृदोषविगर्हणायापशदा उच्यन्ते । अवसन्ना मातृजातिभ्यो ऽन्येभ्यो मनुष्येभ्यः । एवं च सत्य् आपेक्षिको ऽयम् अपशदस् तेषु विज्ञेयः । उत्कृष्टेष्व् एव पुनस् त्रिप्रतिलोमहीनतयापशदाः । **अपशदा** इत्य् अपशीर्णाः शदार्थवान् । पुत्रकार्याद् हीना इत्य् अर्थः । स्वर्णासुतापेक्ष्योच्यन्ते । एवम् अनुलोमानन्तरम् अधुना प्रतिलोमान् आह ॥ १०.१० ॥
 </details>
+
+<details><summary>भारुचिः (En - GPT 6.2 Sol.)</summary>
+
+They are called inferior offspring because of censure for the mother's defect. [The following clause is uncertain:] fallen in relation to men other than the maternal jātis. Thus the designation of inferior offspring in them is to be understood as relative. Even among those superior, they are inferior offspring by comparison with the three inferior offspring born in reverse order [reading uncertain]. Apasada means one who has fallen away, the root śad having that meaning. They are deficient in the functions of a son. They are spoken of with reference to sons of wives of the same varṇa. Having thus stated those born in proper order, he now speaks of those born in reverse order.
+</details>

@@ -63,3 +63,8 @@ See Comparative notes for [Verse 9.48].
 
 एवं च संविदा बीजी फलं लभते, नान्यथा । अयं च संविदा करणेन तृतीयः पक्षो विज्ञेयः । यत्र त्व् एवम् उभयोः संविन् नास्ति तत्र ॥ ९.५३ ॥
 </details>
+
+<details><summary>भारुचिः (En - GPT 6.2 Sol.)</summary>
+
+Thus through an agreement the seed-giver obtains fruit, not otherwise. And this is to be understood as the third view, through the making of an agreement. But where in this manner there is no agreement between the two—
+</details>

@@ -58,3 +58,8 @@ See Comparative notes for [Verse 8.20].
 
 क्षत्रियवैश्यनियोगस्तुत्यर्थो ऽयं शूद्रप्रतिषेध्[अः । तद्विषयम् एवेदम् अप्य् उ]क्तम् —
 </details>
+
+<details><summary>भारुचिः (En - GPT 6.2 Sol.)</summary>
+
+That is, when occupying the office reserved for a Brāhmaṇa. This prohibition of a Śūdra is for the sake of praising the appointment of Kṣatriyas and Vaiśyas. The following also is said with that very subject in view:
+</details>

@@ -56,6 +56,11 @@ See Comparative notes for [Verse 3.234].
 शौचादीनां प्रशंसावचनं विध्यर्थम् । अपरे तु सत्यम् । परे तु सत्यम् अक्रोधम् अत्वराम् इति ।
 </details>
 
+<details><summary>भारुचिः (En - GPT 6.2 Sol.)</summary>
+
+The praise of purity and the other qualities serves the purpose of an injunction. Others read “truth”; others read “truth, freedom from anger and absence of haste.”
+</details>
+
 <details><summary>सर्वज्ञानारायणः (मन्वर्थनिबन्धः)</summary>
 
 उक्तस्यप्रपञ्चःत्रीणीति । प्रशंसन्ति अङ्गतया प्रशस्तानीति वदन्ति शौचं शुचित्वं कर्तृभोक्तृद्रव्याणाम् ।

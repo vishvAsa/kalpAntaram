@@ -77,3 +77,8 @@ property, he shall report it to the King; and if he makes good his claim, he sha
 
 यथा धनमात्रया दण्डितो ऽवसादं न गच्छेद्, विनयं [च] ग्राह्येत तावतीम् अर्थमात्रां दापयेत् । पुरुषविशेषापेक्षया च दण्डविकल्प आश्रयितव्यः ॥ ८.३६ ॥
 </details>
+
+<details><summary>भारुचिः (En - GPT 6.2 Sol.)</summary>
+
+He should cause him to pay such an amount that the man, when fined, does not come to ruin owing to the quantity of wealth [taken], and yet is made to learn discipline. And the option concerning the penalty should be adopted in view of the particular person.
+</details>

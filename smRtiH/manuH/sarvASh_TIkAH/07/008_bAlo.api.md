@@ -52,3 +52,8 @@ See Comparative notes for [Verse 7.3](http://www.wisdomlib.org/hinduism/book/man
 
 शक्नोति ह्य् अयं बालो ऽप्य् अमात्यादिभिर् अकार्यकारिणो निवर्तयितुम् ॥ ७.८ ॥
 </details>
+
+<details><summary>भारुचिः (En - GPT 6.2 Sol.)</summary>
+
+For even a boy is able through his ministers and the rest to restrain those who do acts which ought not to be done.
+</details>

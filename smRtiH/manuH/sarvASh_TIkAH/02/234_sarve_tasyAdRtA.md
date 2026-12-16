@@ -60,6 +60,11 @@ This verse is quoted in *Parāśaramādhava* (Ācāra, p. 336) along with verse 
 अन्यक्रिया नैष्फल्याभिधानम् इदं विधिस्तुत्यर्थम् उपदेशसामर्थाद् इत्य् उक्तम् । तथा च ।
 </details>
 
+<details><summary>भारुचिः (En - GPT 6.2 Sol.)</summary>
+
+The statement that other acts are fruitless is intended to praise the injunction, as has been said, because of the force of the instructions prescribing those acts. Accordingly:
+</details>
+
 <details><summary>सर्वज्ञानारायणः (मन्वर्थनिबन्धः)</summary>
 
 सर्वेधर्मा यागाद्याः । आदृताः आदरेण कृताः । अफला अल्पफलाः ।

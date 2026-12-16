@@ -86,6 +86,29 @@ Not satisfied with all this, Nandana remarks that the two verses are not meant t
 **मनाह्तम्** इति । अहङ्कारात् पूर्वं महदाख्यं तत्त्वं आत्मन उत्पन्नत्वाद् उद्धृतवान् । यान्य् उक्तानि तानि च सत्त्वरजस्तमआख्यगुणत्रययुक्तानि । तथा शब्दस्पर्शरसरूपगन्धानां विज्ञानजनकानि **शनैः **वेदान्तोक्तक्रमेण श्रोत्रत्वक्चक्षुर्जिह्वानासिकाख्यानि बुद्धीन्दियाणि । **च**शब्दात् पायूपस्थहस्तपादवागाख्यानि च कर्मेन्द्रियाणि इन्द्रियत्वाद् **विषयाणां ग्रहीतॄणि **इत्य् उक्तेः विषयसृष्टिर् अप्य् अर्थाद् उक्तैव ॥ १.१५ ॥
 </details>
 
+<details><summary>भारुचिः (En - GPT 6.2 Sol.)</summary>
+
+Its cause has been stated; “he brought forth” is to be understood here also [reading reconstructed from the variant given in the transcript]. The word ātman is a synonym for a principle or entity, or mahat is called ātman because it serves the purpose of the self [uncertain wording]. Similarly the body is called puruṣa because it serves the purpose of the person.
+
+सर्वाणि त्रिगुणानि च ।
+
+—And all those possessing the three guṇas—
+
+The tanmātras are meant. As he says:
+
+विषयाणां ग्रहीतॄणि शनैः
+
+—Those which apprehend the objects, gradually—
+
+The meaning is in the order recognised by the logicians.
+
+पञ्चेन्द्रियाणि च ॥ १.१५ ॥
+
+—And the five sense faculties.
+
+The five faculties characterised by cognition, together with the mind [the source says “together with the mind” without further enumeration]. The word “and” means that the organs of action are also included.
+</details>
+
 <details><summary>सर्वज्ञानारायणः (मन्वर्थनिबन्धः)</summary>
 
 महान्तमेवेति । महान्तंच मनोनाम तत्त्वमात्मानमात्मनोजीवस्यावच्छेदकत्वादद्यपदेशः । सर्वाणि मनोऽहंकारधर्मेण त्रिगुणानि गुणत्रयात्मकानि । प्रकृतानि पञ्चेन्द्रियाणि च शनैः क्रमेणोद्बबर्ह विषयग्रहणव्यापाराणि च तानि ।

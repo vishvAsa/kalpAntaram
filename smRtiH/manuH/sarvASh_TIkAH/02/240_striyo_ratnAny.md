@@ -58,3 +58,8 @@ This verse occurs in *Devalasmṛti* also (quoted in
 
 एवं प्रकरणार्थोपसंहारः प्रकृतार्थशेषतया । यथेमे प्रत्यक्षफलत्वाद् असदाश्रया अपि सन्त उपादीयन्ते, एवं विद्याप्य् अदृष्टार्थतयार्थवादो ऽयम् (?) । न हेतुः । अत्र च विषादिः न वृत्तिप्रयोजनाद् दृष्टार्थो गृह्यते । धर्मे स्त्र्यादिभिर् दृष्टार्थैर् अनयोः समानाधिकरण्यात् । रत्नशब्दः च **स्त्रीविद्याधर्मशौचसुभाषितशिल्पानां** पुरुषार्थसाधनविद्यापेक्षया स्तुत्यर्थो लोकवद् विज्ञेयः । अधुना ब्राह्मणाभ्याम् आत्मेच्छया ब्रह्मचारिणो विद्याध्ययने प्राप्ते इदं नियमार्थम् आपत्कालगुणविधानं (?) प्रदृश्यते (प्रस्तूयत्?) ।
 </details>
+
+<details><summary>भारुचिः (En - GPT 6.2 Sol.)</summary>
+
+This is a conclusion of the topic, supplementary to the subject under consideration. Just as these things, because their fruit is directly perceptible, are taken even when their source is not good, so too is knowledge whose purpose is unseen. This is an explanatory illustration, not an independent reason [uncertain]. Poison and the other things are not here taken as having an observable purpose merely as a means of subsistence. For dharma and knowledge are mentioned in the same grammatical relation as women and the others, which have observable purposes. The word “jewel,” applied to women, knowledge, dharma, purity, good sayings and crafts, is to be understood, as in ordinary life, as a commendation in relation to knowledge that is a means to the human end. Now, since Vedic study by a brahmacārin from the two other varṇas [besides the Brāhmaṇa] would be available according to his own wish, the following, prescribing the qualifying circumstance of a time of distress, is introduced as a restrictive rule:
+</details>

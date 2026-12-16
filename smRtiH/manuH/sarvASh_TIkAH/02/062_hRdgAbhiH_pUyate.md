@@ -103,6 +103,11 @@ teeth*.’
 **हृदयादीनाम्** अवधित्वेन निर्देशः आचमनोदकस्य परिमाणोपलक्षणार्थः । एवं चाप्राप्ताव् उदकस्य दोषान् आबध्यते (?) क्रमेण सामर्थाद् द्रष्टव्यः । **शूद्र(ः) स्पृष्टाभिर् अन्तत** इति न हस्तेन । केन तर्हि । जिह्वोष्ठेन । यस्मात् तेनैव ब्राह्मणादीनाम् आचमनोदकस्यान्तर्हृदयादिप्रवेशोक्तिसामर्थ्यात् स्वहस्तेनैवं (?) च **स्पृष्टाभिर् अन्तत** इति । वचनात् तस्यापि प्राशनम् अनुमीयते । वर्णविभागेन विहितलक्षणानां द्विजातिसामान्यो ऽयं सन्निवेशैर् अनुक्तो यतस् तदर्थम् इदम् आरभते (?) ।
 </details>
 
+<details><summary>भारुचिः (En - GPT 6.2 Sol.)</summary>
+
+The specification of the heart and the other parts as limits is for indicating the quantity of water to be sipped. Thus, if the water does not reach the prescribed limit, a defect is to be understood for each respectively, from the force of the expression [reading uncertain]. “A Śūdra by water touched at the extremity”: not touched with the hand. With what then? With the tongue and lips, for the expression concerning the water sipped by the Brāhmaṇa and others entering within, to the heart and the other places, has that force. [The words concerning his own hand are uncertain.] From the words “by water touched at the extremity,” even his partaking of the water is inferred. The arrangement common to the twice-born of the articles whose characteristics were prescribed according to the divisions of varṇa has not been stated. Therefore the following is introduced for that purpose [the transition is corrupt].
+</details>
+
 <details><summary>सर्वज्ञानारायणः (मन्वर्थनिबन्धः)</summary>
 
 हृद्गाः हृदयप्राप्ताः यावत्य आपोहृदयप्रामियोग्यास्ताभिः पीत्वा यावद्धृदयप्राप्तिस्तावत्प्रतिक्षणं गण्डूषांतरपातंमित्यर्थात्सिद्धं प्राशिताभिर्वक्त्रविवरप्रवेशमात्रेण अन्ततोमुखप्रान्तभागेनोष्ठौ न स्पृष्टाभिः संबद्धा भिरित्यर्थः ।

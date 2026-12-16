@@ -63,3 +63,8 @@ See Comparative notes for [Verse 8.79].
 
 एवं सत्यवचनार्थो ऽयम् अधुनार्थवादः प्रक्रियते ॥ ८.८० ॥
 </details>
+
+<details><summary>भारुचिः (En - GPT 6.2 Sol.)</summary>
+
+Now the following explanatory praise is introduced for the purpose of speaking the truth.
+</details>

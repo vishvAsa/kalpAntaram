@@ -115,3 +115,8 @@ The same Vedic text is referred to and prescribed for reciting—in Śāṅkhāy
 
 **स्वालक्षण्यम्** आसां व्यभिचारः । यतस् तासां व्यभिचाराकृतिम् इमां **शृणुत** ॥ ९.१९ ॥
 </details>
+
+<details><summary>भारुचिः (En - GPT 6.2 Sol.)</summary>
+
+Their distinguishing nature is transgression. Hence hear this form of their transgression.
+</details>

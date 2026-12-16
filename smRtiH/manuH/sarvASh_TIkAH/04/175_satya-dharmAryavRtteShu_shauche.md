@@ -74,6 +74,11 @@ generative organ, the stomach, the hands, the feet, speech and eyes. He shall be
 सर्वस्नातककर्मणाम् उपहारार्थ उक्तानुवादः । "न सीदन्न् अपि धर्मेण मनो ऽधर्मे निवेशयेत्" (म्ध् ४.१७१) इत्य् अत्र श्लोकोपदिष्टः "त्रिवर्ग इति तु स्थित्ः" (म्ध् २.२२४) इति यतस् तदपेक्षय्येदम् उच्यते ।
 </details>
 
+<details><summary>भारुचिः (En - GPT 6.2 Sol.)</summary>
+
+This is a restatement for bringing together all the acts of the snātaka. With reference to what was taught in the verse “even when suffering in the practice of dharma he should not set his mind upon adharma” (4.171), and since “the established view is that it is the three ends” (2.224), the following is said with reference to that.
+</details>
+
 <details><summary>सर्वज्ञानारायणः (मन्वर्थनिबन्धः)</summary>
 
 धर्मोधर्मसाधनं सत्यस्य शौचस्यच धर्मत्वेपि अभ्यर्हिततया पृथगुक्तिः । आर्याः आराद्दूरंपापेभ्योगता : तेषांवृत्तमाचारोधर्मेण भोगहेतुरपि तत्रैव शौचंवाह्याभ्यन्तरं । आरमेत् सर्वदा रतः स्यात् । धर्मेण धर्मोपदेशेन वागादिसंयतश्च स्यात् । वाक्संयमः परुषावचनादिः बाहुसंयमोऽहिंसादिः उदरसंयमः अनदनीयाभक्षणादिः ।

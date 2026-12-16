@@ -80,3 +80,8 @@ leads to another through the blood-mark, so oven shall the King trace the steps 
 
 तथा च प्रत्यक्षागमाव् उत्सृज्यानुमानप्रधानो व्यवहारगतौ स्याद् इत्य् अनुमानप्रशंसैषा । येन [न] सर्वः लोकप्रत्यक्षो योग्यो ऽर्थः न्याय्या स्तुतिः या प्रत्यक्षागमप्रत्याख्यानेन वेदितव्या । तथा च शेषशेषिभावाद् अपुनरुक्तौ पूर्वोत्तरश्लोकौ । अधुना व्यवहारेषु परमार्थावधारणार्थम् इदं द्रष्टुः प्रसंख्यानम् उच्यते ॥ ८.४४ ॥
 </details>
+
+<details><summary>भारुचिः (En - GPT 6.2 Sol.)</summary>
+
+Thus, setting aside direct perception and verbal authority, he should give primacy to inference in the course of litigation. This is praise of inference; for not every matter can appropriately be directly perceived by ordinary people [uncertain reading]. This praise is to be understood as reasonable, with the exclusion of direct perception and verbal testimony. Thus, since the earlier and later verses stand in the relation of the principal statement and its supplement, they do not constitute repetition. Now a consideration for the judge is stated for the sake of determining the actual truth in litigation.
+</details>

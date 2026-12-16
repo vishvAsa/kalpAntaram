@@ -97,3 +97,8 @@ debtor exactly as he had lent it to him. As regards interest, he shall take, in 
 
 अशीतभागः प्रथमः कल्पः प्रयुक्तस्यार्थस्य वृद्धिः ॥ ८.१३९ ॥
 </details>
+
+<details><summary>भारुचिः (En - GPT 6.2 Sol.)</summary>
+
+An eightieth share is the primary alternative for interest on wealth lent. [The interpretation of the rate follows the transmitted words.]
+</details>

@@ -59,3 +59,8 @@ See Comparative notes for [Verse 8.70].
 
 वस्त्रपाटनोल्कादहनकेशछेदनादिष्व् अप्रत्ययकारी पुरुषः क्रोधचापलप्रभवेषु । स्तेयादीनि प्रसिद्धानि । एवमादिषु न परीक्षेत साक्षिणम्, "गृहिणः पुत्रिणः" इत्य् एवमादिना लक्षणेन । अर्थसंबन्धादिभिस् तु सामर्थ्यात् परीक्ष्या एव "अनुमानेन" । प्रतिषिद्धा अपि सन्तः परीक्ष्या एव साक्षिणो ऽनुमानतः । एवं चानुमानोपदेष्(श्?)ओ ऽत्रार्थवान् भवतीत्य् उक्तः । यत्र पुनः साक्षिणां समगुणानां विप्रतिपत्तिः, तत्र —
 </details>
+
+<details><summary>भारुचिः (En - GPT 6.2 Sol.)</summary>
+
+In tearing garments, burning with a firebrand, cutting hair and the like, acts springing from anger and rashness, the person acts without deliberation. Theft and the rest are well known. In such matters he should not examine a witness by the qualifications beginning with “householders, men with sons” (8.62). But in regard to financial interests and the like, they certainly are to be examined by implication, by inference. Even prohibited witnesses must be examined by inference. Thus it has been said that the instruction on inference has a purpose here. But when there is disagreement among witnesses possessing equal qualities:
+</details>

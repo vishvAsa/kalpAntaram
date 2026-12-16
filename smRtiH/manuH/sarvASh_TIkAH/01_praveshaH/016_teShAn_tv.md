@@ -79,6 +79,11 @@ Hopkins remarks that ‘*ātmamātrā*’ stands for ‘the *spiritual* atom as 
 **षण्णाम्** इति षड्विशेषा उच्यन्ते । पञ्चतन्मात्राण्य् अहङ्कारश् चेति । एभिः सर्वम् इदं सृज्यते क्रमेण । कथम् । तन्मात्राभ्यो भूतानि, अहङ्काराद् इन्दिर्याणि । अन्ये [तु] **षण्णाम्** इत्य् अनेन मनःषष्ठानीन्द्रियाण्य् आचक्षते ।
 </details>
 
+<details><summary>भारुचिः (En - GPT 6.2 Sol.)</summary>
+
+“Of the six” denotes six particular principles, namely the five tanmātras and ahaṃkāra. Through these all this is created in succession. How? The elements arise from the tanmātras, and the sense faculties from ahaṃkāra. Others, however, understand the words “of the six” to denote the sense faculties with mind as the sixth.
+</details>
+
 <details><summary>सर्वज्ञानारायणः (मन्वर्थनिबन्धः)</summary>
 
 तेषामिति । एतस्मादीश्वरात् प्राणमनसेन्द्रियाणांमहदहंकारमनोरूपप्रकारवतश्चान्तःकरणस्येत्येवं षण्णांमहौ जसां कार्योत्पत्तावतिबलानां सूक्ष्मानवयवानिति । एवंखपुत्रादि देहस्यलिङ्गदेहभूतानात्मनः स्वप्रकाशस्य मात्रास्वंशेषु सन्निवेश्यावच्छेदकत्वेन कल्पयित्वा सर्वभूतानि प्राणिजातानि तटस्थानि ।

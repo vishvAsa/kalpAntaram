@@ -161,6 +161,11 @@ been touched by a *Caṇḍāla*, a woman lately confined, or a corpse,—he sha
 **दिवाकीर्त्यश्** चण्डालः । तथा च गौतमः- "पतितचण्डालसूतिकोदक्या" इत्येवमादि (ग्ध् १४.३०) । अन्य आहुः- "दिवाकीर्त्यस्य यत् श्मश्रकर्मणि स्पर्शनं (?) तत्रेदं स्नानं नेतरस्मिन्न् अङ्गसंस्पर्श" इति । तत् त्व् इदं स्मृत्यन्तरसामर्थ्यात् अपव्याख्यानम् (?) इत्य् अयुक्तम् (?) । मार्जारमूषिकसंवादे च वेदव्यासेन दिवाकीर्त्यश् चण्डाल उक्तो येनातः पूर्वोक्त एवार्थः ।
 </details>
 
+<details><summary>भारुचिः (En - GPT 6.2 Sol.)</summary>
+
+A Divākīrti is a Caṇḍāla. Accordingly Gautama says, पतितचण्डालसूतिकोदक्या, “one who has fallen, a Caṇḍāla, a woman who has given birth, a menstruating woman,” and so on (Gautama Dharmasūtra 14.30). Others say: the bath is prescribed where there is contact with a Divākīrti in the operation of shaving, not in the case of other bodily contact. This is an erroneous interpretation, from the purport of another Smṛti [text uncertain]. And in the dialogue of the cat and the mouse, Vedavyāsa designates a Caṇḍāla by the word Divākīrti. Hence the meaning is as previously stated.
+</details>
+
 <details><summary>सर्वज्ञानारायणः (मन्वर्थनिबन्धः)</summary>
 
 दिवाकीर्तिंचण्डालं । पतितं महापातकनं । सूतिकां स्त्रियं दशाहमध्ये । तत्स्पृष्टिनं दिवाकीर्त्यादीनांपञ्चानामन्यतमस्यस्प्रष्टारम् ।

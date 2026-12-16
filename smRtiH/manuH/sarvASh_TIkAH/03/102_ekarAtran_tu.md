@@ -90,6 +90,11 @@ that person who comes to one’s house, whose family or name is not known,—who
 इदम् अतिथीनां निर्वचनम् एकाहोरात्रप्रतिवासिनो ब्राह्मणस्येयं नियमस्मृतिर् वेदितव्या । एवं च सति द्वितीयादिष्व् अहःस्व् अनुवृत्तिम् अकुर्वतो यथोक्तप्रत्यवायाभावः । अनुवृत्तेन तु सत्याम् अयम् अभ्युदयो यथा प्रदर्शितः स्याद् इत्य् एवमर्थम् इदं तन्निर्वचनम् उक्तम् ।
 </details>
 
+<details><summary>भारुचिः (En - GPT 6.2 Sol.)</summary>
+
+This is the explanation of the name of guests. This restrictive Smṛti should be understood in relation to a Brāhmaṇa who stays for one day and night. Thus when a man does not continue the observance on the second and subsequent days, the stated fault does not arise. If he continues the observance, however, there is the prosperity that has been described. It is for this purpose that the explanation of the term has been given.
+</details>
+
 <details><summary>सर्वज्ञानारायणः (मन्वर्थनिबन्धः)</summary>
 
 ( २ ) सर्वज्ञानारायणः । तन्नाम द्वितीयदिनवासे तस्य नातिथित्वमित्यर्थः । अनित्यंस्थितैत्यत्रार्थेऽतिथिपदंनिपात्यतैत्यर्थः ।

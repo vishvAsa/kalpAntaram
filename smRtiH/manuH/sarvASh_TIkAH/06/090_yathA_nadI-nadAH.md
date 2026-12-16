@@ -66,6 +66,11 @@ place in the ocean, even so men of all orders find protection with Householders.
 यथा च गौतमः- "ऐकाश्रम्यं त्व् आचार्याः" इत्य् एवमादि । त्रयो ऽपि चैते, आश्रमाणां विकल्पाद् अस्मिन् पक्षे वेदस्मृतिशास्त्राविरोधेन यथाधिकारं व्याख्येयाः । एकान्तग्रहणस् त्व् आचार्यः शास्त्रविरोधाद् विज्ञेयः ॥ ६.९० ॥
 </details>
 
+<details><summary>भारुचिः (En - GPT 6.2 Sol.)</summary>
+
+And as Gautama says, ऐकाश्रम्यं त्व् आचार्याः, “But the teachers hold that there is one stage of life,” and so forth. These three, under this interpretation, since there is an option among the stages, should be explained according to eligibility without conflicting with the Vedic and Smṛti treatises. But the insistence on one alone by the teacher is to be understood [as limited] because of conflict with the treatise.
+</details>
+
 <details><summary>सर्वज्ञानारायणः (मन्वर्थनिबन्धः)</summary>
 
 हेत्वन्तरमाह यथेति । संस्थितिमवस्थानं ब्रह्मचर्यपूर्वकत्वादाश्रमन्तराणां तस्यच गृहस्थाश्रयणनियतत्वात् अतोविश्वस्याश्रयणीयत्वादपि श्रेष्ठैत्यर्थः ।

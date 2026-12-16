@@ -89,3 +89,8 @@ See Comparative notes for [Verse 8.79](http://www.wisdomlib.org/hinduism/book/ma
 
 > **तांश् च देवाः प्रपश्यन्ति स्वश् चैवान्तरपूरुषः  ॥ ८.८५ ॥**
 </details>
+
+<details><summary>भारुचिः (En - GPT 6.2 Sol.)</summary>
+
+From the context, those who speak falsely are called evildoers here. By implication, however, the expression includes everyone who commits a transgression. Those gods are stated as follows:
+</details>

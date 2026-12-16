@@ -69,6 +69,11 @@ the only two means of livelihood.’
 अनापदि वर्तते नानृतादीन् अप्रसिद्धाण् स्वयम् एव श्लोकद्वयेन व्याकरोति ।
 </details>
 
+<details><summary>भारुचिः (En - GPT 6.2 Sol.)</summary>
+
+The qualification “in the absence of distress” continues. He himself explains the unfamiliar terms ṛta and the rest in two verses.
+</details>
+
 <details><summary>सर्वज्ञानारायणः (मन्वर्थनिबन्धः)</summary>
 
 ऋतामृताभ्यामित्येतेनामृतेन वेत्यर्थः । सत्यानृताभ्यांतद्वयोप रोल्ल्क्षितेन वाणिज्येनेत्यर्थः ।

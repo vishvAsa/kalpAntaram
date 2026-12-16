@@ -64,3 +64,8 @@ See Comparative notes for [Verse 8.382].
 
 अवचनाद् अन्यस्य शूद्रायां गुप्तायाम् अयम् एव दण्डः स्याद् ब्राह्मणस्य ॥ ८.३८२ ॥
 </details>
+
+<details><summary>भारुचिः (En - GPT 6.2 Sol.)</summary>
+
+Because no other punishment is stated, this very punishment would apply to a Brahmin in the case of a guarded Śūdra woman.
+</details>

@@ -64,3 +64,8 @@ See Comparative notes for [Verse 8.193].
 
 ससाक्षिके सति निक्षेपे सा[क्षिणाम् ग्राम्यादीनाम् एव] प्रमाणं स्याद् अर्थसंख्यापरिमाणे ॥ ८.१९३ ॥
 </details>
+
+<details><summary>भारुचिः (En - GPT 6.2 Sol.)</summary>
+
+Where a deposit is made in the presence of witnesses, the authority regarding the number and quantity of the wealth belongs to the witnesses themselves, the villagers and others [reading restored].
+</details>

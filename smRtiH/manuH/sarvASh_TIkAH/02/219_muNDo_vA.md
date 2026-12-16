@@ -78,6 +78,17 @@ shaven or all in braids.’
 ग्रामसुखात् सङ्गो लौकिको वा तत्र वसन्तो ब्रह्मचारिणः । सूर्यो नास्तं यायाद् वारण्ये तस्योदयम् अस्तम् अयं च सम्भावयेद् इत्य् एवं तर्हि नियमगौरवार्थम् उपदिश्यते, अवक्तव्यम् अपि सद् यथाग्नीन्धनभैक्षचरणे । अन्यथेदं नियमव्यतिक्रमानुकथनम् असति प्रोजने नार्थकत्वं(?) प्राप्नोति । तथा **[१०१]** चायं प्रायश्चित्तोपदेशः । अप्रकरणे ऽपि तत्प्रयत्नगौरवप्रदर्शनार्थो न स्वार्थः ।
 </details>
 
+<details><summary>भारुचिः (En - GPT 6.2 Sol.)</summary>
+
+These are duties of the brahmacārin lasting as long as that condition continues, not duties peculiar to the act of upanayana.
+
+नैनं ग्रामे ऽभिनिम्लोचत् सूर्यो नाभ्युदियात् क्वचित् ॥ २.२१९ ॥
+
+The sun should never set on him in the village, nor rise on him there.
+
+For the brahmacārin residing there, there is attachment arising from the comforts of the village or association with worldly activity [uncertain]. Let the sun rise and set on him in the forest, and let him attend to its rising and setting. Thus the instruction is given to indicate the gravity of the rule, even though it might not need to be stated, as in the case of tending the fire and going for alms. Otherwise the statement about transgression of the rule would be without a purpose. Hence the following instruction about expiation, though outside the section on expiation, is intended to show the seriousness of the requisite effort, not to serve an independent purpose:
+</details>
+
 <details><summary>सर्वज्ञानारायणः (मन्वर्थनिबन्धः)</summary>
 
 मुण्डःमुण्डितसर्वकेशः । जटिलोजटीकृतसर्वकेशः । शिखाजटः शिखामात्रंजटीकृतमन्यन्मुण्डितमित्यर्थः । एवंब्रह्मचारिणं अभिमुखीकृत्यग्रामे न निम्लोचेदस्तमियात् सन्ध्यार्थमरण्यंगतएवास्मिन्नस्तमियादित्यर्थः । एवंनाभ्युदियादित्यपि ।

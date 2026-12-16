@@ -49,3 +49,8 @@ See Comparative notes for [Verse 10.6].
 
 उत्तरविवक्षार्थम् एषां पुनर्ग्रहणम् । तद् इदम् उच्यते ॥ १०.२६ ॥
 </details>
+
+<details><summary>भारुचिः (En - GPT 6.2 Sol.)</summary>
+
+These are mentioned again with the intention of stating what follows. That is now said.
+</details>

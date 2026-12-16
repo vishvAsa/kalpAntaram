@@ -39,3 +39,8 @@ This verse is intended to attract the attention of the Vedic scholar, and to aro
 
 श्रोतॄन् उत्तरप्रकरणार्थश्रवणायाभिमुखीकरोत्य् आदरेण ॥ १२.१०७ ॥
 </details>
+
+<details><summary>भारुचिः (En - GPT 6.2 Sol.)</summary>
+
+With care he directs the attention of the listeners toward hearing the subject of the following section.
+</details>

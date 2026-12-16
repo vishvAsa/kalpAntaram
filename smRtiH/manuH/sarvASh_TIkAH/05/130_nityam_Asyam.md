@@ -113,6 +113,11 @@ by the wind; women, old persons and children are never impure.’
 भार्यायाः सह भोजनप्रतिषेधात्, "स्त्रियश् च रतिसंसर्गे" इत्य् एतस्माच् च स्मृत्यन्तरे दर्शनाद् इति सभोगविषयतास्य गम्यते, नान्यत्र । <u>केचित्</u> तु नित्यग्रहण[णाद्?]भोजने ऽप्य् अनुज्ञानं मन्यन्ते । तद् अयुक्तं स्त्रीसहभोजनप्रतिषेधात् तदुच्छिष्टभोजने प्रायश्चित्तस्मरणाच् चेति । सर्ववर्णस्त्रीविषयश् चायम् उपदेशः । स्त्रीशूद्रोच्छिष्टभोजनम् इति तुल्यत्वाद् अस्योच्छिष्टप्रतिषेधस्य तत्र शूद्रग्रहणेन **[२४४]** शूद्राया अपि गृहीतत्वात् । जातिनिर्देशत्वेन स्त्रीग्रहणम् आर्यस्त्रीग्रहणार्थं विज्ञेयम् । एवं सत्य् आर्यायाश् च प्रति विरोधविशेषो नास्त्य् अतः सर्वे विषयत्वात् प्रतिषेधस्यानुज्ञातेनापि सर्वविषयेण भवितुं युक्तः । यतश् चैतद् एवम् अतः ।
 </details>
 
+<details><summary>भारुचिः (En - GPT 6.2 Sol.)</summary>
+
+Because of the prohibition of eating together with one's wife, and because in another Smṛti the statement स्त्रियश् च रतिसंसर्गे, “women in sexual intimacy,” is observed, this is understood to concern the domain of sexual enjoyment, not elsewhere. Some, on the basis of the word “always,” regard the permission as applying to eating too. That is inappropriate because of the prohibition of eating together with women, and because expiation is prescribed for eating their leavings. And this teaching concerns women of all varṇas. Since the prohibition of their leavings is stated in the same manner, “eating the leavings of women and Śūdras,” a Śūdra woman is already included by the mention of the Śūdra; by the species-designating term “woman,” women of the Ārya varṇas are understood. And thus with regard to an Ārya woman there is no particular distinction in the conflict [reading uncertain]. Since the prohibition has a universal domain, the permission also appropriately has a universal domain. And since this is so:
+</details>
+
 <details><summary>सर्वज्ञानारायणः (मन्वर्थनिबन्धः)</summary>
 
 आस्यं रतिकाले चुम्बनादौ । फलस्य पातने पातनार्थं चञ्च्वा वृन्ताघाते नतु फलघातेपि । प्रस्रवे प्रस्रवार्थंस्तनोच्छिष्टायां । मृगग्रहणे दन्तैरुच्छिष्टीकृत्य जीवतोग्रहणे ।

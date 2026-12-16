@@ -117,3 +117,8 @@ kingdom, that sin, becoming magnified, destroys the very roots of the King.’
 
 उभयानुग्रहाद् युक्तं राज्ञां त्रिदिवगमनं रक्षताम् । अतः संरक्षणीयधर्मापक्षम् अपि चैतद् युक्तम् । एवं चावश्यं रक्षणीयाः । वृत्तिसंरक्षणाच् च । न चासति फलसंबन्धे इयती स्तुतिर् उपलभ्यते । शास्त्रलक्षणत्वाच् च धर्माधर्मयोर् उत्पत्तिवत् फलारम्भो ऽपि फलाच् छ्रद्दधनीयः । यतश् चैतद् एवम् अतः ॥ ९.२५३ ॥
 </details>
+
+<details><summary>भारुचिः (En - GPT 6.2 Sol.)</summary>
+
+Owing to benefit to both, the going to heaven of kings who protect is fitting. Hence this is fitting also with regard to the dharma of those to be protected. Thus they are necessarily to be protected, and also because of the protection of their livelihood. And such praise is not found in the absence of connection with a fruit. Because dharma and adharma have the śāstra as their defining characteristic, the commencement of the teaching of their fruit, like that of their origination, is also to be believed, on account of the fruit. And since this is so—
+</details>

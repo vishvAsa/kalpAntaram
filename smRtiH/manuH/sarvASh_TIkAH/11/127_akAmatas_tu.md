@@ -55,3 +55,8 @@ See Comparative notes for [Verse 11.126].
 
 अर्थाच् चेदं वित्तवतः प्रायश्चित्तम् उपदिश्यते । पूर्वं चावित्तस्य तपः । वक्ष्यति च दानं तस्य [च] तपसा विकल्पं "दानेन वधनिर्णेकं सर्पादीनाम् अश्क्नुवन्" इत्य् एवमादि । **अकामत** इत्य् अयं च प्रमादस्तुत्यर्थो ऽर्थवादः । यस्मान् न ह्य् अकामतो गरीयः प्रायश्चित्तम् उपपद्यत इत्य् उक्तं पुरस्तात् । एवं तावत् संभवद्वित्तस्य प्रायश्चित्तम् इदम् अन्यद् । दरिद्रस्य पूर्वोक्तम् अनूद्यते वैकल्पिकम् एतस्य ॥ ११.१२६ ॥
 </details>
+
+<details><summary>भारुचिः (En - GPT 6.2 Sol.)</summary>
+
+And by implication this expiation is taught for one possessing wealth, the preceding austerity for one without wealth. And he will state giving and its option with austerity, in “Unable to effect the purification for killing snakes and the like by giving,” and the like. And “unintentionally” is an explanatory statement for praise of inadvertence, because it was stated previously that a heavier expiation is not appropriate for an unintentional act. Thus this is first another expiation for one having wealth. That previously stated for the poor is restated as an alternative to it.
+</details>

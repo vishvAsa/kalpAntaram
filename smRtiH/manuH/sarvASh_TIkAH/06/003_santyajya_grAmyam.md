@@ -81,6 +81,11 @@ wearing matted locks and skins, performing Agnihotra and Baths, worshipping gods
 नायं विशेषणविकल्पः । किन् तर्हि भार्याया आसाम् अर्थापेक्षो व्यवस्थित विकल्पो ऽयम् ।
 </details>
 
+<details><summary>भारुचिः (En - GPT 6.2 Sol.)</summary>
+
+This is not an unrestricted alternative between qualifications. Rather, it is a regulated alternative dependent upon the circumstances and capacity of the wife [read bhāryāyāḥ sāmarthyāpekṣaḥ from the corrupt text].
+</details>
+
 <details><summary>सर्वज्ञानारायणः (मन्वर्थनिबन्धः)</summary>
 
 ग्राम्यंसर्वंपरिच्छदं गोभूहिरण्यादि । भार्यांनिक्षिप्येति भार्यासंभवे ।

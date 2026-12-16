@@ -44,3 +44,8 @@ trees, even so does the fire of the Veda destroy one’s guilt caused by one's d
 
 एतस्मात् कारणात्,
 </details>
+
+<details><summary>भारुचिः (En - GPT 6.2 Sol.)</summary>
+
+For this reason:
+</details>

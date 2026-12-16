@@ -76,3 +76,8 @@ on him who steals more than 10 *kumbhas* of grain; when the quantity is less, he
 
 ताडने ऽपि वधः प्रयुज्यते । इह तु यदि ब्राह्मणादिषु प्रस्परे च धान्यापहरणे इदम्; हीनवर्णश् च स्याद् अयम् अपहर्ता, ततो [दोष]महत्त्वात् तस्य न नैर्गुण्याद् विधिर् मारणे द्रष्टव्यः । अन्यत्र तु कल्पना स्वयम् एवोह्या । दशानां चार्वाग् **एकादशगुणो** दण्डो, न **वधः** ॥ ८.३१९ ॥
 </details>
+
+<details><summary>भारुचिः (En - GPT 6.2 Sol.)</summary>
+
+The term vadha is also used of beating. Here, if this refers to the taking of grain among Brahmins and the like from one another, and the taker is of a lower varṇa, then because of the gravity of his offence, rather than absence of good qualities, the rule should be understood as referring to killing. [The reading is damaged.] In other cases the application should be inferred by oneself. For less than ten the fine is elevenfold, not corporal punishment.
+</details>

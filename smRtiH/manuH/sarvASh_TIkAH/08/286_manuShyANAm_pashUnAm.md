@@ -90,3 +90,8 @@ piercing the eye, and for making a man unable to move, or speak or eat, the midd
 
 एवं च सत्य् अयं पूर्वस्य हिंसादण्दस्य विशेषार्थो विज्ञेयः । कथम् । "त्वग्भेदक" इति हि यो दण्डविधिर् उक्तः, तस्यापराधानुरूपेणोनाधिकता प्राङ्विवाकेन कल्पनीयेत्य् एवमर्थः श्लोकः ॥ ८.२८५ ॥
 </details>
+
+<details><summary>भारुचिः (En - GPT 6.2 Sol.)</summary>
+
+Thus this is to be understood as specifying a particular in the previous punishment for injury. How? The punishment prescribed by “one who breaks the skin” (8.283) is to be made lesser or greater by the presiding judge in accordance with the offence. That is the meaning of the verse.
+</details>

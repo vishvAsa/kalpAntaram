@@ -50,3 +50,8 @@ See Comparative notes for [Verse 1.75].
 
 तथा च सति-
 </details>
+
+<details><summary>भारुचिः (En - GPT 6.2 Sol.)</summary>
+
+And thus—
+</details>

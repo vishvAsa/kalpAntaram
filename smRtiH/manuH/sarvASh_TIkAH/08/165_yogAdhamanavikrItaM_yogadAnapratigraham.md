@@ -174,3 +174,8 @@ and legitimate titles...... A document executed by fraud, or by force, does not.
 
 **योगाधमनं** नाम लोकयात्रायां यन् न स्फुटम् उच्यते । "त्वं तावत् अनेन कार्यं कुरु, अहं पुनर् अनेन कार्यं करिष्यामि" इति । विक्रयो ऽप्य् एवंलक्षणः । **योगदानं** च यद् यात्रोत्सवव्यपदेशेन सोपधं दीयते ऽधमर्णादिभिर् उत्तमर्णप्रभृतीनाम् । अमुमूर्षुश् चानपत्यो ज्ञातिभ्यो बिभ्यन् नैराश्याद् ददाति, एवमादिना योगेन । दानप्र[ति]ग्रहयोर् विशेषः- दानं मैत्र्या प्रतिग्रहो धर्मेण । **यत्र चाप्य् उपधिं पश्येद्** दानप्रतिग्रहगतम् अन्यगतं वा **तत् सर्वं विनिवर्तयेत्**, राजा व्यावहारान् पश्यन् अनयत्र वा । ऋणसंबन्धाच् चेदम् अन्यम् अपरं तद्गतम् एवोच्यते ॥ ८.१६४ ॥
 </details>
+
+<details><summary>भारुचिः (En - GPT 6.2 Sol.)</summary>
+
+A fraudulent pledge is one that in the ordinary course of the world is not made explicit: “For the present, do your business with this; later I will do my business with this.” A sale of this sort is of the same character. A fraudulent gift is that which is deceitfully given by debtors and others to creditors and the rest under the pretext of a journey, festival or the like. One who is about to die and has no offspring gives out of despair, fearing his relatives, by a device of this sort. The difference between giving and receiving a gift is that giving is out of friendship and acceptance is according to dharma. Wherever he perceives deception, in giving or accepting a gift or in something else, the king should annul it all, whether examining judicial affairs or otherwise. And in connection with debt, the following additional matter pertaining to it is stated.
+</details>

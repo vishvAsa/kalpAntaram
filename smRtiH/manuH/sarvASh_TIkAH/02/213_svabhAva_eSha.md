@@ -69,6 +69,11 @@ wise men do not become too much. attached to women.’
 तत्प्रयत्नपूर्वकव्यापारो विन्यस्य संयतात्मनो व्यभिचारो मा भूद् इत्य् अयम् उपदेशः । येन कारेणेन ।
 </details>
 
+<details><summary>भारुचिः (En - GPT 6.2 Sol.)</summary>
+
+The instruction is given so that, restraining himself by deliberate effort in his actions, he may not deviate from his conduct. For the reason that:
+</details>
+
 <details><summary>सर्वज्ञानारायणः (मन्वर्थनिबन्धः)</summary>
 
 दोषस्फुटयतिस्वभावैति । स्वभावएषस्त्रीणामनिच्छन्तीनामपि दर्शनेन रागेण दुष्यन्तीति नराणांदूषणंपुरुषेषु दोषापादकत्वंनारीणांस्वभावः । न प्रमाद्यन्ति तदनीक्षणादौ कार्येणाप्रमत्ताभवन्ति ।

@@ -107,6 +107,11 @@ the principal has been doubled, or the stipulated period has expired, in the cas
 आधिसादृश्येनोपनिधेर् अपि समानविधित्वाद् अत्रोपदेशः । न चाधेः कालसंरोधे ऽपि निसर्गविक्रयौ स्त इति कृत्वा तस्माद् आधात्रा तन्मोक्षणे यतितव्यम् । कालात्ययेन हि तौ जलाग्निचोरादिभिर् विनाशं गच्छेयाताम् । अथ वा दशवर्षभोगेन । तथा च वक्ष्यति "यति किंचिद् दशवर्षाणि" इति । अथाध्युपनिध्योः को विशेषः । आधिर् हिरण्यभोग्यः; प्रीतिभोग्य उपनिधिः । तथा च वक्ष्यति "निक्षिप्तस्य धनस्याइवं प्रीत्योपनिहितस्य च" इति ॥ ८.१४४ ॥
 </details>
 
+<details><summary>भारुचिः (En - GPT 6.2 Sol.)</summary>
+
+Because, by similarity to the pledge, a deposit for use is subject to the same rule, it is mentioned here. Even through lapse of time, a pledge is not subject to alienation or sale. Therefore the person pledging it should make an effort to redeem it. For through lapse of time both may perish through water, fire, thieves and the like. Or [the danger concerns] enjoyment for ten years; he will say, “whatever for ten years” (8.146). Now what is the difference between a pledge and a deposit for use? A pledge is enjoyed on account of gold; a deposit for use is enjoyed out of friendship. Accordingly he will say, निक्षिप्तस्य धनस्याइवं प्रीत्योपनिहितस्य च, “of wealth deposited and of that entrusted out of friendship.”
+</details>
+
 <details><summary>मानवार्यभाष्यम्</summary>
 
 पदा०-(आचारं) आचार्य्य (प्रवक्तारं) वेद का व्याख्यान करने वाला (च) और (पितरं, मातरं, गुरुम्) पिता, माता, गुरु (ब्राह्मणान्, गाः, च, सर्वान्, एव, तपस्विनः) ब्राह्मण, गौ और निश्चयकरके सम्पूर्ण तपस्वी (न, हिंस्याद्) इनको दुखित न करे ॥

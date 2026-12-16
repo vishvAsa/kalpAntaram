@@ -149,6 +149,11 @@ truthful in speech, steady, expert, kind to all beings, orthodox, devoted to the
 इत्य् उक्तं सञ्ज्ञोपदेशप्रयोजनम् ।
 </details>
 
+<details><summary>भारुचिः (En - GPT 6.2 Sol.)</summary>
+
+“Together with Kalpa and the secret teaching” has the purpose of providing the means for the practice of ritual and the knowledge of the Self. Alternatively, the mention of Kalpa serves to indicate all the auxiliaries; and the mention of the secret teaching serves to indicate knowledge of the meaning of the Veda. Thus, because he gives the text and knowledge of its meaning, the ācārya is superior to all teachers. The prescribing of the designation ācārya [the words concerning a Kṣatriya and childhood are corrupt] serves to facilitate usage. Thus he will say, “उपाध्यायाद्दशाचार्यः” — “An ācārya is ten times [weightier] than an upādhyāya” (2.145), and so on. By this the designations upādhyāya and the others are explained [as to their purpose].
+</details>
+
 <details><summary>सर्वज्ञानारायणः (मन्वर्थनिबन्धः)</summary>
 
 संकल्पमित्येकदेशेन षडङ्गोपलक्षणम् । सरहस्यं अत्यन्तगुह्यतदर्थव्याख्यासहितं न तूपनिषद्भागोरहस्यंवेदपदादेव तल्लाभात् ।

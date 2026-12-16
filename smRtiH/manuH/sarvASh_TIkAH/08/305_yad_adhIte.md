@@ -75,3 +75,8 @@ See Comparative notes for [Verse 8.304].
 
 सर्वक्रियानिदर्शनार्थत्वाच् चासां निर्दिष्टाभ्यो नेतराः परिसंख्यायेरन् । वेदस्मृतिशास्त्रन्यायविरोधाश् च मा भूवन्न् इति । अत एतं यथाश्रुतपरिकल्पनां परित्यज्य, **धर्मषड्भाग**ग्रहणं प्रनाडिकयार्थवादो नियमधर्मापेक्षः भवति, गुणवत्पुरुषसंरक्षणापेक्षो वा, तद् अपेक्षम् एतद् धर्मषड्भागग्रहणं प्रनाडिकयार्थवादार्थम् । न तु वृत्तिपरिक्रीतत्वाद् राज्ञो निर्बीजम् इदं प्ररोचनार्थमात्रार्थं भवितुम् अर्हति, असति धर्मसंभन्ध इति । इतश् च धर्मषड्भागग्रहणं राज्ञः प्रजासंरक्षणापेक्षम् ॥ ८.३०४ ॥
 </details>
+
+<details><summary>भारुचिः (En - GPT 6.2 Sol.)</summary>
+
+Because these are illustrative of all acts, the other acts should not be excluded through the enumeration of these. And lest there be conflict with the Veda, Smṛti, treatise and reason, abandoning the literal supposition, the taking of a sixth share of dharma is an explanatory passage indirectly referring to the dharma of the restriction [i.e. the king's proper duty], or with reference to the protection of men possessing good qualities. With reference to that, the taking of a sixth share of dharma is indirectly for explanatory praise. But it cannot appropriately be a statement without basis, for encouragement alone, on the ground that the king has been paid by his livelihood, when there is no association with dharma. And for the following reason the king's taking of a sixth share of dharma is dependent upon the protection of subjects.
+</details>

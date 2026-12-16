@@ -67,6 +67,11 @@ orbit—the mendicant firm in Yoga and one killed in the battle-front.’
 तत्सन्नियोगे यजमानवद् अस्याशौचं यज्ञस्थितस्येति ।
 </details>
 
+<details><summary>भारुचिः (En - GPT 6.2 Sol.)</summary>
+
+When he is so appointed, his impurity is [not operative], as in the case of a sacrificer engaged in a sacrifice.
+</details>
+
 <details><summary>सर्वज्ञानारायणः (मन्वर्थनिबन्धः)</summary>
 
 उद्यतैःशस्त्रैरिति कूटशस्त्रादिघातव्यवच्छेदः । आहवे नृपतिकर्तृके युद्धे क्षत्रधर्मेणापराङ्मुखत्वादिन हतस्य यज्ञः । पितृयज्ञोऽस्थिसंचयनदशाहपिण्डादिसहितः सद्यः सन्तिष्ठते समापनीयस्तदाशौचं च सद्यैत्यर्थः ।

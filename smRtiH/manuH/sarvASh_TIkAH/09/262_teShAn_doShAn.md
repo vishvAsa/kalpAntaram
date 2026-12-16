@@ -43,3 +43,8 @@ See Comparative notes for [Verse 9.261].
 
 कस्य पुनर् हेतोस् तत्र दण्डानुष्ठानं राज्ञः शिष्यते। येन,
 </details>
+
+<details><summary>भारुचिः (En - GPT 6.2 Sol.)</summary>
+
+For what reason, then, is the infliction of punishment by the king taught here? Because—
+</details>

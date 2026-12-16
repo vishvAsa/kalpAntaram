@@ -76,6 +76,11 @@ who is late... falls into hell.’
 निमन्त्रिते भोक्ष्य इति प्रतिज्ञाय यो न भुङ्क्ते सो ऽस्यातिक्रमः ।
 </details>
 
+<details><summary>भारुचिः (En - GPT 6.2 Sol.)</summary>
+
+Transgression is committed by one who, after being invited and promising to eat, does not eat.
+</details>
+
 <details><summary>राघवानन्दः (मन्वर्थचन्द्रिका)</summary>
 
 अतआह केतितैति । केतितोनिमन्त्रितः । अतिक्रामन् मैथुनादिनिषिद्धाचरणेन निमन्त्रणंस्वीकृत्य परित्यजन्वेति केतितैत्युपलक्षणंनिमन्त्रयितुः । केतनंकारयित्वातुयोतिपातयतेद्विजः । ब्रह्महत्यामवाप्नोति

@@ -59,3 +59,8 @@ together through affection, and arrange a second partition, the right of primoge
 
 संसृष्टानां यो ज्येष्ठः नासौ ज्येष्टांशं गृह्णीयात् । यत्र तु ज्येष्ठः सह ज्येष्ठांशेन संसृज्यते तत्र पुनर् अस्य ज्य्ष्ठांश उद्ध्रियते ॥ ९.२१० ॥
 </details>
+
+<details><summary>भारुचिः (En - GPT 6.2 Sol.)</summary>
+
+The eldest of those reunited should not take the eldest's share. But where the eldest reunites with his preferential share, his preferential share is again taken out.
+</details>

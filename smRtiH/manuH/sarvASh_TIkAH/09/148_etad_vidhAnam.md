@@ -73,3 +73,8 @@ See Comparative notes for [Verse 9.145].
 
 वक्ष्यमाणप्रकरणौपन्यासिकः श्लोकः ॥ ९.१४८ ॥
 </details>
+
+<details><summary>भारुचिः (En - GPT 6.2 Sol.)</summary>
+
+The verse introduces the subject about to be stated.
+</details>

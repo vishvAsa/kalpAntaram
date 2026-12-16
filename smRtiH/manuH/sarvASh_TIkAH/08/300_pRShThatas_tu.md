@@ -64,3 +64,8 @@ See Comparative notes for [Verse 8.299].
 
 इत्य् अयं नियमस्य व्यतिक्रमे ताडयितुं विज्ञेयः । न चावश्यताडनम् एतेषाम् अपराधिनां पुत्रादीनाम्, नियमार्थत्वाद् उपदेशस्य । **प्राप्तः स्याच् चोरकिल्बिषम्** इत्य् अयं नियमव्यतिक्रमे निन्दार्थवादो निवृत्त्यर्थः । एवं च सत्य् **अतो ऽन्यथा** ताडने नियमातिक्रममात्रम्, न तु चोरवद् दण्ड्यः । धिग्दण्डवाग्दण्डमात्रं वा, तत्र तत्सामान्यात् ॥ ८.२९९ ॥
 </details>
+
+<details><summary>भारुचिः (En - GPT 6.2 Sol.)</summary>
+
+This half-verse serves to restrict the place to be struck. Thus the rule is to be understood for the person striking when he transgresses it. And there is no necessity to strike these sons and the rest who have committed an offence, because the instruction has the purpose of a restriction. “He incurs the guilt of a thief” is an explanatory passage of condemnation in transgression of the restriction, for the sake of abstention. Thus, when striking otherwise than this, there is only transgression of the rule; he is not liable to punishment like a thief. Or there is merely punishment by reproach and words, owing to similarity in that case.
+</details>

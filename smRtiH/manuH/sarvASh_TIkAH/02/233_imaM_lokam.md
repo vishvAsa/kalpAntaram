@@ -68,6 +68,11 @@ be Śiva.’
 एवं च श्रद्दधानस्य (?) ।
 </details>
 
+<details><summary>भारुचिः (En - GPT 6.2 Sol.)</summary>
+
+And thus for one who has faith [uncertain]:
+</details>
+
 <details><summary>सर्वज्ञानारायणः (मन्वर्थनिबन्धः)</summary>
 
 अप्रमाद्यन्नप्रमत्तः शुश्रूषमाणः । गृही गृहस्थः । अपीत्यध्याहार्यम् ।

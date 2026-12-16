@@ -96,3 +96,8 @@ expecting thy answers, thy ancestors hang in suspense, as to whether they shall 
 
 अधुना साक्षिणां सत्यवचनार्थो योगो ऽत ऊर्ध्वं वर्तिष्यते । प्राङ्विवाको ब्राह्मणो राजाधिकृतो विडान् न राजा सामर्थ्यात् । तथा च वक्ष्यति "अमात्यः प्राड्विवाको वा यत् कुर्युः कार्यं अन्यथा" इति । "क्विब्वचिप्रच्छ्यायतस्तुकटप्रुजुश्रीणां दीर्घो ऽप्रसारणं च" इत्य् अनेन । पृच्छतीति प्राट्, पृष्ट्वा विषेषेण धर्मसंकटेषु विशिष्टं वा वक्ष्यति विवाकः, प्राट् चासौ विवाकश् चेति प्राड्विवाकः । पृच्छति चासौ विविनक्ति चेति यावत् एष प्राड्विवाको धर्मज्ञो ब्राह्मणः । साक्षिणो ऽनुयुञ्जीत विधिनानेन वक्ष्यमाणेन संत्वयन्न् अपारुषम् । किं कारणम्, प्रकृतिस्थो यथा सत्यं ब्रूयात् साक्षी ॥ ८.७९ ॥
 </details>
+
+<details><summary>भारुचिः (En - GPT 6.2 Sol.)</summary>
+
+Now hereafter the procedure for inducing the witnesses to speak the truth will proceed. The presiding judge (*prāḍvivāka*) is the learned Brāhmaṇa appointed by the king, not the king, by implication. Accordingly he will state, अमात्यः प्राड्विवाको वा यत् कुर्युः कार्यम् अन्यथा, “whatever case the minister or presiding judge should decide wrongly.” By the grammatical rule क्विब्वचिप्रच्छ्यायतस्तुकटप्रुजुश्रीणां दीर्घो ऽप्रसारणं च [the transmitted wording of the grammatical citation is uncertain], one who asks is *prāṭ*; having asked, one who speaks particularly in difficult questions of dharma, or who distinguishes, is *vivāka*. He is both *prāṭ* and *vivāka*: *prāḍvivāka*. In short, he asks and discriminates. This is the presiding judge, a Brāhmaṇa who knows dharma. He should question the witnesses according to this procedure about to be stated, conciliating them, without harshness. For what reason? So that a witness, remaining in his natural condition, should speak the truth.
+</details>

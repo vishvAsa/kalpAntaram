@@ -56,6 +56,11 @@ method of receiving them, he falls along with the giver.’
 **धर्म्यो विधिर्** यज्ञार्थत्वम् । धनस्य एतद् विज्ञाय द्रव्यदेवताम् वा "वरुणायाश्वं रुद्राय गाम्" इत्य् एवम् आरभ्य **द्रव्याणां** देवताभिहिता शास्त्रान्तरे । **प्रतिग्रहम्** अन्तं वा सामान्यं विनष्टं वा । "**अवसीदन्न् अपि क्षुदा**" इत्य् अर्थवादो ऽयं प्रतिग्रहविधिस्तुत्यर्थः । एवं च क्षुधावसादे अबुद्ध्यापि गृह्यमाणो (?) न प्रत्यवायाय । एतद् अपि शब्दात् । तद् इदानीं प्रतिग्रहद्रव्यं दर्शयति ।
 </details>
 
+<details><summary>भारुचिः (En - GPT 6.2 Sol.)</summary>
+
+The rule of dharma is that the wealth is for sacrifice. Having understood this, or the deity of the object—“a horse to Varuṇa, a cow to Rudra,” and so on, the deities of the objects have been stated in another treatise. Or [one should know] the general rule concerning acceptance and its fault [reading uncertain]. “Even when suffering from hunger” is an explanatory statement intended to praise the rule of accepting gifts. Thus, when suffering from hunger, taking a gift even without knowledge does not produce a fault, also from the word “even.” Now he shows the objects of gifts.
+</details>
+
 <details><summary>सर्वज्ञानारायणः (मन्वर्थनिबन्धः)</summary>
 
 द्रव्याणांप्रतिग्रहे धर्म्यविधिं द्रव्यदेवताज्ञानमन्त्रपाठादिकम् ।

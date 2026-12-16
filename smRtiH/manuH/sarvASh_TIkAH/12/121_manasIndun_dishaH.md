@@ -71,3 +71,8 @@ All meditation shall be carried on in this manner.—121
 
 एवं सर्वत्राध्यात्मादिषु व्यवस्थितेषु भिन्नासु देवतास्व् अभिन्नम् ॥ १२.१२१ ॥
 </details>
+
+<details><summary>भारुचिः (En - GPT 6.2 Sol.)</summary>
+
+Thus everywhere, in the distinct deities established in the spheres of the individual self and so forth, one should perceive that which is undifferentiated.
+</details>

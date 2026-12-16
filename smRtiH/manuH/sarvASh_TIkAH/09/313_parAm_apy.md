@@ -73,3 +73,8 @@ never take a Brāhmaṇa’s property; he shall always protect it.... Even thoug
 
 अभिचाराभिशापाभ्याम् । तथा च तत्प्रतापं दर्शयति ॥ ९.३१३ ॥
 </details>
+
+<details><summary>भारुचिः (En - GPT 6.2 Sol.)</summary>
+
+By acts of sorcery and curses. And he shows their power.
+</details>

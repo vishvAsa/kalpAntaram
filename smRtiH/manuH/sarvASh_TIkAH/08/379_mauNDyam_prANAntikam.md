@@ -97,3 +97,8 @@ following punishments have been ordained: shaving of the head, banishment from t
 
 सर्वत्र प्राणान्तिकेषु ब्राह्मणस्य मौण्ड्यं कर्तव्यम् । मुण्डयित्वा च **समग्रधनो ऽक्षतो** राष्ट्राद् बहिः कर्तव्यः । एवं सर्वाङ्गच्छेदनेषु ब्राह्मणस्य मुण्डनविवासने एव कार्ये । स्मृत्यन्तरे चाविशेषेण स्मर्यते- "न शारीरो ब्राःमणदण्डः" इति ॥ ८.३७८ ॥
 </details>
+
+<details><summary>भारुचिः (En - GPT 6.2 Sol.)</summary>
+
+In all cases of capital punishment, the head of a Brahmin should be shaved. After shaving him, he is to be put outside the kingdom unharmed, with his entire wealth. Likewise in all cases of mutilation, shaving and banishment alone are to be carried out in the case of a Brahmin. And in another Smṛti it is remembered without qualification, न शारीरो ब्राह्मणदण्डः (there is no corporal punishment of a Brahmin).
+</details>

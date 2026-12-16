@@ -52,3 +52,8 @@ The second half of this verse is quoted in *Mitākṣarā* (3.307) as referring 
 
 **अब्दार्धं** षण्मासात् "इन्द्रम् इद्गाथिन्दो बृहद्" इत्य् एतत् **सप्तकं जपेद्** अविसेषात् सर्वस्मिन्न् एनसि । **अप्रशस्तं तु कृत्वाप्सु** मैथुनं मासं न्भैक्षाहारस् तिष्ठेत् ॥ ११.२५२ ॥
 </details>
+
+<details><summary>भारुचिः (En - GPT 6.2 Sol.)</summary>
+
+For half a year, that is, six months, he should recite the seven verses beginning इन्द्रम् इद् गाथिनो बृहद् (“The singers [praise] Indra with the Bṛhat”), for any sin, because no distinction is stated. Having done an improper act in water, namely sexual intercourse, he should remain for a month subsisting on alms.
+</details>

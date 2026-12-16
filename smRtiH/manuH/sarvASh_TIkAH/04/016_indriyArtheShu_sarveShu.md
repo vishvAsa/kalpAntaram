@@ -72,6 +72,11 @@ conducive to the accomplishment of Dharma, for all men.’
 विषयसङ्गाख्यान् यथा तथा यापयन्तः स्थितिमात्रसन्तुष्टः स्वाध्यायपरः **[१६५]** स्याद् येन,
 </details>
 
+<details><summary>भारुचिः (En - GPT 6.2 Sol.)</summary>
+
+It is not merely attachment to the objects of the tongue and the sexual organ that is checked, but also to others, such as cold and the objects of hearing and the rest. Hence the mention of all. Even in matters not forbidden, such as intercourse with one's own wife, he should restrain excessive attachment by contemplation of the highest truth, the teaching known as knowledge of the self [the final negative is uncertain]. Why is this stated? In the following the effort is stated; how this is to be achieved [uncertain].
+</details>
+
 <details><summary>सर्वज्ञानारायणः (मन्वर्थनिबन्धः)</summary>
 
 प्रसज्येत सातिशयेन प्रवर्तेत न कामतोधर्मतस्त्वृतुगमनादौ प्रवर्तेतैव अतिप्रसक्तिंनियन्तुमशक्यांमृत्तिम् ।

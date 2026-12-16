@@ -67,6 +67,11 @@ fondled by their fathers, brothers, fathers-in-law and brothers-in-law—if thes
 **पितृभिर्** इति । पितृभ्रातृभर्तृभिः बह्वीं सम्पदम् आप्तुकामैः स्त्रियः **पूज्याः **अलङ्कर्तव्याश् च ॥ ३.५५ ॥
 </details>
 
+<details><summary>भारुचिः (En - GPT 6.2 Sol.)</summary>
+
+This is praise of the means of taking the gift for the daughter which has just been taught. Hence the property should be received without deceit, for the sake of the daughter alone. Because:
+</details>
+
 <details><summary>सर्वज्ञानारायणः (मन्वर्थनिबन्धः)</summary>
 
 अर्हणस्यकर्तव्यतांप्रपञ्चयति पितृभिरिति । कन्याव्यक्तिभेदापेक्षयाबहुवचनम् । पूज्याः सम्मानादिना ।

@@ -49,6 +49,11 @@ See Comparative notes for [Verse 3.262].
 मध्यमपिण्डप्राशनार्थः श्लोकः ।
 </details>
 
+<details><summary>भारुचिः (En - GPT 6.2 Sol.)</summary>
+
+The verse is intended to prescribe the eating of the middle ball.
+</details>
+
 <details><summary>सर्वज्ञानारायणः (मन्वर्थनिबन्धः)</summary>
 
 सात्विकं सत्वगुणसंपन्नम् ।

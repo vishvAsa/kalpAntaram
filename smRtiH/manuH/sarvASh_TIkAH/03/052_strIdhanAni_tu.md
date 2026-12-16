@@ -64,6 +64,11 @@ This verse is quoted in *Vīramitrodaya* (Saṃskāra, p. 851), which deduces fr
 तत्सम्बन्धा(द्धा?)नाम् पै दोषः स्यात् किं पुनः पितुर् इति शुल्कस्याग्रहणस्तुतिर् इयं ग्रहणनिदायै । तस्माच् च स्तुत्यर्थाद् अपि बन्धुग्रहणाद् इदं विज्ञायते बन्धिभिर् अपि न किञ्चिद् उपजीव्यम् ।
 </details>
 
+<details><summary>भारुचिः (En - GPT 6.2 Sol.)</summary>
+
+Even those related to her would incur a fault; how much more her father! This is praise of not accepting a bride-price by condemnation of accepting it. From the mention of relatives, even though its purpose is commendation, it is understood that the relatives also are not to subsist on anything belonging to her.
+</details>
+
 <details><summary>सर्वज्ञानारायणः (मन्वर्थनिबन्धः)</summary>
 
 स्त्रीधनानि स्त्रीदाननिमित्तेन प्राप्तानि धनानि । एवंनारीयानानीत्यत्रापि ।

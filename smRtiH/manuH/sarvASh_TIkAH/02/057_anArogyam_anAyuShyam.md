@@ -67,6 +67,11 @@ See Comparative notes for [Verse 2.56].
 भूर्न्ना(?) प्रतिषेधे सत्य् अशनस्य निन्दार्थवादेन गुरुत्वं प्रतीयते । **अनारोग्य**कारणत्वाद् अत्यशनम् **[५८]** **अनायुष्यम् अस्वर्ग्यं** **चापुण्य**तया । कथम् । पुण्यतानियमातिक्रमाच् छौचादिष्व् असामर्थाच् चास्य नियमत्यागेन । एवं चात्यशनसहोपदिष्टानाम् अपि प्रतिषेध्यानां निन्दार्थवादः उत्प्रेक्ष्यो ऽतिदर्शनार्थत्वाद् अस्य । इदानीं ब्रह्मचारिणां वर्णाश्रयस् तीर्थोपदेशः क्रियते ऽर्थप्राप्तेर् निवृत्त्यर्थे ।
 </details>
 
+<details><summary>भारुचिः (En - GPT 6.2 Sol.)</summary>
+
+Although a prohibition is already present, the gravity of the act of eating excessively is understood through the explanatory censure. Since excessive eating is a cause of ill health, it is also not conducive to long life or heaven and is devoid of merit. How? Because the restraint which is meritorious is transgressed, and because of his inability to observe cleanliness and the like he abandons the prescribed restraint. Thus the explanatory censure of the other prohibited acts taught together with excessive eating is also to be understood, because this statement serves to show the gravity [of the fault]. Now the portions of the hand (tīrthas) are taught in relation to the varṇas of Vedic students, for the purpose of restricting the practice which would otherwise be applicable by implication.
+</details>
+
 <details><summary>सर्वज्ञानारायणः (मन्वर्थनिबन्धः)</summary>
 
 रोगजनकत्वादनायुष्यं ततएव स्वविहितकर्माशक्तिस्तुत्वादस्वर्ग्यं अपुण्यंच अपुण्यं पापंतद्धेतुरपुण्यंलोकविद्विष्टं बह्वयमश्नातीति प्रसिद्धेर्लोकद्वेषकरत्वात् मृत्यूपरोधसंभवाच्च ।

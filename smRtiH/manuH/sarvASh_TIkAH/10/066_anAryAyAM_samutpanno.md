@@ -66,3 +66,8 @@ seq*.\]]
 
 अनार्यतो वा ब्राह्मण्यां स्रेयस्ताम् अनार्यायां शूद्रायां समुत्पन्नो ब्राह्मणात् तु **यदृच्छया** अप्य् अनूढायां किं पुनर् ऊढायाम् । यथा न गर्ह्यत्वं प्रशस्तश् च केवलशूद्रवैश्यक्षत्रियजातेभ्यो भवति, एवं ब्राह्मण्यां अप्य् अनार्याच् छूद्राज् जातस्यागर्ह्यत्वं पारशववत् प्राप्नोति, क्षेत्रप्राधान्यात्, स्रेयस्त्वं चास्य क्षत्रियावैश्यजाताभ्यां प्राप्नोति क्षेत्रसामर्थ्यात् । तथा च क्षेत्रजाताः सुता उपदिष्टाः शास्त्रत इति बीजप्राधान्याक्षेपाभिप्रायो ऽयं श्लोको वेदितव्यः । न संशयप्रश्नाख्यः । यथा न केचिद् आहुः । क्वचिद् बीजं क्वचिद् योनिर् इति बीजयोन्योः प्राधान्यानवस्थानात् संमोह इव जायत इति । एवं च सति बीजप्राधान्यप्रकरणम् अनुगृहीतं भवति । अस्योत्तरम् ॥ १०.६६ ॥
 </details>
+
+<details><summary>भारुचिः (En - GPT 6.2 Sol.)</summary>
+
+Or from a non-Ārya in a Brahmin woman superiority [would result]. One born from a Brahmin in a non-Ārya Śūdra woman by chance, even in one not married, how much more in one married: just as he is uncensured and praised compared with those born from pure Śūdra, Vaiśya and Kṣatriya men, similarly the absence of censure for the one born from a non-Ārya Śūdra in a Brahmin woman would follow, like the Pāraśava, owing to the predominance of the field. And superiority to those born from Kṣatriya and Vaiśya would be obtained for him by the force of the field. Thus sons born of the field are taught by the śāstra. This verse is to be understood as intended to object to the predominance of the seed, not as a question expressing doubt, as some say: “In one case the seed, in another the womb,” and because the predominance of seed and womb is not settled, there arises as it were bewilderment. Thus the subject of the predominance of the seed is supported. The answer is—
+</details>

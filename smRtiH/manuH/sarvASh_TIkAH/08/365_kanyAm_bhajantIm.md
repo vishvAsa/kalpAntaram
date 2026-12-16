@@ -70,3 +70,8 @@ See Comparative notes for [Verse 8.364].
 
 ऋज्वर्थः ॥ ८.३६४ ॥
 </details>
+
+<details><summary>भारुचिः (En - GPT 6.2 Sol.)</summary>
+
+The meaning is straightforward.
+</details>

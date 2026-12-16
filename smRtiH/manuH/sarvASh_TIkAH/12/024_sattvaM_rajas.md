@@ -71,6 +71,11 @@ to be the attributes of *Ātman*; when obsessed by *Rajas* and *Tamas*, it is ma
 सत्त्वादीनाम् आत्मगुणत्वं वक्ष्यति । सत्त्वं ज्ञानं तमो ऽज्ञानम् इत्य् एवमादि । ज्ञानादयस् च पुरुषधर्मा यतः सत्त्वादीनाम् आत्मगुणत्वम् उच्यते, अधिकृतधर्माधर्मापेक्षया । अपरे त्व् आहुः — सत्त्वादीनाम् अनात्मगुणानाम् अपि तद् अर्थत्वाद् आत्मगुणम् इदम् उच्यते, प्रधानं चेहात्मशब्देनोच्यते ॥ १२.२४ ॥
 </details>
 
+<details><summary>भारुचिः (En - GPT 6.2 Sol.)</summary>
+
+He will explain the character of sattva and the others as qualities of the self: “Sattva is knowledge, tamas is ignorance,” and so forth. Since knowledge and the rest are qualities of the person, sattva and the rest are called qualities of the self, with reference to the merit and demerit that are the subject. Others say that although sattva and the rest are not qualities of the self, they are called qualities of the self because they exist for its sake; here primordial matter is designated by the word self.
+</details>
+
 <details><summary>मानवार्यभाष्यम्</summary>
 
 पदा०-(अर्थानर्थौ, उभौ) अर्थ, अनर्थ दोनों को (च) तथा (केवलौ, धर्माधर्मौ) केवल धर्म, अधर्म को (बुद्ध्वा) जानकर (वर्णक्रमेण) वर्णक्रम से अर्थात् प्रथम ब्राह्मण का, फिर क्षत्रिय का, इस क्रम से (कार्यिणां, सर्वाणि, कार्याणि, पश्येत) कार्य वालों के सम्पूर्ण कार्यों को देखे ॥

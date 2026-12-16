@@ -61,3 +61,8 @@ See Comparative notes for [Verse 9.48].
 
 ओघवातग्रहणं च प्रदर्शनार्थं विज्ञेयम् । अतश् च यश् चौर्याद् बलाद् वा पारक्षेत्रवापी न तस्यास्ति भाग इति गम्यते ॥ ९.५४ ॥
 </details>
+
+<details><summary>भारुचिः (En - GPT 6.2 Sol.)</summary>
+
+The mention of flood and wind is to be understood as illustrative. Hence it is understood that one who sows in another's field by stealth or force has no share.
+</details>

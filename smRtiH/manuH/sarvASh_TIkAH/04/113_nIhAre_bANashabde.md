@@ -79,6 +79,11 @@ days of the months of Kārtika, Phālguna and Āṣāḍha.’
 **बाणो** वीणा, "बाणं वितन्वति (वादयति?)" इति प्रयोगदर्शनाच् छास्त्रान्तरे ऽपि चान्यातोद्यसाहचर्याद् **बाणो** विणा । भेरीमृदङ्गगर्त्तार्त्तशब्देष्व् (??) इति वचनाद् आतोद्यशब्दोपलक्षणपरं वैतद् बाणग्रहणम् । न स्वार्थम् एतत् तृचाष्टकाग्रहणम् अष्टमीनवम्यर्थम् अमावास्यादिसाहचर्यात् । एवं च सत्य् अष्टकादिष्व् अहोरात्रम् इत्य् एतद् अर्थवद् भवति ।
 </details>
 
+<details><summary>भारुचिः (En - GPT 6.2 Sol.)</summary>
+
+A bāṇa is a lute, because the expression “they stretch [or play] the bāṇa” is observed, and because of its association with other musical instruments in another treatise too. Or, from the statement concerning the sound of kettledrums, drums and [the rest of the list is corrupt], the mention of a bāṇa indicates the sound of musical instruments generally. The mention of aṣṭakā in this verse is not for its own sake alone, but for the eighth and ninth lunar days, because of its association with the new moon and the rest. Thus the statement concerning a day and night on the aṣṭakās and the rest becomes meaningful.
+</details>
+
 <details><summary>सर्वज्ञानारायणः (मन्वर्थनिबन्धः)</summary>
 
 नीहारे सर्वतोधूम्रिकावृते । बाणशब्दे बाणमोक्षशिक्षादेशाद्युत्पन्ने अमावास्यादिशब्दास्तत्तिथिकालमात्रपराः । तत्र शुक्लकृष्णप्रतिपद्दोरपि दर्शपूर्णमासमेकत्वाच्चान्द्रस्यामावास्यापौर्णमासी पदाभ्यांग्रहणम् । अष्टकाष्टमी ।

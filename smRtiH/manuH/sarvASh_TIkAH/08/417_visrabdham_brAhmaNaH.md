@@ -77,3 +77,8 @@ See Comparative notes for [Verse 8.410].
 
 दासाधिकाराद् दासः । शूद्रात् तस्मात् तत्स्वामिने । नाब्राह्मणस्य प्रतिग्रहपक्षो द्रष्टव्यो ब्राह्मणस्य स्वदासप्रतिग्रहः । अथ वेतरस्माच् छूद्राद् अदासाल् लघीयान् अयं प्रतिग्रहो विज्ञेयः । न ह्य् अकस्मात् ततः प्रशंसावर्षवचनं युक्तम् । न तु शूद्रस्येत्तंभूतस्यापि द्विजातिभिः साम्यं युक्तं कर्तुम् इति । यत एवमभिप्राय एवायं निर्देशो वेदितव्यः ॥ ८.४१५ ॥
 </details>
+
+<details><summary>भारुचिः (En - GPT 6.2 Sol.)</summary>
+
+From the governing context of slaves, a slave is meant. From that Śūdra, his master is meant [the construction is uncertain]. This is to be understood as the case of a Brahmin taking from his own slave, not as a case of receiving gifts from a non-Brahmin. Or, the receiving of a gift from that other Śūdra who is not a slave is to be understood as less serious. For it is not proper that a statement of greater praise should be made in that connection without a reason. But it is not proper to make even such a Śūdra equal to the twice-born. Thus the statement is to be understood with this intention alone.
+</details>

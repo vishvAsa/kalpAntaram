@@ -65,6 +65,11 @@ fellow-pupil has died.’
 **सब्रह्मचारी** प्रत्यासन्नो गृह्यते एकोपाध्यायतया । <u>अपरे</u> तु सब्रह्मचारिमात्र एवम् इच्छन्ति । क्षणं [क्षपणं?] प्रकरणाद् आशौचं अनध्यायः । सर्वस्यैव श्रोत्रियस्य त्रिरात्रं वक्ष्यति । अतो ऽयम् अश्रोत्रियार्थ आरम्भः प्रत्यासत्त्यपेक्षः (?) । या जन्मनि (?) सूतके एकोदकानाम् असपिण्ड्नां **त्रिरात्राच् छुद्धिः** । सपिण्डानां तु यथोक्तेन विधिना । एतच् चासपिण्डसूतकाशौचं सर्वसपिण्डसूतकपक्षे वेदितव्यम्, नान्यत्र ।
 </details>
 
+<details><summary>भारुचिः (En - GPT 6.2 Sol.)</summary>
+
+A fellow Vedic student is understood to mean one closely associated through having the same teacher. Others accept this in the case of any fellow Vedic student. Kṣapaṇa, passing a period, means impurity from the context, or abstention from recitation. He will prescribe three nights for any Śrotriya. Hence this statement concerns one who is not a Śrotriya, in dependence on closeness of relationship [reading uncertain]. On the occasion of a birth, the samānodakas who are not sapiṇḍas become pure after three nights; sapiṇḍas according to the rule already stated. And this birth impurity of non-sapiṇḍas is to be understood under the alternative in which all sapiṇḍas incur birth impurity, not under the other alternative.
+</details>
+
 <details><summary>सर्वज्ञानारायणः (मन्वर्थनिबन्धः)</summary>
 
 सब्रह्मचारिणि स्वाध्ययनसमकालंवगुरुणोपनीताध्यापिते । एकोदकाः समानोदकाः ।

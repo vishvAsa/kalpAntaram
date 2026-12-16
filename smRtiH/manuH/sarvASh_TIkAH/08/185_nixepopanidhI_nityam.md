@@ -92,3 +92,8 @@ it, in the very manner in which it was delivered; it must not be restored to the
 
 निक्षेप्तरि जीवति तत्**प्रत्यनन्तरे** पुत्रे भ्रातरि वा तदीयधनार्हे **निक्षेपोपनिधी न देयौ**, प्रार्थयमानाय । येन न प्रत्यनन्तरस्याविनाशे ऽस्ति गतिः । प्रत्यनन्तरस्य विनाशे तु निक्षेपधारी निक्षेप्त्रा याचितः किम् उत्तरं दास्यति तस्य । यतो न तस्य प्रत्यनन्तरदानं युक्तम् ॥ ८.१८४ ॥
 </details>
+
+<details><summary>भारुचिः (En - GPT 6.2 Sol.)</summary>
+
+While the depositor is alive, the deposit and deposit for use must not be delivered to his immediate successor, son or brother, who is entitled to his wealth, even if requested by him. For there is no devolution while the person preceding the successor remains alive. But if the successor perishes, what answer will the custodian give to the depositor when asked by him? Therefore delivery to his successor is not appropriate.
+</details>

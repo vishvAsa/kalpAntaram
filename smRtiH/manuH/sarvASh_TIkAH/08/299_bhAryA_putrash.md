@@ -95,3 +95,8 @@ chastised, without hurting him, either with a thin rope or with split bamboo; th
 
 दण्डप्रतिषेधर्थो ऽयम् आरम्भः, ताडनासादननियमार्थश् च ॥ ८.२९८ ॥
 </details>
+
+<details><summary>भारुचिः (En - GPT 6.2 Sol.)</summary>
+
+This undertaking is for the purpose of prohibiting [other] punishment and restricting the instrument of striking.
+</details>

@@ -57,3 +57,8 @@ See Comparative notes for [Verse 9.77].
 
 अत्रासंभोगस् त्यागः, न हि निर्वासनम् ॥ ९.७८ ॥
 </details>
+
+<details><summary>भारुचिः (En - GPT 6.2 Sol.)</summary>
+
+Here abandonment is abstention from intercourse, not banishment.
+</details>

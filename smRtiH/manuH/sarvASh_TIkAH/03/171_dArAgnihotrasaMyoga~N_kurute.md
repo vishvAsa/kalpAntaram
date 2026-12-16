@@ -140,6 +140,11 @@ marries before such brothers as are the sons of uncles or of step-mothers, or of
 अत्रागिनोत्रशब्देन आवसथो ऽपि गृह्यते सामर्थात् कर्माङ्गत्वाद् उभयोः । तथा च स्वाग्निहोत्रशब्देन ग्रहणं करिष्यते । "नैव कन्या न युवतिर् नाल्पविद्यो न बालिशः । होता स्याद् अग्निहोत्रस्य" (म्ध् ११.३६) इत्य् उभयोः सञ्ज्ञायाश् च शास्त्रेणैवार्थाभिधानम् अस्य व्यभिचारस्य निन्दार्थवादो वर्जनार्थः ।
 </details>
 
+<details><summary>भारुचिः (En - GPT 6.2 Sol.)</summary>
+
+Here the word Agnihotra includes the domestic fire also, by implication, since both are auxiliaries to rites. Thus both will be included by the word Agnihotra in the statement: नैव कन्या न युवतिर् नाल्पविद्यो न बालिशः । होता स्याद् अग्निहोत्रस्य (11.36), “Neither a maiden, a young woman, a man of little learning, nor a foolish person should be the offerer at the Agnihotra.” The treatise itself declares the meaning of both technical designations. The condemnatory explanatory statement concerning this transgression is intended to prevent it.
+</details>
+
 <details><summary>सर्वज्ञानारायणः (मन्वर्थनिबन्धः)</summary>
 
 परिवेत्रादिपदानि व्याचष्टे दारामिहोत्रेति । दारामिहोत्रयोरन्यतरस्य संयोगं संबन्धम् । स्थिते अकृते अग्निहोत्रपदं लक्षणयात्रेताग्निपरम् । आधाने च ज्येष्ठातुमतिंविना कृतेपरिवेत्ता नतदनुमत्य ।

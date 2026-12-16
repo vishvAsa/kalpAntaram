@@ -117,6 +117,11 @@ offerings; and the conclusion is that, inasmuch as no other mention of the resul
 मनुष्यत्वाधिकारलक्षणाद् द्वीपवर्षान्तरजन्मरूपा च शास्त्रसामर्थ्याद् वेदितव्या । तथा चायं ब्राह्मणकाम्यार्थवादार्थः –
 </details>
 
+<details><summary>भारुचिः (En - GPT 6.2 Sol.)</summary>
+
+This elevation is to be understood, on the authority of the treatise, as taking the form of birth in another continent or region, or in a state of eligibility characterized by human birth. The following is an explanatory passage concerning the desire of a Brāhmaṇa.
+</details>
+
 <details><summary>सर्वज्ञानारायणः (मन्वर्थनिबन्धः)</summary>
 
 तथाचवध्यस्याप्युपकारो भवेदित्याह ओषध्यैति । पशवश्छागाः । तिर्यञ्चस्ततोन्थे चतुष्पदाः । उच्छ्रितीरुत्तमजातीः ।

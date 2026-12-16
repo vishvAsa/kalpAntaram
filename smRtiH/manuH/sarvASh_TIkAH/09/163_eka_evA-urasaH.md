@@ -62,3 +62,8 @@ is the owner of the entire property.’
 
 एवं क्षेत्रजादीनाम् औरसे सति पश्चाद् उत्पन्ने वानंशत्वे प्राप्ते विधिर् अयं विकल्पार्थम् उच्यते । इतरेभ्यः क्षेत्रजादिभ्यः **प्रजीवन**मात्रं देयम् इति ॥ ९.१६३ ॥
 </details>
+
+<details><summary>भारुचिः (En - GPT 6.2 Sol.)</summary>
+
+Thus, when there is a bodily son, or when he is born subsequently, the absence of a share for field-born sons and the rest having been established, this rule is stated for the sake of an alternative: mere subsistence is to be given to the others, the field-born sons and the rest.
+</details>

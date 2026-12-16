@@ -27,6 +27,11 @@ title = "116 मार्जनं यज्ञपात्राणाम्"
 सं**मार्जनं** **पाणिना** वेदाङ्गैर् वा **यज्ञकर्म**ग्रहाणां कर्माङ्गं तद् इति गम्यते ऽतश् **चमसा**र्थं च ग्रहणीयम् । अयं **चमसादीनां** प्रायोगिकः शौचविधिः स्यात् । प्राशितृहरणानां चानुक्तानाम् एष एव विधिः । उपहतानां तक्षणं परित्यागो वा समयाचारिकः स्यात् ।
 </details>
 
+<details><summary>भारुचिः (En - GPT 6.2 Sol.)</summary>
+
+Wiping with the hand or with the means prescribed as constituents of the Veda is understood as a constituent of the sacrificial act in connection with the grahas. Hence the reference is also to be understood in connection with the cups. This rule of purification for cups and the like is for their ordinary ritual use. This very rule applies to the vessels for carrying the portions to be eaten, which are not expressly stated. For defiled ones there may be scraping or abandonment, in accordance with the established rule of conduct.
+</details>
+
 <details><summary>सर्वज्ञानारायणः (मन्वर्थनिबन्धः)</summary>
 
 शम्याकृष्णाजिनादियज्ञपात्राणां मल्लेपोपघाते यज्ञमध्ये मार्जनम् । चमसानां ग्रहा णांच ऋत्विगादिभिस्तद्गतशेषपाने क्षालनमात्रम् ।

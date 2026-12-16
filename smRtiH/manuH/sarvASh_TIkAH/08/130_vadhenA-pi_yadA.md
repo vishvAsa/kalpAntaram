@@ -83,3 +83,8 @@ See Comparative notes for [Verse 8.129].
 
 कृते ऽपि शारीरे दण्डे यदि नोपतिष्ठेतापराधात्, ततो ऽस्य वाग्दण्डादिचतुष्टयं समस्तं क्रियते, न पुनर् अपराधी कृतनिग्रह इत्य् उत्सृज्येत् व्यवस्थार्थं लोकस्य । इतरथा मात्स्यन्यायः स्यात् । धनदण्डर्थश् चायं पुनरारम्भः । वाग्दण्डदिघ्दण्डौ तु मृदुत्वात् कः प्रयच्छतीति । तथा च प्रकरणान्तरे इमम् एव क्रमं वक्षय्ति । "अङ्गुलीर् ग्रन्थिभेदस्य छेदयेन् प्रथमे ग्रहे द्वितीये हस्तचरणौ तृतीये वधम् अर्हति" ॥ ८.१३० ॥
 </details>
+
+<details><summary>भारुचिः (En - GPT 6.2 Sol.)</summary>
+
+That is, because they cannot be disciplined. Even when bodily punishment has been inflicted, if the person does not desist from offending, then the entire group of four beginning with verbal punishment is inflicted upon him. He should not let the offender go thinking he has already been punished, for the sake of order in the world. Otherwise there would be the law of the fishes. And this repeated undertaking is for the sake of the monetary penalty; for who would be concerned about inflicting verbal reproach and condemnation, owing to their mildness? Accordingly in another section he will state the very same sequence: अङ्गुलीर् ग्रन्थिभेदस्य छेदयेन् प्रथमे ग्रहे द्वितीये हस्तचरणौ तृतीये वधम् अर्हति, “At the first apprehension of a cutpurse he should cut off the fingers, at the second the hand and foot, at the third he deserves death.”
+</details>

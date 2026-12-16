@@ -69,6 +69,11 @@ This verse is quoted in *Smṛtitattva* (p. 225), which explains ‘*anupaskṛt
 हविष्याणीत्य् उक्त्वेमानि हविष्याणि निदर्शयति । **पयो**ग्रहणं सर्वपयोविकारार्थम् ।
 </details>
 
+<details><summary>भारुचिः (En - GPT 6.2 Sol.)</summary>
+
+Having spoken of suitable sacrificial foods, he specifies these foods as examples. The mention of milk serves to include all products of milk.
+</details>
+
 <details><summary>सर्वज्ञानारायणः (मन्वर्थनिबन्धः)</summary>
 
 मुन्यन्नान्यकृष्टपच्यानि श्यामाकनीवारादीनि । पयैति सविकारग्रहणात् दुग्धदधिघृतानांग्रहणम् । सोमःसोमलता अनुपस्कृतं मरीचादिना स्वादान्तरमप्रापितम् । अक्षारलवणं बिडादेः क्षारादन्यल्लवणं सामुद्रं सैन्धवंचा । प्रकृत्या स्वभावेन स्थितं । वस्त्वन्तरामिश्रितं । सर्वमेतद्धविर्हव्यम् ।

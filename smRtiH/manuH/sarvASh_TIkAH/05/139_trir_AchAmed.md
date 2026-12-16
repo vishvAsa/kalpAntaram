@@ -80,6 +80,11 @@ wipe his mouth; he shall never wipe it either with the finger-tips or with the b
 ब्रह्मचारिप्रकरणे "हृद्गाभिः पूयते विप्रः" (म्ध् २.६२) इत्येवमाद्य् उक्तम् इह **स्त्रीशूद्रा**र्थं पुनर् आरम्भः । एवं च एवोत्तरयोर् (?) उपस्पर्शनयोर् व्यवस्थितविकल्पः सदसच्छूद्रविषयो विज्ञेयः । अनेनैव सच्छूद्रप्रसङ्गेनेदम् अपरं तस्योद्यते ।
 </details>
 
+<details><summary>भारुचिः (En - GPT 6.2 Sol.)</summary>
+
+In the section on the Vedic student it was said, हृद्गाभिः पूयते विप्रः, “a Brāhmaṇa is purified by water reaching the heart” (2.62), and so forth. Here the statement is undertaken anew for women and Śūdras. And the regulated alternatives in the two latter rules of sipping water are to be understood as concerning the righteous and other Śūdras respectively [reading uncertain]. In connection with this very mention of the righteous Śūdra the following further rule for him is stated.
+</details>
+
 <details><summary>सर्वज्ञानारायणः (मन्वर्थनिबन्धः)</summary>
 
 अन्यत्र यथाकर्तव्यंतदाह त्रिराचामेदिति । आचामेत पिबेत् हृद्गाभिः पूयतैत्याद्युक्तविधिना । प्रमृज्यादङ्गुष्ठतलेन । शारीरं शरीरस्य शौचमिच्छन् । एतेन प्राणस्पर्शनशून्यमल्पप्रायत्यविषयेगृहस्थस्याचमनान्तरमस्तीतिदर्शितम् । ब्रह्मचारिणस्त्विन्द्रियादिस्पर्शवदेवाचमनमितिद्वितीयेदर्शितम् । अतएव नपौनरुक्त्यम् । यतिवनस्थयोश्चशौचवदाचमनेऽप्याधिक्यस्य युक्तत्वात् आधिक्यान्तरश्रवणाच्च ब्रह्मचारिवदेवाचमनम् । स्त्रीशूद्रमिति स्त्रीच शूद्रश्च सर्वत्र विषये सकृत्सकृत् एकदावारंपिबेत्सकृच्च मार्जयेदित्यर्थः । एतच्चानुपनीतस्यापि शूद्रतुल्यत्वात्नास्याचमनकल्प इतितु त्रिराचामेदित्यादिकल्पनिषेधपरम् ।

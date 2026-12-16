@@ -148,6 +148,20 @@ should undertake that which he likes.’
 व्यासश् चैवम् आह- "मा कर्मफलहेतुर् भूः" (भ्ग् २.४७) । अपरे तु, दृष्टप्रयोजनाभिसम्बन्धप्रतिषेधार्थम् इदम् आचक्षते, "**कामात्मता न प्रशस्ता**" इति, तेषां पुनर् उक्तदोषः । वक्ष्यति "अर्थकामेष्व् असक्तानाम्" (२.१३) इति । तस्माद् यथोक्त एवार्थः । एवं च सर्वशास्त्रक्रियासु तत्प्रतिषेधे प्राप्ते इदम् आरभ्यते- "**न चैवेहास्त्य् अकामता**" । कथं गम्यते । यद् अयम् आह "**काम्यो हि वेदाधिगमः**" वेदाध्ययनविज्ञानप्राप्तिर् वेदाधिगमः । स च प्रार्थनीयः । न ह्य् असा चेन्धवद् (?) अनित्यं न्यासवद् यदृसा(?ऽधिगन्तुं शक्यः । "**कर्मयोगश् च वैदिकः**" अग्निहोत्रादिकर्मानुष्ठानं चैवम् एव व्याख्येयम् । एवं च तत्करणाकरणयोः विभागेनाशक्यतायाम् (?) इदं निवृत्त्यर्थम् आरभ्यते ।
 </details>
 
+<details><summary>भारुचिः (En - GPT 6.2 Sol.)</summary>
+
+This verse is introduced as a general rule: whatever action is to be taught by the scripture is to be performed without desire. Being governed by desire means performing obligatory actions with the intention of enjoying their fruits [one word is corrupt]. “Is not commended” is a censure of that condition. Since it is censured, it is not to be practised. From this implication a sentence of prohibition alone is inferred. The point concerns performance with the intention of obtaining the fruit [the precise wording is uncertain]. Why? Because of the force of the scriptural instruction and because otherwise the performance of the action would cease to be obligatory. For, as with an ordinary worldly act, the performance of the action that is a means to the fruit falls only to that agent who intends to obtain the fruit, not to anyone else. Without desire for the fruit, the obligatory character of the performance of action is established. Therefore this is the sense of the general rule. Another Smṛti accordingly says:
+
+अकृत्स्नत्वात् साधनानां मौर्ख्यात् कर्तृकृतस् तथा ।  
+फलस्यानभिसम्बन्धा दषवित्रोपधिः स्मृतः ॥
+
+Because of the incompleteness of the means and because of folly on the agent's part, the fruit is not obtained; this is remembered as a defect [the final expression is corrupt].
+
+Vyāsa likewise says, “मा कर्मफलहेतुर्भूः” — “Do not make the fruit of action your motive” (Bhagavadgītā 2.47). Others explain “being governed by desire is not commended” as a prohibition of linking the action with a perceptible purpose. But their interpretation incurs the fault already stated. He will say, “अर्थकामेष्वसक्तानाम्” — “For those unattached to wealth and pleasure” (2.13). Therefore the meaning is as stated.
+
+When, on that interpretation, the prohibition would apply to all acts prescribed by the scripture, the following is introduced: “Yet there is no absence of desire here.” How is this understood? Because he says, “For the acquisition of the Veda is to be desired.” Acquisition of the Veda is the attainment of study and knowledge of the Veda. This is to be sought. It cannot be acquired accidentally, like something occurring without deliberate effort [the illustration is corrupt]. “And the practice of Vedic action,” namely the performance of Agnihotra and the like, is to be explained in the same way. Since the distinction between doing and not doing the action would thus be impossible [reading uncertain], the following is introduced to remove that difficulty.
+</details>
+
 <details><summary>सर्वज्ञानारायणः (मन्वर्थनिबन्धः)</summary>
 
 ( २ ) सर्वज्ञांनारायणः । धर्ममात्रमभिधेयतया प्रतिज्ञातमत्रावमृशति । कामात्मता रागपरता न प्रशस्ता आयत्यानामभ्युदयहेतुः कामतः कर्मणि प्रवृत्तौ पुनःपुनर्वासनानुच्छेदे संसारानुच्छेदात । न चाकामताइहलोकेस्ति । संभवत्वादुपपादयतिकाम्योहीति । वेदानामधिगमोध्ययनंकाम्यःकामविषयःकामनोपनिबद्धयजनयाजनादितात्पर्येण तत्र प्रवृत्तेरध्ययनानन्तरंकर्त्तव्योपि वैदिकोवेदप्रतिपादितःकर्मयोगःकर्मप्रयोगःकाम्यःकामनाविषयःतद्वाराध्ययनमपितथेत्यर्थः ।

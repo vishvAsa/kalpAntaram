@@ -59,6 +59,11 @@ See Comparative notes for [Verse 2.89].
 सर्वविषयं चैषाम् ।
 </details>
 
+<details><summary>भारुचिः (En - GPT 6.2 Sol.)</summary>
+
+And there is that which has all their objects for its sphere:
+</details>
+
 <details><summary>सर्वज्ञानारायणः (मन्वर्थनिबन्धः)</summary>
 
 शब्दादिज्ञानजननरुपाणि बुद्धीन्द्रियाणि उत्सर्गादिक्रियारुपाणि कर्मेन्द्रियाणि ।

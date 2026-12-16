@@ -59,6 +59,11 @@ Do. (12.243.1).—‘During the second quarter of his life, the householder shal
 ब्रह्मचर्यकालस्य विहितत्वात् "**चतुर्थम् आयुषो भागम्**" इत्य् एतद् उत्तरविवक्षार्थम् उद्दिष्टसङ्कीर्तनम् । एतेन द्वितीयभागो व्याख्यातः । "गृहे वसेद् द्विजः" इत्य् अनेन तृतीयाध्यायविहितस्य पञ्चमहायज्ञादेः कर्मणो ऽनुष्ठानम् उच्यते । तच् च पुनर् अनुष्ठानं कर्मणो वित्तसाधनं यस्माद् अर्थवृत्तिनियमशास्त्रम् इदं प्रक्रियते ।
 </details>
 
+<details><summary>भारुचिः (En - GPT 6.2 Sol.)</summary>
+
+Since the period of studentship has already been prescribed, the statement “a fourth part of his lifespan” repeats what has been specified for the sake of what is intended subsequently. By this the second part is explained. The expression “the twice-born man should live at home” signifies the performance of rites such as the five great sacrifices prescribed in the third chapter. Since the performance of that rite in turn has wealth as its means, this teaching on the regulation of livelihood is undertaken.
+</details>
+
 <details><summary>सर्वज्ञानारायणः (मन्वर्थनिबन्धः)</summary>
 
 ॐ नमोमहागणपतये नमः । चतुर्थमायुषोभागमिति । यावदायुःपुंसस्तस्य चतुर्थभागः आद्योयावत्समाप्यते तावदित्यर्थः । एतच्च षट्त्रिंशदाब्दिकाद्युक्तपक्षैः सह वैकल्पिकम् । गुराविति । ब्रह्मचर्याश्रमैत्यर्थः । द्वितीयं आद्यचतुर्थभागानन्तरचतुर्थभागम् ।

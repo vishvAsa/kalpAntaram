@@ -66,6 +66,11 @@ householders, old men, persons devoted to good acts, those learned in the Veda, 
 विद्वज्जनस्तुतिपरम् एतन् न विध्यर्थम् । तथा च कृतव्याख्यानो ऽयं श्लोकः ।
 </details>
 
+<details><summary>भारुचिः (En - GPT 6.2 Sol.)</summary>
+
+This is intended to praise a learned person, not to give an injunction [of the number one]. Thus this verse has already been explained.
+</details>
+
 <details><summary>सर्वज्ञानारायणः (मन्वर्थनिबन्धः)</summary>
 
 विद्वांसंवेदज्ञम् ।

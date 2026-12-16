@@ -65,6 +65,11 @@ a means of acquiring spiritual merit.’
 प्रसंख्यानद्यानात्मानुष्ठानस्तुतिर् इयं समत्वदर्शनस्य, न तु लिङ्गप्रतिषेधो, विहितत्वात् ।
 </details>
 
+<details><summary>भारुचिः (En - GPT 6.2 Sol.)</summary>
+
+This is praise of the practice consisting of discriminative contemplation and meditation, and of the perception of equality. It is not a prohibition of the outward sign, because that has been prescribed.
+</details>
+
 <details><summary>सर्वज्ञानारायणः (मन्वर्थनिबन्धः)</summary>
 
 भूषितोपि स्रगादिना गृहस्थोपीत्यर्थः । धर्मयोगधर्मं यत्रतत्रेति वानप्रस्थब्रह्मचर्याश्रमस्थोपि । समः सर्वत्र मैत्रीप्रवृत्तः । लिङ्गं परिव्राजकलिङ्गंदण्डकरकादि । धर्मस्य योगधर्मस्य कारणम् ।

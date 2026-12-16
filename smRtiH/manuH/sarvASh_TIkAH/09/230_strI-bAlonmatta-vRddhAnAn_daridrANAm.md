@@ -53,3 +53,8 @@ those who have committed sins and those born of inverse marriages should suffer 
 
 विकर्मस्थानाम् एतद् अपराधानुरूपतः शिफादिभिस् ताडनम् । न पातकिनाम् अपि चापलता विज्ञेया ॥ ९.२३० ॥
 </details>
+
+<details><summary>भारुचिः (En - GPT 6.2 Sol.)</summary>
+
+For those who engage in improper activities this beating with lashes and the like is according to the offence. It is not to be understood as extending to the levity of those guilty of grave sins. [The final phrase is uncertain.]
+</details>

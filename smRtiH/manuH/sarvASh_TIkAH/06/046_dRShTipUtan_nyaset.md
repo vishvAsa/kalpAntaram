@@ -60,6 +60,11 @@ he must drink water purified (by straining) with a cloth; he must utter speech p
 प्रसिद्धार्थश्लोकः ॥ ६.४६ ॥
 </details>
 
+<details><summary>भारुचिः (En - GPT 6.2 Sol.)</summary>
+
+The meaning of the verse is well known.
+</details>
+
 <details><summary>सर्वज्ञानारायणः (मन्वर्थनिबन्धः)</summary>
 
 दृष्टिपूतं दृष्ट्या पवित्रत्वेन पदंनिधानस्थानंयदाज्ञातंभवतितदेत्यर्थः क्रियाविशेषणंचै तत् । वस्त्रपूतं वस्त्रेणोत्पूयापनीतजन्तुजातम् । सत्यपूतां सत्यार्थत्वेन शुद्धां । मनःपूतं मनसा समीचीनत्वेन ज्ञातम् ।

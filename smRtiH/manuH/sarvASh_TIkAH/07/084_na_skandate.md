@@ -62,6 +62,11 @@ oblation that involves no spilling and no pain, and is not tainted by expiations
 यथा स्कन्ना आहुतिर् दोषाय पात्रभेदाच् च व्यथिता, अविज्ञातदेवता च यथा यथानश्यति । तथा च ब्राह्मणम् "अर्धा ह वा एषाहुतिर् या देवताम् अविज्ञाय हुता" । एवं च सति या आहुतेर् दोषत्रयेण निन्दा सा प्रकृतब्राह्मणदानस्तुत्यर्था । तथा चोक्तम् "वरिष्ठम् अग्निहोत्रेभ्यः" इति । अग्निहोत्रेभ्यो ऽग्निहोत्रादिभ्य इत्य् अर्थः । सर्वं नित्यकर्मोपसंग्रहार्थम् एतद् एवं विज्ञेयम् । **मुख**ग्रहणाच् चान्नदानम् इति केचिद् आहुः । तद् अयुक्तम् । "पाण्यास्यो हि द्विजः स्मृतः" (म्ध् ४.११७) इति वचनात्, सर्वप्रतिग्रहविषयम् एतद् विज्ञेयम् ॥ ७.८४ ॥
 </details>
 
+<details><summary>भारुचिः (En - GPT 6.2 Sol.)</summary>
+
+Just as an offering when spilled produces fault, when its vessel breaks it is injured, and when the deity is not known it perishes, so the Brāhmaṇa says: अर्धा ह वा एषाहुतिर् या देवताम् अविज्ञाय हुता — “Half an offering indeed is that which is offered without knowing the deity.” Thus the condemnation of the offering by these three faults is intended to praise the gift to a Brahmin under consideration. Accordingly it is said “superior to Agnihotras.” “To Agnihotras” means to Agnihotra and similar rites. It is to be understood thus in order to include all obligatory rites. Some say that because of the mention of the mouth, it concerns the gift of food. That is not appropriate, since it has been stated, पाण्यास्यो हि द्विजः स्मृतः — “For the twice-born is declared to have his hand as his mouth” (4.117). This should be understood as concerning every kind of acceptance.
+</details>
+
 <details><summary>मानवार्यभाष्यम्</summary>
 
 भाष्य-विद्वान् तथा तेजस्वी ब्राह्मण को कराया हुआ भोजन तथा दिया हुआ दान बड़े दुस्तर और अज्ञानान्धकार कुपात्र को विचारकर दान देना ही श्रेय है ॥

@@ -50,6 +50,11 @@ See Explanatory notes for [Verse 5.48].
 **समुत्पत्तिर् मांसस्य** मातापित्रोः शुक्लशोणिताभ्याम् अत्यन्ताशुचिभ्यां विज्ञाय कुक्षाव् अशुचिस्थाने **वधबन्धौ च देहिनाम्** अपि (?) क्रूतौ मांसोत्पत्त्युपायभूतौ बुद्ध्वा **निवर्तेत सर्वमांसस्य भक्षणाद्** इत्य् अर्थवादो ऽयम्, न हेतुः । इतरथाद्यविधिभक्षणम् अप्य् अस्य हेतोः समानत्वाद् विरुध्येतेति । तथा च सर्वग्रहणम् अनुगृहीतं भवत्य् अत्र । एवं च सति –
 </details>
 
+<details><summary>भारुचिः (En - GPT 6.2 Sol.)</summary>
+
+Having understood the origin of meat from the exceedingly impure semen and blood of the parents, in the impure place that is the womb, and having understood the killing and confinement of embodied beings, which are the means of obtaining meat, one should abstain from eating every kind of meat: this is an explanatory statement, not an independent reason for the injunction. Otherwise, because the reason is common to both cases, it would also conflict with eating according to the rule [reading uncertain]. And thus the mention of “every kind” here is justified. Accordingly:
+</details>
+
 <details><summary>सर्वज्ञानारायणः (मन्वर्थनिबन्धः)</summary>
 
 एवं प्रपञ्चेन मांसभक्षणे तद्भक्षणदोषोहिंसादोषश्चेतिदर्शितम् तत्र स्वयंहिंसामकृत्वा क्रीतस्य लब्धस्य वा मांसस्य भक्षणेऽपि हिंसादोषोस्तीत्याह नाकृत्वेति । क्रीतलब्धौ साक्षादहननेपि क्रेतृग्रहीतुरुद्देशेन हननादस्तिहिंसादोषैत्यर्थः ।

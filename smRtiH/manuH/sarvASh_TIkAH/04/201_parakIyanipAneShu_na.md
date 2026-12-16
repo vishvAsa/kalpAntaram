@@ -81,6 +81,11 @@ and wells built by others; the builder becomes a partaker in the merit: one shou
 निपीयते (?) ऽस्मिन्नापान इति **निपानं** पुष्करिण्यादि । तस्मिन् **परकीये न स्नायात् कदाचनेति** कदापीत्य् अर्थः । दृष्टार्थम् अप्य् आत्मनो मृजायै (?) चण्डालादिस्पृष्टो न तच्छुद्दये किं पुनर् धर्माय यो नात्र स्नातकस् तत्**कर्तुर् दोषांशेन लिपयते** । अत्रांशशब्दश् चतुर्भागवचन उत्तरत्र तृतीयश्रवणाद् इति <u>केचित्</u> । तद् <u>अयुक्तम्</u>, अर्थवादत्वाद् अस्य । एवं च सत्य् अविवक्षितम् अत्र चतुर्थांशत्वम् । प्रत्यवायस् तु शास्त्रव्यतिक्रमकारिणः प्रतीयते । अत्र दृष्टान्तं वक्ति ।
 </details>
 
+<details><summary>भारुचिः (En - GPT 6.2 Sol.)</summary>
+
+A nipāna is that in which water is drunk, a pond and the like. In that which belongs to another he should never bathe, that is, at no time. Even for a visible purpose, for the cleansing of his own body, when touched by a Caṇḍāla and the rest, he should not do it for the sake of that purification, much less for dharma. The snātaka who bathes here is stained by a portion of the fault of the person who made it. Some say the word “portion” means a fourth, from the mention of a third below. This is improper, because this is an explanatory statement. Thus a fourth part is not specifically intended here, but the fault of one who transgresses the treatise is understood. He states an example in this matter.
+</details>
+
 <details><summary>सर्वज्ञानारायणः (मन्वर्थनिबन्धः)</summary>
 
 जलंनिपीयते येषु निपानेषु पुष्करिण्यादिषु परकोष्ठेषु परेण खातेषु सर्वार्थमनुत्सृष्टेषु । अंशेन चतुर्थेन ।

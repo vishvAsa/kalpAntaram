@@ -83,6 +83,11 @@ See Comparative notes for [Verse 3.8].
 **ऋक्षनाम्नी** कृत्तिकारोहिणी । **वृक्षनाम्नी** शिंशपा क्षीरिका । **नदिनाम्नी** यमुना नर्मदा । **अन्त्यनाम्नी** ह(श?)बरिका कैवर्तिका लुब्धका । **पर्वतनाम्नी** विन्ध्या मलया । **पक्षिनाम्नी** शेय्ना कोकिला शारिका । **अहिनाम्नी** व्याला सर्पिणी । **प्रेषनाम्नी** दासी चेटी **[१०९]** किङ्करी । **भीषणनाम्नी** राक्षसी पिशाची डाकिनी ।
 </details>
 
+<details><summary>भारुचिः (En - GPT 6.2 Sol.)</summary>
+
+Names of constellations: Kṛttikā and Rohiṇī. Names of trees: Śiṃśapā and Kṣīrikā. Names of rivers: Yamunā and Narmadā. Names of those of the lowest standing: Śabarikā [conjectural reading], Kaivartikā and Lubdhakā. Names of mountains: Vindhyā and Malayā. Names of birds: Śyenā, Kokilā and Śārikā. Names of snakes: Vyālā and Sarpiṇī. Names of servants: Dāsī, Ceṭī and Kiṃkarī. Terrifying names: Rākṣasī, Piśācī and Ḍākinī.
+</details>
+
 <details><summary>सर्वज्ञानारायणः (मन्वर्थनिबन्धः)</summary>
 
 अन्त्यश्चाण्डालादिः तज्जातिनाम्नीं चाण्डालीत्यादिनाम्नीं । पर्वतनामिलांविन्ध्याहिमेत्यादिनाम्नीं । प्रेष्यनाम्नीं दासीत्यादिनाम्नीं । भीषणंनाम चामुण्डेत्यादि ।

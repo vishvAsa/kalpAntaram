@@ -69,3 +69,8 @@ become lost after betrothal, the girl shall wait for three menstrual periods and
 
 **विधानं** विधिर् विवाहो यथोक्तः, **विन्देतेति** वचनात् । इतरथा ह्य् अनूढाम् उपगच्छतः कन्यादूषणम् उपपतं स्यात् । निय्मार्थश् चैवम् आरम्भः । एतस्माद् एव च लिङ्गात् प्राग् विवाहात् वाक्प्रदानम् अस्ति, यस्मिन् निर्वृत्ते मृते भर्तरि सान्यस्मै दीयेत ॥ ९.६९ ॥
 </details>
+
+<details><summary>भारुचिः (En - GPT 6.2 Sol.)</summary>
+
+Procedure is the rule, the marriage as stated, owing to the expression “should marry.” Otherwise, for one who approaches her when unmarried, violation of a maiden would result. Thus the undertaking is for the sake of a restriction. And from this very indication there is a verbal gift prior to marriage, on the completion of which, if the husband dies, she may be given to another.
+</details>

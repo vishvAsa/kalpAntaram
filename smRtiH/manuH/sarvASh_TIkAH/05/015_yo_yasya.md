@@ -119,6 +119,11 @@ slain for the fulfilment of the sacred law.’
 यथा पुरुषादः सर्पादः वृषदंश एवम् इहापीति । अधुना तज्जातिविशेषाश्रयेण प्रतिषिद्धस्य मांसस्य भक्षणं प्रतिप्रसूयते ।
 </details>
 
+<details><summary>भारुचिः (En - GPT 6.2 Sol.)</summary>
+
+As in the case of an eater of men, an eater of snakes, or a cat, so also here. Now the eating of flesh prohibited above is permitted with reference to particular species.
+</details>
+
 <details><summary>सर्वज्ञानारायणः (मन्वर्थनिबन्धः)</summary>
 
 एतदुपपादयति योयस्येति । यस्य मां संच्छागादेः योनरोऽश्नाति सतन्मांसादैत्येवोच्यते लोकैः । यस्तु मत्स्यादः ससर्वमां सादैति । मत्स्यानांसर्वमांसाशित्वेन तद्भक्षणे सर्वमांसाशनदोषात् ।

@@ -56,3 +56,8 @@ See Comparative notes for [Verse 9.298].
 
 एवं च श्रमाद् अलसत्वाद् न कर्मारम्भान् निवर्तितव्यम् । मा माइवं गृह्णीयाद् युगानुरूपम् मया वर्तितव्यम् इति, यस्मात् ।
 </details>
+
+<details><summary>भारुचिः (En - GPT 6.2 Sol.)</summary>
+
+Thus one should not desist from undertaking activities through weariness or laziness. And he should not think, “I must act in accordance with the age,” because—
+</details>

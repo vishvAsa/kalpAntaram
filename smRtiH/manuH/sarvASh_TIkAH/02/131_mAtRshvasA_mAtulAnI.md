@@ -61,6 +61,11 @@ done of the mother’s sister, also of the wives of one’s paternal uncle.’
 "**सम्पूज्या गुरुपत्नीवत्**" इत्य् उक्ते "**समास् ता गुरुभार्यया**" इत्येतदर्थं सिद्धत्वाद् अवचनीयं सद् उच्यते ऽर्थवाचार्थं (-दार्थं?) यथा आगमतः (?) यवीयस्यो ऽपि सत्य एता ज्येष्ठानाम् तद्भर्तॄणां सम्पूज्या इत्य् उपदेशात् प्रत्युत्थायाभिवाद्याश् च । तथा च वक्ष्यति- "ज्यायस्यां च स्वसर्य् अपि" (म्ध् २.१३३) इत्य् एतस्माल् लिङ्गाद् अस्या गुरुस्त्रियो ज्यायस्त्वम् अनपेक्ष्याभिवाद्या । स्मृत्यन्तरे ऽप्य् उक्तम्- "पतिवयस्य (परिवयस्याः?) स्त्रियः" इति । ज्येष्ठस्त्रीणां तु प्रत्युत्थानं मातुलाद् इव ज्येष्ठभार्याणां तूभयं दण्डापूपिकया सिद्धम् । अथ वा हेतुर् अयम् "सम्पूज्या गुरुपत्नीवत्" इति । कस्य हेतोः । "**समास् ता गुरुभार्यया**" इति । पूजाप्रकरणे च प्रत्युत्तानाभिवादनाद् अधिकम् इदम् । अन्यासां पादोपसङ्ग्रहणं पूजाहेतुः सविशेषं अभिधीयते ।
 </details>
 
+<details><summary>भारुचिः (En - GPT 6.2 Sol.)</summary>
+
+When it has been said, “They should be honoured like the teacher's wife,” the words “They are equal to the teacher's wife” need not have been said because the meaning is already established. Yet they are said as an explanatory statement. For example, even when younger, these women who are associated with their husbands who are elders are to be honoured, and, by virtue of the prescription, one should rise and salute them [the first clause is uncertain]. Thus he will say, “ज्यायस्यां च स्वसर्यपि” — “and towards an elder sister” (2.133). By the indication furnished by this, the wives of elders are to be saluted without requiring that they themselves be older. Another Smṛti also states, “पतिवयस्य” [reading uncertain: पतिवयस्याः or परिवयस्याः] “स्त्रियः” — “women [of the relevant age relation].” As for older women, rising is established, as in the case of maternal uncles; and for the wives of elders both [rising and saluting] are established by implication. Alternatively, the statement “They are equal to the teacher's wife” is the reason for “They should be honoured like the teacher's wife.” In the section on honour, the following, which is something additional to rising and saluting, is stated specifically: grasping the feet of other women as a means of showing honour.
+</details>
+
 <details><summary>सर्वज्ञानारायणः (मन्वर्थनिबन्धः)</summary>
 
 समास्ताइति । तदाक्रोशादिना गुरुभार्याक्रोशादिदोषार्थम् ।

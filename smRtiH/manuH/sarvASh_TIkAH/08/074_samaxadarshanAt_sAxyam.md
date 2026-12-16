@@ -77,3 +77,8 @@ a respectable man, esteemed and appointed by both parties, and has come near the
 
 दर्शनश्रवणाभ्यां साक्षित्वसिद्धिः, न तु निबन्धनतः । अतो ऽन्तरेणापि निबन्धनं साक्षी स्याद् एव । एतावांस् तु साक्षिणो नियमः । निबन्धेनापि पृष्टेन सता सत्यं वक्तव्यम् इति । येन —
 </details>
+
+<details><summary>भारुचिः (En - GPT 6.2 Sol.)</summary>
+
+The status of a witness is established by seeing and hearing, not by being formally appointed. Hence even without formal appointment one may indeed be a witness. But this much is a restriction concerning the witness: even when he has been questioned by formal appointment, he must state the truth. For:
+</details>

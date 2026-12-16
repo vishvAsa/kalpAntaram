@@ -65,3 +65,8 @@ This verse is quoted in *Aparārka* (p. 674);—and in *Kṛtyakalpataru* (35b).
 
 अष्टौ श्लोकाः शूद्रशपथानुयोगार्थाः । एवम् एभिर् अनेकैर् वाक्यार्थप्रकारैः सत्यवचनार्थाः संप्[अद्यते] । यथा ब्राह्मणादिवर्णानुयोगानाम् ॥ ८.८९–९६ ॥
 </details>
+
+<details><summary>भारुचिः (En - GPT 6.2 Sol.)</summary>
+
+These eight verses serve to question a Śūdra by means of an oath. Thus, through these many kinds of sentence meaning, they serve the purpose of inducing truthful speech, just as the modes of questioning the Brāhmaṇa and other varṇas do.
+</details>

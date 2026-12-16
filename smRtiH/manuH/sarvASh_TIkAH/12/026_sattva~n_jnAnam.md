@@ -66,6 +66,11 @@ This verse is quoted in *Parāśaramādhava* (Prāyaścitta, p. 487);—and in
 सत्त्वादीनाम् इदं लक्षणं सर्वप्राणिषु ॥ १२.२६ ॥
 </details>
 
+<details><summary>भारुचिः (En - GPT 6.2 Sol.)</summary>
+
+This is the characteristic of sattva and the rest in all living beings.
+</details>
+
 <details><summary>मानवार्यभाष्यम्</summary>
 
 पदा०-(आकारैः, इङ्गितैः, गया) आकार, इशारे, गति (चेष्टया, भाषितेन, च) चेष्टा, भाषण, (नेत्रवक्त्रविकारैः,च) नेत्र

@@ -78,6 +78,11 @@ seated or lying down, or eating, or with face turned away.’
 किं तर्हि ।
 </details>
 
+<details><summary>भारुचिः (En - GPT 6.2 Sol.)</summary>
+
+How then?
+</details>
+
 <details><summary>सर्वज्ञानारायणः (मन्वर्थनिबन्धः)</summary>
 
 प्रतिश्रवणमाज्ञास्वीकारः ।

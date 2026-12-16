@@ -62,6 +62,11 @@ See Comparative notes for [Verse 10.6].
 व्यभिचारो वर्णानां प्रतिलोमस्त्रीग्रहणेन मुख्यः, अनुलोमे ऽपि मुख्यवर्णापेक्षयोच्यते । **अवेद्यावेदनं** पुनर् एतत्विलोमचारिपुनर्भुवादिस्त्रीपरिग्रहेण । स्वकर्मणां च त्यागः उपनयनसंस्कारहानिर् अधिकृता[नाम्] । एवं च सति वर्णसंकरहेतुप्रदर्शनार्थम् इदं युक्ताभिधानं परिहारार्थं चैषाम् ॥ १०.२४ ॥
 </details>
 
+<details><summary>भारुचिः (En - GPT 6.2 Sol.)</summary>
+
+Transgression by the varṇas is primarily in taking women in reverse order; even in proper order it is said with reference to the primary varṇa. Marriage to a woman who should not be married is again through taking a woman who conducts herself in reverse order, a remarried woman and the like. Abandonment of one's own duties is loss of the consecration of initiation for those entitled to it. Thus this statement is appropriate for showing the cause of mixture of varṇas and for the avoidance of these things.
+</details>
+
 <details><summary>मानवार्यभाष्यम्</summary>
 
 पदा०-(त्रिषवणं, उपस्पृशन्) त्रिकालस्नान करके (पितॄन्, देवान्, च, तर्पयेत्) देवों और पितरों का तर्पण=इनको तृप्त करे (च) और (उग्रतरं, तपः, चरन्) उग्रतर तप तपता हुआ (आत्मनः, देहं, शोषयेत्) अपने शरीर की स्थूलता को सुखा देवे ॥

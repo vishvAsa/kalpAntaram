@@ -97,6 +97,11 @@ the gods, one should make offerings to the Elementals, and also offer food on th
 अयम् इज्याङ्गप्रदर्शनार्थः श्लोकः । विहितकर्मानुष्ठानसाधनापेक्षं तु (?) । किं च, इदम् अपि तावत्,
 </details>
 
+<details><summary>भारुचिः (En - GPT 6.2 Sol.)</summary>
+
+This verse is intended to specify the constituents of the sacrifices. [The following phrase refers to dependence on the means of performing prescribed acts; its wording is uncertain.] And further, at least this also:
+</details>
+
 <details><summary>सर्वज्ञानारायणः (मन्वर्थनिबन्धः)</summary>
 
 भूतानिवलिहोमभागित्वेन देवताभूतानामपिबलिभागितया भूतपदाभिधेयत्वात् बलिकर्मणि देवतोद्देशेनकर्तव्यम् ।

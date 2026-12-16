@@ -89,6 +89,11 @@ give her away in time,—or if the husband does not approach her during her peri
 सर्वदा तत्संरक्षणम् अकुर्वन्तः कन्यादानादि च यथासंभवं वाच्या वचनीयाः स्युः । यत एतद्दोषपरिहारार्थम् एभिः ॥ ९.४ ॥
 </details>
 
+<details><summary>भारुचिः (En - GPT 6.2 Sol.)</summary>
+
+Those who do not always carry out their protection and who do not give the maiden in marriage and the like, as applicable, are blameworthy, i.e. liable to reproach. Therefore, for the sake of avoiding this fault, by these men—
+</details>
+
 <details><summary>मानवार्यभाष्यम्</summary>
 
 पदा०-(लशुनं) लहसन (गृञ्जनं) गाजर (पलाण्डुं) प्याज को अभक्ष्य हैं ॥

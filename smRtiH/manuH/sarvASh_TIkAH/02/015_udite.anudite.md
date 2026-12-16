@@ -146,6 +146,11 @@ death.’
 इति चैवमादि । तस्मान् नायं वेदाधिकारः । किं तर्हि । स्मृतेर् एव । ननु च शब्दक्रिया वा द(अ)धिपूर्वस्येन्द्रो(स्य कृ)ध्या(धा)तोर् यथोक्तविशेषणे यः स्मृताव् अयम् अध्ययनाधिकारो विरुध्यत इति समरणोपनिबन्धनार्थे ग्रन्थे एषो ऽस्हिकाहः स्यात् । यथा चास्मदादीनां (?) धर्माणाम् इति । अपरस् त्व् आह "तस्य कर्मविवेकार्थं शेषाणां चानुपूर्वशः" (म्ध् १.१०२) इति वचनाद् अस्यैव स्मृत्यध्यनाधिकारः शूद्रस्येति स इमं शास्त्रार्थम् । यथाभिहितम् एवं बोधयितव्यं कर्मविवेकार्थत्वं च शास्त्रादाव् उक्तम् (?) अत्र नाध्ययनाधिकारः । इदं तर्हि कथं "स्वं स्वं चरित्रं शिक्षेरन् पृथिव्यां सर्वमानवाः" (म्ध् २.२०) इति सर्वग्रहणम् अत्रोक्तपरिहारः (?) । अग्रस्थः कश् चायम् उपदेशेन नाध्ययनाधिकारः । तथा च "धर्मप्रवक्ता नृपतेर् न तु शूद्रः कथञ्चन" (म्ध् ८.२०) इत्य् एतद् अपि ब्राह्मणाभावे क्षत्रियवैश्यप्रतिप्रसवार्थं वक्ष्यामः । यतो नायं प्रतिषेधप्राप्तेर् लिङ्गम् उक्तं चात्र "धर्मोपदेशं दर्पेण विप्राणाम् अस्य कुर्वतः" (म्ध् ८.२७२) इत्य् एतद् अपि न शास्त्रप्राप्तेर् लिङ्गम् । किं तर्हि । अर्थप्राप्तेः । प्राप्तस्य लिङ्गं द्योतकं भवति, नाप्राप्तस्य प्रापकम् । "न शूद्राय मतिं दद्यात्" (म्ध् ४.८०) इत्य् अत्र श्लोके स्फुटीकरिष्यामः । तस्मान् नास्त्य् अत्रानुपनीतस्य स्मृत्यध्ययनाधिकारः शूद्रस्य ।
 </details>
 
+<details><summary>भारुचिः (En - GPT 6.2 Sol.)</summary>
+
+Thus, even in cases of matters taught by Śruti which conflict with one another and which could nevertheless both be performed, the purpose of the scripture is accomplished by the performance of either scriptural prescription, just as [the example about study is corrupt]. So also it should be understood in the case of Smṛti. An illustration: Gautama says, “नित्यमभोज्यं केशकीटावपन्नम्” — “Food into which hair or an insect has fallen is always unfit to be eaten.” Manu says, “मृत्प्रक्षेपाख्यसंस्कारेण भोज्यम्” — “It is fit to be eaten by the purificatory treatment consisting of the application of earth.” Thus, when authoritative statements of Smṛti of equal strength conflict, an option, that is, the performance of one or the other, is to be understood, just as in the case of the Vedic injunction to offer the oblation [last phrase uncertain].
+</details>
+
 <details><summary>सर्वज्ञानारायणः (मन्वर्थनिबन्धः)</summary>
 
 विरोधमुदाहरति उदितैति । समयाध्युषिते उदयसमीपे यज्ञोऽग्निहोत्रहोमः वैदिकी वेदरूपाश्रुतिःशब्दः एतच्छ्रुतिविरोघेउक्तं स्मृत्योरप्यन्योन्यविरोधेदृष्टव्यम् ।

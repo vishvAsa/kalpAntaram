@@ -59,6 +59,11 @@ See Comparative notes for [Verse 2.150].
 एवं च सति –
 </details>
 
+<details><summary>भारुचिः (En - GPT 6.2 Sol.)</summary>
+
+This being so:
+</details>
+
 <details><summary>सर्वज्ञानारायणः (मन्वर्थनिबन्धः)</summary>
 
 अज्ञंहीतिप्रसिद्धाभिधानादार्थ्यार्थम् ।

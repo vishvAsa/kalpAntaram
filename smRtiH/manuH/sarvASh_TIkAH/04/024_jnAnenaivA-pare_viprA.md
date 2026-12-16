@@ -77,6 +77,18 @@ See Comparative notes for [Verse 4.23].
 **ज्ञानेनेति** । **अपरे **पुनर् **विप्राः एषां** यज्ञानां विद्वान् यजते विद्वान् याजयतीत्य् एवं अवबोधंउलम् अनुष्ठानं **ज्ञानचक्षुषा ** शास्त्रेण **पश्यन्तः** विज्ञानबलाद् एतान् यज्ञान् एतद्विषयसम्यगवबोधेनैव यावज्जीवं सम्पादयन्ति । तथा च “यो ह्य् एवं द्विजान् एतत् कर्म कुरुते यो वै तद् एवं वेद” इति ब्राह्मणम् ॥ ४.२४ ॥
 </details>
 
+<details><summary>भारुचिः (En - GPT 6.2 Sol.)</summary>
+
+“Other” means those ineligible, distinct from those eligible for them. “Through those sacrifices”: those we shall mention in the next verse, always, throughout life. He states the reason: “seeing this act rooted in knowledge.” In what manner? “With the eye of knowledge.” That by which something is known is knowledge, the treatise; the suffix lyuṭ is used in the instrumental sense. That itself is the eye: with the eye of knowledge, with the treatise. Thus what is stated is that a man who knows sacrifices. Whether this is a revelation concerning eligibility or has a particular fruit as its purpose, in either case it is connected with the knowledge of revelation. Other examples are to be given similarly, such as यो वा एतद् अक्षरं गार्ग्य् अविदित्वा यजते, “Whoever, O Gārgī, sacrifices without knowing this imperishable,” and the like; यं यं क्रतुम् अधीते तेन तेन हास्य क्रतुनेष्टं भवति, “Whatever sacrifice he studies, he thereby has sacrificed with that sacrifice”; and य एवं विद्वान् स्वाध्यायम् अधीते, “He who, knowing thus, studies his Veda.” These are cited on the ground that commendation does not arise without a reason. Knowledge is also taught as though optional in “he who, knowing thus, performs this act, or he who knows thus” [uncertain subsequent reading]; and again, यद् एव विद्यया करोति श्रद्धयोपनिषदा तद् एव वीर्यवत्तरं भवति, “What one performs with knowledge, faith and the secret teaching becomes more potent.” Accordingly the venerable Vyāsa says in the Gītā:
+
+श्रेयान् द्रव्यमयाद् यज्ञाद् ज्ञानयज्ञः पर्ंतप ।  
+सर्वं कर्माखिलं पार्थ ज्ञाने परिसमाप्यते ॥
+
+The sacrifice of knowledge is superior to the sacrifice consisting of material objects, O scorcher of foes. All action in its entirety, O Pārtha, culminates in knowledge (Bhagavadgītā 4.33).
+
+Therefore what was stated is proper. This illustrates the expression “action rooted in knowledge.”
+</details>
+
 <details><summary>सर्वज्ञानारायणः (मन्वर्थनिबन्धः)</summary>
 
 ज्ञानेन धारणाध्यानसमाधानान्यतमेन ज्ञानमूलांज्ञानकारणिकांज्ञानचक्षुषावेदार्थज्ञानमयेन चक्षुषा पश्यन्तः ।

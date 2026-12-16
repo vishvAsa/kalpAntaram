@@ -86,6 +86,11 @@ must trace the thieves to the best of his power; or else, he must make good what
 अस्मिन् पाठे राज्ञानीतस्वद्रव्यः पोषयितव्यश् चोरैर् अपहृतस्याशक्यादाने । चोराहृतम् इति पाठे तु अयम् अर्थः- चोरेभ्य आहृत्य राजा न भागं तस्मात् कंचिद् उपाद[द्यात् किं तु स्व]स्थानं प्रतिपादयेत् । एवं च धर्मयशसी तेनापरित्यक्ते भवतः ॥ ८.४० ॥
 </details>
 
+<details><summary>भारुचिः (En - GPT 6.2 Sol.)</summary>
+
+On this reading, when it is impossible to obtain what the thieves have taken, the man whose property has been taken must be compensated by the king. But on the reading *corāhṛtam*, the meaning is this: having recovered it from thieves, the king should not take any share of it, but return it to its proper place. Thus dharma and fame are not abandoned by him.
+</details>
+
 <details><summary>मानवार्यभाष्यम्</summary>
 
 पदा०-(हि) क्योंकि (रजसा, अभिप्लुतां, नारीं) रज से

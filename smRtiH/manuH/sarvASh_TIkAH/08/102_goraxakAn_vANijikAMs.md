@@ -53,3 +53,8 @@ tend cattle, or live by trade, or are artisans, actors, servants or usurers.’
 
 प्रकरणाद् ब्राह्मणशपथानुयोगापवादः । "शूद्रम् एभिस् तु पातकैः" इति वचनात् । एषां गोरक्षकादीनां ब्राःमणानाम् एव सतां शूद्रशपथानुयोगः । एवं च नान्यत्र प्रयोजने शूद्रवद् आचरणम् । इतरथा प्रकरणम् उपरुध्येत ॥ ८.१०३ ॥
 </details>
+
+<details><summary>भारुचिः (En - GPT 6.2 Sol.)</summary>
+
+From the context this is an exception to questioning a Brāhmaṇa by oath. From the statement शूद्रम् एभिस् तु पातकैः, “a Śūdra by these sins,” those cattle-keepers and the rest, although Brāhmaṇas, are questioned by the oath of a Śūdra. Thus there is no treatment like a Śūdra for another purpose. Otherwise the context would be disregarded.
+</details>

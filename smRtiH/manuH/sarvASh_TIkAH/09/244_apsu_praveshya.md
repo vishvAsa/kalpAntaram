@@ -55,3 +55,8 @@ See Comparative notes for [Verse 9.243].
 
 अत्र प्रतिपत्तिविधौ कारणं वक्ति, यस्मात् ।
 </details>
+
+<details><summary>भारुचिः (En - GPT 6.2 Sol.)</summary>
+
+Here in the rule concerning its disposition he states the reason, because—
+</details>

@@ -105,3 +105,8 @@ See Comparative notes for [Verse 9.149](http://www.wisdomlib.org/hinduism/book/m
 
 ऋज्वर्थांशकल्पना । अत्रापि पूर्ववत् समविषमसंख्येषु विभागो विज्ञेयः ॥ ९.१५३ ॥
 </details>
+
+<details><summary>भारुचिः (En - GPT 6.2 Sol.)</summary>
+
+The determination of shares is straightforward. Here too, partition in the case of equal and unequal numbers is to be understood as before.
+</details>

@@ -59,6 +59,11 @@ See Comparative notes for [Verse 5.54].
 इदानीं मांसनिवृत्तिधर्माय वक्तव्येति यत् तु इदं तत्सम्बन्धेनोच्यते ।
 </details>
 
+<details><summary>भारुचिः (En - GPT 6.2 Sol.)</summary>
+
+Now, since the dharma of abstaining from meat has to be stated, this is said in connection with it.
+</details>
+
 <details><summary>सर्वज्ञानारायणः (मन्वर्थनिबन्धः)</summary>
 
 अनिष्टफलमाह मांसभक्षयितेति । अमुत्रजन्मान्तरे ।

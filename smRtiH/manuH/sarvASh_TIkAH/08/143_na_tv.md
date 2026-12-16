@@ -154,6 +154,11 @@ given for use should not be allowed to be destroyed; nor in this case should any
 भुञ्जानस्य हि प्रयोक्तुर् आधिं क्षेत्रादिकं वृद्धिर् न स्यात् । अर्थाच् चानुपकारिण्याधौ सोपकारे ऽपि च समयाद् अभुज्यमाने स्याद् वृद्धिः । न चाधेर् अभोग्यस्य कालसंरोधाद् द्विगुणीभूते ऽर्थे काले ऽधिगच्छति निसर्गो ऽस्यान्यत्राधमनम् अननुज्ञातस्य गृहीत्रा । किं तु यावद् धनं न प्रयच्छेद् द्विगुणीभूतं तावद् आधिं भुञ्जीतैव सामर्थ्याद् विज्ञायते, प्रयुक्तार्थसाधनाय । विक्रयसाधर्म्याच् चान्यत्राधमनं निसर्गो विज्ञायते । एवं विक्रयो ऽपि विज्ञेयः । तथा च सत्य् अर्थप्रयोगकाल एव प्रतिषिद्धेन प्रयोक्त्रा — ॥ ८.१४२ ॥
 </details>
 
+<details><summary>भारुचिः (En - GPT 6.2 Sol.)</summary>
+
+For there should be no interest for a lender enjoying the pledge, such as a field. And by implication there is interest when the pledge yields no benefit, or, even though it yields benefit, it is not enjoyed by agreement. Nor is there alienation of the pledge not intended for enjoyment because of the lapse of time, when the amount has doubled and the time has arrived for taking the pledge: he may not pledge it elsewhere without the permission of the recipient [i.e. the borrower who delivered it; uncertain reading]. Rather, by implication it is understood that until the doubled wealth is paid, he may enjoy the pledge for the sake of recovering the amount lent. And from its similarity to sale, alienation is understood to be pledging elsewhere. Sale is to be understood similarly. Consequently, the lender who has been prohibited from doing so at the very time the money was lent:
+</details>
+
 <details><summary>मानवार्यभाष्यम्</summary>
 
 भाष्य-पराधीनता=दूसरे के अधीन होना परम दुःख है इसलिये जहां तक होसके पराधीनता को सोच विचार कर के छोड़ देवे अर्थात् स्वतन्त्र आजीविका का भलेप्रकार प्रबन्ध करके पराधीनता का त्याग करे अन्यथा नहीं ॥

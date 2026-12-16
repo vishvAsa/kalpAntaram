@@ -81,3 +81,8 @@ See Comparative notes for [Verse 10.85].
 
 **क्षीरदधिघृत**ग्रहणम् इह सर्वक्षीरविकारप्रदर्शनार्थम् । एवं च मस्तुकिलाटादीन्य् अप्य् अविक्रेयाणि । क्षीऋआदीणां च प्राधान्यात् ग्रहणं प्रदर्शनाथं (?) युक्तम्, न तु परिसंख्यार्थम् । स्मृत्यन्तरे चोक्तम्- "क्षीरं सविकारम्" इति । रसशब्देन गुऌअम् [अपि] निषिद्धं पूर्वश्लोके तत इह गुऌअग्रहणं नित्यार्थम् । एवं चेतररसानां विकल्पेन प्रतिषेधः । अथ तु रसशब्देन गुऌओ न गृह्यते । तत एष रसानां विकल्पो नास्ति । एतेन मधु [व्याख्यातम्] ॥ १०.८८ ॥
 </details>
+
+<details><summary>भारुचिः (En - GPT 6.2 Sol.)</summary>
+
+The mention here of milk, curds and ghee is for showing all products of milk. Thus whey, solidified milk and the like too may not be sold. And it is appropriate that milk and the like are taken for illustration owing to their importance, not for exclusive enumeration. In another Smṛti it is said, “milk with its products.” Molasses too was forbidden in the preceding verse by the word flavour; thus the mention of molasses here is for making the rule absolute. Thus the prohibition of the other flavouring substances is optional. But if molasses is not taken by the word flavour, then there is no such option concerning the flavouring substances. By this honey is explained.
+</details>

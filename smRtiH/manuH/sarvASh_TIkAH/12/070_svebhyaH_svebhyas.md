@@ -39,3 +39,8 @@ If the Brāhmaṇa gives up his own means of livelihood,—such as Teaching and 
 
 "इन्द्रियाणां प्रसङ्गेन धर्मस्यासेवनेन च" इत्य् एतस्माच् छ्लोकात् प्रभृति प्रतिषिद्धसेविनाम् अकृतप्रायश्चित्तानाम् अनर्थलक्षणः कर्मफलविपाक उक्तः । इदानीं शिष्टस्याक्रियायां स्वकर्मच्युतानाम् अनर्थलक्षणः कर्मविपाकः प्रदर्शयितव्य इति । यत इदम् आरभ्यते ॥ १२.६८–७० ॥
 </details>
+
+<details><summary>भारुचिः (En - GPT 6.2 Sol.)</summary>
+
+From the verse “Through attachment to the senses and failure to practise dharma,” the harmful ripening of the fruits of acts of those practising what is forbidden and not performing expiation has been stated. Now, in the case of non-performance of what is enjoined, the harmful ripening of acts of those who have abandoned their own duties is to be shown. Therefore this is begun:
+</details>

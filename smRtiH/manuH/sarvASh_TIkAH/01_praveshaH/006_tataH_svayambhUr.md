@@ -134,6 +134,34 @@ The reader should refer to the latter portion of the *Bhāṣya* on verse 11, wh
 अथ वा पाठान्तरम् अस्मिन्न् अर्थे महाभूततद्वृत्तेनौजः (महाभूतानुवृत्तौजाः?) महाभूतानि यावद् अनुवृत्तम् ओजो यस्य सो ऽयं **महाभूतानुवृत्तौजाः** । **प्रादुर् आसीत्** । प्रादुःशब्दः प्रकाशे । प्रकाश आसीत् प्रधानप्रवर्तयितृरूपत्वेन । एवं च **तमोनुद** इत्य् उक्तं तमो ऽव्यक्तावस्थां ताम् एवं नुदन् तमोनुद इत्य् उच्यते । महदादितत्त्वाविष्करणेन यथावोचाम एवम् अयं श्लोकः ।
 </details>
 
+<details><summary>भारुचिः (En - GPT 6.2 Sol.)</summary>
+
+“Then” denotes succession, immediately after the undifferentiated state. He who comes into being by himself is self-existent; the expression denotes one who assumes an effect and a cause as he wishes [reading uncertain]. He is the ruler of the world of conscious and unconscious things, the Person who is the cause of the world, the Supreme Self, and not just any transmigrating self, because the latter is not independent. Accordingly there is a verse of the Gītā:
+
+अजो ऽपि सन्न् अव्ययात्मा भूतानाम् ईश्वरो ऽपि सन् ।  
+प्रकृतिं स्वाम् अवष्टभ्य संभवाम्य् आत्ममायया ॥ ४.६ ॥
+
+Although unborn and of imperishable nature, and although the Lord of beings, I assume my own prakṛti and come into being by my own māyā. (Bhagavadgītā 4.6)
+
+Why, again, is there a distinction between selves? From all the Upaniṣadic śāstras [it is established]. Otherwise the authoritative determination of dharma and adharma, injunction and prohibition, [would be undermined; the text is obscure]. These sources are authoritative, like the senses, because they have as their domain a particular reality as it actually exists. Thus it will be said:
+
+प्रशासितारं सर्वेषाम् अणीयांसम् अणोर् अपि ।  
+रुक्माभं स्वप्नधीगम्यं विद्यात् तं पुरुषं परम् ॥ १२.१२२ ॥
+
+One should know that supreme Person, the ruler of all, smaller even than the minute, shining like gold, attainable by the understanding in dream. (12.122)
+
+And again a verse of the Gītā:
+
+उत्तमः पुरुषस् त्व् अन्यः परमात्मेत्य् उदाहृतः ।  
+यो लोकत्रयम् आविश्य बिभर्त्य् अव्यय ईश्वरः ॥ १५.१७ ॥
+
+But the highest Person is another, declared to be the Supreme Self, the imperishable Lord who, entering the three worlds, sustains them. (Bhagavadgītā 15.17)
+
+There is also inference here. Seeing the production of effects capable of serving human ends through the assistance of the activity of an agent possessing particular knowledge, we understand that this world also, by virtue of the assistance of the activity of knowledge and effort, must itself be the effect of some Person who is not subject to transmigration. Thus even by inference there exists a Lord distinct from pradhāna and puruṣa, who is the object of the worshipper's worship as the Supreme Self [the grammatical reading is uncertain], and not merely on the authority of revelation.
+
+Thus that very Lord, whose power of dharma extends to every object [reading uncertain], though unmanifest and possessed of an inexhaustible causal power [alternative: imperishable faculties], is to be understood as having uninterrupted capacity. “Manifesting” means bringing into manifestation in the form of mahat and the other principles. “Whose power operates in the great elements and the rest” means one whose ojas, vigour or power, has entered or arisen in mahat and the other principles. Or an alternative reading with this meaning is mahābhūtānuvṛttaujāḥ, one whose power extends as far as the great elements. “Appeared”: the word prāduḥ denotes manifestation. He became manifest in the capacity of setting pradhāna into operation. Thus he is called “the dispeller of darkness,” because he dispels the unmanifest condition, bringing mahat and the other principles into manifestation, as we have stated. Such is the meaning of this verse.
+</details>
+
 <details><summary>सर्वज्ञानारायणः (मन्वर्थनिबन्धः)</summary>
 
 ततैति । स्वयंभूर्भगवान् जगज्जननोचितवीर्यवानव्यक्तः प्रत्यक्षागम्यः परमात्मा व्यञ्जयन्निदं महाभूतेन्द्रियप्रकृतिव्यक्तं कुर्वन्नेव प्रादुरासीद्यक्तोऽभवत् । जगतस्तदुपादेयस्य व्यक्तिरेव तद्व्यक्तिर्नान्येत्यर्थः । महाभूतानामादौ सृष्टेरये वृत्तौजाः प्रवृत्तबलः सृष्टौ तमोनुदोमोहापनोदकः सृष्टौ प्रलयकालिकतमोऽभिभवेन रजसः प्राबल्यात् ।

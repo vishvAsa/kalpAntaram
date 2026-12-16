@@ -55,3 +55,8 @@ See Comparative notes for [Verse 11.99].
 
 उपसंहारोपन्यासः पूर्वोत्तरप्रकरणयोः ॥ ११.१०१ ॥
 </details>
+
+<details><summary>भारुचिः (En - GPT 6.2 Sol.)</summary>
+
+A conclusion and introduction of the preceding and following sections.
+</details>

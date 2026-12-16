@@ -64,3 +64,8 @@ perform the *Kṛcchra* penance, and then complete the rest of the vows.’
 
 श्राद्धे, अन्यत्र वा ॥ ११.१५७ ॥
 </details>
+
+<details><summary>भारुचिः (En - GPT 6.2 Sol.)</summary>
+
+At a śrāddha or elsewhere.
+</details>

@@ -63,3 +63,8 @@ See Comparative notes for [Verse 10.46].
 
 हंसपथवारिपथाख्याः । एवम् ॥ १०.४७ ॥
 </details>
+
+<details><summary>भारुचिः (En - GPT 6.2 Sol.)</summary>
+
+[On the Ambaṣṭha:] The one born in reverse order from an Ambaṣṭha is understood by implication, or in an Ambaṣṭha woman in reverse order. [On the Vaidehaka:] As an attendant in charge of protecting women in the women's apartments and the like. [On the Māgadha:] The routes called the path of the swan and the water route [reading uncertain]. Similarly—
+</details>

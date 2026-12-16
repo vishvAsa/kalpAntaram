@@ -78,3 +78,8 @@ See Comparative notes for [Verse 8.267].
 
 [ब्राह्मणस्य] ब्राह्मण (?) । एवम् इतरयोर् अपि । शूद्रे ऽपि कार्यसामान्याद् एतद् एव स्यात् । एवं च द्विजातिग्रहणस्याविवक्षितत्वाद् एकजातिप्रदर्शनार्थम् अप्य् एतद् अत्र स्यात् । **अवचनीयेषु** तु वादेषु "शतं ब्राह्मणम् आक्रुष्य" इति एवमादिषु यद् यद् उक्तं तत् तद् द्विगुणं तत्र स्यात् ॥ ८.२६८ ॥
 </details>
+
+<details><summary>भारुचिः (En - GPT 6.2 Sol.)</summary>
+
+[It applies in the case] of a Brāhmaṇa against a Brāhmaṇa; likewise in the case of the other two. In the case of a Śūdra also, owing to the common nature of the matter, this very rule applies. Thus, because the mention of the twice-born is not intended restrictively, it may also indicate one having a single birth. But in the case of utterances that must not be spoken, whatever has been stated in “abusing a Brāhmaṇa, a hundred” and so forth is doubled in each instance.
+</details>

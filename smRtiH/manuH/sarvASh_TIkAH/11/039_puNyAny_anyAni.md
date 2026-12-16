@@ -58,3 +58,8 @@ It is people entertaining such notions for whose sake the present text sets fort
 
 काम्ययज्ञवक्षिणा विधिर् अयम् । नित्यानां तु कर्मणाम् अल्पदक्षिणानाम् अप्य् अनुज्ञनम् इति ॥ ११.३८ ॥
 </details>
+
+<details><summary>भारुचिः (En - GPT 6.2 Sol.)</summary>
+
+This is an injunction of the fee in sacrifices prompted by desire. But there is permission for obligatory rites even with small fees.
+</details>

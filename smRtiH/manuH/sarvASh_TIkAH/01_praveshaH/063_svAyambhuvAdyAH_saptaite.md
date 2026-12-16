@@ -76,6 +76,11 @@ But this is not right; it is only when the term ‘*antara*’ occurs along with
 संस्तुतिर् दर्शनार्थानां ह्य् अकस्मात् स्तुतिः प्रवर्तत इति कृत्वा,
 </details>
 
+<details><summary>भारुचिः (En - GPT 6.2 Sol.)</summary>
+
+“Āpuḥ”: they protected it. Thus these Manus are to be understood as possessing equal strength and advancement [uncertain reading]. The particular periods called manvantaras are designated by their names. The following is now stated to determine the measure of time in a manvantara [preceding phrase corrupt].
+</details>
+
 <details><summary>सर्वज्ञानारायणः (मन्वर्थनिबन्धः)</summary>
 
 स्वायं भुवाद्याइति । आपुर्व्याप्नुवन्श्वराचरंतत्सर्वमध्यतिष्ठन्नित्यर्थः ।

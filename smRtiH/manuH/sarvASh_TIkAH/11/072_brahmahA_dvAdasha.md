@@ -138,3 +138,8 @@ and below 12.112 in connection with 11.85 and 86.)
 
 अस्योपरिष्टाद् अत्रैव [प्र]करणे गुणविधिं वक्ष्यति- "कृतवापनो निवसेद् ग्रामान्ते गोव्रजे ऽपि वा" इत्य् एवमादि । **कृत्वा शवशिरोध्वजम्** इत्य् अत्र मुख्यं गृह्यते, गुणवृत्तेः कारणाभावात् । अवकीर्णप्रायश्चित्तगर्दभाजिनवत् शवशिरो मुख्यम् एव स्यात् । सुरापानप्रायस्चित्तवद् विचित्रा शास्त्रगतिः । न च वचनस्यातिभारो ऽस्ति । न चात्र न्यायगतिस् साध्वी शास्त्रलक्षणत्वाद् धर्माधर्मयोः ॥ ११.७१ ॥
 </details>
+
+<details><summary>भारुचिः (En - GPT 6.2 Sol.)</summary>
+
+Later, in this very section, he will state the injunction of a requisite of this: “Having shaved, he should dwell at the edge of a village or in a cattle enclosure,” and the like. Here in “having made the head of a corpse his banner,” the primary meaning is taken, because there is no reason for secondary usage. As with the hide of an ass in the expiation for a student violating celibacy, the head of a corpse should have its primary meaning. The course of the śāstra is varied, as with the expiation for drinking Surā. There is no excessive burden on the statement; nor is the course of mere reasoning appropriate here, because dharma and adharma are defined by the śāstra.
+</details>

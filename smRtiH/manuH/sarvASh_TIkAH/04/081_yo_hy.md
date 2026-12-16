@@ -49,6 +49,11 @@ See Comparative notes for [Verse 4.80].
 यदि शूद्रस्यानेन न्यायेनानुज्ञायते धर्मोपदेश एकदावस्थितेर् अस्तु नायम् अपवादो युक्तः । "**सो ऽसंवृतं नाम तमः सह तेनैव गच्छति**" इत्य् अधिकारविरोधाद् युक्तम् एतन् निन्दावचनम् । अतो ऽन्यथोपदेष्टुर् यथाधिकारं धर्मोपदेशस्तुत्यर्थः ।
 </details>
 
+<details><summary>भारुचिः (En - GPT 6.2 Sol.)</summary>
+
+If by this principle the teaching of dharma to a Śūdra is permitted under a certain condition, [one might object that] this exception is not appropriate. The censure “he goes together with him to the darkness called Asaṃvṛta” is appropriate because of contradiction with eligibility. Therefore it serves to praise teaching dharma according to eligibility, as opposed to the teacher who teaches otherwise.
+</details>
+
 <details><summary>सर्वज्ञानारायणः (मन्वर्थनिबन्धः)</summary>
 
 तमोनरकंसह तेनैव गच्छति यदि शूद्रोपि पापान्तरेण तल्लोकगामी । अन्यथा तूपदेष्टैव याति ।

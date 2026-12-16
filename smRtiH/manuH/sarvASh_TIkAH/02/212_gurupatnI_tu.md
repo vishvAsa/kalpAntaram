@@ -59,6 +59,11 @@ the teacher’s wife.’
 विशेषप्रतिषेधो ऽयम् । पूर्व उत्तरश् च **पूर्णविंशतिवर्षेण** **गुणदोषज्ञेन** नान्यदेत्य् अर्थः । अस्यार्थवादः ।
 </details>
 
+<details><summary>भारुचिः (En - GPT 6.2 Sol.)</summary>
+
+This is a specific prohibition. Both the preceding and following [rules apply appropriately]; the meaning is that it concerns one who has completed twenty years and knows merit and fault, not another time [uncertain]. The explanatory statement for this is:
+</details>
+
 <details><summary>सर्वज्ञानारायणः (मन्वर्थनिबन्धः)</summary>
 
 पूर्णविंशतिवर्षेणेति यौवनोपलक्षणमिति ज्ञापयितुमुक्तम् । गुणदोषाविति स्त्रीणांस्पर्शनाद्रागोत्पत्तिदोषं व्यवधाने तद्ब्रह्मचर्यादच्युतिगुणंजानता । पादयोरिति निषेधात्पादस्पर्शनमात्रं कार्यम् भूमावेवत्वभिवादनमिति वक्ष्यति ।

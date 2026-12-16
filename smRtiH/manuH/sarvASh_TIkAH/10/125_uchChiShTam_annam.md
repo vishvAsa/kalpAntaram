@@ -68,3 +68,8 @@ umbrellas, garments, and sitting mats; and shall eat the remnants of their food.
 
 आसनशयनास्तरणोपधानादयः । एवंविधो ऽपि च ॥ १०.१२५ ॥
 </details>
+
+<details><summary>भारुचिः (En - GPT 6.2 Sol.)</summary>
+
+[On leftover food:] This is a renewed permission of something prohibited, as was said, “He should not give advice to a Śūdra, nor leftovers.” Thus that prohibition is to be regarded as concerning a Śūdra not dependent on him; but this renewed permission concerns the Śūdra dependent on the Brahmin, by the force of the context. [On worn clothes:] Those used by the Brahmin are taken. [On inferior grain:] This teaches articles lacking the valuable portion. [On household goods:] Seats, beds, coverings, pillows and the like. And even a Śūdra of this kind—
+</details>

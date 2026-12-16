@@ -101,3 +101,8 @@ supporting men of the higher castes in times of distress.’
 
 इति ॥ १०.१२९ ॥
 </details>
+
+<details><summary>भारुचिः (En - GPT 6.2 Sol.)</summary>
+
+A Śūdra having ample wealth through other occupations such as highly profitable crafts would, particularly by giving to Brahmins of good qualities, by enticing them to receive gifts from a Śūdra, cause great Brahmins to depart from their own dharma. This, first, is not the meaning. For one performing what is taught by the śāstra incurs no fault even if there is harm to another. If there were, then there would be fault even in giving at the Navaśrāddha and the like. For he also causes harm to another who honours Brahmins of good qualities with wealth and honour. Hence this is not the meaning. Nor can the view be admitted that through pride of wealth the Śūdra would proceed to oppress Brahmins, since this would apply to all alike, the Brahmin and the others. What distinction is there in the Śūdra, because of which the accumulation of wealth is thus forbidden for him? There is then this other meaning. Not only is obligatory giving permitted for the Śūdra, but he should also perform giving which has prosperity as its purpose. Thus the prohibition “he should not accumulate wealth” has this meaning. Or it was said, “His livelihood should be arranged by them from their own household as appropriate,” and the like. Thus this teaching, “even a Śūdra who is able should not accumulate wealth,” is for a Śūdra dependent on a Brahmin. Accordingly another Smṛti: “The Ārya to whom he resorts should be maintained by him even if reduced [in circumstances]; and conversely by him; his accumulation should be for that purpose.”
+</details>

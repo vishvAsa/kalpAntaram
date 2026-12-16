@@ -60,3 +60,8 @@ the duty of the Kṣatriya).—Conquest is a means of livelihood for the Kṣatr
 
 प्रजासंरक्षणं कुर्वन् । एवं च सति सो ऽयम् उच्यते ॥ १०.११९ ॥
 </details>
+
+<details><summary>भारुचिः (En - GPT 6.2 Sol.)</summary>
+
+Performing protection of subjects. Thus this is stated.
+</details>

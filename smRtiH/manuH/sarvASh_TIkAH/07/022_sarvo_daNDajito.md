@@ -50,3 +50,8 @@ This verse is quoted in *Vīramitrodaya* (Rājanīti, p. 286), which adds the ex
 
 प्रायण **सर्वो दण्डजित** एव **लोकः**, येन **दुर्लभः** स्वभावशुद्धः, शासनानुवर्ती । तद् एतद् दण्डपातनं यद्य् अपि दुःखोत्पादनं तथापि प्रकल्प्यते शास्त्रेण, येनान्य उपायो धर्मस्थितेर् नास्तीति ॥ ७.२२ ॥
 </details>
+
+<details><summary>भारुचिः (En - GPT 6.2 Sol.)</summary>
+
+For the most part the whole world is controlled by punishment, since one naturally pure and conforming to the rules is difficult to find. Thus, although the infliction of punishment produces suffering, nevertheless it is ordained by the treatise, since there is no other means for the maintenance of dharma.
+</details>

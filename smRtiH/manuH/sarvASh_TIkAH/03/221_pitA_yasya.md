@@ -57,6 +57,11 @@ grand-father is alive, three balls shall be offered beginning with the great-gra
 इत्य् एतत् पूर्वश्लोकार्धेन समानम् ।
 </details>
 
+<details><summary>भारुचिः (En - GPT 6.2 Sol.)</summary>
+
+The prohibition of mentioning the grandfather's name here is intended to exclude the ball for him. For the deceased have eligibility for ancestral worship in the treatise, as is indicated by the statement concerning offerings to the dead. Hence one whose grandfather is alive should give only to the two deceased ancestors. Giving to a living person is not appropriate. One should not give to the fourth beyond them, because of the statement न चतुर्थं पिण्डो गच्छति, “The ball does not go to a fourth.” Hence it is to be given to two alone. This being so, we say again that one whose father is alive also should give to two alone, because the reason in his case is the same. Why? We have explained the statement that the ball does not go to a fourth; and it is to be understood that giving is to three alone, from the force of the specification of the recipients of the balls. Thus it has been said, त्रिषु पिण्डः प्रवर्तते (9.186), “The ball extends to three.”
+</details>
+
 <details><summary>सर्वज्ञानारायणः (मन्वर्थनिबन्धः)</summary>
 
 निवृत्तोमृतः । जीवेद्वापीति वाशब्दश्चार्थे कीर्तयेत् । प्रपितामहंप्रपितामहनाम कीर्तयेत् । नामकीर्तनेन श्राद्धंप्रवर्तयेदित्युक्तंभवति ।

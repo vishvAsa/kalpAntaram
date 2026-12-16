@@ -52,3 +52,8 @@ have not fulfilled their sacred duties, are unacquainted with the Veda, and subs
 
 **अव्रतानाम्** इति । सावित्रादिब्रह्मचारिव्रतरहितानां वेदाध्ययनशून्यानां ब्राह्मणजातिमात्रोपजीविनां सहस्राणाम् एकीभूतानां परिषत्त्वं नास्ति धर्मनिर्णयासामर्थ्यात् ॥ १२.११४ ॥
 </details>
+
+<details><summary>भारुचिः (En - GPT 6.2 Sol.)</summary>
+
+Now he states the fault attaching to them in order to cause them to desist from instructing others in dharma.
+</details>

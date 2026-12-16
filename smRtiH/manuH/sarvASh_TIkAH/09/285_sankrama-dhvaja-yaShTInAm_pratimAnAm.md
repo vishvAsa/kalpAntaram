@@ -72,3 +72,8 @@ sold, and he who breaks the image of a deity, shall pay the highest amercement.�
 
 नदीगर्तादिषु यैः संक्रामन्ति ते संक्रमाः । ध्वजो राज्ञां देवतायतनेषु वा, यष्टिर् नागायतने, बलियष्टिर् वा ग्रामेषु । अयं च विचारितो ऽर्थः । पूर्वश्लोके व्कल्पार्थं वधदण्डस्य केनचिद् अत्रानुबन्धादिना कारणेन प्रतिमाभेदकस्येहोपदेशः ॥ ९.२८५ ॥
 </details>
+
+<details><summary>भारुचिः (En - GPT 6.2 Sol.)</summary>
+
+Crossings are those by which people cross over rivers, ditches and the like. A flag is that of kings or at sanctuaries of deities; a pole is at a sanctuary of Nāgas, or is a sacrificial pole in villages. And this matter has been considered: in the preceding verse, for the sake of an alternative to capital punishment, the instruction here for one who breaks an image is for some reason such as its consequences.
+</details>

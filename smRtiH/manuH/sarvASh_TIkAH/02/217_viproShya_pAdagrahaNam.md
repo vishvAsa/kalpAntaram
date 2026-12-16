@@ -63,6 +63,11 @@ journey.’
 इयद् जानाति विदुषो ब्रह्मचारिणः प्रोषितप्रत्यागतस्य कदाचिद् अष्टौ (?) श्लोका गुरुदारेषु शिष्यवृत्त्यर्था अपि सन्तः सर्वस्त्रीविषयाः प्रत्येतव्याः । किमर्थं यपन(दुप?)रि गुरुवत् पुत्रदारेषु शुश्रूषोपदेशयत्नः क्रियते, आगमात् । यस्माद् एवम् आह ।
 </details>
 
+<details><summary>भारुचिः (En - GPT 6.2 Sol.)</summary>
+
+[The beginning concerning the learned brahmacārin returning from a journey is damaged.] These eight verses, though intended to describe the pupil's conduct toward the teacher's wives, should be understood as relating to women generally. Why is an effort made to prescribe service to the teacher's son and wives as to the teacher? On account of the teaching of the tradition. For he says:
+</details>
+
 <details><summary>सर्वज्ञानारायणः (मन्वर्थनिबन्धः)</summary>
 
 भुवि नपादयोः । विधिवत्पाणिभ्यांव्यस्ताभ्यां तथाचोक्तंसव्येनसव्यैति ।

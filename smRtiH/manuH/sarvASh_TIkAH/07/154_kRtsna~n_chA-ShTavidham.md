@@ -255,3 +255,28 @@ means of commencing operations, (2) the supply of requisite men and material, (3
 
 एवं पञ्चवर्गं परिकल्प्य परस्यात्मनश् चास्माद् एवं च वर्गान् मन्त्रिपुरोहितादीनाम् **अन्रागापरागौ** विद्यात् । तथा राज**मण्डलप्रचारः, **को माण्डलिकः संधिविग्रहादौ कस्मिन् प्रचारे वर्तत इति ॥ ७.१५४ ॥
 </details>
+
+<details><summary>भारुचिः (En - GPT 6.2 Sol.)</summary>
+
+The commencing of what has not been done, the performance of what has been commenced, the improvement of what has been performed, the collection of the result of work, and likewise conciliation, division, gifts and punishment: this is the eightfold undertaking. Alternatively: agriculture, trade routes, constructing embankments on water, constructing forts or repairing those constructed, capturing elephants, digging mines, settling unoccupied places and cutting timber forests. Others say:
+
+आदाने च विसर्गे च तथा प्रैषनिषेधयोः ।  
+पञ्चमे चार्थवचने व्यवहारस्य चेक्षणे ॥  
+दण्डशुद्ध्योः सदा युक्तस् तेनाष्टगतिको नृपः ।  
+अष्टकर्मा दिवं याति राजा शक्राभिपूजितः ॥
+
+“In receiving and in distributing, in commissioning and restraining, in the fifth, giving instructions concerning affairs, and in examining judicial procedure, in punishment and purification, a king always engaged is therefore one having eight courses. A king performing the eight duties goes to heaven, honoured by Śakra.”
+
+These are two verses of Uśanas. Their explanation: receiving is through tribute; distributing wealth is to servants; commissioning is the abandonment of the wicked [the transmitted gloss is uncertain]; restraint is the prevention of excessive activity of officials charged with affairs; giving instructions is to one who does not act; examining judicial procedure is in regard to the adherence of those of the varṇas and stages of life to their own duties; punishment is the imposition of a penalty on those defeated in mutual litigation; purification pertains to oneself, and for lapses due to negligence there is expiation. This is the eightfold undertaking.
+
+The fivefold group consists of those bearing the appearances of a fraudulent student, a former ascetic, a householder, a merchant and a hermit. A bold student knowing the vulnerable points of others is the fraudulent student. The minister should win him over with wealth and honours and say, “Taking the king and me as your authority, wherever you see something improper, you should make it heard then and there.” One who has returned from ascetic life is the former ascetic, endowed with intelligence and purity. He should have agricultural work performed on land capable of producing all provisions, with abundant wealth and disciples, and from the result of agricultural work make provision for the food and clothing of all ascetics. Those of them who desire a livelihood he should approach thus: “With this very livelihood you should attend to the king’s affairs, and you should present yourselves at the time for food and wages.” All ascetics should approach their respective groups. A cultivator deprived of livelihood, possessed of intelligence and purity, assumes the appearance of a householder; he should undertake cultivation on land such as has been described. A trader deprived of livelihood, possessed of intelligence and purity, assumes the appearance of a merchant; he should trade in the allotted place, as in the preceding case. A shaven-headed or matted-haired person seeking a livelihood assumes the appearance of a hermit. Near the town, having many matted-haired and shaven-headed disciples, he should publicly eat vegetables or a handful of barley at intervals of a month or two, under the pretext of dharma, and secretly take food as he wishes. The disciples of the one assuming the appearance of a hermit should honour him as possessing accomplished powers of yoga; his disciples should announce his predictions of gain, fire, danger from thieves, the killing or arrest of wrongdoers, and news from abroad, saying, “This will happen today or tomorrow, or the king will do this.” His concealed associates, employed by him, should bring these things about. Persons whom the king must necessarily maintain study lore concerning marks, limbs, magical practices, the rites of the stages of life used as a disguise and omens, and become associates. The king should establish these five groups with his ministers in his own and another's territory. Observers acquainted with appropriate places, dress, crafts and languages observe the affairs of ministers, priests, commanders, crown princes, door-keepers and inner guards in the guise of inhabitants of the country. Likewise persons assuming various bodily appearances, actors, dancers, singers and women learn movements within the household. [Some portions of the foregoing are restored in brackets in the transcript.]
+
+वने वनचराः कार्याः श्रमणाटविकादयः ।  
+परप्रवृत्तिज्ञानार्थाः शीघ्राश् चारपरंपराः ॥  
+परस्य चैते बोद्धव्यास् तादृशैर् एव तादृशाः ।  
+चारसंचारिणः संस्था गूढाश् चागूढसंज्ञिताः ॥
+
+“In the forest, forest-dwellers, mendicants, forest people and the like should be employed; there should be rapid successive reports for knowing the activities of others. Those of the other side should be understood by men of similar kinds: the stations and concealed observers, designated also as unconcealed.” [Last clause uncertain.]
+
+Having thus established the fivefold group, from it he should know the loyalty and disaffection of the groups of ministers, priests and others of both himself and the other. And the movements of the circle of kings: which ruler of the circle is proceeding in which policy, beginning with peace and war.
+</details>

@@ -47,6 +47,11 @@ Having recourse to superior kinds of people, and avoiding the inferior kinds, th
 एवं च संसर्गाश्रिततया –
 </details>
 
+<details><summary>भारुचिः (En - GPT 6.2 Sol.)</summary>
+
+Thus, on account of dependence upon association:
+</details>
+
 <details><summary>सर्वज्ञानारायणः (मन्वर्थनिबन्धः)</summary>
 
 प्रत्यवायेन प्रतिकूलगमनेनाधम्यैःसंबन्धेनेतियावत् ।

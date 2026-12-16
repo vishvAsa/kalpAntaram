@@ -123,6 +123,11 @@ wife, there are three wives, in the descending order of the castes; for the Śū
 सिद्धापि सती सवर्णेतरविप्रक्षय उच्यते । अर्थाच् च **सवर्णा**ग्रहणं शास्त्रात् । क विधिः (?) । एवं च द्वितीयैषा स्मृतिः । पूर्वस्या अस्य स्तुत्यर्थम् अर्थवादः प्रक्रियते ।
 </details>
 
+<details><summary>भारुचिः (En - GPT 6.2 Sol.)</summary>
+
+Although established, the rule regarding the woman of the same varṇa is stated with reference to the distinction between her and other women. Taking a woman of the same varṇa follows by implication from the śāstra. [The question concerning an injunction is damaged.] This is therefore a second Smṛti. The following explanatory statement is introduced to commend the former:
+</details>
+
 <details><summary>सर्वज्ञानारायणः (मन्वर्थनिबन्धः)</summary>
 
 अग्रे प्रथमं सवर्णैवदारकर्मणि प्रशस्ता श्रेयोहेतुः । नासवर्णा तादृक् श्रेयोर्थित्वाभावेन तु कामतःप्रवृत्तौ क्रमशोयथा पूर्वं इमाःवराः श्रेष्ठाः ।

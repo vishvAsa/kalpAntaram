@@ -48,3 +48,8 @@ If the king is possessed of much wealth, he ‘*shall bestow on*,’—give to, 
 
 राज्ञस् तु नियमो बहुधनत्वात् । एवं च राज्ञा सान्तानिकादिव्यतिरेकेणान्येभ्यः स्नातकेभ्यो नियमतो देयं स्थितिभोगार्थम् । **यज्ञार्थं** चेत्य् एतद् आरम्भसामर्थ्याद् गम्यते । नायियक्षमाणाय देयम् इति । अनेन संबन्धेनेदम् उच्यते ॥ ११.४ ॥
 </details>
+
+<details><summary>भारुचिः (En - GPT 6.2 Sol.)</summary>
+
+But for the king there is a restriction owing to his possession of much wealth. Thus by the king gifts must be given also to graduates other than those seeking offspring and the like, for sustenance and enjoyment. From the force of undertaking “and for the sake of sacrifice,” it is understood that it is not to be given to one not about to sacrifice. In connection with this, the following is said.
+</details>

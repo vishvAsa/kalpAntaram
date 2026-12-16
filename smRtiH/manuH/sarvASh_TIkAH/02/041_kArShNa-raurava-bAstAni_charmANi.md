@@ -182,6 +182,11 @@ The size of the ‘skin’ to be worn has been prescribed by Śākala (Vīramitr
 **चर्माण्य्** उत्तरीयाणि ब्रह्मचारिणाम् अविशेषवचने ऽपि गृह्यशास्त्रात् प्रतीयते । एवं च **शाणक्षौमाविकान्य्** अर्थात् परिधानानुपूर्वग्रहणं चोत्तरार्थं विज्ञेयम् । <u>ननु</u> चैतच् चर्मसङ्ख्यत्वाद् अर्थसिद्धम्, गृह्यस्मृतौ "शाणं क्षौमं वा वसनं ब्राह्मणस्य" इत्य् उक्तम् एवं च सङ्ख्याभेदे सति सर्वाणि सर्वेषां मा भूवन् नित्यतस् तदाशङ्कानिवृत्त्यर्थम् **आनुपूर्व्य**ग्रहणम् । कथम् इति ।
 </details>
 
+<details><summary>भारुचिः (En - GPT 6.2 Sol.)</summary>
+
+Although it is stated without distinction, it is understood from the Gṛhya scripture that the skins are the upper garments of the students. Thus it follows by implication that garments of hemp, flax and wool are lower garments. The mention of succession is to be understood in relation to the latter also. An objection: this is already established by the number of skins. In the Gṛhya and Smṛti scriptures it has been stated, “शाणं क्षौमं वा वसनं ब्राह्मणस्य” — “The garment of the Brāhmaṇa is of hemp or flax.” Thus, given the distinction in number, the mention of succession is for removing the doubt that all of them might be regularly available to all the varṇas. How? [The argument continues in the following prescription.]
+</details>
+
 <details><summary>सर्वज्ञानारायणः (मन्वर्थनिबन्धः)</summary>
 
 कृष्णः कृष्णोमृगः तस्य चर्माद्यैरूत्पादितं रौरवंरुरोः बास्तंछागस्य एतानि चर्माणि विप्रादयःक्रमाद्वसीरन्नुत्तरीयाणि कुर्युः अजिनंत्वेवोत्तरमित्यापस्तम्बवचनात् । तथाशणातसीमेषरोमसूत्र कृतानि वासांसि क्रमाद्वसीरन् अर्थादधः षण्णांविधेयानांत्रिषु यथाक्रमभावअमनिरासार्थमानुपूर्वेणेति त्रिषु त्रिषु क्रमैत्यर्थः ।

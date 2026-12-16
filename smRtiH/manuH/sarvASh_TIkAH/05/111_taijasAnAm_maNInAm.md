@@ -251,6 +251,11 @@ by being scrubbed with stone,’
 अत्र मृद्भस्मनोर् विकल्पितयोर् अद्भिः सह समुच्चयः ।
 </details>
 
+<details><summary>भारुचिः (En - GPT 6.2 Sol.)</summary>
+
+Here there is an alternative between earth and ashes, combined with water.
+</details>
+
 <details><summary>सर्वज्ञानारायणः (मन्वर्थनिबन्धः)</summary>
 
 तैजसानां सुवर्णादीनां । मणीनां माणिक्यादीनाम् । अश्ममयस्य प्रस्तरमयस्य । भस्मनेति भस्ममृदोरन्यतरेणाद्भिबोर्देर् श्च सलेपोपघाते शुद्धिः ।

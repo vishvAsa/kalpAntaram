@@ -71,3 +71,8 @@ The duty is spiritual, but the actual act, which is visible to the eye, is physi
 
 तथा च ब्राह्मणम्- "हविर् अग्नौ हूयते । सो ऽग्निर् आदित्यं गमयति । तत् सूर्यो रश्मिभिर् वर्षति । तेनान्नं भवति । अन्नाद् भूतानाम् उत्पत्तिः" स्थित्श् चेति विज्ञायते । इहापि चोक्तम्- "अग्नौ प्रास्ताहुतिः सम्यग् आदित्यम् उपतिष्ठते" (म्ध् ३.६६) इत्य् एवमादि । **तद्माद् एतत् परं मन्ये** पुरुषार्थकारि **यत्** येन कारणेन **जन्तोर् अस्य** धर्मानुशासनम् । एतस्मात् कारणात् ॥ १२.९९ ॥
 </details>
+
+<details><summary>भारुचिः (En - GPT 6.2 Sol.)</summary>
+
+Thus the Brāhmaṇa says: “The oblation is offered in fire; that fire conveys it to the sun; the sun rains with its rays; from that comes food; from food arises the production of beings,” and their maintenance is understood. Here too it was said, “The oblation duly cast into fire approaches the sun” (Manu 3.66), and so forth. “Therefore I regard this as supreme,” as accomplishing the purpose of man, since it instructs this living being in dharma. For this reason:
+</details>

@@ -81,6 +81,11 @@ all,—since it is accompanied by love.’
 पुनः क्षत्रियस्य गन्धर्वराक्षसाव् उच्येते । तयोः **पृथग् वा** समस्त्योर् वा क्षत्रियस्य प्रवृत्तिर् यथा स्याद् इति राक्षसस्य चोक्तस्याप्य् एकाकिनो गान्धर्वविधित्सया पुनर् विधानम् । तत्र कल्पना । षट् चत्वारो वा ब्राह्मणस्य । चत्वारस् त्रयो द्वाव् एक इति वैश्यशूद्रयोः । त्रयस् त्रय एको वाथ् चतुर्थकल्पेषु क्षत्रियस्य । राक्षसाम्नाने को विशेषः । चतुर्थावस्थितस्य चतुरः करोति राक्षसे प्रवृत्तिस् तथेतरेष्व् अपि कल्पेषु द्रष्टव्यम् [४ अक्ष् लचुल] स्यानेन प्रपञ्चेन सर्वत्रार्थकल्पना योज्या । सर्वत्रापापविषयता (?) ज्यायस्यम् । यथा **पृथक् पृथग् वा मिश्रौ** **वा**न्याभ्यां सह, न तु गान्धर्वराक्षसयोः समुच्चितयोः **मिश्र**शब्देन ग्रहणम् । इदानीं तद्विधिर् अयं प्रदर्श्यते –
 </details>
 
+<details><summary>भारुचिः (En - GPT 6.2 Sol.)</summary>
+
+The Gāndharva and Rākṣasa are stated again for the Kṣatriya so that the Kṣatriya may undertake either separately or both together. Though the Rākṣasa by itself has been stated, it is prescribed again with the intention of prescribing the Gāndharva. Here the constructions are: six or four for the Brāhmaṇa; four, three, two or one for the Vaiśya and Śūdra; three, three, or one for the Kṣatriya under the alternative procedures [the exact distribution in the transcript is uncertain]. What distinction is there in mentioning the Rākṣasa? [The clause regarding the fourth alternative and undertaking the Rākṣasa is damaged.] As in this case, so in the other procedures it should be understood. [Lacuna of four syllables.] By this elaboration the construction of the meaning should be applied everywhere. In every case what is least associated with sin is superior [uncertain]. Another interpretation is that “separately or combined” means combined with other forms, and not that the word “combined” denotes the Gāndharva and Rākṣasa together. Now the rule defining these is shown:
+</details>
+
 <details><summary>राघवानन्दः (मन्वर्थचन्द्रिका)</summary>
 
 राक्षसंसंक्षत्रियस्येत्युक्तत्वादनुवादोमिश्राविति । वरकन्ययोः पूर्वंपरस्परसंवादे सति परिपन्थिनोविजित्योद्वहनातौगान्धर्वराक्षसौ मिश्रौ भवतः । यथारुक्मिणीविवाहः ।

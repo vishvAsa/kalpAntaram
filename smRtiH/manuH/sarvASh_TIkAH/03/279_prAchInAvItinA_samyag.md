@@ -69,6 +69,11 @@ shoulder, he shall make the offering to the Pitṛs.’
 श्राद्धाङ्गगुणविध्यर्थः श्लोकः ।
 </details>
 
+<details><summary>भारुचिः (En - GPT 6.2 Sol.)</summary>
+
+The verse is intended to prescribe an auxiliary quality of the śrāddha.
+</details>
+
 <details><summary>सर्वज्ञानारायणः (मन्वर्थनिबन्धः)</summary>
 
 अपसव्यमप्रदाक्षिण्येन तेन पित्रादिविप्राणांप्रागपवर्गोपवेशनमप्रदक्षिणकर्मकरणार्थमित्यादिलभ्यते । आनिधनादासमाप्तेः । पित्र्यंप्राचीनावीत्यादिना कार्यं । न तु तन्मध्यपतितं देवमपि विधिवदन्यूनान धिकाङ्गम ।

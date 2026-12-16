@@ -60,6 +60,11 @@ See Comparative notes for [Verse 8.70].
 केन । सत्यानृतवचनविभागार्थेनानुमानेन, उक्तं च "बाह्यैर् विभावयेल् लिङ्गैः" इत्यादि, "यथा नयत्य् असृक्पातैः" इति च । एवं चानुमानोपदेश इदमर्थो भवति । यदि यथोक्तानां साक्षिणाम् असंभवे साहसादिषु प्रतिषिद्धा अपि साक्षिणो भवन्त्य् अनुमानेन विशोध्यन्ते, अप्रतिषिद्धाश् च कदाचित् । एवं च सति —
 </details>
 
+<details><summary>भारुचिः (En - GPT 6.2 Sol.)</summary>
+
+By what? By inference, whose purpose is to distinguish true and false statements; it has been stated, “he should ascertain by outward indications” (8.25) and the rest, and “as a hunter follows by drops of blood” (8.44). Thus the instruction concerning inference serves this purpose: if, in the absence of the witnesses of the kind stated, even prohibited persons become witnesses in cases of violence and the like, they are tested by inference, as occasionally are persons who are not prohibited. This being so:
+</details>
+
 <details><summary>मानवार्यभाष्यम्</summary>
 
 पदा०-( दीर्घ, आयुः, जिजीविषुः ) बहुत दिन जीने की इच्छा वाला पुरुष ( केशान् ) केश (भस्मास्थिकपालिकाः) भस्म, अस्थि, फूटे हुए मिट्टीपात्र के टुकड़े ( कार्पासास्थि ) कपास की लकड़ियें (तु) और (तुषान्) भूसे पर (न,अधितिष्ठेत्) न बैठे ॥

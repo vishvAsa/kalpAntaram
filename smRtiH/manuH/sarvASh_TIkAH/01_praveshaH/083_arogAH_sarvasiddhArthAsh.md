@@ -82,6 +82,11 @@ See Comparative notes for [Verse 1.81 (Dharma in the Kṛta-yuga)].
 **अरोगा** रोगकरणाभावात् तदानीं काम्यकर्मसाफल्याच् च **सर्वसिद्धार्थास्** **चतुर्वर्षशतायुष** इत्य् अत्र **शत**शब्दो बह्वर्थो न गणनार्थशास्त्रविरोधाद् एतद् वक्ष्यामः । एवं द्राघिष्ठकालायुषश् चतुर्वर्णशतायुषो मनुष्याः कृतयुगस्वभावतो धर्मानुग्रहेण चेदानीन्तनेभ्यो दीर्घायुषस् **त्रेतादिष्व् एषां** यथा **वयो ह्रसति** **पादशः** एवं सिद्ध्यारोग्ये अपि ह्रसतः प्रदर्शनार्थत्वात् वयोग्रहणस्य । युक्तश् च तयोः प्रकृतत्वादिग्रहणं सतां नार्थत्वाद् युग्स्वभावानुविधानेन चैवं वा,
 </details>
 
+<details><summary>भारुचिः (En - GPT 6.2 Sol.)</summary>
+
+Free from disease, because the causes of disease are then absent. They attain all their purposes, because acts performed for desired results bear fruit. In “having a lifespan of four hundred years,” the word śata signifies a large number, not necessarily an exact enumeration, because of the conflict with scripture, as we shall explain. Thus human beings in the Kṛta age have very long lifespans, described as four hundred years; by the nature of the Kṛta age and the assistance of dharma they live longer than people of the present day. As their lifespan diminishes foot by foot in the Tretā and the subsequent ages, so too do success and freedom from disease diminish, for the mention of lifespan is illustrative. The inclusion of both is appropriate because both are under consideration; for the nature of the ages is what governs them [uncertain ending]. Or thus:
+</details>
+
 <details><summary>सर्वज्ञानारायणः (मन्वर्थनिबन्धः)</summary>
 
 अरोगाइति । सर्वःसिद्धएवार्थोपेक्षितोवा कर्मणांयत्नेन येषांते सर्वसिद्धार्थाः । वयोह्रसतीत्युपलक्षणम् आरोग्यसिद्धार्थत्वे अपीति ग्राह्यम् ।

@@ -64,3 +64,8 @@ reciting sacred texts, in giving gifts, in offering oblations with fire and repe
 
 सप्तदशश्लोकाः कृच्छ्रादिशुद्ध्यर्थाः ऋज्वर्थत्वान् न व्याख्याताः । **यथा कथंचिद्** इति प्रकृतानुवादः, न विध्यन्तरोपदेशः । **अनाविष्कृतपापान्** मन्त्रान् होमांश् च वक्ष्यति ॥ ११.२१५–२२५ ॥
 </details>
+
+<details><summary>भारुचिः (En - GPT 6.2 Sol.)</summary>
+
+The seventeen verses concern purification through kṛcchras and the like; their meaning being straightforward, they have not been explained. “In any manner” repeats the subject already stated, and does not teach another injunction. He will state the mantras and oblations for those whose sins have not been disclosed. [The source supplies part of 11.217–218 in brackets.]
+</details>

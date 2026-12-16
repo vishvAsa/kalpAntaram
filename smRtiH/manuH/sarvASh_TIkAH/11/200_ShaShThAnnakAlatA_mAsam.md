@@ -52,6 +52,11 @@ This verse is quoted in *Aparārka* (p. 1158), which notes that the ‘*Apāṅk
 **अपाङ्क्त्याः** स्तेनपतितादयः । तथा चोक्तम्- "ये स्तेनपतितक्लीबाः" इत्य् एव्मादि । तेषां यान्य् अविहितप्रायश्चित्तान्य् अपङ्क्त्यकरणानि । तत्रेदं प्रायश्चित्तम् पूगयाजनादौ । शाकलहोमानां न विकल्पः पूर्वेण नित्यवचनात् ॥ ११.१९८–१९९ ॥
 </details>
 
+<details><summary>भारुचिः (En - GPT 6.2 Sol.)</summary>
+
+Those excluded from the row are thieves, fallen persons and the like. Thus it was said, “Those who are thieves, fallen persons and impotent men,” and so forth. This is the expiation for those faults disqualifying them from the row for which an expiation has not been prescribed, as when officiating for a corporation. The Śākala oblations are not an alternative to the foregoing, because they are stated to be daily.
+</details>
+
 <details><summary>मानवार्यभाष्यम्</summary>
 
 पदा०-( साम्ना, दानेन, भेदेन, समस्तैः, अथवा, पृथक् ) साम, दाम, भेद इन सब उपायों से अथवा एक-एक से ( अरीन्, विजेतुं,प्रयतेत) शत्रु के जय करने का यत्न करे परन्तु (कदाचन, युद्धेन, न) युद्ध द्वारा कदापि न करे ॥

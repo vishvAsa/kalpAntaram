@@ -73,3 +73,8 @@ year, the Soma-sacrifice,—the Paśu-sacrifice, at every solstice,—also the *
 
 यदि त्व् असामर्थ्यात् पशुसोमानां शास्त्रचोदितानाम् अनुष्ठाने न शक्नुयात्, तत इमाम् इष्टिं वैश्वानरीं कुर्याण् निष्कृत्यर्थम् । नित्यानां कर्मणाम् अनुष्ठानाशक्तौ । एवं च सति (?) नित्यकर्मातिपत्ताव् अविरोधात् श्रौतस्य प्रायश्चित्तस्य प्रतिनिधेर् वैश्वानर्याश् च समुच्चयः । ननु चैकार्थत्वाद् विकल्पः प्राप्नोति । न ह्य् एकार्थता साक्षाद् उपलभ्यते, किं तर्ह्य् एकं श्रौतम् अन्यत् स्मार्तम् । एवं च प्रमाणभिन्नयोर् अविकल्पः । एकप्रमाणत्वे सति तद्विकल्पो न्यायः स्यात् । अपरे तु विकल्पम् एव मन्यन्ते । तथा च ब्रह्महत्याप्रायश्चित्तयोः श्रौतस्मार्तयोर् विकल्पं वक्ष्यति । एतत् त्व् आपत्कल्पे नित्यकर्मातिपत्ताव् अस्य स्यात् । तथा च सति ॥ ११.२६ ॥
 </details>
+
+<details><summary>भारुचिः (En - GPT 6.2 Sol.)</summary>
+
+But if owing to lack of ability he is unable to perform the animal and Soma sacrifices enjoined by the śāstra, he should perform this Vaiśvānarī iṣṭi for expiation, when unable to perform obligatory rites. Thus when an obligatory rite lapses, because there is no contradiction, there is combination of the Vedic expiation, the substitute and the Vaiśvānarī. Objection: owing to the same purpose, option follows. Their sameness of purpose is not directly perceived; rather, one is Vedic and the other based on Smṛti. Thus there is no option between two having distinct authorities. If there were one authority, the option between them would be reasonable. But others consider that there is indeed option. Accordingly he will state option between Vedic and Smṛti expiations for killing a Brahmin. But this should be for him when an obligatory rite lapses under the rules of distress. And thus—
+</details>

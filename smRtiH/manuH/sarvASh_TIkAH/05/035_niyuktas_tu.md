@@ -64,6 +64,11 @@ to a Śrāddha, does not eat meat, one goes to hell...’
 एवं तावद् अयं नियोगार्थप्रसिद्ध्या वैशेषिकश्राद्धमांसभक्षणार्थवादः । अध्याहारेण त्व् अयं सर्वं विधिशेअ एव क्रियते शास्त्रेण "**नियुक्तस् तु यथान्यायम्**" इति ।
 </details>
 
+<details><summary>भारुचिः (En - GPT 6.2 Sol.)</summary>
+
+Thus, from the established sense of appointment, this is specifically an explanatory passage concerning eating meat at śrāddha. By supplying the necessary words, however, the whole statement “one appointed according to the proper rule” is made subsidiary to the injunction by the treatise.
+</details>
+
 <details><summary>सर्वज्ञानारायणः (मन्वर्थनिबन्धः)</summary>
 
 न चार्त्विज्यश्राद्धभोजनादौ प्रवृत्तोमांसभक्षणदोषदर्शनात्ततोनिवर्तेततत्कालमांसाभक्षण स्यैवातिदोषहेतुत्वात् । अतआदावेव याजनादेर्निवर्तेतेत्याह नियुक्तस्त्विति । यथान्यायं वरणादिना ।

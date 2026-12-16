@@ -64,3 +64,8 @@ or toll from a student or an ascetic or a renunciate, or a pregnant woman, or on
 
 प्रतीतार्थः श्लोकः ॥ ८.४०५ ॥
 </details>
+
+<details><summary>भारुचिः (En - GPT 6.2 Sol.)</summary>
+
+The meaning of the verse is evident.
+</details>

@@ -100,6 +100,11 @@ the Ābhyudayika offerings—*Sampannam*.’
 भोजनकाल एतैः शब्दैः सम्भावयितव्या इति नियम उच्यते ऽथ वाभ्यनुज्ञानं भोजन एभिः शब्दैः क्रियते । तथा च सति **स्वदताम्** इत्य् एवमादिः पाठो विज्ञेयः ।
 </details>
 
+<details><summary>भारुचिः (En - GPT 6.2 Sol.)</summary>
+
+The rule is that they are to be addressed by these words at the time of eating. Or permission for eating is expressed by these words. This being so, the reading is to be understood as svadatām, “may it be relished,” and so forth.
+</details>
+
 <details><summary>सर्वज्ञानारायणः (मन्वर्थनिबन्धः)</summary>
 
 पित्र्ये एकोद्दिष्टे पार्वणेऽपिवा । स्वदतैति क्वचित्पाठः । तत्प्रागुक्तेन स्वदितमित्यनेन विकल्पितंज्ञेयं । गोष्ठे गोमङ्गलार्थं । गोष्ठे ब्रह्मणभोजने तृप्तेषु विप्रेषु शुश्रुतमिति वाच्यम् । शुश्रुतमिति शोभनं श्रवणं । गवा-

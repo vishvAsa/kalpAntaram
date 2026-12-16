@@ -52,3 +52,8 @@ by any guilt.’
 
 **ऋग्वेद**ग्रहणम् इतरवेदप्रदर्शनार्थम् अपि स्यात् । तथा च दर्शयति ॥ ११.२५७–२५८ ॥
 </details>
+
+<details><summary>भारुचिः (En - GPT 6.2 Sol.)</summary>
+
+The mention of the Ṛgveda may also indicate the other Vedas. Thus he shows:
+</details>

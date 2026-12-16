@@ -79,3 +79,8 @@ the four gradations of fines; he shall inflict gentle admonition when the offenc
 
 ताडनादिना यथापराधम् । यो यथापराध्यति, तं तथापराधानुरूपेण दण्डेन योजयेद् अरागद्वेषो धर्मतुलाम् आश्रित्य । कस्य पुनर् हेतोः । येन — ॥ ८.३०९ ॥
 </details>
+
+<details><summary>भारुचिः (En - GPT 6.2 Sol.)</summary>
+
+By beating and the like, according to the offence. In whatever manner someone offends, he should subject him to punishment in accordance with that offence, free from attachment and aversion, resorting to the scales of dharma. For what reason? Because:
+</details>

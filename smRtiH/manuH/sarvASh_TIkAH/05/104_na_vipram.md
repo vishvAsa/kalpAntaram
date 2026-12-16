@@ -65,6 +65,11 @@ shall not carry his dead body; that dead person for whom the Śūdra carries fir
 यो यत्रोष्टे (?) तस्यायम् उपदेशो नियमार्थः । इदानीं दृष्टान्तार्थं शवं तुन्धे(बुद्धेः?) स्वार्षं (?) वेदम् अधुनोच्यते । शुद्धिप्रकरणे –
 </details>
 
+<details><summary>भारुचिः (En - GPT 6.2 Sol.)</summary>
+
+This instruction concerning the person [for whom they are available; reading uncertain] is intended to impose a restriction. Now, by way of illustration, the following is stated concerning the purification of [the body and] intellect [reading damaged], in the section on purification.
+</details>
+
 <details><summary>सर्वज्ञानारायणः (मन्वर्थनिबन्धः)</summary>
 
 स्वेषु विप्रेषु । क्षत्रियादेस्तु स्वेषु तिष्ठत्स्वपि शूद्रेण नयने दोषाभावः । स्वेषुतिष्ठत्स्विति वचनात्स्वेष्वसत्सुशूद्रेणापि निर्हार्योविप्रः । अस्वर्ग्या स्वर्ग्यानभवतीत्यर्थः । यजमानोहिपितृमेधे हविस्तस्य शूद्रेण संपर्कात्तेन हविषा कृताहुतिर्दुष्यतीतितात्पर्यम् । अत्र शौचमधिकृत्य स्मृत्यन्तरीयशूद्धिप्रकारोऽस्माभिः शुद्धिदीपिका यांप्रपञ्चितैतितेषामेतदविरोधेन व्यापारस्तत्रैवानुसंधेयः ।

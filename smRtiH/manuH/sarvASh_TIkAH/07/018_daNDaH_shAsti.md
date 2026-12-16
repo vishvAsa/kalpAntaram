@@ -69,3 +69,8 @@ See Comparative notes for [Verse 7.17].
 **सुप्तेष्व्** अपि राजपुरुषेष्व्  
 ऐहिकभयात् परलोकभयाद् वा न यथाकामं प्रवर्तते लोकः ॥ ७.१८ ॥
 </details>
+
+<details><summary>भारुचिः (En - GPT 6.2 Sol.)</summary>
+
+It is not the treatise or the king [alone] that rules. Even though the treatise and the king exist, through fear of punishment alone do those of the varṇas and stages of life follow the rule. Thus it alone protects the others from those who do what ought not to be done. Even while the royal servants sleep, through fear pertaining to this world or to the other world, people do not act according to their own desire.
+</details>

@@ -123,6 +123,11 @@ See Comparative notes for [Verse 5.154].
 वृत्त्यसम्भवे ऽपि च ।
 </details>
 
+<details><summary>भारुचिः (En - GPT 6.2 Sol.)</summary>
+
+Even when maintenance is not possible [the rule applies].
+</details>
+
 <details><summary>राघवानन्दः (मन्वर्थचन्द्रिका)</summary>
 
 किंच काममिति । तद्देहंक्षपयेदित्यन्वयः । नामापीति व्यभिचारधिया श्रवणंकीर्तनंकेलिरित्यत्र नामग्रहणस्यापि मैथुनाङ्गत्त्वोक्तेः ।

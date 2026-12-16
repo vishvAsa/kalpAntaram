@@ -57,3 +57,8 @@ See Comparative notes for [Verse 10.6].
 
 श्मशानगोचरस् तद्वृत्तिस् तत्स्थाननिवासश् च । एवं च सत्य् अयं चण्डालाद् अपि पापतरो विज्ञेयः । तद् एतद् आनन्त्यात् संकरस्य प्रदर्शनमात्रं विज्ञेयम् ॥ १०.३९ ॥
 </details>
+
+<details><summary>भारुचिः (En - GPT 6.2 Sol.)</summary>
+
+“One whose sphere is the cremation ground”: his occupation and residence are there. Thus he is to be understood as more sinful even than the Caṇḍāla. This is to be understood as mere illustration because of the endlessness of mixture.
+</details>

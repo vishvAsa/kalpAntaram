@@ -67,3 +67,8 @@ duties and taxes—“No duty is paid on a sum less than a *Kārṣāpaṇa*; th
 
 [राज्ञा धान्यस्याष्टमो] भागो गृहीतव्यो जानपदात् स्ववस्थापेक्षया। हिरण्यव्यवहारिणां च लाभाच् छुल्कं विंशो भागः । सो ऽयम् अनुवादो विज्ञेयः पूर्वोक्तस्य । **कर्मोपकरणाः शूद्राः** [भवेयुस्] तथा च **कारवः शिल्पिनश्** च । कारुशिल्पव्यपदेशश् च गोबलीवर्दन्यायेन ॥ १०.१२० ॥
 </details>
+
+<details><summary>भारुचिः (En - GPT 6.2 Sol.)</summary>
+
+An eighth part of grain should be taken by the king from the country-dweller, having regard to his condition. And from the profit of those dealing in gold a twentieth share as duty. This is to be understood as restatement of what was previously said. Śūdras should supply work, and craftsmen and artisans likewise. The separate designation of craftsmen and artisans is according to the maxim of the cow and the bull.
+</details>

@@ -69,3 +69,8 @@ See Comparative notes for [Verse 8.326-329].
 
 **निरन्वये** आरक्षानधिष्ठिते ग्रहणम् अयुक्ततरम् इति शतं दण्ड उच्यते, **सान्वये** तूभयत्र दोषात् साहसत्वाद् वार्धम् उच्यते । अन्यस् त्व् आह- **निरन्वये** निरनुगमे यदि नानुनयति ततो हरणं शतदण्ड्यो भवति । अथानुगमयति ततः पञ्चाशत् ॥ ८.३३० ॥
 </details>
+
+<details><summary>भारुचिः (En - GPT 6.2 Sol.)</summary>
+
+Where there is no connection, i.e. in taking what is not under the charge of a guard, the taking is more improper, so the fine of a hundred is stated. Where there is a connection, half is stated, either because there is fault on both sides or because it is sāhasa (forcible wrongdoing). Another says: where there is no pursuit, if the taker does not conciliate, then he is liable to the fine of a hundred for taking it; but if he conciliates, then fifty. [The interpretation of anvaya in this passage is uncertain.]
+</details>

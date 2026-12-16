@@ -74,3 +74,8 @@ See Comparative notes for [Verse 11.118].
 
 अवकीर्णीपदार्थं प्रायश्चित्तनिमित्तम् अवधारयति ॥ ११.११७–११८ ॥
 </details>
+
+<details><summary>भारुचिः (En - GPT 6.2 Sol.)</summary>
+
+He determines the meaning of the word avakīrṇin, the occasion of the expiation.
+</details>

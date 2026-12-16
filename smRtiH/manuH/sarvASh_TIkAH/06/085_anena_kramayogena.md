@@ -44,6 +44,11 @@ This verse describee the reward following from true knowledge and from the prope
 अयं श्लोकः परव्रज्याधिकारस्तुत्यर्थः, आश्रमसमुच्चयस्तुत्यर्थो वा ॥ ६.८५ ॥
 </details>
 
+<details><summary>भारुचिः (En - GPT 6.2 Sol.)</summary>
+
+This verse is intended to praise eligibility for renunciation, or to praise the combination of the stages of life.
+</details>
+
 <details><summary>सर्वज्ञानारायणः (मन्वर्थनिबन्धः)</summary>
 
 क्रमयोगेन ऋणत्रयापाकरणपूर्वकम् ।

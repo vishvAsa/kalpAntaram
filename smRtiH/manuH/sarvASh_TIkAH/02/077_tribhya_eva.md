@@ -72,6 +72,11 @@ expounded,—so says the Brāhmaṇa-text.’
 यस्माद् एवं वेदितव्यं निष्कर्षरूपम् एतत् प्रणवव्याहृतिसावित्र्याख्यं त्रिकं ह्य् अस्मात् ब्राह्मणः अध्ययनादौ प्रणवव्याहृतिसावित्रीर् उच्चारयेद् अन्ते सर्वस्मिन् काले । तथा च प्रणवग्रहणं निदर्शनार्थम् । आदिशब्दलोपो वा । पूर्वश्लोक (?) एवाम् च सति ।
 </details>
 
+<details><summary>भारुचिः (En - GPT 6.2 Sol.)</summary>
+
+Because this is so, it should be understood that this triad called the praṇava, the vyāhṛtis and the Sāvitrī constitutes their essence. Therefore the Brāhmaṇa should utter the praṇava, the vyāhṛtis and the Sāvitrī at the beginning of Vedic study and at the end, at all times. Accordingly the mention of the praṇava in the preceding verse is illustrative, or the word ādi, “and the like,” has been omitted. This being so:
+</details>
+
 <details><summary>सर्वज्ञानारायणः (मन्वर्थनिबन्धः)</summary>
 
 अदूदुहत्सारग्राह्यर्थमाकृष्टवान् सावित्र्याः सावित्रीति निरुषपदेन पठनरूढात्तत्कवितुर्वरेण्यमिति गृह्यते न तत्सवितुर्वृणीमहैत्यादयः ।

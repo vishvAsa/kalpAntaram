@@ -62,6 +62,11 @@ two weeks, some calamity befalls the man, he should be regarded as a sinner. If 
 अर्वाक् सप्ताहात् साक्षी कुटुम्बरोगादिदर्शनेन मिथ्यावचनस् साक्षाद् एव प्रतिपादितो दण्डयितव्यः । यावन्तं तदनृतेन दापितो वा दण्डितश् च । ऋणव्यवहारार्थं त्व् अन्यत्र शास्त्रसामर्थ्यापेक्षया । एवम् उभयं मिथ्यावचनेषु साक्षिषु प्रकल्प्यम् । असाक्षिकेषु तावद् व्यवहारेष्व् एवम् अन्मानसाक्षिनिमित्तो निर्णयः ॥ ८.१०९ ॥
 </details>
 
+<details><summary>भारुचिः (En - GPT 6.2 Sol.)</summary>
+
+A witness whose false speech is thus directly established by the appearance of illness in his family and the like within a week should be punished, to the amount which by his falsehood he has caused [another] to be made to pay or to be fined. Outside the subject of debt litigation, it is according to the implication of the treatise. Thus both are to be applied in the case of witnesses who make false statements. In the foregoing, determination in lawsuits has thus been made by means of inference and witnesses. [The reading of the last sentence is slightly corrupt.]
+</details>
+
 <details><summary>मानवार्यभाष्यम्</summary>
 
 पदा०-(सामध्वनौ, ऋग्यजुषी, कदाचन, न, अधीयीत) साम की ध्वनि में ऋग्वेद तथा यजुर्वेद कदापि न पढ़े (च) और (वेदस्य, अन्तं, अधीत्य) वेदान्त को पढ़कर (अपि, वा) अथवा (आरण्यकं, अधीत्य) ऐतरेयादि आरण्यक को पढ़कर तत्काल वेद का अध्ययन प्रारम्भ न करे ॥  

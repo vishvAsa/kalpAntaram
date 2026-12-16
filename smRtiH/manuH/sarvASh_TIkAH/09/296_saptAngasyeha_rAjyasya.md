@@ -85,3 +85,8 @@ See Comparative notes for [Verse 9.294].
 
 यस्मात्,
 </details>
+
+<details><summary>भारुचिः (En - GPT 6.2 Sol.)</summary>
+
+Because—
+</details>

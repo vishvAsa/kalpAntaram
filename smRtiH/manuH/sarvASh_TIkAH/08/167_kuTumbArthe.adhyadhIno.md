@@ -99,3 +99,8 @@ See Comparative notes for [Verse 8.166].
 
 "मम परोक्षे ऽप्य् एतद् अध्यधीनेन त्वया कर्म कस्मात् क्र्तम्" इति न विचारयेत् । एवम् अविचार्य तद्धनं प्रतिकुर्यात् । अथ वा पूर्वश्लोकशेषार्थो ऽयं वर्णनीयः । कथं कृत्वा । **कुटुम्बार्थे** ऽप्य् अधीनो ऽपि तावद् **व्यवहारं यम् आचरेत्** प्रमाणीभवेत् ज्यायसः, किं पुनर् बान्धवानाम् । एवं च सति मत्तोन्मत्ताध्यधीनकृतो व्यवहारो न सिध्यतीत्य् उक्तम् । अथ त्व् "असंबन्धकृतो व्यवहारो न सिध्यति" इत्य् एतस्माच् छक्यते कथंचिद् अध्यधीनस्य ज्यायसि परोक्षे गृहार्थे स्वातन्त्र्यं कल्पयितुम् । ततः सार्थ एवायं श्लोको यथैनम् अवोचाम सामर्थम् । कुटुम्बार्थं पुनर् अध्यधीनस्य धनं प्रयुक्तम् — ॥ ८.१६६ ॥
 </details>
+
+<details><summary>भारुचिः (En - GPT 6.2 Sol.)</summary>
+
+That is, for the maintenance of the family when the master is absent. The superior is the master of the dependent person. He should not dispute it, saying, “Why was this act performed by you, a dependent person, in my absence?” Without disputing it in this way, he should repay that wealth. Or this is to be explained as supplementary to the preceding verse. How? When even a transaction entered into by a dependent for the sake of the family is authoritative for his superior, how much more so for the relatives? Thus it was said that a transaction entered into by one intoxicated, insane or dependent is not established. But from the expression, “a transaction entered into by one lacking the requisite connection is not established,” it is possible somehow to establish independence for the dependent in household business in the absence of his superior. Therefore the verse has a purpose according to the implication we have stated. But wealth lent to a dependent for the sake of the family [leads into the following discussion].
+</details>

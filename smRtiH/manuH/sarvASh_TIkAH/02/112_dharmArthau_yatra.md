@@ -83,6 +83,17 @@ wealth, nor desire to serve nor clxance of riches,—there one may perish along 
 इति । एवं चानेनाध्यापकेन नाभावो (?)
 </details>
 
+<details><summary>भारुचिः (En - GPT 6.2 Sol.)</summary>
+
+Such a person is not the hired teacher [in the censured sense], since hire is well known as an agreement for a certain amount in the relevant verse (possibly 3.156). Thus the teacher who teaches for remuneration in this manner is to be distinguished as a hired teacher [the precise distinction is uncertain], owing to the force of the prescription. Otherwise teaching one who wishes to serve or gives wealth would itself have been prescribed [in a contradictory way]. He will also speak of the gift due to a teacher and of teaching as an injunction [the first clause is damaged]:
+
+षण्णां तु कर्मणाम् अस्य त्रीणि कर्माणि जीविकाः । १०.७६
+
+“Of his six occupations, three are means of livelihood” (10.76).
+
+Thus, for such a teacher, there is no [remainder corrupt].
+</details>
+
 <details><summary>सर्वज्ञानारायणः (मन्वर्थनिबन्धः)</summary>
 
 धर्मः उक्तेषु दशसु । अर्थःपरिभाषांविना भविष्यदर्थसंभावना । शुश्रूषा परिचर्या । सावि तद्विधाऽध्ययनस्य यादशमभ्यर्हितत्वंतदनुरूपा ऊषरे लवणभूमौ ११२ ॥

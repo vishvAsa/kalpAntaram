@@ -48,6 +48,11 @@ This verse is quoted in the *Aparārka* (p. 282) as indicating that the learned 
 **सर्वं स्वं ब्राह्मणस्येदम्** । स्वम् इव **स्वम्** । कथं गम्यते ऽऽस्यैवं लुप्तोपम्[आ]त्वम् । स्तुतिप्रकरणसामर्थ्यात् नेय[म्] । राजदण्डप्रायश्चित्तोपदेशसामर्थ्येभ्यश् चायम् एवार्थो गम्यते (?) । यथा **[२९]** हि पूर्वोत्तरविरोधाद् उभयशास्त्रं प्रस्ज्येत यत् किं च जगतीगतम् अअन्यदीयम् अपि यद् वा हिरण्यादि । न केवलं याजनाध्यपनप्रतिग्रहादिभिर् आगतं गुणवन्तं च प्रत्य् एषा स्तुतिः । यद् अयम् आह — श्रैष्ठ्यैनाभिजनेनेदं मुखोद्भवत्वेन एतच् चेतनयोर् अपि साहचर्यात् । ब्राह्मणविशेषस् तु तैर् एव । अतश् चैवंविधो ब्राःमणः सर्वम् अअर्हति । अर्हतिशब्दाच् च स्तुतिपरम् एतत् प्रतीयते यथावोचाम, न तु स्वस्वामिसम्बन्धो प्पदेशपरम् । तथा च सति स्तुत्या गुणवृत्त्या चेदं शक्यम् एवं वक्तुम् ।
 </details>
 
+<details><summary>भारुचिः (En - GPT 6.2 Sol.)</summary>
+
+“All this is the property of the Brāhmaṇa”: his property in the sense of being like his property. How is it known that the comparison is implicit? From the force of the section, which is a section of praise. And this very meaning is understood from the force of the rules prescribing royal punishments and expiations [uncertain reading]. Otherwise, there would be a contradiction between the preceding and following passages and conflict in both parts of the treatise. “Whatever exists in the world”: even what belongs to another, or gold and the like; not only what has been acquired through officiating at sacrifices, teaching, receiving gifts and the like. And this is praise with reference to a person possessing the relevant qualities. Thus he says, “By reason of superiority and birth,” that is, origin from the mouth. This has already been mentioned in conjunction with the two [uncertain phrase]. The distinction of the Brāhmaṇa is due to those very qualities. Hence the Brāhmaṇa of such a kind is worthy of all. From the word “is worthy” it is understood that the statement is intended as praise, as we have explained, not as a teaching of a relation between property and owner. This being so, the expression is possible by reason of praise and figurative usage.
+</details>
+
 <details><summary>सर्वज्ञानारायणः (मन्वर्थनिबन्धः)</summary>
 
 सर्वस्वमिति । सर्वस्याब्राह्मणस्य यत्संबन्धिस्वंतत् ब्राह्मणस्यैव । एतच्च तस्य हरणे दोषाल्पत्वैनौपचारात् तत्रहेतुः श्रेष्ठ्येनेति । अभिजन उत्पत्तिस्थानंपुण्यरूपम् ।

@@ -111,6 +111,11 @@ attend diligently on his Teacher; the same conduct has to be observed by him tow
 **नियम**ग्रहण(ं)? प्रदर्शनार्थम् । तथा च तान् अपि वक्ष्यति । नियमास् तावद् इमे तस्य भवन्ति ।
 </details>
 
+<details><summary>भारुचिः (En - GPT 6.2 Sol.)</summary>
+
+The mention of observances is illustrative, for he will also state the [restraints]. The following are first his observances:
+</details>
+
 <details><summary>सर्वज्ञानारायणः (मन्वर्थनिबन्धः)</summary>
 
 इमान्वक्ष्यमाणान् ।

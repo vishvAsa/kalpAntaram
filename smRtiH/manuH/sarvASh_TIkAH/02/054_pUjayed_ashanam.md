@@ -100,6 +100,18 @@ silent, he shall be happy while eating.’
 इत्य् अन्नं किलैवम् आहेति श्रूयते । **अद्याच् चैतद् अकुत्सयन्** वाङ्मनोभ्यां कदन्नत्वाद् इति दोषैर् भुञ्जानो ऽपि च ता दृष्ट्वा मनस्तुष्टिं कुर्वीत एताह (इत्य् आह?) । स्थितिहेतुत्वं बुद्ध्वान्नस्य क्षुद्दुःखोपघातकत्वं (?) च **प्रसीदेच् च** । **दृष्ट्वेति** वर्तते । अन्यनिमित्ते ऽपि च क्रोधे तु त्यागेन **प्रतिनन्देच् च** स्तूयाद् अव्ये(प्ये)न (?) निन्द्यम् अशनं सभूतगणा (?) नगकथा (?) । अनेन **नित्य**ग्रहाच् चैते ऽपि वर्णधर्मा एवास्याः स्तुतिर् अनुष्ठानाय ।
 </details>
 
+<details><summary>भारुचिः (En - GPT 6.2 Sol.)</summary>
+
+Honouring food involves regarding it as connected with a particular deity [the opening wording is uncertain]; food is [honoured in relation to] its purpose of sustaining life. Accordingly there is a traditional statement:
+
+यो मां दशति प्राणाय भुञ्जानः शास्त्रविद् द्विजः ।  
+ध्यायन् मम तदर्थत्वं संपूजयति मां सदा ॥
+
+The twice-born man who knows the scripture, who eats me for the sake of sustaining life [daśati in the transcript; the intended sense is eating], and who while eating reflects that this is my purpose, always honours me.
+
+Thus food is said to speak. “He should eat it without despising it” means without censuring it with speech or mind for being inferior food or for such faults. Even while eating such food, he should make his mind satisfied on seeing it. Knowing that food is a cause of continued existence and removes the pain of hunger, he should become serene. The words “on seeing it” continue to apply. Even if anger has arisen from another cause, he should abandon it and welcome the food, that is, commend it [the remaining words are corrupt]. Because “always” is mentioned here, these too are duties of varṇa. The praise that follows is for the purpose of inducing their performance.
+</details>
+
 <details><summary>सर्वज्ञानारायणः (मन्वर्थनिबन्धः)</summary>
 
 । पितुंनुस्तोषमित्यादिमन्त्रैरत्र स्तुतिः पूजाअकुत्सयन् विरसमेतदन्नमित्याद्यनवदन् हृष्येत्सन्तोषंकुर्यात् प्रसीदेदुतान्न द्वेषोपि पूर्वंतदेतन्निवर्तयेत् प्रतिनन्देत् प्रीतिद्योतकवचनान्युच्चारयेत् ।

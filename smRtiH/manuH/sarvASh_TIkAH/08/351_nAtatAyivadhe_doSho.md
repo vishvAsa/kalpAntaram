@@ -75,3 +75,15 @@ See Comparative notes for [Verse 8.350].
 
 ईषत्प्रत्यवायायान्ये ऽत्रातत्यिनो गुर्वादयो ऽपि वध्या भवन्तीति शिष्टानाम् अप्य् आततायिनां वधम् इच्छन्ति । अपरे हीनाततायिवधं निर्विकल्पं मन्यन्ते, समे तु विकल्प आत्मनः परस्य वा विशिष्टे आत्मत्यागद एवाकुशलारम्भसामर्थाद् इति । तद् एतद् यथासंभवम् उक्तपरिहारं पूर्वश्लोकविवरण एवेति । साहसस्य च प्रतिषेध एवात्र श्रूयते, न तु दण्डविधिः कश्चिद्, यतः अल्पमध्यमोत्तमापराधेषु साहसिकस्य यथाक्रमं प्रथममध्यमोत्तमसाहसदण्डा एव यथापरिभाषिताः स्युः । अथ वा स्तेयसादृश्यात् साहसिके ऽपि तस्यानुक्तो ऽपि सामर्थ्यात् स्तेयदण्डविकल्पः स्याद् इति ॥ ८.३५० ॥
 </details>
+
+<details><summary>भारुचिः (En - GPT 6.2 Sol.)</summary>
+
+“Anger” is the anger of the one to be killed; the anger of the killer meets, i.e. repels, it. These two verses are for praising the act of force; and that praise is for excluding punishment by the king. Thus in this person's killing of an aggressor, just as there is no punishment by the king, there is also understood to be no adverse consequence. Accordingly Vyāsa says in the conversation of Bhīṣma and Rāma Jāmadagnya:
+
+यो हन्यात् समरे क्रुद्धो युद्ध्यन्तम् अपलायिनम् ।  
+ब्रह्महत्या न तस्यास्ति इति दर्मेषु निश्चयः ॥ इति ।
+
+One who, angered in battle, kills a man who is fighting and does not flee, incurs no sin of slaying a Brahmin: this is the settled conclusion concerning dharma.
+
+Others who hold that there is a slight adverse consequence here accept the killing even of cultured persons who are aggressors, thinking that even gurus and the rest, if aggressors, are liable to be killed. Others consider the killing of an inferior aggressor to be without alternative; in the case of an equal there is an alternative, either of oneself or of the other; in the case of a superior, only the abandonment of oneself, because undertaking an unwholesome deed has such an implication. [The reading of the last phrase is uncertain.] This has, as far as applicable, been answered in the explanation of the preceding verse. And here only the prohibition of sāhasa is heard, not any rule as to its punishment. Hence in minor, intermediate and grave offences of the perpetrator of sāhasa, the fines for the first, middle and highest sāhasa, respectively, should be as defined. Or, owing to resemblance to theft, there may be, by implication, the alternative punishments of theft even for a perpetrator of sāhasa, though not stated for him.
+</details>

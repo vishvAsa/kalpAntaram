@@ -144,6 +144,11 @@ Agnihotra, to live by the prescribed professions and to avoid sexual intercourse
 विवाहः प्रयोजनम् अस्य सो ऽयं **वैवाहिकः** । केषाञ्चित् गृह्यकाराणाम् आहितः, केषाञ्चिद् अनाहितः । उभयेषाम् अपीदं **विधानं** तस्मिन् **कुर्वीत** **गृह्यकर्मा**ष्टकपार्वणादि **पञ्चयज्ञविधानं** वक्ष्यमाणं यत् किं च वैश्वदेवार्थं वाष्टकं प्रत्य्ग्रहम् अहः प्रभृति च । तत्र स्मार्तकर्मारम्भः । किं कारणम् । एतव् एवं प्रत्यहं कर्मानुष्ठीयते । तस्मात् –
 </details>
 
+<details><summary>भारुचिः (En - GPT 6.2 Sol.)</summary>
+
+That whose purpose is marriage is the marriage fire. According to some Gṛhya authors it is formally established, according to others it is not formally established. This prescription is for both. In it he should perform the domestic acts, the Aṣṭakā, Pārvaṇa and the like, the procedure of the five sacrifices which is to be stated, whatever is for the sake of Vaiśvadeva, the Aṣṭakā, reception of gifts [or the morning rite; text uncertain], the beginning of the day and the like. Here there is the undertaking of Smārta rites. Why? These very rites are thus performed every day. Therefore:
+</details>
+
 <details><summary>सर्वज्ञानारायणः (मन्वर्थनिबन्धः)</summary>
 
 वैवाहिके यन्नाग्नौ लाजहोमः कृतस्तस्मिन् गार्ह्यंगृह्योक्तंविवाहोत्तरकालीनंस्वकीयंकर्म नित्यनैमित्तिकशान्तिकपौष्टिकरूपम् । पञ्चयज्ञविधानं गार्ह्येपि पृथगुक्तं । प्रवसतात्वृत्विगादिभिर्गृह्याग्नावेव तत्कर्तव्यमित्येतदर्थ । पञ्चयज्ञपदंवैश्र्वदेवमात्रपरम । पक्ति स्वान्नपाकं । गृही गृहे निवसन् ।

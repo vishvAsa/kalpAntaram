@@ -54,6 +54,11 @@ See Comparative notes for [Verse 8.118].
 त्रयः श्लोका दण्डप्रकॢप्त्यर्थाः । साक्षिणा मिथ्यावचनेषु सहस्रं शतम् इति च यद् उक्तम् अत्र तत्रा[पेक्षया] विकृतस्य वा । एवं प्रथममध्यमोत्तमसाहसग्रहणेषु विशेषतः सर्वं वक्ष्यति ॥ ८.१२०–१२३ ॥
 </details>
 
+<details><summary>भारुचिः (En - GPT 6.2 Sol.)</summary>
+
+Three verses serve to establish penalties. The expressions “a thousand” and “a hundred” stated here in regard to false statements by witnesses are to be considered with reference to that [particular case], or of one acting improperly. Similarly, as regards the mention of the first, middle and highest sāhasa penalties, he will state everything specifically.
+</details>
+
 <details><summary>मानवार्यभाष्यम्</summary>
 
 कल्याण युक्त हो अर्थात् "अच्छा" "बहुत अच्छा" ऐसे को (वा) अथवा (भद्र, इति, एव, वदेत्) केवल "अच्छा" ही कहे और (शुष्कवैरं, विवादं) निष्प्रयोजन शास्त्रा तथा विवाद (केनचित्, सह, न, कुर्यात्) किसी के साथ न करे ॥

@@ -103,6 +103,11 @@ without having repeated mantras, eats pus and blood; he who eats without having 
 अतिथिपक्षप्रकरणे चेदम् अत्यन्तविशिष्टपूजासाधनं केषाञ्चिद् अपूज्यानाम् अभिधीयते ।
 </details>
 
+<details><summary>भारुचिः (En - GPT 6.2 Sol.)</summary>
+
+In the section concerning the treatment of guests, the following means of exceptionally distinguished honour for some persons not [technically] treated as guests is stated:
+</details>
+
 <details><summary>सर्वज्ञानारायणः (मन्वर्थनिबन्धः)</summary>
 
 अघंपापहेतुं । आत्मकारणादात्ममात्रकारणात् । एतदन्नं सतां यज्ञशिष्टाननं पञ्चमहायज्ञावशिष्टत्वेनासनीयं विधीयते वेदे ।

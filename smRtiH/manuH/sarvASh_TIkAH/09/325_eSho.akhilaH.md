@@ -48,3 +48,8 @@ See Comparative notes for [Verse 9.323].
 
 श्लोकद्वयेन राजधर्मोपसंहारो [वैश्य]शूद्रवृत्तिधर्मोपक्षेपविशेषार्थो विज्ञेयः । तथा च तं विशेषं प्रदर्शयति- यत्कृतो ऽस्य पुनरारम्भः ॥ ९.३२४–२५ ॥
 </details>
+
+<details><summary>भारुचिः (En - GPT 6.2 Sol.)</summary>
+
+The conclusion of the royal dharmas by two verses is to be understood for the purpose of particularly introducing the occupational dharma of the Vaiśya and Śūdra. And accordingly he shows that particular matter on account of which this is undertaken again.
+</details>

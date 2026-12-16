@@ -65,3 +65,8 @@ Hiraṇyagarbha, not asking him about his study, *gotra*, Vedic text or family.�
 
 एवं च भोजनग्रहणं सर्वप्रतिग्रहप्रदर्शनार्थम्, कुलगोत्रग्रहणं च सर्वात्मगुणानां न कुर्याद् इति सामान्याद् अवगन्तव्यम् ।
 </details>
+
+<details><summary>भारुचिः (En - GPT 6.2 Sol.)</summary>
+
+Thus the mention of a meal illustrates every acceptance of gifts, and the mention of family and gotra illustrates all one's own qualities. From the general character of the expression it is understood that he should not do so.
+</details>

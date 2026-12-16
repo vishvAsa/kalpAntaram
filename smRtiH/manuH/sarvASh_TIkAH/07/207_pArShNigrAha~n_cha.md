@@ -22,3 +22,8 @@ title = "207 पार्ष्णिग्राहञ् च"
 
 पार्ष्णिग्राहाक्रन्दानुबन्धम् अविक्ष्य हिरण्यादि यत्राफलं संगृह्णीयात् ॥ ७.२०७ ॥
 </details>
+
+<details><summary>भारुचिः (En - GPT 6.2 Sol.)</summary>
+
+Having considered the consequences connected with the enemy in the rear and the supporting ally, he should collect gold and the like as the result of the expedition.
+</details>

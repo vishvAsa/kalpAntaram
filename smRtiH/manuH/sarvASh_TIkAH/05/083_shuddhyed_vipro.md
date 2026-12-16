@@ -122,6 +122,11 @@ Brāhmaṇa lasts three days, that of the Śūdra lasts twelve days; and that of
 ब्राह्मणदशाहस्येतरविधित्सया पुनर्वचनम् । अस्यार्थं केचिद् आहुः – वैकल्पिकम् इदं येन पूर्वो विधिश् चतुर्णाम् एव । तथा च वक्ष्यति- "धर्मेप्सवश् च धर्मज्ञाः" (म्ध् १०.१२७) इत्य् एवम् । <u>अपरे</u> तु सन्निधानाभ्याम् एतत् कल्पयन्ति । गौतमस् त्व् एतन् नेच्छति । तच् च प्रदर्शयितव्यम् ।
 </details>
 
+<details><summary>भारुचिः (En - GPT 6.2 Sol.)</summary>
+
+The ten days of the Brāhmaṇa are stated again in order to prescribe the other cases. Some explain the meaning of this as an alternative, since the earlier rule concerns all four varṇas. Accordingly he will say, “those desiring dharma and knowing dharma” (10.127), and so on. Others determine this according to presence and absence [reading uncertain]. Gautama does not accept this; that should be demonstrated.
+</details>
+
 <details><summary>सर्वज्ञानारायणः (मन्वर्थनिबन्धः)</summary>
 
 दशाहस्थाने क्षत्रियादिषु विशेषाभिधानार्थं विप्रसंबन्धेन विहितंदशाहमनूद्य विशेषमाह शुद्ध्येद्विप्रैति ।

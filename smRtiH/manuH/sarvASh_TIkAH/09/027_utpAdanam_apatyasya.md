@@ -73,3 +73,8 @@ See Comparative notes for [Verse 9.26].
 
 अयम् अपरः स्त्रीप्रशंसार्थः श्लोकः पूर्वोक्तप्रयोजनार्थ एव विज्ञेयः ॥ ९.२७ ॥
 </details>
+
+<details><summary>भारुचिः (En - GPT 6.2 Sol.)</summary>
+
+This other verse for the praise of women is to be understood to be for the very purpose stated above.
+</details>

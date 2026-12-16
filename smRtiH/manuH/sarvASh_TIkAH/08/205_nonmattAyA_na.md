@@ -61,3 +61,8 @@ See Comparative notes for [Verse 8.204].
 
 एवं च सति दोषवत्यास् तद्दोषाकथने विप[र्ययण दाता दण्ड्यः, पूर्वम् आ]वेदने ऊढायाश् च दोषवत्या अपि परित्यागो नास्ति । क्रमप्राप्तं संभूयसमुत्थानम् अधुनोच्यते, यतः तदर्थं श्रौतम् उदाहरणं दर्शयति ॥ ८.२०४ ॥
 </details>
+
+<details><summary>भारुचिः (En - GPT 6.2 Sol.)</summary>
+
+Thus, conversely, the giver of one having a defect is liable to punishment if he does not state it. When it has been disclosed beforehand, even a woman possessing a defect, once married, is not to be abandoned. Now the subject that comes next in order, undertaking jointly, is stated. Therefore he shows a Vedic illustration for that purpose.
+</details>

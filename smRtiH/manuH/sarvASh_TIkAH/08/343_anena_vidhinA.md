@@ -47,3 +47,8 @@ This sums up the section.—(343)
 
 उपसंहारार्थः श्लोकः ॥ ८.३४२ ॥
 </details>
+
+<details><summary>भारुचिः (En - GPT 6.2 Sol.)</summary>
+
+This verse is for the purpose of conclusion.
+</details>

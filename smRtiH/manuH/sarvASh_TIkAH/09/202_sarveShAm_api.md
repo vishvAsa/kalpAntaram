@@ -61,3 +61,8 @@ See Comparative notes for [Verse 9.201].
 
 प्रकरणात् क्लीबादीनाम् इदम् उच्यते ग्रासाच्छादनदानं यावज्जीवम् ॥ ९.२०२ ॥
 </details>
+
+<details><summary>भारुचिः (En - GPT 6.2 Sol.)</summary>
+
+From the context this giving of food and clothing to the impotent and the rest is prescribed for as long as they live.
+</details>

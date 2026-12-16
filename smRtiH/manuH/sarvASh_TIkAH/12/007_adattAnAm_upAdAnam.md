@@ -110,6 +110,11 @@ been given to him, or associates with the wives of other men, or kills animals i
 अयम् अधर्मः यो धर्माख्यतो (?) विपरीत्[ओ दत्ता]दानं परित्राणम् इन्द्रियसंयमश् चेति । इयं मनोगाग्देहसाधना दशविधा प्रवृत्तिः । कुशलाकुशलविभागेन तु विंशतिप्रकारः । तथा चोभयथा प्रदर्शितेति ॥ १२.७ ॥
 </details>
 
+<details><summary>भारुचिः (En - GPT 6.2 Sol.)</summary>
+
+This is demerit. Its opposite, called dharma, consists in taking what has been given, protecting others, and restraining the senses. This activity, having mind, speech and body as its means, is tenfold; by the division into good and evil it is of twenty kinds. Accordingly it has been shown in both ways. [Reading partly restored.]
+</details>
+
 <details><summary>मानवार्यभाष्यम्</summary>
 
 पदा०-(सीमाविवादधर्मः) १०-सरहद का झगड़ा (दण्डवाचिके, पारुष्ये, च) ११-कठोर बोलना १२-मारपीट करना (स्तेयं, च, साहसं, चैव) १३-चोरी १४-बलात्कार से धनादि का हरण करना (स्त्रीसंग्रहणं, एत्र, च) १५-परस्त्री का ग्रहण च) १७-धन का विभाग (द्यूतं, आह्वयः, एत्र, च) १८-जुआ

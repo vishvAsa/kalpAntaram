@@ -57,6 +57,11 @@ See Comparative notes for [Verse 10.85].
 मांसादीनां श्लोकद्वयेन गुरुलघुत्वप्रदर्सनं प्रायश्चित्तर्थं विज्ञेयम्, गुरुणि गुरुप्रायश्चित्तं यथा स्याल् लघुनि लघ्व् इति ॥ १०.९३ ॥
 </details>
 
+<details><summary>भारुचिः (En - GPT 6.2 Sol.)</summary>
+
+The demonstration in the two verses of the gravity and lightness of meat and the others is to be understood for the sake of expiation, so that a grave expiation is prescribed for a grave fault, and a light one for a light fault.
+</details>
+
 <details><summary>मानवार्यभाष्यम्</summary>
 
 पदा०-( एतैः, चतुर्भिः, अपि, आश्रमिभिः, द्विजैः) इन चारो आश्रमी द्विजों को (दशलक्षणकः, धर्मः, नित्यं, प्रयत्नतः, सेवितव्यः) आगे कहे हुए दशलक्षण वाले धर्म का सेवन यत्नपूर्वक करना चाहिये ॥  

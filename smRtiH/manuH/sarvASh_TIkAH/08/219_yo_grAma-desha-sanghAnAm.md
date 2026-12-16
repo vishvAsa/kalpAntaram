@@ -103,3 +103,8 @@ prescribed for associations, the members thereof shall do all acts according to 
 
 धर्मार्थयुक्तेषु प्रयोजनेषु राजकार्याविरोधिषु गोप्रचारोदकरक्षणदेवतायतनप्रतिसंस्करणादिषु ग्रामादीनां या संविद् उत्पद्यते, तत्र व्यभिचारिणं तस्माद् देशाद् राजा निर्वासयेत् ॥ ८.२१८ ॥
 </details>
+
+<details><summary>भारुचिः (En - GPT 6.2 Sol.)</summary>
+
+In undertakings connected with dharma and material welfare and not opposed to the king's affairs, such as protection of pasture for cattle and water and renovation of shrines of the gods, when an agreement of villages and the rest arises, the king should expel its violator from that territory.
+</details>

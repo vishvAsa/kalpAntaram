@@ -160,3 +160,8 @@ This verse is quoted in *Vivādaratnākara* (p. 512), which adds the following n
 
 वशा वन्द्या, अपुत्रा स्त्रीप्रजा मृतप्रजा वा उभे अपि चैते सामर्थ्याद् विधवे विज्ञेये । निष्कुला कन्याइवापितृमातृका । पतिव्रता [भर्त्रभावे ऽव्यभिचारिणी । विधवा भर्तृरहिता] । विधवापतिव्रता सामर्थ्याद् गृह्यते, प्रोषितपुत्रा वा । एतासाम् अपि यत् स्त्रीधनं भर्तृधनं वा तद् अपि राज्ञा स्वबन्धुभ्यो रक्षितव्यम् । यथा बा[लरक्थस्य तथानाथधन्]आनाम् एव च राज्ञा सामान्यतो रक्षणं कर्तव्यम् इत्य् अनुशासनम् । अनाथानां त्व् अत्र विशेषेणोपदेशो युक्त आदरार्थः ॥ ८.२८ ॥
 </details>
+
+<details><summary>भारुचिः (En - GPT 6.2 Sol.)</summary>
+
+A barren woman is one incapable of bearing children; one without a son is one who has female offspring or whose offspring are dead. By implication both of these are to be understood as widows. One without a family is an unmarried girl without father or mother. A woman devoted to her husband is one who does not act unfaithfully in the absence of her husband; a widow is a woman without a husband. By implication a faithful widow, or one whose son is away, is included. Whatever women's property (*strīdhana*) or husband's property these women have is likewise to be protected by the king from their relatives. Just as in the case of the property of minors, the general instruction is that the king is to protect the property of those without protection. The particular instruction regarding the unprotected here is appropriate for the sake of special attention.
+</details>

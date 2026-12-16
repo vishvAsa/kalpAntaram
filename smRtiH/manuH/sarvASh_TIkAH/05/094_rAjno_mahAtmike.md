@@ -65,6 +65,11 @@ there is immediate purification,—not so for one who has lost his kingdom; as t
 महान् आत्मा यस्य स्थानस्य यस्मिन् वा तद् इदं **माहात्म्यकं** तत्स्थितस्य **राज्ञः** **सद्यःशौचं** येन तत्स्थानं **प्रजानां परिरक्षार्थम्** । तथा चैतद् दर्शयति "**आसनं चात्र कारणम्**" इति । अतश् च नक्षत्रमात्रस्येदं ग्रहणम् । राजशब्देन अभिषेकादिगुणयुक्तस्य प्राणानां पालयितुः । किं च –
 </details>
 
+<details><summary>भारुचिः (En - GPT 6.2 Sol.)</summary>
+
+That position whose character is great, or in which there is greatness of self, is exalted. Immediate purification applies to the king who occupies it, because that office is for the protection of the people. And he shows this by the words “his office is the reason here.” Thus it is not a mere reference to a Kṣatriya as such [read na kṣatramātrasya]. By the word king is understood one endowed with qualities such as consecration, a protector of living beings. And further:
+</details>
+
 <details><summary>सर्वज्ञानारायणः (मन्वर्थनिबन्धः)</summary>
 
 उक्तमर्थमेकदेशेनविवृणोति राज्ञैति । यत्रस्थितस्य महानात्माभवति तद्व्यवहारदर्श नादिस्थानं माहात्मिकंतत्र स्थानेतन्रापि धनार्थितया तत्करणे नाशौचाभावः किंतु प्रजारक्षोद्देशेन करणैत्याह प्रजानामिति । आसनमवस्थानं अत्र सद्यःशौचकारणम् ।

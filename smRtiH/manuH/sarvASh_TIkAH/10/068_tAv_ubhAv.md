@@ -61,3 +61,8 @@ seq*.\]]
 
 पारशवादिः सत्य् अपि बीजप्राधान्ये क्वचित्, उत्तरः चण्डालादिः प्रतिलोमतः पितृदोषात् सत्य् अपि योनिप्राधान्ये क्वचित् । लोकदृष्ट्या तु स्वजातिजान् अन्तरजान् पुनः स्तौति ॥ १० ६९ ॥
 </details>
+
+<details><summary>भारुचिः (En - GPT 6.2 Sol.)</summary>
+
+[After the first line:] Not only the Caṇḍāla and the others, but also the Pāraśava and others. As was said [in the next line]. The Pāraśava and the others, despite the predominance of the seed in some cases; the latter, the Caṇḍāla and the others, born in reverse order, owing to the father's defect, despite the predominance of the womb in some cases. But with a worldly example he again praises those born of their own jāti and the following jātis.
+</details>

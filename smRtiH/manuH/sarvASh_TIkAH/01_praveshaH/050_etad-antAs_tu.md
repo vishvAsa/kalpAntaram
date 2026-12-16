@@ -60,6 +60,18 @@ This description of the cycle of births and deaths as being due to Virtue and Vi
 इत्येवमादिना कर्मतो जगतुत्पत्तिप्रदर्शनानन्तरम् इदानीं तस्योपसंहारं प्रलयाख्यं दर्शयति ।
 </details>
 
+<details><summary>भारुचिः (En - GPT 6.2 Sol.)</summary>
+
+Thus transmigration is established as having dharma and adharma for its causes. Likewise Vyāsa says:
+
+ऊर्ध्वमूलम् अधःशाखम् अश्वत्थं प्राहुर् अव्ययम् ।  
+छन्दांसि यस्य पर्णानि यस् तं वेद स वेदवित् ॥
+
+“They speak of the imperishable Aśvattha tree, with roots above and branches below, whose leaves are the Vedic metres. He who knows it knows the Veda.” (Bhagavadgītā 15.1)
+
+After demonstrating by these and similar statements the origin of the world from karma, he now demonstrates its withdrawal, called dissolution.
+</details>
+
 <details><summary>सर्वज्ञानारायणः (मन्वर्थनिबन्धः)</summary>
 
 एतदन्ताइति । स्थावरान्ताब्रह्माद्यागतयोविधाभवन्त्यस्मिन् भूतानांप्राणिनांसंसारे नित्ये अविच्छिन्नप्रवाहे सततयायिनि सर्वदा नाशशीले । नित्यमिति पाठे नित्यंघोरैत्यन्वयः ।

@@ -127,3 +127,13 @@ are—tho desire to collect the fee for the teacher, the celebration of wedding,
 > पात्रस्य हि विशेषेण श्रद्दधानतयैव च ।  
 > अल्पं वा बहु वा प्रेत्य दानस्यावाप्यते फलम् ॥ इति ॥ ११.१–२ ॥
 </details>
+
+<details><summary>भारुचिः (En - GPT 6.2 Sol.)</summary>
+
+Here it is objected: in the immediately preceding conclusion of the tenth chapter it was said, “Hereafter I shall declare the auspicious rule of expiation.” Having regard to that, the section on expiation alone should be introduced, beginning “Not performing the prescribed act,” etc. Otherwise an introduction of an irrelevant subject and an improper interruption of the subject in hand would occur. Thus all this should be taught in the two sections on the duties of the graduate and on the duties in distress, not here. It is answered: owing to the association of these two matters, not finding an occasion even in the two sections stated, their special designation here is appropriate, lest when one of these two mutually connected matters is designated in another section, a lack of coherence should arise because of the difference of subject. Having stated the purpose of undertaking these, the explanation of the two verses now follows. One having wealth should not ask, since it is said “to these when destitute a gift should be given.” And giving is enjoined here, not asking; asking, being understood by implication through the assignment of an occasion, is not to be enjoined. And he shows that it is for the destitute. [The intervening phrase is corrupt.] The fruit would not differ owing to the equality of the teaching. He says it is from both, the restriction and the distinction of the gift. If there were no distinction of fruit from distinction of gift, nobody would exert himself for a special gift having regard to the śāstra. Or because a restriction depending on a gift has been enjoined, and from the restriction, dharma necessarily arises through relinquishing the means of restriction as far as one is able in the distinction of the gift. Thus the distinction in fruit from the distinction of the gift cannot be rejected even when the teaching is the same. Accordingly it was said:
+
+पात्रस्य हि विशेषेण श्रद्दधानतयैव च ।  
+अल्पं वा बहु वा प्रेत्य दानस्यावाप्यते फलम् ॥ इति ॥ ११.१–२ ॥
+
+“Through the distinction of the recipient and through faith, the fruit of the gift, little or great, is attained in the hereafter.”
+</details>

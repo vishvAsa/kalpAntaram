@@ -62,3 +62,8 @@ with irresistible might, the king deciding causes justly,—there the people wil
 
 एतद्रूपं मनुष्याणां प्रशस्तम् अभीष्टं चातस् तेनासता रूपकं कृत्वा स्तौति । अथ वा द्विरूपो दण्डः कुःखदो भयदश् चेति । यतस् तस्य द्वाभ्यां रूपाभ्यां स्तूयते भयहेतुत्वं श्यामतया दुःखहेतुत्वं च लोहिताक्षत्वेनेति, देवतारूपं वेदं शास्त्रप्रत्यक्षं यथाभूतम् अनेनानूद्यते । समाप्ता दण्डस्तुतिः ॥ ७.२५ ॥
 </details>
+
+<details><summary>भारुचिः (En - GPT 6.2 Sol.)</summary>
+
+Such a form is [regarded as] powerful among men and desired [reading uncertain]; hence he praises it by making a metaphor of a form which it does not literally have. Or punishment has two forms, causing suffering and causing fear; hence through the two forms it is praised as a cause of fear by its darkness, and as a cause of suffering through its red eyes. Or it is the form of a deity, directly revealed by the treatise, that is here restated as it is. The praise of punishment is concluded.
+</details>

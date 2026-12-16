@@ -87,3 +87,8 @@ wool-worked, there is a decrease by the thirtieth part. In the case of cloth of 
 
 छिन्नं द्वादशगुणं दाप्यः । एवं सर्वद्रव्याणां लोहादीनां छेदने । साहसप्रकरणे च तत्सादृश्याद् इमौ श्लोकाव् उच्येते ॥ ८.३९५ ॥
 </details>
+
+<details><summary>भारुचिः (En - GPT 6.2 Sol.)</summary>
+
+He is to be made to pay twelve times the deficiency. So it is with deficiency in all articles such as metals. And these two verses are stated in the section on sāhasa because of the resemblance to it.
+</details>

@@ -56,3 +56,8 @@ See Comparative notes for [Verse 11.87].
 
 अयं श्लोको महापातकसमानां निर्देशे पूर्वत्र कृतविचारः ॥ ११.८७ ॥
 </details>
+
+<details><summary>भारुचिः (En - GPT 6.2 Sol.)</summary>
+
+This verse has been considered previously under the designation of sins equal to the great fall-producing sins.
+</details>

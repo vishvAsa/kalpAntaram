@@ -70,3 +70,8 @@ See Comparative notes for [Verse 7.182].
 
 हस्तिबलप्रायो वर्षास्व् अश्वबलप्रायं रिपुं गच्छेत् । एतस्मिन् हि स्वबलकाले गच्छतो राज्ञो ऽवश्यंभावी जयः । व्यसनं च रिपोर् यदा तदा कदाचिद् यायात् । शक्तो [यायाद् अ]नाक्रन्दं च ॥ ७.१८३ ॥
 </details>
+
+<details><summary>भारुचिः (En - GPT 6.2 Sol.)</summary>
+
+One whose force consists chiefly of elephants should go against a foe whose force consists chiefly of horses in the rainy season. For victory necessarily comes to the king who marches at the time suited to his own force. When there is a calamity of the enemy, he should march at any time. One capable should march even without a supporting ally. [The last expression is partly restored.]
+</details>

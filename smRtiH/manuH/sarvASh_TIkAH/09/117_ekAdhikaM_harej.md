@@ -52,3 +52,8 @@ See Comparative notes for [Verse 9.116].
 
 गुणाधिके ज्येष्ठे ईषद्प्रकृष्टगुणे च तदनन्तरजे तदवरेषु च ताभ्यां निकृष्टगुणेषु समेषु वायं विभागः सामर्थ्याद् विज्ञायते । "समेत्य भ्रातरः सह" इति वचनात् प्रतिषिद्धं भगिनीभ्यः पित्र्यधनांशदानम् । इष्यते च तासाम् अनूढतया निमित्तेन तत्प्राप्तिः । यत इदं तदपवादार्थम् आरभ्यते ॥ ९.११७ ॥
 </details>
+
+<details><summary>भारुचिः (En - GPT 6.2 Sol.)</summary>
+
+When the eldest is superior in qualities, the one born immediately after him is of slightly superior qualities, and those below them are inferior in qualities to those two or equal among themselves, this division is understood by implication. By the expression “the brothers coming together,” the giving of a share of the paternal wealth to sisters is excluded; yet they are accepted as entitled to it on the ground of their being unmarried. Therefore this is undertaken as an exception.
+</details>

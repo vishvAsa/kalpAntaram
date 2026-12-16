@@ -59,3 +59,8 @@ atonement for having committed an unlawful act, or for having neglected the stud
 
 अनधीतवेदा **विकर्मस्थाश्** च ये ऽधीतवेदा अपि तेषां अपीदं प्रायश्चित्तम् । यद् अस्य प्रतिषिद्धं तत् तस्य् विकर्म । यथा शूद्रसेवनम् आर्याणाम् ॥ ११.१९१ ॥
 </details>
+
+<details><summary>भारुचिः (En - GPT 6.2 Sol.)</summary>
+
+This is the expiation both for those who have not studied the Veda and for those engaged in forbidden acts even though they have studied it. Whatever is forbidden for a person is his forbidden act, as, for example, service to a Śūdra for Āryas.
+</details>

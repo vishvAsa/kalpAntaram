@@ -71,3 +71,8 @@ See Comparative notes for [Verse 11.228](http://www.wisdomlib.org/hinduism/book/
 
 तथा च सति निवृत्तिर् अपि पूर्ववत् प्रायस्चित्तम् इत्य् एतत् सिद्धम् ॥ ११.२२८ ॥
 </details>
+
+<details><summary>भारुचिः (En - GPT 6.2 Sol.)</summary>
+
+Thus it is established that desisting too is an expiation, as in the preceding case.
+</details>

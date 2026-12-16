@@ -67,3 +67,8 @@ when the man himself has recourse to duplicity and (2) *Paratantra*, in which a 
 
 बलवताभिभूतो दुर्गापाश्रयो द्विविधा बलं कृत्वा स्वकार्यसिद्धिं कुर्यात् । समर्थो वा परानुग्रहे निरण्यादिफलापेक्षया बलस्य केनचिद् अंशेन ऽन्यं राजानम् अनुगृह्णीयात् ॥ ७.१६७ ॥
 </details>
+
+<details><summary>भारुचिः (En - GPT 6.2 Sol.)</summary>
+
+One overcome by a powerful ruler, having taken refuge in a fort, should divide his force in two and accomplish his own undertaking. Or one capable of favouring another should favour another king with some portion of his force, with a view to the result of gold and the like.
+</details>

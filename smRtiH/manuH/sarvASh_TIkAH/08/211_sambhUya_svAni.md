@@ -68,6 +68,11 @@ jointly, will have the earnings according to the amount of their share, greater,
 एकस्मिन् गृहकरणादौ सूत्रकारवधकिस्थपत्यादीनां गुरुलघुताम् अवक्ष्यानवेक्ष्य वा यथास्मरणं **कर्तव्यांशप्रकल्पना** । न ह्य् अशिल्पेषु व्यवहारेषु वा मनुष्याणां तुल्यता शक्या ग्रहीतुम् । अदत्तानपकर्म[वर्]णार्थम् इदम् आह — ॥ ८.२१० ॥
 </details>
 
+<details><summary>भारुचिः (En - GPT 6.2 Sol.)</summary>
+
+In one undertaking such as building a house, the shares of the surveyor, carpenter, architect and others must be determined according to Smṛti, considering or not considering the greater and lesser work. For equality of men in crafts or in transactions cannot be assumed. Now he says this for the purpose of describing the non-fulfilment of a gift promised.
+</details>
+
 <details><summary>मानवार्यभाष्यम्</summary>
 
 तारकस्य ) तमाशा करने वाले ( सुवर्णकर्तुः ) सुनार (वैणव वांस का काम बनाने वाले ( च ) और ( शस्त्रविक्रयिणः ) बेचने वाले का अन्न न खाय ॥

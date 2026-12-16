@@ -79,3 +79,8 @@ fast for one day, the priest for three days; or, if punishment is not inflicted 
 
 युक्तश् च तद्रक्षणाद् अधिकृतस्य राज्ञो वध्यमोक्षणे प्रत्यवायः । विशेषेण तु बलिषड्भागहारिणः शास्त्रप्रत्ययाद् दोषनिर्हारणस्य यथाश्रुतैर् एवोपायैर् दोषनिर्हरणं युक्तम् । प्रायश्चित्तवत् । तथा च शास्त्रलक्षणैव धर्माधर्मव्यवस्थेत्य् उक्तम् । एवं च तदुत्पत्तिप्रामाण्यवत् पापक्षये ऽस्य प्रामाण्यं स्यात् । अदृष्टार्थेषु तावद् एवम् । दृष्टार्थेषु तु राज्यतन्त्रविध्यर्थ उपदेशे यद् वधश्रवणं यथा "द्विट्सेविनश् च हन्यात्" इत्य् उक्तं त[त्र दृष्टप्र]योजनार्थत्वाद् उपदेशस्य न नियतो वधः । एवं च सत्य् उपायान्तरेणापि बन्धनादिना विनियच्छतो न दोषः ॥ ९.२४९ ॥
 </details>
+
+<details><summary>भारुचिः (En - GPT 6.2 Sol.)</summary>
+
+And adverse consequences in the case of releasing one liable to death are fitting for the king appointed to protection in that regard. Particularly for him who takes a sixth of the taxes, removal of faults on the authority of the śāstra by the means of removing faults precisely as taught is fitting, as with expiation. And accordingly it was said that the arrangement of dharma and adharma has the śāstra alone as its defining characteristic. Thus, as in the case of its origination, it would be authoritative in the destruction of this sin. So far this is the case in matters having unseen purposes. But in a teaching having a visible purpose and directed towards the regulation of royal administration, where the hearing of killing occurs, as in the statement, “he should kill those who serve the enemy,” killing is not obligatory, because the instruction has a visible purpose. Thus there is no fault for one who restrains them also by another means, binding and the like.
+</details>

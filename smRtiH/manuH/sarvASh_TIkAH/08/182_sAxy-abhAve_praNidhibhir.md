@@ -113,3 +113,8 @@ the depositor refuses to restore it and dishonestly denies the deposit, he shoul
 
 यदि तं द्वितीयं निक्षेपं यथा [न्यस्तं प्रतिपद्येत् तदा **न**] **किंचिद्** अस्ति **यत् परैर् अभियुज्यते** ॥ ८.१८१ ॥
 </details>
+
+<details><summary>भारुचिः (En - GPT 6.2 Sol.)</summary>
+
+This is connected with the preceding statements. Accordingly it was said, “one who, being asked for the deposit” (8.180), and so forth.
+</details>

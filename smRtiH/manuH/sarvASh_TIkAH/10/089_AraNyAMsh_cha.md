@@ -63,3 +63,8 @@ See Comparative notes for [Verse 10.85].
 
 बहून् इत्य् अपरे पठन्ति । आरण्यपशुप्रतिषेधो नित्यार्थः । एवं च "पशवो ये च मानुषाः" इत्य् अत्र श्लोके ग्राम्यपशूनां विकल्पो विज्ञायते । अत्रापि चैकशफग्रहणाद् अस्वाश्वतरगर्दभानाम् अविकल्पः, खरानां च । ये तु पठन्ति "सर्वांश् चैकशफान् बहून्" इति, तेषां विशेषार्थः पुनरारम्भः । एकशफा बहवो ऽविक्रेयाः इति । एवं च सति ॥ १०.८९ ॥
 </details>
+
+<details><summary>भारुचिः (En - GPT 6.2 Sol.)</summary>
+
+Others read “many.” The prohibition of wild animals is for making it absolute. Thus in the verse “animals including human beings,” option is understood concerning domestic animals. Here too from the mention of one-hoofed animals there is no option with regard to horses, mules, asses and wild asses. But for those who read “all the many one-hoofed animals,” the further undertaking is for a special purpose: many one-hoofed animals may not be sold. And thus—
+</details>

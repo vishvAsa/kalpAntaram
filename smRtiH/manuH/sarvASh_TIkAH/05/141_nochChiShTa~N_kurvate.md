@@ -107,6 +107,11 @@ should be regarded as the teeth; and he should not make much effort to take it o
 शास्त्रप्राप्तस्य प्रतिषेधः । <u>अगन्नयान्त्ययातान्य् आस्यं</u> (अङ्गे पतन्ति गतान्य् आस्यम्??) इत्य् अयं च प्रतिषेधप्रतिप्रसवः । **दन्तान्तरधिष्ठितस्य** स्मृत्यन्तरे जिह्वाभिमर्शनं प्रच्यवनविशिरणान्वितानि च प्रमाणम् ।
 </details>
 
+<details><summary>भारुचिः (En - GPT 6.2 Sol.)</summary>
+
+This is a prohibition of what would otherwise be inferred from the treatise. And the words concerning what has entered the mouth [the citation is corrupt] express an exception to a prohibition. With regard to what is situated between the teeth, another Smṛti is authoritative concerning touching it with the tongue and what is accompanied by its dropping out or separation.
+</details>
+
 <details><summary>सर्वज्ञानारायणः (मन्वर्थनिबन्धः)</summary>
 
 मुख्याः मुखजाः विप्रुषोऽप्सुबिन्दवोत्शिक्षुद्वाह्यद्रव्येषु पतिताअपिनोच्छिष्टतांजनयन्ति-

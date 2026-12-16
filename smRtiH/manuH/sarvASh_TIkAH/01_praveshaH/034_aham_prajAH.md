@@ -37,6 +37,11 @@ title = "034 अहम् प्रजाः"
 उत्तरप्रकरणाभिसम्बन्धार्थः श्लोकः ।
 </details>
 
+<details><summary>भारुचिः (En - GPT 6.2 Sol.)</summary>
+
+The verse is intended to establish the connection with the following section.
+</details>
+
 <details><summary>सर्वज्ञानारायणः (मन्वर्थनिबन्धः)</summary>
 
 अहमिति । प्रजाःसिसृक्षुर्मरीच्यादिद्वारा आदितःसर्गादौ ।

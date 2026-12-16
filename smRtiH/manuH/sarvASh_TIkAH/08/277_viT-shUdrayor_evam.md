@@ -73,3 +73,8 @@ It is quoted in *Vīramitrodaya* (Vyavahāra, 150a).
 
 अयम् अपर उपदेशसामर्थ्याद् विकल्पार्थो विधिर् उच्यते । यदा ब्राह्मणः क्षत्रियम् आक्रोशति तदा तस्य पूर्वसाहसः । यदा च क्षत्रियो ब्राह्मणं तदा तत्र मध्यमः साहसः । एवं क्षत्रियवैश्ययोस् तथा वैश्यशूद्रयोः । एवं च सति शूद्रस्य जिह्वाछेदनवर्जं दण्डनिपातनम् उक्तं भवति ॥ ८.२७५–७६ ॥
 </details>
+
+<details><summary>भारुचिः (En - GPT 6.2 Sol.)</summary>
+
+From the force of the instruction, this other prescription is stated as an alternative. When a Brāhmaṇa abuses a Kṣatriya, then his penalty is the first sāhasa; when a Kṣatriya abuses a Brāhmaṇa, then it is the middle sāhasa. So also between a Kṣatriya and a Vaiśya, and between a Vaiśya and a Śūdra. Thus it is stated that punishment is to be inflicted upon a Śūdra except for the cutting off of the tongue.
+</details>

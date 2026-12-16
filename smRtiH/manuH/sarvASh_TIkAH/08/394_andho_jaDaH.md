@@ -64,3 +64,14 @@ those to whom the acquisition of property is forbidden, shall be free from taxes
 
 अब्राह्मणा अपि सन्तः ब्राह्मणा अपि वानर्हन्तः ॥ ८.३९२ ॥
 </details>
+
+<details><summary>भारुचिः (En - GPT 6.2 Sol.)</summary>
+
+The aged person is included beginning from seventy.
+
+श्रोत्रियेषूपकुर्वंश् च न दाप्यः केनचित् करम् ॥ ८.३९२ ॥
+
+And one who assists Śrotriyas should not be made to pay tax by anyone.
+
+Even though they are not Brahmins, or are Brahmins who are otherwise not qualified. [Reading uncertain.]
+</details>

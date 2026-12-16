@@ -81,6 +81,11 @@ This verse is quoted in *Nirṇayasindhu* (p. 287);—also in *Aparārka* (p. 46
 तस्मात् स्मार्तैवेत्य् अर्थः । एवं चानया प्रशंसया एतद् विज्ञायते [त्] सामर्थ्याच् छ्राद्धकर्मकृतः प्रमीतः स्मार्तकर्मवशाद् यत्र तत्रोत्पन्नाः पुत्रपौत्रैर् विध्युपसंहृतस्य कव्यस्य निमित्ताभावेनाविच्छिन्नसुखोपभोगा **[१३३]** तत्रासते । इतरथा हीयम् आकस्मिकी कर्मप्रशंसा न स्यात् । अनिष्टं चैतत् प्रमाणशास्त्रोपदिष्टत्वाद् अस्य "**तत्र ये भोजनीयाः स्युः**" (म्ध् ३.१२४) इत्य् उक्तम् । यतस् त इम उच्यन्ते ।
 </details>
 
+<details><summary>भारुचिः (En - GPT 6.2 Sol.)</summary>
+
+Proper honour means honouring the invited Brāhmaṇas by attending upon them and the like. Place and time are constituents of śrāddha; purity is that of the food possessing the requisite qualities; the qualifications of the Brāhmaṇas are as prescribed by the śāstra. Extensive arrangements destroy them because śrāddha is taught for all householders at one time. “Therefore one should not desire extensive arrangements” is an explanatory statement: at that time many men possessing the requisite qualities are difficult to obtain. This account of the qualities of the act and the others is not for an independent purpose, because they are not the topic. And by prohibiting extensive arrangements on account of a reason, he permits extensive arrangements when there is capacity. Gautama accordingly says, “अयुजो यथोत्साहम्” — “Odd numbers according to one's means” (15.78, as cited). The following is undertaken to commend the injunction, “He should perform it month by month” (3.122):
+</details>
+
 <details><summary>सर्वज्ञानारायणः (मन्वर्थनिबन्धः)</summary>
 
 सत्क्रियांपूजांब्राह्मणानां देशःशुचिः । कालोऽमावास्यादिः । शौचंदात्रपेक्षयोस्त्रोः । ब्राह्मणसंपदंब्राह्मणगुणान् । तदुपवेशमानादेशप्राप्तेस्तावद्ब्राह्मणार्चानुरोधेन कालप्राप्तेःश्राद्धासंभवाद्देशकालौ हन्तीत्युक्तं । तस्मान्नेहेतेऽतिवदत्सत्क्रियादिसंभवे बहुत्वंप्रशस्तमितिदर्शयति । अतएव नवावरान्भोजयेदिति गौतमः ।

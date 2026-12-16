@@ -52,6 +52,11 @@ See Comparative notes for [Verse 11.173].
 पुंस्य् उपरिभोग्ये पूर्वश्लोक उक्तं प्रायश्चित्तं गुरु । इदं त्व् अन्यद् अन्यत्र प्रदेशे लघु प्रायस्चित्तम् । **योषिति वा द्विज** इति द्विजग्रहणं विसेषार्थम् । तत्स्त्रीपुंसयोर् मैथुनं विसेषयति । **गोयाने ऽप्सु** च याने **दिवा चैवा**याने ऽपि **सवासाः स्नानम् आचरेत्** । सवस्त्रस्नानोपदेशाच् च नित्याद् अधिकं विशिष्टम् इदं नैमित्तिकं स्नानम् उच्यते ॥ ११.१७३ ॥
 </details>
 
+<details><summary>भारुचिः (En - GPT 6.2 Sol.)</summary>
+
+The grave expiation has been stated in the preceding verse for intercourse with a male in the manner of a woman; but this is another light expiation in another place [reading uncertain]. In “or a woman, a twice-born man,” the mention of twice-born is for distinction, qualifying intercourse of that woman and man. In a conveyance drawn by cows, in water and in a vehicle, and even in the daytime when not in a vehicle, he should bathe with his clothes on. And from the teaching of bathing with clothes, this occasional bath is stated as distinguished by being more than the obligatory one.
+</details>
+
 <details><summary>मानवार्यभाष्यम्</summary>
 
 पदा०-(यदा, तु) परन्तु जब (वाहनेन, बलेन, च, परिक्षीणः, स्यात्) वाहन तथा सेना से स्वयं क्षीण=निर्बल हो (तदा) तब (प्रयत्नेन, शनकैः, अरीन्, सान्त्वयन्) धीरे धीरे प्रयत्न से शत्रुओं को शान्त करता हुआ (आसीत) अपने स्थान पर स्थित रहे ॥

@@ -69,3 +69,8 @@ or a cart-load of boneless animals, one should perform the same penance as for k
 
 समुदायहिंसां परिज्ञायास्थिमतां च शूद्रस्यावृत्तस्य हिंसायां यत् प्रायश्चित्तं तच् चरेत् । एतेषाम् एव प्रत्येकं हिंसायाम् अधुनोच्यते ॥ ११.१३९ ॥
 </details>
+
+<details><summary>भारुचिः (En - GPT 6.2 Sol.)</summary>
+
+Having determined the collective injury, and in the case of creatures possessing bones, he should practise the expiation applicable to injury to a Śūdra not of good conduct. Now this is said for injury to each of these individually.
+</details>

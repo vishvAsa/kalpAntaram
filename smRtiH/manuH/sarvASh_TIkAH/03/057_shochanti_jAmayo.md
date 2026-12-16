@@ -48,6 +48,15 @@ family becomes doomed.’
 **शोचन्तीति** । यस्मिन् कुले नवोढा दुहितृस्तुषाद्याः सशोका भवन्ति तत् कुलं क्षिप्रम् एव **विनश्यति **। **यत्र **पुनर्** एता **शोकार्ता न भवन्ति तत् सर्वकालं वृद्धिम् एति ॥ ३.५७ ॥
 </details>
 
+<details><summary>भारुचिः (En - GPT 6.2 Sol.)</summary>
+
+[Whereas] they are favoured by the wealth intended for adorning them:
+
+न शोचन्ति तु यत्रैता वर्धते तद् धि सर्वदा ॥ ३.५७ ॥
+
+Where these women do not grieve, that family always prospers.
+</details>
+
 <details><summary>सर्वज्ञानारायणः (मन्वर्थनिबन्धः)</summary>
 
 जामयः कुलस्त्रियः । तत्कुलंकुटुम्बसमुदायः ।

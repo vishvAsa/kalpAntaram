@@ -55,6 +55,11 @@ an unbaked vessel becomes destroyed through the weakness of the vessel, and the 
 एतद् द्रव्यविषयो वा । अयं विधिर् उत्पाते तेषां द्रव्याणां निदर्शनार्थत्वाद् वै तेषां ग्रहणस्य सामान्येनेव स्तुत्यर्थः । प्रकृतस्य प्रतिग्रहविधेः । तथा च हिरण्यादिग्रहणं विवक्षितम् अस्य विशेषप्रतिषेधार्थाद् आदरार्थम् अयम् उच्यते ।
 </details>
 
+<details><summary>भारुचिः (En - GPT 6.2 Sol.)</summary>
+
+This may be a rule concerning these objects. Or because mentioning these objects is for the purpose of illustration in the matter of acceptance, it is intended for praising in general the rule of acceptance under consideration. Accordingly, the mention of gold and the rest is intended for particular prohibition and is stated for emphasis.
+</details>
+
 <details><summary>सर्वज्ञानारायणः (मन्वर्थनिबन्धः)</summary>
 
 अनंन्पक्कान्नम् । अविद्वान्धर्म्यविधिमजानन् । भस्मीभवति फलशून्योभवति ।

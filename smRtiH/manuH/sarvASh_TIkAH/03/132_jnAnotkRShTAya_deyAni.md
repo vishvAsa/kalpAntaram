@@ -78,6 +78,17 @@ or gold or clothing or land or sesamum, he becomes burnt like fuel; if a man has
 यथा प्रक्षालनविधिज्ञ एव **हस्ताव् असृग्दिग्धौ** समर्थः क्षालयितुं नान्यः, एवम् अर्थञ्ज एवम् आत्मानं परं च तारयितुं समर्थो नेतरः ।
 </details>
 
+<details><summary>भारुचिः (En - GPT 6.2 Sol.)</summary>
+
+The illustration, an explanatory statement, follows:
+
+न हि हस्ताव् असृग्दिग्धौ रुधिरेणैव शुध्यतः ॥ ३.१३२ ॥
+
+For two hands smeared with blood are not cleansed by blood itself.
+
+Just as one who knows the method of washing is alone capable of washing the two hands smeared with blood, and not another, so also the man who knows the meaning is alone able to deliver himself and another, not a different person.
+</details>
+
 <details><summary>राघवानन्दः (मन्वर्थचन्द्रिका)</summary>
 
 अनूचांफलरहित्यंदृष्टान्तेन वदन्वेदज्ञमनुवदति ज्ञानेति । ज्ञानंवेदार्थज्ञानमुत्कृष्टोयस्य तस्मै । कव्यानि पितृदेयानि हवींषि देवदेयानि असृग्दिग्धौ रुधिरलिप्तौ रुधिरेण न शुध्यत्यएवमज्ञोऽफलदैति भावः ।

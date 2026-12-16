@@ -94,6 +94,11 @@ prescribed for him, marrying in families not belonging to the same Ṛṣi-gotra
 "मैत्रो ब्राह्मण उच्यते" (म्ध् ११.३५) इति एतस्माद् अल्पद्रोहाभ्यनुज्ञानम् अप्य् अयुक्तम् । यतो ऽस्मात् सामर्थाद् इयान् द्रोह उपरोधार्थं कल्पते च हिंसायाम् । एवं च सत्य् अनुपरोधेन भूतानां प्रथमं प्रवर्तितव्यं सर्ववृत्तिषु वक्ष्यमाणासु सर्वार्थत्वाद् अस्य विधेर् उदाहरणम् अयाचितलाभस् तदभावोल्पापराधेनायाचितलाभेनैव सर्ववृत्तिष्व् एतद् विज्ञेयम् । एवं च (?) पुत्रदाराच् च त्ययप्राप्तिः (??) धर्मसङ्ग्रहश् च । तद्विपर्ययस् त्व् अनापत्तिः स्याद् **अनापदीत्य्** एतद् विसेषणम् अस्मिन् वृत्तिप्रकरणे ऽधिकारार्थं जीवन्न् अपि चैवम् ।
 </details>
 
+<details><summary>भारुचिः (En - GPT 6.2 Sol.)</summary>
+
+From the statement मैत्रो ब्राह्मण उच्यते (11.35), “A Brāhmaṇa is said to be friendly,” even the permission of a little injury appears inappropriate. But from the force of the statement, only so much injury as is necessary to prevent hardship is allowed in the matter of injury. This being so, one should first act without causing hardship to beings, in all the means of livelihood to be stated, because this rule applies to all of them. For example, there is the acquisition of what has not been solicited; in its absence, [a means of acquiring sustenance involving] a small offense. This is to be understood in all means of livelihood, on the analogy of acquiring what is unsolicited. [The next expression concerning wife and children, loss and accumulation of merit is damaged.] The contrary situation would be one of distress. The qualification “in the absence of distress” is stated in this section on livelihood for the purpose of specifying eligibility. Even when living in this manner:
+</details>
+
 <details><summary>सर्वज्ञानारायणः (मन्वर्थनिबन्धः)</summary>
 
 अद्रोहेण दुःखानुत्पादनेन अल्पद्रोहेण अद्रोहेण वृत्त्यसंभवे जीवेदनापदीत्यापदि बहुद्रोहामपि वृत्तिकुर्यादित्यर्थः ।

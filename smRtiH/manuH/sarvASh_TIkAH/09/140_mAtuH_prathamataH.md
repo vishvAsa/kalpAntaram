@@ -67,3 +67,8 @@ Appointed Daughter offers the first funeral cake to his mother, the second to he
 
 "स एव दद्यात् तत्पिण्डं पित्रे मातामहाय च" इत्य् अत्रोक्तम् अपि सत् पुनर् उच्यते । किम् अर्थम् । कथं नाम पुनरुक्तिः । तत्र मातामहप्रक्रमात् पुत्रिकापुत्रदानं मातामहप्रक्रमं युक्तम् । तस्माद् अयम् अपरः कल्पः पुत्रिकापुत्रपिण्डदानस्य **मातुः प्रथमतः पिण्डं निर्वपेत्** इत्य् एवमादि । अन्येषां तु पाठो ऽर्थश् चास्य श्लोकस- "मातुः प्रथमतः पिण्डं निर्वपेत् पुत्रिकासुतः, द्वितीयं तु पितुः स्वस्य" इत्य् एवम्, अर्थश् च मातुः प्रथमं मामसंकीर्तनं ततः पितुः स्वस्य । ततो मातामहपितामहयोः यत्परयोश् चेति । तत् पुनर् युक्तायुक्ततया विचारणीयम् ॥ ९.१४० ॥
 </details>
+
+<details><summary>भारुचिः (En - GPT 6.2 Sol.)</summary>
+
+Although this has been said in “he alone should give that ball of food to his father and maternal grandfather,” it is said again. For what purpose? How indeed would it not be repetition? There, since the maternal grandfather is the subject, the giving of the ball of food by the appointed daughter's son beginning with the maternal grandfather is proper. Therefore this is another procedure for the offering of balls of food by the appointed daughter's son, beginning with “he should offer the first ball of food to his mother.” The reading and meaning of others for this verse are “the appointed daughter's son should offer the first ball of food to his mother, the second to his own father.” And the meaning is: first mention of the mother's name, then of his own father, then of the maternal grandfather and paternal grandfather, and of those beyond them. That is to be examined as to whether it is proper or improper.
+</details>

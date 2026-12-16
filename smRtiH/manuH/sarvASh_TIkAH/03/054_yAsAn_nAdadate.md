@@ -64,6 +64,11 @@ ancient lore quote the words of Prācetasa to the effect that in cases where the
 अन्तरोपदिष्टस्य कन्याधानग्रहणोपायस्तुतिर् इयम् । तस्माद् एव तद्धनं ग्रहीतव्यं निरुपधेन कन्यार्थम् । येन -
 </details>
 
+<details><summary>भारुचिः (En - GPT 6.2 Sol.)</summary>
+
+Since there are different cases, when the bride-price is taken exclusively for the girl's sake, [there is no] fault, because of the subsequent giving of it [the negation appears to be missing or the clause is otherwise damaged].
+</details>
+
 <details><summary>सर्वज्ञानारायणः (मन्वर्थनिबन्धः)</summary>
 
 यदात्वार्षे कन्यायै गोमिथुनंतथाअनुरागोत्पत्त्यर्थंकन्यायै भूषणादि स्वेच्छया विवाहात्प्रागेव वरोददाति ज्ञातयस्तु वित्तंन गृह्णन्ति तदा ज्ञातीनांविक्रयदोषोनास्ति । यावता कुमारीणांपूजाथैतद्दानंतथाआनृशंस्यंकरुणारूपंतद्वित्तदानंवरेण स्वेच्छया कृतमतोज्ञातीनांनदोषकरमित्यर्थः । यद्वा यत्राददतेतत्कुमारीणां पूजनमानृशंस्यं करुणाप्रवृत्तिजन्यपुण्यहेतुश्चेति व्याख्यातं । आसुरस्तु विवाहः कन्यायाअलंकारस्य विवाहात्पूर्वदाने भवत्येव तल्लक्षणयोगादितिग्राह्यम् ।

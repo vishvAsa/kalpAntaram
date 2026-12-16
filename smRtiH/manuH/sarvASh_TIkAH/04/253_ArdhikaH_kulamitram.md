@@ -66,6 +66,11 @@ made with milk may be eaten even from a Śūdra.’
 **आर्धिको** ऽंशहरः । कश् चासौ । पारशवः तत्कुलीनानां स्नातकानाम् असौ भोज्यान्नः । <u>अपरे</u> तु कृष्यादिव्यवहारेषु सम्भूयकारिणम् आहुः । पितृपितामहानुवृत्तं कुलमित्रम् । गोपालदासनापिता आत्मीया एव । शाके त्व् अश्राद्धिनो ऽपि सन्तः शूद्रा भोज्यान्नाः यतश् चात्मानं निवेदयेद् एभ्यो ऽन्ये ऽपि तदात्मनिवेदनं दर्शयति –
 </details>
 
+<details><summary>भारुचिः (En - GPT 6.2 Sol.)</summary>
+
+An ārdhika is one who receives a share. Who is that? A Pāraśava; his food may be eaten by snātakas belonging to that family. Others say it is one who undertakes cultivation and other occupations in partnership. A family friend is one continued from the time of the father and grandfather. The cowherd, servant and barber are one's own. In respect of [vegetables; reading uncertain], even Śūdras without faith are persons whose food may be eaten. And by “one who presents himself,” he shows that presentation of oneself in the case of others besides these:
+</details>
+
 <details><summary>सर्वज्ञानारायणः (मन्वर्थनिबन्धः)</summary>
 
 अर्धिकोर्धभागेनतस्यभूमौकृषिकुर्वन् । कुलमित्रं कुलपरंपरामित्रसंततिः । गोपालः स्त्रीयगवां पालकः । दासोंगर्भदासः । नापितोपिमुण्डनादिकर्मकारी । आत्मानंनिवेदयेत्त वाह मिवि । भोज्यान्ना एषां कन्दुपक्कशूलपक्कपायसदधिसक्तवः स्मृत्यन्तरोक्ताभोज्याः ।

@@ -64,6 +64,11 @@ See Comparative notes for [Verse 4.7].
 **चतुर्णाम्** इति । एषां कुसूलधान्यकादीनां **चतुर्णाम् अपि **ब्राःमणानां गृहस्थानां मध्यात् यः पश्चात् पठितः स स प्रशस्ततरो बोद्धव्यः । यतो ऽसौ वृत्तिसङ्कोचसंयमधर्मातिशयेन स्वर्गादिलोकजिद् भवति ॥ ४.८ ॥
 </details>
 
+<details><summary>भारुचिः (En - GPT 6.2 Sol.)</summary>
+
+This is praise of the restriction of one's means of livelihood, with reference to the abundance of knowledge, detachment and discrimination. This being so, with reference to the greater or smaller accumulation of the accessories of the acts for a person who has not yet accomplished what is to be done, someone [follows the next verse].
+</details>
+
 <details><summary>सर्वज्ञानारायणः (मन्वर्थनिबन्धः)</summary>
 
 चतुर्णामपीत्यपिशब्देन पूर्वोक्तानांषण्णां वृत्तीनामपि मध्ये संकुचितांवृत्तिमपेक्ष्य संकुचिता ज्यायसीति परशब्दोत्र संकोचलब्धोत्कर्षवृत्तिपरः । तेनात्र चतुष्के परःपरः षट्सु तत्पूर्वैतियाह्यम् ।

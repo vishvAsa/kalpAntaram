@@ -55,3 +55,8 @@ See Comparative notes for [Verse 9.149](http://www.wisdomlib.org/hinduism/book/m
 
 शूद्रायां शुद्धायाम् इदम् उच्यते । अन्यासूत्कृष्टापकृष्टासु धर्माधर्मापेक्षेया (?) विभागः कल्पयितव्यः ॥ ९.१५७ ॥
 </details>
+
+<details><summary>भारुचिः (En - GPT 6.2 Sol.)</summary>
+
+This is stated in regard to a Śūdra woman of pure birth. In the case of other women, superior and inferior, the division must be determined with reference to dharma and adharma. [Reading somewhat uncertain.]
+</details>

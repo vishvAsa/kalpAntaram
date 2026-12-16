@@ -97,6 +97,11 @@ grass.’
 **मौञ्ज्या** इत्य् एतद् विशेषणं **त्रिवृत्** त्रिगुणा **समा** समगुणा । **श्लक्ष्णा** परिघर्षणतनुत्वगुणा । क्षत्रियमेखलाविशेषणार्थं **ज्या**ग्रहनम् । एवं च ब्राह्मणमेखलागुणत्रिवृत्त्वं नास्त्य् अत्र विरोधाद् वैश्यम् एव बलागुणानाम् अविरोधात् सम्भवस् त्रिवृदादीनाम् (?) ।
 </details>
 
+<details><summary>भारुचिः (En - GPT 6.2 Sol.)</summary>
+
+“Mauñjī” is qualified by “threefold,” meaning having three strands; “even,” having uniform strands; and “smooth,” having the quality of fineness when rubbed. The mention of the bowstring specifies the girdle of the Kṣatriya. Thus the threefold character, a qualification of the Brāhmaṇa's girdle, does not apply here, because it would conflict with the bowstring's form. In the case of the Vaiśya, the qualifications such as the threefold character may apply, since there is no conflict [last wording uncertain].
+</details>
+
 <details><summary>सर्वज्ञानारायणः (मन्वर्थनिबन्धः)</summary>
 
 मौञ्जीमुञ्जत्वक्कृता त्रिवृत् त्रिगुणवलिता समामध्येनिम्नोन्नतशून्या श्लक्ष्णा मृदुस्पर्शा मौर्वीनामौषधिभेदकृतावाधनुषि गुणत्वेनार्पिता अतएवास्यां त्रिवृतेतिनान्वितं ज्यात्वापगमापत्तेः शणतन्तुकृतायांतु त्रिवृत्त्वमन्वीयतेऽविरोधात् ।

@@ -127,6 +127,11 @@ Do. (1(?).236).—‘When going to pour the oblation into the fire, he shall tak
 **न पैतृयज्ञिको होमो** (?) **लौकिके ऽग्नौ** यस्माद् **विधीयते,** तस्माद् अनाहिताग्नेर् मासानुमासिकं नियमतो न भवति । श्राद्धं **न** च **दर्शेन विना श्राद्धम्** अनाहिताग्नेर् यस्माद् **विधीयते** । तस्माद् **आहिताग्नेर्** अपि त्रिः संवत्सरविधिः सम्भवति । किं तर्हि । नियमतो मासानुमासिकं तदङ्गत्वाद् भवति ।
 </details>
 
+<details><summary>भारुचिः (En - GPT 6.2 Sol.)</summary>
+
+Since the fire offering belonging to the ancestral sacrifice is not prescribed in the ordinary fire, the monthly rite is not obligatory for one who has not established the sacred fires. And since śrāddha without the new-moon sacrifice is not prescribed [the commentary reads anāhitāgneḥ, 'for one who has not established the fires', apparently corrupt in view of the verse and the following argument], the rule of three times a year is possible even for one who has established the fires. But the monthly rite is obligatory for him, since it is an auxiliary of that sacrifice.
+</details>
+
 <details><summary>सर्वज्ञानारायणः (मन्वर्थनिबन्धः)</summary>
 
 निरग्नीनांविशिंष्यपिच नपितृयज्ञिकैति । पितृयज्ञाङ्गासंबन्धि होमो लौकिके ग्राम्ये न किंतु वैवाहिकेएव । तदभावे ब्राह्मणकरादौ । आहिताग्नेर्यच्छाद्धमाहिताग्निकर्तृकंतन्न दर्शेनविनाऽस्ति । अतोदशम्यादिष्वपि यत्करणमुक्तंतदनाहितत्रेताग्निमपेक्ष्यश्राद्धं पार्वणंप्रकृतत्वात् । प्रतिसांवत्सरिकादित्वन्यदपि कार्यमेव ।

@@ -57,6 +57,11 @@ of the line; the wise man should avoid them with great care at the performance o
 **गर्हिताचार**वचनाद् (?) ये तु काणश्लिपद्यादयः अगर्हिताचाराः स्युस् तेषां युक्तो हव्यावकाशो ऽनेन शास्त्रेण । अथ त्व् अगर्हिताचाराणाम् अपि तेषां तत्रानवकाशः । एवं तर्हि **गर्हिताचार**वचनम् अनर्थकं भवति । अश्रोत्रियास् ते स्युर् अतो वा तेषां तत्रानवकाशो युक्तः स्यात् तत् कारणम् ।
 </details>
 
+<details><summary>भारुचिः (En - GPT 6.2 Sol.)</summary>
+
+Because of the expression “whose conduct is censured,” in the case of a one-eyed person, one suffering from elephantiasis and the like, whose conduct is not censured, there is properly opportunity for the divine offering by this śāstra. If, however, even those among them whose conduct is not censured have no opportunity there, then the expression “whose conduct is censured” would be meaningless. If they were not śrotriyas, it would be proper for there to be no opportunity for them there, for that reason.
+</details>
+
 <details><summary>सर्वज्ञानारायणः (मन्वर्थनिबन्धः)</summary>
 
 एतानन्यांश्च विगर्हिताचारान् । अपाङ्गेयानित्येषांपङ्क्तावपि न भोक्तव्यमित्यर्थः उभयत्र दैवे पित्र्ये च ।

@@ -95,3 +95,8 @@ many sorts; another is servant for a share of the grain...—A servant engaged f
 
 उत्पन्ने वेतने किंचित्कृतकर्मापि दण्डयितव्यः वेतनं च [न] लभेत, येन दर्पात् कर्मणः प्रक्रान्तस्याकृत्स्नकारी ॥ ८.२१४ ॥
 </details>
+
+<details><summary>भारुचिः (En - GPT 6.2 Sol.)</summary>
+
+Even when wages have accrued and he has performed part of the work, he must be punished and should not obtain his wages, because through arrogance he has failed to complete the work he began.
+</details>

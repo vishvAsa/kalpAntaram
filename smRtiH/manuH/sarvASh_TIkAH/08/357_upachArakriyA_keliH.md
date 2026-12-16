@@ -76,3 +76,8 @@ the intention of having intercourse with a woman, all such are declared to he re
 
 **भूषणवाससाम्** उपदेशात् स्त्रीगतानां पुरुषगतानां च स्पर्शनाद् उभयापराधः । यच् चान्यत् स्निग्धदृष्टिनिपातनाङ्गविकारादि तद् अपि संग्रहणम् एव विज्ञेयम् ॥ ८.३५६ ॥
 </details>
+
+<details><summary>भारुचिः (En - GPT 6.2 Sol.)</summary>
+
+From the teaching concerning ornaments and garments, the touching of those on the woman and those on the man implies an offence of both. Whatever else there is, casting affectionate glances, movements of the limbs and the like, is also to be understood as misconduct with women.
+</details>

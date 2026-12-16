@@ -78,3 +78,8 @@ See Comparative notes for [Verse 8.253].
 
 पूर्वे ऽनुभाविनः । इमे तु सामन्ताः कर्णपरंपरया श्रुतवन्तः ॥ ८.२५७ ॥
 </details>
+
+<details><summary>भारुचिः (En - GPT 6.2 Sol.)</summary>
+
+The former ones are persons with direct experience. These neighbouring persons have heard of it through successive oral transmission.
+</details>

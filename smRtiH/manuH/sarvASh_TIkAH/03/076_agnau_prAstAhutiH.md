@@ -54,6 +54,11 @@ This verse is quoted in *Aparārka* (p. 994).
 होमयज्ञस्तुतिर् इयं प्रकरणात् किञ्च नान्यत् ।
 </details>
 
+<details><summary>भारुचिः (En - GPT 6.2 Sol.)</summary>
+
+From the context this is praise of the sacrifice involving an oblation in fire, not something else.
+</details>
+
 <details><summary>सर्वज्ञानारायणः (मन्वर्थनिबन्धः)</summary>
 
 अग्नौ प्रास्ताहुतिरिति वक्ष्यमाणक्रमेणाग्न्यादादित्ययोरन्योन्यतेजः संबन्धादग्निगताहुत्या आदित्याप्यायनंतस्माच्चाप्यायिताद्वृष्टिः ।

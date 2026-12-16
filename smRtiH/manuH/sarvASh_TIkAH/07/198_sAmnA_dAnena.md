@@ -51,3 +51,8 @@ This verse is quoted in *Parāśaramādhava* (Ācāra, p. 403);—in
 
 तत्र **साम** द्विविधं वाक्प्रयोगश् चेष्टाप्रयोगश् चेति । वाक्प्रयोगो गुणवचनं हितवचनम् उपकारानुदर्शनवचनम् आत्मोपनिधानम् इत्य् एवमादि; चेष्टाप्रयोगः स्थिताञ्जलिदानं हस्तग्रहणमुखोपप्रदर्शनं स्वदारदर्शनं [मि]थः संकथनम् इत्य् एवमादि । **दानं** नानाविधैर् द्रव्यैः प्रीत्युत्पादन[प्रतिपादनम्] । **भेद** एकस्योपसंग्रहो ऽन्यस्य निरसनं भीषणं च । एतैस् त्रिभिर् उपायैः **प्रयतेत** जेतुम् ॥ ७.१९८ ॥
 </details>
+
+<details><summary>भारुचिः (En - GPT 6.2 Sol.)</summary>
+
+There conciliation is twofold: employment of speech and employment of gestures. Employment of speech includes speaking of virtues, speaking what is beneficial, reminding of benefits, committing oneself, and the like. Employment of gestures includes offering joined palms while standing, taking the hand, showing a pleasing face, showing one's own wife, conversing with one another, and the like. Giving consists in bringing about and providing gratification by objects of various kinds. Division consists of winning over one and excluding or intimidating another. By these three means he should endeavour to conquer.
+</details>

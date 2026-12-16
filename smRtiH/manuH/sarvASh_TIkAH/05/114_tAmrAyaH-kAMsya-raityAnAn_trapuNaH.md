@@ -85,6 +85,11 @@ heating; for milk, flooding; curd and thickened milk are purified by throwing ou
 **ताम्रादीनां** रक्षादीन्य् उच्यन्ते । शुद्धेः साधनानि भस्म च क्षारशब्देनोच्यन्ते, नान्यत्, तथा बाह्लीकेषु प्रसिद्धेः । **आम्लोदकं** यस्य कस्यचिद् आम्लद्रव्यस्य काञ्चिकं वारि सर्वत्रानुक्तम् अपि प्रसज्यते । आम्लोदकं ताम्रस्यैवार्थत्वान् मस्यापि (?) **रूप्यादेस्** ताम्रं चेद् उपकरोति ततस् तत्रापि ग्राह्यम् । क्षारस्याम्लोदकविधित्सया पुनर्ग्रहणम् । **रूप्य**ग्रहणं चाम्लोदकप्रसिद्ध्यर्थम् । रूप्यसुवर्णयोर् हि केवलम् उदकं भस्म वा । अतो रूप्यां भस्मोदकार्थम् इदं पुनर् ग्रहणम् । प्रायोगिकी वेयं शुद्धिर् याप्यते । तथा च स्मृत्यन्तरे उपघातविशेषेण शुद्धिर् विशेषा उक्ताः । यथा "अमेध्याद् उपहतानां तैजसानाम् आकारादाहावकुलनात्" इति बोधायनः ।
 </details>
 
+<details><summary>भारुचिः (En - GPT 6.2 Sol.)</summary>
+
+For copper and the like, the substances beginning with ashes are stated. As a means of purification, ashes are designated by the word kṣāra, not another substance, as is well known among the Bāhlīkas. Sour liquid is the juice of any sour substance, or sour gruel. Water applies everywhere even if not expressly mentioned. Sour liquid has copper specifically as its object; in the case of silver and other articles too, if it benefits the copper [alloy; reading uncertain], then it is to be used there also. Kṣāra is stated again in order to prescribe sour liquids. The mention of silver is for establishing the appropriate scope of sour liquids [reading uncertain]. For in the case of silver and gold there is water or ashes alone. Thus the repetition of silver is for the purpose of ashes and water. Or this is a purification for ordinary ritual use. Accordingly, in another Smṛti specific purifications are stated according to the specific defilement, as Baudhāyana says: अमेध्याद् उपहतानां तैजसानाम् आकारादाहावकुलनात् [the last words are corrupt], concerning the purification of metal articles defiled by impure substances, by heating and related means.
+</details>
+
 <details><summary>सर्वज्ञानारायणः (मन्वर्थनिबन्धः)</summary>
 
 रैत्यं पैत्तलं । त्रपुरङ्गं । अत्ररैत्यानामिति विकारमुक्त्वा त्रपुणैति प्रकृत्यभिधानात्तत्त त्प्रकृतिविकारयोस्तुल्यंशौचमित्युक्तम् । यथार्हं येन यस्य मलापगमः । क्षारसहितेन वारिणा ताम्ररैत्यव्यतिरिक्तानाम् तयोस्तु अम्लोदकेनअम्लरसेन वारिणाचेत्यर्थः ।

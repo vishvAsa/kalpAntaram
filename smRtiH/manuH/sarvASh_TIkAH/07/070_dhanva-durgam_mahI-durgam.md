@@ -101,3 +101,8 @@ establish a natural fort for purposes of war either in the form of an enclosed i
 
 प्राकारेण वेष्टितं विष्कम्भद्विगुणोत्सेधेनैष्टिकेन शैलेन वा द्वादशहस्त्[आद् ऊर्ध्वम् उ]च्छ्रितेन तालमूलेन कपिशीर्षचिताग्रेण । । । दृढवप्रेण परिष्कृतं **महीदुर्गम्** । अगाधेनानास्रावणीयेन चोदकेन परिवेष्टितम् **अब्दुर्गम्** । समन्ततो ऽर्धयोजनमात्रं घनमहावृक्षचितं **वार्क्षदुर्गम्** । चतुरङ्गबलाधिष्ठितं प्रवरायुधीयपुरुषप्रायं **नृदुर्गम्** । गिरिपृष्टं दुरारोहम् एकमार्गानुगतम् [अन्तर्]नदीप्रस्रवणोदमं **गिरिदुर्गम्** ॥ ७.७० ॥
 </details>
+
+<details><summary>भारुचिः (En - GPT 6.2 Sol.)</summary>
+
+An earthen fort is one enclosed with a wall of brick or stone, its height twice its breadth, rising above twelve cubits [restoration], with a palmyra base [uncertain] and coping at the summit, and furnished with a strong rampart [lacuna]. A water fort is surrounded by deep, impassable water; a forest fort by a dense growth of large trees on every side; a fort of men is occupied by a fourfold army and predominantly by excellent armed men; a mountain fort is upon a mountain summit difficult to ascend, with a single approach and having streams and springs within. [The desert fort is not separately explained in the extant text.]
+</details>

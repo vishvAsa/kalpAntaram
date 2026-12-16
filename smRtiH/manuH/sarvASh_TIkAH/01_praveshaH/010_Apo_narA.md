@@ -111,6 +111,16 @@ of Nārāyaṇa himself, the second half is put in the First Person.\]—“*Tha
 इति ।
 </details>
 
+<details><summary>भारुचिः (En - GPT 6.2 Sol.)</summary>
+
+The waters are called nārāḥ because they were created by Nara, called Brahmā, for the production of the egg. “Since they were his abode”: since they were the place to which he resorted, his support, while he possessed a body within the egg, before the creation of the worlds, for that reason this Brahmā is remembered as Nārāyaṇa. The waters are nārāḥ; they are his ayana, his abode; he is therefore Nārāyaṇa. Thus the Purāṇikas say:
+
+सहस्रशीर्षः पुरुषो रुक्वर्णस्त्वतीन्द्रियः ।  
+ब्रह्मा नारायणाख्यस्तु [अस्पष्टम्] सलिले तदा ॥
+
+The thousand-headed Person, radiant in colour, beyond the senses, Brahmā, named Nārāyaṇa, was then [reading uncertain] in the waters. [The expression sṛṣṭopasalile is corrupt and has not been reconstructed.]
+</details>
+
 <details><summary>सर्वज्ञानारायणः (मन्वर्थनिबन्धः)</summary>
 
 आपैति । नाराइति नाम्नाऽऽपः प्रोक्ताः । नरस्य नेतुः परमात्मनोहि सूनवोऽपत्यानि नाः पूर्वसृष्ट्याद्यावस्य ब्रह्मणस्ता अयनंस्थानंतेन नारायणोब्रह्मा । यथा विष्णुपुराणे । ब्रह्मा नारायणाख्योऽसौ कल्पादौ भगवान्पुरेति ।

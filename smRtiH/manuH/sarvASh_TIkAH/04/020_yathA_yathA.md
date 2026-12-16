@@ -60,6 +60,11 @@ See Comparative notes for [Verse 4.19].
 "बुद्धिवृद्धिकराण्य् आशु धन्यानि च हितानि च" (म्ध् ४.१९) इति पूर्वशोकोतार्थवादस्यास्योपचयपक्षेणेयम् अपरा शास्त्राधिगमस्तुतिः, "नित्यं शास्त्राण्य् अवेकेत" (म्ध् ४.१९) इत्य् अस्य पूर्वश्लोकोक्तस्य विधेः ।
 </details>
 
+<details><summary>भारुचिः (En - GPT 6.2 Sol.)</summary>
+
+This is a further praise of acquiring the treatises, increasing the explanatory praise “that quickly increase understanding, are beneficial and wholesome” (4.19) in the preceding verse, in support of its injunction “he should constantly examine the treatises.”
+</details>
+
 <details><summary>सर्वज्ञानारायणः (मन्वर्थनिबन्धः)</summary>
 
 विजानाति विविच्य जानाति यानि तु प्रागेव विज्ञातानि तेषु विज्ञानं विवेकज्ञानमस्य रोचते दीप्यते स्तोत्कर्षप्रकाशकं भवति ।

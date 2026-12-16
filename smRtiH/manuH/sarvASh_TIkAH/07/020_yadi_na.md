@@ -62,6 +62,11 @@ rectitude, these are tossed about.’
 न केवलं दण्डप्रणीतौ गुणावाप्तिः, अप्रणीतौ मत्स्यस्य न्यायः प्रवर्तते ॥ ७.२० ॥
 </details>
 
+<details><summary>भारुचिः (En - GPT 6.2 Sol.)</summary>
+
+Not only is there the attainment of benefit in the application of punishment; if it is not applied, the law of the fishes prevails.
+</details>
+
 <details><summary>मानवार्यभाष्यम्</summary>
 
 पदा०-(ज्ञातिभ्यः) कन्या के जाति वालों (च) तथा (कन्यायै) कन्या के लिये (शक्तितः, एव) यथाशक्ति (द्रविणं, दत्त्वा) धन देकर (स्वाच्छन्द्यात्) स्वतन्त्रता से (कन्याऽऽप्रदानं) (उच्यते) कहाता है ॥ भाष्य-कन्या को लाते समय निघन न करें इसलिये उस के कुल के पुरुषों को कुछ यथोचित धन देकर तथा यथाशक्ति विध लालच देकर शास्त्रोक्त विधि का परित्याग करके अपनी कहते हैं ॥

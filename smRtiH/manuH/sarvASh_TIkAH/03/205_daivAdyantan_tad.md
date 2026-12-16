@@ -101,6 +101,11 @@ preceded by the offering to the Viśvedevas.’
 "पूर्वं दैवं नियोजयेद्" (म्ध् ३.२०४) इत्य् अस्य विधेः स्तुत्यर्थं त(१ अक्ष् lacuna) त् । व्युत्क्रमं च श्राद्धे सर्वम् अन्यत् स्याद् इति क्रमार्थं पूर्वम् एव चास्मात् –
 </details>
 
+<details><summary>भारुचिः (En - GPT 6.2 Sol.)</summary>
+
+This praises the injunction पूर्वं दैवं नियोजयेत् (3.204), “one should appoint the divine rite first.” The statement is for the proper order, since all else in the śrāddha would be otherwise if the sequence were reversed. Before this, however:
+</details>
+
 <details><summary>सर्वज्ञानारायणः (मन्वर्थनिबन्धः)</summary>
 
 देवतानामादौ निमन्त्रणं तथावत्सर्वपदार्थेषु दैवपूर्वेषु दैवादिता । दैवान्तता तु पितॄन्विसृज्य देवानांविसर्जनात् । ईहमानश्चेष्टमानः । नश्यति रक्षोभिःश्राद्धविघातेः पितृशापात् ।

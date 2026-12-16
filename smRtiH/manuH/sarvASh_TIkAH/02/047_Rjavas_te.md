@@ -70,6 +70,11 @@ the sacrificial post.’
 ऋजुत्वानुगतो ऽपि सर्वशब्दो ऽव्रणादिदण्डगुणविशेषणार्थो द्रष्टव्यः सामर्थात् ।
 </details>
 
+<details><summary>भारुचिः (En - GPT 6.2 Sol.)</summary>
+
+Although the word “all” accompanies the requirement of straightness, it is to be understood by implication as qualifying the other qualities of the staffs also, such as their freedom from blemishes.
+</details>
+
 <details><summary>सर्वज्ञानारायणः (मन्वर्थनिबन्धः)</summary>
 
 अव्रणामध्ये काष्ठभागे छेदशून्याः सौम्यदर्शनाभयहेतवः अनुद्वेगकरानिम्नन्नतादिदोषेणाधृत्यहेतवः नामिदूषिता अग्निसंबन्धेन भ्रष्टपूर्वरूपाः ।

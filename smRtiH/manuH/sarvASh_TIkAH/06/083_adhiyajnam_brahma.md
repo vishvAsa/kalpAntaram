@@ -81,6 +81,23 @@ religious ceremonies; hut he shall never discontinue the recitation of the Veda.
 <u>अपरस्</u> त्व् आह- समर्थस्येदम् अध्यात्मानुष्ठाने श्रौतस्य वा तत्रारतेर् वा ।
 </details>
 
+<details><summary>भारुचिः (En - GPT 6.2 Sol.)</summary>
+
+What pertains to sacrifice is adhiyajña, the teaching of rites. Brahman here means what is designated injunction, explanatory passage and name. What pertains to the gods is the mantras. What pertains to the Self is a particular portion of the Brahman-mantras, from the context the Puruṣasūkta and the like, or the relevant rite [reading uncertain]. What is declared in the Vedānta is the Upaniṣads. From the purport of the statement, this is the Veda designated as mantra and Brāhmaṇa, described in four ways in order to complete the verse. Accordingly, just as the renouncer's practice concerning the Self conduces to elevation, so too does practice of the Veda: this also is understood by implication. Accordingly the Smṛti says:
+
+शब्दब्रह्मणि निष्णातः
+
+Having become proficient in the Brahman consisting of words—
+
+Through its study, understanding and performance of its meaning—
+
+परं ब्रह्माधिगच्छति ॥
+
+—he attains the highest Brahman.
+
+Another says that this concerns one who is capable of the practice of the Self, or the Vedic practice, or one who is devoted to it [reading uncertain].
+</details>
+
 <details><summary>सर्वज्ञानारायणः (मन्वर्थनिबन्धः)</summary>
 
 ध्यानाद्विरतस्य यत्कार्यंतदाह अधियज्ञमिति । अधियज्ञं यज्ञमधिकृत्य प्रदत्तंभागं । ब्रह्म वेदं । आधिदैविकं । देवताश्रुतिमधिकृत्य प्रवृत्तंमन्त्रभागं । आध्यात्मिकं आत्मविषयमुपनिषदद्भागं । वेदान्ताभिहितं वेदान्तेषुपज्यत्वेनोक्तमोंकाररूपंब्रह्म इदंवेदान्ताभिहितम् ।

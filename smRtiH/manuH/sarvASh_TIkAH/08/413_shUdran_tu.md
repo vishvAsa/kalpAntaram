@@ -54,3 +54,8 @@ See Comparative notes for [Verse 8.410].
 
 भक्तदासक्रीतयोर् अयं कर्तव्यतायां विशेषो नास्ति । ब्राह्मणग्रहणं च द्विजातिप्रदर्शनार्थम् ॥ ८.४११ ॥
 </details>
+
+<details><summary>भारुचिः (En - GPT 6.2 Sol.)</summary>
+
+In regard to the performance of the duty, there is no difference here between the slave in return for food and the purchased slave. And the mention of the Brahmin indicates the twice-born in general.
+</details>

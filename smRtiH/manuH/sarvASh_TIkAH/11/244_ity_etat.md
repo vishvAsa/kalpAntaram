@@ -44,3 +44,8 @@ See Comparative notes for [Verse 11.234].
 
 "तपोमूलम् इदं सर्वम्" इत्य् एतस्मात् श्लोकात् प्रभृति यावद् अयं श्लोक इयत्य् अत्र या स्तुतिः सा प्रकाशप्रायश्चित्ततपसः । अथ वा "अनाविष्कृतपापस् तु" इत्य् अतः प्रभृति रहस्यप्रायश्चित्तप्रकरणसामर्थ्यात् तत्तपःस्तुतिः, अविरोधाद् उभयोर् वा । अथ वा तपःस्थितानाम् अप्रत्ययाकुशलकर्मनाशाय तपःस्तुतिर् इति ॥ ११.२४२ ॥
 </details>
+
+<details><summary>भारुचिः (En - GPT 6.2 Sol.)</summary>
+
+The praise extending from the verse “All this has austerity as its root” up to this verse is praise of the austerity of public expiation. Or, because from “Those whose sins have not been disclosed” the context is that of secret expiation, it is praise of that austerity; or, because there is no contradiction, of both. Or it is praise of austerity for the destruction of evil acts unconsciously committed by those devoted to austerity.
+</details>

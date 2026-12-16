@@ -61,6 +61,17 @@ been fed, he eats sin, and after death, he goes to hell and is born as a feeder 
 यथा कथञ्चित् प्रतिषिद्धार्थं निन्देयम्, न निवृत्त्यर्था । स च पुरुषार्थ इत्य् अतो युक्तो ऽयम् उपदेशस् तत्सिद्धये ।
 </details>
 
+<details><summary>भारुचिः (En - GPT 6.2 Sol.)</summary>
+
+The following fault due to transgression of the rule is declared for him. Accordingly this is a statement of condemnation:
+
+स भुञ्जानो न जानाति श्वगृध्रैर् जग्धिम् आत्मनः ॥ ३.११५ ॥
+
+While eating, he does not know that he himself will be eaten by dogs and vultures.
+
+In some manner this condemnation is for the sake of the matter prohibited [the distinction regarding abstention is unclear]. And that is a human purpose; therefore the instruction is appropriate for its accomplishment.
+</details>
+
 <details><summary>सर्वज्ञानारायणः (मन्वर्थनिबन्धः)</summary>
 
 एतेभ्यः स्ववासिन्यादिभ्योतिथिभ्यश्च । श्वगृध्रैर्जग्धभक्षणं । एतद्दोषकृतंपरलोके ।

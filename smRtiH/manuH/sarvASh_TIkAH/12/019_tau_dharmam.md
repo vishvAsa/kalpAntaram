@@ -133,3 +133,8 @@ It is for this reason that in the sentence ‘*the two look into his merit and d
 
 तौ च तत्कृतां धर्मगतिं दृष्ट्वा ॥ १२.१९ ॥
 </details>
+
+<details><summary>भारुचिः (En - GPT 6.2 Sol.)</summary>
+
+And those two, having seen the course of merit produced by him:
+</details>

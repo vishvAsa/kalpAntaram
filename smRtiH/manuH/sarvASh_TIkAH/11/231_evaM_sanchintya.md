@@ -119,3 +119,8 @@ See Comparative notes for [Verse 11.228](http://www.wisdomlib.org/hinduism/book/
 
 उभयम् अपि निवृत्तिं प्रायश्चित्तं च, येनैकत्रानुत्पत्तिर् एव पापस्य, अन्यत्रोत्पन्नस्य विनाशः । यतश् चैतद् एवम् अतः ॥ ११.२२९ ॥
 </details>
+
+<details><summary>भारुचिः (En - GPT 6.2 Sol.)</summary>
+
+Both are intended: desisting and expiation. In the one case sin does not arise at all; in the other, sin which has arisen is destroyed. Therefore:
+</details>

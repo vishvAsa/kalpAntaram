@@ -68,6 +68,11 @@ teacher’s right, facing either the east or the north.’
 अनुज्ञात उपविशेद् इत्य् अर्थः । अयं त्व् अपि सार्वत्रिक एव विधिः । इदं चान्यत् – व्रतदर्मम् अपि सत् सदाग्रहणाद् यावज्जीवं द्रष्टव्यम् ।
 </details>
 
+<details><summary>भारुचिः (En - GPT 6.2 Sol.)</summary>
+
+The meaning is that he should sit when permission has been given. This too is a rule of general application. And another: although it is a duty of the vow, the mention of “always” shows that it is to be observed for life.
+</details>
+
 <details><summary>सर्वज्ञानारायणः (मन्वर्थनिबन्धः)</summary>
 
 उद्धृतपाणिः उत्तरीयबहिरुपरिस्थदक्षिणबाहुः साध्वाचारोगुर्वनुगमनादिविशिष्टाचारकारी सुसंयतोचपलचित्तः उक्तोगुरुणा अभिमुखं दर्शनविषये ।

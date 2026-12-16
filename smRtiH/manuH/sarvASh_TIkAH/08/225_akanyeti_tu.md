@@ -72,3 +72,8 @@ Do. (12.34-36).—‘When a man, from hatred, declares a maiden to have lost her
 
 स्वशब्दव्याख्यातः श्लोकः । कस्य पुनर् हेतोर् अयं दण्डो महान् विधीयते, येन — ॥ ८.२२४ ॥
 </details>
+
+<details><summary>भारुचिः (En - GPT 6.2 Sol.)</summary>
+
+The verse is explained by its own words. Why is this great fine prescribed? Because:
+</details>

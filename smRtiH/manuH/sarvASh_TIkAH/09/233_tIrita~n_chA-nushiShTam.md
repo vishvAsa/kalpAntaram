@@ -74,3 +74,8 @@ contrary to the law, the King shall revise it and fine the judge one thousand.�
 
 एवं च सति मैत्र्या कारुण्येन वान्येन वा कारणान्तरेण न निवर्तयेत् । अर्थाद् अशास्त्रकृतं निवर्तयेत् । तथा च सति ॥ ९.२३३ ॥
 </details>
+
+<details><summary>भारुचिः (En - GPT 6.2 Sol.)</summary>
+
+Thus he should not reverse it because of friendship, compassion or any other cause. By implication he should reverse that which was done contrary to the śāstra. Thus—
+</details>

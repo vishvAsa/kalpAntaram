@@ -139,3 +139,8 @@ This verse is quoted in the *Smṛticandrikā* (Saṃskāra p. 129).
 
 पितृदेवमनुष्याणाम् अस्तित्वप्रसिद्दये कर्माङ्गत्वायाधिकारपुरुषस्य **वेदश् चक्षुः** । चक्षुर् इव, चक्षुः दर्शनार्थत्वात् । येन पितरो वेदविध्युपहृतम् एव भुञ्जते, तेन **वेदस्** तेषां **चक्षुर्** इत्य् उच्यते । **अतर्क्यं** चापौरुषेयत्वात् । **अप्रमेयं** च फलतो **वेदशास्त्रम्** । यस्मात् अतः ॥ १२.९४ ॥
 </details>
+
+<details><summary>भारुचिः (En - GPT 6.2 Sol.)</summary>
+
+For establishing the existence of ancestors, gods and men, and their being subsidiary elements of action, the Veda is the eye of the qualified person. It is like an eye, because it serves the purpose of seeing. Because the ancestors partake only of what is offered according to the injunction of the Veda, the Veda is called their eye. It is beyond reasoning because it is not of human authorship; and the Vedic Śāstra is immeasurable with respect to its fruits. Therefore:
+</details>

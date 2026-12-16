@@ -115,6 +115,11 @@ one shall throw about a handful of it, and sprinkling water and scattering ashes
 **पक्षि**विशेषाः **कीट**विशेषाः स्मृत्यन्तराद् वा विज्ञेयाः । केषु त्स्र्द्धाः(?) केषु मृत्प्रक्षेप इति ।
 </details>
 
+<details><summary>भारुचिः (En - GPT 6.2 Sol.)</summary>
+
+The particular kinds of birds and insects are to be understood from another Smṛti; in which cases [a particular operation is to be used; the word is corrupt] and in which the application of earth is to be used.
+</details>
+
 <details><summary>सर्वज्ञानारायणः (मन्वर्थनिबन्धः)</summary>
 
 पक्वान्नफलादिविषयेआह पक्षिञ्जग्धमिति । पक्षिपर्शोत्र ग्राह्यः । अवधूतं वस्त्राञ्चलपा दादिवातेन । अवक्षुतं यदुपरि क्षुतंकृतं । केशैः । कीटैश्च मृतैश्च तत्क्षणपतितैः । एतादृशमोदनाद्यन्नं मृत्क्षेपैणाल्पमृत्क्षे पणानन्तरंच प्रोक्षणेन स्मृत्यन्तरप्रसिद्धेन शुध्यति ।

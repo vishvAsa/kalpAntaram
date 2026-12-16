@@ -56,6 +56,11 @@ fullmoon day of Śrāvaṇa, one should not read at night, for one month.’
 उभयत्राहः पक्षापक्षिणी अहोरात्रं च (?) ।
 </details>
 
+<details><summary>भारुचिः (En - GPT 6.2 Sol.)</summary>
+
+In both cases a day [is involved]; a pakṣiṇī is a night with the adjacent days, and an ahorātra a day and night. [The explanation is very brief and corrupt.]
+</details>
+
 <details><summary>सर्वज्ञानारायणः (मन्वर्थनिबन्धः)</summary>
 
 आगामिवर्तमानाहर्युक्तायांनिशिपक्षिणीत्यमरः ॥ पक्षिणींरात्रिमुत्तरदिवसास्तपर्यन्तं विरमेद्ध्यापनात् । तदेकमहर्निशंयस्मिन्नहनि उत्सर्गकृतः तिष्यमाघोन्सर्गयोः क्रमादध्ययनपक्षद्वयान्वयः ।

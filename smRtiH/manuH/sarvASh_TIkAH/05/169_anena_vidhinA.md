@@ -64,6 +64,15 @@ End of Discourse V.
 **इति भारुचिकृतौ मनुशास्त्रविवरणे पञ्चमो ऽध्यायः ॥**
 </details>
 
+<details><summary>भारुचिः (En - GPT 6.2 Sol.)</summary>
+
+This verse is for the conclusion. The mention of the five sacrifices is for establishing the performance of all the rites.
+
+इति भारुचिकृतौ मनुशास्त्रविवरणे पञ्चमो ऽध्यायः.
+
+Thus ends the fifth adhyāya of the Manuśāstravivaraṇa composed by Bhāruci.
+</details>
+
 <details><summary>राघवानन्दः (मन्वर्थचन्द्रिका)</summary>
 
 राघवानन्दविरचितायांमन्वर्थचन्द्रिकायांपञ्चमोध्यायः समाप्तः ।

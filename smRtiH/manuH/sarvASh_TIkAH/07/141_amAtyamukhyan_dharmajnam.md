@@ -53,3 +53,8 @@ shall look after the cases.’
 
 कार्यदर्शने **खिन्नः** सर्वोत्कृष्टम् अमात्यं दर्शनस्थाने स्थापयेत् ॥ ७.१४१ ॥
 </details>
+
+<details><summary>भारुचिः (En - GPT 6.2 Sol.)</summary>
+
+When tired of attending to affairs, he should place the most excellent minister in the place of audience.
+</details>

@@ -61,6 +61,11 @@ as—‘*acchidraśchidradarśī ca pareṣām vivarānugaḥ*.)’
 हस्त्यादिबलं योग्यादिभिर् नित्यम् अभिविनयेत्, शस्त्रावरणे च संस्कुर्यात् । सततम् एवम् अस्योद्यत्दण्डता राजमण्डले प्रकाशीभवति । संधिपालाटवीस्थानादिषु चाप्तपुरुषोपगृहीतैः संनद्धैः कवचिभिः सततं जागरितव्यम् । एवम् अस्य **विवृतपौरुष**ताविर्भवति । कृत्यपक्षस्य च रक्षणोपग्रहाभ्यां [**संवृतसंचारो**] बवत् । परकृत्यदूषणेन चरिछिद्रानुसारी स्यात् ॥ ७.१०२ ॥
 </details>
 
+<details><summary>भारुचिः (En - GPT 6.2 Sol.)</summary>
+
+He should always train the forces beginning with elephants by exercises and the like, and maintain weapons and armour. Thus his readiness to wield punishment becomes constantly manifest in the circle of kings. There should be constant vigilance among trustworthy men, equipped and armoured, at frontier posts, forest stations and the like. Thus his manifest prowess becomes apparent. By protection and support of those capable of being won over, his movements are concealed. He should attend to weaknesses of the foe through the impairment of the foe's undertakings. [Reading partly restored.]
+</details>
+
 <details><summary>मानवार्यभाष्यम्</summary>
 
 पदा०-(अथ) अतिथियों के भोजनानन्तर (विप्रेषु) गुरुजन (च, एव) और (स्वेषु, भृत्येषु) अपने भृत्य (भुक्तवत्सु) भोजन कर चुकें (ततः, पश्चाद) उसके पीछे (अवशिष्टं, तु) बचे हुए अन्न को (हि) निश्चयपूर्वक (दम्पती, भुञ्जीयातां) स्त्री पुरुष भक्षण करें ॥

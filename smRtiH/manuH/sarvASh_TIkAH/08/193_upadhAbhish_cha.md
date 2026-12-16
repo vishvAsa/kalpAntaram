@@ -84,3 +84,8 @@ bailed it, in the very manner in which it was bailed.’
 
 पवित्रासनेनाशादानेन स्वकलत्रसं[भोग]न्यासेनागामिकालोपकारप्रदर्शनेनेत्य् एवमादिभिर् उपधाभिः परद्रव्यापहारी ससहायो विविधैर् वधिः प्रकाशम् अनुशासनीयः, येन कष्ट[तरस् तदीयनिग्रहस् स]र्वद्रव्यापहारेणेति ॥ ८.१९२ ॥
 </details>
+
+<details><summary>भारुचिः (En - GPT 6.2 Sol.)</summary>
+
+One who takes another's property by such deceptions as occupying a seat of purity, holding out an expectation, offering the enjoyment of his own wife, displaying a future service, and the like, together with his accomplices is to be publicly punished with various bodily penalties, because the restraint of such a person is more difficult [reading restored] when he takes away the whole of the property.
+</details>

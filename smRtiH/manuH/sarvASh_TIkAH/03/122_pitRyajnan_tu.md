@@ -114,6 +114,13 @@ shall offer Śrāddha every day—be he with Fire or without Fire; also every mo
 सपिण्डानाम् असम्भूतं मासिकश्राद्धं विज्ञेयम् । कुतो नामधेयादध्यस्याद् (?) इदम् **अन्वाहार्यम्** इत्य् उच्यते । कथम् आहार्यम् (?) । **अनु** पश्चाद् इत्य् अर्थः । कस्य । **पिण्डानाम्** । येनान्तं (ह्रियते?) तद् **अन्वाहार्यम्** इत्य् उच्यते । एवं च तदङ्गत्वात् पिण्डवत् प्रतिमासम् इदम् अपि तद् यत् सिद्धम् (?) । आममिषस्य् (?) प्रशस्तस्य नियमार्थ उपदेशः ।
 </details>
 
+<details><summary>भारुचिः (En - GPT 6.2 Sol.)</summary>
+
+The monthly śrāddha is to be understood with reference to the sapiṇḍas [the expression asaṃbhūtaṃ is uncertain]. How is this known? From the designation [the adjacent words are corrupt]. It is called anvāhārya. How? Āhārya means that which is to be brought; anu means afterwards. After what? After the piṇḍas. That which is brought after them is called anvāhārya. Thus, because it is a constituent of that rite, like the piṇḍas, it too is performed each month, which is thereby established. [The last clause concerning a commended substance, possibly āmiṣa, is corrupt.] The instruction is for the sake of prescribing a restriction.
+
+[Textual lacuna: verse 3.123 is absent from the supplied transcript. No commentary explicitly assigned to that verse survives here; the last clause of the preceding paragraph may concern its subject.]
+</details>
+
 <details><summary>सर्वज्ञानारायणः (मन्वर्थनिबन्धः)</summary>
 
 पितृयज्ञंपिण्डपितृयज्ञं अग्निमान् । स्मार्तेन श्रौतेन वा । पिण्डेभ्योल्पिकांमात्रा मन्वाहृत्य ब्राह्मणाअत्र श्राद्धे भोज्यन्तैति पिण्डान्वाहार्यकं मासानुमासान्तु कर्तव्यत्पिण्डपितृयज्ञादनुमासिकं मासि मासि कार्यपितृकृत्यंमासानुमासिकमितिप्रसंगाद्व्यवहारानुगुणंनामद्वयमुक्तम् । विप्रैति क्षत्रियवैश्यकार्यस्य पिण्डपितृयज्ञात्प्रागपि क-

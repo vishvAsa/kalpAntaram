@@ -88,6 +88,11 @@ the altar, to the bridegroom after having presented to him a pair (of cow and bu
 **आच्छाद्येत्य्** एवम् अनुवर्तते सर्वविवाहेषु ।
 </details>
 
+<details><summary>भारुचिः (En - GPT 6.2 Sol.)</summary>
+
+The words beginning “having clothed” continue to apply in all the forms of marriage.
+</details>
+
 <details><summary>राघवानन्दः (मन्वर्थचन्द्रिका)</summary>
 
 वितते कर्तव्यतया प्रारब्धे । अलङ्कृत्येत्यनुवादः । अलङ्कृतांविवाहयेदिति सामान्योक्तेः । दैवंदेवकर्मसम्बन्धित्वात् देवोद्देश्यत्वाद्वा ।

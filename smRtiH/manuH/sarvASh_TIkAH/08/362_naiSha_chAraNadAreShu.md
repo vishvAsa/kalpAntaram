@@ -99,3 +99,8 @@ twenty-four *Paṇas*.’
 
 संभाषणानुज्ञानं चैवैतत्, नोपगमनस्य । यतो ऽत्र राजदण्डाभावमात्रम्, न त्व् अत्यन्तम् अदृष्टदोषाभावः । यतः ईषद्दोषस् तूपगन्तुः स्याद् इति । यतः नायं पूर्वप्रतिषेधविषयः । यस्माद् अपरैषा वेशजातिः । एवं च कारणाद् ऋते ऽप्य् आभिः सह संभाषमाणे न संग्रहणं प्राप्नुयात् ॥ ८.३६१ ॥
 </details>
+
+<details><summary>भारुचिः (En - GPT 6.2 Sol.)</summary>
+
+This too is a permission for conversation, not for sexual intercourse. Thus there is merely the absence of royal punishment here, not the absolute absence of unseen fault; there may be a slight fault for one who has intercourse. Therefore this is not the object of the former prohibition, because this is another class of prostitutes. Thus even when conversing with them without a reason he does not incur the offence of misconduct with women.
+</details>

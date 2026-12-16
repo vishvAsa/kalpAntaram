@@ -90,6 +90,17 @@ he likes, short of committing degrading sins.’
 तथा च स्मृत्यन्तरम्- "प्राग् उपनयनात् कामचारवादभक्षः" (ग्ध् २.१) इति । अपरे (?) "**नाभिव्याहरेद्**" इति प्रकृत्यन्तेन हरतिं पठन्ति । तद् अयुक्तं स्मृत्यन्तरसामर्थ्यात्- "न ब्रह्माभिव्याहारेद् अन्यत्र स्वधानिनयनात्" (ग्ध् २.९) इति । तस्मात् ण्यन्तेन हरतिर् उक्तः । पितुर् अयम् उपदेशः न कुमारस्य । अस्तु वा कुमारस्य, प्रकृत्यन्तेन यदि शास्त्रदोषो नास्ति । इदानीं "तत्र यद् ब्रह्मजन्मास्य मौञ्जीबन्धनचिह्नितम्" (म्ध् २.१७०) इत्येवमादिभ्यो लिङ्गेभ्य उपनयनान्तरम् अस्य ब्रह्मचारिणा वेदाध्ययने प्राप्ते इदं क्रमविध्यनुष्ठानार्थम् आरभ्यते –
 </details>
 
+<details><summary>भारुचिः (En - GPT 6.2 Sol.)</summary>
+
+Ninayana is that by which [an act] relating to the ancestors is brought about, such as the offering of water; the word svadhā is its means. Thus from the force of the exception it is understood to be a mantra. This being so, the following restatement of what has been stated is intended to praise the prescribed matter:
+
+शूद्रेण हि समस् तावद् यावद् वेदे न जायते ॥ २.१७२ ॥
+
+For he is equal to a Śūdra until he is born in the Veda.
+
+Thus another Smṛti says: “प्राग् उपनयनात् कामचारवादभक्षः” — “Before upanayana he may act, speak and eat as he wishes” (Gautama 2.1). Others read nābhivyāhared, with the non-causative verb. This is improper in view of another Smṛti: “न ब्रह्माभिव्याहारेद् अन्यत्र स्वधानिनयनात्” — “He should not utter Brahman except at the utterance connected with svadhā” (Gautama 2.9, as cited). Therefore the verb is stated in the causative. The instruction is for the father, not the boy. Or let it be for the boy, with the non-causative, if there is no inconsistency with the śāstra. Now, on the basis of such indications as “In that birth through Brahman which is marked by the tying of the muñja girdle” (2.170), study of the Veda by the brahmacārin after upanayana has been established; the following is undertaken to prescribe the order of performance.
+</details>
+
 <details><summary>सर्वज्ञानारायणः (मन्वर्थनिबन्धः)</summary>
 
 धर्मकर्मसाधनंतपः प्रभृतितदेवकुतैत्याह । नाभिव्याहारयेदिति । ब्रह्म वेदम् । स्वधाशब्देनापोनिनीयन्तेत्रेति स्वधानिनयनंश्राद्धं तत्र मन्त्रोच्चारणमनुपनीतेनापि कार्यमेव ततोन्यविषये वेदोच्चारणं कारयेदिति । श्राद्धेनवश्राद्धादौ वेदोच्चारणमनुज्ञातम् । एतच्च कर्वन्तरार्संभवे शूद्रेण हीत्यन्य विषये वेदोच्चारणे तादृशप्रायश्चित्तलाभार्थम् । वेदे सावित्र्याम् ।

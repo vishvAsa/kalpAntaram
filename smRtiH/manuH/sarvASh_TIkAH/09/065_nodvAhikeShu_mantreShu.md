@@ -77,3 +77,8 @@ See Comparative notes for [Verse 9.60].
 
 **विवाहविधिः** शास्त्र इत्य् अर्थः ।
 </details>
+
+<details><summary>भारुचिः (En - GPT 6.2 Sol.)</summary>
+
+Marriage rule means the śāstra.
+</details>

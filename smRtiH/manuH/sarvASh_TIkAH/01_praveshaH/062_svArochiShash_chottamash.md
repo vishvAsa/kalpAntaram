@@ -39,6 +39,11 @@ The aforesaid Manus are now mentioned by name.
 तुल्यशक्तिप्रभावत्वम् एषां दर्शयति ।
 </details>
 
+<details><summary>भारुचिः (En - GPT 6.2 Sol.)</summary>
+
+He demonstrates their equality in strength and power.
+</details>
+
 <details><summary>सर्वज्ञानारायणः (मन्वर्थनिबन्धः)</summary>
 
 स्वारोचिषैति । विवस्वतःसुतः प्रकृतमन्वन्तराधिपः ।

@@ -81,3 +81,8 @@ witness kills ten; by that regarding cows, horses, men, or land,—in each succe
 
 पूर्वापरान् । यद् अयम् आह —
 </details>
+
+<details><summary>भारुचिः (En - GPT 6.2 Sol.)</summary>
+
+That is, his ancestors and descendants. For he says:
+</details>

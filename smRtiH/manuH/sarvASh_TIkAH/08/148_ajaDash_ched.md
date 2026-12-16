@@ -320,3 +320,8 @@ See Comparative notes for [Verse 8.147].
 
 अजडश् चेद् अपो[गण्ड इति ए]तौ स्वधनान्वेषणाय पर्याप्तौ, न तु जडः, पोगण्डो वा, शक्तिविकल्पत्वात् । विषये चान्यस्य भुज्यते चक्षुषः नाप्रकाशम् । अथ वा स्वविषये नान्य[विषये], न प्रोषीतस्य । एवं च सति पश्यतः समर्थस्य [स]तो भुज्यमानं स्वद्रव्यम् उपक्षया युक्तस् तदपहारो दशवर्षभोगेन । अजडापोगण्डग्रहणेन चान्यद् अपि {स्वध]नान्वेषणव्यासङ्गकारणम् अपाटवादि गृह्यते । सत्रदीक्षादिव्यासङ्गकारणम् अभिहितं विज्ञेयम् । दशवर्षभोगेन स्वीकरणापवादार्थम् इदम् आरभ्यते ॥ ८.१४७ ॥
 </details>
+
+<details><summary>भारुचिः (En - GPT 6.2 Sol.)</summary>
+
+“If he is neither mentally incapacitated nor a minor”: these two are capable of seeking their own property, not one who is mentally incapacitated or a minor, on account of lack of capacity. And it is enjoyed within the range of his eyes, not out of sight. Or in his own territory, not in another territory, not in the case of one who is away from home. Thus, where he is capable and sees his own property being enjoyed and diminished, its taking away through ten years of enjoyment is appropriate. The mention of one who is neither mentally incapacitated nor a minor also includes such other conditions as infirmity that prevent him from seeking his own property. Involvement in consecration for a prolonged sacrificial session and the like is understood to have been stated. This is begun to make an exception to the acquisition of ownership by ten years of enjoyment:
+</details>

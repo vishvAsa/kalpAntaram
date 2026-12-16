@@ -93,6 +93,11 @@ See Comparative notes for [Verse 5.73].
 दशरात्रपक्ष एवम् इतरत्रापि यथासम्भवम् ।
 </details>
 
+<details><summary>भारुचिः (En - GPT 6.2 Sol.)</summary>
+
+This is the rule stated with regard to a person situated in another country, under the ten-night alternative. Likewise in the other cases.
+</details>
+
 <details><summary>सर्वज्ञानारायणः (मन्वर्थनिबन्धः)</summary>
 
 विगतं मृतं विदेशोयत्र मृतस्तद्दिने न श्रूयते । अनिर्दशं अनतीततन्निमित्ताशौचम् । दशरात्रस्य तन्निमित्ताशौचस्य । दशरात्रपदमाशौचमात्रोपलक्षणमितिसंबन्धिबान्धवैरित्युभयप्रक्रमाद्गम्यते ।

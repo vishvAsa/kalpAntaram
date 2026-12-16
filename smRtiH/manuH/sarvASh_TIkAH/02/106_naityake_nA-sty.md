@@ -64,6 +64,23 @@ See Comparative notes for [Verse 2.105 (Non-observance of Holidays)].
 अत्रार्थवादम् आह **नैत्यक** इति । **नैत्यके** एकस्मिन् ब्रह्मयज्ञे **अनध्यायो नास्ति **। यस्मात् **ब्रह्मसत्रं** **तत्** मन्वादिभिः **स्मृतम्** । अतः सततप्रवृत्तगवामयनादिसत्रतुल्यत्वात् सर्वदैव तद् अनुष्ठेयम् । किम् अस्य सत्त्रसादृश्यम् इत्य् अत आह **ब्रह्माहुतितुअम्** इत्यादि । सत्त्रं सोमाहुत्याहुतं भवति । इदम् अपि वेदोच्चारणाहुत्याहुतं ब्रह्म, आहुतिर् इव आहुत्यर्थत्वात् पुण्यहेतुत्वाच् च सत्त्रतुल्यम् । सत्त्रं च प्रदानार्थेन वषट्कारेण युक्तं भवति । इदम् अपि अनध्यायाध्ययनात् **अनध्यायवषट्कृतम्** ॥ २.१०६ ॥
 </details>
 
+<details><summary>भारुचिः (En - GPT 6.2 Sol.)</summary>
+
+He employs this name as an explanatory commendation. For a sattra is spoken of as continuous, or as that which occurs in such a session. Thus there is no suspension of study here. And because:
+
+ब्रह्माहुतिहुतं पुण्यम्
+
+The meritorious [recitation] is offered with the oblation of Brahman.
+
+This is a further commendation: Brahman itself is the oblation, because it serves as an oblation or because of its association with an oblation. Thus what has been recited becomes meritorious, offered with Brahman as the oblation.
+
+अनध्यायवषट्कृतम् ॥ २.१०६ ॥
+
+With the suspension of study as the vaṣaṭ utterance.
+
+The suspension of study itself is conceived as the vaṣaṭ utterance in order to commend the act. By its association with that utterance it is called “having the suspension of study as its vaṣaṭ.” Consequently, one should certainly recite even during a suspension of study, so that the oblation of Brahman may be associated with the vaṣaṭ utterance, if one seeks an abundance of merit [the final words are damaged]. Thus this is intended entirely as praise of Brahmayajña.
+</details>
+
 <details><summary>सर्वज्ञानारायणः (मन्वर्थनिबन्धः)</summary>
 
 स्वाध्यायरूपे तु ब्रह्मयज्ञे कथमेवमध्ययनविरोधित्वादनध्यायस्येत्यतआह नैत्यकैति । ब्रह्मणा वेदेन सत्रं संतन्यमानाक्रियायतेतःक्रियासंतत्यविच्छेदार्थनानध्यायानुरोधः किंत्वेकामृचमेकंव्वा यजुरेक वासामाहरेदित्यापस्तम्बवचनादनुसंधानमात्रालपमणीयोनुष्ठेयं एतदर्थमपि चैतद्धोममन्त्रादेः पृथकृत्यपुनरुक्तम् । अत्र चानध्यायानामनुरोधाभिधानात् स्नातकव्रतकरणेऽध्यापकंप्रति कथितानामनध्यायानामध्ययनकारिणं ब्रह्मचारिणं प्रत्यन्वयोपेक्षितः । तेन विधिलंघनेनाध्यापकस्याध्ययनप्रवृत्तावप्यध्येत्रा नाध्येतव्यमिति लभ्यते । ब्रह्मसत्रमित्यत्र गुणयोगेन सत्रशब्दस्य प्रवृत्त्यायोगेनतांवक्तुंगवामयनादिसत्रसाम्यमस्याह । ब्रह्माहुतीति । वेदरूपाय्याआहुतेर्होतव्यस्य हुतंहोमोयत्र तंपुण्यहेतुंस्वाध्यायंतथा च सत्रे वषट्कारो होममन्त्रस्तथात्रापि अनध्यायोनध्ययननिमित्तंमेघनिर्घातशब्दादि वषट्कारस्थानीयम् । यदाहापस्तम्बः ब्रह्मयज्ञोहवाएषयःस्वाध्यायंतस्यैते वषट्कारास्तनयतीत्यादि ।

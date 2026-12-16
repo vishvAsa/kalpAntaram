@@ -59,3 +59,8 @@ king should not he afraid of the difficulties that may be at his roar; to the fr
 
 **सेनापतिबलाध्यक्ष**पुरुषाश् च सर्वत्र निविशेरन् । अनेकप्रकारास् त्व् अपरे कल्पिताः परान् जेष्यन्तीत्य् अतः पुरुषान् इति युज्यन्ते । गिरिं वनं वा पृष्ठतः कृत्वा भयसिशश् चाग्रतः तत्र युध्येयुः निविशेरन् वा ॥ ७.१८९ ॥
 </details>
+
+<details><summary>भारुचिः (En - GPT 6.2 Sol.)</summary>
+
+The men belonging to the commander and the superintendent of forces should be stationed everywhere. And because various other men appointed will conquer the enemy, the inclusion of the men is appropriate. They should have a mountain or forest behind them and the direction of danger in front; there they should fight or encamp.
+</details>

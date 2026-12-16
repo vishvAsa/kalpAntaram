@@ -61,3 +61,8 @@ guilt, if he once recites the hymn beginning with “*Asya vāmasya*,” and als
 
 "अस्य वामस्य पलितस्य होतुः" इति द्विपञ्चाशद् ऋग्लक्षितं सूक्तम् **आस्यवामीयम्** । **शिवसंकल्पम्** अपि सूक्तम् "यज् जाग्रतो दूरम् उदैति दैवम्" इति षडृगुपलक्षितम् । सकृद् इति च प्रत्यहम् एतज्जपकर्ममासं ज्ञेयम् अधिकराद् । उक्तं हि- "अपि भ्रूणहनं मासात्" इति ॥ ११.२४७ ॥
 </details>
+
+<details><summary>भारुचिः (En - GPT 6.2 Sol.)</summary>
+
+The Āsyavāmīya is the hymn comprising fifty-two verses, beginning अस्य वामस्य पलितस्य होतुः (“Of this beloved, grey-haired Hotṛ”). The Śivasaṃkalpa too is the hymn comprising six verses, beginning यज् जाग्रतो दूरम् उदैति दैवम् (“That divine [mind] which goes far forth in one who is awake”). “Once” is to be understood as this act of recitation once each day for a month, because that is the governing provision. For it was said, “Even the killer of a Brāhmaṇa, after a month.”
+</details>

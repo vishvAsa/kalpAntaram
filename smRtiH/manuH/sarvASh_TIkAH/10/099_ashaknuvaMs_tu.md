@@ -73,6 +73,11 @@ been ordained; being unable to maintain himself by that, he shall become a trade
 एतस्माच् च विज्ञायते शूद्रकर्मन्भ्यः कारुकमर्माण्य् अत्यन्तनिकृष्टानि, वर्नापशदानां वृत्तिः ॥ १०.९९ ॥
 </details>
 
+<details><summary>भारुचिः (En - GPT 6.2 Sol.)</summary>
+
+From this it is understood that the occupations of craftsmen are exceedingly inferior to the Śūdra's acts, being the livelihood of the inferior offspring of varṇas.
+</details>
+
 <details><summary>मानवार्यभाष्यम्</summary>
 
 पदा०-(एवं, कर्माणि, संन्यस्य) पूर्वोक्त प्रकार कर्मों को छोड़कर (स्वकार्यपरमः) अपने आत्मसाक्षात्कार रूप कार्य में तत्पर हुआ तथा (अस्पृहः) कोई इच्छा न रखता हुआ (संन्यासेन

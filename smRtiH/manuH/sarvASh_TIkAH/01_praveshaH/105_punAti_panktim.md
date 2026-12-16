@@ -45,6 +45,11 @@ He alone is entitled to receive the gift of this earth extending to the oceans; 
 प्रतिगृहीतुर् अलिप्यमानः प्रतिग्रहदोषेण । प्रकृतार्थस्तुतिपरम् एतत् किञ्चान्यत् ।
 </details>
 
+<details><summary>भारुचिः (En - GPT 6.2 Sol.)</summary>
+
+As a recipient he is not stained by the fault of receiving gifts. This is intended as praise of the matter under consideration. And further:
+</details>
+
 <details><summary>सर्वज्ञानारायणः (मन्वर्थनिबन्धः)</summary>
 
 पुनातीति । पुनाति निष्पापांकरोति । पङ्क्तिएकपङ्क्तिस्थाञ्जनतां वंशांश्चस्ववंशे जातान् पूर्वापरान् सप्तसप्त । पृथिवीमिति विद्यानिमित्तकं दानपात्रत्वमुक्तम् । पृथिवींमात्रमर्हति । किंवा वाच्यमपि चेमांपृथ्वींकृत्स्नां सर्वधनपूर्णामीर्हतीति ।

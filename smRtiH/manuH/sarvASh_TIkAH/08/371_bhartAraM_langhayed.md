@@ -98,3 +98,8 @@ inferior caste, he should be made to be devoured by dogs, and the woman should b
 
 ज्ञातिदर्पेण स्त्री गुणवद्भर्तृव्यतिक्रमे श्वभिर् असौ खादयितव्या राज्ञा । अन्यस्यास् तु यः पुंसः परदारेषु सो ऽस्या दण्डः स्यात् । तच् च दर्शयति, "यत् पुंसः परदारेषु" इति प्रायश्चित्तविधौ ॥ ८.३७० ॥
 </details>
+
+<details><summary>भारुचिः (En - GPT 6.2 Sol.)</summary>
+
+If a woman through pride in her relatives transgresses against a husband possessed of good qualities, she is to be devoured by dogs at the king's command. But for another woman, the punishment should be that of a man in relation to the wives of others. He shows this in the rule concerning expiation with यत् पुंसः परदारेषु (what is prescribed for a man in connection with the wives of others).
+</details>

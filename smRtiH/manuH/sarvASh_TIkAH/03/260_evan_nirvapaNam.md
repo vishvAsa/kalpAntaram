@@ -76,6 +76,11 @@ down for the offering of the balls, one should follow the practice of his own re
 कुरु तु श्राद्धभोजनात् (?) ।
 </details>
 
+<details><summary>भारुचिः (En - GPT 6.2 Sol.)</summary>
+
+Thus after requesting the boons from the ancestors, the sacrificer, having deposited the balls, should immediately feed those balls belonging to the ancestral sacrifice to the cow and the others, for the sake of offspring honoured by the ancestors [the compound is uncertain]. Some say that this is the disposition of the balls associated with the scattered food. That is not correct: the earlier deposition of the balls would thereby be contradicted; and the middle ball prescribed in the following verse for the wife would be impossible, because there is no such middle ball in that case. All this is possible without contradiction in the case of the balls of the ancestral sacrifice.
+</details>
+
 <details><summary>सर्वज्ञानारायणः (मन्वर्थनिबन्धः)</summary>
 
 एवं पूर्वोक्तविधिना वरान्याचित्वातदनन्तरंप्रार्थनानन्तरं पिण्डानांनिर्वपणंकृत्वा तान्पिण्डान्गवाद्यन्यतरमाशयेदप्सु वा निक्षिपेदिति वैश्विकालिकंपिण्डनिर्वपणंप्रतिपत्तिविशेषसहितंदर्शितम् । विप्रंश्चाद्धिभ्योन्यम् ।

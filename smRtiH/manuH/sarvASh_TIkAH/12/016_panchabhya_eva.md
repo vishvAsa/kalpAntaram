@@ -55,3 +55,8 @@ The meaning is that a material body is produced, without the process involved in
 
 पञ्चभ्यो भूतमात्राभ्यः स्थूलं यातनाक्षमं नरकादिष्व् अन्यच् छरीरम् उपपद्यते । कुतो ऽन्यत् । सूक्ष्माल् लिङ्गात् ॥ १२.१६ ॥
 </details>
+
+<details><summary>भारुचिः (En - GPT 6.2 Sol.)</summary>
+
+From the five elementary constituents another gross body, capable of undergoing suffering in hell and the like, comes into existence. Other than what? Other than the subtle body.
+</details>

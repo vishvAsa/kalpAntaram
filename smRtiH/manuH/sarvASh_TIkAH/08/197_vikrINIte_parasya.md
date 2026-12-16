@@ -68,3 +68,8 @@ sealed or open, or anything stolen from another,—if any of these is sold by a 
 
 न तं नयेत साक्ष्यम् इत्य् अस्य प्रदर्शनार्थत्वात् सर्वाप्रामाण्याद् एव तं निवर्तयति ॥ ८.१९६ ॥
 </details>
+
+<details><summary>भारुचिः (En - GPT 6.2 Sol.)</summary>
+
+Because “he should not admit him to testimony” is illustrative, he excludes him owing to the absence of all authority [in this matter].
+</details>

@@ -65,6 +65,11 @@ something terrible; it is like wine-drinking, and like poison; it is better to f
 अक्षत्रियाद् राज्ञः शूद्राद् अनापदि प्रतिग्रहप्रतिषेधः । येन राज्ञो ऽपत्यं राजन्यः क्षत्रिय एवोच्यते । तस्य प्रसूतिस् तत्प्रसूतिस् तज्जातिर् एवोच्यते । न राजन्यप्रसूतिर् अराजन्यप्रसूतिस् तस्माद् अराजन्यप्रसूतिनः शूद्राद् इत्य् अर्थः । अनेन राज्याभ्युत्पत्तिसामर्थ्येनोच्यते । एवं "राजतो धनम् अन्विच्छेत्" (म्ध् ४.३३) इत्य् अनेन शास्त्रेण प्राप्तस्य प्रतिषेधः । इत्य् अनेन शास्त्रेण प्राप्तस्य प्रतिषेधः । सूनादीनां चार्थात् प्राप्तः प्रतिषिध्यते ।
 </details>
 
+<details><summary>भारुचिः (En - GPT 6.2 Sol.)</summary>
+
+This is a prohibition of receiving gifts from a non-Kṣatriya king, a Śūdra, in the absence of distress. For a Rājanya, the offspring of a king, is spoken of as a Kṣatriya. His birth, his descent, is spoken of as his very class. A non-Rājanya descent is arājanyaprasūti; “from one not born of the royal order” means from a Śūdra. This is stated on the basis of the attainment of kingship. Thus what would be obtained from the rule राजतो धनम् अन्विच्छेत्, “He should seek wealth from a king” (4.33), is prohibited by this rule. [This clause is repeated in the source.] The acceptance from possessors of slaughterhouses and the others, which would follow by implication, is prohibited.
+</details>
+
 <details><summary>सर्वज्ञानारायणः (मन्वर्थनिबन्धः)</summary>
 
 राज्ञोजनपदपालकस्य अराजन्यप्रसूतेर्विप्रादेः । सूनेतिदशमहाप्राणिवधस्थानं सूना तत्प्रवर्तकःसूनावान् तिलनिष्पीडकश्चक्रवान् शौण्डिकःसुराध्वजवत्ता ध्वजवान् वेशेनाङ्गोपस्कारेण जीवन्वेश्याजनः । एषामपि न ग्राह्यमापद्यपि ।

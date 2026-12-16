@@ -80,3 +80,8 @@ never be forsaken; indeed no Sapiṇḍas possessing good qualities should be fo
 
 प्रायश्चित्तप्राप्ताव् अकुर्वन्तस् तानि त्याज्या न तु द्वेषादिना ॥ ८.३८७ ॥
 </details>
+
+<details><summary>भारुचिः (En - GPT 6.2 Sol.)</summary>
+
+When expiations are due, they are to be abandoned if they do not perform them, but not on account of hatred and the like.
+</details>

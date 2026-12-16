@@ -93,6 +93,11 @@ dwarf, the humpbacked, one born blind, the sexless, the lame, the diseased and t
 यदि त्व् आत्यन्तिकम् इति विकल्पेन निर्देशात् नैष्ठिकब्रह्मचर्यम् अविकल्पेनोक्तं भवति । तच् चोत्तरत्र प्रदर्शयिष्यामः । वेदशास्त्रं न्यायविरोधेन ।
 </details>
 
+<details><summary>भारुचिः (En - GPT 6.2 Sol.)</summary>
+
+From the statement in the form of an option, “If he chooses permanent residence,” lifelong brahmacarya is stated [as a distinct procedure; the words avikalpena and vikalpena in the transcript stand in tension]. We shall show this subsequently, in relation to the Veda and the śāstra and the question of consistency with reasoning. [The closing construction is uncertain.]
+</details>
+
 <details><summary>सर्वज्ञानारायणः (मन्वर्थनिबन्धः)</summary>
 
 नैष्ठिकस्याधिकंकर्तव्यमाह यदितीति । यदिआत्यंतिकंतत्र जन्मनि तत्र गृहवासात्यागेन युक्तः प्रयत्नवान् परिचरेत् शुश्रूषेत् एवंशुल्कंब्रह्मचारीआचार्यकुलवासी तृतीयोत्यन्तगतिमिक्षन् आचार्यकुले समासादयेदित्येतत् श्रुतिमूलत्वाच्चास्य नक्रुणादिस्मृतिभिर्विरोधः ।

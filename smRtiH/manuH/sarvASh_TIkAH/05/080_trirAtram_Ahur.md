@@ -86,6 +86,11 @@ father-in-law, the friend, the *guru*, the *guru’s* wives,—the impurity last
 निगदव्याख्यातः श्लोकः ।
 </details>
 
+<details><summary>भारुचिः (En - GPT 6.2 Sol.)</summary>
+
+The verse is explained by its wording itself.
+</details>
+
 <details><summary>सर्वज्ञानारायणः (मन्वर्थनिबन्धः)</summary>
 
 आचार्ये उपनीयाध्यापके ।

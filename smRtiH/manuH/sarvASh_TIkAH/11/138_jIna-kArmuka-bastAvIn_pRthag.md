@@ -88,3 +88,8 @@ Kṣatriyā, or Vaiśya, or Śūdra woman, one shall give, for purifying himself
 
 जीलं चर्मपुटं दद्यात् । ब्राह्मणाय तदुपभोगदेशे । ब्राह्मणीम् अनवस्थितां हत्वा । क्षत्रियां **कार्मुकं** ब्राह्मणायैव । तद्भृत्यापहरणं रक्षार्थं ब्राह्मणतन्त्रस्य । वैश्यां **बस्तम्**, शूद्राम् **अविम्** । **पृथग्**ग्रहणाच् चात्रान्यत्र समुदायेषु प्रायश्चित्तं न पृथग्भावाद् इति विज्ञेयम् । गत्वेति केचित् । न युक्तम्, तद् धिंसाप्रकरणान् **नारीर् हत्वानवस्थिता** इति पाठात् । तथा चोपसंहारं प्रकरणान्ते करिष्यति, "एतैर् व्रतैर् अपोह्यं स्याद् एनो हिंसासमुद्भवम्" इति ॥ ११.१३६–१३७ ॥
 </details>
+
+<details><summary>भारुचिः (En - GPT 6.2 Sol.)</summary>
+
+He should give a jīla, a leather bag, to a Brahmin in a place where it can be used, having killed a Brahmin woman of inconstant conduct. For a Kṣatriya woman, a bow to a Brahmin himself [for the protection of his dependants and continuity of Brahmin duties, reading uncertain]. For a Vaiśya woman, a goat; for a Śūdra woman, a sheep. And from the mention of “separately” here, it is understood that elsewhere where collections are stated the expiation does not apply separately. Some read “having approached” [instead of having killed]. That is not appropriate because of the context of injury to those beings and because the reading is “having killed women of inconstant conduct.” And he will make the conclusion at the end of the section: “By these vows the sin arising from injury should be removed.”
+</details>

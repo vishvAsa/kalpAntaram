@@ -62,3 +62,8 @@ See Comparative notes for [Verse 8.299].
 
 उपसंहा]रोपन्यासार्थः श्लोकः । मा भूच् च पूर्वैर् अपराधस्य तुल्यत्वम् इत्य् अतो गुरुत्वाद् अस्य तन्निग्रहादरार्थम् इदम् आह ॥ ८.३०० ॥
 </details>
+
+<details><summary>भारुचिः (En - GPT 6.2 Sol.)</summary>
+
+This is a verse of conclusion and introduction. Lest this offence be considered equal to the previous offences, owing to its gravity he says the following to encourage attention to restraining it.
+</details>

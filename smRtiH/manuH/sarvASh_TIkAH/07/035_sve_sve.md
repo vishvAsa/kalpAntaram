@@ -83,3 +83,8 @@ their duties.’
 
 उपन्यासार्थम् उत्तरविवक्षार्थं चेदम् उक्तम् अप् सद् उच्यते ॥ ७.३५ ॥
 </details>
+
+<details><summary>भारुचिः (En - GPT 6.2 Sol.)</summary>
+
+Although this has been said, it is said again for the sake of an introduction and with the intention of what follows.
+</details>

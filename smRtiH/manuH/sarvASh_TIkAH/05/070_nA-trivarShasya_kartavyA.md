@@ -64,6 +64,11 @@ See Comparative notes for [Verse 5.68].
 जातदन्तकृतनाम्नोर् उदकाभ्यनुज्ञानाद् अग्निसंस्कारो ऽपि तेन सह प्रतिषिद्धः पूर्वश्लोके, सामर्थ्यात् । अधिकारो ऽपीहाभ्यनुज्ञायते ।
 </details>
 
+<details><summary>भारुचिः (En - GPT 6.2 Sol.)</summary>
+
+From the permission to offer water in the case of one whose teeth have appeared or whose name has been given, the consecration by fire, prohibited along with it in the preceding verse, is understood by implication to be permitted here also. Eligibility too is permitted here.
+</details>
+
 <details><summary>सर्वज्ञानारायणः (मन्वर्थनिबन्धः)</summary>
 
 नात्रिवर्षस्येति अत्रोनद्विवर्षस्योदकक्रियांनिषिद्धामनूद्य प्रेताभ्युदयार्थत्वेन सा पुनर्न विधीयते । अत्रिवर्षः अप्रविष्टतृतीयवर्षः । जातदन्तस्यवा कुर्युरिति स्त्रीविषयम् । तेन स्त्रियां जातदन्तायांवृतायां तदभ्युदयार्थिवेउदक̍कार्यम् । अनिर्दिष्टविशेषत्वाच्च नपुंसकलिङ्गेनाभिधानं शवविशेषणतयाचेति । नाम्नि वापीतिपुत्रविषयं तस्य जन्ममात्रेणातिशयितोपकारकारित्वात् । नामव्यतिरेकेणचोदकदानानुपपत्तेर्ना मकरणानन्तरंप्रेताभ्युदयार्थमुदकदानम् ।

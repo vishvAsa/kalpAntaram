@@ -67,3 +67,8 @@ See Comparative notes for [Verse 12.32].
 
 सत्त्वादीनां त्रिभिः श्लोकैः फलोदयो ऽयम् उच्यते ॥ १२.३१–३३ ॥
 </details>
+
+<details><summary>भारुचिः (En - GPT 6.2 Sol.)</summary>
+
+The arising of fruits of sattva and the rest is stated in these three verses.
+</details>

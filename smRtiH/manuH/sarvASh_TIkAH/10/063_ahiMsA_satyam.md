@@ -98,3 +98,8 @@ Liberality, Self-control, Avoiding the killing of animals, Obedience to elders, 
 
 एवं च प्रकरणसामर्थाच् चातुर्वर्णान्तरप्रभावानाम् अप्य् अहिंसादिपुरुषधर्मो विज्ञेयः । एवं चायं शनकैः सिद्धिहेतुर् एषाम् । पूर्वस् तु सामर्थ्यात् सद्य एव इति विज्ञायते, पूर्वस्माद् ब्राह्मणादिवर्णलक्षणशस्त्रात् "सर्ववर्णेषु तुल्यासु" इत्य् एवमादेः । अन्यथा ब्राह्मणत्वादीन्य् अप्राप्तानि । इष्यन्ते च तान्य् उत्कर्षापकार्षाभ्याम् अपि । यत इदम् आरभ्य[ते] ॥ १०.६३ ॥
 </details>
+
+<details><summary>भारुचिः (En - GPT 6.2 Sol.)</summary>
+
+By the force of the subject, non-injury and the other personal duties are thus also to be understood for those originating between the four varṇas. And this is their means of attaining perfection gradually; the previous one is by implication to be understood as immediately effective. From the earlier śāstra defining the Brahmin and the other varṇas, “in all the varṇas, in equal women,” and the like, Brahminhood and the rest would otherwise not be obtained, but they are intended also through elevation and degradation. Therefore this is undertaken.
+</details>

@@ -77,6 +77,11 @@ observe not the Twilight Prayers,—are wicked and injure the sun.’
 अयम् अपरो ऽननुष्ठाननिन्दाद्वारेण सन्ध्योपासनप्रशंसार्थो ऽर्थवादः । विहितार्थानुष्ठाने ऽभिनिवेशदार्ढ्यार्थो लोकवद् वेदितव्यः । ब्रह्मचारिप्रकरणे यच् चान्यस् तद्धर्मः ।
 </details>
 
+<details><summary>भारुचिः (En - GPT 6.2 Sol.)</summary>
+
+This is another explanatory statement intended to praise worship at the twilights by censuring its omission. As in ordinary usage, it is to be understood as intended to strengthen one's application to the performance of the prescribed act. In the section on the Vedic student, the following is yet another of his duties.
+</details>
+
 <details><summary>सर्वज्ञानारायणः (मन्वर्थनिबन्धः)</summary>
 
 न तिष्ठति तिष्ठन्नपतीत्यर्थः । एवमुपास्तैत्यत्रापि ।

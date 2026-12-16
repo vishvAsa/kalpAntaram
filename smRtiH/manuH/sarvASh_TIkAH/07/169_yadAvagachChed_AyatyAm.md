@@ -54,3 +54,8 @@ This verse is quoted in *Vīramitrodaya* (Rājanīti, p. 326), which adds the fo
 
 आयत्यपेक्षय्**आल्पिकां पीडां **कृत्वा**त्मनः संधिं समाश्रयेत्** ॥ ७.१६९ ॥
 </details>
+
+<details><summary>भारुचिः (En - GPT 6.2 Sol.)</summary>
+
+Considering the future, he should resort to peace, accepting a slight injury to himself.
+</details>

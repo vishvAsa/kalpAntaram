@@ -59,3 +59,8 @@ See Comparative notes for [Verse 8.245].
 
 षट् च्छ्लोकाः सीमासेतुप्रकारदर्शनार्थाः ॥ ८.२४५–२५० ॥
 </details>
+
+<details><summary>भारुचिः (En - GPT 6.2 Sol.)</summary>
+
+The six verses illustrate the kinds of boundary landmarks.
+</details>

@@ -134,6 +134,11 @@ between the palm and the little index: on the top of the finger tips, the *Daiva
 **ब्राह्मेणेति** विशिष्टदेवतासम्बन्धेन तीर्थस्तुतिः । परोपनार्थान् इति (?) प्रग्र(प्रकर)नाच् च तस्यैवायं तीर्थनियमात् नित्यग्रहणेन तद्वत् क्षत्रियवैश्ययोर् अपि कल्पो ऽनुमीयते । अपरे ऽपि पर्करणाद् द्विजातिप्रदर्शनार्थं वर्णयन्ति । नित्यग्रहणं च नर्णधर्मार्थः कार्यः प्राजापत्यः । त्रैदशिकं दैवम् । ब्रह्माभाववैकल्पिके चैते विज्ञेये । पित्र्यप्रतिषेधो नित्यानुवादस् तेषां लक्षणम् ।
 </details>
 
+<details><summary>भारुचिः (En - GPT 6.2 Sol.)</summary>
+
+“Sacred to Brahmā”: the portion of the hand is praised by its association with a particular deity. [A short phrase is corrupt.] From the context it might be thought that this restriction of the portion of the hand applies to him alone. But by the mention of “always,” a corresponding procedure for Kṣatriyas and Vaiśyas is inferred. Others too explain the mention of the Brāhmaṇa as illustrative of the twice-born on the strength of the context. The mention of “always” indicates a duty of varṇa. Kāya is sacred to Prajāpati; traidaśika is sacred to the gods. These two are to be understood as optional in the absence of the portion sacred to Brahmā. The prohibition of the portion sacred to the ancestors is a restatement of a permanent rule [reading uncertain]. The following is their definition.
+</details>
+
 <details><summary>सर्वज्ञानारायणः (मन्वर्थनिबन्धः)</summary>
 
 पूर्वविहितस्याचमनस्य प्रकारमाह ब्राह्मेणेति । नित्यकालंगाईस्थ्यादिकालेपि कथंचित्तत्तद्व्रणादिनाचमनासंभवे कायत्रैदशिकाभ्यांतयोरन्यतरेणेत्यर्थः । कायंप्राजापत्यं । तयोरपि व्रणादि दूषत्वे तीर्थेनैवाचमेन्न तु तीर्थसाम्यात् पित्र्येण तदर्थं न पित्र्येणेत्युक्तं विप्रैति प्राधान्यादुक्तं शूद्रवैश्ययोरप्याचमनविधिःतस्य चेति कर्तव्यतापेक्षत्वात् ।

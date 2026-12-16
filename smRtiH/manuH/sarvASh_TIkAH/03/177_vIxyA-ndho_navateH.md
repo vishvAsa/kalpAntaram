@@ -53,6 +53,11 @@ This verse is quoted in *Aparārka* (p. 454), which adds that what is meant is t
 पङ्क्तिगता एते ऽपि पश्यन्तो ऽपीत्य् अर्थः । एवं च "**वीक्ष्यान्धो नवतेः काणः**" इत्य् एतद् अर्थवद् भवति, तस्य दर्शनाभावात् षष्ट्यादिनिर्देशाच् च । यथा कथञ्चिन् निन्दार्थवादः अविवक्षितसङ्ख्याङ्कः (?) । अधिकस्य सङ्ख्याविशेषस्याभ्यनुज्ञार्थः । एषु सत्सु,
 </details>
 
+<details><summary>भारुचिः (En - GPT 6.2 Sol.)</summary>
+
+The sense includes these persons being present in the row as well as looking upon it. Thus the statement “a blind man by looking, for ninety; a one-eyed man,” becomes meaningful, since the former has no sight and numbers such as sixty are specified. In some fashion it is a condemnatory explanatory statement in which the precise number is not intended; [the following reading is uncertain] it concerns permission with regard to a greater numerical particular. When these persons are present:
+</details>
+
 <details><summary>सर्वज्ञानारायणः (मन्वर्थनिबन्धः)</summary>
 
 अन्धोनवते ब्राह्मणानां तत्पङ्क्तिस्थितानाम् । चतुर्थ्यर्थे षष्ठी तेभ्योदानस्ययत्फलंदातुस्तन्नाशयति । काणादयस्तु षष्टिप्रभृतीन्वीक्ष्यतद्दानफलंदातुर्नाशयन्ति वीक्ष्येति वीक्षणार्हदेशस्थत्वमुपलक्षितम् । अतएवान्धोऽपि वीक्ष्येत्यस्यान्ययो न विरुद्ध्यैति केचित् । एवं संस्पृशतीत्यत्रापि संस्पर्शयोग्यदेशस्थितता लक्ष्यते भोजनसमये संस्पर्शाभावात् । अन्यदापि स्पर्शस्यानियतत्वान्नियतदोषत्वानुपपत्तेः ।

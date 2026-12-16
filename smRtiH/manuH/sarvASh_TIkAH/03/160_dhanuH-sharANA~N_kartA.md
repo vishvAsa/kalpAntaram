@@ -116,6 +116,11 @@ See Comparative notes for [Verse 3.150].
 **अग्रेदिधिषूपतिर्** इत्य् अत्र द्वयं वार्यते । अग्रेदिधिषूर् दिधिषूपतिश् च । तत्राग्रेदिधिषुर् नामानूढः कन्यागामी दिधिषूपतिस् तदुद्वोढः । तथा च गौतमः द्वयम् इदं पठत्य् अग्रे "दिधिषुर् दिधिषूपतिः" (ग्ध् १५.१६) इति । उत्तरतस् (?) तु कन्यादूषकं वा विद्यात् त्रेणेत्य् अन्यस्यापि मदोहः (?) प्रत्यवायायायं त्व् इति शयार्थो मित्रदुहः **द्यूतवृत्तिः** करयिता एतस्माद् एव च तदकार्यम् इत्य् अनुमीयते । एतेन द्यूतस्य कर्ता व्याख्यातः । पुत्राचार्यो येन पुत्राद् अधीतम् ।
 </details>
 
+<details><summary>भारुचिः (En - GPT 6.2 Sol.)</summary>
+
+In the expression agredidhiṣūpati two are intended, the agredidhiṣu and the didhiṣūpati. There the agredidhiṣu is an unmarried man who approaches a maiden; the didhiṣūpati is the man who marries her. Gautama accordingly reads these two, “दिधिषुर् दिधिषूपतिः” (15.16). Later he mentions one who violates a maiden [the following words are corrupt]. The other expression indicates the fault of the man who betrays a friend. One whose livelihood is gambling is one who causes it to be played. From this itself it is inferred that the act is not to be performed. By this the performer of gambling has been explained. Putrācārya is one who has studied from his son.
+</details>
+
 <details><summary>सर्वज्ञानारायणः (मन्वर्थनिबन्धः)</summary>
 
 द्यूतवृत्तिर्जीविकार्थंद्यूतकृत् । पुत्रएव यस्याचार्योधर्मोपदेष्टा सपुत्राचार्यः ।

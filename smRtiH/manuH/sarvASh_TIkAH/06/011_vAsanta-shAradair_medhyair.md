@@ -65,6 +65,11 @@ his life... Rice must be used for those sacrifices for which cakes mixed with me
 वैखानसोक्ता एवैते चरुपुरोडाशाः स्मार्ता वेदितव्याः ॥ ६.११॥
 </details>
 
+<details><summary>भारुचिः (En - GPT 6.2 Sol.)</summary>
+
+These carus and puroḍāśas are to be understood as rites taught in Smṛti, specifically as stated in the Vaikhānasa treatise.
+</details>
+
 <details><summary>सर्वज्ञानारायणः (मन्वर्थनिबन्धः)</summary>
 
 शारदपदंवार्षिकश्यामाकादेरप्युपलक्षणम ।

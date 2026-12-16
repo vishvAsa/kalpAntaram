@@ -48,6 +48,11 @@ See Comparative notes for [Verse 11.19].
 यस्मात् तस्माद् युक्ता तत्र राज्ञ उपेक्षा, एतां शास्त्रपरिभाषाम् अन्ववेक्ष्य । एवं च सति ॥ ११.१९ ॥
 </details>
 
+<details><summary>भारुचिः (En - GPT 6.2 Sol.)</summary>
+
+Therefore the king's non-interference there is appropriate, having regard to this general rule of the śāstra. And thus—
+</details>
+
 <details><summary>मानवार्यभाष्यम्</summary>
 
 पदा०-( अतन्द्रितः, राजा, यदि ) आलस्य रहित राजा यदि ( दण्ड्येषु, दण्डं,न, प्रणयेत् ) अपराधियों को दण्ड न देवे तो ( बलवत्तराः, दुर्बलान् ) बलवान् निर्बलों को ( शूले, मत्स्यान्, इव, अपक्ष्यन् ) शूल पर मछली के समान पका डालें अर्थात् उनको अति पीड़ित कर अपना मनोरथ सिद्ध करें ॥

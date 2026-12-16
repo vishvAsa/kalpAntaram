@@ -85,3 +85,15 @@ capital offences,—violating the Guru’s bed, drinking wine, stealing gold, an
 
 अत्र पातकसंबन्धात् सुवर्णस्तेयकृत् तस्करो गृह्यते । ब्रह्महत्यायां सर्वेषां व्यतिक्रमः । सुरायां मधुरामद्यपाने च विशेषं वर्णाश्रयं वक्ष्यामः । चौर्ये च सर्ववर्णाधिकारः । स गुरुतल्पे ॥ ९.२३५ ॥
 </details>
+
+<details><summary>भारुचिः (En - GPT 6.2 Sol.)</summary>
+
+There is another reading in this verse:
+
+ब्राह्मणघ्नं सुरापं च तस्करं गुरुतल्पगम् ।  
+एतान् विद्यात् पृथक् सर्वान् महापातकिनो नरान् ॥
+
+The killer of a Brahmin, the drinker of surā, the thief and the violator of the bed of the guru: he should know all these men individually to be guilty of grave sins.
+
+Here, owing to connection with grave sin, by thief is meant one who commits theft of gold. In slaying a Brahmin there is transgression on the part of all. In regard to drinking surā, honey-liquor and other intoxicants we shall state the distinction depending on varṇa. In theft there is application to all varṇas, and so in regard to the bed of the guru.
+</details>

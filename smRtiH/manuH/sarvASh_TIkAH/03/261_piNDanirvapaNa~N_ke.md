@@ -79,6 +79,17 @@ See Comparative notes for [Verse 3.260].
 ऋज्वर्थाः श्लोकाः (?) । न तु सर्वान् एव वयःप्रभृतिभ्यो दद्यात् । किं तर्हि ।
 </details>
 
+<details><summary>भारुचिः (En - GPT 6.2 Sol.)</summary>
+
+That is, before the meal at the śrāddha.
+
+वयोभिः खादयन्त्य् एतान् प्रक्षिपन्त्य् अनले ऽप्सु वा ॥ ३.२६१ ॥
+
+They cause birds to eat them or cast them into fire or water.
+
+The verses have a straightforward meaning. One should not, however, give all of them to the birds and the others. Rather:
+</details>
+
 <details><summary>सर्वज्ञानारायणः (मन्वर्थनिबन्धः)</summary>
 
 नन्वेवंभोजनात् प्राक्पिण्डनिर्वपणंपूर्वोक्तंविरुध्यत इत्यतआह पिण्डनिर्वपणमिति । ये पुरस्तात् ब्राह्मणभोजनात् कुर्वते ते वयोभिरित्यादिप्रतिपत्तित्रयस्यान्यतरंकुर्वन्ति ।

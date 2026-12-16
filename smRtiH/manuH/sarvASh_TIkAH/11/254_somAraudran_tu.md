@@ -45,3 +45,8 @@ to atone for several offences.
 
 सोमारौद्रौ मन्त्रौ तत्र रौद्रो "मा त्वा रुद्र चुक्रुधामा नमोभिः" इति । सौम्यः "सोमः पवते जनिता मतीनाम्" इति च । "अर्यम्णाम्" इत्य् एषु मन्त्रः ऋग्वेदाद् गमयितव्यः ॥ ११.२५१ ॥
 </details>
+
+<details><summary>भारुचिः (En - GPT 6.2 Sol.)</summary>
+
+The Soma-Rudra comprises two mantras. The one sacred to Rudra is मा त्वा रुद्र चुक्रुधामा नमोभिः (“May we not anger you, Rudra, with our salutations”); that sacred to Soma is सोमः पवते जनिता मतीनाम् (“Soma purifies himself, the progenitor of thoughts”). The mantra among these beginning with aryamṇām is to be ascertained from the Ṛgveda.
+</details>

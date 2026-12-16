@@ -54,6 +54,11 @@ lire according to the rule of the Śramaṇaka, he shall offer the Agnihotra.’
 अत्र चान्यार्थो ’ग्निहोत्रशब्दस्तुत्यर्थः । तथा च गौतमः- ऽश्रामणिकेनाग्निम् आधाय’ (ग्ध् ३.२७) तत्र्यहस्मात् (?) तम् एवाग्निं नियतेन्द्रियग्रहणं च । अनुवादो विशेषणार्थः ।
 </details>
 
+<details><summary>भारुचिः (En - GPT 6.2 Sol.)</summary>
+
+The word Agnihotra here is used with a different meaning for the sake of praise. Accordingly Gautama says, श्रामणिकेनाग्निम् आधाय, “having established the fire according to the ascetic rule” (Gautama Dharmasūtra 3.27). From that text [the intervening words are corrupt], the very fire is meant. The mention of the restraint of the senses too is a restatement for the sake of qualification.
+</details>
+
 <details><summary>सर्वज्ञानारायणः (मन्वर्थनिबन्धः)</summary>
 
 सहगमनपक्षेऽग्निहोत्रसंभवेऽग्निहोत्रमादाय गृह्यमौपासनमादायैकाकिगमनेपि । एवंतत्तदग्निपरिच्छदं सुगादिकं तत्तदग्निनयनने गयेदित्यर्थसिद्धमपि स्पष्टार्थमुक्तम् ।

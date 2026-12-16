@@ -73,3 +73,8 @@ acts become free from the consequent sin by relinquishing that property and by r
 
 पूर्वस्मिन् श्लोके द्विजातीनाम् अधिकृतत्वाद् **यद् गर्हितेनार्जयन्ति कर्मणा ब्राह्मणा धनम्** इतीदं ब्राह्मणग्रहणं सर्वद्विजप्रदर्शनार्थं विज्ञायते । जप्यतपसोर् गर्हितेषु सामान्यतो ऽभिधानाद् यो यत्र विशेषेण विहितः स तत्र प्रत्येतव्यः । तयोस् च प्राप्तयोर् अपि सतोर् धनोत्सर्गार्थं ग्रहणम् ॥ ११.१९२ ॥
 </details>
+
+<details><summary>भारुचिः (En - GPT 6.2 Sol.)</summary>
+
+Since twice-born men are the subject of the preceding verse, the mention of Brāhmaṇas here, in connection with wealth acquired by a reprehensible act, is understood as indicating all twice-born men. Because recitation and austerity have been generally prescribed in reprehensible acts, that particular one which has been specifically prescribed for a particular case is to be understood there. The mention of the two, although already established, is for the sake of prescribing the relinquishment of the wealth.
+</details>

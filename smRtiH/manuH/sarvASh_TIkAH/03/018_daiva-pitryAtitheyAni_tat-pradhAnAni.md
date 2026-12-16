@@ -91,6 +91,11 @@ See Comparative notes for [Verse 3.13].
 अयम् अपि पूर्ववद् विभज्य वचनीयः । इदं चान्यत् प्रतिषिद्धसेवनात् ।
 </details>
 
+<details><summary>भारुचिः (En - GPT 6.2 Sol.)</summary>
+
+This too is to be stated with the same distinctions as before. And another consequence of engaging in what is prohibited:
+</details>
+
 <details><summary>सर्वज्ञानारायणः (मन्वर्थनिबन्धः)</summary>
 
 यदुक्तंकस्मिंश्चिदपि वृत्तान्तैतिदोषकथनेन स्पष्टयितुमाह दैवेति । तत्प्रधानानि भार्यान्तराभावात् । न च स्वर्गमित्यातिथेयविषये दोषौक्तः । तत्र नाश्नन्त्यतिथिभ्यैत्यभिधानयोगात् ।

@@ -71,3 +71,8 @@ as checks upon himself; as these would save him from improper positions and woul
 
 त्रयो ऽवयवा अस्येति त्रयी । तस्यां ग्रन्थार्थयोर् वृद्धास् ते **त्रैविद्यवृद्धाः**, तान् । अथ वा त्रैविद्याध्यायिनस् त्रैविद्यवृद्धाश् च वयस्थप्रज्ञया च त्रैविद्यवृद्धा, ये आन्वीक्षिक्यां दण्डनीत्यां च स्वभिविनीतास् ते विद्वांसः तान् **विदुषः प्रातर् उत्थायोपासीता**नन्यचित्तः । यच् च ते ब्रूयुस् तच् चाविशङ्कितं कुर्यान् न हि ते किंचिद् अहितं राज्ञो वक्ष्यन्ति परमधार्मिकत्वात् ॥ ७.३७ ॥
 </details>
+
+<details><summary>भारुचिः (En - GPT 6.2 Sol.)</summary>
+
+That which has three parts is the threefold Veda. Those mature in its text and meaning are traividyavṛddhas; he should attend upon them. Or those who study the threefold Veda, those advanced in it, and those mature in it through age and wisdom [reading uncertain], who are thoroughly disciplined in inquiry and the science of punishment, are the learned. Having risen in the morning, he should attend upon them without his mind being elsewhere. Whatever they say he should do without doubt, for, on account of their being exceedingly righteous, they will not tell the king anything harmful.
+</details>

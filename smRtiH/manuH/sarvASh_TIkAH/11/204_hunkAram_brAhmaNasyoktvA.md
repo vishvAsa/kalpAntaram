@@ -75,3 +75,8 @@ his feet; and for tying a cloth round his neck, the expiation prescribed is that
 
 विशिष्टस्नानचोदनेयं नित्यादधिका (?) निमित्तकीति विज्ञेया ॥ ११.२०३ ॥
 </details>
+
+<details><summary>भारुचिः (En - GPT 6.2 Sol.)</summary>
+
+The injunction of a particular bath is understood as an occasional duty additional to the daily one. [Reading uncertain.]
+</details>

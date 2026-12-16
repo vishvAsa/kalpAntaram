@@ -50,6 +50,11 @@ This verse is quoted in *Nityācārapradīpa* (p. 492).
 तद् इदम् आचारमुख्यत्वप्रदर्शनायोच्यते तस्य ।
 </details>
 
+<details><summary>भारुचिः (En - GPT 6.2 Sol.)</summary>
+
+This is stated to show the predominance of conduct.
+</details>
+
 <details><summary>सर्वज्ञानारायणः (मन्वर्थनिबन्धः)</summary>
 
 विनिपातैहलोकेपरलोके च ।

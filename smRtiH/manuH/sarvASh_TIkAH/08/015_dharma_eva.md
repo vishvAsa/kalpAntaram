@@ -68,3 +68,8 @@ slain, it slays; therefore I shall never renounce justice; lest justice, being s
 
 एवम् अभिप्रायेण राजप्रकृतो ऽवबोध्यते- "धर्मप्रसादाद् इदम् आधिपत्यं ते प्राप्तम्", येन न राजप्रसादात् । अतो न धर्मं हन्तुम् अर्हति । एकेवचनाच् च लिङ्गाद् औपरिष्ठके श्लोके, "तस्माद् धर्मं न लोपेयेत्" इत्य् अस्माद् राजप्रकृतो, न सभासदो बहुत्वात् ॥ ८.१५ ॥
 </details>
+
+<details><summary>भारुचिः (En - GPT 6.2 Sol.)</summary>
+
+With this intention the king's appointee is admonished: “It is through the favour of dharma that you have obtained this authority,” not through the favour of the king. Therefore he must not destroy dharma. And from the indication of the singular in the next verse, तस्माद् धर्मं न लोपयेत्, “therefore he should not violate dharma,” the person addressed is the king's appointee, not the members of the assembly, because they are numerous.
+</details>

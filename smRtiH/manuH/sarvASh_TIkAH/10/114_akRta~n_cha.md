@@ -52,3 +52,8 @@ See Comparative notes for [Verse 10.113].
 
 उत्तरस्योत्तरस्य परित्यागे ऽभ्युदयः ॥ १०.११४ ॥
 </details>
+
+<details><summary>भारुचिः (En - GPT 6.2 Sol.)</summary>
+
+There is prosperity in relinquishing each succeeding item.
+</details>

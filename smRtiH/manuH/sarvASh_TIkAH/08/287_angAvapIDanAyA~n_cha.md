@@ -93,3 +93,8 @@ See Comparative notes for [Verse 8.286].
 
 समुत्थानं पुनः प्रत्यापत्तिः तद्गतं व्ययं तस्मै राज्ञा दाप्यो ऽवपीडयिता । अथ त्व् असौ न गृह्णीयाद् अवपीडितः समुत्थानव्ययम् अवपीडकात्, ततो राजैवोभयतः पिण्डीकृत्य गृह्णीयात् ॥ ८.२८६ ॥
 </details>
+
+<details><summary>भारुचिः (En - GPT 6.2 Sol.)</summary>
+
+Recovery is the restoration of the previous condition. The inflictor of the injury should be made by the king to pay the injured man the expenses thereof. But if the injured man does not receive the expenses of recovery from the person inflicting the injury, then the king himself should take both amounts together.
+</details>

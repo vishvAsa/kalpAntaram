@@ -73,3 +73,8 @@ adverse, to the custom of the country, the contents of which answer to the rules
 
 धर्मविरुद्धश् च व्यवहारो ऽपत्यभार्याविक्रयादिर् न सिध्यति । येनासौ [धर्मं] वारयति । वृद्धिः सा प्रयोगकाले द्विगुणीभूतापि पुनर् वर्धत एव प्रतिमासम्- एवं ग्रामपुञ्जग्रहणादिवृद्धयो ऽपि प्रतिषिद्धा बोद्धव्याः । ऋणसंबन्धाद् इदम् अपरं तद्गतम् एवोच्यते ॥ ८.१६३ ॥
 </details>
+
+<details><summary>भारुचिः (En - GPT 6.2 Sol.)</summary>
+
+A transaction contrary to dharma, such as selling one's child or wife, is not established, because it violates dharma. Likewise interest that, even after the amount has doubled, continues to increase every month: thus interest entailing the taking of the accumulated resources of a village and the like is also to be understood as prohibited. In connection with debt, this other matter pertaining to it is stated.
+</details>

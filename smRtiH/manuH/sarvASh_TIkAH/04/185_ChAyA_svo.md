@@ -64,6 +64,11 @@ See Comparative notes for [Verse 4.182].
 ऋत्विगादीनां ग्रहणं सप्तभिः श्लोकैः सम्बन्धमात्रज्ञापनार्थः ।
 </details>
 
+<details><summary>भारुचिः (En - GPT 6.2 Sol.)</summary>
+
+The inclusion of the officiating priests and the rest in these seven verses is intended to make known their respective relationships alone.
+</details>
+
 <details><summary>सर्वज्ञानारायणः (मन्वर्थनिबन्धः)</summary>
 
 स्वच्छायातुल्यः । एतेन यत्र स्वयं गच्छति तत्र यथा छाया तथा दासवर्गोपीति स्वलोकेशतैवोक्ता । कृपणंकृपाविषयः । तेन परकरुणया योलोकोजीयते स दुहित्रासहाविवादेनेत्यर्थः । असञ्ज्वरोमानसाभिनिवेशेनापि शून्यः ।

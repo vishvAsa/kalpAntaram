@@ -74,3 +74,8 @@ rates after deducting the expenses incurred:—Half of gold, one-third of silver
 
 मूल्याधिकयोः पशुहिरण्ययोः **पञ्चाशद्भागो** ग्राह्यः । धान्यानां भागविशेषः सुकरापक्षया कल्प्यः ॥ ७.१३० ॥
 </details>
+
+<details><summary>भारुचिः (En - GPT 6.2 Sol.)</summary>
+
+A fiftieth part of cattle and gold, which are of higher value, should be taken. The particular share of grain should be arranged with regard to ease [of acquisition or payment].
+</details>

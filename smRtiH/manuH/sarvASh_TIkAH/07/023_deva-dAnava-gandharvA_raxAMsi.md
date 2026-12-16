@@ -84,3 +84,8 @@ the practice of sticking to one’s own Dharma is increased among men.’
 
 एवम् ईश्वरा अपि सन्तो देवादयो ऽनुग्रहोपघाताभ्याम् । दण्डभयाद् एवानुग्राह्यान् अनुगृह्णन्ति, उपघात्यांश् चोपघ्नन्ति । यदि च दण्डान् न बिभुर् ऐश्वर्याद् यथाकामम् अभिप्रवर्तेरन्, न च प्रवर्तन्ते । अतो मन्यामहे देवादयो ऽपि दण्डभयाद् एव सत्य् अप्य् ऐश्वर्ये यथा कर्मानुग्रहोपघाताभ्यां वर्तन्ते न यथाकामम् इति अतिशयवचनेनैषा दण्डस्तुतिः ॥ ७.२३ ॥
 </details>
+
+<details><summary>भारुचिः (En - GPT 6.2 Sol.)</summary>
+
+Thus even the gods and the rest, though possessing mastery through the ability to favor and injure, through fear of punishment alone favor those who are to be favored and injure those who are to be injured. If they did not fear punishment, because of their mastery they would act as they wished; but they do not act thus. Therefore we consider that the gods and others too, though possessing mastery, act through fear of punishment, giving favor and injury according to karma, not as they wish. This is praise of punishment through an emphatic statement.
+</details>

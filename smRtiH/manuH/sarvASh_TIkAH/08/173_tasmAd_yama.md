@@ -69,3 +69,8 @@ on the throne of judgment, deals out punishment, equitable towards all creatures
 
 समः प्रजासु स्याद् इत्य् अस्य राज्ञो ऽयम् उपमार्थः । तथा च वैषम्यहेतुव्याख्यानम् आह जितक्रोधो जितेन्द्रिय इति ॥ ८.१७२ ॥
 </details>
+
+<details><summary>भारुचिः (En - GPT 6.2 Sol.)</summary>
+
+The meaning of this comparison is that the king should be impartial towards his subjects. He accordingly explains the causes of partiality by the expressions “having conquered anger” and “having conquered the senses.”
+</details>

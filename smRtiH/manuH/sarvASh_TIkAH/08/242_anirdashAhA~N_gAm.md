@@ -103,3 +103,8 @@ within ten days of calving, old hulls and breeding bulls shall not be punished.�
 
 पूर्वापवादः । वृषाः सेक्तारः प्रति तान् । देवपशवश् चोत्सृष्टा वृषोत्सर्गन्यायेन, अन्ये च मृगा आप्य् अजादयो देवायतनमण्डना अदण्ड्याः । <u>ननु</u> च निष्परिग्रहत्वाद् देवपशुष्व् एतद् अयुक्तं, सपरिग्रहानुगमाद् एषां तद्वत्प्राप्तौ सत्याम् अपवादः । अथ वा दृष्टान्तार्थम् एव पशव उपादीयन्ते । यथा देवपशवो ऽदण्ड्याः, एवम् अनिर्दशाहा गौः सूता वृषाश् च सेक्तार इति परिग्रहवद् वा । देवायतनेष्व् एतद् दण्डं न युक्तम् । एवं च सति यो ऽन्येषां परिग्रहवतां दर्मः स एव तेषाम् अपि स्यात् । न चैतद् इष्टम् ॥ ८.२४१ ॥
 </details>
+
+<details><summary>भारुचिः (En - GPT 6.2 Sol.)</summary>
+
+This is an exception to the preceding rule. Bulls are those that impregnate [cows]. Animals of the gods are those set free according to the rule of releasing a bull; other animals, such as deer and goats that adorn a shrine of the gods, are not liable to a penalty. Objection: because animals of the gods have no owner, this is inappropriate in their case. [Reply:] Because they follow those which have owners, when a penalty applicable to such animals would arise, this is an exception. Alternatively, the animals of the gods are introduced merely as an illustration. Just as the animals of the gods are not liable to punishment, so a cow that has calved less than ten days before and breeding bulls are not liable, or [they may be owned] as if they were privately owned. It is not appropriate to impose this penalty on temples. Otherwise the same rule applying to other animals that have owners would apply to these also, which is not intended.
+</details>

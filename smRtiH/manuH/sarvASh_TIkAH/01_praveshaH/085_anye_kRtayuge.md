@@ -64,6 +64,11 @@ See Comparative notes for [Verse 1.81 (Dharma in the Kṛta-yuga)].
 युगह्रासानुरू [२० अक्ष् मिस्सिन्ग्] र्थो ऽनुवदम् इदम् अन्यद् युगस्वभावानुविधानं प्रकरणे तद्धर्माणां तदनुविधानं वक्तव्यताम् अपं(?) न शिष्यते ।
 </details>
 
+<details><summary>भारुचिः (En - GPT 6.2 Sol.)</summary>
+
+“In accordance with the decline of the ages” [lacuna]. This is a restatement for [a missing purpose]. In the section dealing with conformity to the nature of the ages, the conformity of their dharmas to those ages does not remain to be separately stated [uncertain].
+</details>
+
 <details><summary>सर्वज्ञानारायणः (मन्वर्थनिबन्धः)</summary>
 
 अन्यैति । युगह्रासानुरूपेण शक्त्यपेक्षया धर्माअवस्थिताइत्यर्थः ।

@@ -78,3 +78,8 @@ uttering the words of the Veda, or insulting a Brāhmaṇa, shall he punished by
 
 धर्मोपदेशसामर्थ्यं चैतच्छूद्रस्यार्थाद् विज्ञेयम् । एवं च सति नेदं लिङ्गं शूद्रस्य शास्त्रप्राप्तेर् भवति ॥ ८.२७१ ॥
 </details>
+
+<details><summary>भारुचिः (En - GPT 6.2 Sol.)</summary>
+
+And the capacity of a Śūdra to instruct in dharma is understood by implication. Thus this does not constitute an indication that a Śūdra has access to the treatise.
+</details>

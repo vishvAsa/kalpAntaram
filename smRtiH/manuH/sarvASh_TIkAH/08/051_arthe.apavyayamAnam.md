@@ -75,6 +75,18 @@ to pay, on the debt being proved, in court, by a document or by witnesses.’
 इयं तु निर्धनस्य दशभागं दातुम् अशक्तस्य गुणवतो वा या काचिद् दण्डमात्रोच्यते इति व्यवस्थार्थम् । न तु निःस्व इत्य् उत्सृज्येत । करणं च यत् संदिग्धे वस्तुनि निर्णयसाधनम्, तत् पुनस् त्रिप्रकारम् । एवं चोशना पऋहति, "यत्र न स्यात् कृतं पत्रं करणं च न विद्यते, न चोपालम्भः पूर्वोक्तस् तत्र दैवी क्रिया भवेत्" । इदानीम् अर्थिप्रत्यर्थिनोर् व्य्वहरतोर् जयपराजयन्यायो वक्तव्य इति यत् इदं तन्निर्देशार्थं प्रकरणम् आरभ्यते ॥ ८.५१ ॥
 </details>
 
+<details><summary>भारुचिः (En - GPT 6.2 Sol.)</summary>
+
+He will state the fine of a tenth share for one against whom the claim has been established by evidence:
+
+ऋणे देये प्रतिज्ञाते पञ्च्कं शतम् अर्हति ।  
+अपह्नवे तद्द्विगुणं तन् मनोर् अनुशासनम् ॥ इति । ८.१३९
+
+“When a debt that is payable is acknowledged, he deserves five per hundred; in the case of denial, twice that: this is Manu's instruction” (8.139).
+
+But here some amount of fine is stated for the poor man incapable of paying a tenth, or for a man of good qualities; it is for establishing the appropriate arrangement. He should not be let off on the ground that he has no wealth. Evidence (*karaṇa*) is that which serves as a means of decision concerning a doubtful matter. It is of three kinds. Thus Uśanas recites, यत्र न स्यात् कृतं पत्रं करणं च न विद्यते, न चोपालम्भः पूर्वोक्तस् तत्र दैवी क्रिया भवेत्, “Where no document has been made and no evidence is available, nor the previously stated means of objection, there should be a divine procedure [ordeal].” Now the rule for victory and defeat of the plaintiff and defendant in litigation must be stated; therefore the section is begun for that purpose.
+</details>
+
 <details><summary>मानवार्यभाष्यम्</summary>
 
 पदा०-( छायायां ) भित्ति वा मेघादि की छाया में (अन्धकारे) रात्रि, आंधी तथा मेघादि द्वारा हुए विशेष अन्धकार में (च) और (प्राणबाधाभयेषु) शारीरिक क्लेश अथवा किसी प्रकार की आपत्ति के आजाने का भय हो ऐसी अव-स्थाओं में (द्विजः) द्विज (रात्रौ, वा, अहनि) रात्रि वा दिन के समय दिशा का ज्ञान न होने पर (यथासुखमुखः, कुर्याद) चाहे जिधर को मुख करके मलमूत्र त्यागे ॥

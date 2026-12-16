@@ -59,3 +59,8 @@ See Comparative notes for [Verse 12.27].
 
 तमोवृत्तिर् अपि पूर्ववद् विज्ञेया ॥ १२.२९ ॥
 </details>
+
+<details><summary>भारुचिः (En - GPT 6.2 Sol.)</summary>
+
+The operation of tamas too is to be understood as before.
+</details>

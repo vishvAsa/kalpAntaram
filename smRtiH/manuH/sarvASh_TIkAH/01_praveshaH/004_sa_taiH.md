@@ -90,6 +90,22 @@ The injunctions and prohibitions in the Institute are the work of Prajāpati him
 एवं च तत्रैव स्थितम् "**प्रत्युवाचार्च्य तान् सर्वान् महर्षीञ् छ्रूयताम्** इति ।
 </details>
 
+<details><summary>भारुचिः (En - GPT 6.2 Sol.)</summary>
+
+He, Manu, was questioned by those great seers. About what? About the dharmas in their proper order [the wording is damaged], as in “of all the varṇas in their proper order, and of those born between them” (1.2). “Duly” qualifies their questioning: he was questioned in a proper manner, not contrary to right conduct. What were his characteristics? The text shows the authority of the speaker by the expression amitaujāḥ, “of immeasurable splendour.” Ojas means dharma relating to all ends, or its seed, knowledge; he whose knowledge is unobstructed in respect of all matters is amitaujāḥ. “By the great-souled men”: their greatness of soul has already been explained. “He answered.” Having done what? The text says “having honoured those great seers.” The joining of the vowel a is to be observed here [reading uncertain]. On resolving the words of the continuous text, it means arcayitvā, “having honoured.” Arcya is the form resulting from the substitution of lyap in the compounded expression. The reading “then having honoured them” is clearer [the exact alternative is corrupt]. What did he say in reply to the great seers? “Hear that about which I have been asked by you.” Thus it is stated.
+
+An objection is raised: in a śāstra declared by Manu, a reference to him in the third person, such as “Having approached Manu seated with his mind concentrated” (1.1), would be contrary to the view that the śāstra was composed by Manu. This fault would arise if Manu were the author, but not if another were its author. What then is the meaning of this? Some learned man of good conduct, directly acquainted with all the dharmas of the Smṛtis, whose indications are the mantras and Brāhmaṇas belonging to all branches of the Veda, wished to teach concisely, for the purpose of remembrance, the dharmas contained in those texts and the Smṛtis. In accordance with the passage “मनुर्वै यत्किंचावदत्तद्भेषजम्” — “Whatever Manu said is indeed a remedy,” he represented a particular person, [Manu or the person called Bhṛgu; the passage is corrupt], as the speaker of the śāstra, and the great seers as the hearers. Out of compassion he merely committed the recollection to writing, for the praise of the śāstra. Thus the third-person reference is not inappropriate for its author.
+
+How then is it designated Mānava, “belonging to Manu”? Even if composed by another, because he put it into writing for the remembrance of Manu's teaching, the word derived from Manu is applicable in the sense of being for that purpose, just as [the corrupt example concerns something intended for obtaining rice]. On the alternative that the narrative recounts an actual past event, there is likewise no contradiction in a text composed by a learned man for that purpose. There is only this distinction: on one view it is an imagined account, and on the other a recounting of what actually happened. The Purāṇikas accordingly say:
+
+ऋचो यजूंषि सामानि मन्त्रा आथर्वणाश् च ये ।  
+सप्तर्षिभिस् तु तत् प्रोक्तं स्मार्तं तु मनुर् अब्रवीत् ॥
+
+The Ṛc verses, the Yajus formulas, the Sāmans, and the mantras belonging to the Atharvan were declared by the seven seers; but Manu declared the teaching of the Smṛti.
+
+Thus the expression “Having honoured all the great seers, he answered, ‘Listen’” remains appropriate in its place.
+</details>
+
 <details><summary>सर्वज्ञानारायणः (मन्वर्थनिबन्धः)</summary>
 
 सतैरिति । सम्यग्विनयाभ्युपेतंयथाभवति । अमितौजा अमितबलः । आर्च्यार्चयित्वा ।

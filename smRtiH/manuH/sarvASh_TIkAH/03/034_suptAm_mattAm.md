@@ -184,6 +184,18 @@ the girl is won by the employment of women, drinks, wine, and presents.’
 अर्थलक्षणत्वाच् च पैशाचस्य एवं तदुपदेशः शास्त्रेण प्राप्तः एष दोषो मा भूद् इति । यत उपगमनशब्दो यथोक्तन्यायसामर्थ्याद् आलिङ्गनचुम्बनोपगूहनादिषूपगमनार्थेषु गेऽनृणोऽयं (?) विज्ञेयः । एवं चागमश् च शास्त्रे ऽर्थवान् भवति, न च संस्कारपरिलोपः तन्निन्दा च । अत्राण्डयाम् (?) ईषदुपभोगाद् युक्ता येनैव च सा ईषद् एवं भुक्ता तस्मा एव देया । अक्षतयोन्याश् च संस्कारप्रतिषेधो नास्ति । एतेन गान्धर्वो व्याख्यातः । अष्टानां च विवाहानाम् अष्टभिः श्लोकैर् उक्तानि लक्षणानि ऋज्वर्थत्वा(न्?) न व्याख्यायन्ते ।
 </details>
 
+<details><summary>भारुचिः (En - GPT 6.2 Sol.)</summary>
+
+Here if the term upagamana has its primary meaning, the marriage consecration would be lost, because there is no consecration of taking the hand for a woman whose sexual integrity has been violated [this is the commentator's historical ritual argument]. For he will say:
+
+पाणिग्रहणिका मन्त्राः कन्यास्व् एव प्रतिष्ठिताः ।  
+नाकन्यासु क्वचिन् नॄणां लुप्तधर्मा विगर्हिताः ॥
+
+The mantras for taking the hand are established for maidens alone, never for those who are not maidens; the men whose dharma is thereby lost are censured. (8.226)
+
+And because the Paiśāca is characterized by its meaning, its teaching would thus be established by the śāstra [construction uncertain]. So that this fault should not occur, the term upagamana is to be understood, by the force of the reasoning stated, in the figurative sense of embracing, kissing, holding close and similar approaches. Thus the scriptural instruction is meaningful, and neither the loss of the consecration nor the blame connected with it follows. [The first word of the next clause is corrupt.] Because she has been enjoyed to a limited degree, she is held to be suitable [for the man concerned]; she is to be given to the very man by whom she was thus enjoyed to a limited degree. And in the case of women whose sexual integrity has not been violated there is no prohibition of consecration. By this the Gāndharva also has been explained. The characteristics of the eight forms of marriage have been stated by eight verses; because their meaning is straightforward they are not further explained. [Translator's note: The passage reports the commentator's attempt to reconcile ancient ritual rules with the classification of coercive unions. It does not establish consent to the acts described.]
+</details>
+
 <details><summary>सर्वज्ञानारायणः (मन्वर्थनिबन्धः)</summary>
 
 सुप्तामित्यादिकन्यानिच्छोपलक्षणम् । मत्तांमद्येन । प्रमत्तां अन्यचित्तांक्रीडादिना । उपच्छति नयति वा प्रथितः पापिष्ठः पापिष्ठतया प्रसिद्धः । अत्र च पुत्रिकाविधिविवाहोनावमोन्यएव । एष्वनन्तर्भावात् । अत्र तु तदपरिगणनं तत्सं वोढुः प्रयोजनाभावात् एकापत्यादौ नियमेन तु दाने द्वितीयाद्यपत्यं वोढुरेव भवति । तदाच तस्य धर्माभिसन्धिकृतत्वसाम्यादार्षत्वमेवेति ।

@@ -85,3 +85,8 @@ of witnesses or judges, the cause may be tried anew.’
 
 शूद्रस्य वृत्तापेक्षयाग्न्यादयो ऽपि कल्प्येरन् । शपथैर् एवम् । तत्राग्निहरणे सप्तपदाश्वत्थपत्रैर् इयद्भिर् व्यवधानम् इति [स्मृत्यन्तरो]पेक्षयैतत् स्यात्; इहावचनं च गुणविधेः, स्मृतिपारम्पर्याविच्छेदात् । तथाप्सु निमज्जने कालः ॥ ८.११५ ॥
 </details>
+
+<details><summary>भारुचिः (En - GPT 6.2 Sol.)</summary>
+
+For a Śūdra, too, with reference to his conduct, fire and the rest may be prescribed as oaths. As to taking the fire, such details as the seven steps and the interposition of a particular number of leaves of the sacred fig should be obtained with reference to another Smṛti. The subsidiary prescription is not stated here because of the continuity of the tradition of Smṛti. Similarly the duration in the case of immersion in water [is supplied from elsewhere].
+</details>

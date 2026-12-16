@@ -74,3 +74,8 @@ See Comparative notes for [Verse 8.159].
 
 **निरादिष्टधनो**] प्रतिभूः समर्पितधनः, न वाङ्मात्रेण । **अलंधनश्** च **स्यात्** पर्याप्तधनः । यावता संबध्यते लग्नकत्वेन । अथ वा निरादिष्टधनो वा[ङ्मात्रेन प]श्चाद् अलंधनस् समर्पितधनः पर्याप्तधनश् च भवति, तत्रैतस्माद् धेतोः **स्वधनाद् एव तद्** दातुम् अर्हति । अधमर्णलग्नकपुत्र उत्तमर्णायेति । अयं च दानग्रहणविधिः [सिद्धि]कारणेन ॥ ८.१६१ ॥
 </details>
+
+<details><summary>भारुचिः (En - GPT 6.2 Sol.)</summary>
+
+A surety to whom wealth has been assigned is one to whom wealth has been delivered, not by mere words. And he should have sufficient wealth, to the amount with which he is connected through his suretyship. Or one to whom wealth has been assigned first by words subsequently becomes possessed of sufficient wealth, wealth having been delivered to him in a sufficient amount. Therefore, for this reason, he is obliged to give it out of his own wealth, namely the son of the debtor's surety to the creditor. And this is a rule of giving and receiving according to the ground by which it is established.
+</details>

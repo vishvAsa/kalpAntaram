@@ -66,6 +66,11 @@ avoided: those *fit for the line* alone should be invited; if one feeds the sinf
 अविशेषेण सर्वेषां निन्दार्थवादः । अयम् अभिप्रायः । न केवलं निन्दितेभ्यो दत्तं निष्फलं भवति, अपरम् अनर्थम् उत्पादयति । युक्ता चानर्थोत्पत्तिः प्रतिषिद्धापरणा (?) श्लोकपत्सस्याम् (?) अनर्थोत्पत्तौ । यथाश्रुतकल्पना न्यायविरोधिनी मुण्डित्वासामर्थ्यात् प्रत्यवायार्थतैवैषा परिकल्पनीया ।
 </details>
 
+<details><summary>भारुचिः (En - GPT 6.2 Sol.)</summary>
+
+This is a condemnatory explanatory statement regarding all of them without distinction. Its intention is that what is given to censured persons not only becomes fruitless but produces a further evil. The production of evil is appropriate because of the performance of what is forbidden. [The wording concerning the wording of the verse is damaged.] A construction literally following the wording, if contrary to reason and incapable of being sustained, must be construed as concerning the fault incurred.
+</details>
+
 <details><summary>सर्वज्ञानारायणः (मन्वर्थनिबन्धः)</summary>
 
 यथोद्दिष्टेष्वसाधुषु तत्तत्स्थानोक्तेष्वपाङ्क्त्यव्यतिरिक्तेष्वपि निन्दितकर्मसुदत्तम् । अन्नमित्युपलक्षण मन्यस्यापि ।

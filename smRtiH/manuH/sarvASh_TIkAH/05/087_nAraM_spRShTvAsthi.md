@@ -77,6 +77,11 @@ human bone, or the shadow cast by the *Caṇḍāla* and the outcast,—on touch
 निगदव्याक्ख्यात एवायं श्लोकः ।
 </details>
 
+<details><summary>भारुचिः (En - GPT 6.2 Sol.)</summary>
+
+This verse too is explained by its wording itself.
+</details>
+
 <details><summary>सर्वज्ञानारायणः (मन्वर्थनिबन्धः)</summary>
 
 सस्नेहमदग्धमशुष्कंच निःस्नेहं दग्धंशुष्कंवा । आचाम्यैवेत्याचमनंकृत्वा गोस्पर्शनसूर्येक्षणयोरन्यतरत्कार्यमित्यर्थः ।

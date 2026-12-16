@@ -61,6 +61,11 @@ subject of consultation severally with each of his ministers; after which he sho
 परतः प्रज्ञाम् उपादित्समानस् तान् मन्त्रि[ण एकैकशः पृच्छेत्] समस्तांश् च । यत्कारणं कश्चिद् धि पुरुषः परिषद्य् अप्रतिभानवान् भवति, रहसि च प्रगल्भः परिषदि च घट्टितप्रज्ञो भवति । यतस् तान् अपक्ष्योभयथा पृच्छेत् । ते यद् उक्तवन्तस् तद् व्यवस्येत्, तदन्यतमोपदिष्टं यावद् अप्रत्यनीकं निर्दोषं च ॥ ७.५७ ॥
 </details>
 
+<details><summary>भारुचिः (En - GPT 6.2 Sol.)</summary>
+
+Desiring to obtain understanding from others, he should question those ministers individually and all together. For some men have no presence of mind in an assembly but are confident in private, while others have understanding stimulated in an assembly. Considering them, therefore, he should ask them both ways. He should decide what they have said, or what any one of them has advised, insofar as it is unopposed and faultless.
+</details>
+
 <details><summary>मानवार्यभाष्यम्</summary>
 
 पदा०-(कुविवाहैः) आसुर आदि निन्दित विवाह करने (क्रियालोपैः) जातकर्म आदि वैदिक संस्कार न होने के कारण (वेदानध्ययनेन) वेद के न पढ़ने (च) और (ब्राह्मणातिक्रमेण च) ब्राह्मण का तिरस्कार करने से (कुलानि, अकुलताआं) कुल नीचता को (यान्ति) प्राप्त होते हैं ॥

@@ -53,3 +53,8 @@ See Comparative notes for [Verse 10.57].
 
 एवं चागमतो ऽविज्ञातस्य प्रतिपत्तये ऽनुमानं युक्तम् । एवं च दर्शयति ।
 </details>
+
+<details><summary>भारुचिः (En - GPT 6.2 Sol.)</summary>
+
+[After the first line:] Thus in the world the conformity of effects to their causes is seen. And because it is so, therefore [the second line follows]. Thus inference is appropriate for ascertaining the person not known from received information. He also shows this.
+</details>

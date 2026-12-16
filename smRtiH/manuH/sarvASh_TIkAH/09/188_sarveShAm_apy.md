@@ -53,3 +53,8 @@ See Comparative notes for [Verse 9.186].
 
 **सर्वेषाम् अप्य् अभावे** इत्य् एतस्माद् गम्यते तत्स्त्रीणाम् अप्य् अभावे यथोक्तगुणसंबन्ध [इति । तथा च] सति ॥ ९.१८८ ॥
 </details>
+
+<details><summary>भारुचिः (En - GPT 6.2 Sol.)</summary>
+
+From the expression “in the absence of all” it is understood that this is in the absence of his women also, with the connection of the qualities stated. And thus—
+</details>

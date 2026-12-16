@@ -80,3 +80,8 @@ wine-drinker has black teeth, the gold stealer has deformed nails; the violator 
 
 एवं च œऊर्वकृताद् एव कर्मणो ऽभ्युदयप्रत्यव्याव् इति यत् सांख्यैर् उच्यते तद् अवसन्नम् । सो ऽयम् अधुनाकुशलकर्मनिमित्तो रूपविपर्ययप्रपञ्चो ऽनुक्रम्यते प्रायश्चित्तानुष्ठानशेषतया ॥ ११.४७ ॥
 </details>
+
+<details><summary>भारुचिः (En - GPT 6.2 Sol.)</summary>
+
+Thus what is said by the Sāṃkhyas, that prosperity and evil consequences arise from previously performed action alone, is refuted. This elaboration of the change of physical appearance caused by evil acts is now set forth as supplementary to the performance of expiation.
+</details>

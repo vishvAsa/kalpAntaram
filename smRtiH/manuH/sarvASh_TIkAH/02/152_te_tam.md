@@ -54,6 +54,11 @@ See Comparative notes for [Verse 2.150].
 यस्माद् इयम् अत्र स्तुतिः ।
 </details>
 
+<details><summary>भारुचिः (En - GPT 6.2 Sol.)</summary>
+
+Because the following is a commendation in this connection:
+</details>
+
 <details><summary>सर्वज्ञानारायणः (मन्वर्थनिबन्धः)</summary>
 
 तमर्थकिमेतदस्य युक्तंन वेति ।

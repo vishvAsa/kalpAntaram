@@ -98,3 +98,8 @@ See Comparative notes for [Verse 8.357].
 
 सर्व एवैते संग्रहणे समावेदितव्याः यथोक्ताः परार्थाः स्त्रियश् चतुर्मात्रैः श्लोकैः, न तु संग्रहणम् एव च । यतो नैषां संग्रहणसमो दण्डः स्यात् । तदुक्तं अपराधं परिज्ञायेति । अथ तु सर्वेष्व् एतेषु संग्रहणदण्डः कल्प्यते, संपूर्णे किं करिष्यति, न विषमसमीकरणं न्याय्यम् ॥ ८.३५७ ॥
 </details>
+
+<details><summary>भारुचिः (En - GPT 6.2 Sol.)</summary>
+
+All these acts, stated in four verses in connection with women belonging to others, are to be included within misconduct with women, but are not the consummated act of misconduct itself. Hence the punishment of these should not be equal to that of the consummated act. It was said, “having ascertained the offence.” But if the punishment for consummated misconduct is assigned to all these, what will he do in the consummated case? Equating unequal acts is not proper.
+</details>

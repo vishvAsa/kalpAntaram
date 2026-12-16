@@ -45,6 +45,11 @@ The addition of the term, ‘*Brāhmaṇa*,’ indicates that the observances la
 विप्रग्रहणाच् च वृत्तिवत् स्नातकधर्मो ऽपि तस्यैव स्याद् विशेषेण वा तस्य । न तथा क्षत्रियवैश्ययोः ।
 </details>
 
+<details><summary>भारुचिः (En - GPT 6.2 Sol.)</summary>
+
+From the mention of the Brāhmaṇa, the dharma of a snātaka too, like the means of livelihood, would concern him alone, or particularly him; not in the same way the Kṣatriya and Vaiśya.
+</details>
+
 <details><summary>सर्वज्ञानारायणः (मन्वर्थनिबन्धः)</summary>
 
 वृत्तिर्जीवनोपायः । स्नातकव्रतस्य कल्पः प्रकारः । सच प्रकाशः ।

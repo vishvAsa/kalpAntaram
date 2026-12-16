@@ -64,6 +64,11 @@ See Comparative notes for [Verse 2.93].
 इदं चान्यत् प्रसङ्ख्यानं पूर्वविशेषरू (१ अक्ष् lacuna) तम् ।
 </details>
 
+<details><summary>भारुचिः (En - GPT 6.2 Sol.)</summary>
+
+This too is another [subject of] discriminative reflection, particularizing the preceding statement [one character missing].
+</details>
+
 <details><summary>सर्वज्ञानारायणः (मन्वर्थनिबन्धः)</summary>
 
 प्रसंगे जातेपि भुक्तभोग्यतया स्वयंनिवर्त्स्यत इत्यपि नाशंक्यमित्याह नजात्विति । कामैच्छा कामानांभोगानां कृष्णवर्त्मेत्युचितपदन्यासः ।

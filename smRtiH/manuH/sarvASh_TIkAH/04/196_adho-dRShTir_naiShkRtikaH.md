@@ -70,6 +70,11 @@ See Comparative notes for [Verse 4.195].
 असद्ब्राह्मणनिन्दार्थम् अस्योपाना (?) यद्य् अपि किञ्चिद् अत्र पूर्वश्लोकेन पुनर् उक्तं स्यात् तथापि तद् अविवक्षितं विज्ञेयम् । यस्मान् न ह्य् अनेन किञ्चिद् विधीयते प्रतिषिध्यते वेत्य् एवं च सति ।
 </details>
 
+<details><summary>भारुचिः (En - GPT 6.2 Sol.)</summary>
+
+This is stated for the sake of censuring a bad Brāhmaṇa. Even if something here is repeated from the preceding verse, it is to be understood that [the repetition] is not intended in its own right; for by it nothing is prescribed or forbidden. This being so:
+</details>
+
 <details><summary>सर्वज्ञानारायणः (मन्वर्थनिबन्धः)</summary>
 
 अधोदृष्टिरुपरोधभयान्मुखानिरीक्षकः । नैकृतिकश्छद्मवृत्तिः । शठोवक्रमतिः । मिथ्याविनीतोवाचादेहे नचविनयंकुर्वन् मनसाविपरीतैः । बकव्रतधरोबकवृत्तिः ।

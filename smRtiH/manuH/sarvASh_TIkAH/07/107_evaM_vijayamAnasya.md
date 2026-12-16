@@ -48,3 +48,8 @@ and towards those possessed of good qualities, he shall employ conciliation; tow
 
 एवं विजये स्थितस्य राज्ञो ये प्रतापेन नोपनमेरन् तान् पश्चात् सामादिभिर् वशीकुर्यात् ॥ ७.१०७ ॥
 </details>
+
+<details><summary>भारुचिः (En - GPT 6.2 Sol.)</summary>
+
+Those who do not submit through the majesty of the king established in victory should afterwards be brought under control by conciliation and the like.
+</details>

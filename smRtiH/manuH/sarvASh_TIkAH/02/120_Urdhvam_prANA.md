@@ -56,6 +56,11 @@ uncle, the maternal uncle—those not junior in age;—these he shall salute aft
 शिष्टस्याक्रियायां प्रत्यवायदर्शनेन नान्तरविध्यनुष्ठानस्तुतिर् इयं चापरा ।
 </details>
 
+<details><summary>भारुचिः (En - GPT 6.2 Sol.)</summary>
+
+By showing the fault that would result from a person's failure to perform the prescribed act, this commends the performance of the injunction, rather than teaching a different injunction. And the following is another commendation.
+</details>
+
 <details><summary>सर्वज्ञानारायणः (मन्वर्थनिबन्धः)</summary>
 
 अप्रत्युत्थानमनायुष्यमित्यर्थः । आयत्यागच्छत्युत्थिते । पुनःशब्दस्तुशब्दार्थे न त्वभ्यावृत्त्यर्थे । प्रतिपद्यते प्राप्नोति । सप्राणएव भवत्यनुक्रमणात् ।

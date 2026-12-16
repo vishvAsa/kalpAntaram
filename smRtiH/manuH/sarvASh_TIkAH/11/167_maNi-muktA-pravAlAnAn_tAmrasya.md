@@ -50,3 +50,8 @@ silver, iron or white copper,—one must eat grain separated from the husk for t
 
 अत्रापि सारासारापेक्षया सकृद् धरणे आवृत्तौ च ॥ ११.१६६ ॥
 </details>
+
+<details><summary>भारुचिः (En - GPT 6.2 Sol.)</summary>
+
+Here too with reference to value and lack of value, taking once and repeatedly.
+</details>

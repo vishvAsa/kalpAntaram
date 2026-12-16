@@ -79,6 +79,11 @@ or a half or a quarter of it, without the teacher’s permission, is a
 न अनानादिष्टवेदव्रतः । वक्ष्यति हि "कृतोपनयनस्यास्य व्रतादेशनम् इष्यते" (म्ध् २.१७३) "**आचान्तो यथाशास्त्रम्**" इत्य् अयम् अनुवादः । प्रधानार्थत्वात् । (?)गुरूपदेशस्योदङ्मुखत्वब्रह्माञ्जलिकरणलघुवासत्वजितेन्द्रियत्वादीनि स्वाध्यायाङ्गानि । अयम् अपरः वे(उप?)सदनब्रह्मग्रहणविधिः ।
 </details>
 
+<details><summary>भारुचिः (En - GPT 6.2 Sol.)</summary>
+
+Not one who has not been instructed in the Vedic observances. For he will say, “कृतोपनयनस्यास्य व्रतादेशनमिष्यते” — “Instruction in the observances is prescribed for him whose initiation has been performed” (2.173). “Having sipped water according to scripture” is a restatement. Facing north, making the brahmāñjali, wearing light clothing, subduing the senses and the like, taught in relation to instruction by the teacher, are subsidiary to Vedic study, since that is the principal act [one expression is corrupt]. This is a further rule for approaching the teacher and acquiring the Veda.
+</details>
+
 <details><summary>सर्वज्ञानारायणः (मन्वर्थनिबन्धः)</summary>
 
 यथाशास्त्रमाचान्तः उदङ्मुखःशिष्यः प्राङ्मुखेनाध्याप्यो ब्रह्माञ्जलिकृतः कृतब्रह्माञ्जलिः लघुवासाः स्वल्पवासाः जितेन्द्रियोनन्यमनाः ।

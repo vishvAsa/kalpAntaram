@@ -64,6 +64,11 @@ See Comparative notes for [Verse 3.170].
 यावान् कश्चिद् अकार्यकारी सर्वो ऽसाव् **अपाङ्क्त्यः** । एषां भोजने **तद् वै रक्षांसि भुञ्जत** इत्य् अर्थवादो निन्दार्थः । कथं नाम सर्वान् अपाङ्क्त्यान् (?) वर्जयेद् इत्य् एवं च सति नानेन रक्षोभ्यो दाने निन्द्ये ऽपाङ्क्त्येभ्यो दानम् अभ्यनुज्ञायते । रक्षोभ्यो दानस्याशिष्टत्वाच् छास्त्रे अप्रकरणाच् च तस्य सामान्येन यत् सर्वेषाम् अपाङ्क्त्यानां भोजनप्रतिषेधार्थवादः ।
 </details>
 
+<details><summary>भारुचिः (En - GPT 6.2 Sol.)</summary>
+
+Every person whatsoever who does what ought not to be done is unfit to sit in the row. The statement that Rākṣasas eat what is served to them is an explanatory statement intended to condemn their being fed. How indeed might one avoid all those unfit to sit in the row? It is not that, since giving to Rākṣasas is condemned, giving to those unfit to sit in the row is thereby permitted. Giving to Rākṣasas is not prescribed by the treatise and does not belong to the present subject. The statement is generally intended to prohibit feeding all such persons.
+</details>
+
 <details><summary>सर्वज्ञानारायणः (मन्वर्थनिबन्धः)</summary>
 
 अव्रतैरकृतस्नातकादिव्रतैः अन्यैरपाङ्केयैः । स्मृत्यन्तरोक्तेः ।

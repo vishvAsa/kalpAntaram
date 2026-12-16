@@ -68,3 +68,8 @@ See Comparative notes for [Verse 8.364](http://www.wisdomlib.org/hinduism/book/m
 
 असमास्व् (?) एतत् स्यात् कन्यासूत्तमस्य ॥ ८.३६७ ॥
 </details>
+
+<details><summary>भारुचिः (En - GPT 6.2 Sol.)</summary>
+
+This would be in the case of maidens of unequal status, for a man of higher status. [The reading asamāsu is uncertain.]
+</details>

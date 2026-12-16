@@ -176,6 +176,11 @@ Renunciate—derive their subsistence from the order of Householders; therefore 
 **वेदश्रुत्या** गार्हस्थ्(य्)अस्याधानात् प्रभृत्य् आश्मशानकरणात् सर्वम् अभिधीयते, न स्मृत्या । अतः "प्रत्यक्षविधानाद् गार्हस्थ्यस्य" (ग्ध् ३.३६) तदनुष्ठानपुरुषो ऽपि **श्रेष्ठ** उच्यते यतश् च **स त्रीन् एतान् बिभर्त्य्** अन्नादिभिः । अतश् च गृहस्थाश्रमस्य **वेदश्रुतिविधानतः** श्रैष्ठ्यवचनात् तद्विरोधेनाश्रमान्तरप्रतिपत्तिर् अर्थाद् गम्यते । एवं च सत्य् आश्रमाणां न समो विकल्पः, किं तर्ःइ विषमः ॥ ६.८९ ॥
 </details>
 
+<details><summary>भारुचिः (En - GPT 6.2 Sol.)</summary>
+
+By Vedic Śruti everything of household life, beginning from the establishment of the sacred fires through the rite at the cremation ground, is declared, not by Smṛti alone. Hence, “because household life is directly prescribed” (Gautama Dharmasūtra 3.36), the person who performs it is also called the highest, and because he supports these three with food and the like. Thus, because of the declaration of the superiority of the household stage through its being prescribed in Vedic Śruti, the supersession of the adoption of another stage conflicting with it is understood by implication. Accordingly the option among the stages of life is not equal; rather, it is unequal.
+</details>
+
 <details><summary>सर्वज्ञानारायणः (मन्वर्थनिबन्धः)</summary>
 
 तदेव प्रकृतमाह सर्वेषामिति । वेदेश्रुतितः शब्दाभिधानवृत्त्या गृहस्थस्य धर्माणा मेव बाहुल्येन विधानदर्शनादितरधर्माणां तुक्वचिदेव विधानाद्बलवत्तात्पर्यं गार्हस्थ्यधर्मएव श्रुतेरित्यर्थः । श्रेष्ठत्वेहेत्वन्तरमाह सत्रीनिति । त्रीनाश्रमान् बिभर्ति पुष्णाति तस्माद्गृहस्थाश्रमे परोपकारबाहुल्यात्तस्य च सत्त्वशुद्धित्वाद्गृहस्थएव श्रेष्ठः ।

@@ -50,3 +50,8 @@ attacked by a stronger enemy who refuses to make peace, he shall have recourse t
 
 द्वैधीभावम् अप्य् आश्रितो यद्य् आत्मधारणम् अशक्यं मन्यते ततः प्रागभिभवात् **क्षिप्रम्** एव **बलिनं धार्मिकं** च संश्रयेत् । तदभावे ऽन्यम् अपि गुणवन्तम् ॥ ७.१७४ ॥
 </details>
+
+<details><summary>भारुचिः (En - GPT 6.2 Sol.)</summary>
+
+If, even having resorted to dual policy, he thinks it impossible to sustain himself, then before being overcome he should quickly resort to a powerful and righteous ruler. In his absence, to another possessing qualities.
+</details>

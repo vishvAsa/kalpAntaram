@@ -46,6 +46,11 @@ The term, ‘*Teachers*, ‘here includes all *dependants* also.
 एतस्माच् च गम्यते नायम् आपत्कल्पप्रतिग्रहो ऽत्यन्तासद्भ्यो ऽपि गुर्वादिपूजाप्रयोजन इति । कर्मणा शूद्रस्याभोज्यान्नत्वम् इत्य् उक्तम्, नेतरस्य । "नाद्याच् छूद्रस्य पक्वान्नम्" (म्ध् ४.२२३) इत्य् अत्र श्लोके । इष्यते चानन्यस्यापि भोज्यान्नत्वम्, यत इदम् आरभ्यते अप्राप्तप्रापणार्थम् –
 </details>
 
+<details><summary>भारुचिः (En - GPT 6.2 Sol.)</summary>
+
+From this too it is understood that the acceptance of gifts for the sake of honoring one's gurus and the rest is not acceptance under the rule for distress, even from utterly bad persons. The food of a Śūdra is unfit to be eaten by reason of his conduct, as stated in the verse “he should not eat the cooked food of a Śūdra” (4.223), not that of another [i.e. a Śūdra of good conduct]. And it is desired that the food of another [kind] too be fit to be eaten. Hence the following is undertaken to establish what would not otherwise follow.
+</details>
+
 <details><summary>सर्वज्ञानारायणः (मन्वर्थनिबन्धः)</summary>
 
 अत्यतीतेषु मृतेषु विनातैस्तेषु जीवत्स्वपि । वृत्तिजीवनं साधुतः प्रतियाह्यतएव ।

@@ -64,6 +64,11 @@ See Comparative notes for [Verse 2.150].
 तथा च सति –
 </details>
 
+<details><summary>भारुचिः (En - GPT 6.2 Sol.)</summary>
+
+And accordingly:
+</details>
+
 <details><summary>सर्वज्ञानारायणः (मन्वर्थनिबन्धः)</summary>
 
 हायनैर्वर्षैःबहुभिर्गतैरिति तद्वत्सरकर्तव्यसोमयागादिकमबाहुल्यमुक्तम् । पलितैरिति वयोबाहुल्यम् । अनूचानः साङ्गवेदाध्येता ।

@@ -78,6 +78,11 @@ others for sipping, are considered to be equal to waters springing from the eart
 परवचनात् स्वयं परिहर्तव्या ।
 </details>
 
+<details><summary>भारुचिः (En - GPT 6.2 Sol.)</summary>
+
+From the mention of others, those from his own [sipping of water] are to be avoided.
+</details>
+
 <details><summary>सर्वज्ञानारायणः (मन्वर्थनिबन्धः)</summary>
 
 बिन्दवोवक्त्रान्निर्गताजलबिन्दवोनतु बहुजलम् । पादावितिप्रायिकत्वादुक्तमङ्गान्तराण्यपि । आचामयतआचमनार्थजलमपवर्जयतः । भौमिकैर्भूमिस्थैः शुद्धैर्बिन्द्वन्तरैः ।

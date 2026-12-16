@@ -92,3 +92,8 @@ interest, and should also pay a fine; if any one makes use of it with her permis
 
 षड्विधस्य नियमात् मैत्रलब्धस्य स्त्रीधनत्वं नास्ति । अध्यग्नीयम् अग्निसमीप उह्यमानायै दत्तम् । अध्यावाहनिकं पत्या स्वगृहम् आनीयमानायै दीयते ॥ ९.१९४ ॥
 </details>
+
+<details><summary>भारुचिः (En - GPT 6.2 Sol.)</summary>
+
+Because of the restriction to six kinds, what is obtained from friends does not have the character of strīdhana. Adhyagnīya is what is given near the fire to her when she is being married. Adhyāvāhanika is given by the husband when she is being brought to his own house.
+</details>

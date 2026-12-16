@@ -52,6 +52,11 @@ the life of living beings, and by some invisible power they bring about diseases
 कर्मार्थम् आत्मभोगसिद्ध्यर्थं च एतान् असृजत् । मरीच्यादीनां च प्रजापतिसम्बन्धे नैतद् एषां पुनः सृष्ट्याभिधानम् अनुक्तं च किञ्चित् । (?)
 </details>
 
+<details><summary>भारुचिः (En - GPT 6.2 Sol.)</summary>
+
+He created these for the sake of rites and for the accomplishment of the experiences of selves. In the connection with the Prajāpatis Marīci and the others, this further mention of their creation is not without something previously unstated [the sentence is obscure and the rendering conjectural].
+</details>
+
 <details><summary>सर्वज्ञानारायणः (मन्वर्थनिबन्धः)</summary>
 
 यक्षामणिभद्रादयः । रक्षांसिदैत्यजातिविशेषाः क्रव्यादाः । पिशाचाःपिशुनचेतसोदैत्यजा तिभेदा अक्रव्यादादेवसत्वाः । नागानामेरूर्ध्वनराकाराः अधःसर्पाकृतयः । सर्पास्तदन्ये फणिधराः । सुपर्णीःगरुडादयःपक्षिभेदाः । पितॄणांगणानग्निष्वात्तादीन् ।

@@ -69,3 +69,8 @@ It is in view of this that we have the next verse.—(93)
 
 वेदाभ्यासादीनां षण्णां कर्मणां वैदिकानाम् अधिकृतानां स्तुत्युपसंहारश्लोको ऽयम् ॥ १२.९३ ॥
 </details>
+
+<details><summary>भारुचिः (En - GPT 6.2 Sol.)</summary>
+
+Because of the word “especially,” it is not in the same manner for the Kṣatriya and Vaiśya. This is the verse concluding the praise of the six prescribed Vedic acts, beginning with Vedic study.
+</details>

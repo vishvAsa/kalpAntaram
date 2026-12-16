@@ -81,6 +81,11 @@ Morning-prayer before the advent of Dawn, nor the Evening-prayer before the laps
 सावित्र्या **विसंयुक्तः** यो ऽनुपनीतः व्रतादेशन**क्रियया** च **स्वकाले** ऽविहितया द्विजातिः सन् **गर्हणां याति साधुषु** । अथ वाध्ययनाङ्गत्वात् सावित्र्याः सपरिष्कारो ऽयम् (?) तद्विहीनो ऽध्ययनहीन उच्यते, प्रकरणात् । अन्यत् समानम् । सैषा त्रिकस्तुतिर् अपरेण प्रकारेणेति । इयं च पूर्ववत् । अन्या —
 </details>
 
+<details><summary>भारुचिः (En - GPT 6.2 Sol.)</summary>
+
+Devoid of the Sāvitrī is one whose initiation has not been performed. A twice-born man for whom the rite of instruction in the observances has not been performed at its proper time incurs censure among good men. Or, because the Sāvitrī is subsidiary to Vedic study together with its preliminary preparations [reading uncertain], he who lacks it is said to be devoid of Vedic study, from the context. The rest is the same. This is the praise of the triad in another manner. The following is also like the preceding statements, yet another praise.
+</details>
+
 <details><summary>सर्वज्ञानारायणः (मन्वर्थनिबन्धः)</summary>
 
 विसंयुक्तोवियुक्तः स्वया कृतयाअग्निहोत्रादिकया गर्हणांनिन्दांग्रहणमितिपाठे ग्रहणंपरिग्रहं तत्रापिसंयुक्तैत्यकारप्रश्लेषेण पाठः ।

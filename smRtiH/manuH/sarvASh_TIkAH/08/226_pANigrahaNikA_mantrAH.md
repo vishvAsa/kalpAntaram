@@ -79,3 +79,8 @@ marriage, on the completion of the *Seventh Step*.’
 
 तथा वैवाहिको मन्त्रः "अर्यमणं देवं कन्याग्निमयक्षत । स नो अर्यमा देवः प्रेतो मुञ्चतु मा पतेः स्वाहा" इत्यादिना **कन्यास्व्** इत्य् अत्र [मन्त्रार्थः, तास्व् एव प्रतिष्ठि]ता विवाहादिभिर् इत्य् अर्थः । एवं च सति पूर्वं पाणिग्रहणात् प्रतिगृहीतापि स्पृष्टमैथुना परित्यक्तव्येति ॥ ८.२२५ ॥
 </details>
+
+<details><summary>भारुचिः (En - GPT 6.2 Sol.)</summary>
+
+Thus the marriage formula, अर्यमणं देवं कन्याग्निम् अयक्षत । स नो अर्यमा देवः प्रेतो मुञ्चतु मा पतेः स्वाहा, “The maiden has sacrificed to the god Aryaman, to Agni [uncertain construction]. May that god Aryaman release us from here, but not from the husband. Svāhā,” and the like. The meaning of the formula with regard to maidens is that [the rites] are established in them alone by marriage and the rest. Thus a woman who has experienced intercourse, even if accepted previously, is to be abandoned before the taking of the hand.
+</details>

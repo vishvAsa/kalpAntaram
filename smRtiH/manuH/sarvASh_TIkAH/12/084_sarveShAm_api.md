@@ -37,3 +37,8 @@ title = "084 सर्वेषाम् अपि"
 
 ज्ञानस्तुत्यर्थो ऽयम् उपन्यासः ॥ १२.८४ ॥
 </details>
+
+<details><summary>भारुचिः (En - GPT 6.2 Sol.)</summary>
+
+This introduction is intended to praise knowledge.
+</details>

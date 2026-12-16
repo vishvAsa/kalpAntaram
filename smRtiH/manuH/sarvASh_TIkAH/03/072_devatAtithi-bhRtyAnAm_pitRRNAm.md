@@ -85,6 +85,11 @@ See Comparative notes for [Verse 3.71].
 चतुर्थ्या सम्प्रदानार्थतया पठितव्यो ऽयं श्लोकः । <u>भृत्यात्मा न च विश्वेदेवान्तर्भूताव् एव गृह्येते देवता</u> (???) । एवं बलिहरणसम्बन्धाद् भूतानीत्य् अभिधीयन्ते ऽतो देवताग्रहणेन गृहीतत्वात् । पृथङ् न पर्यन्ते भूतानि न श्लोके "**उच्छ्वसन् न स जीवति**" इत्य् अपि एवं (?) श्रुतो ऽपि स्तुतिसामर्थाद् द्रष्टव्यः । निर्व्यापश् च देवतादिभ्यो दानम् उच्यते । ब्रह्मदानं च ऋषिभ्यो गुण आम्नातं तेषां सैष विध्यर्थम् इदं पुनर्वचनम् ।
 </details>
 
+<details><summary>भारुचिः (En - GPT 6.2 Sol.)</summary>
+
+The verse is to be construed with the dative, in the sense of the recipient. Dependants and oneself are not included within the Viśvedevas [the following wording is corrupt]. In relation to the making of the bali offering they are designated as beings; hence, since the beings are included by the mention of deities, they are not mentioned separately in the verse. Though “he does not live, though he breathes” is heard, it should be understood by the force of the commendation. Nirvāpa is giving to the deities and the others, and giving Brahman to the seers is taught as a subordinate matter [uncertain]. This repetition is intended to prescribe these.
+</details>
+
 <details><summary>सर्वज्ञानारायणः (मन्वर्थनिबन्धः)</summary>
 
 देवातानां देवयज्ञेन न निर्वपति न ददाति । भृत्यानांभूतानां । आत्मनोब्रह्मयज्ञेनननिर्वपति न ददाति । नात्मानं तत्फल बंधिनंकरोति तस्य त्वाभ्युदयसाधनत्वादिति एवंपञ्चयज्ञा उक्ताः ।

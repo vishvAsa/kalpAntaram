@@ -57,3 +57,8 @@ See Comparative notes for [Verse 9.227].
 
 एवं च सति येन येन दण्डप्रकारेण द्यूतनिवृत्तः स्यात् तं तं दण्डप्रकारं कल्पयेद् आत्मेच्छया ॥ ९.२२८ ॥
 </details>
+
+<details><summary>भारुचिः (En - GPT 6.2 Sol.)</summary>
+
+Thus, whichever kind of punishment would cause him to desist from gambling, that kind of punishment the king should determine according to his own wish.
+</details>

@@ -72,3 +72,8 @@ See Comparative notes for [Verse 8.313].
 
 एवम् इयं क्ष्[अमानुष्ठानस्तुतिः । चि]त्तसंक्षोभहेऊपनिपाते ऽपि राज्ञा क्षमोभयलोकोपार्जनसाधनं प्रयत्नतो भावनीया । वाक्यस्वाभाव्याच् चेयम् उभयथात्र श्लोके क्षमानुष्ठानस्तुति[ः] । राजसंबन्धाच् च स्तेनप्रायश्चित्तस्येदम् एतत्प्रकरण एवोच्यते ॥ ८.३१२ ॥
 </details>
+
+<details><summary>भारुचिः (En - GPT 6.2 Sol.)</summary>
+
+Thus this is praise of the practice of forbearance. Even when a cause of disturbance of the mind occurs, forbearance, the means of gaining both worlds, is to be carefully cultivated by the king. Owing to the nature of the sentence, in this verse there is praise of the practice of forbearance in both ways. And because of the connection with the king, the following matter concerning the expiation of a thief is stated in this very section.
+</details>

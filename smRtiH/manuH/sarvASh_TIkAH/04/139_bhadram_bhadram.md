@@ -77,6 +77,11 @@ not needed. He shall say *well*.’
 अभद्रं भद्रम् इत्य् उक्तम् आदरार्थम् । तथा च गौतमः- "अभद्रं भद्रम् इत्य् आहुः" (ग्ध् ९.२०) । एवं च सत्य् अत्र न शब्दनियमः भद्रम् इति चेद् द्वितीयं भद्रशब्दग्रहणं शब्दनियमार्थं तथा त्व् **एव**कारग्रहणम् । **भद्रम् इत्य् एव वा वदेद्** इत्य् अत्र इदम् अशब्द एवं नियम्यते ।
 </details>
 
+<details><summary>भारुचिः (En - GPT 6.2 Sol.)</summary>
+
+“[Call] what is inauspicious auspicious” is stated for the sake of emphasis. Accordingly Gautama: अभद्रं भद्रम् इत्य् आहुः, “They call what is inauspicious auspicious” (9.20). Thus there would be no restriction of the particular word here. If so, the second mention of the word bhadra is for the sake of restricting the word, and so too the mention of eva, “only.” Thus in “or he should say only 'auspicious,'” that very word is restricted in this manner.
+</details>
+
 <details><summary>सर्वज्ञानारायणः (मन्वर्थनिबन्धः)</summary>
 
 भद्रंवस्तुतोयच्छोभनं भद्रमित्यैववा भद्रमपि । शुष्कवैरंनिर्निमित्तंद्वेषं विवादंविरुद्धवादम् ।

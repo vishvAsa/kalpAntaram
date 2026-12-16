@@ -69,3 +69,8 @@ See Comparative notes for [Verse 8.79].
 
 दृष्टादृष्टफलसंबन्धेनेयं स्तुतिः सत्यवचनार्था । न च केवलं सत्यस्यावचनाद् एतद् यथोक्तं न भवति, किं तर्हि प्रत्यवायश् चापरः । तथा प्रदर्शयति ॥ ८.८१ ॥
 </details>
+
+<details><summary>भारुचिः (En - GPT 6.2 Sol.)</summary>
+
+This praise, connecting the statement with visible and unseen results, is for inducing the speaking of truth. It is not merely that what has thus been stated does not come about when the truth is not spoken; there is also a further adverse consequence. He shows it as follows.
+</details>

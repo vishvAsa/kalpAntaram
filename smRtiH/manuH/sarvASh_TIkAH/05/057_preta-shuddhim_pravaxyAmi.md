@@ -53,6 +53,11 @@ line reading as ‘*Nāradaḥ prāha dharmātmā niyatam sovasīdati* under 14;
 "**एतद् उक्तं द्विजातीनां भक्ष्याभक्ष्यम् अशेषतः**" (म्ध् ५.२६) इत्य् एतस्मात् पूर्वोक्ताद् अभक्ष्यप्रकरणोपसंहारान् मांसप्रकरणे यद्य् अपि सर्ववर्णाधिकारस् तथापीदं पुनर् वचनम् आदरार्थं "**चतुर्णाम् अपि वर्णानाम्**" इति । तथा च प्रदर्शयिष्यत्य् आदरम् । अधुना यथानिर्देशं प्रतिशुद्धिम् एव ब्रूमः ।
 </details>
 
+<details><summary>भारुचिः (En - GPT 6.2 Sol.)</summary>
+
+From the previously stated conclusion of the section on prohibited foods, “thus what is edible and inedible for the twice-born has been stated completely” (5.26), it follows that all varṇas are eligible with respect to the section on meat. Nevertheless the repeated statement, “of all four varṇas,” is for the sake of emphasis. And he will demonstrate the importance attached to this. Now we shall explain purification itself in accordance with the order of mention.
+</details>
+
 <details><summary>सर्वज्ञानारायणः (मन्वर्थनिबन्धः)</summary>
 
 अथ देहद्रव्याशौचंप्रक्रमते प्रेतशुद्धिमिति । प्रेतशुद्धिः प्रेतनिमित्ता शुद्धिः शोधनं कालादि चतुर्णामिति ब्राह्मणादीनां प्रेतशुद्ध्यान्वितम ।

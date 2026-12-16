@@ -69,3 +69,8 @@ See Comparative notes for [Verse 10.43].
 
 पुण्ड्रकादयो दरदान्राः क्षत्रियाः सन्तः क्रियालोपाच् छूद्रीभूताः ॥ १०.४४ ॥
 </details>
+
+<details><summary>भारुचिः (En - GPT 6.2 Sol.)</summary>
+
+The Puṇḍrakas and others, the Daradas and Andhras, though Kṣatriyas, have become Śūdras through the loss of rites.
+</details>

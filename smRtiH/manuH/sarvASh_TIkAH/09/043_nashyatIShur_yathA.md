@@ -62,3 +62,8 @@ See Comparative notes for [Verse 9.31].
 
 परिग्रहे सत्य् अन्यस्य । पश्चाद् अस्वामित्वात् फलाभावं दर्शयति ॥ ९.४३ ॥
 </details>
+
+<details><summary>भारुचिः (En - GPT 6.2 Sol.)</summary>
+
+When there is prior possession by another. He shows the absence of fruit for the later person because he is not the owner.
+</details>

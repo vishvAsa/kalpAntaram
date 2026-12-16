@@ -51,3 +51,8 @@ This verse is quoted in *Vivādaratnākara* (p. 367), which explains ‘*kāryik
 
 ज्ञातव्यतिक्रमाणां राजाधिकृतानां सर्वस्वादानप्रवासने कारेयेत्, जनपदरक्षार्थीत्य् अर्थः ॥ ७.१२४ ॥
 </details>
+
+<details><summary>भारुचिः (En - GPT 6.2 Sol.)</summary>
+
+He should have the entire property seized and have those royal officials whose transgressions are known banished. The meaning is that he seeks the protection of the country.
+</details>

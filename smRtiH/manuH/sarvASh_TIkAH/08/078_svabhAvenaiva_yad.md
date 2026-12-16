@@ -98,3 +98,8 @@ given spontaneously, not through force; after the evidence has been once given b
 
 स्वभावेनेति सभायां] ग्रामिणाम् अन्येषां चाप्रागल्भ्याद् अप्रतिभानकम्पादयो जायन्ते । तेषां व्यावहारिकं ब्रुवतां स्वभाव उपलक्षयितव्यो ऽनुमानतः पुरुषशीलतो वा, किम् एषाम् अमी मिथ्यावचनकृताः कम्पादयः उताप्रागल्भ्याद् अनुचितमहाजनसमवायाद् वा । येन ह्य् अनुमानागम्यं कुंचिन् नास्ति । एवं धृष्टप्रागल्भ्यानाम् अपि स्वभावो ऽवधारणीयः ॥ ८.७८ ॥
 </details>
+
+<details><summary>भारुचिः (En - GPT 6.2 Sol.)</summary>
+
+“With their natural disposition”: in the assembly, villagers and others, through lack of confidence, suffer loss of presence of mind, trembling and the like. The natural disposition of those making a statement in litigation is to be ascertained by inference or from the person's character: are these tremblings and the like produced by a false statement, or by lack of confidence, or by the unfamiliar gathering of eminent men? For there is hardly anything that cannot be known through inference. Thus the natural disposition of bold and confident persons also is to be ascertained.
+</details>

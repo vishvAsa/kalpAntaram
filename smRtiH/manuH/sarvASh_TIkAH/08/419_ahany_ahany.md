@@ -83,3 +83,8 @@ shall himself examine his income and expenditure.’
 
 लोकस्थित्यर्थस्य राज्यतन्त्रहेतोश् च पौरजानपदानां व्यवहारजातस्यानुरोधेनेति व्यवहारदर्शन[ं कृत्वा] ॥ ८.४१७ ॥
 </details>
+
+<details><summary>भारुचिः (En - GPT 6.2 Sol.)</summary>
+
+Having regard to all the transactions of the inhabitants of the town and country which serve the maintenance of the world and are the basis of the administration of the kingdom, having conducted the examination of judicial affairs [text partly restored].
+</details>

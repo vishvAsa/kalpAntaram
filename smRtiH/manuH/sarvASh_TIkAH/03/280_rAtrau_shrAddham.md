@@ -114,6 +114,11 @@ except during an eclipse; during the two twilights however, it should never be p
 अप्राप्तानां रात्र्यादीनां श्राद्धाङ्गत्वेन प्रतिषेधाद् अपराह्णाद् अन्यत्रापि श्राद्धकर्म भवतीति गम्यते । इतरथा स्याद् अनर्थको ऽस्यारम्भः प्रसज्यते । एतस्मिंश् च सति पूर्वाह्णप्राप्त्यर्थं श्राद्धं युज्यते । तद् उक्तम् "तथा श्राद्धस्य पुऋवाह्णाद् अपराह्णो विशिष्यते" [म्ध् ३.२७८] इत्य् अतः कृतान्नश्राद्धपक्षे चैतत् स्यात् ।
 </details>
 
+<details><summary>भारुचिः (En - GPT 6.2 Sol.)</summary>
+
+Because night and the other times, which are not already established, are prohibited as auxiliaries of the śrāddha, it is understood that the rite can take place at times other than the afternoon. Otherwise the instruction would be purposeless. This being so, a śrāddha in the forenoon is appropriate in the case in which that time is available. This has been stated by “so the afternoon surpasses the forenoon for śrāddha” (3.278). This may also apply in the case of śrāddha consisting of cooked food.
+</details>
+
 <details><summary>सर्वज्ञानारायणः (मन्वर्थनिबन्धः)</summary>
 
 रात्रौ श्राद्धमितिषेधात्पार्वणादेर्नित्यस्यापराह्णेऽसंभवे पूर्वाह्णेऽपि करणमनुमतम् । अतएवापराह्नोविशिष्यतैत्युक्तम् । एवं च दिवा नित्यश्राद्धस्यैवादकरणे लोपएवेति दर्शितम् । सूर्येचिरोदिते सङ्गवाख्यषन्मुहूर्तमध्ये ।

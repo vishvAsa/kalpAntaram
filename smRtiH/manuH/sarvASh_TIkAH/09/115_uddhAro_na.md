@@ -53,3 +53,8 @@ choice portion of the property.’
 
 पूर्वश्लोके य उद्धारो ज्येष्ठस्योक्तः स निवर्त्यते । **उद्धारो दशस्व्** अपि पशुषु **नास्ति** ज्येष्ठस्य, प्राग् एवान्यत्र यथो[क्तधनजातादिषु । यन्]निमित्तेनायं ज्येष्ठांशापवादस् तं दर्शयति । **संपन्नानां स्वकर्मसु** तद्भ्रातॄणाम् । एवं वैषाम् अध्ययनविज्ञाने कर्मसंपद्वचनाद् अर्थगृहीते । एतद् अपि [ज्ञेयम्] । **यत् किंचिद् एव देयं तु ज्यायसे मानवर्धनं** नोद्धारः पूर्वः । तथा च समगुणेषु भ्रातृष्व् अयं विभागो विज्ञेयः । उद्धारग्रहणपक्षे चेदम् उच्यते ॥ ९.११५ ॥
 </details>
+
+<details><summary>भारुचिः (En - GPT 6.2 Sol.)</summary>
+
+The preferential portion of the eldest stated in the preceding verse is withdrawn. The eldest has no preferential portion even among ten animals, much less elsewhere among the kinds of wealth stated. He shows the cause on account of which this exception to the eldest's portion exists: when his brothers are accomplished in their own duties. Thus their accomplishment in study and understanding is also to be understood as included by implication in the mention of accomplishment in duties. Something alone is to be given to the elder to increase his honour, not the former preferential portion. Thus this division is to be understood among brothers equal in qualities. And in the case of taking a preferential portion the following is stated.
+</details>

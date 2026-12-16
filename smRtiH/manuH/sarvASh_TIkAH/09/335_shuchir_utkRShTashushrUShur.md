@@ -56,3 +56,14 @@ See Comparative notes for [Verse 9.333].
 
 ब्राह्मणापाश्रितशूद्रस्य तदाश्रयफलार्थवादो ऽयम् । फलविधिर् वायं न्यायशास्त्राविरोधाद् युक्तः ॥ ९.३३५ ॥
 </details>
+
+<details><summary>भारुचिः (En - GPT 6.2 Sol.)</summary>
+
+One of such conduct—
+
+ब्राह्मणापाश्रयो नित्यम् उत्सृष्टां जातिम् अश्नुते ॥ ९.३३५ ॥
+
+Always dependent on Brahmins, attains a higher birth.
+
+This is an explanatory statement concerning the fruit of reliance upon Brahmins for a Śūdra who relies on them. Or this prescription of fruit is appropriate because it does not conflict with reasoning and the śāstra.
+</details>

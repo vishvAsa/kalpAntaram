@@ -84,6 +84,11 @@ suffer the hairs of his head, of his heard and of his body and his nails to grow
 इदं नियमेन स्नानं त्रिषवणम् अप्य् अस्य विकल्पेन वक्ष्यति ।
 </details>
 
+<details><summary>भारुचिः (En - GPT 6.2 Sol.)</summary>
+
+This is a rule prescribing bathing at those times. He will also state an alternative of bathing three times a day.
+</details>
+
 <details><summary>सर्वज्ञानारायणः (मन्वर्थनिबन्धः)</summary>
 
 चीरं तृणवल्कलादिकृतंवासः । प्रगे प्रातः । बिभृयात् नच्छिन्द्यात् ।

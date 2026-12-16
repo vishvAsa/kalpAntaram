@@ -67,6 +67,11 @@ See Comparative notes for [Verse 5.22].
 षट्त्रिशसंवत्सरे मृगपक्षिवधो ऽनूद्यते ऽनया स्मृत्योक्ता । तत्रैकेषां मृगया जीवितात्यये च भृत्यानां भरणार्थ, स्मृत्यविरोधात् ।
 </details>
 
+<details><summary>भारुचिः (En - GPT 6.2 Sol.)</summary>
+
+The killing of beasts and birds at the thirty-six-year rite is restated by this Smṛti statement. There, according to some, hunting is also permitted when life is in danger and for maintaining dependants, since it is not contrary to the Smṛti.
+</details>
+
 <details><summary>सर्वज्ञानारायणः (मन्वर्थनिबन्धः)</summary>
 
 अत्र मांसेषु भक्ष्याणि कानिचिदुक्तानि मांसोत्पादनंच प्राणिनोहत्वा कृतानांवा मांस-

@@ -56,6 +56,11 @@ See Comparative notes for [Verse 3.20].
 ब्राह्मादयो विवाहा देवतासम्बन्धेनैवम् उच्यन्ते, असत्य् अपि वा देवतासम्बन्धे स्तुत्यर्थम् एषाम् एतद् एवं ग्रहणम् । अधुना त्व् एतद् एवम् –
 </details>
 
+<details><summary>भारुचिः (En - GPT 6.2 Sol.)</summary>
+
+The marriages beginning with Brāhma are so called because of a connection with the corresponding deities, or even when there is no such connection, they are mentioned in this manner for the purpose of commendation. Now:
+</details>
+
 <details><summary>राघवानन्दः (मन्वर्थचन्द्रिका)</summary>
 
 ( ४ ) राघवन्न्दः । तेषांसंज्ञामाह ब्राह्मैत्यादि ।

@@ -56,3 +56,8 @@ See Comparative notes for [Verse 9.48].
 
 प्रकृतस्यार्थस्य सर्व एते दृष्टान्तश्लोकाः प्ररूपणाय । एवं योनिबलीयस्त्वात् परक्षेत्रजाता न बीजिनो भवन्तीति ॥ ९.४९–५१ ॥
 </details>
+
+<details><summary>भारुचिः (En - GPT 6.2 Sol.)</summary>
+
+All these illustrative verses are for demonstrating the meaning under discussion. Thus, because of the greater strength of the female source, those born in another's field do not belong to the seed-giver.
+</details>

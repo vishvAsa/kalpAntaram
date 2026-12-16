@@ -87,3 +87,8 @@ This verse is quoted in *Vivādaratnākara* (p. 191), which adds the following n
 
 आधिवेतनसमयाद्यनुशयेषु दशाह एव निष्ठा स्यात् ॥ ८.२२७ ॥
 </details>
+
+<details><summary>भारुचिः (En - GPT 6.2 Sol.)</summary>
+
+In regret concerning pledges, wages, agreements and the like, the conclusion is at ten days.
+</details>

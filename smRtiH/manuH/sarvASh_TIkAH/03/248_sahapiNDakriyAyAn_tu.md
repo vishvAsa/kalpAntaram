@@ -346,6 +346,11 @@ with the Piṭṛs, the body-born son shall offer to the parents, on the day of 
 उक्तयैवावृता तदूर्ध्वं तस्य पुत्राः स्त्रीभ्यो दद्युः ।
 </details>
 
+<details><summary>भारुचिः (En - GPT 6.2 Sol.)</summary>
+
+After that, by the very procedure stated, his sons should give [the transcript reads 'to women'; the intended recipients in this sentence are uncertain].
+</details>
+
 <details><summary>सर्वज्ञानारायणः (मन्वर्थनिबन्धः)</summary>
 
 धर्मतोधर्मैरङ्गैःसह अनयावृता पार्वणप्रयोगेण सुतैरौरसक्षेत्रजपुत्रिकापुत्रैः ।

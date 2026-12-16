@@ -47,3 +47,8 @@ rivers, dry grass, forests, places of combustion and mountains;—or, those who 
 
 ब्राह्मणाद् अन्यः **पृथग्जनः** । स्वल्पेनापि व्यवहारेण जीवन् दापयितव्यः करः ॥ ७.१३७ ॥
 </details>
+
+<details><summary>भारुचिः (En - GPT 6.2 Sol.)</summary>
+
+An ordinary man is one other than a Brahmin. Even one living by a slight transaction should be made to pay a tax.
+</details>

@@ -69,6 +69,11 @@ This verse is quoted in *Aparārka* (p. 407);—and in *Hemādri* (Dāna, p. 56)
 अत्रापि न ह्य् अकस्माद् अग्रहणनिन्दा युक्तेत्य् अतो ऽस्याग्रहणनियमो विज्ञायते । उक्तश् चात्र नियमो गुरुभृत्यातिथिदेवनिमित्तस्यायाचितग्रहणस्य सदुपयोगेन महाप्रयोजनत्वाद् असाधनस्य । इतरथा हि तदग्रहणे तस्य धर्मस् तत्सङ्ग्रहप्रत्यवायाय स्यात् । एवं च सतीदं तदर्थग्रहणनिन्दावचनम् **[२१०]** अर्थवद् भवतीत्य् आत्मसंयमश् चात्र श्रूयते । इत्य् उक्तेस् त्व् अयं तत्र इति उदूर्ध्वश् चायम् आत्मा सन्निहितद्रव्योपभोगात् । अतो यथोक्त एवार्थो युक्तः । यतश् चैतद् एवम् अतः –
 </details>
 
+<details><summary>भारुचिः (En - GPT 6.2 Sol.)</summary>
+
+Here too censure of non-acceptance is not proper without a ground; hence the restriction concerning acceptance is understood. And the rule is stated here concerning unsolicited acquisition for the sake of one's guru, dependants, guests and gods, because of the great purpose resulting from its proper use by one lacking the means. Otherwise, when he does not accept it, his dharma [would be lost], and there would be fault in not procuring its means. Thus this statement censuring [non-]acceptance for that purpose is meaningful, and self-restraint too is heard here. [The subsequent words concerning the self and enjoyment of available things are corrupt.] Therefore the meaning is appropriate as stated. And because this is so, therefore:
+</details>
+
 <details><summary>सर्वज्ञानारायणः (मन्वर्थनिबन्धः)</summary>
 
 पञ्चदशवर्षाणि पित्र्यं दैवं च तस्य वृथा भवति यस्तामवमन्यतेप्रतिक्षिपतीति निन्दार्थवादः । पूर्वविधिविशेषदोषानां दृढीकरणार्थः ।

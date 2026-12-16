@@ -67,6 +67,11 @@ See Comparative notes for [Verse 2.38].
 **अत ऊर्ध्वम्,** **अतो** ऽस्मात् प्राथमिककल्पाद् आनुकल्पिकाच् च कालाद् **ऊर्ध्वं** **त्रयो ऽप्य् एते यथाकालम् असङ्कृताः** सन्तः **सावित्रीपतिताः** सावित्र्यनुपसाधनाद् उपनयनात् पतितास् ते सम्बन्धा न भावप्रत्यया (?) नामतो **भवन्ति** । सञ्ज्ञानिर्देशो ऽयम् । व्यवहारार्थशास्त्र एवं च सन्तो भवन्त्य् **आर्त्यविगर्हिता** यतश् चैतद् एवम् अतः ।
 </details>
 
+<details><summary>भारुचिः (En - GPT 6.2 Sol.)</summary>
+
+“Beyond this” means beyond this time of the primary and secondary rules. All three, if they remain unconsecrated at the proper time, are fallen from the Sāvitrī because they have fallen away from the initiation which brings the Sāvitrī within their reach. They are so designated by reason of the relation, not by an abstract formation [reading uncertain]. This is the statement of a technical designation, for practical usage in the treatise. They, being thus, are censured by the Āryas. Since this is so:
+</details>
+
 <details><summary>सर्वज्ञानारायणः (मन्वर्थनिबन्धः)</summary>
 
 यथाकालंषोडशादूर्वाक् सांवित्री पतिताः कालातिक्रमेण सावित्र्याअपगताः व्रात्याव्रात्यसंज्ञाः संज्ञात्वोत्तरव्यवहारोपयुक्ताः आर्याः पापेभ्यः आराद्गताः ।

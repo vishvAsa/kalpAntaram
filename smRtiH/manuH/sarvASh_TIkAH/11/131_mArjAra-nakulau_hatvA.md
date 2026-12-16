@@ -148,3 +148,8 @@ frog or birds, one should drink milk for three days, or perform a quarter of the
 
 समुच्चितानां वध एतत् प्रायश्चित्तम् । तथा च वक्ष्यति "अस्थिमतां तु सत्त्वानां सहस्रस्य प्रमापने" इति । अपरे तु लघुत्वाद् एतेषां शूद्रजातानां प्रतिलोमानाम् आयोगवक्षत्तृचण्डालानां यद् वधे प्रायश्चित्तं तद् एतत् समस्तवध इति । प्रत्येकं तु वध इदम् अन्यत् प्रायश्चित्तं पूर्वस्माल् लघूपदिश्यते ॥ ११.१३० ॥
 </details>
+
+<details><summary>भारुचिः (En - GPT 6.2 Sol.)</summary>
+
+This expiation is for killing them collectively. And he will say, “In killing a thousand creatures possessing bones.” But others say, because of their lightness, that expiation which is for killing persons born in reverse order from a Śūdra, the Āyogava, Kṣattṛ and Caṇḍāla, is here for killing all of them. But for killing each individually, this other expiation, lighter than the former, is taught.
+</details>

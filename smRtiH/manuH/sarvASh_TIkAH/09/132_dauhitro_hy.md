@@ -121,3 +121,8 @@ See Comparative notes for [Verse 9.127](http://www.wisdomlib.org/hinduism/book/m
 
 यस्मिन् पक्षे ऽपुत्रो मातामहः पुत्रिकासुतश् चाखिलद्रव्यहारी, तस्मिन् पक्षे तस्य पिण्डदाननियमः । यदा तु मातामहः सपुत्रः संपद्यते दैवात् पुत्रिकापुत्रे सति, तदा पुत्रिकापुत्रो ऽपि सन् नैव पिण्डं मातामहाय दद्यात् । हरेद् यदि, यस्मिन् पक्ष इत्य् अर्थः । तच् च पिण्डदानं पितृमातामहयोः प्रथमम् । एवम् उत्तरयोर् अपि द्वयोर् द्वयोः पिण्डो देयः । यस्मात् ॥ ९.१३२ ॥
 </details>
+
+<details><summary>भारुचिः (En - GPT 6.2 Sol.)</summary>
+
+In the case where the maternal grandfather is without a son and the son of the appointed daughter takes the entire property, in that case his giving the ball of food is obligatory. But when the maternal grandfather happens by fate to acquire a son, while there is a son of the appointed daughter, then even though the latter is the son of the appointed daughter, he should not give the ball of food to the maternal grandfather. “If he takes” means “in the case in which.” And that giving of the ball of food is first to the father and maternal grandfather. Likewise in the case of the subsequent ancestors the ball of food is to be given to each pair. Because—
+</details>

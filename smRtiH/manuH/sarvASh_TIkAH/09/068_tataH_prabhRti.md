@@ -61,3 +61,8 @@ See Comparative notes for [Verse 9.60].
 
 इमे नियोगप्रतिषेधार्थाः सपुराकल्पाः पञ्चश्लोकाः । उक्तप्रतिषिद्धत्वाच् च नियोगस्य विकल्पः । अनयोस् तु स्मृत्योः कतरा ज्याससीति । किं नः । एतेन शक्यते त्व् एतद् एवं वक्तुम् । उभयत्राभ्युदयः, येनैकत्रापत्यम्, अन्यत्र संयमः । उभयं च विशेषतः संस्कृतम्, यतो नियोगो ऽप्य् अभ्युदयाय । न हि मृतस्य जीवतो वा पत्युर् नियोक्तुः [वा] काचिद् इन्द्रियप्रीतिर् अस्ति, नापि पित्रादीनाम् । विधानसामर्थाच् च पित्रादीनाम् अपि योग्याभ्युदयायेति गम्यते । प्रतिषेधोपदेशसामर्थाच् चानियोगे ऽप्य् अनत्ययः । विधवानियोगसाम्याच् च तत्प्रकरण एवायं कन्यानियोगः शिष्यते ॥ ९.६४–६८ ॥
 </details>
+
+<details><summary>भारुचिः (En - GPT 6.2 Sol.)</summary>
+
+These five verses, together with an account of a former event, have the purpose of prohibiting appointment. Since appointment is both prescribed and prohibited, there is an alternative. But which of the two Smṛtis is weightier? What is that to us? Yet the following can be said: there is advancement in both, since in the one there is offspring and in the other restraint. And both have been specifically sanctioned, so appointment also conduces to advancement. For there is no gratification of the senses for the dead or living husband, or for the person making the appointment, nor for the father and the rest. And by implication of the prescription it is understood to conduce to the appropriate advancement of the father and the rest as well. And by implication of the teaching of the prohibition, there is no fault even in not appointing. Owing to the similarity to appointment of a widow, in that very context this appointment of a maiden is taught.
+</details>

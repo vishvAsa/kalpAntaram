@@ -59,3 +59,8 @@ See Comparative notes for [Verse 11.118].
 
 एवं चाकामतो दिवा रात्रौ वा प्रच्युतेन्द्रियस्य लघुतरं प्रायश्चित्तं स्यात् । ततो ऽपि स्वप्न इति । तथा चोक्तं स्वप्ने रेतःसेके ब्रह्मचारिणः "पुनर् माम् इत्य् ऋचं जपेत्" इति ॥ ११.११९ ॥
 </details>
+
+<details><summary>भारुचिः (En - GPT 6.2 Sol.)</summary>
+
+Thus for one whose organ has discharged unintentionally, by day or at night, there would be a lighter expiation, and still lighter in a dream. Accordingly in the emission of seed in a dream by the student it was said, “He should recite the verse beginning ‘Again me.’”
+</details>

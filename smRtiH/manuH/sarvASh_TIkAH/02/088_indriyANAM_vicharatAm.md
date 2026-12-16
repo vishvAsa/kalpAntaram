@@ -82,6 +82,11 @@ roaming sense-organs, it deprives him of his wisdom; just as the storm destroys 
 सर्वेन्द्रियसाम्यम् अभिधानार्थः । तस्यायम् अर्थवादः श्लोकः । **इन्द्रियाणां** चायम् अप्रकरणम् अपि सङ्ख्यास्वरूपनिर्देशस् तज्जयोपायप्रदर्शनार्थः प्रक्रियते ।
 </details>
 
+<details><summary>भारुचिः (En - GPT 6.2 Sol.)</summary>
+
+This is for enunciating the restraint of all the senses [read saṃyama in the damaged opening expression]. This verse is an explanatory statement concerning it. Although the following specification of the number and nature of the senses is outside the immediate subject, it is introduced for showing the means of mastering them.
+</details>
+
 <details><summary>सर्वज्ञानारायणः (मन्वर्थनिबन्धः)</summary>
 
 जप्ये अवश्योपसंहार्यमङ्गंदर्शयति इन्द्रियाणामित्यादिना । अपहारिष्विन्द्रियावकर्षकेषु यन्तेवेत्येकायत्तार्थ दृष्टान्तः ।

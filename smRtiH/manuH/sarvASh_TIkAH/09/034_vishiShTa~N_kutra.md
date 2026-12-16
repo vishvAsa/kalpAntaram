@@ -69,3 +69,20 @@ See Comparative notes for [Verse 9.31].
 
 इत्य् अयं स्थितः पक्ष आचार्यस्य विज्ञेयः ॥ ९.३४ ॥
 </details>
+
+<details><summary>भारुचिः (En - GPT 6.2 Sol.)</summary>
+
+Accepted by some.
+
+स्त्रीयोनिस् त्व् एव कुत्रचित् ।
+
+But in other cases the female source itself—
+
+The view of others.
+
+उभयं तु समं यत्र सा प्रसूतिर् विशिष्यते ॥ ९.३४ ॥
+
+But where both are equal, that offspring excels.
+
+This is to be understood as the settled position of the teacher.
+</details>

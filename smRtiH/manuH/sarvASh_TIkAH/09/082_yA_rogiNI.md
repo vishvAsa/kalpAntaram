@@ -59,3 +59,8 @@ See Comparative notes for [Verse 9.77].
 
 अस्याश् चावमानप्रतिषेधाद् इतरा न केवलम् अधिवेद्याः, किं तर्हि शिष्ट्यर्थम् परिभाष्याश् च ॥ ९.८२ ॥
 </details>
+
+<details><summary>भारुचिः (En - GPT 6.2 Sol.)</summary>
+
+And from the prohibition of dishonouring her, the others are not merely to be superseded, but also to be rebuked for the sake of instruction.
+</details>

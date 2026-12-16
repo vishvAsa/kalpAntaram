@@ -78,6 +78,11 @@ side, the king is the supporter and master of the woman; he shall support her an
 कदाचिद् अपीत्य् अत्यर्थः । एवं च सति –
 </details>
 
+<details><summary>भारुचिः (En - GPT 6.2 Sol.)</summary>
+
+“Ever”: that is the emphatic meaning. Accordingly:
+</details>
+
 <details><summary>सर्वज्ञानारायणः (मन्वर्थनिबन्धः)</summary>
 
 बाल्येत्यादि पित्रादिगृहवासकालोपलक्षणम् ।

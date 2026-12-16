@@ -71,6 +71,11 @@ son).’
 वेदस्मृतिशास्त्रन्यायविरोधश् चायम् अर्थवादो भार्यासंरक्षणार्थः । तथा च प्रकरणम् । दृष्टश् चायं लोकप्रवादस् तत्संरक्षणार्थः । अपरो ऽर्थवाद उच्यते ॥ ९.८ ॥
 </details>
 
+<details><summary>भारुचिः (En - GPT 6.2 Sol.)</summary>
+
+This is an explanatory statement for the sake of protecting the wife, although in conflict with the reasoning of the śāstras of Veda and Smṛti. And so is the context. This popular saying is also observed for the sake of protecting her. Another explanatory statement is given.
+</details>
+
 <details><summary>मानवार्यभाष्यम्</summary>
 
 पदा०-(ज्ञानं, तपः, अग्निः, आहारः) ज्ञान, तप, अग्नि, भोजन (मृत्, मनः, वारि, उपाञ्जनं) मिट्टी, मन, जल, (वायुः, कर्म, अर्ककालौ, च) वायु, कर्म, सूर्य और काल

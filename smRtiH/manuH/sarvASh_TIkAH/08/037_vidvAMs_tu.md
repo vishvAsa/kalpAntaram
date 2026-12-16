@@ -100,3 +100,8 @@ take it all to himself.’
 
 एवं च सति ऽममायम्" इत्य् अस्मिन् पूर्वविधाव् अब्राह्मणविषयं भागस्य विकल्पेन ग्रहणम् । अविद्वद्ब्राह्मणविषयं वा ॥ ८.३७ ॥
 </details>
+
+<details><summary>भारुचिः (En - GPT 6.2 Sol.)</summary>
+
+Thus in the earlier prescription, “This is mine,” the taking of a share according to the alternatives concerns a person who is not a Brāhmaṇa, or a Brāhmaṇa who is not learned.
+</details>

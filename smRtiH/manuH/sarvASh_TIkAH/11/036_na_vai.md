@@ -85,6 +85,11 @@ and [9.18].\]
 कन्यादीनाम् अप्राप्तानां प्रतिषेधो ऽयम्, अग्निहोत्रादीनां सर्वकर्मणाम् अनुष्ठातृस्तुत्यर्थः । तत् पुनर् विचारणीयं युक्तायुक्ततया । एवं च सतीदम् आह ॥ ११.३५ ॥
 </details>
 
+<details><summary>भारुचिः (En - GPT 6.2 Sol.)</summary>
+
+This prohibition of the maiden and the others, who would not otherwise be entitled, is for the praise of the performer of all rites, the Agnihotra and the like. But this is to be examined as to its propriety or impropriety. And thus he says—
+</details>
+
 <details><summary>मानवार्यभाष्यम्</summary>
 
 पदा०-(प्रजाः, रक्षता) प्रजा की रक्षा करते हुए (समभृत्येन, तेन, यत्, यत्, कर्त्तव्यं) राजा को अमात्यादिकों के साथ जो २ करना चाहिये (तत्, तत्, तत्, यथावत्, अनुपूर्वशः, अहं, प्रवक्ष्यामि) वह २ सब तुम्हारे प्रति क्रमपूर्वक आगे कहूꣳगा ॥

@@ -110,6 +110,11 @@ who has her father, mother and brother and is endowed with all suitable qualitie
 ययोर्जन्यजनकभावेन **पिता न ज्ञायते भ्राता वा** ताम् अपि लोकवचनात् केवलाद् उपेयात् । अथ वा पितृग्रहणं कुलसंविज्ञानार्थम् । **पुत्रिकाधर्मश्** च तदा नोभयशेषः । भार्योपसङ्ग्रहप्रकरणात् । इदानीम् अर्थप्राप्तस्य सवर्णाग्रहणस्य क्रमविधिर् अयं शिष्यत् –
 </details>
 
+<details><summary>भारुचिः (En - GPT 6.2 Sol.)</summary>
+
+Where the father is not known in his relationship as begetter, or the brother is not known, even such a woman may be married on the basis of ordinary testimony alone [uncertain]. Alternatively, the mention of the father is for knowledge of the family. In that case the duty of an appointed daughter is not supplementary to both cases. The context concerns the taking of a wife. Now the rule concerning the order of taking a woman of the same varṇa, which has already been established by implication, is taught:
+</details>
+
 <details><summary>सर्वज्ञानारायणः (मन्वर्थनिबन्धः)</summary>
 
 न भवेन्नोत्पद्येत न विज्ञायेत कुलप्रवृत्तादिना प्रसिद्धैः सन्तत्यन्तराभावेनापरिभाषितपुत्रिकाशङ्कयाआद्यायान विवाहः । द्वितीयस्याअधर्मशङ्कया व्रात्यकन्यादिपरिणयकृतपापशङ्क्येति क्रमादन्वयः । अत्र पितेति विशेषोक्तेर्मातुर्विज्ञानेपि न तादृशोदोषैत्युपदर्शितम् ।

@@ -221,6 +221,15 @@ compound rate of interest; so the King should protect the people from them.’
 परस्परोपकारापेक्षया स्वयं कृता वृद्धिकल्पाभ्यनुज्ञायते चक्रवद् यानसंयुक्ता वृद्धिश् **चक्रवृद्धिः** । अथ वा चक्रवद् आवर्तते । प्रतिमासं या [वर्धते सा । कालवृद्धिः] काल्[आन्तरे ऽस्]यैतद् धनं वर्धते, न संप्रत्येव । एतच् च प्रीत्या कल्प्यते, स्वयम् अनुग्राह्यतया परस्य । अथ वा अस्मिन् काले अप्रयच्छतस् तथैव [वर्धते यथानिश्चितं] स्वयम् एव प्रयोक्त्रा गृहीत्रा च देशकालकार्यावस्थापेक्षया । इयं चाभिहितापवादकृतानुसाराद् अधिकेति । **कायिका** कायिककर्मसंशोध्या ॥ ८.१५२ ॥
 </details>
 
+<details><summary>भारुचिः (En - GPT 6.2 Sol.)</summary>
+
+He should not take interest extending beyond a year if owing to the greatness of the interest the wealth doubles in a year itself. Otherwise he should take it even after a year, until it doubles. Accordingly Gautama says, चिरस्थाने द्वैगुण्यं प्रयोगस्य, “when it remains for a long time, the loan doubles.” Others think that even interest obtained in the form of an eightieth or fiftieth share must not go beyond a year, because it would conflict with dharma.
+
+“Nor should he take unrecognized interest”: an interest other than the two per hundred and the rest, devised by himself and not recognized by the treatises. Or “unrecognized” means not yet accrued; he should not take it [in advance] each month, but should take what has accrued each month until the amount doubles.
+
+A form of interest agreed upon by the parties themselves is permitted with reference to mutual benefit. Revolving interest (*cakravṛddhi*) is interest connected with a vehicle, like a wheel. Or it revolves like a wheel: that which increases every month. Time interest (*kālavṛddhi*) is when his wealth increases at a later time, not just now. This is arranged out of affection, because the other is to be favoured of one's own accord. Or, in the case of one who does not pay at that time, the interest increases in the very manner determined by the lender and recipient themselves, with reference to place, time, business and condition. This is an exception to the prohibition already stated, “excessive beyond the agreement.” Bodily interest (*kāyikā*) is that which is discharged through bodily work.
+</details>
+
 <details><summary>मानवार्यभाष्यम्</summary>
 
 पदा०-(अधार्मिकाणां, पापानां, आशु, त्रिपर्ययं, [पश्यन्] अधर्म करने वाले पापियों को शीघ्र ही विपर्यय=उलट देखता हुआ (धर्मेण, सीदन्, अपि) धर्म करने से पीड़ित हो तोभी (अधर्मे, मनः, न, निवेशयेत्) मन को अधर्म में लगावे, क्योंकि:—

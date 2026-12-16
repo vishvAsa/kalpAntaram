@@ -93,6 +93,11 @@ See Comparative notes for [Verse 10.6].
 **प्रसाधनोपचारज्ञम्** इति, वृत्त्युपदेशः । अदासस् सन् दास्यजीवनः । प्रसाधनोपचरज्ञतया । परमतजीवी यस्मात् । सैरन्ध्रम् इति वर्णनामेदम् । अन्यस् त्व् आह, ग्रन्थिकारः सैरन्द्रः द्रौपदीदर्शनात् । **वागुरावृत्तित्वम्** आरण्यपसुहिंसनाख्यं युक्तम् आर्याणां देवपित्रर्थम् औषधार्थं च । प्राणयात्रामात्रार्थं वा पुत्रदारात्ययम् प्राप्तस्य ॥ १०.३२ ॥
 </details>
 
+<details><summary>भारुचिः (En - GPT 6.2 Sol.)</summary>
+
+“Knowing the arts of adornment and service” is a teaching of livelihood. Though not a slave he lives in servitude through knowledge of adornment and service, since he lives at another's pleasure. Sairandhra is the name of the varṇa. Another says that a Sairandhra is a keeper of braids, from the example of Draupadī. The livelihood of using nets, consisting in killing wild animals, is appropriate for Āryas for the gods and ancestors and for medicine, or merely for the maintenance of life for one facing the destruction of his wife and children.
+</details>
+
 <details><summary>मानवार्यभाष्यम्</summary>
 
 पदा०-(एवं, आयुषः, तृतीयं, भागं, वनेषु, विहृत्य)

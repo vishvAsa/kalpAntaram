@@ -88,6 +88,11 @@ or to a thief or to a singer—if one eats this he should live for seven days on
 विदुषा चोपघातकहेतुसम्बन्धज्ञेन इतरेण वा प्रसिद्धेन ।
 </details>
 
+<details><summary>भारुचिः (En - GPT 6.2 Sol.)</summary>
+
+“By a learned man”: by one who knows the connection with a cause of harm, or by another well-known person [uncertain].
+</details>
+
 <details><summary>सर्वज्ञानारायणः (मन्वर्थनिबन्धः)</summary>
 
 उद्घुष्टान्नंकोभुङ्केइत्युद्घुष्य दत्तम् । गवा अन्नमुपघ्रातं गन्धमुपादाय विमुक्तम् । गणान्नमनेकेषामामान्नमनेकसूपक्वम् । गणिका वेश्या । विदुषांतद्द्दोषज्ञानां जुगुप्सितंस्वयमहष्टदोषमपि ।

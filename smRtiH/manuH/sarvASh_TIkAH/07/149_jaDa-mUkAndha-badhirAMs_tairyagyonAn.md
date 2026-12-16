@@ -69,3 +69,8 @@ illiterate or untrustworthy or unrighteous persons.’
 
 **जडमूकान्धबधिरान्** इति । बुद्धिवाक्चक्षुःश्रोत्रविकलान् तथा गोमृगशुकान् तथा वृद्धस्त्रीम्लेच्छातुरान् अङ्गहीनान् च **मन्त्रकाले अपसारयेत्** ॥ ७.१४९ ॥
 </details>
+
+<details><summary>भारुचिः (En - GPT 6.2 Sol.)</summary>
+
+Because:
+</details>

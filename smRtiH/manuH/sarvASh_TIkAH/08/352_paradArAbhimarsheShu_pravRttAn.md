@@ -87,3 +87,8 @@ strictly to their own wives and to their own functions;—by whatever limb one c
 
 ये तु बहुशो ऽपि वार्यमाणा नावतिष्ठेरन् तत्र तेषाम् अयं प्रवासनविधि सचिह्नः । तथा चोक्तम् अपराधसमुच्चये- "वाग्दण्डं प्रथमं कुर्यात्" इत्य् एवमादि ॥ ८.३५१ ॥
 </details>
+
+<details><summary>भारुचिः (En - GPT 6.2 Sol.)</summary>
+
+For those who, though repeatedly restrained, do not desist, there is this rule of banishment together with branding. Accordingly it was said in the context of the accumulation of offences, beginning वाग्दण्डं प्रथमं कुर्यात् (he should first inflict verbal punishment).
+</details>

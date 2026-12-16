@@ -58,3 +58,8 @@ See Comparative notes for [Verse 9.85].
 
 शुश्रूषानियमार्थवादो ऽयम् । एवं च सति नान्यया कार्यः । यस् तु व्यतिक्रमे वर्तते तस्यायम् निन्दार्थवादः केनचित् सामान्येन ॥ ९.८७ ॥
 </details>
+
+<details><summary>भारुचिः (En - GPT 6.2 Sol.)</summary>
+
+This is an explanatory statement concerning the restriction of attendance. Thus it should not be performed by another. For one who engages in transgression this is a condemnatory explanatory statement based upon some similarity.
+</details>

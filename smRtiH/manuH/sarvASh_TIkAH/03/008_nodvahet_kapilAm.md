@@ -97,6 +97,11 @@ one named after a Veda, or a river, or a mountain or a Gandharva, or an asterism
 **कपिलां** केशतः, **पिङ्गलाम्** अक्षितः । ऋज्व् अन्यत् ।
 </details>
 
+<details><summary>भारुचिः (En - GPT 6.2 Sol.)</summary>
+
+Tawny in respect of the hair, and tawny in respect of the eyes, respectively. The remainder is straightforward.
+</details>
+
 <details><summary>सर्वज्ञानारायणः (मन्वर्थनिबन्धः)</summary>
 
 न रोगिणींत्वितःक्षयादिव्याधिमतीं । पूर्वकुले तेषांप्रायिकत्वेन कन्यानांसंभावनामात्रेणाविवाह्योक्ता । अत्र तु तस्यांतन्निश्चयेनेति विशेषः । पिङ्गलाभामरक्तगौरवर्णाम् ।

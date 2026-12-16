@@ -118,3 +118,8 @@ Appointed Daughter both lead one to supreme Bliss; and both are considered equal
 
 धनग्रहणस्य पिण्ड]दाननिमित्तत्वात् नियमतो धनहरणं पिण्डदानं च । अकृतायां तु पुत्रिकायां दौहित्रस्येच्छासंनियोगशिष्यं पिण्डदानं धनहरणं च स्यात् । यद्य् अभ्युप[गम्यते विक]ल्पो नियमो वा भवत् । ततः पुत्रिकाविधिनार्थः स्यात् । तस्मात् कृतायां नियमः, अन्यत्र तु विकल्प इत्य् उक्तम् । यद् आह । ९.१३६ ॥
 </details>
+
+<details><summary>भारुचिः (En - GPT 6.2 Sol.)</summary>
+
+Because taking the wealth is the occasion for giving the ball of food, taking the wealth and giving the ball of food are obligatory. But when she has not been made an appointed daughter, the giving of the ball of food and taking the wealth of the daughter's son are to be taught according to choice or arrangement. If it is accepted that there is an alternative or obligation [without a distinction], what purpose would the rule of making an appointed daughter have? Therefore, when she is made one there is obligation, otherwise an alternative: this was said. He says—
+</details>

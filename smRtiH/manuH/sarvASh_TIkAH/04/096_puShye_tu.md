@@ -68,6 +68,11 @@ Rohiṇī, or on the middlemost Aṣtakā day, he shall perform the suspension (
 उत्सर्गविध्यर्थो निगदार्थः श्लोकः ।
 </details>
 
+<details><summary>भारुचिः (En - GPT 6.2 Sol.)</summary>
+
+The verse is intended to prescribe the utsarga and its meaning is explicit.
+</details>
+
 <details><summary>सर्वज्ञानारायणः (मन्वर्थनिबन्धः)</summary>
 
 तिष्ये पौषमासे पुष्यर्क्षे भाद्रयांचेन्माघस्य शुक्लप्रतिपदिशुक्लः शुक्लःपक्षः । प्रथमेऽहनि प्रतिपदि एवंषद्वर्शान्तोमासोनोरपेक्षितैतिगम्यते । उत्सर्जनंनिरन्तरवेदाध्ययनत्यागार्थंकर्म ।

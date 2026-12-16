@@ -159,6 +159,11 @@ Brāhmaṇa fathers should be treated as *Śūdra*; also those born of Śūdra m
 किम् अर्थम् इदम् । अधिकाराद् अनुलोमस्तुत्यर्थम् । **द्विजैर्** हि ब्राह्मणादिभिः क्षत्रियाद्यासु **स्त्रीष्व् अनन्तरजातासू**त्पादितान् सुतान् **सदृशान् एव तान् आहुः** । केन । पित्रा । न तु तज्जातीयत्वम् एव सादृश्यवचनात् । यथा गोसदृशो गवय इति । अत्र कारणाम् वक्ति । यस्मान् मातृदोषविगर्हितास् ते । उक्तं चास्माभिर् जातिलक्षणम् "सर्ववर्णेषु तुल्यासु" इति । ये तु मातृसदृशान् आहुः तेषाम् एतद् विरुध्यते- **मातृदोषविगर्हितान्** इति । यस्माद् अनुलोमेष्व् एवैतत् समर्थं भवति, पितृदोषाद् धि विगर्हणात् प्रतिलोमेषु । एवं च सति किंचिद्धीनास् ते पितृभ्य इति गम्यते । मातृतश् चोत्कृष्टाः । तथा च सत्यानुलोम्यवचनं पूर्वश्लोकोक्तम् अधिकारार्थं वेदितव्यम्, न तच्छ्लोकार्थार्थः, अनन्तराभिधानसामर्थ्याद्, बहुवचनाच् च, **द्विजाइर्** इति ॥ १०.६ ॥
 </details>
 
+<details><summary>भारुचिः (En - GPT 6.2 Sol.)</summary>
+
+What is the purpose of this? In view of the subject, it is for the praise of those born in proper order. The sons begotten by twice-born men, Brahmins and the others, in women of the next jāti, Kṣatriya and so forth, are said to be similar. To whom? To their fathers. Not of that very jāti, because similarity is stated, as in “the gayal resembles a cow.” He states the reason here: because they are censured for the mother's defect. And we stated the definition of jāti in “in all the varṇas, in equal women.” Those who say they resemble their mothers are contradicted by this: “censured for the mother's defect.” For this is applicable only to those born in proper order, because in those born in reverse order the censure is on account of the father's defect. Thus it is understood that they are somewhat inferior to their fathers and superior to their mothers. Accordingly the statement of proper order in the preceding verse is to be understood as establishing the subject, not for the meaning of that verse, on account of the mention of the next jāti and the plural “by the twice-born.”
+</details>
+
 <details><summary>मानवार्यभाष्यम्</summary>
 
 पदा०-(चर्म,चीरं,वा:,वसीत) मृगचर्म, वस्त्र, वृक्षों के वल्कल अथवा तृणों के वस्त्र धारण करे (सायं, प्रगे, स्नानाव) प्रातः स्नान (च) और (जटाः, श्मश्रुलोमनखानि, च, बिभृयाव) जटा, दाढ़ी, रोम और नख इनको सदा धारण करे ।

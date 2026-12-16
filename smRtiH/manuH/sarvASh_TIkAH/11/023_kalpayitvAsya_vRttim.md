@@ -43,3 +43,8 @@ The meaning of this verse is quite clear.—(23)
 
 धर्मषड्भागग्रहणं रक्षार्थवादो विज्ञेयः ॥ ११.२२ ॥
 </details>
+
+<details><summary>भारुचिः (En - GPT 6.2 Sol.)</summary>
+
+[After the first line:] Even from mere reproach of cowardice and the like, how much more from thieves, because [the second line follows]. The mention of a sixth part of dharma is to be understood as explanatory praise of protection.
+</details>

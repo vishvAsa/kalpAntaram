@@ -98,6 +98,11 @@ The other ‘*Dvandvas*’ are *Kāma* (Desire)—*Krodha* (Anger)—*Rāga* (At
 **कर्मणां** चात्मसमवायिनाम् अभ्युदयप्रत्युत्थायहेतूनां पृथक् करणाय **धर्माधर्मौ** तदर्थौ प्रयोगौ तच्चब्दे नोच्ययेते । सामर्थात् तौ **व्यवेचयत्** । कथम् । अयं प्रयोगो धर्मायायं च पुनस् तद्विपरीतो ऽधर्माय । ताभ्यां चायं **सुखदुःखादिभिः अयोजयद् इमाः प्रजाः** । महदादि तत्र प्रसङ्गेनेदं बह्वभिधाय ताम् एवोपसंहरति भूतविशेषन्ताम् ।
 </details>
 
+<details><summary>भारुचिः (En - GPT 6.2 Sol.)</summary>
+
+For the separate determination of acts inhering in the self, which are the causes of elevation and of the contrary [reading uncertain], he distinguished dharma and adharma. The two performances having those ends are indicated by those terms, by the force of the context. How did he distinguish them? This performance leads to dharma, and this other, which is contrary to it, leads to adharma. And by means of these two he joined these beings to pleasure, pain and the like. Having said much in that connection about mahat and the rest, he concludes that very account extending to the particular elements.
+</details>
+
 <details><summary>सर्वज्ञानारायणः (मन्वर्थनिबन्धः)</summary>
 
 कर्मणामिति । कर्मणांकार्याणामकार्येभ्योविवेकार्थंधर्माधर्मसाधने कर्मणी व्यवेचयत द्वन्द्वैरन्योन्यविरुद्धरूपतया सदा युग्मतयैव बुद्धिसन्निहितैः सुखदुःखकामक्रोधादिभिः इमाःप्रजाःसृष्टाःअयोजयत् ।

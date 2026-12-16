@@ -93,6 +93,11 @@ broken, the Brāhmaṇa should bathe and then wear a new one.’
 उपस्पर्शापटु **** भगं लभते, नात्र संशय" इति । पुनश् च न परीक्षामहे । "सोदकं च कमण्डलुम्" (म्ध् ४.३६) इत्य् अत्र कृतोपनयनस्य च वेदव्रतस्यास्य स्नानोत्तरकालम् ।
 </details>
 
+<details><summary>भारुचिः (En - GPT 6.2 Sol.)</summary>
+
+Their taking with mantras is to be understood as applicable in accordance with possibility. [The following words concerning two items are damaged.] Even if the Gṛhya scripture makes particular mention of mantras in taking the skin and sacred thread, this rule is taught in respect of the girdle and the rest only when their destruction leaves some remnant. Where they are destroyed without remainder, the object is absent and the prescription of disposal in both cases is purposeless [the construction is corrupt]. Along with the taking of the girdle, skin, staff and sacred thread in accordance with scripture, the rule of disposal is taught; accordingly the taking, carrying and use of the water pot are also to be understood from scripture itself, not by implication, since there is no special reason for a distinction. There is also a Smṛti passage of Vyāsa. [A substantial gap in the transcript prevents recovery of the quotation.] The surviving ending is “... भगं लभते नात्र संशयः” — “... attains good fortune; of this there is no doubt.” [The sense of the following statement “पुनश्च न परीक्षामहे” is uncertain.] And in “सोदकं च कमण्डलुम्” — “And a water pot filled with water” (4.36), the time subsequent to the graduation bath of the man whose initiation and Vedic observances have been performed is intended.
+</details>
+
 <details><summary>सर्वज्ञानारायणः (मन्वर्थनिबन्धः)</summary>
 
 प्रासनमादौ ततोन्यग्रहणं पूर्वपरियहकालप्रयुक्त मन्त्रैःकमण्डलावाप बौधायनेन मन्त्रः पठितः ।

@@ -83,3 +83,8 @@ true state of things, and no boundary-marks, then the King himself shall fix the
 
 दूरत्वाद् अशक्योपभोगायां राजा दृष्टोपकारसंबन्धेनैकत्र प्रयच्छेत् भूमिम् । न च राज्ञो ग्रहणे तत्र दोषः । एवमर्थश् चायम् उपदेशः; अतो ऽप्रदाने ऽपि न दोषः ॥ ८.२६४ ॥
 </details>
+
+<details><summary>भारुचिः (En - GPT 6.2 Sol.)</summary>
+
+When it is impossible to enjoy the land owing to its remoteness, the king should grant land in one place in connection with a visible benefit. There is no fault in the king taking it in that case. The instruction is for this purpose; hence there is no fault even when he does not give [other land].
+</details>

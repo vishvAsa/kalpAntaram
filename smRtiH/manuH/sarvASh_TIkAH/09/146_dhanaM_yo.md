@@ -66,3 +66,8 @@ See Comparative notes for [Verse 9.145].
 
 दण्डापूपिकयौरसस्य । **भ्रातुर् उत्पाद्येति** नियोगादिविध्यप्केषितम् इदं वचनम् । अपरे त्व् आहुः- अनियुक्तायाम् अपि पित्र्यं दद्याद् इति । तत् त्व् इदं युक्तायुक्तत्वेन विचारणीयम् ॥ ९.१४६ ॥
 </details>
+
+<details><summary>भारुचिः (En - GPT 6.2 Sol.)</summary>
+
+All the more so to the bodily son. “Having begotten for the brother”: this statement is to be considered in relation to the rule of appointment and the like. Others say that even to a son of a woman not appointed he should give the paternal property. That is to be examined as to its propriety or impropriety.
+</details>

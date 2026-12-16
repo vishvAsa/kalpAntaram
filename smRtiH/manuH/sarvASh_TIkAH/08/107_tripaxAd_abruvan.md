@@ -110,6 +110,11 @@ witness is punishable.’
 यावतो द्रव्यस्याभियोगः तद्दशभागः साक्षिणं दापयेत् । येनारोगः सन् त्रिपक्षाद् अपि साक्षी नान्यतरं ब्रवीति । दण्डयित्वापि तं साक्षिणं व्यवहारदर्शनम् अनुतिष्ठेत्, एवम् अपरिसमाप्तत्वाद् अस्येत् । ऋणव्यवहाराद् अन्यत्र साक्षी कार्यद्रव्यापेक्षया दण्डयितव्यः ॥ ८.१०८ ॥
 </details>
 
+<details><summary>भारुचिः (En - GPT 6.2 Sol.)</summary>
+
+Of whatever amount of property is claimed, he should cause the witness to pay a tenth share, because, though healthy, after even three fortnights the witness does not speak in favour of either party. Even after punishing that witness he should continue to examine the case, because in this manner it has not been brought to completion. Outside debt litigation, the witness should be punished with reference to the property involved in the case.
+</details>
+
 <details><summary>मानवार्यभाष्यम्</summary>
 
 पदा०- (अतिथि, च, अननुज्ञाप्य) अपने घर पर ठहरा हो तो उसकी बिना आज्ञा (मारुते, वाति, वा, भृशं) वायु के वेग से चलने पर (च) और (शस्त्रेण, च, परिक्षते) शस्त्र वा फोड़े से (गात्राव, रुधिरे, स्रुते) शरीर का रक्त बहने पर भी न पढ़े ॥

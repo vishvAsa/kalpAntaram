@@ -42,3 +42,8 @@ This verse is quoted in *Smṛtitattva* (p. 742);—in *Parāśaramādhava* (Āc
 
 जयपराजययोर् अनित्यत्वात् प्रयत्नतो युद्धं परिहरणीयम् । तस्माद् असंदिग्धः तनुर् अप्य् अर्थसंदिग्धान् महतो ऽपि श्रेयान् ॥ ७.१९९ ॥
 </details>
+
+<details><summary>भारुचिः (En - GPT 6.2 Sol.)</summary>
+
+Because victory and defeat are uncertain, battle should carefully be avoided. Therefore even a small certain gain is better than a great uncertain one. [The construction in the transcript is corrupt.]
+</details>

@@ -72,3 +72,8 @@ It is quoted in *Vivādaratnākara* (p. 478), which explains ‘*vinikurvīta*�
 
 विनिकरणम् अन्यायेन यवीयसां न्यक्करणं धनोपयोगश् च तान् अतिसंधाय । अर्थाच् च कनिष्ठो ऽपि सुतरांनियन्तव्य इत्य् आपद्यते ॥ ९.२१३ ॥
 </details>
+
+<details><summary>भारुचिः (En - GPT 6.2 Sol.)</summary>
+
+Cheating is unjustly treating the younger ones with contempt, and using the wealth after deceiving them. And by implication it follows that a younger one is to be restrained even more.
+</details>

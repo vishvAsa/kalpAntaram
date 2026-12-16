@@ -63,6 +63,11 @@ See Comparative notes for [Verse 3.39].
 ब्राह्मणीपाणिपरिगृहीतः पाणिग्रहणस्थाने । एवं प्रतोदो वैश्यकन्या । ब्राह्मणक्षत्रियपाणिपरिगृहीतः पाणिग्रहणस्थाने ग्राह्य इति वर्तते ।
 </details>
 
+<details><summary>भारुचिः (En - GPT 6.2 Sol.)</summary>
+
+This is intended to praise what has been prescribed for all varṇas. Now the śāstra concerning eligibility is prescribed [the word praiṣidhyate is damaged]:
+</details>
+
 <details><summary>सर्वज्ञानारायणः (मन्वर्थनिबन्धः)</summary>
 
 यद्वर्णस्य योविवाहोविहितःसोनिन्दितः । निन्दितोन्यः । एवंसवर्णाविहितविवाहे केवलंप्रजानिन्द्याभवति । भार्यात्वंतु सिध्यत्येवेति कथितम् ।

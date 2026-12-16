@@ -17,3 +17,8 @@ title = "071 सर्वेण तु"
 
 **एषां** दुर्गाणाम् अनाधृष्यतमत्वाद् गिरिदुर्गं श्रेष्ठम् ॥ ७.७१ ॥
 </details>
+
+<details><summary>भारुचिः (En - GPT 6.2 Sol.)</summary>
+
+Of these forts the mountain fort is best because it is most difficult to assail.
+</details>

@@ -45,3 +45,8 @@ See Comparative notes for [Verse 7.82].
 
 यथा स्तेना आटविका अमित्रा नृपद्रव्यापहारिणः न तथा ब्राह्मणादिभ्यो हिरण्यादिदानेन निधेः कुतश्चिद् विनाश इत्य् अर्थवादो ऽयं नियतदानस्तुत्यर्थः ॥ ७.८४ ॥
 </details>
+
+<details><summary>भारुचिः (En - GPT 6.2 Sol.)</summary>
+
+As thieves, forest people and enemies take away the property of a king, there is no such destruction from any cause of the treasure consisting in the gift of gold and the like to Brahmins. This is an explanatory statement praising the obligatory gift.
+</details>

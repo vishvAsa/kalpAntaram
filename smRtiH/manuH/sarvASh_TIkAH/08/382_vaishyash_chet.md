@@ -96,3 +96,8 @@ and [374-378].\]
 
 "वैश्यं पञ्चसतं कुर्यात्" इत्य् एवमाद्य् अगुप्तायां ब्राह्मण्याम् उक्तम् ॥ ८.३८१ ॥
 </details>
+
+<details><summary>भारुचिः (En - GPT 6.2 Sol.)</summary>
+
+“Let him make the Vaiśya pay five hundred,” and so forth, was said regarding an unguarded Brahmin woman.
+</details>

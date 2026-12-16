@@ -70,3 +70,8 @@ realises from the kingdom, taxes, fines, duties and shares of the land’s produ
 
 तद् एव प्रतिषेधाद् आत्मनः परेषां च तन्त्रं नोच्छिन्द्यात् ॥ ७.१३९ ॥
 </details>
+
+<details><summary>भारुचिः (En - GPT 6.2 Sol.)</summary>
+
+From this very prohibition, he should not destroy his own establishment or that of others.
+</details>

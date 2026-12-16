@@ -73,6 +73,11 @@ desisting from activities, having no possessions, abandoning of attachment, alms
 अनेन श्लोकत्रयेण सर्वभूताभयप्रदानं प्रव्रजितस्य विधीयते । एकारामता चानेन ॥ ६.४०–४१ ॥
 </details>
 
+<details><summary>भारुचिः (En - GPT 6.2 Sol.)</summary>
+
+By this group of three verses the giving of fearlessness to all creatures is prescribed for the renouncer. And by this, solitary enjoyment [of the self] is prescribed.
+</details>
+
 <details><summary>सर्वज्ञानारायणः (मन्वर्थनिबन्धः)</summary>
 
 पवित्रोपचितः पवित्रैस्तपोजपादिभिर्गार्हस्थ्यकालकृतैः उपचितः उत्तमतांनीतः । मुनिर्मनननिरतः । समुपोढेषु सम्यग्भुक्तेषु तथाच भोगान्मन्दीभूतायांतृष्णायां निरपेक्षस्तादृगिच्छाशून्यः । यत्तु न जातु कामः कामानामुपभोगेन शाम्यतीति ॥ तस्योपभोगमात्रेण न शाम्यतीतितात्पर्यम् । धर्मपरिव्राजकधर्ममाचरेन्नित्यमितिक्कचित्पाठः ।

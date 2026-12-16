@@ -85,3 +85,8 @@ clothes,—and conversing with her in secret,—is considered an adulterous act 
 
 आक्षारितः आशङ्क्यमानदोषः । संव्यवहारार्थम् अपि न संभाषेत ॥ ८.३५३ ॥
 </details>
+
+<details><summary>भारुचिः (En - GPT 6.2 Sol.)</summary>
+
+“Accused” means one whose fault is suspected. He should not converse with her even for the sake of a transaction.
+</details>

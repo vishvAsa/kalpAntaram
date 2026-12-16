@@ -105,3 +105,8 @@ another person shall receive the whole milk every eighth day.’
 
 **क्षीरभृतो** [न] भ्क्ताच्छादनभृतो, द्विविधो यस्माद् गोपः । अत इदं विशेष्यते । **क्षीरभृतो यस् तु गोपः स दुहेद् दशतः** दशभ्यो धेनुभ्य एकां **वरां** श्रेष्ठाम् इत्य् अर्थः । ताम् अपि च **गोस्वाम्य्** अनुमतः, न स्वेच्छया, **सा स्यात् पाले** भृत्यन्तरेण्**आभृते भृतिः **। एवं च सति पञ्चावस्थासु गोषु बह्ववस्थासु वा गोस्वामिभिर् गोपैश् च त्रिभागः क्षीरस्य कल्पितः परिकल्प्य भोग्याभोग्यरूपाण्य् अनेनैव शास्त्रेण, येनाइतस्माद् एव च दर्शनात् क्षीरभृतिः पशूनां संरकणे न दोषायाप्रतिषेधात् तस्या इति । एवं च सति — ॥ ८.२३० ॥
 </details>
+
+<details><summary>भारुचिः (En - GPT 6.2 Sol.)</summary>
+
+One whose wage is milk, not one whose wage is food and clothing; for cowherds are of two kinds. Hence this qualification is given. The cowherd who is paid in milk should milk the best of ten, meaning the finest one of ten milch cows. And that too with the consent of the owner of the cows, not according to his own wish. That should be the wage of a keeper not paid with another wage. Thus, where there are cows in five conditions or in many conditions, their owners and the cowherds, having considered those which yield milk and those which do not, have established a third share of milk by this very treatise. For from this very view, payment in milk for the protection of cattle does not entail fault, because it is not prohibited. This being so:
+</details>

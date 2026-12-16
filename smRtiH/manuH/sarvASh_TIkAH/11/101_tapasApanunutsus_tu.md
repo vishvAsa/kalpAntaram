@@ -69,6 +69,11 @@ See Comparative notes for [Verse 11.99].
 त्रिभिः श्लोकैः सुवर्णस्तेयप्रायश्चित्तविधिः । क्षत्रियादीनां च विशेषेण प्रायश्चित्तविधेर् अनाम्नातत्वात् **सुवर्णस्तेयकृद् विप्र** इति यद् इदं विप्रग्रहणम् एतत् सर्ववर्णप्रदर्शनार्थं विज्ञेयम् । तथा "ब्राह्मणस् तपसैव वा" इति यद् उक्तम् अत्रेदम् उच्यते । न हि तपश् शक्यते क्षत्रियादिवर्णानां प्रतिषेद्धुम् । अपरे त्व् एतस्माद् यत्नात् ब्राह्मणस्याइवैकस्य तपः नेतरेषां वर्णानाम् इति मन्यन्ते । राजाभिगमनस्य च राजधर्मेषु सिद्धस्यापि सतः पुनर् इहोपदेशः प्रायश्चित्तार्थः, तत्र च राजदण्डार्थः, तपोविधित्सया वा पुनर्ग्रहणम् । ब्राह्मणस्य च वधो नास्तीति तत्रैवोक्तम् । निगदव्याख्यातम् अन्यत् ॥ ११.९८–१०० ॥
 </details>
 
+<details><summary>भारुचिः (En - GPT 6.2 Sol.)</summary>
+
+The injunction of expiation for theft of gold is in three verses. And because the injunction of expiation for Kṣatriyas and the others is not recorded separately, this mention of Brahmin, “a Brahmin guilty of theft of gold,” is to be understood as indicating all varṇas. And regarding what was said, “or a Brahmin by austerity alone,” this is said: for austerity cannot be forbidden for the Kṣatriya and the other varṇas. Others, however, from this distinction think austerity is for the Brahmin alone, not for the other varṇas. And the teaching here again of approaching the king, though established in the duties of a king, is for the sake of expiation; there it is for the sake of royal punishment. Or the repetition is with the intention of prescribing austerity. And that the Brahmin is not to be killed was stated there itself. The rest is explained by its very words.
+</details>
+
 <details><summary>मानवार्यभाष्यम्</summary>
 
 पदा०-( एतत्, चतुर्विधं, पुरुषार्थप्रयोजनं, विद्याव ) यह पूर्वोक्त चार प्रकार का पुरुषार्थप्रयोजन जानना चाहिये अर्थात् इनको मनुष्यजन्म के चार फलों का साधन जाने और ( अस्य, अतन्द्रितः, नित्यं, अनुष्ठानं, सम्यक्, कुर्यात् ) आलस्यरहित होकर इसका अनुष्ठान निरन्तर यत्न से करे ॥

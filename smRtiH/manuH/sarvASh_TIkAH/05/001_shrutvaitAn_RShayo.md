@@ -77,6 +77,11 @@ Our answer is as follows:—The greater seriousness here spoken of refers to *ga
 मनुप्रभवः प्रथमे ऽध्याये भृगुर् उक्तः, "अहं प्रजाः सिसृक्षुस् तु" (म्ध् १.३४) इति । अत्र श्लोके "**अनलप्रभव**" इत्य् उक्तम् । अत्र समाधिः – सर्वधर्मतत्त्वप्रकाशेनाज्ञानतमोनिवर्तनाद् अनलप्रभव इवायम् उपचर्यते । गुणतः सत्त्वबाहुल्याद् वा तत्कार्यकारणस्य पुराणदृष्ट्या वा तत्त्वभ्यस्य (?) भृगोर् अनलप्रभवत्वं श्रूयते वरुणयज्ञे (?) । अधुना यद् उक्तम् ज्ञानवन्तो महर्षयस् तद् दर्शयति –
 </details>
 
+<details><summary>भारुचिः (En - GPT 6.2 Sol.)</summary>
+
+In the first adhyāya, Bhṛgu was said to have originated from Manu, in the passage अहं प्रजाः सिसृक्षुस् तु, “I, desiring to create creatures” (1.34). In this verse he is said to have originated from fire. The resolution is as follows: since he dispels the darkness of ignorance by illuminating the truth of all dharmas, he is figuratively spoken of as if born of fire. Or this is figurative because of the predominance of sattva, or because of the relation of that effect and its cause [reading uncertain]. Or, according to the Purāṇic account, Bhṛgu's origin from fire at the sacrifice of Varuṇa is heard of. Now he shows what the learned great seers said.
+</details>
+
 <details><summary>सर्वज्ञानारायणः (मन्वर्थनिबन्धः)</summary>
 
 अथ भक्ष्याभक्ष्यविवेकंप्रस्तौति श्रुत्वैतानिति । अनलप्रभवमिति द्वितीयसृष्टौ तस्यानलरूपाद्ग्रह्माशुक्राद्द्भूतत्वात् यथा यद्द्वितीयमासीत्तद्भृगुरवदित्यैतरेयब्राह्मणे ।

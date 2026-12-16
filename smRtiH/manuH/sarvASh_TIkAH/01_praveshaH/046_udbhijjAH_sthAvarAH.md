@@ -61,6 +61,13 @@ Medhātithi takes ‘*udbhijjāḥ sthāvarāḥ*’ as the subject, and ‘*bī
 उक्तानां पूर्वम् अत्र च प्रकरणे "**येषां तु यादृशं कर्म भूतानाम् इह कीर्तितम्**" इति नामधेयनिर्देशाद् एवैतत् । **कर्म कीर्तितं** कर्म तेषां कर्मजत्वान् नाम्नस् तद् यथा देवनाद् द्योतनाद् द्युस्थानाद् वा देवा, ऋषयो दर्शनाद्, यक्षणाद् यक्षाः, पिशिताशनात् पिशाचाः, गं(?) गमनात् गन्धर्वाः, अप इव सुरसः अप्सरसः अमृताख्यायः(?) सुरा वा, अलाभाद् असुराः, नास्त्य् एषाम् अगम् इति नागाः, सर्पणात् सर्पाः, शोभनपतनात् सुपर्णाः, पात्रत्वात् पितरः, नानाद्योतनाद् विद्युतः, अत्यर्थशातादशनिः, सेकात् मेघाः, रोहितत्वाद् रोहितः, इन्द्रजालपदयथात्थदर्शनाद् इन्द्रधनुः, ऊर्ध्वकृतत्वाद् उल्काः, मिश्रीभावाद् यूकाः, शरीरभक्षणान् मत्कुणः, इत्येवमादि ।
 </details>
 
+<details><summary>भारुचिः (En - GPT 6.2 Sol.)</summary>
+
+**Bhāruci's commentary on 1.42–46**
+
+As regards those previously mentioned in this section, their activity has been declared precisely by the indication of their names, in the statement, “येषां तु यादृशं कर्म भूतानाम् इह कीर्तितम् — Whatever activity of beings has been declared here.” Activity has been declared because their names originate in their activities. For example, the devas are so called from playing, shining or dwelling in heaven; the ṛṣis from seeing; the yakṣas from worshipping; the Piśācas from eating flesh; Gandharvas from going [uncertain reading]; Apsarases from being like waters or from their fluid essence [uncertain]; surā is associated with the designation of nectar [corrupt]; Asuras from not obtaining [it]; Nāgas from having no inaccessible place (agama) [uncertain etymology]; snakes (sarpa) from crawling; Suparṇas from their beautiful flight; ancestors (pitṛ) from being worthy recipients; lightning (vidyut) from shining in various ways; the thunderbolt (aśani) from excessive cutting; clouds (megha) from sprinkling; the red phenomenon (rohita) from its redness; the rainbow (indradhanuḥ) from appearing like an illusion; meteors (ulkā) from being raised upwards; lice (yūkā) from association; and bedbugs (matkuṇa) from feeding on the body. Thus in other instances also.
+</details>
+
 <details><summary>सर्वज्ञानारायणः (मन्वर्थनिबन्धः)</summary>
 
 उद्भिज्जा इति । भुवमुद्भिद्यजायन्त इत्युद्भिज्जाः स्थावराइत्यस्य प्रपञ्चः । बीजकाण्डेत्यादि । बीजप्ररोहिणो ये बीजाज्जायन्ते काण्डप्ररोहिणोये शाखायारोपिताजायन्ते । फलस्य पाकएवान्तो नाशकोयासांता ओषध्योपि बहुपुष्पफलाउद्भिज्जा इत्यर्थः ।

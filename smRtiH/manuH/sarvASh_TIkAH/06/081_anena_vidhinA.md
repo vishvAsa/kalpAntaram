@@ -43,6 +43,11 @@ This verse is quoted in *Yatidharmasaṅgraha* (p. 48).
 उभाव् अपि चेमौ श्लोकौ "प्रियेषु स्वेषु सुकृतम्" (म्ध् ६.७९) इत्य् एतस्य श्लोकस्य शेषयोर् वचनीयौ ॥ ६.८१ ॥
 </details>
 
+<details><summary>भारुचिः (En - GPT 6.2 Sol.)</summary>
+
+Both these verses are to be stated as subsidiary to the verse “merit among one's own dear ones” (6.79).
+</details>
+
 <details><summary>सर्वज्ञानारायणः (मन्वर्थनिबन्धः)</summary>
 
 संगान् विषयरागान् । द्वन्द्वमशनापिपासे शोकमोहौ जरामृत्यूच द्वे द्विसमुदायत्वात् ब्रह्मण्येवावविष्ठतेब्रह्म भवतीत्यर्थः ।

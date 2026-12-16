@@ -51,6 +51,11 @@ germinate and the sower does not reap even a part of the seed, so also the Śrā
 अयं गुणवन्मित्रप्रतिप्रसवार्थः श्लोकः । अन्यस्य गुणवतो ऽभावे स्यात् तथा चानन्तरस्लोके दर्शयति ।
 </details>
 
+<details><summary>भारुचिः (En - GPT 6.2 Sol.)</summary>
+
+This verse is intended as an exception in the case of a friend possessing the requisite qualities. It may apply in the absence of another person possessing the requisite qualities. In the following verse he shows this:
+</details>
+
 <details><summary>सर्वज्ञानारायणः (मन्वर्थनिबन्धः)</summary>
 
 इरिणऊषरे हविर्देवंपित्र्यंवा ।

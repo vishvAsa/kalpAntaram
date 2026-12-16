@@ -57,3 +57,8 @@ of training horses, driving chariots, masonry and the teaching of the science of
 
 द्विजातिस्त्रीषु शूद्राभिः प्रतिलोमजाता आयोगवादयश् चण्डालवर्जं ये चापध्वंसजाः शूद्रायां द्विजातिभिर् अनुलोमा अपि सन्तः । तथा चोक्तम्- "शूद्रायां तु सधर्माणः सर्वे ऽपध्वंसजाः स्मृताः" । **ते निन्दितैर् वर्तयेयुर्** आत्मानम् । वृत्तिनियमार्थो ऽयम् उपदेशस् तेषाम् । तथा च दर्शयति ॥ १०.४६ ॥
 </details>
+
+<details><summary>भारुचिः (En - GPT 6.2 Sol.)</summary>
+
+Those born in reverse order in twice-born women by Śūdras, the Āyogavas and the others excepting the Caṇḍāla, and those who are degraded offspring, even though born in proper order from the twice-born in a Śūdra woman. Accordingly it was said, “But all those born in a Śūdra woman have her dharma and are declared degraded offspring.” They should maintain themselves by censured occupations. This teaching is for restricting their livelihood. He accordingly shows this.
+</details>

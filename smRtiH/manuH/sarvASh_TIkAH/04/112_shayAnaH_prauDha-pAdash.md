@@ -60,6 +60,11 @@ and other such things spreading, seated on a tree, on the boat, in the army, aft
 अश्राद्धार्थम् अमिषस्य ग्रहणम् । सूतकान्नादनेनानध्यायवचनाद् अन्येष्व् अभोज्यभोजनेषु नास्त्य् अनाध्यायः ।
 </details>
 
+<details><summary>भारुचिः (En - GPT 6.2 Sol.)</summary>
+
+Meat is mentioned with reference to meat other than that of a śrāddha. Because suspension of study is stated upon eating the food of one in impurity, there is no suspension of study on eating other forbidden foods [on this ground].
+</details>
+
 <details><summary>सर्वज्ञानारायणः (मन्वर्थनिबन्धः)</summary>
 
 प्रौढपादआसनारूढपादः । अवसक्थिकापर्यङ्कःबन्धनम् । आमिषंजग्ध्वातद्दिने सूतकान्नाद्यं सूतकिसंबन्ध्यन्नम् । एतच्चानध्ययनमप्रायश्चित्तकरणात् ।

@@ -56,3 +56,8 @@ The meaning is that neither habitation nor barbaric speech is a ground for regar
 
 न केवलं क्षत्रियाणाम्, किं तर्हि सर्ववर्णानाम् एव क्रियालोपाद् बाह्यत्वं ब्राह्मणादर्शनेन चेति । यतश् चैतद् एवम् अतस् त्रयो ऽप्य् अपभ्रंशहेतवो यत्नतः परिहरणीयाः । ते च बर्वरा मण्डिका इत्य् एवमादयः । "सूते दस्युर् आयोगवे" इत्य् अत्राप्य् अयम् एव वेदितव्यः ॥ १०.४५ ॥
 </details>
+
+<details><summary>भारुचिः (En - GPT 6.2 Sol.)</summary>
+
+Not only the Kṣatriyas, but indeed all the varṇas become outsiders through loss of rites and through not seeing Brahmins. And since this is so, all three causes of falling away are to be carefully avoided. These are the Barbaras, Maṇḍikas and the like. In “a Dasyu begets in an Āyogava woman,” this very one is to be understood.
+</details>

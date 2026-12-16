@@ -91,3 +91,8 @@ of accepting gifts, fails to attend an invitation, he should be made to pay a fi
 
 पार्श्ववेश्मानाव् अप्य् अर्थगृहीतौ विज्ञेयौ । अन्यस् तु पाठान्तरे ऽर्थम् आहानुवेश्यस् तदनुगामी । **प्रतिवेश्यस्** तत्सम्मुखः ॥ ८.३९० ॥
 </details>
+
+<details><summary>भारुचिः (En - GPT 6.2 Sol.)</summary>
+
+Those whose houses are at the sides also are to be understood as included by implication. Another, explaining a variant reading, says that the anuveśya is the one following him, and the prativeśya the one opposite him.
+</details>

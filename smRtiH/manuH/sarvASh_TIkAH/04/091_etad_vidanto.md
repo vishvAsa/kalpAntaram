@@ -61,6 +61,11 @@ See Comparative notes for [Verse 4.87].
 अक्षत्रियाद् राज्ञो ऽनापदि प्रतिग्रहप्रतिषेधः प्रकरणाद् वेदितव्यः । कारणाच् च प्रतिग्रहप्रतिषेधं ब्रुवन् दर्शयति य उच्छास्त्रवर्ती न भवति तस्माद् अनुजानाति प्रतिग्रहं शूद्राद् अपि यश् च क्षत्रियो ऽप्य् उच्छास्त्रवर्ती तस्माच् च प्रतिग्रहप्रतिषेधस् तुल्यत्वात् कारणस्य । इत्य् एवं च सति धर्माधिकारणे च जाते गुणभावो वेदितव्यः ॥
 </details>
 
+<details><summary>भारुचिः (En - GPT 6.2 Sol.)</summary>
+
+The prohibition of receiving gifts from a non-Kṣatriya king in the absence of distress is to be understood from the context. In stating the prohibition of receiving gifts on account of a cause, he shows that from one who does not act outside the treatise he permits acceptance of gifts, even from a Śūdra; and there is prohibition of acceptance even from a Kṣatriya who acts outside the treatise, because the cause is the same. This being so, in the matter of eligibility for dharma the secondary position of birth is to be understood [the last construction is uncertain].
+</details>
+
 <details><summary>सर्वज्ञानारायणः (मन्वर्थनिबन्धः)</summary>
 
 विद्वांसोवेदार्थज्ञाः ब्रह्मवादिनोवेदाध्येतारः राज्ञोराजमात्रस्य लुब्धत्त्वादिदोषाशङ्कया ।

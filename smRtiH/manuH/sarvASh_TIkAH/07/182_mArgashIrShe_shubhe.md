@@ -71,3 +71,8 @@ is when the sky is overspread with masses of rain-clouds; seasons other than thi
 
 अत्र हि गच्छन् परस्य शारदं वासन्तं च सस्यम् उपहन्ति गच्छतश् च मार्गाः प्रचुरयवसोदका भवन्ति । तस्मात् शारदसस्यप्रायं जनपदं दीर्घकालं च **यात्रां मार्गशीर्षे यायात्** । फाल्गुनचैत्रमासयोर् वासन्तसस्यप्रायं दीर्घकालं च यात्राम् । तथा चतुरङ्गबलो मार्गशीर्षे यायात् । अश्वबलप्रायस् तु फाल्गुनचैत्रयोः ॥ ७.१८२ ॥
 </details>
+
+<details><summary>भारुचिः (En - GPT 6.2 Sol.)</summary>
+
+For marching at these times affects the other's autumn and spring crops, while for the man marching the roads have abundant fodder and water. Therefore he should undertake an expedition in Mārgaśīrṣa against a country predominantly producing autumn crops, or a long expedition; in Phālguna and Caitra against a country predominantly producing spring crops, or for a long expedition. Thus one having a fourfold force should march in Mārgaśīrṣa, but one whose forces consist chiefly of horses in Phālguna and Caitra.
+</details>

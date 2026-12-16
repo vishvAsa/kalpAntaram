@@ -91,3 +91,8 @@ the absconding debtor, the surety should be given time, extending up to a month 
 
 निगदव्याख्यात एवायं श्लोकः । इदानीम् अस्य दर्शनप्रतिभुवो ऽधमर्णम् उत्तमर्णस्यादर्शयतः स्वधनाद् ऋणदानप्राप्तौ सत्याम् मृतस्य "रिक्थभाज ऋणं प्रतिकुर्युः" इत्य् अनेन शास्त्रेणार्थतश् च तत्पुत्रदानं प्राप्तं सत् प्रतिषिध्यते ॥ ८.१५७ ॥
 </details>
+
+<details><summary>भारुचिः (En - GPT 6.2 Sol.)</summary>
+
+The verse has its meaning plainly expressed. Now, in the case of this surety for appearance who fails to produce the debtor before the creditor, when payment of the debt out of his own wealth is applicable, and, when he is dead, payment by his son is applicable through the rule रिक्थभाज ऋणं प्रतिकुर्युः, “those sharing the inheritance should repay the debt,” and by implication, that payment is prohibited:
+</details>

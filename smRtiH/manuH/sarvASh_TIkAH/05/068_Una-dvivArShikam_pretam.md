@@ -65,6 +65,11 @@ old, one should smear the body with butter and bury it in the ground.’
 सांवत्सरिकस्य चौलकरणं तृतीये वा । तत्रैवं सति तृतीये संवत्सरे कल्पम् आश्रित्य स्मृत्यन्तराद् अकृतचौलस्येदं ग्रहणं विज्ञेयम् ।
 </details>
 
+<details><summary>भारुचिः (En - GPT 6.2 Sol.)</summary>
+
+Tonsure is performed when the child is a year old or in the third year. In this case, adopting the alternative of the third year, and on the basis of another Smṛti, the reference here is to one whose tonsure has not been performed.
+</details>
+
 <details><summary>सर्वज्ञानारायणः (मन्वर्थनिबन्धः)</summary>
 
 बहिर्यामाद्भूभौ निदध्युरिति निखननमुक्तम् । अलंकृत्य स्रगादिना । अस्थिसंचयनादृते मांसापगमानन्तरमपि तन्न कार्यमित्यर्थः ।

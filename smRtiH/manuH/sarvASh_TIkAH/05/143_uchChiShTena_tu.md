@@ -98,6 +98,11 @@ impure substance, then he shall place that thing on the ground, sip water and th
 गौतमस्य तु निधानपक्ष एव । येन "द्रव्यहस्त उच्छिष्टो निधायाचामेत्" द्रव्यहस्त इति यद्य् अभिधानस्येति सूत्रे निधानार्थं वचनम् अधिकं पठति । तेन पदाधिक्येन तुल्यत्वे ऽपि संहितायानिधानपक्षस् तस्य विज्ञायते । तथा च तुल्यबलत्वाद् विरोधे विकल्पः ।
 </details>
 
+<details><summary>भारुचिः (En - GPT 6.2 Sol.)</summary>
+
+For Gautama, however, there is only the alternative of putting it down. For in the sūtra द्रव्यहस्त उच्छिष्टो निधायाचामेत्, “one holding an article and impure through leavings should put it down and sip water,” he reads the additional word for putting it down [the precise textual comparison is uncertain]. By the additional word, even though the statements are of equal authority, his alternative of putting it down is understood. And on account of equal authority, there is an option when the statements conflict.
+</details>
+
 <details><summary>सर्वज्ञानारायणः (मन्वर्थनिबन्धः)</summary>
 
 द्रव्यहस्तः अग्रिपक्कद्रव्यहस्तः । भूमावनिधायोत्सङ्गे कृत्वा आचान्तआचमनेन शुचितामियात् स्वयं तद्द्द्रव्यंच ।

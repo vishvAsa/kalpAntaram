@@ -76,6 +76,11 @@ outcast......;—of the maleless woman, of the goldsmith, of the man who is cont
 अनर्चितं दातुरश्चद(नव?)धानतया शिष्टभोजनीयम् अपि तस्यातिथ्यादीनाम् अर्चनानर्हाणां (?) न तमिस्रादीनां (?) मितत्वादिभिर् एव कारणैर् वृथा मांसं च यद् आत्मप्रीत्यर्थं च तर्पितं च गृहस्थेन तच् चाभोज्यम् आतिथ्यादीनाम् एवानर्चितम् अपि सन् न कल्पयितुर् अनर्चिताभोज्यस्य सन्निधाव् अस्योपदेशात् । तथा चोत्तरत्र प्रदर्शयिष्यति । "वृथा कृसरसंयावम्" (म्ध् ५.७) इति श्लोके अनुपाकृतमांसशब्देन **वृथामांस**प्रतिषेधं कल्पयितुर् एवं चापुनरुक्तत्वम् उत्तरत्र सिद्धं भवति, "प्रोक्षितं भक्षयेत् [मांसम्]" (म्ध् ५.२७) इत्य् अत्र । **अविरयोषिद्** अपुत्रा अपतिका वा । **नगरी** वक्ष्यमाणा । राजभृत्यः । वक्ष्यति हि "नगरे नगरे चैकं" (म्ध् ७.१२१] इत्यादि । ऋज्व् अन्यत् ।
 </details>
 
+<details><summary>भारुचिः (En - GPT 6.2 Sol.)</summary>
+
+“Not duly honored”: even food fit for the cultivated to eat, on account of the donor's lack of care [the next words concerning hospitality are corrupt]. Meat prepared to no sacred purpose, for reasons such as [mere] personal attachment, is that which has been prepared for one's own gratification and which has been cooked by the householder; that is not fit for guests to eat. Even though it has not been duly honored, it cannot be included [under the preceding term alone], because this is taught in proximity to the food not duly honored that may not be eaten. Accordingly he will show below that in the verse वृथा कृसरसंयावम्, “kṛsara and saṃyāva prepared to no sacred purpose” (5.7), the prohibition of meat prepared to no sacred purpose is conveyed by the word “unconsecrated meat.” Thus the absence of redundancy is established below in “he should eat meat that has been sprinkled” (5.27). A woman without a vīra is one without a son or without a husband. A nāgarika is the king's servant who is to be stated below, for he will say “in each city, one” (7.121), and so forth. The rest is straightforward.
+</details>
+
 <details><summary>सर्वज्ञानारायणः (मन्वर्थनिबन्धः)</summary>
 
 अनर्चितंसंमानेनादत्तम् । वृथामांसं पशुबन्धव्यतिरेकेण मांसम् । अवीरायाः पुत्रपतिहीनायाः । द्विषतः शत्रोः । नगरी नगरवान् नगराधिपतिस्तदन्नम् । पतितः कृतपापोकृतप्रायश्चित्तः । अवक्षुतं यदुपरिश्श्रुतंकृतम् ।

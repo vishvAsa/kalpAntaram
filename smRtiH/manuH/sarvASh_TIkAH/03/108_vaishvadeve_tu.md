@@ -59,3 +59,8 @@ either *Vrīhi* or *Yava* cooked for him.’
 
 एवं च बलिहरणं वैश्वदेवाख्यं न पाकसंस्काराः । किं तर्हि । आत्मसंस्कारार्थः । इतरथा हि प्रतिवादे कम् आवर्तेत (?) शास्त्रप्राप्तस्य प्रतिषेधः । अधुना भोजनप्रतिग्रहार्थम् अतिथेः स्वगुणसङ्कीर्तनम् अस्य निवार्यते ।
 </details>
+
+<details><summary>भारुचिः (En - GPT 6.2 Sol.)</summary>
+
+Thus the bali offering called Vaiśvadeva is not a consecration of the cooked food. What then? It is for the consecration of oneself. Otherwise [the rite] would recur with each occasion [the exact wording is corrupt]. This is a prohibition concerning what would be established by the śāstra. Now he prohibits the guest from recounting his own qualities for the purpose of receiving food:
+</details>

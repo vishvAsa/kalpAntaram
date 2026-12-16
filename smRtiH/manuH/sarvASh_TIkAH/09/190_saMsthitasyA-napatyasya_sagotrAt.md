@@ -53,3 +53,8 @@ It is quoted in *Aparārka* (p. 742), which explains ‘*tasmai*’ (which is it
 
 क्षेत्रजस्य देवरसपिण्डाभ्याम् उक्तत्वाद् इह सगोत्रग्रहणं तदुत्पन्नस्यापि धनांशप्राप्त्यर्थम् । इतरथा हि "देवराद् वा सपिण्डाद् वा" इति वचनाद् अदेवरसपिण्डात् सगोत्रात् उत्पन्नस्य क्षेत्रजस्यानंशार्हता स्यात् । क्लीबकस्य दत्तकस्य तु दत्त्कृत्रिमस्वयंदत्ताः स्युः ॥ ९.१९० ॥
 </details>
+
+<details><summary>भारुचिः (En - GPT 6.2 Sol.)</summary>
+
+Because a field-born son was stated as being from a brother-in-law or sapiṇḍa, the mention here of one of the same gotra is for the purpose of acquisition of a share of wealth also by a son begotten by him. Otherwise, by the statement “from a brother-in-law or a sapiṇḍa,” a field-born son begotten by a man of the same gotra who was neither a brother-in-law nor sapiṇḍa would not be entitled to a share. For an impotent man, [the reading involving the adopted son is obscure], there would be given sons, sons made by choice and self-given sons.
+</details>

@@ -76,6 +76,11 @@ hyperbolic eulogium; what is meant is only that *such Dharma as is adumbrated in
 स्वस्तुत्यर्थो दृष्टान्तार्थवादः । यथा **श्रुत्य्क्तो** ऽग्निहोत्रादिः **स्मार्थश्** चाष्टकादिः **परमो धर्मः**, एवम् **आचारो** ऽपि । **तस्माद् अस्मिन् सदायुक्त** इत्य् एतस्मिन् अर्थं (?) एवं वा लोकन्यायस्तुत्यैकत्वाद् यदा पुनर् अयम् अन्यः पाठः "आचारः परमो धर्मः श्र्तुय्क्तः स्मार्त एव च" इति, तदा युक्तस् त्रयः (त्व् अयम्?) पाठः-
 </details>
 
+<details><summary>भारुचिः (En - GPT 6.2 Sol.)</summary>
+
+Here dharma is declared in its entirety, what is to be done and what is to be avoided. It is not like the sayings of Buddha and others, which require further instruction owing to their not being complete in meaning [uncertain wording], whereas this is independent. “The merits and faults of acts”: the desirable and undesirable nature of their fruits, for the purpose of encouraging and dissuading [uncertain reading] in connection with what is beneficial and what is prohibited. “Of all four varṇas”: the particle api also includes those arising between the varṇas, since they have been mentioned [uncertain reading]. And their eternal conduct is that called the dharma of persons; along with it the Smārta rites such as the Aṣṭakā are to be understood. Or, although conduct is included by the word “act,” it is mentioned with a view to what follows. Thus he says:
+</details>
+
 <details><summary>सर्वज्ञानारायणः (मन्वर्थनिबन्धः)</summary>
 
 ( २ ) सर्वज्ञा नारायणः । अस्मिन्निति । धर्माधर्मसाधनं कर्मगुणदोषौ हिंसादिकर्मणी वैधत्वे गुणवत्त्वम वैधत्वे दोषवत्त्वमिति । आचारःसाक्षाद्धर्ममजनयन्नपिधर्मसाधनाङ्गमाचमनादि ।

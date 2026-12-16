@@ -55,6 +55,11 @@ This verse is quoted in *Vīramitrodaya* (Rājanīti, p. 248), which supplies th
 राजभाव्यसंग्रहार्थं रक्षार्थं च ॥ ७.११३–१४ ॥
 </details>
 
+<details><summary>भारुचिः (En - GPT 6.2 Sol.)</summary>
+
+For the collection of what is due to the king and for protection.
+</details>
+
 <details><summary>मानवार्यभाष्यम्</summary>
 
 पदा०-(नित्यं) द्विज सदा (विघसाशी) विघस (वा) अथवा (नित्यं, अमृतभोजनः) निरन्तर अमृत भोजन करने वाला (भवेत्) हो (भुक्तशेषं, तु, विघसः) आदि के भोजन से शेष विघस (तथा) तथा (यज्ञशेषं, अमृतम्) यज्ञ का शेष=बचा हुआ अन्न अमृत कहाता है ॥  

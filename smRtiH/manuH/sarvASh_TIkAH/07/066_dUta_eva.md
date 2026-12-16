@@ -51,3 +51,8 @@ This verse is quoted in *Vīramitrodaya* (Rājanīti, p. 188).
 
 मन्त्रस्य हि भेदेन संवरणेन चेदम् उभयं करोतीत्य् उच्यत इति ॥ ७.६६ ॥
 </details>
+
+<details><summary>भारुचिः (En - GPT 6.2 Sol.)</summary>
+
+It is said that he accomplishes these two things by the disclosure and concealment of counsel.
+</details>

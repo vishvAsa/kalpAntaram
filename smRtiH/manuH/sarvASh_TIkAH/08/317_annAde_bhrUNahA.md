@@ -99,3 +99,8 @@ Brāhmaṇa learned in the Veda heaps his guilt on his guest; an innocent man on
 
 अन्नम् अत्तीत्य् **अन्नादः** । तस्मिन् **अन्नादे भ्रूणहा किल्बिषं मार्ष्टि** । एवम् इतरे ऽपि योज्याः । अतः स्थितप्रज्ञेन राज्ञा निश्शङ्केन तदनिग्रहदोषम् आत्मनः परिहरता स्तेननिग्रहे यथाशास्त्रं वर्तितव्यम् आत्मपरानुग्रहार्थम् इति । यतः स्वयम् उपगतत्वाच् च कदाचिद् अयं भिन्नदृष्टिर् उपहतप्रतिज्ञानस् तन्निग्रहे न प्रवर्तेत ॥ ८.३१६ ॥
 </details>
+
+<details><summary>भारुचिः (En - GPT 6.2 Sol.)</summary>
+
+An annāda is one who eats food. The slayer of a Brahmin transfers sin to that eater of food. The other expressions are to be construed similarly. Therefore the king, being of steady understanding and free from hesitation, avoiding for himself the fault of failing to restrain him, must proceed according to the teaching in restraining the thief, for the benefit of himself and others. For, because the man has come of his own accord, the king might sometimes change his view, abandon his undertaking and not proceed to restrain him.
+</details>

@@ -123,6 +123,11 @@ taking food, nor at midnight.’
 अदृष्टार्थस्य स्नातस्यायं विधिः । शौचार्थस्य स्नानस्य नैमित्तिकत्वान् निमित्तानां च नियतकालत्वात् सर्वदा प्रतिषेधः । **आतुर**वचनम् अप्रायश्चित्तार्थम् एतस्माद् एव यतो ऽन्यत्रातुरस्यासति वचने नियमातिक्रमात् । प्रायश्चित्तीय्[ते?]र् सिद्धा (?) न महान् इत्य् अर्धरात्रे नैमित्तिकम् अपि निवासो (निर्वासाः?) हि नित्यं तुर्वास (बहुवासाः?) <u>स्मृतीयं स्नातकस्य नित्यागगत पश्यन् प्रतिशेधति</u> (?) ।
 </details>
 
+<details><summary>भारुचिः (En - GPT 6.2 Sol.)</summary>
+
+This is a rule concerning bathing for an unseen purpose. Since the bath for the sake of purification is occasioned by particular causes, and those causes have a determined time, the prohibition is general. The mention of illness is for the sake of absence of expiation, since otherwise, in the absence of this statement, violation of the restriction by an ill person would entail expiation [uncertain ending]. “Not at midnight”: even a bath occasioned by a particular cause [is prohibited]. The remaining words concerning bathing with or without garments, and the constant rule for the snātaka, are very corrupt.
+</details>
+
 <details><summary>सर्वज्ञानारायणः (मन्वर्थनिबन्धः)</summary>
 
 आतुरोरोगी । महानिशात्तुविज्ञेया मध्यमंप्रहरद्वयमितिसमृतिः । न वासोभिर्बहुभिः सह सचैलस्नानादन्यत्र । नाजस्रंपुनःपुनरेकस्मिन्दिने निमित्तान्तरपातंविना । अविज्ञातेविशेषतोंऽत्यजाद्यखातत्वादिनाऽज्ञाते ।

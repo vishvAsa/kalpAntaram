@@ -60,6 +60,11 @@ See Comparative notes for [Verse 2.54].
 **पूजित**शब्दः साहचर्याद् इतरेषाम् अप्य् अकुत्सादीनां प्रदर्शनार्थम् । एवं चा(सा?)धितानां तेषां फलेन स्तुतिम् अविशेषेणोभयथा वाक्यस्वभावात् भुञ्जानस्याधना(?) ब्रह्मचारिणो ऽर्थात् प्राप्तं प्रतिषिद्यते )?) ।
 </details>
 
+<details><summary>भारुचिः (En - GPT 6.2 Sol.)</summary>
+
+By association the word “honoured” also indicates the other practices, such as refraining from despising food. Thus both ways, owing to the nature of the sentence, their praise by their fruits is to be understood without distinction. [The final clause concerning an action otherwise applicable to the student while eating is corrupt and cannot be securely reconstructed.]
+</details>
+
 <details><summary>सर्वज्ञानारायणः (मन्वर्थनिबन्धः)</summary>
 
 बलं सामर्थ्यं ऊर्ज मुत्साहं ।

@@ -71,3 +71,8 @@ quadrupeds, or through wood and bricks, or through stones, beasts of burden or c
 
 वक्ष्यमाणेषु दशसु निमित्तेषु द्रव्यविनाशे प्राणिवधे वा दण्डो नास्तीत्य् एतद् अतिवर्तनं दण्डस्य । अपरे तु तस्य न दशत्वम् [विवक्षितम्] आहुः ॥ ८.२८९ ॥
 </details>
+
+<details><summary>भारुचिः (En - GPT 6.2 Sol.)</summary>
+
+In the ten circumstances about to be stated, there is no penalty for destruction of property or the killing of living beings; this is the exemption from punishment. Others say that the number ten is not intended restrictively.
+</details>

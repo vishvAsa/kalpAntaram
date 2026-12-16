@@ -58,3 +58,8 @@ See Comparative notes for [Verse 11.94].
 
 अर्थवादो ऽयम्, न हेतुः । हेतुत्वे हि स्वल्पिका पीयेत, यावती पीता मदं न जनयति । अमेध्ये पतनादौ चाकार्ये न प्रवर्तयति । अथ वा सप्रत्यनीका मांसभक्षणेन सह पीयमानामेध्यपतनादिदोषं मदभावं न जनयतीति कृत्वा तथा पीयेत ॥ ११.९५ ॥
 </details>
+
+<details><summary>भारुचिः (En - GPT 6.2 Sol.)</summary>
+
+This is explanatory statement, not a cause. For if it were a cause, a small amount might be drunk, such that when drunk it produces no intoxication, and does not cause one to proceed to an improper act such as falling into impurity. Or it might be drunk in such a way that being counteracted by eating meat along with it, it does not give rise to faults such as falling into impurity because of absence of intoxication.
+</details>

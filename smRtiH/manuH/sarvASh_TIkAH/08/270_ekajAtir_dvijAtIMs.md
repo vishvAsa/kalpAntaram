@@ -55,3 +55,8 @@ See Comparative notes for [Verse 8.267].
 
 ब्राह्मणाक्रोशे वध उक्तः शूद्रस्य । यतो ऽयं क्षत्रियवैश्याक्रोशे तस्य दण्डविधिर् ज्ञेयः । यतः जिह्वाच्छेदश् चाप्राणोपरोधी सामार्थ्याद् अस्य विज्ञायते ॥ ८.२६९ ॥
 </details>
+
+<details><summary>भारुचिः (En - GPT 6.2 Sol.)</summary>
+
+Bodily punishment has been stated for a Śūdra for abusing a Brāhmaṇa. Thus this rule concerning his punishment is to be understood for abuse of a Kṣatriya or Vaiśya. Therefore it is understood by implication that the cutting of his tongue is not to obstruct his life.
+</details>

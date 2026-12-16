@@ -57,6 +57,11 @@ food to living beings and sprinkling the remainder with water, he shall eat it a
 इन्द्रियजयोपायद्वयोपदेशो ऽयम् । कस्य पुनर् हेतोरे यौ॥।
 </details>
 
+<details><summary>भारुचिः (En - GPT 6.2 Sol.)</summary>
+
+This teaches two means of conquering the senses. But what is the reason for these two? [The text breaks off.]
+</details>
+
 <details><summary>सर्वज्ञानारायणः (मन्वर्थनिबन्धः)</summary>
 
 रहएकान्ते यत्स्थानं तत्रासनेन ।

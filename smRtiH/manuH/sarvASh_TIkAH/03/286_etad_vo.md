@@ -84,6 +84,21 @@ End of Discourse III.
 **मनुशास्त्रविवरणम्**
 </details>
 
+<details><summary>भारुचिः (En - GPT 6.2 Sol.)</summary>
+
+This is a conclusion and also an introductory verse. Since the means of livelihood beginning with ṛta will be enumerated, the expression “foremost of the twice-born” refers to the Brāhmaṇa alone.
+
+**Colophon:**
+
+इति श्लघ्यस्मृतिसायुज्याचार्यगुरोर् अनर्तीयस्य कृतौ मनुशास्त्रविवरणे तृतीयो ऽध्यायः ।
+
+Thus ends the third chapter of the Manuśāstravivaraṇa, the composition of the teacher from Anarta, the preceptor united with the esteemed Smṛti. [The precise construction of the honorific in the colophon is uncertain.]
+
+श्री श्री ओम्
+
+Śrī, Śrī, Om. [The transcript notes that this is written in Nandināgarī script.]
+</details>
+
 <details><summary>सर्वज्ञानारायणः (मन्वर्थनिबन्धः)</summary>
 
 पाञ्चयज्ञिकं तत्र प्रसंगात्पार्वणस्य चेत्यपिद्रष्टव्यम् । द्विजाति मुख्याः ब्राह्मणाः । तेषांयावृत्तयो जीवनोपायास्तांषांविधानम् ।  

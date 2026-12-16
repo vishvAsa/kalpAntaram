@@ -117,6 +117,11 @@ is neither here nor there.’
 "बैडालव्रतिकान् विप्रान् वाङ्मात्रेणापि नार्चयेत्" (म्ध् ४.३०) इत्य् अत्र सिद्धम् अप्य् एतत् पुनर् उच्यते यदर्थं तद् वक्ष्यामः । **न वार्य् अपीत्य्** अत्रापिशब्दाद् वारिणः सर्वार्थत्वं दर्शयति । तथा चोक्तम् "तृणानि भूमिर् उदकम्" (म्ध् ३.१०१) इत्य् अत्र । एवं च प्रतिप्रसिद्धस्य सर्वार्थस्य वारिणो दानप्रतिषेधेनान्यद्रव्यदानप्रतिषेधं करोतिना वारिणो ऽप्य् उक्तन्यायसामर्थ्यात् बैडालव्रतिकबकव्रतिकौलक्षतोता (?) वक्ष्यति । "**नवेदविदि**" इत्य् अनेनानधिगतवेदवेदार्थम् आह । नाधीते वेदम् अनधिगतवेदार्थम् । येनाविदुषो ऽपि श्रोत्रियस्य दानम् उक्तम् । शास्त्रेण चाधीतवेदस्य सतः अश्रुतशास्त्राथस्य । ताभ्यां साम्यम् अयुक्तम् । शास्त्रन्यायविरोधात् तदश्रुतम् [१ अक्ष् उन्च्लेअर्] त्वासामर्थ्यात् यथोक्त एवार्थो ग्रहीतव्यः । धर्मविच् चात्र प्रतिषेधशास्त्रज्ञो नेतरो ऽस्य प्रतिषेधस्य विद्वेषणार्थवादो निवृत्त्यर्थः ।
 </details>
 
+<details><summary>भारुचिः (En - GPT 6.2 Sol.)</summary>
+
+Although this is established by “he should not honor even with mere speech Brāhmaṇas observing the cat's vow” (4.30), it is stated again for a purpose that we shall explain. In “not even water,” from the word “even” he shows that water is meant for all. Accordingly it has been said in “grass, ground and water” (3.101). Thus by prohibiting the giving of water, familiar as intended for all, he prohibits the giving of another object as well [reading uncertain]. From the force of the principle already stated, he will speak of the characteristics of those observing the cat's and heron's vows. By “one who does not know the Veda” he means one who has not acquired knowledge of the Veda and its meaning, not [merely] one who has not understood the meaning of the Veda that he has studied. For giving to even an unlearned śrotriya is taught, that is, to one who has studied the Veda but not heard the meaning of the treatise. It is improper to equate him with those two, because it contradicts the principles of the treatise. Thus because [the alternative reading is unclear] is not admissible, the meaning as stated is to be adopted. “One who knows dharma” here means one who knows the prohibitory rule, not another. The explanatory statement censuring [the violation] of this prohibition is intended to produce abstention.
+</details>
+
 <details><summary>सर्वज्ञानारायणः (मन्वर्थनिबन्धः)</summary>
 
 वार्यपि प्रतिग्रहशूपेण न देयम् । करुणयातु देयमित्यर्थः ।

@@ -37,3 +37,8 @@ The meaning of this verse has been already explained.—(128)
 
 स्मार्तानां कर्मणां शूद्रक्रियापक्षे स्तुतिर् अनुष्ठानप्ररोचनार्था ॥ १०.१२८ ॥
 </details>
+
+<details><summary>भारुचिः (En - GPT 6.2 Sol.)</summary>
+
+This is praise of Smṛti rites on the alternative of a Śūdra performing them, for inducing their undertaking.
+</details>

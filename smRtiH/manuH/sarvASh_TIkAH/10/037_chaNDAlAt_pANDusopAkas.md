@@ -54,3 +54,8 @@ See Comparative notes for [Verse 10.6].
 
 चण्डालाद् वैदेह्याम् एकजातौ वर्णद्वयम् इदं पाण्डुसोपाखाहिण्डिकलक्षणं जायते । एवं चात्र वर्णापशदप्रकरणे मातृभेदाद् वा एकवर्णजातयोर् अपि भेदः, पितृभेदाद् वा एकस्याम् एव स्त्रियां भेदो विज्ञेयः ॥ १०.३७ ॥
 </details>
+
+<details><summary>भारुचिः (En - GPT 6.2 Sol.)</summary>
+
+From a Caṇḍāla in a Vaidehī of one jāti [and from the Niṣāda], these two varṇas characterized as Pāṇḍusopāka and Āhiṇḍika are born. Thus here, in the section on inferior offspring of varṇas, a difference even of two born from a single varṇa is to be understood from difference of mother, or a difference in one and the same woman from difference of father.
+</details>

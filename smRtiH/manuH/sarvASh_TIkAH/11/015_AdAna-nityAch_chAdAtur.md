@@ -58,3 +58,8 @@ misers; thus alone can the duty of the King be duly performed.’
 
 अयं **चादाननित्यो** ब्राह्मण उच्यते । आदाय यो न कल्पयति धनम् इष्टपूर्ताङ्गतया । तस्माद् **अप्रयच्छत** इदम् आदानम् उच्यते । न त्व् आदाननित्यस्यापि सतो यज्ञशीलस्य । एवं च सति पूर्वश्लोकः क्षत्रियविषय एव द्रष्टव्यः । अपरे त्व् आदाननित्यं वार्धिषुकं मन्यन्ते । शास्त्रप्रतिषिद्धवृद्धिगृहीतारम् (?) अया[ग]शीलम् । एतस्यां च कल्पनायां जातिर् अविवक्षिता । तथा च मन्त्रः "इं ते कृण्वन्ति कीकटेषु गावः" इत्येवमादिः ॥ ११.१४ ॥
 </details>
+
+<details><summary>भारुचिः (En - GPT 6.2 Sol.)</summary>
+
+And the one continually receiving is here stated to be a Brahmin. Having received, he does not employ the wealth as a requisite of sacrifices and works of public benefit. Therefore this taking is stated from one not giving, but not from one who is habitually sacrificing even though continually receiving. Thus the preceding verse is to be regarded as concerning a Kṣatriya alone. But others consider the one continually receiving to be a usurer, taking interest forbidden by the śāstra, and not accustomed to sacrifice. In this supposition jāti is not intended. And accordingly there is the mantra “What do the cows do for you among the Kīkaṭas?” and the like.
+</details>

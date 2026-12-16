@@ -47,6 +47,11 @@ Though what is stated in the present verse is a well known fact (and as such did
 **वृक्षा वनस्पतय** इति नेदं व्यवस्थार्थम् उच्यते । किं तर्हि । उभयम् उभयत्र । वृक्षा वनस्पतयो वनस्पतयो वृक्षाः । एवं च सति वृक्षग्रहणेन वनस्पतिग्रहणं सर्ववनस्पतीनाम् इष्टो (?) यथार्थ इति वृक्षे वनस्पतिशब्दो दृष्टः । अयं च वक्ष्यति । "वनस्पतीनां सर्वेषाम् उपभोगो यथा यथा" (८.२८५) इति । न च तत्राम्रादिवृक्षपर्युदासः शक्यो विज्ञातुं शास्त्रान्तराभावात् समानकार्यत्वाच् च ।
 </details>
 
+<details><summary>भारुचिः (En - GPT 6.2 Sol.)</summary>
+
+The distinction “trees” and “vanaspatis” is not stated here for the purpose of a restrictive rule. What then? Both terms occur in both senses: trees are vanaspatis and vanaspatis are trees. Thus, when trees are mentioned, vanaspatis are included, and the intended sense is that all vanaspatis are included [uncertain wording]. The term vanaspati is found applied to a tree. This author will also say, “वनस्पतीनां सर्वेषाम् उपभोगो यथा यथा — According to the use of all vanaspatis” (8.285). In that passage it is impossible to understand mango trees and the like as excluded, since there is no other scriptural rule and their function is the same.
+</details>
+
 <details><summary>सर्वज्ञानारायणः (मन्वर्थनिबन्धः)</summary>
 
 अपुष्पाइति । ते वनस्पतयौद्भिज्जाः स्मृताः । उभयतः उभयेन पुष्पफलाभ्याम् ।

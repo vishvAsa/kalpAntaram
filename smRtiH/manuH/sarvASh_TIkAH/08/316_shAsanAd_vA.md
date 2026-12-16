@@ -189,3 +189,14 @@ thief becomes purified. The King shall touch him with a club, or dismiss him; in
 
 एवं च सत्य् एतद् अनयोः प्रायश्चित्तं शुद्धिहेतुत्वाद् विज्ञेयम् । तथा च राजाभिगमनं स्वयम् अनयोर् अर्थवद् भवतीति । वक्ष्यति हि ऽराजभिः कृतदण्डास् तु" इति । यस् तु राज्ञा बलाद् दण्ड्यते वध्यते वा न तस्य तेन दण्डेन निष्कृतिर् अस्ति । यतः तेन दण्डेन दण्डितेनापि सता प्रायश्चित्तं कर्तव्यम् एव । यश् च स्वयम् एव प्रायश्चित्तम् आरभते न तत्र राज्ञो हस्तप्रक्षेपो ऽस्ति । तथा च वक्ष्यति "प्रायश्चित्तं तु कुर्वानाः" इति । तुष्ट्युत्पत्तिश् च धनस्वामिनो ऽनेन दण्डितेनापि कार्यैव । अकुर्वंश् चैव राजा स्तेननिग्रहम् आत्मापघातं कुर्यात् ॥ ८.३१५ ॥
 </details>
+
+<details><summary>भारुचिः (En - GPT 6.2 Sol.)</summary>
+
+Through punishment consisting in corporal punishment according to the gravity of the offence, or through release when he has been fined, according to his lack of wealth [reading uncertain]. Even where the offence is grave, a Brahmin thief is freed from theft. For this very reason there is the alternative regarding punishment. Accordingly Gautama says in this same context, न शारीरो ब्राह्मणदण्डः (the punishment of a Brahmin is not corporal). As for a Brahmin thief who does not come himself but is forcibly brought by the king's servants who know his offence, there is no corporal punishment for him either. Rather, there are कर्मवियोगविख्यापनविवासनाङ्ककरणानि (deprivation of functions, public proclamation, banishment and branding). Nevertheless this rule of punishment is prescribed for every thief of gold and the like; thus the Brahmin and non-Brahmin who come of their own accord are liable to punishment in this manner. And this being so—
+
+अशासित्वा तु तं राजा स्तेनस्याप्नोति किल्बिषम् ॥ ८.३१५ ॥
+
+But the king, if he does not punish him, incurs the sin of the thief.
+
+Thus this is to be understood as an expiation for the two of them because it is a means of purification. Thus their coming to the king of their own accord becomes meaningful. For he will say, राजभिः कृतदण्डास् तु (but those who have been punished by kings). As for one who is forcibly fined or subjected to corporal punishment by the king, he has no expiation through that punishment; for even when punished by it he must undertake expiation. And if a person undertakes expiation of his own accord, the king has no intervention in it. For he will say, प्रायश्चित्तं तु कुर्वानाः (but those undertaking expiation). Even though punished, the offender must bring about satisfaction in the owner of the property. And the king who does not restrain a thief injures himself.
+</details>

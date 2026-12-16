@@ -67,3 +67,8 @@ This verse is quoted in *Vīramitrodaya* (Rājanīti, p. 328);—and in
 
 बन्धुवत्संश्रयो हि महादोषो राज्ञाम् इत्य् एवं च यदि संश्रयगतिना सादयेत्, ततः **सुयुद्धम् एव तत्रापि निर्वितर्कः समाचरेत्** । दृश्यते ह्य् अल्पबलेनापि महाबलं जीयमानम् । अपि च युध्यतः पराजयो ऽपि स्वर्गप्राप्त्या विशिष्यते । दृष्टसंश्रयस् तु नामुत्र राध्यते ॥ ७.१७६ ॥
 </details>
+
+<details><summary>भारुचिः (En - GPT 6.2 Sol.)</summary>
+
+For dependence upon a protector like a relative is a great fault for kings. Thus if he should come to grief through resorting to a protector, he should then undertake a good battle without hesitation. For even a great force is seen being conquered by a small force. Moreover, even defeat for one fighting is superior through the attainment of heaven; but one who has resorted to visible protection does not succeed in the other world.
+</details>

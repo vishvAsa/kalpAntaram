@@ -58,6 +58,11 @@ See Comparative notes for [Verse 4.224].
 उभयोर् अपि प्रतिषिद्धत्वाद् अनाद्यं श्रद्दास्तुत्यर्थत्वान् नावदान्यप्रतिप्रसवः । अथ त्व् अर्थवादलिङ्गाद् वेति (?) तदनुमात्रं शक्यं ततो भवति अर्थवादान् न प्रतिप्रसवः । यस्माच् च श्रद्धाविरहितम् अन्नं श्रोत्रियस्याप्य् अशुचिर् भवति तस्मात् ।
 </details>
 
+<details><summary>भारुचिः (En - GPT 6.2 Sol.)</summary>
+
+Since both are prohibited, both are not to be eaten. Because this is for the purpose of commending faith, it is not a counter-injunction permitting the food of the generous man. Or is it [known] from an indication in the explanatory statement? Only that much can be inferred from it; there is no counter-injunction on the basis of an explanatory statement. Because food devoid of faith becomes impure even in the case of a śrotriya, therefore:
+</details>
+
 <details><summary>सर्वज्ञानारायणः (मन्वर्थनिबन्धः)</summary>
 
 कृध्वं कुरुध्वम् । विकरणलोपश्छान्दसः । वैषम्ये हेतुः श्रद्धापूतमिति । श्रद्धापूतं दानश्रद्धापूतम् । वदान्यत्वस्य श्रद्धानियतत्वात् । तेन श्रैद्धिनः शूद्रस्यापि पायसादिपक्वान्नं भोज्यमितितात्पर्यम् यथा स्मृत्यन्तरे । कन्दुपक्वं शूलपक्वं पायसं दधिसक्तवः । एतानि शूद्रान्ग्राह्याणि भोज्यानिमनुरब्रवीदिति ।

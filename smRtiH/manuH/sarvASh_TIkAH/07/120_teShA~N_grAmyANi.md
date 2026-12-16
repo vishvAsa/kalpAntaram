@@ -60,3 +60,8 @@ officers appointed in the kingdom, through his spies, the king shall honour the 
 
 अधिपतीनां कर्ता कृतितस् तत्कृताकृतम् अनुपश्येत् ॥ ७.१२० ॥
 </details>
+
+<details><summary>भारुचिः (En - GPT 6.2 Sol.)</summary>
+
+The appointing authority over the heads should inspect what has and has not been done by them. [The expression preceding this is uncertain.]
+</details>

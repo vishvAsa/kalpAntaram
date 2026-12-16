@@ -49,3 +49,8 @@ See Comparative notes for [Verse 9.313].
 
 किं च,
 </details>
+
+<details><summary>भारुचिः (En - GPT 6.2 Sol.)</summary>
+
+Further—
+</details>

@@ -64,3 +64,8 @@ measures shall see to the setting up of instruments for measurement.’
 
 त्रयम् अप्य् एतद् राजमुद्राङ्कितम् अनाधृष्यं भवति । ऋज्व् अन्यत् ॥ ८.४०१ ॥
 </details>
+
+<details><summary>भारुचिः (En - GPT 6.2 Sol.)</summary>
+
+All three of these, marked with the royal seal, become inviolable. The remainder is straightforward.
+</details>

@@ -57,3 +57,8 @@ sown by another, or (*c*) breaks a local or tribal or family custom, or a script
 
 बीजम् इति कृत्वाबीजं यो विक्रीणीते ऽर्थिनश् च क्रेतॄन् दृष्ट्वा बीजमूल्यत उत्कर्षं नयति । **मर्यादाश्** च क्षेत्रकेदारगता यो भिनत्ति, न ग्रामदेशसङ्घमर्यादाः, बीजक्रयविक्रयादिसाहचर्यात् । स कर्णनासाच्छेदनाख्यं **विकृत**त्वकारणम् अर्हति । अपराधसमुच्चयेन सानुबन्धेन च मारणम्, येन न हि दृष्टप्रयोजन इतीयान् निग्रह उपपद्यते । अयम् अपि दण्डो न नियमतः स्याद् एतेष्व् एवापराधेषु, दृष्टार्थत्वाद् अस्य निग्रहोपदेशस्य ॥ ९.२९१ ॥
 </details>
+
+<details><summary>भारुचिः (En - GPT 6.2 Sol.)</summary>
+
+One who sells what is not seed representing it as seed, and having seen buyers in need raises it above the price of seed; and one who breaks the boundaries of fields and plots, not the boundaries of villages, countries or associations, owing to association with the purchase and sale of seed and the like. He deserves the cause of disfigurement called cutting off the ears and nose; when there is accumulation of offences and consequential harm, killing, for it is not merely because there is a visible purpose that this much restraint is fitting. This punishment too would not necessarily apply in these very offences, because the instruction concerning restraint has a visible purpose.
+</details>

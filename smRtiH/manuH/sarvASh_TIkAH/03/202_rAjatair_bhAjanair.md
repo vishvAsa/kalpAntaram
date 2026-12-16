@@ -85,6 +85,11 @@ carefully offer into vessels, such as may be available; but specially in those o
 नियमो राजतानां तु रजतान्वितानां चाथ वाक्षय्यकामस्य राजतानि स्युर् अपर एवं च नैमित्तिकत्वं राजतानां प्राप्नोति । न चैतद् इष्टं संस्तुतिपरत्वाद् अक्षय्यशब्दस्य । अपरे तु दण्डापूपिकया सौवर्णेत्य् अपि पठन्ति, तान्य् अधिकतरफलानीति । तद् अयुक्तम् । न्यायस्य व्यवस्थितत्वाद् अन्यत्र दोषः स्याद् अतो यथाश्रुतकल्पनैव ज्यायसी । परस् तु गुणविधिः ।
 </details>
 
+<details><summary>भारुचिः (En - GPT 6.2 Sol.)</summary>
+
+The rule concerns both vessels made of silver and those furnished with silver. Alternatively, it might be thought that silver vessels are for one desiring an imperishable result, making them occasional requirements. This is not intended, since “imperishable” serves praise. Others, extending the principle by analogy, read “golden” as well, on the ground that such vessels yield a greater fruit. This is not correct. Since the rule is determinate, a fault would arise in other cases; therefore construction in accordance with the actual wording is preferable. The following is a rule concerning an auxiliary.
+</details>
+
 <details><summary>सर्वज्ञानारायणः (मन्वर्थनिबन्धः)</summary>
 
 रजतान्वितैः रजतलेपरञ्जितैः । अक्षय्यमक्षी णता ।

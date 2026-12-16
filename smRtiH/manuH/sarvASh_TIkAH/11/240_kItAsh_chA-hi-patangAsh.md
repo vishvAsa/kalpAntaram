@@ -49,3 +49,8 @@ See Comparative notes for [Verse 11.234].
 
 कीटपतङ्गा अग्निप्रवेशतपसा, पशवो ऽपत्यपोषणसंवर्धनेन वाहक्षीरदानादिभिश् च, वयांसि चापत्यसंवर्धनेन साधूनां च स्वमांसोपकारेण, स्थावराणि च पुष्पमूलफलछायाद्य् उपकारेण, **दिवं यान्ति तपोबलात्** । तपःस्तुत्यर्थवादो ऽयम् । अथ वा कीट्[अत्व्]आदिप्राप्तिहेतुकर्मसंबन्धात् प्रायश्चित्तेन यस्मान् मुच्यन्ते । अत एवम् इदम् उच्यते । सेयम् अपरेण प्रकारेण प्रायश्चित्तस्तुतिः । एवं च सति ॥ ११.२३८ ॥
 </details>
+
+<details><summary>भारुचिः (En - GPT 6.2 Sol.)</summary>
+
+Worms and insects, through the austerity of entering fire; animals, by nourishing and rearing their offspring, bearing loads, giving milk and the like; birds, by rearing offspring and benefiting good persons with their own flesh; immovable beings, by providing flowers, roots, fruits, shade and the like, attain heaven through the power of austerity. This is a laudatory statement in praise of austerity. Or, because they are freed by expiation from association with the act which caused attainment of the condition of a worm and the like, this is said in this way. Thus it is praise of expiation in another manner. And this being so:
+</details>

@@ -64,6 +64,11 @@ See Comparative notes for [Verse 9.5].
 किं पुनर् इतरे । तच् च धर्मोत्तमत्वं स्त्रीरक्षणस्य यथा भवति तथेदम् अधुनोच्यते सर्वर्थम् ॥ ९.६ ॥
 </details>
 
+<details><summary>भारुचिः (En - GPT 6.2 Sol.)</summary>
+
+How much more then the others. And the manner in which protection of women has this character of the highest dharma is now stated for all purposes.
+</details>
+
 <details><summary>मानवार्यभाष्यम्</summary>
 
 पदा०-(इच्छया, ज्ञातिं, अज्ञातिं, एव, च, प्रेतं, अनुगम्य)

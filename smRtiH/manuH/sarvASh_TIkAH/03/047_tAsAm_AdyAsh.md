@@ -66,6 +66,11 @@ See Comparative notes for [Verse 3.45].
 तासां <u>षण्णितद</u> (?) षोषश प्रशस्ताः ऋतुदर्शनात् प्रभृति । एकादशीत्रयोदश्यौ विज्ञेयौ । न चन्द्रतिथयस् तु **दश प्रशस्तास्** **तासाम्** ।
 </details>
 
+<details><summary>भारुचिः (En - GPT 6.2 Sol.)</summary>
+
+Of those sixteen [the first words are corrupt], the reckoning begins from the appearance of menstruation. The eleventh and thirteenth should be understood on that basis, not as lunar dates. Ten of them are commended.
+</details>
+
 <details><summary>सर्वज्ञानारायणः (मन्वर्थनिबन्धः)</summary>
 
 एकादशीत्रयोदशीति षोडशदिनसमुदायापेक्षया । प्रशस्ताअनिन्दिताः ।

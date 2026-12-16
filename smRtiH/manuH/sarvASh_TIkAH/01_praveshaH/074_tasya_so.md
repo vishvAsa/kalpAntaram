@@ -80,6 +80,11 @@ Of the second half of the verse, two explanations have been mentioned by Medhāt
 परमात्मनः सिसृक्षया ।
 </details>
 
+<details><summary>भारुचिः (En - GPT 6.2 Sol.)</summary>
+
+This statement concerns the creation of composite bodies by Hiraṇyagarbha, awakened after an intermediate dissolution. Or, alternatively, it concerns the Supreme Self immediately after the completion of the period of the great dissolution. Thus he will say, “इत्येषा सृष्टिरादितः — Such is the creation from the beginning” (1.78).
+</details>
+
 <details><summary>राघवानन्दः (मन्वर्थचन्द्रिका)</summary>
 
 अहोरात्रादिपरिमाणफलमाह तस्येति । अहर्निशस्य अहश्चनिशाचेति अहर्निशंतस्य निशायाअन्तैत्यर्थः । प्रतिबुद्धः किंचकारेत्याह प्रतिबुद्धश्चेति । मनोलिङ्गशरीरंतत्तत्प्राण्यदृष्टसंयुक्तं सृजति प्रेरयति पुनर्भोगाय तन्मनोऽकुरुतामन्वीस्यांततआपोजायन्तैति श्रुतेः ।

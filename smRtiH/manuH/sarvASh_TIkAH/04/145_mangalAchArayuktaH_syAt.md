@@ -84,6 +84,11 @@ Do. (3. 220).—‘By omitting what has been enjoined, by doing what has been fo
 दुःखस्वप्नदर्शनादिषु यत् क्रियते तदुपघाताय तन्मङ्गलम् अथ वा क्रियमाणम् अभ्युदयाय रोचताम् इति । संस्पर्शः शिरआदीनाम् अक्रियमाणो वा क्रियमाणो वा प्रत्यवाय । यथा तद् एव मङ्गलाचारः सत्यवचनादिः । यदि उक्तौ मङ्गलाचारस् ततो ऽस्य पुनःश्रुतिर् अर्थवादार्था । अथ युक्तस् ततो युक्तम् एवास्य वचनम् अपूर्वविध्यर्थम् । तथा च वक्ष्यति । अथ वा सादनाभावपक्षम् आश्रित्य गृहस्थस्यैतद् उच्यते । आत्मैकसाधनसाध्यम् अपराधीनं क्रमेत्य् अस्य स्तुतिः (?) ।
 </details>
 
+<details><summary>भारुचिः (En - GPT 6.2 Sol.)</summary>
+
+What is performed when one has had a bad dream and the like, in order to destroy its effect, is a maṅgala; or what, when performed, conduces to prosperity. [The following clause is difficult:] touching the head and the rest, when not performed or when performed, [causes or removes] a fault. Such too is auspicious conduct, such as speaking the truth. If auspicious conduct has already been stated, its mention again has the purpose of explanatory praise; if it has not, the statement is appropriate for the purpose of a new injunction. Accordingly he will say [below]. Alternatively, adopting the alternative of the absence of the means [of sacrifice] for the householder, this is stated. It is praise of this procedure, achievable by oneself as the sole means, not dependent upon another [uncertain ending].
+</details>
+
 <details><summary>सर्वज्ञानारायणः (मन्वर्थनिबन्धः)</summary>
 
 मङ्गलाचारः । पापलक्ष्मीनाशे हेतुराचारः । नियतात्मा शुचिः । जितेन्द्रियो नियतेन्द्रियः । जपेत्गायत्र्यादि जुहुयात्तेनैव पापशान्त्यर्थम् ।

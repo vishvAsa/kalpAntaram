@@ -106,3 +106,8 @@ See Comparative notes for [Verse 10.126].
 
 अप्रतिषिद्धम् आसेवमानाः । प्रकरणाद् ब्राह्मणापाश्रितशूद्रा उच्यन्ते । न चानेन मन्त्रप्रतिषेधेनाग्निहोत्रादिष्व् अप्य् अस्याधिकारो ऽनुज्ञायते, "मन्तर्वर्जं न दुष्यन्ति" इत्य् एतस्माद् । येन श्रुत्याग्निहोत्रादिषु शूद्रः पर्युदस्तः तस्माद् धर्मेप्सवः स्मार्तविषयं नियतसंस्कारेषु पाकयज्ञेषु चावसथ्याधानपार्वणवैश्वदेवान्नप्राशनादिषु शूद्राणां पाक्षिको ऽधिकार इत्य् उक्तम् । तथा च स्मृत्यन्तरम्- "पाकयज्ञैः स्वयं यजेतेत्य् एके" इति । एवं च ॥ १०.१२७ ॥
 </details>
+
+<details><summary>भारुचिः (En - GPT 6.2 Sol.)</summary>
+
+Practising what is not forbidden. From the context Śūdras dependent on Brahmins are spoken of. And by this prohibition of mantras, “omitting mantras they incur no fault,” eligibility for the Agnihotra and the like is not permitted to him. Since the Śūdra is excluded from the Agnihotra and the like by Śruti, for those desiring dharma in the sphere of Smṛti, in certain consecrations and domestic sacrifices—establishing the domestic fire, the offerings at the lunar days, Vaiśvadeva, the first feeding of food and the like—the optional eligibility of Śūdras has been stated. Accordingly another Smṛti: “Some say he should sacrifice himself with domestic sacrifices.” And thus—
+</details>

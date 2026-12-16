@@ -56,6 +56,18 @@ And since it is this distinction that is sought to be brought out in this verse,
 अपरे बहिर्जनस्तुतिम् इमाम् आहुः । तद् अयुक्तम्, उक्तत्वात् "दूराद् एव परीक्षेत" (म्ध् ३.१३०) इति । तस्माद् यथोक्त एवम् । उक्तं चात्र – सति श्रोत्रियत्वे "अर्हतमाय" (म्ध् ३.१२८) इति वचनम् । सर्वगुणोपसंहारार्थम् इति हेतुमद्भावो ऽत्र योज्यः । ज्यायांश् चेच् छ्रोत्रियपुत्रस् तस्माद् दूराद् एव परीक्षेतेति । फलम् इदम् ।
 </details>
 
+<details><summary>भारुचिः (En - GPT 6.2 Sol.)</summary>
+
+The acceptance of the son of the śrotriya, because of his being consecrated [the source has 'the father of the son of a śrotriya'; the construction is uncertain], is to be understood as intended to praise the consecration. Possession of proper conduct is intended to indicate [eligibility for] being fed [uncertain]. Because of the statement “They should be given to a śrotriya alone” (3.128), the apparent condemnation of the other is to be understood with reference to that purpose. Thus also a verse [the source calls it a mantra]:
+
+किं ब्राह्मणस्य पितरं किम् उ पृच्छसि मातरम् ।  
+श्रुतं चेद् अस्ति वश्यत्वे  तौ मातापितरौ स्मृतौ ॥
+
+Why do you ask about a Brāhmaṇa's father, or about his mother? If there is learning in him, those two are regarded as his mother and father. [The expression vaśyatve, with variant vṛddhatve, is uncertain.]
+
+Others say that this is praise of a person external [to the family; uncertain]. This is not proper, because it has already been said, “He should examine even from a distance” (3.130). Therefore the matter is as stated. And here it has been said that, given śrotriya status, the expression “to the most worthy” (3.128) has the purpose of including all the qualifications. The connection of cause and effect should be applied here. If the son of the śrotriya is superior, therefore he should examine even from a distance. Such is the result of the statement.
+</details>
+
 <details><summary>सर्वज्ञानारायणः (मन्वर्थनिबन्धः)</summary>
 
 मन्त्रसंमानना वेदपूजासत्कारं पूजामात्त्रम् हव्यकव्यानि श्रोत्रियायैव देयानीत्युक्तत्वात् पितृश्रोत्रियत्वंश्रुतिमात्रपरं ।

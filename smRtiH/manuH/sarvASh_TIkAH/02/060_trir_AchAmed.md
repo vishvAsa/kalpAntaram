@@ -97,6 +97,11 @@ should touch the holes with water in its natural condition.’
 आचमनविध्यर्थः श्लोकः । आत्मग्रहणसिद्ध्या (?) हृदयार्थस् तर्ह्य् आत्मोपचारो ब्राह्मणवादेषु तद्गुणसिद्ध्यर्थं त्व् इदम् उपदिश्यते ।
 </details>
 
+<details><summary>भारुचिः (En - GPT 6.2 Sol.)</summary>
+
+This verse is for the injunction of the procedure of sipping water. The mention of the self is understood in the sense of the heart [the wording is uncertain]. This is a figurative use of the word self, as in Brāhmaṇa explanatory passages. Now the following is taught for the purpose of establishing the qualifying circumstances of that act.
+</details>
+
 <details><summary>सर्वज्ञानारायणः (मन्वर्थनिबन्धः)</summary>
 
 आचमनप्रयोगस्वरूपमाह त्रिरिति । आचामेत्पिबेदुक्ततीर्थेन मुखंमुखरन्ध्रंसलोमकोष्टोपरिद्भिः प्रमृज्यात् । खानीन्द्रियाणि सजलेन पाणिनास्पृशेदद्भिरिति वचनादार्द्रत्वेपि पुनःपुनर्जलमुपादायस्पर्शःकार्य इत्युक्तं । आत्मानमिति तत्स्थानं हृदयंम् ।

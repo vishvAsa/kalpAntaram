@@ -91,3 +91,8 @@ time.’
 
 **धर्मनैपुण**त्यागवचनाद् अस्यापि हीनता गम्यते गोरक्ष्यात् । एवं च सति क्ट्षेर् वानिज्यम् उत्कृष्टम् । तथापि गोरक्ष्यं ज्याय इत्य् एतत् सामर्थ्याद् गम्यते । सो ऽयम् अधुना विट्पण्योद्धार उच्यते विक्रीणानस्य पण्यम् ॥ १०.८५ ॥
 </details>
+
+<details><summary>भारुचिः (En - GPT 6.2 Sol.)</summary>
+
+From the statement of abandoning excellence in dharma, inferiority of this too to cattle keeping is understood. Thus trade is superior to agriculture. Nevertheless, by implication, cattle keeping is superior. Now this exclusion among Vaiśya goods is stated as to the goods of one selling.
+</details>

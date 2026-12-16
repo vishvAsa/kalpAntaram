@@ -58,3 +58,8 @@ a cormorant, or an ape, or a falcon, or the vulture called *Bhāsa*, or a Brāhm
 
 समस्तवध एतत् प्रायश्चित्तं विभागानुपदेशात्, गोश् च महत्त्वात्, यथा "मार्जारनकुलौ हत्वा" इत्य् एवमादि । यत्र समस्तानाम् अप्य् उपदेशे प्रत्येकम् इच्छति तत्र पृथग् ग्रहणं करोति । तथा चोपरिष्टात् प्रदर्शयिष्यामः ॥ ११.१३३–१३४ ॥
 </details>
+
+<details><summary>भारुचिः (En - GPT 6.2 Sol.)</summary>
+
+This expiation is for killing all of them, because there is no teaching of a division, and because of the greatness of a cow, as in “having killed a cat and mongoose,” and the like. Where, although teaching them collectively, he intends each separately, there he makes a separate mention. And later we will show this.
+</details>

@@ -130,6 +130,11 @@ partridge, the Vārdhrīṇasa bird and the duck, these Yama has himself declare
 **कलविङ्को** ग्रामचटको निगमेषूक्तः । ग्रामैकसां (?) प्रतिषेधे कलविङ्कस्य उभयनिवासाः प्रतिषिध्यन्ते । ते हि वर्षासु वनवासिनो भवन्ति । ग्**रामकुक्कुट**स्यारण्यप्रतिप्रसवार्थः प्रतिषेधः । यद्य् अपि चानयोर् विवस्थितो निवासः । तथाप्य् एकजातित्वात् सन्दिह्यते । भक्ष्य एकारोहिण इति चेद् भवादीनाम् (?) अपि देशान्तरादिष्व् आकारो भिद्यते । अतो ऽस्या जातेर् उभयत्र निवासात् कलविङ्कवद् एव युक्तम् । **रज्जुदालो** ऽरज्जुदालो वा । शकुनिस् तन्मध्यपाठाच् छाकुनिकेभ्य उपलब्धव्यः । <u>अन्ये</u> तु **रज्जुदालं** श्लेष्मातकम् आमनन्ति । तस्य च प्राणिमध्ये ग्रहणन् तच्छेदस्थिमत्प्रायश्चित्तसाम्यं तद् अयुक्तं च किं मध्योपदेशात् । उक्तं च श्लेष्मातकसेलुशब्देन "सेलुं गव्यं च पीयूषम्" (म्ध् ५.६) इत्य् अत्र देशान्तरप्रयोगदर्शनात् । प्रसिद्धम् अन्यत् ।
 </details>
 
+<details><summary>भारुचिः (En - GPT 6.2 Sol.)</summary>
+
+The kalaviṅka is the village sparrow mentioned in the Nigamas. Although village-dwelling birds have been prohibited, the prohibition of the kalaviṅka extends to birds which dwell in both places, since in the rainy season they dwell in the forest. The prohibition of village fowl is intended to permit the forest-dwelling variety. Although the dwelling places of these two are fixed, there is doubt because they belong to one species. If it is said that the edible one has a particular form [uncertain reading], the form of birds and the like differs also in different regions. Consequently, since this species occurs in both places, the explanation as in the case of the kalaviṅka is appropriate. Rajjudāla or arajjudāla is a bird; because it is enumerated among birds, its identification is to be learned from fowlers. Others teach that rajjudāla is the śleṣmātaka tree. Its inclusion among living creatures would then be accounted for by a similarity in the expiation for cutting it [reading uncertain]. That is inappropriate because it is taught in the midst of birds. And the śleṣmātaka has already been mentioned by the name selu, in “selu and the colostrum of a cow” (5.6), since that usage is observed in another region. The other names are well known.
+</details>
+
 <details><summary>सर्वज्ञानारायणः (मन्वर्थनिबन्धः)</summary>
 
 कलविङ्कोवन्योग्राम्यश्चेति वन्यनिषेधार्थंपृथङ्गेषधः । प्लवोजलकाकः । चक्राह्वश्चक्रवाकः । रज्जुवाऌओजलचरपक्षिवेदः ।

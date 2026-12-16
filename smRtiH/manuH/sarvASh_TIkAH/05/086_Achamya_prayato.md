@@ -70,6 +70,11 @@ look at the stars; on talking to him, one should converse with the Brāhmaṇa; 
 प्रकृतानां दिवाकीर्त्यानाम् अशुचिपदार्थानां दर्शणं कृतं स्यात् (चेत्?) । स्पर्शने तूक्तम् ।
 </details>
 
+<details><summary>भारुचिः (En - GPT 6.2 Sol.)</summary>
+
+If the impure objects currently under discussion, such as the Divākīrti, have been seen [read cet for syāt]. In the case of touching them, the rule has been stated.
+</details>
+
 <details><summary>सर्वज्ञानारायणः (मन्वर्थनिबन्धः)</summary>
 
 प्रयतो जपादिकर्मकरणार्थं प्रायश्चित्तकाले । अशुचिः चाण्डालादिः । सौरानुदुत्यं जातवेदसं चित्रंदेवानामुद्गादंतमसदित्यादीन् । यथोत्साहं यथाशक्ति पावमानीः स्वादिष्ठयामदिष्ठयेत्याद्याः ।

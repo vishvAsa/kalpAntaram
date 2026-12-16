@@ -47,6 +47,11 @@ See Comparative notes for [Verse 2.220].
 प्रायश्चित्तार्थवादो ऽयं सन्ध्योपासनस्य तदनुष्ठानाभिनिवेशप्रयोजनः यतश् चैतद् एवम् अतस् तत्परिहारार्थम् ।
 </details>
 
+<details><summary>भारुचिः (En - GPT 6.2 Sol.)</summary>
+
+This is an explanatory statement concerning expiation, intended to produce earnestness in the performance of twilight worship. Since this is so, to avoid that fault:
+</details>
+
 <details><summary>सर्वज्ञानारायणः (मन्वर्थनिबन्धः)</summary>
 
 महतेनसाव्रतवैगुण्यकारिणा ।

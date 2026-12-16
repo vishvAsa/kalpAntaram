@@ -100,3 +100,8 @@ thief with a club; if the thief is alive after this, he becomes freed from the s
 
 पातकं यस्य सुवर्णादेर् अभिसंबन्धेनायं स्तेन उच्यते, न द्रव्यमात्रस्य, प्रायश्चित्तमहत्त्वोपदेशात् । तथा च प्रायश्चित्तप्रकरणे विशेषयिष्यति "सुवर्णस्तेयकृत्" इत्य् एवमादि । अन्ये तु द्रव्यमात्रापहारकं स्तेनं मन्यन्ते । अत्र तत्प्रत्यवमर्शात्मकस्य श्रद्दधानतया राजाभिगमनं स्वयं **धीमता** "विविधेन वधेन च" शुद्धिहेतुर् इदं प्रायश्चित्तशास्त्रसामर्थ्याद् इत्य् एवं जानतानेन । अन्ये तु "धावता" इति पठन्त्य् आदरार्थम् । न चेयान् एव स्तेनस्य राजोपगमनं धर्मः, किं तर्हि, अयं चान्यह् ॥ ८.३१३ ॥
 </details>
+
+<details><summary>भारुचिः (En - GPT 6.2 Sol.)</summary>
+
+Here the term thief is used in connection with gold and the like, the theft of which constitutes a grave sin, not in connection with mere property generally, since a great expiation is prescribed. And in the section on expiation he will specify this by such words as सुवर्णस्तेयकृत् (one who has committed theft of gold). Others, however, consider one who takes any property to be a thief. Being conscious of that deed and having faith, he must go to the king himself, being intelligent, i.e. knowing, on the strength of the teaching on expiation, that this is a means of purification, विविधेन वधेन च (and by various kinds of corporal punishment). Others read धावता (running), in order to convey eagerness. Nor is this approach to the king the entire duty of the thief; there is also the following.
+</details>

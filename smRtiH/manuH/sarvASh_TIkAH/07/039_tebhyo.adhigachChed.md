@@ -60,3 +60,8 @@ comes through the dictates of Śāstra; it gives mastery over the senses.’
 
 विनयो हि द्विविधः- वाभाविकः आधेयश् च । शुश्रूषादिगुणयुक्तं च विद्या विनयति । अतो यद्य् अपि स्वभावतो विनीतात्मा भवेत्, तथाप्य् अभ्यासेन पाटवं जनयेत् । कस्मात् । पुनर् इयान् विनयाधाने यत्न आस्थीयते ॥ ७.३९ ॥
 </details>
+
+<details><summary>भारुचिः (En - GPT 6.2 Sol.)</summary>
+
+Discipline is of two kinds: natural and acquired. Learning disciplines one who is endowed with the qualities beginning with the desire to listen. Hence even if his self is naturally disciplined, he should generate proficiency through practice. Why then is so much effort directed toward acquiring discipline?
+</details>

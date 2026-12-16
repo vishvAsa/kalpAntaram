@@ -60,6 +60,11 @@ the physician becomes pus and blood; what is given to the temple-servant perishe
 यथा कथञ्चिद् देयानि वृत्त्यर्थानि (?) [एदितोर् थिन्क्स् थिस् मय् बे फ़्रोम् अ दिफ़्फ़ेरेन्त् वेर्से]
 </details>
 
+<details><summary>भारुचिः (En - GPT 6.2 Sol.)</summary>
+
+In some manner gifts are to be made for the sake of subsistence. [The source editor notes that this fragment may belong to a different verse.]
+</details>
+
 <details><summary>सर्वज्ञानारायणः (मन्वर्थनिबन्धः)</summary>
 
 सोमविक्रयिणे यद्दत्तं तद्विष्ठावद्देवैः पितृभिश्च त्यज्यतैत्यर्थः । एवमुत्तरेषु । अप्रतिष्ठं देवादिसमीपानवस्थाथि वार्धुषौ वार्धुषये । नष्टं देवादिविरदृश्यम् ।

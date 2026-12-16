@@ -52,3 +52,8 @@ This verse is quoted in *Vīramitrodaya* (Rājanīti, p. 328)
 
 यासां **प्रकृतीनां** दोषेण गमनीयतमो जातस् तासां यो निग्रहे समर्थस् तद्**अरिबलस्य च**, तदा तं **सर्वयत्नैर् गुरुं यथा** निरुपरोधेन चेतसा परं सद्भावम् आश्रितः **सेवेत** ॥ ७.१७५ ॥
 </details>
+
+<details><summary>भारुचिः (En - GPT 6.2 Sol.)</summary>
+
+Those constituent elements through whose defect he has become especially vulnerable to attack: whoever is capable of restraining them and the enemy's force, him he should then serve with every effort, like a teacher, with an unobstructed mind, resorting to the highest sincerity.
+</details>

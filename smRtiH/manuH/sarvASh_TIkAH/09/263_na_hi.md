@@ -48,3 +48,8 @@ See Comparative notes for [Verse 9.261].
 
 जनपदकण्टकानाम् एतल् लक्षणम् उक्तं तन् निग्रहार्थम् । कण्टकातुत्यौपमित एषाम् एष शब्दो विज्ञेयः । तद्ग्रहणोपाय इदानीम् उच्यते ॥ ९.२६३ ॥
 </details>
+
+<details><summary>भारुचिः (En - GPT 6.2 Sol.)</summary>
+
+This characteristic of the thorns of the country is stated for their restraint. This designation is to be understood as a metaphor based on their resemblance to thorns. Now the means of apprehending them is stated.
+</details>

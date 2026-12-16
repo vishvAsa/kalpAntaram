@@ -57,3 +57,8 @@ artisans, should go out in all directions, apprising themselves of the opinion o
 
 अत एषां पुनर् इहोपदेशः कण्टकोद्धरणप्रकरणे । यथैतत्संश्रयाद् इदम् उपदिश्यते **नित्य**ग्रहणम् । एवं च परचक्रसंरक्षणवज् जनपदः स्वचक्रपीडातो ऽपि रक्षणीयः । सैषा कण्टकोद्धरणादरार्था पुनर् इह राजधर्मोक्तिर् विज्ञेया ॥ ९.२९८ ॥
 </details>
+
+<details><summary>भारुचिः (En - GPT 6.2 Sol.)</summary>
+
+Therefore there is a renewed instruction concerning these here in the section on removing thorns, and because this is taught in reliance upon them, the mention of “always.” Thus the country is to be protected from oppression by its own side also, as from the army of another. This renewed declaration of royal dharma is to be understood as for the purpose of diligence in removing thorns.
+</details>

@@ -88,3 +88,8 @@ See Comparative notes for [Verse 9.204].
 
 **औद्वाहिक**ग्रहणेन सर्वं श्वशुरगृहाल् लब्धं गृह्यते ॥ ९.२०६ ॥
 </details>
+
+<details><summary>भारुचिः (En - GPT 6.2 Sol.)</summary>
+
+By the mention of what is received at marriage, everything obtained from the father-in-law's house is included.
+</details>

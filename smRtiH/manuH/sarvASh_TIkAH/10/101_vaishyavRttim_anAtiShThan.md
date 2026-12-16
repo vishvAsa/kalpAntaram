@@ -79,3 +79,8 @@ money-lending, cart, hill, attendance, land covered with wood and water, king, a
 
 **स्वे पथि स्थित** इति च लिङ्गात् क्षत्रियवृत्तिम् अप्य् अनातिष्ठन्न् इति गम्यते । एवं च ब्राह्मणस्यासत्पर्तिग्रहः क्षत्रियादिवृत्तेर् अभावे वैकल्पिको गम्यते । न तु समुच्चयेन ॥ १०.१०१ ॥
 </details>
+
+<details><summary>भारुचिः (En - GPT 6.2 Sol.)</summary>
+
+From the indication “abiding in his own path,” it is understood that he is not taking to a Kṣatriya livelihood either. Thus acceptance of gifts from the unworthy by the Brahmin is understood as an alternative in the absence of the Kṣatriya livelihood and the like, not in combination with them.
+</details>

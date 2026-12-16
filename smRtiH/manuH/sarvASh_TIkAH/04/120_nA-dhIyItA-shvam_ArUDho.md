@@ -65,6 +65,11 @@ boat,—while seated on these, or on a barren plot of land,...... these are occa
 अश्वादियानोपदेशात् तेभ्यो ऽन्यद् यानं गन्त्र्याद्य् उपदिश्यते सामर्थ्यात् ।
 </details>
 
+<details><summary>भारुचिः (En - GPT 6.2 Sol.)</summary>
+
+Because vehicles such as horses have been taught, a cart and the like, other than those, are indicated by the word “vehicle.”
+</details>
+
 <details><summary>सर्वज्ञानारायणः (मन्वर्थनिबन्धः)</summary>
 
 नखरंनोष्ट्रमिति तद्युक्तयानपरं साक्षात्तदारोहणस्य निषिद्धत्वात् । इरिणमूषरंभूः । यानमुक्तेभ्योन्यत् डोलारथादि तद्गतः ।

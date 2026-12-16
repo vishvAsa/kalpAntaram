@@ -56,6 +56,18 @@ The compound ‘*itarāśramāḥ*’ is to be expounded as a *Karmadhāraya* co
 एवं च सति,
 </details>
 
+<details><summary>भारुचिः (En - GPT 6.2 Sol.)</summary>
+
+[Variant supplied in the transcript:]
+
+यथा वायुं समाश्रित्य सर्वे जीवन्ति जन्तवः ।  
+तथा गृहस्थम् आश्रित्य वर्तन्त इतराश्रमाः ॥
+
+Just as all creatures live depending upon the air, so the other āśramas live depending upon the householder.
+
+This being so:
+</details>
+
 <details><summary>सर्वज्ञानारायणः (मन्वर्थनिबन्धः)</summary>
 
 वायुंप्राणमन्नादिपाकविहरणादिहेतुम् ।

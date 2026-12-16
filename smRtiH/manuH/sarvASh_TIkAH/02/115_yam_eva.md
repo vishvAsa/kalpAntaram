@@ -66,6 +66,11 @@ See Comparative notes for [Verse 2.114].
 न केवलं यथोक्तदोषाभावे (?) देयेयम् (?) । किं तर्हि । शौचादिषु नयो येषां व्यपेक्षितव्यः इत्य् एवमर्थम् इदम् अन्तरेणापि चोपसदनप्रश्नपरिग्रहणं गुणवान् अप्य् अधीतवेदश् च सन्दिग्धम् अनागच्छन् वा ।
 </details>
 
+<details><summary>भारुचिः (En - GPT 6.2 Sol.)</summary>
+
+It is not merely in the absence of the faults already stated that knowledge should be imparted. Rather, the presence of purity and the other qualifications is also to be considered. It is for this purpose that the verse is stated. Even a virtuous person who has studied the Veda [is subject to the requirement of] approaching and asking, and accepting the answer, when in doubt [the sentence is damaged].
+</details>
+
 <details><summary>सर्वज्ञानारायणः (मन्वर्थनिबन्धः)</summary>
 
 नियतंनिश्चयवन्तम् । ब्रह्मचारिणमच्युतब्रह्मचर्यम् ।

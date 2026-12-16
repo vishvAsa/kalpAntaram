@@ -68,6 +68,11 @@ elder superior to the mother; there is no friend superior to charity,—either h
 अन्याचारनिन्दा वेदाध्ययनस्तुत्यर्था ।
 </details>
 
+<details><summary>भारुचिः (En - GPT 6.2 Sol.)</summary>
+
+The censure of other conduct is for the sake of commending Vedic study.
+</details>
+
 <details><summary>सर्वज्ञानारायणः (मन्वर्थनिबन्धः)</summary>
 
 वेदमेव यथाकालंस्वाध्यायकाले जपेत् वेदजपमेव कुर्यात् । नतु तद्विरोधि कर्मान्तरमिति । अभ्युदयसाधनं नियतेनास्य स्नातकस्य उपधर्मोऽल्पधर्मः ।

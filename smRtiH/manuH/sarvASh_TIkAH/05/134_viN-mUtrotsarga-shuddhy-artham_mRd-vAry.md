@@ -98,6 +98,11 @@ water fetched for the purpose—till the stain and the smell disappear.’
 **अर्थवद्** इति । नातिस्तोकं नातिबहु किं तु यावता **मृद्वारिणाम्** शुद्ध्यपनयनं स्याद् **दैहिकमल**पनुत्त्यर्थं चेयम् एव **मृद्वारि** स्याद् इति नियमार्थो ऽयम् आरम्भः । दैहिकाश् च मला इति कृत्वेदम् आरभ्यते ।
 </details>
 
+<details><summary>भारुचिः (En - GPT 6.2 Sol.)</summary>
+
+“In a sufficient quantity”: not too little and not too much, but so much earth and water as will remove the impurity. And this statement is undertaken to impose a restriction: earth and water alone are to be employed for removing bodily impurities. Since bodily impurities have been mentioned, he states the following.
+</details>
+
 <details><summary>सर्वज्ञानारायणः (मन्वर्थनिबन्धः)</summary>
 
 उत्सर्गौत्सृष्टशेषः । मृद्वारित्यविवक्षितः शब्दक्रमोवारिणःप्रथममादेयत्वात् । अर्थवत् प्रयोजनवत्तया यावतागन्धलेपक्षयः । दैहिकानां वसाशुक्रमित्यादिना वक्ष्यमाणानां द्वादशानां तद्भेदाद्द्वादशसु शुद्धिषु तत्र पूर्वमलषट्के मृद्वारिणी उत्तरषट्केतु वारिमात्रं बौधायनवचनात् अत्रोत्तरषट्केपि मृद्विधानंलेपबाहुल्यापेक्षयेति ग्राह्यम् ।

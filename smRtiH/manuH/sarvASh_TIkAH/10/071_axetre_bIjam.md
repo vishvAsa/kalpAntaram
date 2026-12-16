@@ -70,3 +70,8 @@ seq*.\]]
 
 सूपस्कृतम् अपि केवलं बीजरहितं स्थण्डिलम् निष्फलं भवेत् । अथ चोभयप्राधान्यं क्वचिद् उच्यते-
 </details>
+
+<details><summary>भारुचिः (En - GPT 6.2 Sol.)</summary>
+
+[On the unsuitable field:] On a stone and the like. [On perishing:] Without yielding fruit, is the meaning. Or it perishes within, in its covering and the like. [On the field:] Even though well prepared, merely devoid of seed, it becomes bare ground, fruitless. And the predominance of both is stated in a particular case.
+</details>

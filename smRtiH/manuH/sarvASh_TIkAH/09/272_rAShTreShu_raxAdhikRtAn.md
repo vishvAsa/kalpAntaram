@@ -42,3 +42,8 @@ principality, and the neighbours called in to save life and property are reckone
 
 आत्ययिकेष्व् एतान् अननुधातताञ् चोरसंवादेन प्रमादाद् वा चोरवच् छिष्यात् । निमित्तभेदाच् चानुशासनभेदो विज्ञेयः ॥ ९.२७२ ॥
 </details>
+
+<details><summary>भारुचिः (En - GPT 6.2 Sol.)</summary>
+
+In urgent situations, if they do not pursue, through agreement with the thieves or heedlessness, he should punish them like thieves. And from the difference of causes, the difference in punishment is to be understood.
+</details>

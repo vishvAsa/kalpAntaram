@@ -75,3 +75,8 @@ belong to him who marries the mother.’
 
 सवर्णार्थं सदृशोत्पन्नः । अपरे तु **रह** इति वचनाद् अत्र्[आपि बी]जिनो ऽविज्ञानात् कानीनं मातृजातीयम् एवाहुः ॥ ९.१७२ ॥
 </details>
+
+<details><summary>भारुचिः (En - GPT 6.2 Sol.)</summary>
+
+For the purpose of his being of the same varṇa, he is one born of a man of equal status. Others, however, owing to the expression “secretly,” say that here also, because the seed-giver is not known, the son of the maiden is of the birth of his mother alone.
+</details>

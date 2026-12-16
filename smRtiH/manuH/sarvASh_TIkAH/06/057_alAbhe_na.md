@@ -64,6 +64,11 @@ nor glad when he receives something. He should seek only as much as will sustain
 अर्थप्राप्त । । । म् अस्मिन्न् अपि ॥ ६.५७ ॥
 </details>
 
+<details><summary>भारुचिः (En - GPT 6.2 Sol.)</summary>
+
+Even here [something] obtained by implication [lacuna].
+</details>
+
 <details><summary>सर्वज्ञानारायणः (मन्वर्थनिबन्धः)</summary>
 
 प्राणयात्रिकमात्रः प्राणस्थित्यर्थमात्रप्रवृत्तः । मात्रा परिच्छदःकम्बलादिः तत्र सङ्गाद्विनिर्गतोबहिर्भूतः ।

@@ -81,6 +81,11 @@ This verse is quoted in *Vīramitrodaya* (Saṃskāra, p. 514) along with the pr
 यथावोचाम एवं लोकप्रवादो ऽप्य् अयं दृष्टः । तद् अपि प्रायस् त्व् एवम्- "असतः सद् उपादेयम्" इति । एवं च सति ।
 </details>
 
+<details><summary>भारुचिः (En - GPT 6.2 Sol.)</summary>
+
+As we have said, this popular saying also is observed. Its general purport is this: “असतः सद् उपादेयम्” — “The good should be taken even from what is not good.” This being so:
+</details>
+
 <details><summary>सर्वज्ञानारायणः (मन्वर्थनिबन्धः)</summary>
 
 अमृतममरणहेतुरसायनसाधनं सत्वं । सुभाषितं यात्रादौ शकुनत्वेन । शौचं वृत्तम् ॥ ।  

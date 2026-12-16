@@ -99,3 +99,8 @@ property may be divided on his death, even while the mother is living; as apart 
 
 तदनुज्ञाता जीवद्पितृमातृका अपि धर्मकार्यापेक्षया भजेरन्न् इत्य् एतद् अर्थाद् आपद्यते । तथा च गौतम आह- "जीवति चेच्छति पितरि" इति । मातुर् अपि चोर्ध्वं तदीयद्रव्यविभागः पाक्षिको विज्ञेयो भगिनीभिः सह ॥ ९.१०४ ॥
 </details>
+
+<details><summary>भारुचिः (En - GPT 6.2 Sol.)</summary>
+
+By implication it follows that even while the father and mother are alive they may divide with their permission, with reference to religious work. And accordingly Gautama says, जीवति चेच्छति पितरि (when the father is alive, if he desires). And after the mother also, partition of her own property together with the sisters is to be understood as an optional arrangement.
+</details>

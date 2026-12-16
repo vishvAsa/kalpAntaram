@@ -98,6 +98,11 @@ vegetables, meat and preparations of barley-flour.’
 **पुंश्चली** व्यभिचारिणी, न दासी । दास्याः पृथक् प्रतिषेधात् "गणिकान्नं च" [म्ध् ४.२०९] इति । **शुक्तपर्युषितयोः** प्रायश्चित्तार्थं पुनर् इह ग्रहणं विशेषार्थं वा । अभोज्यप्रकरणोक्तयोर् अपि सतोः पाकः शूद्रभुक्तशिष्टः **शूद्रोच्छिष्टः** । "**उच्छिष्टम् अगुरोस् तथाऽ** इत्य् <u>अपरे</u> पठन्ति ।
 </details>
 
+<details><summary>भारुचिः (En - GPT 6.2 Sol.)</summary>
+
+A puṃścalī is an adulteress, not a female servant, because the latter is separately prohibited in “food of a courtesan” (4.209) [the identification of the latter is unusual]. Sour and stale food are mentioned here again for the sake of expiation, or for the sake of a qualification, although both have been stated in the section on inedible things. Food cooked [and] left after a Śūdra has eaten is the leavings of a Śūdra. Others read उच्छिष्टम् अगुरोस् तथा, “and the leavings of one who is not a guru.”
+</details>
+
 <details><summary>सर्वज्ञानारायणः (मन्वर्थनिबन्धः)</summary>
 
 अभिशस्तस्य दोषवत्तया शङ्कितस्य । षण्ढस्य क्लीबस्य । पुंश्चल्याः स्वपतिव्यभिचारिण्याः । शुक्तमन्मलमम्लतांकालवशाद्गतम् । पर्युषितं स्वाभाविकरसगन्धादिविपरिवर्तनकालपर्यन्तंस्थितम् । एवं च शुक्तस्य पृथक्ग्रहणंदोषातिशयप्रदर्शनार्थं निगडस्येतिवत् । तथा शूद्रस्य यदन्नंतद्भक्ष्यम् । उच्छिष्टंसर्वेषाम् ।

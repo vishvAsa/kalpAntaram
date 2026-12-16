@@ -39,3 +39,8 @@ Next follows the law relating to those penances that remove the sin of theft—(
 
 निगदव्याख्यातः श्लोकः ॥ ११.१६० ॥
 </details>
+
+<details><summary>भारुचिः (En - GPT 6.2 Sol.)</summary>
+
+The verse is explained by its very words.
+</details>

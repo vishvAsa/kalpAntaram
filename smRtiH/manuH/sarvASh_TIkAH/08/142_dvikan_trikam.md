@@ -94,3 +94,8 @@ See Comparative notes for [Verse 8.140].
 
 अयं च वर्णानुपूर्व्यात् तृतीयः कल्पः । एषां तु पूर्वः पूर्वो ज्यायान् । अन्ये ऽपि तु समाम् इति पठन्ति । समाग्रहणाद् अत्रेयं वृद्धिर् न संवत्सरात् परतः । पूर्वातः स्यात् । परतो ऽपि अल्पत्वाद् वृद्धेः । प्रयोगश् च द्विविधो भवति । गृहीत्वा चाधिम् अन्यथा च । तत्राधिग्रहणपक्षे विशेषार्थम् इदम् उच्यते — ॥ ८.१४१ ॥
 </details>
+
+<details><summary>भारुचिः (En - GPT 6.2 Sol.)</summary>
+
+This is the third alternative, according to the order of the varṇas. Of these alternatives, each preceding one is superior. Others read *samām* (a year). From the mention of the year, this interest should not be taken after a year, but before it; or even afterwards, owing to the smallness of the interest [the last interpretation is uncertain]. Lending is of two kinds: taking a pledge and otherwise. The following is stated for specifying a distinction in the case where a pledge is taken.
+</details>

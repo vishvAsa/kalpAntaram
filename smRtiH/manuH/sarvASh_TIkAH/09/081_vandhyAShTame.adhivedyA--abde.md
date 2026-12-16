@@ -70,6 +70,11 @@ See Comparative notes for [Verse 9.77].
 धर्महानौ सत्याम् । एतद् आसाम् अधिवेदननियमतो विज्ञेयम्, येन जातपुत्रस्याधिकारः श्रौतेषु । अप्रियवादिन्यास् त्व् अनित्यम् अधिवेदनम्, जातपुत्रत्वे सति तया सहाधिकृतत्वात् कर्मसु ॥ ९.८१ ॥
 </details>
 
+<details><summary>भारुचिः (En - GPT 6.2 Sol.)</summary>
+
+When dharma is impaired, this is to be understood as a restriction concerning their supersession, since one who has borne a son is eligible for the Śrauta rites. But supersession of a woman who speaks unpleasantly is not obligatory, because, when she has borne a son, he is eligible for rites together with her.
+</details>
+
 <details><summary>मानवार्यभाष्यम्</summary>
 
 पदा०-(यज्ञकर्मणि) यज्ञकर्म में (यज्ञपात्राणां) यज्ञ पात्रों ( शुद्धिः ) शुद्धि ( पाणिना, मार्जनं ) हाथ द्वारा मार्जन करना

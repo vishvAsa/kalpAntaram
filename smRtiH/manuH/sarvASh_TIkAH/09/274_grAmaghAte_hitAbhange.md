@@ -58,3 +58,8 @@ one is being forcibly carried away,—if one, on hearing the cry, does not go fo
 
 आलस्येनानभिधावन्तो निर्वास्याः, ये तु च्रोपक्षेपान् नानुधावन्ति ते चोरवधेन वध्याः ॥ ९.२७४ ॥
 </details>
+
+<details><summary>भारुचिः (En - GPT 6.2 Sol.)</summary>
+
+Those who do not hasten through laziness are to be banished. But those who do not hasten because of association with thieves are liable to the punishment of thieves.
+</details>

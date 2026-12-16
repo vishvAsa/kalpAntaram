@@ -62,6 +62,11 @@ This verse is quoted in *Nirṇayasindhu* (p. 427);—in *Smṛtitattva* (p. 278
 दशाहादीनां कल्पनामन्त इदम् उदकोपस्पर्शनादिकं वरं शौचं कर्तव्यम् ।
 </details>
 
+<details><summary>भारुचिः (En - GPT 6.2 Sol.)</summary>
+
+At the end of the alternatives of ten days and so forth, this further purification by touching water and the like should be performed.
+</details>
+
 <details><summary>सर्वज्ञानारायणः (मन्वर्थनिबन्धः)</summary>
 
 एकादशेन्हि प्रातःशुद्ध्यर्थं स्नात्वा जलस्पर्शखड्गाश्वादिस्पर्शप्रतोदरश्म्यन्यतरस्पर्श काष्ठदण्डस्पर्शैःक्रमाच्छुद्धिरित्यर्थः । कृतक्रियोतीतदशाहकृत्यकालैत्यर्थः ।

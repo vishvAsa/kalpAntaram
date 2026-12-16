@@ -70,3 +70,8 @@ See Comparative notes for [Verse 9.158].
 
 कार्यार्थो ऽयं वर्गप्रविभागः पुत्राणाम्, तच् च वक्ष्यति । सहोपदेशाद् औरसेन साम्यं मा भूत् क्षेत्रजादीनाम् इति । अत इदम् उच्यते ॥ ९.१५९–६० ॥
 </details>
+
+<details><summary>भारुचिः (En - GPT 6.2 Sol.)</summary>
+
+This division of the sons into classes is for the sake of a practical purpose, which he will state. Lest, from being taught together, equality of the field-born son and the rest with the bodily son should result, this is stated.
+</details>

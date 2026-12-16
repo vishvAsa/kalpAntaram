@@ -62,6 +62,11 @@ the first six (enumerated in Manu), one should take up both earth and water; but
 नृग्रहणम् अन्येषां वित्ततुल्यानां प्रदर्शनार्थम् ।
 </details>
 
+<details><summary>भारुचिः (En - GPT 6.2 Sol.)</summary>
+
+The mention of men is illustrative of other beings with like bodily constitution [reading uncertain].
+</details>
+
 <details><summary>सर्वज्ञानारायणः (मन्वर्थनिबन्धः)</summary>
 
 शुक्रपदं रजसोप्युपलक्षणम् । असृक्पदं पूयस्नायुमांसादेः । विट् विष्ठा । कर्णविट् कर्णमलं तदास्यमलस्यापिष्ठीवनादेरुपलक्षणम् । नखपदं केशलोमादेरपि । श्लेष्म नासामलं । दूषिका नेत्रमलं । स्वेदपदेन गात्रमलानापि ग्रहणम् ।

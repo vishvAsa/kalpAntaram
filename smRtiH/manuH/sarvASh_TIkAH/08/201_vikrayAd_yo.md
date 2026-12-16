@@ -80,3 +80,8 @@ clandestine sale is viewed in the same light as theft, according to law. The pur
 
 न्यायतस् तु क्रयः कुलसंनिधाव् उचितेन मूल्येन संभाव्याच् च पुरुषात् । एतच् च तस्यानभियोगं धनलाभश् च युक्तः । एवं बुद्धिपूर्वव्यवहारयिताय न्यायकारिणः ॥ ८.२०० ॥
 </details>
+
+<details><summary>भारुचिः (En - GPT 6.2 Sol.)</summary>
+
+A purchase according to justice is in the presence of the family, at a proper price and from a person whose possession can reasonably be believed. It is appropriate that he should not be prosecuted and should obtain the wealth. Thus it is for the person who acts deliberately in transactions and acts justly.
+</details>

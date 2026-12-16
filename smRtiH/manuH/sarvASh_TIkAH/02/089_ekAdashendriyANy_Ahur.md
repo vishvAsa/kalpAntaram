@@ -79,6 +79,11 @@ engendered.
 उक्तसङ्ख्यानां चायं स्वरूपनिर्दर्शः ।
 </details>
 
+<details><summary>भारुचिः (En - GPT 6.2 Sol.)</summary>
+
+The following is the specification of the nature of the senses whose number has been stated.
+</details>
+
 <details><summary>सर्वज्ञानारायणः (मन्वर्थनिबन्धः)</summary>
 
 नियमन्दर्शयति एकादशेति । यथावत् स्वस्वप्रकारवत्तया ।

@@ -54,6 +54,24 @@ about creation in a particular manner;—from out of the ‘Mind’ (*i.e*., the
 **मन** इति । तन् **मनः** प्रजापतिसम्बन्धि तदैव स्रष्टुम् इच्छया प्रेर्यमाणं **सृष्टिं कुरुते** ॥ १.७५ ॥
 </details>
 
+<details><summary>भारुचिः (En - GPT 6.2 Sol.)</summary>
+
+**Bhāruci's commentary on the first half**
+
+According to the interpretation referring to Hiraṇyagarbha, mind is his internal organ, which brings about the modification constituting the creation of composite bodies. According to the interpretation referring to the Supreme Self, mind is the first principle, mahat. Thus the Purāṇic authorities say:
+
+बुद्धिर् मनो ऽथ विज्ञानं विकारः प्रथमं तथा ।  
+पर्यायवाचकाः शब्दाः महतः परिकीर्तिताः ॥
+
+“Intellect, mind, consciousness and the first modification are declared to be synonymous expressions for mahat.”
+
+The mind, thus expanded in meaning, modifies the creation of mahat. It is impelled towards its own modification, ahaṃkāra. By what? By the Supreme Self's desire to create.
+
+आकाशं जायते तस्मात् तस्य शब्दं गुणं विदुः ॥ १.७५ ॥
+
+From it arises space; they know sound to be its quality.
+</details>
+
 <details><summary>सर्वज्ञानारायणः (मन्वर्थनिबन्धः)</summary>
 
 अथतस्यैवाहोरान्त्यान्तेभाविनामवान्तरसृष्टिक्रममाह तस्येति । मनोमहान्तंवर्तमानावर्तमान वस्तूपादानभूतम् ।

@@ -83,6 +83,11 @@ or in any other association, anyone falls out with his associates, they should n
 अर्थव्यवहारेषु स्वस्थवृत्तयः आत्मनो जात्यादिसादृश्येन साक्षिणः स्युः, अर्थप्रयोक्तारो ऽन्ये वार्थसंबन्धिनः । एवं च प्रदर्शनार्थत्वाद् अस्य तापसप्रव्रजितवणिक्कुशीलवगोपालकादीनां सादृश्येन साक्षिणः स्युः । तथा च ऽक्षत्रविट्शूद्रयोनयः" इति सामान्यनिर्देशो ऽयं द्रष्टव्यः । अर्थव्यवहारेभ्यस् त्व् अन्यत्र —
 </details>
 
+<details><summary>भारुचिः (En - GPT 6.2 Sol.)</summary>
+
+In monetary lawsuits, those of sound conduct, corresponding in caste and the like to the person concerned, should be witnesses, whether lenders or others connected with wealth. And since this is illustrative, ascetics, renunciants, merchants, performers, cowherds and the like should similarly have corresponding witnesses. Thus the statement “those born among Kṣatriyas, Vaiśyas and Śūdras” is to be understood as a general statement. But outside monetary litigation:
+</details>
+
 <details><summary>मानवार्यभाष्यम्</summary>
 
 पदा०-(अधार्मिके) जहां अधिकांश अधर्मी हों और (व्याधिबहुले, भृशं) जहां जल वायु आदि के विकार से वा भयङ्कर रोग उठते हों ऐसे (ग्रामे, न, वसेत्) ग्राम में न रहे (एकः, अध्वानं, न, प्रपद्येत) अकेला मार्ग में न जाये और (चिरं, पर्वते, न, वसेत्) अधिक काल तक पर्वत पर वास न करे ॥

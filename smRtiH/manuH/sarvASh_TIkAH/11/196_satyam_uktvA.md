@@ -59,6 +59,11 @@ See Comparative notes for [Verse 11.195].
 ऋज्वर्थं श्लोकद्वयम् ॥ ११.१९४–१९५ ॥
 </details>
 
+<details><summary>भारुचिः (En - GPT 6.2 Sol.)</summary>
+
+The meaning of the two verses is straightforward.
+</details>
+
 <details><summary>मानवार्यभाष्यम्</summary>
 
 यतेत) उनकी भले प्रकार परीक्षा करे (च) तथा (अरीन्, यांधयतां, अपि) शत्रुओं से युद्ध करते हुए भी उनकी (चेष्टा:, चैत्र, विजानीयात) चेष्टाओं को जाने कि इनका युद्ध करने का प्रकार कैसा है ॥

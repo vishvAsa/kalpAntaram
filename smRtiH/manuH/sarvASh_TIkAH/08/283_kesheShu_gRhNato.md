@@ -76,3 +76,8 @@ or hands,—there shall be a fine of 10 *Paṇas*; for causing pain, dragging, b
 
 एवं च सति न मारणम् एव हिंसा, किं तर्हि अनेकोपायसाध्यं च परदुःख्[ओत्पादनम्, द्वि]जातीनाम् एवान्योन्यव्यतिक्रमे धनदण्ड उच्यते, पूर्वदण्डस्य वैकल्पिकः, एतेषाम् अप्रत्ययापराधापेक्षया ॥ ८.२८२ ॥
 </details>
+
+<details><summary>भारुचिः (En - GPT 6.2 Sol.)</summary>
+
+This being so, injury is not killing alone, but the production of pain in another, which can be effected by many means. In the case of the twice-born transgressing against one another, a monetary fine is stated as an alternative to the previous punishment, with regard to their offences committed without deliberation.
+</details>

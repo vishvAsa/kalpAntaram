@@ -62,6 +62,11 @@ See Comparative notes for [Verse 11.72].
 "ब्रह्महा द्वादशाब्दानि कुटिं कृत्वा वने वसेत्" इत्य् एव[मादिना] यद् उक्तं तस्य वैकल्पिकाः केचिद् अत्रोपदिश्यन्ते धर्माः केचिद् अपूर्वा एव । **गोब्राह्मणहिते रत** अस्य चानन्तरोक्तस्य गुणविधिर् अर्थवादः ॥ ११.७७ ॥
 </details>
 
+<details><summary>भारुचिः (En - GPT 6.2 Sol.)</summary>
+
+Of what was said, “A killer of a Brahmin should dwell in the forest for twelve years having made a hut,” and the like, some alternative duties are taught here and some entirely new ones. “Devoted to the welfare of cows and Brahmins”: the immediately following injunction of a requisite is explanatory praise of this.
+</details>
+
 <details><summary>मानवार्यभाष्यम्</summary>
 
 पदा०-(तव) वह दुर्ग (आयुधसम्पन्नं, धनधान्येन, वाहनैः खड्गादि आयुधों, धनधान्य, गाड़ी आदि वाहनों (ब्राह्मणैः, शिल्पिभिः यन्त्रैः, यवसेन, उदकेन, च ) ब्राह्मण मन्त्रियों, कलों के जानने

@@ -60,6 +60,11 @@ scattered, as also the smearings and water,—should be offered as food for thos
 ऋज्वर्थास् त्रयः श्लोकाः । "**दर्भेषु विकिरञ् च यः**" इति । न च नादर्भेष्व् एव वासो देय इति गम्यते, न भूमौ । इतरथा हि दर्भग्रहणम् अर्थकरं स्यात् । एवं तावत् सपित्रोर्ध्वम् (?) । इदं चान्यत् –
 </details>
 
+<details><summary>भारुचिः (En - GPT 6.2 Sol.)</summary>
+
+The meaning of these three verses is straightforward. From the statement दर्भेषु विकिरञ् च यः, “and what he scatters upon the sacred grass,” it is understood that [the relevant offering] is to be given on the grass itself, not on the bare ground; otherwise the mention of sacred grass would have no purpose. [The concluding words concerning sapiṇḍas are damaged.] And there is the following rule:
+</details>
+
 <details><summary>राघवानन्दः (मन्वर्थचन्द्रिका)</summary>
 
 भूमिगतस्य प्रतिपत्तिमाह । उच्छेषणमिति । उच्छेषणं उच्छिष्टं अजिह्मस्याकुटिलस्येति विशेषणात् कुटिलस्य न किंचित् । दासवर्गस्य गर्भदासादिसमूहस्य पित्र्ये श्राद्धकर्मणि प्रचक्षते वदन्ति मन्वादयः ।

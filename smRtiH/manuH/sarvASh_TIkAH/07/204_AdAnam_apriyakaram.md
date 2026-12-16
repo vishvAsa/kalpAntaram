@@ -52,3 +52,8 @@ This verse is quoted in *Vīramitrodaya*, (Rājanīti, p. 410), which adds the f
 
 दानम् अदानं वा **कालयुक्तं** सुखयति । यथाकालं राज्ञा तद् अनुष्ठितं सर्वलोकसुखावहं भवति ॥ ७.२०४ ॥
 </details>
+
+<details><summary>भारुचिः (En - GPT 6.2 Sol.)</summary>
+
+Giving or withholding, when suited to the time, causes happiness. When performed by the king at the proper time, it becomes conducive to the happiness of all people.
+</details>

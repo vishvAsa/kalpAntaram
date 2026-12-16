@@ -69,6 +69,11 @@ The meaning of this verse, which Buhler attributes to Medhātithi, is one that t
 **कर्मात्मनाम्** इति । कर्माङ्गभूतानां देवानां प्राणवताम् इन्द्रादीनां यतः अप्राणा अपि यक्षादयो देवाः सन्ति, साध्यानां देवगणानां देवविशेषाणां समूहं ज्योतिष्टोमादिकं च कल्पान्तरे ऽप्य् अनुष्ठानान् नित्यं सृष्टवान् । साध्यगणस्य सूक्षमत्वात्** **पृथङ्निर्देशः ॥ १.२२ ॥
 </details>
 
+<details><summary>भारुचिः (En - GPT 6.2 Sol.)</summary>
+
+The gods whose nature is associated with ritual are the deities belonging to the constituent parts of a ritual. [The construction concerning their creator is uncertain.] These are the ones whose nature is ritual. He also created the host of the Sādhyas among living beings. The qualification “whose nature is ritual” continues to apply. The further specification indicates excellence, and accordingly the text says “subtle.” “And the sacrifice itself” means both the external and the internal sacrifice. “Eternal” means everlasting through its operation from beginningless time [reading uncertain].
+</details>
+
 <details><summary>सर्वज्ञानारायणः (मन्वर्थनिबन्धः)</summary>
 
 कर्मात्मनामिति । कर्मात्मनांदेवदेहहेतुरूपकर्मयुक्तात्मनांदेवानां ये कर्मणा देवत्वमाप्नुवन्ति तेषांकर्मदेवानांगणमसृजत् । ये तु देवसुतत्वेनाजानदेवास्तेदैवेरेव सृज्याः । तथा प्राणिनामन्येषां पितृयक्षादीनांगणं तथा साध्यानांपूर्वकल्पदेवानांगणं यज्ञंयज्ञकर्माभिमानिनंपुरुषम् ।

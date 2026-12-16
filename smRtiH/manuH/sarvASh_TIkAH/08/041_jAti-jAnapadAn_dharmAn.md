@@ -189,3 +189,8 @@ local custom, logic or the opinion of traders, the issue of the case is over-rul
 
 जातिधर्मः प्रसिद्धः । [जाति ब्राह्मणादिः, तच् च नित्य]त्वेनोच्यते, शास्त्रलक्षणत्वात् । जानपदः सामयिकः, न शास्त्रप्रमाणः, गोप्रचारोदकरक्षणादिः । श्रेणीधर्मो वणिक्कारुककुशीलवानां स्वकार्यसिद्ध्यर्थं प्रवर्ति[तः । त]म् अपि धर्मं राजा प्रतिपादयेत् । न सामयिको ऽयम् इत्य् अनास्था कर्तव्या । यदि च राजा सामायिकेष्व् अनादरं कुर्यात्, ततो व्यवस्थाभङ्गा मात्स्यन्यायः प्रवर्तते ॥ ८.४१ ॥
 </details>
+
+<details><summary>भारुचिः (En - GPT 6.2 Sol.)</summary>
+
+The dharma of caste is well known. Caste means the Brāhmaṇa and the others; its dharma is stated to be permanent because it is characterized by the treatise. The dharma of a district arises from agreement, not from the authority of the treatise: the protection of pasture for cattle, water and the like. The dharma of guilds is instituted by merchants, artisans and performers for the accomplishment of their respective affairs. The king should establish that dharma also. It must not be disregarded on the ground that it is a matter of agreement. If the king were to disregard matters established by agreement, then through the breakdown of order the law of the fishes would prevail.
+</details>

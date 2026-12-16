@@ -49,3 +49,8 @@ See Comparative notes for [Verse 9.192].
 
 ऊढानाम् अनूढानां चेति कृतविचारम् एतत् । **प्रीतिपूर्वकम्** इति वचनान् न नियतं दानम् इदं विज्ञायते ॥ ९.१९३ ॥
 </details>
+
+<details><summary>भारुचिः (En - GPT 6.2 Sol.)</summary>
+
+The examination concerning married and unmarried women has already been made. From the expression “out of affection,” this giving is understood as not obligatory.
+</details>

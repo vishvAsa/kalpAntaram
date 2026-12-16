@@ -71,6 +71,11 @@ Regions, the King shall enter the splendid Court and carry on the work of protec
 धर्मार्थम् आसनं **धर्मासनम्** । तत्रोपविश्य संवीताङ्ग इत्य् अनुवादात् विनीतवेषाभरणत्वस्यापूर्वगुणसंबन्धेन । **समाहितो** व्यवहारदर्शने । **प्रणम्य लोकपालेभ्यः** सभालेख्यस्थेभ्यः स्वस्थानेभ्यो वा वाङ्मनसाभ्यां **कार्यदर्शनम् आरभेत्** । व्यवहारदिदृक्षोर् दृष्टार्थो ऽयं विधिर् निर्देशो नृपतेः, अदृष्टार्थो वा शास्त्रस्यार्थवत्त्वाय ॥ ८.२३ ॥
 </details>
 
+<details><summary>भारुचिः (En - GPT 6.2 Sol.)</summary>
+
+A seat intended for dharma is the seat of dharma. Having sat upon it, “with his limbs covered” reiterates the wearing of modest dress and ornaments, with the addition of a new qualification. He is to be composed in the examination of litigation. Having bowed, in speech and mind, to the guardians of the worlds depicted in the assembly, or present in their own places, he should begin to examine cases. This prescription is an instruction for the king who wishes to examine litigation, having a visible purpose, or an unseen purpose, so that the treatise may have meaning.
+</details>
+
 <details><summary>मानवार्यभाष्यम्</summary>
 
 पदा०-( यज्ञशास्त्रविदः, एके, जनाः ) यज्ञों की शिक्षा के तत्त्व को जानने वाले कोई २ महात्मा जन (एतान्, महायज्ञान्) इन पञ्च महायज्ञों को (अनीहमानाः) शरीर द्वारा न करते हुए (सततं, इन्द्रियेषु, एव, जुह्वति) इन्द्रियों में ही निरन्तर होम करते हैं ॥

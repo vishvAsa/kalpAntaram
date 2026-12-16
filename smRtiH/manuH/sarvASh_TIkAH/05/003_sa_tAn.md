@@ -30,6 +30,11 @@ title = "003 स तान्"
 आदरोपदेशार्हम् अस्य प्रतिवचनं मन्यमानः प्रश्नस्य तान् ऋषीन् अभिमुखीकृत्यैवम् आदरेणेदं प्रतिज्ञावचनम् आह ।
 </details>
 
+<details><summary>भारुचिः (En - GPT 6.2 Sol.)</summary>
+
+Considering the reply to this question worthy of careful exposition, he directs the attention of the seers to himself and makes this declaration with due care.
+</details>
+
 <details><summary>राघवानन्दः (मन्वर्थचन्द्रिका)</summary>
 
 तत्रापि चतुरःप्रकारानाह सतानिति द्वाभ्यां । जिघांसति नरकाप्यै ।

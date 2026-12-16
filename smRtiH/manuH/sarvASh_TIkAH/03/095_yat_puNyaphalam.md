@@ -65,6 +65,11 @@ highest reward: by worshipping him, he attains heaven; neither by Vedic Study, n
 श्लोकद्वयम् ऋज्वर्थम् \
 </details>
 
+<details><summary>भारुचिः (En - GPT 6.2 Sol.)</summary>
+
+The meaning of the two verses is straightforward.
+</details>
+
 <details><summary>सर्वज्ञानारायणः (मन्वर्थनिबन्धः)</summary>
 
 पूण्यरूपफलंपुण्यफलम् ।

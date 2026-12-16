@@ -51,3 +51,8 @@ See Comparative notes for [Verse 11.31].
 
 **द्विजोत्तम**ग्रहणं चात्र दृष्टान्तर्थं विज्ञेयम्, उक्तत्वाद् अस्येति । एवं च ब्राह्मण[प्र]करण एव स्थित्वेदम् उच्यते ॥ ११.३३ ॥
 </details>
+
+<details><summary>भारुचिः (En - GPT 6.2 Sol.)</summary>
+
+And the mention here of the foremost twice-born man is to be understood as for an illustration, since his case has been stated. Thus remaining in the very context of the Brahmin this is stated.
+</details>

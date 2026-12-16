@@ -68,3 +68,8 @@ See Comparative notes for [Verse 8.79](http://www.wisdomlib.org/hinduism/book/ma
 देवास् ते इत्य् उच्यन्ते —
 अन्तरपूरुषः स्वक्षेत्रज्ञो ऽन्तर्यामी परमात्मा । एवं च न रहस्य् अपि पापं वर्तयेद् न को ऽपि । यतश् चैतद् एवम् । अतस् तेषां नियम उच्यते
 </details>
+
+<details><summary>भारुचिः (En - GPT 6.2 Sol.)</summary>
+
+The inner person is one's own knower of the field, the Supreme Self who controls from within. Thus no one should practise evil even in secret. And since this is so, the rule for those witnesses is stated:
+</details>

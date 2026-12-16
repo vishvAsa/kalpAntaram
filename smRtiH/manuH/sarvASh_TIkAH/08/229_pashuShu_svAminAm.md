@@ -62,3 +62,8 @@ robbers and tigers, and from caverns or pits; let him try his best to protect th
 
 उपन्यासार्थश्लोकः ॥ ८.२२८ ॥
 </details>
+
+<details><summary>भारुचिः (En - GPT 6.2 Sol.)</summary>
+
+An introductory verse.
+</details>

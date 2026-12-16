@@ -45,3 +45,8 @@ This verse is quoted in *Vivādaratnākara* (p. 588), which notes that the term 
 
 या पुनर्भूः सापत्या सधना च परस्मिन् पुरुषे पुनर् भवति तत्रायं विभागः । इदं च पुनर्भूपुत्रस्यांशहरत्वे दर्शनम् ॥ ९.१९१ ॥
 </details>
+
+<details><summary>भारुचिः (En - GPT 6.2 Sol.)</summary>
+
+When a remarried woman possessing offspring and wealth becomes a wife again to another man, this is the partition in that case. And this is an indication of the son of a remarried woman taking a share.
+</details>

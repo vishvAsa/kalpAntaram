@@ -50,6 +50,11 @@ jāyate*.’\]
 एतद् अपि तादृग् एव यतस् तथैव व्याख्येयम् अत्र प्रतिषेधाभावादिनार्थवादे विप्रतिषेध उत्प्रेक्ष्यः । साहचर्याद् एतयोः पूर्वं स्नानम् उक्तम् । "मैत्रं प्रसाधनं स्नानम्" (म्ध् ४.१५२) इत्य् अत्र श्लोके यतस् तत्साधननियमार्थम् अधुना चारभ्यते ।
 </details>
 
+<details><summary>भारुचिः (En - GPT 6.2 Sol.)</summary>
+
+This too is of just that kind, hence is to be explained in the same manner. Here one should not imagine contradiction in an explanatory statement on account of the absence of a prohibition and the like [uncertain construction]. Through their association, bathing was previously mentioned in the verse मैत्रं प्रसाधनं स्नानम्, “the act relating to Mitra, the toilet, and bathing” (4.152); hence now a rule concerning its means is undertaken.
+</details>
+
 <details><summary>सर्वज्ञानारायणः (मन्वर्थनिबन्धः)</summary>
 
 अलिङ्गी तत्तदीक्षितस्नातकादिलिङ्गानर्हः । वृत्तिंप्रतिग्रहादिना धनोत्पत्तिम् ।

@@ -59,6 +59,11 @@ The frequent repetition of the term ‘*ṛtu*’ season,’ is due to the exige
 **यथर्तुलिङ्गानि** चूतमञ्जर्यादि(दी)नि । ऋतवो वसन्तादयः । स्वयम् एव परिवर्तमानाः क्रमेण **स्वानि स्वान्य् अभिपद्यन्ते** कर्तुं चूतमञ्जर्यादीनि लिङ्गानि कार्याणीत्य् अर्थः । एवं तत्र तत्र प्राणि(नि)कायेभ्यः उत्पद्यमानाः कर्मवशात् प्राणिनो ऽपि हिंस्राहिम्स्रादि कार्यकारणभूतान् स्वयम् एव प्रतिपद्यत इति तत्त्वसृष्ट्युपसंहारानन्तरम् इदानीम् अनेकप्रयोजनात्मा सृष्टिं प्रदर्शयिष्यन्न् इमां वर्णसृष्टिं तावद् आह – उत्तरार्थम् ।
 </details>
 
+<details><summary>भारुचिः (En - GPT 6.2 Sol.)</summary>
+
+“As the signs of the seasons”: the blossoming of the mango and the like. “The seasons”: spring and the other seasons. As they themselves return successively, they undertake the production of their own respective signs, such as the blossoms of the mango; that is the meaning. In the same way, living beings born in this or that class of beings by force of karma themselves acquire such characteristics as being injurious or non-injurious, which are causes of their activities. Thus, after concluding the creation of the principles, the text, about to show creation having various purposes, first states the creation of the varṇas, for the sake of what follows.
+</details>
+
 <details><summary>सर्वज्ञानारायणः (मन्वर्थनिबन्धः)</summary>
 
 यथर्त्विति । ऋतुलिङ्गानि चूतकुसुमादीनि ऋतोः पूर्वतोः पर्ययेऽपगमे स्वयमनादिष्टाएव कर्माणि हिंसादीनि ।

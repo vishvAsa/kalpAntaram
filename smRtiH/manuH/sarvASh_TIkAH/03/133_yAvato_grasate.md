@@ -125,6 +125,11 @@ learning,—if they be of base conduct and addicted to wicked deeds,—they are 
 ग्रासयितुर् अत्रापराधो न ग्रसतः । तस्य श्राद्धदानोपदेशशास्त्राधिकारात् । एवं **[१३४]** च सति "**यावतो ग्रसते पिण्डांश् श्राद्धकर्मणि पिण्डदः । हव्यकव्येष्व् अमन्त्रवित्**" । एवम् एवम् इदं वाक्यसामर्थ्याद् द्रष्टव्यम् । अथ वा ग्रसितुर् अमन्त्रो विज्ञेयो ऽपराधः । रङ्कुशः (क्लेशः?) कीदृशः पुनर् ग्रासयितुः इत्य् एवम् । परम् एता (एते?) ।
 </details>
 
+<details><summary>भारुचिः (En - GPT 6.2 Sol.)</summary>
+
+Here the fault is that of the person who causes the man to swallow, not of the one swallowing, because it is the former who is eligible for the śāstra teaching the gift at a śrāddha. Thus it is to be understood from the force of the sentence as though the text said, “As many morsels as the giver of the piṇḍas causes [a Brāhmaṇa] ignorant of mantras to swallow at the śrāddha.” Alternatively, the fault of the person swallowing should be understood to be his lack of knowledge of mantras, and [the following damaged expression raises the question of what suffering is incurred by the one who causes him to swallow]. Further, the following:
+</details>
+
 <details><summary>सर्वज्ञानारायणः (मन्वर्थनिबन्धः)</summary>
 
 एतेनामन्त्रज्ञस्य भोक्तुरपि प्रत्यवायितोक्ता । ऋष्टिः खड्गः अयोगुडोलोहगुडकः ।

@@ -69,6 +69,11 @@ See Comparative notes for [Verse 11.126].
 संभवद्वित्तस्येदं पूर्ववद् वैकल्पिकम् । द्विजोत्तमग्रहणं चेतरवर्णनिदर्शनार्थम्, नावधारणार्थम् ॥ ११.१२८ ॥
 </details>
 
+<details><summary>भारुचिः (En - GPT 6.2 Sol.)</summary>
+
+This is an alternative for one having wealth, as previously. And the mention of the foremost twice-born man is for illustrating the other varṇas, not for exclusion.
+</details>
+
 <details><summary>मानवार्यभाष्यम्</summary>
 
 पदा०-(क्रयविक्रयं, अध्वानं) बेचना, मोल लेना, मार्ग के व्यय (भक्तं, सपरिव्ययं) भोजनादि का व्यय (च) और

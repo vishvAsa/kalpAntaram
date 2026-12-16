@@ -139,3 +139,8 @@ recognises all creatures in the Self, who pondering thereon, does not become bew
 
 यथोक्तेन श्रुत्युक्तेनात्मयाजित्वेनापवर्गाय कल्पते । स्वतन्त्रः संसारे भवति न कर्मक्लेशवासगः । एतच् च प्रसंख्यानं रागद्वेषग्रहणार्थवियुक्तम् अपवर्गाय स्यात् । संयमस्तुत्यर्थो वायं श्लोकः । आत्मज्ञानम् तु पूर्वत्र संस्कृतम् एव । उभयार्थो वा संभवाद् उभयत्र ॥ १२.९१ ॥
 </details>
+
+<details><summary>भारुचिः (En - GPT 6.2 Sol.)</summary>
+
+“Seeing equally”: seeing the Supreme Self as equally present, or seeing all beings as like oneself; this is the meaning. “Sacrificer to the self”: one abiding in action tending toward cessation, possessing the highest restraint, through this meditative discernment. He states its fruit: being thus disciplined, he attains self-sovereignty. Through the sacrifice to the self as described and stated by Śruti, he becomes fitted for liberation. He becomes independent in transmigration, not subject to action and affliction. And this meditation, free from the appropriation of attachment and aversion [reading uncertain], is for liberation. Or this verse is intended to praise restraint, since knowledge of the self has already been established earlier. Or, since both are possible, it has both purposes in both cases.
+</details>

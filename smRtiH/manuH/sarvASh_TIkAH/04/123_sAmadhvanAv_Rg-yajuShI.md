@@ -73,6 +73,11 @@ shall not be read while there is sound of Sāma-singing; or when there is very h
 कदाचिद् अप्य् अनध्यायापेषुर् विद्वान् नैव च "वर्जयेन् नित्यम्" (म्ध् ४.१२७) इत्य् एवमादि । **आरण्यकं** चैकाकिनाप्य् **अधीत्या**नारब्धवेदाध्यय्नो ऽप्य् अत्र कद(?) कारणाभासम् अर्थवादम् आह ।
 </details>
 
+<details><summary>भारुचिः (En - GPT 6.2 Sol.)</summary>
+
+The learned man who observes the occasions of suspension of study [should do so] never [at such times], as in “he should always avoid” (4.127) and the like. And having studied an Āraṇyaka even alone, even one who has not commenced Vedic study [should desist; the sentence is corrupt]. Here he states an explanatory passage in the form of a reason.
+</details>
+
 <details><summary>सर्वज्ञानारायणः (मन्वर्थनिबन्धः)</summary>
 
 सामध्वनौ श्रूयमाणे । वेदस्यान्तंषडाक्यमधीत्य सर्ववेदानध्यायः आरण्यकमरण्येऽध्येतव्यं वेदभागमधीत्यायतोऽन्यत्राध्येतव्येऽनध्यायः ।

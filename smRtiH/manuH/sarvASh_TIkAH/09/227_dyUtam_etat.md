@@ -43,3 +43,8 @@ gambling, which incites anger and greed.’
 
 युधिष्ठिरादयो ऽपरकालाः । देवासुरदृष्टं तु द्यूतं चिरवृत्तत्वाद् अत्रोदाह्रियते "ते देवाः एकतः" इति श्रुतेः । एवं चायं द्यूतनिन्दार्थवादो विज्ञेयः । यतश् चैतद् एवम् अतः ॥ ९.२२७ ॥
 </details>
+
+<details><summary>भारुचिः (En - GPT 6.2 Sol.)</summary>
+
+Yudhiṣṭhira and the others are of a later time. But the gambling seen in the case of gods and Asuras is here cited because of its antiquity, owing to the Śruti, ते देवाः एकतः (those gods on one side). Thus this is to be understood as a condemnatory explanatory statement concerning gambling. And since this is so—
+</details>

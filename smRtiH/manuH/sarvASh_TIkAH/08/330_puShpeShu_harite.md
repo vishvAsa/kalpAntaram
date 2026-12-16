@@ -91,3 +91,8 @@ See Comparative notes for [Verse 8.326-329].
 
 [हरित इत्य्] अपक्वं च धान्यानां राश्यपेक्षम् ॥ ८.३२९ ॥
 </details>
+
+<details><summary>भारुचिः (En - GPT 6.2 Sol.)</summary>
+
+“Green” means unripe; the expression refers to the quantity of grain. [Partly restored in the transcript.]
+</details>

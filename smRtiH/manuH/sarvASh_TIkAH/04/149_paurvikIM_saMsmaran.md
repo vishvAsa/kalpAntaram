@@ -58,6 +58,11 @@ This verse is quoted in *Aparārka* (p. 229);—and in *Vīramitrodaya* (Āhnika
 वेदाभ्यासस्य् पुनर्वचनं स्तुत्यर्थम् ।
 </details>
 
+<details><summary>भारुचिः (En - GPT 6.2 Sol.)</summary>
+
+The repetition of the statement concerning Vedic repetition is for the sake of praise.
+</details>
+
 <details><summary>सर्वज्ञानारायणः (मन्वर्थनिबन्धः)</summary>
 
 अजस्रंसर्वदा ब्रह्मणोवेदस्याभ्यासेन आनन्त्यमनन्तकालस्थायि ।

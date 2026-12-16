@@ -113,6 +113,11 @@ purified by water; metal things are cleansed by washing with water and scrubbing
 एवं पूर्वविधिं सलेपानां तैजसानाम् अन्यतमं च न्यस्तै (?) सविषयोर् लोह(?)काञ्चनराजतयोर् निर्लेपयोर् अद्भिर् एव । पूर्वश्लोके च शङ्क्यस्याप्रकृतत्वाद् इहाब्जग्रहणे तस्य पूर्वविधिर् यः पूर्वभव(?)मणिर् यस् तस्यायम् एवार्थवादः एवं मणेर् (?) अब्जस्य पूर्वश्लोके ऽब्जानब्जमणिविषयत्वाद् अस्यार्थवादः ।
 </details>
 
+<details><summary>भारुचिः (En - GPT 6.2 Sol.)</summary>
+
+Thus the previous rule is for metal articles with adhering matter, employing one of the alternatives. For gold and silver without adhering matter, water alone is employed [part of the sentence is uncertain]. Since the conch, which was not expressly mentioned in the preceding verse, is here included by the expression “born of water,” the previous rule concerns it under the heading of gems [uncertain reading]. For an article born of water that is a gem, this is an explanatory statement, because the preceding verse concerns gems both born of water and otherwise [the sentence is corrupt].
+</details>
+
 <details><summary>सर्वज्ञानारायणः (मन्वर्थनिबन्धः)</summary>
 
 निर्लेप शुष्कविष्ठादिस्पृष्टं उच्छिष्टनरादिस्पृष्टंच । अब्जंशङ्खादि । अश्ममयपदेन मणीनामपि ग्रहणम् । अनुपस्कृतमनुत्कीर्णकाञ्चनाब्जादि । उत्कीर्णे रेखान्तर्मलावस्थानसंभवादधिकंशौचम् । रजतपदं ताम्रा दिब्यवच्छेदार्थम् ।

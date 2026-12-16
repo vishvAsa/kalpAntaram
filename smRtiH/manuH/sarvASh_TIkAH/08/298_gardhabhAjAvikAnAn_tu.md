@@ -62,3 +62,8 @@ See Comparative notes for [Verse 8.295].
 
 **माषिक**ग्रहणेन चात्र द्रव्यग्रहणं पुरुषशक्त्यपराधानुबन्धसामर्थ्याद् विज्ञेयम् । विशेषतः सपरिग्रहप्राणिहिंसाविषयश् चायं दण्ड उच्यमानो यानोपघाताद् अन्यत्रापि कार्यसामान्याद् विज्ञायते ॥ ८.२९७ ॥
 </details>
+
+<details><summary>भारुचिः (En - GPT 6.2 Sol.)</summary>
+
+And by the mention of māṣas here the kind of substance is understood through the implication of the person's capacity, offence and its cause. This penalty, stated with particular reference to injuring living beings that belong to an owner, is to be understood as applicable even outside injury by a vehicle, owing to the common nature of the purpose.
+</details>

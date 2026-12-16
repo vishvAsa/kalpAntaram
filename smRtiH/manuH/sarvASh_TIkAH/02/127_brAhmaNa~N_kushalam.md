@@ -70,6 +70,11 @@ salutation has been returned;—in *Saṃskāramayūkha* (p. 47);—and in
 कथं पुनर् एतद् गम्यते अभिवादननियमो ऽयं नाभिवादयितुर् इति । प्रत्यभिवादप्रकरणोपदेशसामर्थ्याद् अयं तदभिव्याहारः प्रतीयते । अभिवादननियमश् चायम् । अन्यथा हि पौनरुक्त्याद् अवचनीयम् एतत् स्यात् (?) नियमाभावाच् च शास्त्रं [अप्रमाणम्?] प्रसज्येत । समागम्येति सर्वशेषः । अथ वा श्रेयःसु पूर्वो विधिः समानेषु त्व् अयम् उच्यते "**ब्राह्मणं कुशलं पृच्छेत्**" इत्येवमादि । **समागम्येति** च लिङ्गाद् अयम् अर्थः प्रतीयते । सम्भाषणनियमप्रसङ्गाद् इदम् अन्यत् उच्यते ।
 </details>
 
+<details><summary>भारुचिः (En - GPT 6.2 Sol.)</summary>
+
+How is it understood that this is a rule for the person returning the salutation, and not for the person who salutes? From the force of its prescription in the section on returning salutations, its connection with that is understood. This is a restrictive rule of salutation. Otherwise, because of repetition, it would be something that need not be said, and because of the absence of a restriction the scripture would become [without authority?]. “On meeting” applies to all. Alternatively, the preceding injunction concerns superiors, whereas this one, “One should inquire of a Brāhmaṇa about his welfare,” and so on, concerns equals. The meaning is indicated by the words “on meeting.” On the occasion of discussing rules of conversation, the following further rule is stated.
+</details>
+
 <details><summary>राघवानन्दः (मन्वर्थचन्द्रिका)</summary>
 
 तत्रैव प्रासङ्गिकंमश्रप्रकारमाह ब्राह्मणमिति । ब्राह्मणादिदर्शनादौ किंचिद्वक्तव्यमिति प्राप्तंतन्नियमादष्टार्थशब्दविशेषोच्चारणमर्थपौनरुक्त्येपि ।

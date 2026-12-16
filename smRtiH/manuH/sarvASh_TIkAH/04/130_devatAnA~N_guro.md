@@ -74,6 +74,11 @@ shadow of a deity, the twice-born, the teacher, the wise man, the accomplished s
 अमूर्तत्वाद् देवतानां तत्प्रकृतये दृढं ते ऽनेनैव दर्शनेन च्छत(?)प्रकृतीः शिष्टाः पूजयति बभ्रुर् इति यतः सोमस्य कर्माङ्गभूतस्येयम् आख्या तदाप्य् अयं बभ्रुशब्दो न श्रूयते । कपिला वा गौर् बभ्रुशब्देनोच्यते । "सा बभुं लिङ्गाक्षी" इति श्रुतेः । ब्रह्मचारिणम् अपरे बभ्रुशब्दार्थम् आहुः । कपिलशिरोरुहत्वाद् इति कामत इति च । अकामतः प्रायश्चित्तनिवृत्त्यर्थम् इदं वचनं सामर्थात् गम्यते ।
 </details>
 
+<details><summary>भारुचिः (En - GPT 6.2 Sol.)</summary>
+
+Because the deities have no material form [the rule concerns their representations; the text is damaged]; by this very view the cultivated honor their representations. As for babhru, it is an appellation of Soma as an accessory of a sacrifice; even then this word babhru is not heard [in the relevant text]. Or a tawny cow is denoted by babhru, from the revelation सा बभुं लिङ्गाक्षी [very corrupt citation, concerning a tawny cow]. Others say that the word babhru means a Vedic student, because the hair of his head is tawny. “Intentionally”: this statement is understood by implication to exclude expiation when the act is unintentional.
+</details>
+
 <details><summary>सर्वज्ञानारायणः (मन्वर्थनिबन्धः)</summary>
 
 देवतानां देवतार्चानाम् । बभ्रोः कपिलस्य प्राणिनश्छायाम् । दीक्षितस्य दीक्षाकाले ।

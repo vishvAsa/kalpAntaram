@@ -97,6 +97,11 @@ See Comparative notes for [Verse 3.184].
 **त्रिणाचिकेतम्** अध्ययनं व्रतं साहचर्यात् तच् चानूच्यते । ब्राह्मणः **[१४५]** **पञ्चाग्निर्** बहुव्रीहिणोक्तः । सव्यापसव्यार्थाभ्यां सहते तया वानप्रस्थस्य [१ अक्ष् उन्च्लेअर्] प्राप्तिः "शीर्षे पञ्चतपास् तु स्यात्" इत्य् अनेन **त्रिसुपर्ण**बह्वृचव्रतं तत्साहचर्यात् तद्वानूच्यत इत्य् उक्तम् । अपरस् तु तद्धितपाठत्वात् (?) सौपर्णस् तत्र भवत्वाद् उच्यते । एतेषाम् अल्पाध्ययनानाम् अपि त्रिणाचिकेतादिभिः कारणैर् इह प्राप्तिर् अस्यारम्भासामर्थात् **षडङ्गम्** इदम् । सम्पूर्णाधयनो ऽपि **ब्रह्मदेयानुसन्तान**दः ब्राह्मविवाहोत्पन्नः । ज्येष्ठसाम तच्छन्दोगानां तद् अस्यास्तीति **ज्येष्ठसामिकः** । अपरे तु **ज्येष्ठसामग** इति पठन्ति । तेषाम् अपि व्युत्पत्तिर् गुणतो वचनीया ।
 </details>
 
+<details><summary>भारुचिः (En - GPT 6.2 Sol.)</summary>
+
+The Triṇāciketa denotes both study and the vow associated with it; it is recalled here. “One with five fires” is a possessive compound referring to the Brāhmaṇa. [The passage concerning the right and left orientations is damaged.] The forest-dweller also comes within its scope by the statement शीर्षे पञ्चतपास् तु स्यात्, “He should practise the austerity of five fires, with one above his head.” The Trisuparṇa denotes the vow of the Bahvṛca through association, as has been stated. Another interpreter derives sauparṇa from a secondary suffix, referring to one associated with it. From the force of introducing this passage, even persons whose study is small may qualify through such causes as the Triṇāciketa. The six limbs are meant here. The man whose study is complete also qualifies. A descendant of a Brahma gift is one born of a Brāhma marriage. The Jyeṣṭhasāman belongs to the Chandogas; one who possesses it is a jyeṣṭhasāmika. Others read jyeṣṭhasāmaga, and their derivation also should be explained according to its quality.
+</details>
+
 <details><summary>नन्दनः (नन्दिनी)</summary>
 
 उशन्ह वै वाजश्रवसः सर्ववेदसन्ददावित्यादिभिस्त्रिभिरनुवाकैर्विहितानांनाचिकेतःसंज्ञानामग्नीनांचेता वेदिता वा त्रिणाचिकेतः । पञ्चाग्निर्गार्हपत्याद्यग्नित्रयस्य सभ्यावसथ्ययोश्चाधाता । ब्रह्ममेतुमामित्यादयस्त्रयोऽनुवाकाः प्रत्येकंत्रिसुपर्णसंज्ञाः तांस्त्रीनेकंवा योऽधीते सत्रिसुपर्णः । ब्रह्मदेयात्मसन्तानोब्रह्मविवाहोढायाःसुतः । ज्येष्ठसामेतितालवकाराणांप्रसिद्धिः । उदुत्यंचित्रमित्येतयोर्गीतं तद्गायी ज्येष्ठसामगः ।

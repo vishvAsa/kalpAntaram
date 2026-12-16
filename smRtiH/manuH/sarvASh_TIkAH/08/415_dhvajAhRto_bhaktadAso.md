@@ -147,3 +147,8 @@ See Comparative notes for [Verse 8.410].
 
 **ध्वजाहृतो** युद्धनिर्जितः । **भक्तदास** उदरप्रविष्टः । **गृहजो** दासीपुत्रः । **कृईतदत्त्रिमौ** प्रसिद्धौ । **पैत्रिको** दासीपुत्रः पितृपर्यायागतः । दण्डदासस् त्व् अविद्यमानधनो दण्डितः दण्डेनात्मानं प्रवेशयति । एताः सप्त **दासयोनयः** । आसाम् मध्ये अन्यतमयाप्य् उपेतो दासाख्यं लभते । यस् तु विद्यमानविभवः शूद्रः स्वशक्त्या जीवति नासौ परमार्थतो दासो वेदितव्यः । इतरथास्यानर्थक्यम् अस्य दासयोन्यर्थस्य श्लोकस्य स्यात् ॥ ८.४१३ ॥
 </details>
+
+<details><summary>भारुचिः (En - GPT 6.2 Sol.)</summary>
+
+One captured under a banner is one conquered in battle. A slave for food is one who enters service for the sake of his belly. One born in the house is the son of a female slave. The purchased and given slaves are well known. The inherited slave is the son of a female slave who has come down in succession from the father. The slave for a fine is one without wealth who, being fined, places himself in service in consequence of the fine. These are the seven origins of slavery. One who is connected with any one of these acquires the designation of slave. But a Śūdra who possesses resources and lives by his own ability is not to be understood to be a slave in the primary sense. Otherwise this verse concerning the origins of slavery would be purposeless.
+</details>

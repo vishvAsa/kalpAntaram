@@ -89,3 +89,8 @@ others, he should he made to pay 3 *Paṇas*; and 10 *Paṇas*, if he sells or l
 
 प्रतीतार्थः श्लोकः ॥ ८.३९४ ॥
 </details>
+
+<details><summary>भारुचिः (En - GPT 6.2 Sol.)</summary>
+
+The meaning of the verse is evident.
+</details>

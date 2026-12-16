@@ -48,3 +48,8 @@ obtains undesirable results; hence one should avoid such acts and should take to
 
 सप्तभिः श्लोकैर् अनिष्टफलं दर्शयति । सात्त्विकेन राजसेन तामसेन वा भावेन यद् यत् कर्म निषेवते, सात्त्विकं राजसं तामसं वा तेन तेन **शरीरेण** तत् सदृशेनेत्य् अर्थः । सत्त्वबहुलेन रजो बहुलेन तमोबहुलेन वा **तत् तत् फलम् उपाश्नुते**, सात्त्विकं राजसं तामसं वाश्नुते । यतश् चैतद् एवं रजस् तमो बहुलात् कर्मणो ऽकुषलसंकल्पहेतोर् अनिष्टफलप्राप्तिः । अतस् तत्परिवर्जनेन कुशलसंकल्पकर्मणा भवितव्यम् ॥ १२.७५–८१ ॥
 </details>
+
+<details><summary>भारुचिः (En - GPT 6.2 Sol.)</summary>
+
+In seven verses he shows the undesirable fruit. Whatever action one performs with a disposition characterised by sattva, rajas or tamas, that is, an action characterised by sattva, rajas or tamas, with the respective body—meaning one resembling that disposition, abounding in sattva, rajas or tamas—one experiences its respective fruit, characterised by sattva, rajas or tamas. Thus, because an action abounding in rajas and tamas and having an evil intention as its cause results in an undesirable fruit, one must avoid that action and perform acts having a good intention.
+</details>

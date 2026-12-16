@@ -47,6 +47,13 @@ The copulative compounds in the singular are in accordance with Pāṇini’s Su
 उक्तप्रयोजनैषा सृष्टिः ।
 </details>
 
+<details><summary>भारुचिः (En - GPT 6.2 Sol.)</summary>
+
+**Bhāruci's commentary on 1.39–40**
+
+The purpose of this creation has already been stated.
+</details>
+
 <details><summary>सर्वज्ञानारायणः (मन्वर्थनिबन्धः)</summary>
 
 कृमीति । कृमयोमलादिसंभवाःक्षुद्रजन्तवः । कीटाद्योनिजाःपिपीलिकादयः । मत्कुणौद्दंशः । स्थावरंवृक्षादि ।

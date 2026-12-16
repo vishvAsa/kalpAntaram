@@ -22,3 +22,8 @@ title = "016 आयोगवश् च"
 
 यथा च शूद्राद् एते त्रयास् त्रिषु, एवम्-
 </details>
+
+<details><summary>भारुचिः (En - GPT 6.2 Sol.)</summary>
+
+As these three are born from a Śūdra in the three, so also—
+</details>

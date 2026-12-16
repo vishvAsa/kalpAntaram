@@ -64,3 +64,8 @@ See Comparative notes for [Verse 11.6].
 
 एवं च सति काम्यसोमापेक्षो ऽयं सामर्थ्याद् उपदेशो द्रष्टव्यः । नित्यस्य हि सोमस्य भृत्योपरोधेनापि करणम् इष्यते, नित्यत्वाद् एव । तथा च सत्य् अत्र तदैव दाननियमो युज्यते, यथोक्तो यक्ष्यमाणाय देयम् इति । इदं सोमग्रहणं सर्वकाम्यकर्मप्रदर्शनार्थम्, कारणस्य [स]मानत्वात् ॥ ११.६ ॥
 </details>
+
+<details><summary>भारुचिः (En - GPT 6.2 Sol.)</summary>
+
+Thus this teaching is by implication to be regarded as concerning a Soma sacrifice prompted by desire. For the performance of the obligatory Soma sacrifice is intended even with distress to dependants, because of its obligatory nature. Thus only in that case is the restriction of giving appropriate, as stated, “a gift should be given to one about to sacrifice.” The mention of Soma is for showing all rites prompted by desire, owing to the sameness of the reason.
+</details>

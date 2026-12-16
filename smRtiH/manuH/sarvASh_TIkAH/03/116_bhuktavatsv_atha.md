@@ -74,6 +74,11 @@ rest.’
 स्वे गर्भदासादयः । भृत्यवेतनिनः चोद्यन्ते । कस्य पुनर् हेतोः । गृहस्थस्य इयान् आत्मसंयमोपदेशो महता प्रकरणेन क्रियत इत्य् उच्यते । कथम् । नायम् एवात्मसंयमज्ञः प्रयत्नेन ।
 </details>
 
+<details><summary>भारुचिः (En - GPT 6.2 Sol.)</summary>
+
+“His own people” are those born in his household, such as slaves by birth; dependants are those receiving wages [the following word codyante is uncertain]. For what reason is so great an instruction in the self-restraint of the householder given by means of an extensive section? It is stated: how? [The next words are damaged, referring to knowledge of self-restraint and effort.]
+</details>
+
 <details><summary>सर्वज्ञानारायणः (मन्वर्थनिबन्धः)</summary>
 
 विप्रेष्वतिथिषु । स्वेषु ज्ञात्यादिषु स्वसंबन्धिषु । भृत्येषु पोष्येषु ।

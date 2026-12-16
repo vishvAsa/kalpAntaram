@@ -47,3 +47,8 @@ This verse is quoted in *Vivādaratnākara* (p. 421).
 
 विहितस्य स्त्रीपुंधर्मस्यानेकप्रकारस्यास्मिन् प्रकरणे तदनुष्ठानादरार्थम् इदम् उक्तानुकीर्तनम् ॥ ९.१०२ ॥
 </details>
+
+<details><summary>भारुचिः (En - GPT 6.2 Sol.)</summary>
+
+This is a repetition of what was stated, for the sake of diligence in carrying out the dharma of women and men prescribed in many forms in this section.
+</details>

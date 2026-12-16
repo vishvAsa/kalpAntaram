@@ -81,3 +81,8 @@ See Comparative notes for [Verse 11.234].
 
 काम्यकर्मसाध्यत्वात् तद् अनुष्ठातॄणाम् । अतश् चैतन् न्याय्यं कर्तुम् । इदं चापरं पश्य तपसो महाभाग्यम् ॥ ११.२४० ॥
 </details>
+
+<details><summary>भारुचिः (En - GPT 6.2 Sol.)</summary>
+
+Because the desired objects of those performing optional acts are to be accomplished by those acts. Hence it is proper to do this. Behold also this further greatness of austerity:
+</details>

@@ -61,6 +61,11 @@ taken as an example *per* similarity, then it means ‘earth’,—the earth doe
 शास्त्रेणानियमितकालपरिपाकत्वाच्छुभाशुभकर्मणां नाधर्मोऽनुतिष्ठतः तत्काल एवं फलति । गौरिवेह भूमिपक्षे साधर्म्यदृष्टान्तः । यथा भूमिरुप्तबीजमात्रा तदैव प्रचुरपचेलिमफलव्रीहिस्तबकसंव-लिता न भवति किंतु नियमफलपाकसमयमासाद्य ।पशुपक्षे वैधर्म्यदृष्टान्तः । यथा गौः पशुर्वाहदोह्नाभ्यां सद्यः फलति नैवमधर्मः, किंतु क्रमेणावर्तमानः फलोन्मुखीभवन्नधर्मकर्तुर्मूलानि छिनत्ति ।मूलच्छेदेन सर्वनाशो लक्ष्यते । देहधनाद्यन्वितो नश्यति ॥१७२॥
 </details>
 
+<details><summary>भारुचिः (En - GPT 6.2 Sol.)</summary>
+
+A cow, or [the earth] like a horned cow [the phrase is corrupt]. The illustration is to be expressed through similarity and dissimilarity, for the establishment of the matter at hand. “Gradually recurring”: its effect comes into being with regard to place, time and the other causes [read kāraṇādi]. “Cuts the roots of its performer”: cutting the roots is a figurative expression to indicate the extremity of the result. It leads its performer to a state from which there is no return. This being so:
+</details>
+
 <details><summary>सर्वज्ञानारायणः (मन्वर्थनिबन्धः)</summary>
 
 सद्यस्तत्क्षणादेव यथागौर्दुग्धंफलति न तथा अधर्मः आवर्त्यमानः पुनः पुनः क्रियमाणः मूलानिभोगस्य साधनानि कर्माणि कृन्तति छिनत्ति तच्छेदानन्तरंतु स्वफलंदुःखंकरोतीत्यपि द्रष्टव्यम् ।

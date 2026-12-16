@@ -68,6 +68,11 @@ is held superior to charity.’
 नित्यम् आभ्युदयिकं वा दानं श्रद्धया दातव्यम् तिय् आरम्भार्थं एतत् स्यात् च श्राद्धार्थकल्पनायाम् ।
 </details>
 
+<details><summary>भारुचिः (En - GPT 6.2 Sol.)</summary>
+
+Whether an obligatory gift or one for prosperity, it should be given with faith. This is for the undertaking [of that rule], even on the interpretation of its reference to faith [uncertain ending].
+</details>
+
 <details><summary>सर्वज्ञानारायणः (मन्वर्थनिबन्धः)</summary>
 
 दानधर्मदानरूपधर्मसाधनम् । ऐष्टिकंयागदक्षिणारूपम् । पौर्तिकं पूर्तसंगतम् । परितुष्टेन नोपरोधेन ।

@@ -73,3 +73,8 @@ agricultural implements or implements for the household, one may cut even fruit-
 
 अत्र वनस्पतिशब्देन वृक्षाणाम् अपि ग्रहणम् । "अनुबन्धं परिज्ञाय" इत्य् अनेनैवायं श्लोकः उक्तार्थ इति कश्चिद् आह । तद् अयुक्तम् । अस्मिन् हिंसति दण्डविध्यर्थो ऽयं श्लोक उपपद्यते ॥ ८.२८४ ॥
 </details>
+
+<details><summary>भारुचिः (En - GPT 6.2 Sol.)</summary>
+
+The word *vanaspati* includes trees (*vṛkṣa*) also. Someone says that this verse has already had its meaning conveyed by “having ascertained the cause” (8.127). That is inappropriate. In the case of one who injures these, the verse is justified as a prescription of punishment.
+</details>

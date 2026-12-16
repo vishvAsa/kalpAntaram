@@ -30,3 +30,8 @@ Thus has been expounded to you Partition, and the appointing of the ‘soil-born
 
 उपसंहारोपन्यासार्थः स्लोकः ॥ ९.२२० ॥
 </details>
+
+<details><summary>भारुचिः (En - GPT 6.2 Sol.)</summary>
+
+The verse is for the purpose of conclusion and introduction.
+</details>

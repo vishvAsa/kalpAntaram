@@ -94,3 +94,14 @@ See Comparative notes for [Verse 10.6].
 
 आयोगवादयस् तु प्रतिलोमजाता **मातृजातौ प्रसूयमाना प्रवरासु च योनिषु** धर्महीनतरान् जनयन्ति । एवम् आनुलोम्या अप्य् अम्बष्ठादयो वेदितव्याः ॥ १०.२७ ॥
 </details>
+
+<details><summary>भारुचिः (En - GPT 6.2 Sol.)</summary>
+
+These Sūtas and the others beget offspring similar to themselves in women of their own origins alone. For instance, the Āyogava begets one like himself in an Āyogava woman alone. Just as an Ambaṣṭha begets an offspring similar to himself in a similar Ambaṣṭha woman alone, and a Vaiśya in a Vaiśya woman inferior to himself, not in another. Thus also the other offspring born in proper order, the Pāraśava and so forth. Though these Ambaṣṭhas and others have a distinction in superiority over the pure Vaiśyas and others, this similarity is spoken of because there is no distinction between the two with reference to the duties of the Vaiśya and the like. Hence it is said here that they beget similar offspring in their own origin and in the maternal jāti. And it was said:
+
+पुत्रा ये ऽनन्तरस्त्रीजाः क्रमेणोक्ता द्विजन्मनाम् । तान् अनन्तरनाम्नस् तु मातृदोषान् प्रचक्षते ॥
+
+“The sons of the twice-born stated in order to be born of women of the next varṇa are called by the names of the following varṇas on account of the mother's defect.”
+
+But the Āyogavas and the others born in reverse order, begetting offspring in the maternal jāti and in superior origins, beget those more deficient in dharma. Thus also the Ambaṣṭhas and the others born in proper order are to be understood.
+</details>

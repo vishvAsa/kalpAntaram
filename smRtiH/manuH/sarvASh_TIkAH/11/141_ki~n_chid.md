@@ -89,6 +89,11 @@ See Comparative notes for [Verse 11.140].
 कृमिकीटवयोहत्या मलिनीकरणेषूक्ताः । एवं च सति तदीयं प्रायश्चित्तं समानाश्रयत्वाद् अनेन विकल्पेन ॥ ११.१४० ॥
 </details>
 
+<details><summary>भारुचिः (En - GPT 6.2 Sol.)</summary>
+
+[On the first line:] “Each separately” is understood from the force of undertaking this. [On the second:] Killing worms, insects and birds was stated among acts causing impurity. Thus the expiation belonging to that is an alternative to this because of the same occasion.
+</details>
+
 <details><summary>मानवार्यभाष्यम्</summary>
 
 पदा०-(आत्मनः, मूलं, न, उच्छिन्द्यात्) राजा अपना मूलच्छेदन न करे (च) तथा (अतितृष्णया, परेषां) अतितृष्णा से दूसरों का भी मूलच्छेदन न करे (हि) क्योंकि (आत्मनः, मूलं, उच्छिन्दन्) अपने मूल को छेदन करता हुआ (आत्मानं) अपने को (च) और (तान्) दूसरों को (पीडयेत्) पीड़ित करता है ॥

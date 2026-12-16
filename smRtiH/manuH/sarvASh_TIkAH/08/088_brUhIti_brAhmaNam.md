@@ -69,3 +69,8 @@ Kṣatriya by his conveyances and weapons, the Vaiśya by his cows, grain or gol
 
 पातकार्था अनुयोगाः पातकशब्देनोच्यन्ते, मिथ्यावचनप्रतिषेधार्थाः । इदं चापरं ब्राह्मणस्य साक्षित्वेन निदर्शनम् ॥ ८.८८ ॥
 </details>
+
+<details><summary>भारुचिः (En - GPT 6.2 Sol.)</summary>
+
+Questions involving the consequences of major sins are designated by the word *pātaka* (major sin); their purpose is to prohibit false statements. This is another illustration of a Brāhmaṇa's status as a witness.
+</details>

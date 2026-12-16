@@ -55,6 +55,11 @@ See Comparative notes for [Verse 9.31].
 अपरेषां पक्ष उभयोः ॥ ९.३२ ॥
 </details>
 
+<details><summary>भारुचिः (En - GPT 6.2 Sol.)</summary>
+
+In the view of others, he belongs to both.
+</details>
+
 <details><summary>मानवार्यभाष्यम्</summary>
 
 सर्वं) उस मृतक को लेजाने वालों के समान (दशरात्रेण, शुद्धयति)

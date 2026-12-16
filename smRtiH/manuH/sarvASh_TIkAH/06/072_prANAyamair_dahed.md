@@ -151,6 +151,22 @@ breath, upon retention of the image formed in his mind and upon meditation.’
 **प्रत्याहारेण** मनस इन्द्रियाणां च **संसर्गान्** विषयसंपर्काख्याञ् छब्दाद्युपलब्धिहेतून् । तेषु ह्य् एवम् उपहेतुषु अन्तःकरणप्रत्याहारेण मनसः समाधानयोगः प्रत्यनीकः । प्रतिलब्धसमाधानस्य प्रतिबन्धकरणत्वाच् छब्दाद्युपलब्धिकण्टकानि ध्यानादीन्य् आहुर् आचार्याः । परमात्मकर्मकेण च प्रणव**ध्यानेनानीश्वरा**न् **गुणान्** योगर्द्धिप्रत्यनीकभूतानैश्वर्यादीन् प्रतिलब्धसमाधानस्य दहमानस्य योगिनः सर्वोपसर्गस्थानम् अतिक्रान्तस्य परमार्थदर्शनप्रसंख्यानभावनाभिर् इति ॥ ६.७२ ॥
 </details>
 
+<details><summary>भारुचिः (En - GPT 6.2 Sol.)</summary>
+
+Through restraints of the breath he should burn faults, attachment and the like, together with their objects, or the cause thereof, the accumulated mass of unwholesome actions. Accordingly he will state restraints of the breath as means of purification in the section on expiation. [This sentence is repeated in the source.] The relation between restraint of the breath and faults is that of destroyer and destroyed. Since it is defined by the treatise, it is to be believed, adopting the interpretation that it is an injunction, for it is not merely an explanatory statement in praise of restraint of the breath. Even if it is intended as praise, praise of the restraints of the breath is not possible without a basis; therefore an injunction should be inferred from the praise.
+
+As for acts of concentration (dhāraṇā): the ascetic fixes his self when, in the condition of yogic concentration, it is being impelled toward unwholesome things by desire, anger, delusion, greed, affection and the like. With those acts of concentration, called cultivation of discriminative insight into the ultimate truth, which are opposed to desire and the like, he should burn sin by preventing its arising. Thus it is said that restraints of the breath counteract what has been accumulated, while acts of concentration prevent the future arising of unwholesome action. Others say that acts of concentration are particular locations of the mind within the body, effected by the knowledge and effort of the self according to its ability [reading uncertain]. Others describe friendliness and the rest as acts of concentration:
+
+मैत्रीकृपामुदोपेक्षाः सर्वप्राणिष्व् अवस्थिताः ।  
+ब्रह्मलोकं नयन्त्य् आशु ध्यातारं धारणास् त्व् इह ॥
+
+Friendliness, compassion, joy and equanimity, established with respect to all living beings, are acts of concentration which quickly lead the meditator here to the world of Brahman.
+
+By withdrawal he should burn the contacts of the mind and the senses with their objects, the causes of apprehension of sound and so forth. Because these are causes of such apprehension, by the withdrawal of the internal organ there is a practice conducive to the concentration of the mind and opposed to them [reading uncertain]. Since the apprehension of sound and the rest is an obstacle to one who has attained concentration, the teachers describe these as thorns obstructing meditation and the like. And by meditation on the Praṇava, having the Supreme Self as its object, [he should burn] the qualities incompatible with lordship, such as the absence of mastery, which are opposed to the accomplishments of yoga. For the yogin who has attained concentration and passed beyond the condition of all obstacles, these are burned through cultivation of discriminative insight into the ultimate truth.
+
+And further:
+</details>
+
 <details><summary>सर्वज्ञानारायणः (मन्वर्थनिबन्धः)</summary>
 
 धारणाभिःसाकारो कस्मिंश्चिदभीष्ट्येचित्तनिवेशनैः किल्बिषं योगप्रतिबन्धकंपार्प । प्रत्याहारेण विषयेभ्योमनसआकर्षेण संसर्गान्विषयेणसह ज्ञानस्य संबन्धान् । ध्यानेन निराकारानुचिन्तनेनानैश्वरान् शुद्ध विषयज्ञानस्थैर्य्यरूपैश्वर्य्यविरोधिनोगुणान् रजस्तमोविकारान् तन्द्रादीन् ।

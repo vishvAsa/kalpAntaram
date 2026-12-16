@@ -49,3 +49,8 @@ sequence’ is there in the present case? This has been folly explained by the a
 
 उपसंहारोपन्यासार्थः श्लोकः । ननु चैवं क्रमभेदः, "पारुष्ये दण्डवाचिके" इत्य् अभिधानाद् व्यवहारास्पन्दानुक्रण्याम् । [शब्दक्रम्]आत् तत्र पूर्वं दण्डपारुष्यग्रहणम् । अयं त्व् अर्थक्रमम् अश्रित्यात्र वाक्पारुष्यस्य पूर्वम् उपन्यासः । स च शब्दक्रमाद् गरीयान् । यतो नास्ति क्रमभेदः, अल्पाच्तरत्वाद् (?) [अस्मिन् द्वन्]द्वे ॥ ८.२६५ ॥
 </details>
+
+<details><summary>भारुचिः (En - GPT 6.2 Sol.)</summary>
+
+The verse is intended as a conclusion and introduction. Objection: in this manner there is a departure from the order, because in the enumeration of the grounds of litigation the expression “assault and verbal abuse” occurs. From the order of the words there, assault is taken first. Here, however, resorting to the order of meaning, verbal abuse is introduced first. That is more important than the order of words. Thus there is no departure from order. [The final grammatical observation on the relative number of syllables in the coordinative compound is uncertain.]
+</details>

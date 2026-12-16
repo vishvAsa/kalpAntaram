@@ -62,3 +62,8 @@ See Comparative notes for [Verse 9.235].
 
 पूर्वे वर्णाः ब्राह्मणादयः । प्रमादवधे च पञ्चशतो दण्ड इत्य् एतद् अर्थाद् गम्यते ॥ ९.२४० ॥
 </details>
+
+<details><summary>भारुचिः (En - GPT 6.2 Sol.)</summary>
+
+The earlier varṇas are Brahmins and the rest. And in killing through inadvertence a fine of five hundred is understood by implication.
+</details>

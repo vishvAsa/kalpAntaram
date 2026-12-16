@@ -103,6 +103,11 @@ referred to several times. He is either Medhātithi’s teacher, or an older com
 विनियतम् अर्थशास्त्रा [१ अक्ष् उन्च्लेअर्] । एतेषाम् अर्थदस्य शुश्रूषोश् चाध्यापनं धर्माय कारणग्रहणाद् एकवाक्यरूढत्वात् **धर्मत** इति निर्देशः । "शक्तो ऽर्थदातास्वः साधुर् इत्य् अस्मिन् **[७२]** वारे(पाठे)न ज्ञायमाने स्वतन्त्रम् आचार्यग्रहणं पूर्वस्मिन् पा[१ अक्ष् उन्च्लेअर्] ठे(?) पुनर् आचार्यग्रहणं पुत्रविशेषणार्थं विज्ञेयम् । दशत्वानुग्रहो (?) वायं (?) चैषाम् अध्यापनधर्म उच्यते ।
 </details>
 
+<details><summary>भारुचिः (En - GPT 6.2 Sol.)</summary>
+
+[The opening clause is damaged.] The teaching of the giver of wealth and of one desirous of rendering service is also for dharma, owing to the statement of the grounds and the established unity of the sentence. Hence the expression “lawfully.” Where the alternative reading “शक्तोऽर्थदातास्वः साधुः” is adopted [the reading is uncertain], the mention of the ācārya is understood independently; under the former reading, the mention of the ācārya is understood as qualifying “son.” The teaching of these persons is stated as a duty, with reference to the number ten [uncertain].
+</details>
+
 <details><summary>सर्वज्ञानारायणः (मन्वर्थनिबन्धः)</summary>
 
 शुश्रूषुः कृतचर्यः । धार्मिकोधर्मानुष्ठानशीलः । शुचिःशुद्धभावः । आप्तोबन्धुः । शक्तोग्रहणधारणादिशक्तिमान् । अर्थदः परिभाषविना पूर्वधनेन कृतोपकारः । साधुरार्जवोपेतः । स्वोज्ञातिः । धर्मतोधर्मार्थमुद्दिश्यन तु भविष्यदर्थशुश्रूषादिना ।

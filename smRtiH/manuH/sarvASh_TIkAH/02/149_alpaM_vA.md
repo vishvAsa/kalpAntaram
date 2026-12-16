@@ -78,6 +78,11 @@ a *Guru* who, having performed the rite, imparts to him the Veda.’
 एकदेशोपकारम् अपि सन्तम् उपाध्यायसञ्ज्ञं किं पुनर् महोपकारम् आचार्यम् इत्य् आचार्यप्रशंसापि सती न ह्य् अकस्मात् प्रशंसा स्याद् इत्य् अस्याप्य् उपाध्यायस्य गुरुत्वावगतिः । अधुना परकृतेर् उपोद्घातार्थम् अयम् आरभ्यते श्लोकः प्रकृतार्थस्तुत्यै ।
 </details>
 
+<details><summary>भारुचिः (En - GPT 6.2 Sol.)</summary>
+
+Even one who confers a benefit relating to only a part [of the Veda], and is designated an upādhyāya, [is a guru]; how much more so the ācārya who confers a great benefit. Though this is praise of the ācārya, praise cannot occur without a ground; consequently the character of this upādhyāya also as a guru is understood. Now the following verse is undertaken as an introduction to an account of a deed done by another, in order to commend the subject under consideration.
+</details>
+
 <details><summary>सर्वज्ञानारायणः (मन्वर्थनिबन्धः)</summary>
 
 क्वचिद्गुरुराह्नानीयो गुरुरनुगन्तव्यैत्यादौ गुरुपदमध्यापकमात्रवाचि श्रूयते । तदर्थंगुरुसंज्ञायानानांर्थतामाह अल्पंवेति । यस्य श्रुतस्य शाब्दज्ञानस्यांशे यौपकरोति । अतिशयमापादयतीत्यर्थः ।

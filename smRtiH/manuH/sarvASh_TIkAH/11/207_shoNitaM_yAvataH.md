@@ -47,3 +47,8 @@ This also is purely declamatory.—(207)
 
 प्रायश्चित्तम् इदानीं तस्य कर्मणो विवक्षन्न् इदम् आह,
 </details>
+
+<details><summary>भारुचिः (En - GPT 6.2 Sol.)</summary>
+
+Now, wishing to state the expiation for that act, he says:
+</details>

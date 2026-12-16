@@ -58,3 +58,8 @@ See Comparative notes for [Verse 10.6].
 
 वैश्याच् च व्रात्यात् सुधन्वादयः पूर्ववद् विज्ञेयाः । नामनिर्देशे च प्रयोजनम् । य एभिर् नामभिः कस्मिंश्चिद् देश उच्यन्ते ऽवर्णाः त एवंप्रकारा विज्ञेयाः, अविज्ञेतयोनयो (?) पि सन्तः । किम् अर्थं पुनर् अन्तरप्रभवानाम् अभिधानप्रकरणे ब्राह्मणादिव्रात्यजाता उच्यन्ते इति । यस्मात् ॥ १०.२३ ॥
 </details>
+
+<details><summary>भारुचिः (En - GPT 6.2 Sol.)</summary>
+
+The Sudhanvan and the others born from a Vaiśya Vrātya are to be understood as previously. There is a purpose in the mention of the names: those non-varṇas who are called by these names in a particular country are to be known as of these kinds, even though their origin is unknown. Why then in the section on describing those born between varṇas are the offspring of Vrātya Brahmins and the others stated? Because—
+</details>

@@ -224,6 +224,11 @@ and such things, for him impurity shall be observed and water-offerings made.’
 वृथा जातो यो न देवान् अर्चति न पितॄन् न मनुष्यान् । नियुक्ताः सुतादयः शास्त्रप्रतिषेधात् । **[२३६]** सङ्करजातानां प्रव्रज्या । सा च शास्त्रलक्षणा । व्यतिक्रमसाहचर्याद् विषादिभिर् आत्मत्यागिनां च निवर्तेतोदकदानात् । शास्त्रप्राप्तस्यायं प्रतिषेधः । आशौचम् अपि चोदकवत् सामर्थ्याद् एवम् एव विज्ञेयम् ।
 </details>
 
+<details><summary>भारुचिः (En - GPT 6.2 Sol.)</summary>
+
+One born in vain is he who does not honor the gods, ancestors or men. [A damaged expression concerning the appointed sons and others follows.] The renunciation of those born of mixed unions [is unauthorized] because of the prohibition in the treatise; renunciation itself is defined by the treatise. Owing to its association with acts of transgression, the offering of water should cease for those who abandon their lives by poison and the like. This is a prohibition of what would otherwise be obtained from the treatise. From the purport of the statement, impurity on account of death also is to be understood in the same manner as the offering of water.
+</details>
+
 <details><summary>सर्वज्ञानारायणः (मन्वर्थनिबन्धः)</summary>
 
 वृथाजाताः क्लीबाः । संकरजाः प्रतिलोमजाः । प्रव्रज्या चतुर्थाश्रमः । आत्मनस्त्यागिनामुद्वन्धनादिना । उदकक्रियेत्याशौचस्यापि ग्रहणम् ।

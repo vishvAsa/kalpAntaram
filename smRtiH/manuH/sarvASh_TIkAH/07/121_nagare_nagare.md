@@ -61,3 +61,8 @@ officers in charge of departments as are endowed with all the qualities of a min
 
 हस्त्यश्वादि[बल]संपन्नं प्रतिनगरं नागरिकं स्थापयेत् ॥ ७.१२१ ॥
 </details>
+
+<details><summary>भारुचिः (En - GPT 6.2 Sol.)</summary>
+
+In each town he should station a city official furnished with a force of elephants, horses and the like.
+</details>

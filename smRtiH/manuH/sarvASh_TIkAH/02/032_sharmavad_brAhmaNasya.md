@@ -106,6 +106,38 @@ These titles have been thus explained by Āśvalāyanāchārya:—‘The name of
 उपपदनियमार्थम् आह – **शर्मवद् ब्राह्मणस्येति** । शर्मरक्षापुष्टिप्रेष्यवाचकान्य् एषां यथाक्रमं शर्मपालपुष्टिदासान्य् उपपदानि स्युः । उदाहरणानि भद्रशर्मा शक्तिपालो धनपुष्टो दीनदास इति ॥ २.३२ ॥
 </details>
 
+<details><summary>भारुचिः (En - GPT 6.2 Sol.)</summary>
+
+[Commentary:] That is, contain the word śarman, such as Viṣṇuśarman, Yajñaśarman, Somaśarman and the like. Or a name containing the word śarman is itself auspicious. On what grounds? From the purpose of introducing this instruction; otherwise the introduction would be pointless, since it has already been established by “मङ्गल्यं ब्राह्मणस्य स्यात्” — “That of a Brāhmaṇa should be auspicious” (2.31). What is not auspicious is twofold: that which does not signify auspiciousness, and that which signifies inauspiciousness. Examples are Kapila, Piṅgala and the like. Such a name should contain śarman. This follows from the purpose of introducing the instruction. Or the meaning is taken as is stated subsequently. The name may be endowed with strength as explained above, or:
+
+राज्ञो रक्षासमन्वितम् ।
+
+that of a king should be connected with protection;
+
+[Commentary:] For example Pālaka, Rakṣaka, Tāraka [adopting the alternate reading], Trāyaka, Nāthaka and the like. Or it may be connected with wealth as explained above, or:
+
+वैश्यस्य पुष्टिसंयुक्तम्
+
+that of a Vaiśya should be connected with prosperity,
+
+[Commentary:] for example Svāmī, Āḍhya [uncertain reading], Īśvara, Gomān and the like. Or a disapproved name:
+
+शूद्रस्य  
+प्रेष्यसंयुतम् ॥
+
+that of a Śūdra should be connected with service.
+
+[Commentary:] As explained above; or for example Dāsaka, Modaka [uncertain reading], or Kiṃkara.
+
+Here, in the case of Brāhmaṇa names, the meaning is intended in the preceding verse, and the word itself in the later verse, “शर्मवद्ब्राह्मणस्य स्यात्” — “That of a Brāhmaṇa should contain śarman.” Thus in this case there is a combination in some instances, and the explanation has been made on this basis. In the case of the Kṣatriya and the others, in the two verses mentioned above only the meaning is intended. Hence there is no combination there. If it is held that in names such as Paraṃtapa, Dviṣantapa and Śatruṃtapa a combination is intended, there would then be a conflict with the Gṛhya and Smṛti scriptures. For there it is said, “पिता नाम कल्पयति द्व्यक्षरं चतुरक्षरं वा” — “The father forms a name of two or four syllables” [wording uncertain], and this is not such a name [in combination with a further element]. Hence that interpretation is unhelpful. Combination is not possible in all names; or the name may be for the sake of protection [reading uncertain]. For there is not such a multitude of names in the other case as there is of those expressing strength. Therefore the meaning is as stated. The principle regarding the names of Vaiśyas and Śūdras is to be understood in the same way. Those who say that the name of a Brāhmaṇa should contain śarman or be auspicious encounter a difficulty owing to the impossibility of an option [the word describing the difficulty is corrupt]; this impossibility follows by implication. For, if the word denoting dharma were spoken only optionally [the phrase is uncertain], the intended usage would fail.
+
+Or there is another meaning of the verse. “That of a Brāhmaṇa should contain śarman” has been explained. “That of a king should be connected with protection” is explained like the name of a Brāhmaṇa. How? Varman (armour) is for protection. Thus by the mention of the meaning connected with protection, the word associated with it is to be understood. Since the prescribed act cannot be applied to the meaning itself, the word is intended figuratively, or because the word and the meaning bear the same designation. Thus, since the word rakṣā implies the word varman, that name of the Kṣatriya which in the preceding verse was said to be endowed with strength is here to be understood as containing varman. On the principle illustrated by Bhīma [reading uncertain], examples are Bhīmavarman, Bhīṣmavarman and the like. Similarly “that of a Vaiśya should be connected with prosperity”: prosperity is increase, and preservation (gupti) directed toward it is referred to by the word prosperity. By its connection with the condition of preservation, the term gupta is to be understood, just as by connection with the act of cooking the word pakva, cooked, is understood in relation to the past time. Thus the name of the Vaiśya said to be connected with wealth in the preceding verse is here to be understood as containing the word gupta. Examples are Dhanagupta and [a damaged name ending in gupta].
+
+Or, according to the appropriate assignment to Brāhmaṇas and the other twice-born, names of the twice-born containing śarman and varman are taught in the Gṛhya and Smṛti scriptures [reading uncertain]. Just as, in a particular assignment of time, other expressions are not included [the comparison with the word datta is corrupt], so here in the matter of names. And he will say, “यद्वेष्टं मङ्गलं कुले” — “Or whatever auspicious practice is approved in the family” (2.34). An objection: if names containing Datta and the like are included, this Smṛti would be contradicted. If that is so, when would the general rule “तुल्यबलविरोधे विकल्पः” — “When authorities of equal strength conflict, there is an option,” have a purpose? Therefore both are the subject of Smṛti, and owing to their conflict there is an option. The words concerning the Śūdra's name being connected with service are to be explained in the same way.
+
+Having stated the names of men, the following is said.
+</details>
+
 <details><summary>सर्वज्ञानारायणः (मन्वर्थनिबन्धः)</summary>
 
 एवंनामान्युक्त्वा तत्रेदमितिनित्यान्वितानि पदान्याह शर्मवदिति । अन्ते शर्मपदवन् रक्षासमन्वितंयतिरित्यदिवत् पुष्टिसंयुक्तं आप्योगोमीत्यादि धनबाहुल्यख्यातं प्रेष्यपदवत् प्रेष्यसंयुक्तं दासादिपदवत् ।

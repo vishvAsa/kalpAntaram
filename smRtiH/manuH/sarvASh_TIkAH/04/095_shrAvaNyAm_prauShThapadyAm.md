@@ -108,6 +108,11 @@ the fullmoon day of Bhādra, under the asterism of Hastā.’
 अयम् उपकरणविधिर् युक्तः । प्रयत्नवान् **विप्र**ग्रहणाच् च क्षत्रियवैश्ययोर् निवृत्तिमात्रं दर्शयत्य् **अर्धपञ्चमान्** इति चोभयत्र ज्ञेयम् । व्यवस्थितविकल्पश् चायम् अध्वर्यूनां **श्रावण्याम्** उपाकर्म **प्रौष्ठपद्यां** छन्दोगानाम् ।
 </details>
 
+<details><summary>भारुचिः (En - GPT 6.2 Sol.)</summary>
+
+This rule of commencing study is proper. The term “Brāhmaṇa” indicates merely the exclusion of the Kṣatriya and Vaiśya [uncertain connection], and the four and a half months are to be understood in both cases. This is an option distributed according to eligibility: the commencement of study for the Adhvaryus is on the full moon of Śrāvaṇa, and for the singers of the Sāmaveda on the full moon of Prauṣṭhapada.
+</details>
+
 <details><summary>सर्वज्ञानारायणः (मन्वर्थनिबन्धः)</summary>
 
 श्रावणस्य पूर्णिमा श्रावणी । भाद्रपदस्य प्रौष्ठपदी उपाकृत्य वेदमारेभ्य यथाविधि गृह्योक्तविधिना युक्तः सर्वदा युक्तः । अध्यापयेदितिवाच्ये अधीयीतेति अध्येतृब्रह्मचारिणोप्ययमेवाध्ययनकालैतिदर्शयितुमुक्तम् । अध्ययनपदेन वाच्याध्यापनमपिगृह्यते न त्वध्यापनपदेनाध्ययनमिति स्नातकप्रकरणे त्वस्याभिधानं । उपाकर्मोत्सर्गहोमयोराचार्यस्यौपासने करणार्थम् । अर्धपञ्चमान् पञ्चमस्यार्धेन सहितांश्चतुरोमासान् । श्रावण्यांचेत् ।

@@ -55,3 +55,8 @@ Do. (15.19).—‘Of internal and external defects, the internal is the graver. 
 
 वि[ग्रहार्थं दण्डादिसंपदाभ्युच्चि]तः स संतुष्टोपगृहीतप्रकृतिः संधिविग्रहं कुर्यात् ॥ ७.१७० ॥
 </details>
+
+<details><summary>भारुचिः (En - GPT 6.2 Sol.)</summary>
+
+For the sake of war, when superior through the resources of the army and the rest, having contented and supported constituent elements, he should make peace or war [the transcript explicitly has both].
+</details>

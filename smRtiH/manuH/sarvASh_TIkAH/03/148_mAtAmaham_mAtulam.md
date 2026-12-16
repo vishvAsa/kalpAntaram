@@ -70,6 +70,11 @@ son,—these deserve to be offered the seat at the Śrāddha to the Pitṛs; the
 अत्र **गुरु**ग्रहणं विद्यागुरूणाम् अर्थाय । <u>केचित्</u> तु [आहुः?] प्रियम् अस्मिन् स्थाने परेति मित्रप्रतिप्रसवार्थम् [इति?] । <u>तद्</u> अयुक्तम् । उक्तत्वान् मित्रप्रतिप्रसवस्य "कामं श्राद्धे ऽर्चयेन् मित्रम्" (म्ध् ३.१४४) इति । **विट्पतिर्** जामाता विट्शब्दस्य प्रजावाचित्वाद्, विशां पतिर् दौहित्रसन्निधौ चास्य श्रवणात् । सम्बन्धिबान्धवमध्ये (?) चोर्वदेधादतो (?) नातिथिर् एवं च यत् । कैश्चिद् उक्तं विशां पतिर् अवेशेषेण सर्वविशाम्पतित्वाद् अतिथिस् तदासन्नम् उक्तत्वाच् च तस्य प्रथमकल्प इति । माताहहादीनां चानुकल्पोपदेशः सम्पत् (?) सो ऽथकारगन्धेनान्यथा हि ज्ञेयः ।
 </details>
 
+<details><summary>भारुचिः (En - GPT 6.2 Sol.)</summary>
+
+Here the mention of the teacher is for teachers of knowledge. Some say that in this place the word priya [dear one] is read, for the purpose of making an exception for a friend. This is not proper, because the exception for a friend has been stated in “He may honour a friend at a śrāddha” (3.144). Viṭpati is the son-in-law, because the word viṭ denotes offspring, so he is the husband of one's offspring, and because it is heard next to the mention of the daughter's son. It occurs in the midst of persons connected by kinship [the following words are damaged]. It does not mean a guest. Thus the interpretation offered by some, that viṭpati is the lord of the people without distinction and means the guest because all the people are under him, is inappropriate [uncertain], because the guest has already been stated in the primary procedure. And the teaching of the maternal grandfather and the others in the secondary procedure is to be understood in another manner with reference to their possession of qualifications [the conclusion is damaged].
+</details>
+
 <details><summary>सर्वज्ञानारायणः (मन्वर्थनिबन्धः)</summary>
 
 गुरुमाचार्यं । विट्पतिं जामातरं । बन्धुं मातुलपुत्रादिम् ।

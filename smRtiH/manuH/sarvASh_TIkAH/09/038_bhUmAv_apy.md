@@ -58,3 +58,8 @@ See Comparative notes for [Verse 9.31].
 
 बीजानुविधानेन भूमिजात्यननुविधानेन च ॥ ९.३८ ॥
 </details>
+
+<details><summary>भारुचिः (En - GPT 6.2 Sol.)</summary>
+
+Through conformity to the seed and nonconformity to the kind of soil.
+</details>

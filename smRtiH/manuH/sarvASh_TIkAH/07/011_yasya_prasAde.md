@@ -64,3 +64,8 @@ See Comparative notes for [Verse 7.3](http://www.wisdomlib.org/hinduism/book/man
 
 अतो न केवलम् असौ भयात् प्रत्यवायपरिहारार्थम् आराध्यः, अभ्युदयो ऽपि हि तस्मात् सम्यग् उपचरिताद् विशिष्टो भवति ॥ ७.११ ॥
 </details>
+
+<details><summary>भारुचिः (En - GPT 6.2 Sol.)</summary>
+
+Hence he is not only to be propitiated through fear, for the avoidance of a fault; for a particular prosperity also arises from him when properly treated.
+</details>

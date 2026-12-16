@@ -77,3 +77,8 @@ superior caste in terms indicating contempt, an iron-rod, ten inches long, shall
 
 अवचनीयैर् अभिद्रोहेणाक्रोशतः शूद्रस्यानेन प्रकारेण वध उपदिश्यते ॥ ८.२७० ॥
 </details>
+
+<details><summary>भारुचिः (En - GPT 6.2 Sol.)</summary>
+
+By this method bodily punishment is prescribed for a Śūdra who abuses maliciously with words that must not be spoken.
+</details>

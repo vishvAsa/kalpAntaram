@@ -105,6 +105,20 @@ in the beginning, create the names of the sages, as also of all those creations 
 कर्मात्मनश् च देवाः** कर्माङ्गदेवताः तेषां स(सं)सर्जकस्य ते कर्मात्मानः **प्राणिनां** **साध्यानां च गणम्** । **कर्मात्मनाम्** इति वर्तते । अतिशयार्थश् च पुनर् निर्देशः । तथा च **सूक्ष्मम्** इत्य् आह । **यज्ञं चैव** बाह्यम् आध्यात्मिकं चेत्य् अर्थः । सनातनम् आ(म)नादिकालप्रवृत्त्या (?) नित्यम् ।
 </details>
 
+<details><summary>भारुचिः (En - GPT 6.2 Sol.)</summary>
+
+“The names of all”: such as Brāhmaṇa, Kṣatriya, Vaiśya and the like, which have the authority of the śāstra, not those other names spoken by non-Āryas. There are also names based on the natural power of a word, such as nābhi (navel), used by Āryas [the transmitted wording is uncertain]. “And their acts separately”: such as sacrificing, distinctive as well as common [the alternative reading is kāmyāni, acts performed for desired ends]. He fashioned these at the beginning of creation from the very words of the Veda, in the form of mantras and arthavādas, in accordance with their respective acts. Thus the Purāṇikas say:
+
+आर्षाणि चैव नामानि याश्च वेदेषु दृष्टयः ।  
+शर्वर्यन्ते [लुप्तम्] ॥  
+नामरूपं च भूतानां स्थितीनां च प्रपञ्चनम् ।  
+[लुप्तम्] शब्देभ्य ईश्वरः ॥
+
+The names belonging to the seers and the visions found in the Vedas, at the end of the night [lacuna]; the names and forms of beings and the differentiation of their conditions—the Lord [fashioned these; damaged reading] from the words. [The first line adopts चैव; the remainder is incompletely transmitted.]
+
+And their separate institutions, whether derived from the Smṛti or worldly: “This is to be done by this person, and is to be maintained by others,” and so on. [The latter clause adopts the suggested reading pālanīyam eva.]
+</details>
+
 <details><summary>सर्वज्ञानारायणः (मन्वर्थनिबन्धः)</summary>
 
 सर्वेषामिति । नामानि ब्राह्मणैत्यादीनि । कर्माणि याजनादीनि । वेदशब्देभ्योऽधिगम्यनिर्ममेव्यवस्थापितवान् । पृथग्विभिन्नाःसंस्थाःसंस्थानानि द्विपात्त्वादीनि ।

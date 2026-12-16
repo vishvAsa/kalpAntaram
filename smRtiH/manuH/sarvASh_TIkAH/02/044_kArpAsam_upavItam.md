@@ -145,6 +145,13 @@ men, *Prachīnāvīta* for Pitṛs and *Upavīta* for Gods.’
 उपनी(वी?)तवद् उपन्(वि?)ईतम् । तथा च वक्ष्यति- "उद्धृते दक्षिणे पाणौ" (म्ध् २.६३) इति । **ऊर्ध्ववृतं त्रिवृद्** दक्षिणावृतां(?) त्रिवृद्ध्यास्यूतम् (??) एवं ब्राह्मणोपवीतविशेषणम् इतरवर्णोपवीतयोर् अप्य् अविरोधाद् द्रष्टव्यम् ।
 </details>
 
+<details><summary>भारुचिः (En - GPT 6.2 Sol.)</summary>
+
+[The initial word of the verse is corrupt; read kārpāsam in place of kārpāsm.]
+
+Upavīta is explained by its relation to the manner of wearing the thread [the derivation is corrupt]. Accordingly he will say, “उद्धृते दक्षिणे पाणौ” — “When the right hand is raised” (2.63). “Twisted upwards, threefold” means twisted toward the right [reading uncertain] and joined in a threefold arrangement [conjectural interpretation]. These qualifications of the Brāhmaṇa's sacred thread are to be understood in the case of the sacred threads of the other varṇas also, because there is no conflict.
+</details>
+
 <details><summary>सर्वज्ञानारायणः (मन्वर्थनिबन्धः)</summary>
 
 उपवीतं ब्रह्मसूत्रं त्रिवृत् त्रिसूत्रकं तच्चोर्ध्ववृतंप्रदक्षिणवलितं तान्यपि सूत्राणि त्रिभिः सूत्रैः कृतानीति स्मृत्यन्तरसिद्धं तानि चाप्रदक्षिणवलितानि सामर्थ्यात् आविकेन सूत्रेण कृतमाविकसूत्रम् ।

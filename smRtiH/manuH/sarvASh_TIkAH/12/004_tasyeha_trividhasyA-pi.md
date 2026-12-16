@@ -93,3 +93,8 @@ See Comparative notes for [Verse 12.1].
 
 **त्रिविधस्यो**त्तममध्यमजघन्यस्य, **त्र्यधिष्ठानस्य** कायवाङ्मनोनिमित्तस्य, **मनः प्रवर्तकम्** । येन नासंकल्पितं मनसा पुरुषः शक्नोति वक्तुं कर्तुं वा ॥ १२.४ ॥
 </details>
+
+<details><summary>भारुचिः (En - GPT 6.2 Sol.)</summary>
+
+Of the threefold action, namely the highest, intermediate and lowest, having three bases, namely body, speech and mind as its causes, the mind is the impeller. For a man cannot utter or do what he has not intended in his mind.
+</details>

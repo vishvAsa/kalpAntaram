@@ -83,3 +83,8 @@ See Comparative notes for [Verse 10.101].
 
 अत्राध्यापनयाजनयोर् गर्हितयोर् नानुज्ञानम् । असत्प्रतिग्रहस्तुत्यर्थत्वात् तयोर् ग्रहणस्य । स चाधिकृत एव "सर्वतः प्रतिगृह्णीयात्" इति । न त्व् असदध्यापनयाजने ऽधिकृते । तथा च सति पूर्ववद् अयम् अप्य् अर्थवादो व्याख्यातः ॥ १०.१०३ ॥
 </details>
+
+<details><summary>भारुचिः (En - GPT 6.2 Sol.)</summary>
+
+Here there is no permission of censured teaching and officiating at sacrifice, because their mention is for the praise of acceptance from the unworthy. And that is indeed the subject in “he may accept gifts from everyone,” not teaching and officiating for unworthy persons. Thus this explanatory statement also has been explained as previously.
+</details>

@@ -74,6 +74,13 @@ sister also.’
 पितृष्वसृमातृश्वसृज्येष्ठाभगिनीनां मातृवद् वृत्त्युपदेशात् पादोपसङ्ग्रहणं प्रकरणात् निर्विकल्पकम् उपदिश्यते ज्येष्ठभ्रातृपत्नीवत् । न तु ज्ञातिसम्बन्धयोषिद्वत् सविकल्पकम् इदम् । इदानीम् अर्थसिद्धत्वात् किमर्थम् उच्यते "**माता ताभ्यो गरीयसी**" । उच्यते । विकल्पार्थम् । एवं चासां **[८२]** विकल्पेन प्रकृतं पादोपसङ्ग्रहणं वेदितव्यम् । प्रोषितप्रत्यागतेन वा प्रत्यहं वा ज्ञातिसम्बन्धयोषितात् तु विप्रोष्यैव । ज्येष्ठभ्रातृपत्नीनां तु प्रत्यहम् एव सति सन्निधान इति । अथ वा "**मातृवद् वृत्तिम् आतिष्ठेद्**" इत्य् अनेन सर्वस्याम् आज्ञाकरणायां मातृवृत्तौ प्राप्तायां प्रतिषेधार्थम् आरभ्यते । "**माता ताभ्यो गरीयसी**" इत्य् अर्थः कृत्स्नातिदेशनार्थः ।
 </details>
 
+<details><summary>भारुचिः (En - GPT 6.2 Sol.)</summary>
+
+Because conduct as towards the mother is prescribed in the case of the father's sister, the mother's sister and the elder sister, clasping their feet is prescribed without alternative, owing to the context, as with the wife of an elder brother. It is not subject to an alternative like the case of women related by kinship and marriage. Why then is “The mother is superior to them” said, since the meaning is established by implication? It is said for the purpose of introducing an alternative. Thus clasping the feet of these women, the act under consideration, is to be understood as subject to an alternative: either on returning from a journey or every day. But in the case of women related by kinship and marriage it is specifically on returning from a journey; in the case of wives of elder brothers, it is every day when they are present.
+
+Alternatively, the words “He should conduct himself as towards his mother” would imply the whole course of conduct towards a mother, including compliance with all her commands. To exclude that [unrestricted extension], the words “The mother is superior to them” are undertaken. The question is the extent to which the entire rule of conduct is transferred [the final wording is uncertain].
+</details>
+
 <details><summary>सर्वज्ञानारायणः (मन्वर्थनिबन्धः)</summary>
 
 स्वसरिस्वस्यांमातृवद्वृत्तिर्वर्तनं मातरि यथावृत्तंवर्तनमन्नदानादिना पोषणं आतिष्ठेत् अनुतिष्ठेत् । अत्रपितृमातृस्वसृसाहचर्यात् स्वज्येष्ठश्वशुराभिवादनमपि सिद्धम् । माताताभ्येति तेन तासामुपकारे क्रियमाणे यदि मातुरनिष्टंस्यात् तदा न कार्यमित्युक्तंभवति ।

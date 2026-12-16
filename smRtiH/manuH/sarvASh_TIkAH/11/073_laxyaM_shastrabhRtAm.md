@@ -91,3 +91,8 @@ See Comparative notes for [Verse 11.72].
 
 एतच् च केचिद् इच्छायाम् अशबलम् आहुस् तृतीयम् ॥ ११.७२ ॥
 </details>
+
+<details><summary>भारुचिः (En - GPT 6.2 Sol.)</summary>
+
+[On the first line:] This is a second expiation, an alternative to the previous one. “Of knowledgeable men”: those knowing that this man is liable to expiation, or those knowing arrows and weapons, studying the fourfold science of archery. [On the second:] And some say that this third alternative applies when desired, without qualification [reading uncertain].
+</details>

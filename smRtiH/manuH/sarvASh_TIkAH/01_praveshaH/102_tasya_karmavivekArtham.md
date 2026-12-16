@@ -48,6 +48,11 @@ This verse serves the purpose of indicating the upshot of the entire eulogium pr
 अनुशासितब्राह्मणस्याधिकृतपुरुषानुशासने स्तुतिप्रकरणसामर्थ्याद् इति । अन्यस् त्व् आह ब्राह्मणप्रशंसायाः प्रयोजनस् त्व् एको ऽयं कारणानुपदेशाद् असम्भवाच् चास्य प्रयोजनश्लोकश् चोपरिष्टात् ।स चायम् उच्यते स,
 </details>
 
+<details><summary>भारुचिः (En - GPT 6.2 Sol.)</summary>
+
+This is on account of the force of the section of praise: the Brāhmaṇa who is instructed is to instruct persons possessing entitlement. Another says that the purpose of the praise of the Brāhmaṇa is this one alone, since a reason has not been stated and [another purpose] is impossible. Or the verse stating the purpose is the one that follows. It is now stated:
+</details>
+
 <details><summary>सर्वज्ञानारायणः (मन्वर्थनिबन्धः)</summary>
 
 प्रकृतमाह तस्यैति । तस्य ब्राह्मणस्य धर्माधर्मविवेकार्थं शेषाणांक्षत्रियाणां वैश्यानांचानु-पूर्वशो ब्राह्मणमुखेन अकल्पयत् ।

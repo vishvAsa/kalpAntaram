@@ -81,6 +81,11 @@ See Comparative notes for [Verse 3.13].
 फेनः पीतो येनासौ **फेनपीतः** । वृषल्याः फेनपीतो **वृषलीफेनपीतः** । स्त्रीपुंसयोर् विशिष्टसंयोगोपलक्षणम् एव **निःश्वासोपहतस्य** चैकशयनादिभिः । तस्यां चैव प्रसूतस्येति शौनकस्मृतिशेषो ऽर्थवादः । **निष्कृतिर् न विधीयते** कुतश्चिद् व्यतिक्रमे निष्कृतिर् नास्ति । इदं चेदृशं कर्म यत्र निष्कृतिर् नास्ति । निन्दातिशयेनैष निष्कृतिप्रतिषेधः । पूर्वच् छ्लोको ऽयं विभज्य वचनीयः । उक्तं सवर्णास्त्री नियमोपदेशद्वारेण स्त्रीग्रहणगतः बह्व् इति चेति च (?) । अधुना तु तद्विवक्षयेदम् उच्यते –
 </details>
 
+<details><summary>भारुचिः (En - GPT 6.2 Sol.)</summary>
+
+One by whom foam has been drunk is phenapīta; one by whom the foam of a vṛṣalī has been drunk is vṛṣalīphenapīta. This is indicative of the particular intimacy of the man and woman, and “touched by her breath” indicates sharing one bed and the like. “And begotten offspring in her” is an explanatory statement supplementary to the Smṛti of Śaunaka. No expiation is prescribed: for some transgressions there is no expiation; this is an act of such a kind that no expiation is said to exist for it. The prohibition of expiation is an emphatic condemnation. Like the preceding verse, this should be explained by making the relevant distinctions. The matter of taking a wife of the same varṇa has been stated through the instruction of a restrictive rule. [The remaining transition concerning the taking of a wife is corrupt.] Now, intending to specify it, he says:
+</details>
+
 <details><summary>सर्वज्ञानारायणः (मन्वर्थनिबन्धः)</summary>
 
 वृषलीफेनपीतस्य पीतवृषलीमुखफेनस्य । निःश्वासोवृषल्याएव । एतेन प्रधानमैथुनाभावेपि

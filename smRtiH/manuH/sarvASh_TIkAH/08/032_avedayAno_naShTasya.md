@@ -55,6 +55,11 @@ See Comparative notes for [Verse 8.31].
 तत्र शुक्लादिर् वर्णः, आकारो रूपम्, संख्यापलाग्रपरिमाणं प्रमाणम् । नियमेन चात्र तच्छुद्ध्यर्थो दण्डः ॥ ८.३२ ॥
 </details>
 
+<details><summary>भारुचिः (En - GPT 6.2 Sol.)</summary>
+
+Colour is white and the like; form is shape; measure is the quantity in number, palas and so forth. The punishment is specifically for purification from that offence.
+</details>
+
 <details><summary>मानवार्यभाष्यम्</summary>
 
 पदा०-( क्षुधा, संसीदन्, स्नातकः ) क्षुधा से पीड़ित स्नात-

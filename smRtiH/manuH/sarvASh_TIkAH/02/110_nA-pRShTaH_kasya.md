@@ -57,6 +57,13 @@ asked without due respect, it destroys the questioner, as fire burns straw; ther
 एतेषाम् अपि पृष्टेन वक्तव्यं नापृष्टेन (?) । **पृच्छतो** ऽपि **नान्यायेने**ति नियमार्थः शास्त्रारम्भः । (अधर्मेण?) माम् अयं प्रायश् चाधर्मेण पृच्छति । तयोर् अन्यतरः प्रीतिं (?) विद्वेषं वा निगच्छति । विहितान्यायाध्ययनाध्यापनस्य व्यतिक्रमनिन्दास्तुत्यर्था । एवं च यथाधिकारम् अधिकृतस्तुतिः ।
 </details>
 
+<details><summary>भारुचिः (En - GPT 6.2 Sol.)</summary>
+
+Even in the case of these persons one should speak when asked, not when unasked. Even to one who asks, one should not speak if the asking is improper. The injunction serves to establish this restriction.
+
+[The transcript has no separately transmitted mūla of 2.111 here. The following prose appears to comment on that verse.] “This man asks me improperly,” and [the other likewise acts improperly]; one of the two incurs [ill will?] or enmity. The censure of transgressing the prescribed proper manner of studying and teaching is a commendation of it. Thus this is a commendation of the qualified person according to his qualification.
+</details>
+
 <details><summary>सर्वज्ञानारायणः (मन्वर्थनिबन्धः)</summary>
 
 अभ्यस्त्वन्यस्यापृष्टो न ब्रूयात् न चान्याये न परिहासादिना पृच्छतः ।

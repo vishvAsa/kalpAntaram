@@ -67,3 +67,8 @@ his brother’s son would he the son and shall perform his Śrāddha and offer t
 
 सति भ्रातृपुत्र एते प्रतिनिधयः [न] कर्तव्याः इत्य् एवंपरम् एतत् । अथ वा [तत्पुत्रस्य] प्रथमं दत्तकादिन्यायेन प्रतिनिधित्वम् अनेन श्लोकेन विज्ञायते । अलभ्यमाने त्व् असति वा भ्रातृपुत्रे ऽन्ये कल्पा आश्रयणीया इति ॥ ९.१८२ ॥
 </details>
+
+<details><summary>भारुचिः (En - GPT 6.2 Sol.)</summary>
+
+This means that if there is a brother's son, these substitutes should not be made. Or by this verse the substitution of that son first, according to the procedure of a given son and the like, is understood. But when the brother's son cannot be obtained or does not exist, other methods are to be resorted to.
+</details>

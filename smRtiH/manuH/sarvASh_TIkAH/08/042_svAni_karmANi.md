@@ -54,3 +54,8 @@ the country, caste or race should be maintained in the same condition. Those who
 
 सामयिकधर्मानुपालनप्रशंएयम् (?), प्ररोचनार्था ॥ ८.४२ ॥
 </details>
+
+<details><summary>भारुचिः (En - GPT 6.2 Sol.)</summary>
+
+This is praise of adherence to the dharma established by agreement, to encourage its observance.
+</details>

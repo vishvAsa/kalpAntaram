@@ -53,6 +53,11 @@ See Comparative notes for [Verse 10.6].
 क्षत्रियनिमित्तस्य क्रूराचारतास्य विधीयते । एवं च सत्य् अनुलोम्येन संभूता इत्य् एकाधिकारसामर्थ्यान् न केवलम् अनन्तरजाता एवानुलोमा उत्कृष्टा भवन्ति, "स्त्रीष्व् अनन्तरजातासु" इत्य् एवमादिवचनात्, किं तर्ह्य् एकान्तरद्व्यन्तरा अपितृसदृशा मातृदोषविगर्हणात् ज्ञेयाः । तथा च दर्शयति ॥ १०.९
 </details>
 
+<details><summary>भारुचिः (En - GPT 6.2 Sol.)</summary>
+
+The cruel conduct due to the Kṣatriya parent is prescribed [reading uncertain]. Thus, owing to the force of the one subject “born in proper order,” not only are those born in the immediately following jāti superior through birth in proper order, from the statement “in women born in the next jāti” and the like; those separated by one or two are also to be known as not resembling their fathers, because of censure for the mother's defect. He shows this accordingly.
+</details>
+
 <details><summary>मानवार्यभाष्यम्</summary>
 
 पदा०-(योगतः) ठीक समय पर (दर्शं, पौर्णमासं, च) दर्श=अमावस्या और पूर्णिमा के (पर्व) पर्वों को (अस्कन्दयन्) न सागता हुआ (यथाविधि, वैतानिकं, अग्निहोत्रं, च, जुहुयात्) शास्त्रानुसार वैतानिक अग्निहोत्र किया करे ॥

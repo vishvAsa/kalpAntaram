@@ -47,6 +47,11 @@ not acquire knowledge from another person who may be reading with the Teacher;�
 तस्मात् प्रश्नपूर्वक्म् एव सन्देहादिमोक्षप्रत्यवायायाचरणीयम् अध्यापनविधिप्रशंसार्थः श्लोकाः । प्रकरणम् उपसंहृत्येदम् अन्यत् तद्धर्मशास्त्रि (?)
 </details>
 
+<details><summary>भारुचिः (En - GPT 6.2 Sol.)</summary>
+
+Therefore one should proceed only after asking, in order to remove doubt and the like and to avert fault. These verses commend the injunction of teaching. Having concluded this section, he teaches another duty of the student [uncertain ending].
+</details>
+
 <details><summary>सर्वज्ञानारायणः (मन्वर्थनिबन्धः)</summary>
 
 अवाप्नुयात् अभ्यस्येत् ।

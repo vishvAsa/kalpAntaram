@@ -81,3 +81,8 @@ See Comparative notes for [Verse 9.149](http://www.wisdomlib.org/hinduism/book/m
 
 **समवर्णासु वा जाता** ज्यायसे मानवर्धनं यत् किंचिद् **दत्वा भजेरन्न् इतरे समम्** । हीनजातिगुणवत्तरेष्व् अयं विधिः सामर्थ्याद् विज्ञेयः ॥ ९.१५६ ॥
 </details>
+
+<details><summary>भारुचिः (En - GPT 6.2 Sol.)</summary>
+
+Those born of women of equal varṇa, having given the eldest something to increase his honour, should divide the remainder equally. This rule is understood by implication when those of lower birth are superior in qualities.
+</details>

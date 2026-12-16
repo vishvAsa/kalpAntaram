@@ -56,6 +56,11 @@ See Comparative notes for [Verse 10.95].
 तस्य सर्वस्वम् अपहृत्य प्रवासं नियमेन कुर्याद् धार्मिको **राजा** । यद्य् अपि चैतत्प्रकरणसामर्थ्यात् क्षत्रियविषयं शास्त्रम्, तथापि समानत्वात् कारणस्य वैश्यशूद्रयोर् अपि विज्ञेयम् ॥ १०.९६ ॥
 </details>
 
+<details><summary>भारुचिः (En - GPT 6.2 Sol.)</summary>
+
+Having taken all his property, the righteous king should necessarily banish him. Although by the force of the subject this śāstra concerns the Kṣatriya, nevertheless because of the sameness of the cause it is to be understood also with regard to the Vaiśya and Śūdra.
+</details>
+
 <details><summary>मानवार्यभाष्यम्</summary>
 
 पदा०-(अनृणः, द्विजः) ऋषि, पितर तथा देव, इन तीन ऋणों से मुक्त हुआ द्विज (समाहितः) स्वस्थचित्त होकर (दश-लक्षणकं, धर्मं, अनुतिष्ठन्) दश लक्षण वाले धर्म का अनुष्ठान करता हुआ (विधिवत्, वेदान्तं, श्रुत्वा) विधिपूर्वक वेदान्त श्रवण करके (संन्यसेत्) संन्यास धारण करे ॥

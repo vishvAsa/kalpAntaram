@@ -90,3 +90,8 @@ See Comparative notes for [Verse 8.364](http://www.wisdomlib.org/hinduism/book/m
 
 अविशेषाभिधानात् सकामाम् अकामां चोत्तमां सेवमानस्य जघन्यस्य वध एव । **समां** तु सकामां सेवमानस्य शुल्कदानं तत्समो वा दण्डः । एतच्छ्लोकनिबन्धनश् च पूर्वः संग्रहणप्रकरणे श्लोकः "अब्राह्मणः संग्रहणे प्राणान्तं दण्डम् अर्हति" इति ॥ ८.३६५ ॥
 </details>
+
+<details><summary>भारुचिः (En - GPT 6.2 Sol.)</summary>
+
+Since the statement is unqualified, there is corporal punishment for a man of lower status who seeks a maiden of higher status, whether willing or unwilling. But for one who seeks a willing maiden of equal status there is payment of the bride-price or a fine equal to it. And the preceding verse in the section on misconduct with women, “a non-Brahmin deserves capital punishment for misconduct with women,” is based upon this verse.
+</details>

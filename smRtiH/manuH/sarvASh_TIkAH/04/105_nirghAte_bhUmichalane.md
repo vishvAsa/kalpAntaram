@@ -78,6 +78,11 @@ fall of meteors and earthquake, there shall be no study for three days.’
 निर्घातादीनां वर्षासु प्रायेण दर्शनाद् **ऋताव् अपीत्य्** उच्यते । **अपि**शब्दाद् अनृताव् अपि ।
 </details>
 
+<details><summary>भारुचिः (En - GPT 6.2 Sol.)</summary>
+
+Because violent crashes and the rest are generally observed in the rains, “even in the season” is said; by the word “even,” also out of season.
+</details>
+
 <details><summary>सर्वज्ञानारायणः (मन्वर्थनिबन्धः)</summary>
 
 उपसर्जनेउपसर्जनहेतौ विकारे युद्धाच्छिद्रादौ एतान्निर्घातादीन् ऋतौ वर्षास्वपि एतच्चाप्रादुष्कृतेष्वप्यग्निषु वाक्यान्तरोपात्तत्वात् ।

@@ -65,3 +65,8 @@ See Comparative notes for [Verse 9.31].
 
 क्षेत्रप्राधान्यात्, मा भूत् परक्षेत्रे बीजापहारः । [अनादिपरंपरासिद्धं च यतः परक्षेत्रजातं न] बीजिनो ऽपत्यम् ॥ ९.४१ ॥
 </details>
+
+<details><summary>भारुचिः (En - GPT 6.2 Sol.)</summary>
+
+Because of the primacy of the field, lest the seed in another's field be lost. And it is established from a beginningless succession that the child born in another's field does not belong to the seed-giver. [Partly restored in the source.]
+</details>

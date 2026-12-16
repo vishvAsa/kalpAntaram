@@ -89,6 +89,11 @@ gods, the dependents, the parents and the teacher; such is the prescribed law.�
 पूवश्लोकोक्तम् अप्य् एतत् गृहस्थस्य पश्चाद् भोजनं पुनर् उच्यते । कथं नामायं प्रोषितो ऽपि सन् तस्मिन् काले भुञ्जानो लुप्तपञ्चमहायज्ञः स्यात् । अथ वा प्रकरणोपसंहारार्थो ऽयं श्लोकः । पूर्वस् त्व् अवशिष्टभोजनार्थः । एवं च सत्य् एतं निन्दावचनम् अशेषं प्रकरणोपसंहारापेक्षं न्याय्यम् ।
 </details>
 
+<details><summary>भारुचिः (En - GPT 6.2 Sol.)</summary>
+
+Although the householder's eating afterwards has been stated in the previous verse, it is stated again. How may it be that, even when away from home and eating at that time, he is one whose five great sacrifices have lapsed? [The rhetorical question is uncertain.] Or this verse is intended to conclude the section, whereas the previous verse was intended to prescribe eating the remainder. Thus the following statement of condemnation is appropriate in relation to the conclusion of the entire section:
+</details>
+
 <details><summary>सर्वज्ञानारायणः (मन्वर्थनिबन्धः)</summary>
 
 गृह्यादेवताः भूतानि ।

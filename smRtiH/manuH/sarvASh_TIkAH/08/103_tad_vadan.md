@@ -65,3 +65,8 @@ who has sinned once through error and is in peril of his life, and is oppressed 
 
 प्राङ्(ड्?)विवाकस् तच् छूद्रानुयोगवचनम् अन्यथा गोरक्षकादिषु ब्राह्मणेषु वदन् धर्मतो ऽर्थेषु व्यवहारेषु, ये साक्षिणः तेषु जानन्न् अपि यथावर्णम् अनुयोगं नाधर्मेण युज्यते । येन दैवीं शास्त्रवतीम् वाचं वदन्ति तां स्मृत्वा मन्वादयः "विप्रान् शूद्रवद् आचरेत्" इति । अस्यानन्तरविधेः स्तुत्यर्थवादः ॥ ८.१०४ ॥
 </details>
+
+<details><summary>भारुचिः (En - GPT 6.2 Sol.)</summary>
+
+The presiding judge, making that statement in questioning Śūdras, otherwise than normally prescribed, with respect to Brāhmaṇas who are cattle-keepers and the like, in matters of dharma, namely lawsuits, although knowing the questioning appropriate to each varṇa, does not incur adharma with respect to those who are witnesses. For Manu and the others, recalling that divine speech, which is in accordance with the treatise, say, “He should treat Brāhmaṇas like Śūdras.” This is explanatory praise of the immediately preceding prescription.
+</details>

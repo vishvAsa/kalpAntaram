@@ -73,6 +73,11 @@ scriptures and great men.’
 **द्वेष**विशेषप्रदर्शनार्थं तत् । परिवर्जनार्थम् आचार्यादिभ्यश् चान्यत्रापि ।
 </details>
 
+<details><summary>भारुचिः (En - GPT 6.2 Sol.)</summary>
+
+This is intended to show a particular form of hatred, for the sake of its avoidance, also towards persons other than the ācārya and the rest.
+</details>
+
 <details><summary>सर्वज्ञानारायणः (मन्वर्थनिबन्धः)</summary>
 
 नास्तिक्यं परलोकनास्तितोपपादनम् । द्वेषोऽपचिकीर्षा । स्तम्भोविनयाभावः । आत्मन्युत्कर्षप्रत्ययोमानम् । द्वेषहेतुरात्मगुणविशेषः क्रोधः । तैक्ष्ण्यंहिसापरता ।

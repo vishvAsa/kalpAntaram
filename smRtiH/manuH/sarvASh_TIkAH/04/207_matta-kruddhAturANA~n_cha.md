@@ -76,6 +76,11 @@ diseased, the enraged, the loose woman, the intoxicated, the enemy, of one who i
 **मत्तक्रुद्धातुरानाम्** इत्य् अतस् तात्पर्यं गृह्यते । मत्तादयो वा यावत् । **केश**ग्रहणं चात्र रोमनखमालादिप्रदर्शनार्थम् । **कीट**ग्रहणं तु तत्सदृशानां क्षुद्रजन्तूनां समाचाराद् विज्ञेयम् । **कामत** इति चैतत् **पादस्पृष्ट**विशेषणम् अकामतो भोजनस्यानुज्ञानार्थम् ।
 </details>
 
+<details><summary>भारुचिः (En - GPT 6.2 Sol.)</summary>
+
+From “of the intoxicated, angry and sick,” their state of mind is apprehended [uncertain reading], or the rule applies as long as they are intoxicated and the rest. The mention of hair also indicates body-hair, nails, dirt and the like. The mention of insects is to be understood from established conduct as referring to similar small creatures. “Intentionally” is a qualification of what has been touched with the foot, for the sake of permitting eating when it was unintentional.
+</details>
+
 <details><summary>सर्वज्ञानारायणः (मन्वर्थनिबन्धः)</summary>
 
 मत्तोमद्यादिना क्रुद्धीभोक्तारंप्रति । आतुरोरोगी । केशकीटाभ्यामवपन्नं मिश्रम् ।

@@ -38,6 +38,11 @@ Thus repeatedly suppressing time (of dissolution) by time (of creation and maint
 भोगस्थितिकालम् उपसंहारकालेन तिरस्कुर्वन् यथेह पुरुषो जाग्रद्वृत्त्या तिरस्करोति एवम् इहाधिकस्य पुनर् हेतोर् येन इति । येन,
 </details>
 
+<details><summary>भारुचिः (En - GPT 6.2 Sol.)</summary>
+
+He supersedes the period of continued experience by the period of dissolution, just as a person here supersedes [one state] by the activity of waking. In this case, however, there is an additional cause [uncertain]. For:
+</details>
+
 <details><summary>सर्वज्ञानारायणः (मन्वर्थनिबन्धः)</summary>
 
 एवमिति । सोचिन्त्यपराक्रमः प्रलयकाल आत्मन्यन्तर्दधे अन्तर्हितान्यकरोत् । भूयः पुनःपुनः । कालंसृष्टिकालं प्रलयकालेन पीडयन् ।

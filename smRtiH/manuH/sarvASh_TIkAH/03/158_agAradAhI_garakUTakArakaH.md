@@ -84,6 +84,11 @@ See Comparative notes for [Verse 3.150].
 **अगारदाही** वेश्वोद्दीपकः । प्रसिद्धो **गरदः** । **कुण्डाशी** वक्ष्यमाणः । सोमविक्रयी लता सोमस्य ज्योतिष्टोमदैवन्दी (?) प्रत्यूषसी पीतसंयुक्ताभिः स्तुतिभिः स्थापको राज्ञाम् (?) । **तैलिककूटकारकौ** अङ्गारदाहाभावे । श्मोद्री प्रसिद्धौ (?) ।
 </details>
 
+<details><summary>भारुचिः (En - GPT 6.2 Sol.)</summary>
+
+An incendiary is one who sets houses alight. The poisoner is well known. The kuṇḍāśin will be stated subsequently. A seller of Soma is one who sells the Soma creeper [the following words about the Jyotiṣṭoma are damaged]. A bard is one who celebrates kings in the morning by appropriate praises [uncertain]. The oil dealer and counterfeiter [the explanation concerning charcoal burning and the final word are damaged] are well known.
+</details>
+
 <details><summary>सर्वज्ञानारायणः (मन्वर्थनिबन्धः)</summary>
 
 गरदोविषदोविप्रव्यतिरिक्तानाम् । कुण्डाशीकुण्डंषष्टिःपलानि तावत्परिमाणतण्डुलानन्नं भोजी । समुद्रयायी नौकया समुद्रसंचारी । बन्दीस्तुतिपाठकः । तैलिकः तैल्यन्त्रप्रवर्तकः । कूटंछद्मतत्कारकः ।

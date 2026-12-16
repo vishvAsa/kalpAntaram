@@ -45,3 +45,8 @@ that even if the attack is made by men ten times the number of the garrison, the
 
 प्रत्यक्षफलत्वं महीदुर्गस्य दर्शयति । एवं च तस्मिन् तस्मिन् दुर्गे गुणो वेदितव्यः ॥ ७.७४ ॥
 </details>
+
+<details><summary>भारुचिः (En - GPT 6.2 Sol.)</summary>
+
+He shows the visible result of an earthen fort. A corresponding advantage is to be understood in each fort.
+</details>

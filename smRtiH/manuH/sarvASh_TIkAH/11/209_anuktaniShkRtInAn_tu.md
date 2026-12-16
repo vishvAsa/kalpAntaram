@@ -100,6 +100,11 @@ indicated, the penance should be prescribed after due consideration of the place
 चण्डालादीनां प्रतिलोमानां हिंसायाम् **अनुक्ता निष्कृतिः**, अथ वा कारणे कृतानुज्ञायां च **नोक्ता निष्कृतिः**, ब्राह्मणवधादिषु आयुधदानादिभिर् हन्तुः प्रीत्यर्थम् । एतेषु **शक्तिं चावेक्ष्य** साधनवयोऽवस्थाशरीरसामर्थ्यकृताम् च पापं च गुरुलघुताविशेषेण सप्रत्ययाप्र्त्ययविशेषेण च । सप्रत्यये ऽपि च क्रोधाद्यनुबन्धेन **प्रायश्चित्तं प्रकल्पयेद्** इत्य् अर्थः । परिषद् दशावरा त्र्यवरा वा । अथ वा "एको ऽपि वेदविद् धर्मम्" इत्य् वक्ष्यति ॥ ११.२०८ ॥
 </details>
 
+<details><summary>भारुचिः (En - GPT 6.2 Sol.)</summary>
+
+No expiation has been stated for injury to Caṇḍālas and other pratiloma groups. Or no expiation has been stated for giving assistance or permission in acts such as killing a Brāhmaṇa, by furnishing weapons and the like for the satisfaction of the killer. In these cases an expiation should be determined after considering capacity, as determined by means, age, condition and bodily ability, and the gravity or lightness of the sin, whether conscious or unconscious, and, even when conscious, whether accompanied by anger and the like. This is the meaning. The assembly should consist of at least ten or at least three persons. Or it will be said, “Even a single knower of the Veda [may declare] dharma.”
+</details>
+
 <details><summary>मानवार्यभाष्यम्</summary>
 
 पदा०-(मण्डले) मण्डल में (पार्ष्णिग्राहं, च, तथा, आक्रंदं, संप्रेक्ष्य) पार्ष्णिग्राह तथा आक्रन्द को देखकर (मित्रावं, वापि, अमित्राव) मित्र वा अमित्र से (यात्राफलं, अवाप्नुयाव) यात्रा का फल ग्रहण करे ॥

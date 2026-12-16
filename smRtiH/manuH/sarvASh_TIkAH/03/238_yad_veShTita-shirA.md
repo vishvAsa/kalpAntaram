@@ -83,6 +83,11 @@ vidyāt tadāsuram*’ for ‘*tadvai rakṣāṃsi bhuñjaṭe*.’\]
 अकृतान्नश्राद्धे तु प्राप्तानाम् एषां प्रतिषेधः । वक्ष्यति "प्राणि वा यदि वाप्राणि" (म्ध् ४.११७) इति । **भुङ्क्त** इति । ग्रहीतुर् हस्तेन द्रष्टव्यसम्बन्ध उच्यते । "पाण्यास्यो हि द्विजः स्मृतः" (म्ध् ४.११७) इति वचनात् । भोजने ऽपि चार्थप्राप्तिर् अस्त्व् एव । एकदा यथासम्भवम् अर्थप्रतिषेधो ऽयम् अधिकृतनियमस्तुत्यर्थः । सर्वप्रकारे च श्राद्धे,
 </details>
 
+<details><summary>भारुचिः (En - GPT 6.2 Sol.)</summary>
+
+In a śrāddha consisting of uncooked food this prohibits these practices when they might otherwise occur. He will say प्राणि वा यदि वाप्राणि (4.117), “whether animate or inanimate.” “Eats” here indicates the relation to the hand of the recipient that is to be understood, because of the statement पाण्यास्यो हि द्विजः स्मृतः (4.117), “the twice-born man's hand is remembered as his mouth.” And the application in the case of eating itself is certainly established. Or the prohibition of the act, as applicable on each occasion, serves to praise the restraints prescribed for the eligible man. And in every kind of śrāddha:
+</details>
+
 <details><summary>सर्वज्ञानारायणः (मन्वर्थनिबन्धः)</summary>
 
 वेष्टितशिराः सोष्णीषः ।

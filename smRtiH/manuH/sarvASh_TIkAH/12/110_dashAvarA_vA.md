@@ -62,3 +62,8 @@ consisting of at least ten members shall decide disputed points of Law.’
 
 तं दर्शयति ।
 </details>
+
+<details><summary>भारुचिः (En - GPT 6.2 Sol.)</summary>
+
+He shows what that assembly is:
+</details>

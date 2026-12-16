@@ -160,6 +160,11 @@ See Comparative notes for [Verse 8.53].
 **ब्रूहीत्य् उक्तश् च न ब्रूयात्** प्रतिपादनकाले पराभव[भीत्या नोत्तरं ददाति । **उक्तं च न वि**]**भावयेत्** साक्षिभिः, अभावाद् वा तेषां विवक्षासम्यग्दर्शनाद् वा । **न च पूर्वापरं विद्यात्**- साक्षिगतम् अन्यत्र व्यवहारगतम् उक्तम् एव । **तस्माद् अर्थात् स हीयते** ॥ ८.५६ ॥
 </details>
 
+<details><summary>भारुचिः (En - GPT 6.2 Sol.)</summary>
+
+“Who, told to speak, does not speak”: at the time of establishing the matter he does not give a reply out of fear of defeat. “Does not substantiate what he has said” by witnesses, owing to their absence or to his having correctly perceived their intention [uncertain]. “And does not know what precedes and follows”: here it refers to the witnesses; elsewhere the inconsistency in the litigation has already been stated. He loses that claim.
+</details>
+
 <details><summary>मानवार्यभाष्यम्</summary>
 
 पदा०- मूत्रं, पुरीषं, छर्दनं, वा) मूत्र, विष्ठा, थूक्=खकार कुल्ला तथा (अन्यत्, वा, अमेध्यलिप्तं) विष्ठा आदि अशुद्ध पदार्थों से लिपटे हुए वस्त्रादि (वा) अथवा (लोहितं, वा, विषाणि) रुधिर वा विषैले पदार्थ (अप्सु, न, समुत्सृजेत्) जल में न डाले ॥

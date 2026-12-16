@@ -127,6 +127,11 @@ mouse, the twice-born becomes purified by living on barley-meal for one day.’
 **क्रव्यादो** मांसभक्षकान् एव गृह्णाति (?), नैवं चान्येषाम् उभभक्षणादीनां मयूरादीनां प्रतिषेधः । तथा **ग्रामनिवासिनः** अक्रव्यादो ऽपि पारावतादीन् **अनिर्दिष्टांश्** **चैकशफान्** इति शास्त्रान्तरे एकशफा (?) एव प्रतिषिध्यन्ते । अस्त्रादयो (?) निर्दिश्यन्ते च । एकशफश्रुतौ भक्ष्यत्वेन त्व् आशु बडवाम् आलभेत गौरमहत् (?) गर्दभं प्रजाकामतस् तस्य मांसम् अश्नीयाद् इत्य् आध्वर्यवश्रुतिस् तत्सिद्धत्वाद् एवास्यानारम्भ इति चेन् न । तद्दर्शनेन प्रवृत्तिप्रसङ्गात् प्रतिषेधः । ये त्वचान् आम्नाय इतिवत् **टिट्टिभं चैव वर्जयेच्** छुचि भक्ष्यम् अपि सन्तः –
 </details>
 
+<details><summary>भारुचिः (En - GPT 6.2 Sol.)</summary>
+
+“Flesh-eating”: it refers specifically to those that eat flesh; there is no consequent prohibition of others, such as peacocks, that feed on both kinds of food [reading uncertain]. Likewise those dwelling in villages, even when not flesh-eaters, such as pigeons. “Single-hoofed animals not expressly mentioned”: in another treatise single-hoofed animals are prohibited and certain [exceptions] are designated [the names in the transcript are damaged]. There is also a Śruti of the Adhvaryus indicating the edibility of a single-hoofed animal, as where one desirous of progeny is to immolate a mare or an ass and eat its flesh [the quotation is corrupt]. If it be said that since that is already established, the present statement need not be undertaken, no: the prohibition is made because one might otherwise act on seeing that passage. As with the expression [concerning skin in a Vedic passage; uncertain], the ṭiṭṭibha too is to be avoided even if pure and edible [the sentence is damaged].
+</details>
+
 <details><summary>सर्वज्ञानारायणः (मन्वर्थनिबन्धः)</summary>
 
 क्रव्यं मांसं तन्मात्रादः क्रव्यादः । ग्रामनिवासिनोयाममात्रचरान् । अनिर्दिष्टान् भक्ष्यत्वेनानुक्तान् । तथैकशफानश्वादीन् ।

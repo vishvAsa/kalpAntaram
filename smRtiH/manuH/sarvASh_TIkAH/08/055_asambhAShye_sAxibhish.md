@@ -53,6 +53,11 @@ See Comparative notes for [Verse 8.53].
 सभातो ऽन्यत्रोपह्वर एकाकी साक्षिभिः सह **संभाषते मिथः** । असाव् अपि साक्षिभेदाशङ्कया जीयते । साक्षिणश् च पृच्छ्यमानान् नेच्छति, केनचिद् व्याजेन व्यवहारगतेनैव राजतन्त्रानुग्रहप्रदर्शनेन वा साक्षिप्रश्नकाले कार्यान्तरव्यासङ्गेन केनचिद् व्यवहारस्थानान् निष्पतिः, राजोपकारप्रदर्शनेन वेत्य् उक्तम्, यतः "तस्माद् अर्थात् स हीयते" इत्य् एवं वक्ष्यति ॥ ८.५५ ॥
 </details>
 
+<details><summary>भारुचिः (En - GPT 6.2 Sol.)</summary>
+
+In a secluded place outside the assembly, he converses privately with the witnesses alone. He too is defeated because of the suspicion of tampering with witnesses. And he does not wish the witnesses to be questioned, on some pretext pertaining to the litigation itself or by pointing to a service to the royal administration; or he departs from the place of litigation at the time the witnesses are being questioned, through involvement in some other business or by pointing to a service to the king. For he will say, “He loses that claim.”
+</details>
+
 <details><summary>मानवार्यभाष्यम्</summary>
 
 पदा०-(सन्धिवेलायां, न, अश्नीयात्) सायं प्रातः सन्ध्या काल में भोजन न करे (न, गच्छेत्, न, अपि, संविशेत) न कहीं जाय और न शयन करे (नच, एव, भूमिं प्रालिखेत्) न पृथिवी पर लकीरें खींचे (आत्मनः, स्रजं, उपहरेत्) पहनी हुई फूलों की माला को सन्ध्या समय न उतारे ॥

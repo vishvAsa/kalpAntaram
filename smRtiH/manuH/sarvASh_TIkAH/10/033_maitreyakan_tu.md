@@ -68,3 +68,8 @@ See Comparative notes for [Verse 10.6].
 
 **मैत्रेयकं** तु नाम्ना मैरेयकं वा पाठान्तरेण वैदेहको जनयति, वैश्यजातो ब्राह्मण्यां य उक्तः । मैत्रेयकं च गुणेन विशिनष्टि **माधूकं** मधुरभाषिणम् । संप्रसूयते आयोगव्याम् एवाधिकृतायाम् । तस्य वृत्तिनिर्देशः- **नॄन् प्रशंसत्य् अजस्रं यो घण्टाताडो ऽरुणोदये**, प्रातर् गायंस् तु वन्दनादिभिः ॥ १०.३३ ॥
 </details>
+
+<details><summary>भारुचिः (En - GPT 6.2 Sol.)</summary>
+
+By name Maitreya, or Maireyaka according to a variant reading, is begotten by the Vaidehaka stated to be born from a Vaiśya in a Brahmin woman. He qualifies the Maitreya by a quality, mādhūka, speaking sweetly. He begets him in the Āyogava woman who is the subject. His livelihood is stated: “who constantly praises men and strikes a bell at dawn,” singing in the morning with salutations and the like.
+</details>

@@ -106,3 +106,8 @@ See Comparative notes for [Verse 9.60].
 
 अनयोः स्मृत्योर् द्वितीयपुत्रजननस्मृतिर् ज्यायसी, सन्तानानुग्रहात् । कारणम् अत्र गृह्यत इति चेद् उभयत्र कारणग्रहणाद् अप्रवृत्तिर् एवं सति स्यात् ॥ ९.६१ ॥
 </details>
+
+<details><summary>भारुचिः (En - GPT 6.2 Sol.)</summary>
+
+Of these two Smṛtis the Smṛti concerning the begetting of a second son is weightier, because it benefits the continuation of the line. If it is said that the reason is expressed here, then because a reason is expressed in both, there would be no proceeding at all. [The last inference is somewhat uncertain.]
+</details>

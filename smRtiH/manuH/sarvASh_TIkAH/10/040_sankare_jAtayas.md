@@ -65,3 +65,8 @@ See Comparative notes for [Verse 10.6].
 कर्मणा शास्त्रोपदिष्ट-जातिर् अनुमातव्या ।  
 जाति-प्रदर्शनाच् च स्व-कर्मस्व् एते नियोज्याः ॥ १०.४० ॥
 </details>
+
+<details><summary>भारुचिः (En - GPT 6.2 Sol.)</summary>
+
+The jāti taught in the śāstra is to be inferred from the occupation. And by the ascertainment of their jāti they are to be assigned their own occupations.
+</details>

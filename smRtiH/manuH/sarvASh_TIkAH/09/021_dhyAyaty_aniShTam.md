@@ -49,3 +49,8 @@ This verse is quoted in *Vivādaratnākara* (p. 413);—and in
 
 एवं च मनोव्यभिचारे एतद् विज्ञेयम् । "यादृग्गुणेन भर्त्रा स्त्री संयुज्येत यथाविध्", तादृग्व्यभिचारस्य निह्नवः प्रमार्जनं प्रायश्चित्तम् अस्य मन्त्र[द्वारेण] । न केवलं मनोव्यभिचारप्रदर्शकम् एतत्, किं तर्हि कर्मव्यभिचारप्रायश्चित्तम् एव विज्ञेयम् ॥ ९.२१ ॥
 </details>
+
+<details><summary>भारुचिः (En - GPT 6.2 Sol.)</summary>
+
+Thus this is to be understood with regard to mental transgression. “With a husband of whatever qualities a woman is duly united”: the removal of such a transgression, its wiping away, is the expiation through this mantra. It is not merely illustrative of mental transgression; rather it is to be understood as an expiation for transgression in deed itself. [The sequence of the citation is uncertain in the transcript.]
+</details>

@@ -63,3 +63,8 @@ the case of a patient of high rank should pay the highest amercement;—the midd
 
 प्रथममध्यमौ साहसोत्तरपदाव् एतौ द्रष्टव्यौ । विना शास्त्रेण । [अथ]वा सति शास्त्राध्ययने मिथ्या ये चिकित्सायां वर्तन्ते मानुषामानुषेषु तेषाम् एष दमः ॥ ९.२८४ ॥
 </details>
+
+<details><summary>भारुचिः (En - GPT 6.2 Sol.)</summary>
+
+These terms “first” and “middle” are to be understood with sāhasa as their latter member. Without the śāstra, or even when there has been study of the śāstra, those who act wrongly in treatment, of human or non-human beings, incur this fine.
+</details>

@@ -79,6 +79,11 @@ The verse is quoted also in *Parāśaramādhava* (Ācāra, p. 52),—and in
 न केवलं जिह्वोपस्थविषय एव प्रसङ्गो वार्यते । किं तर्ह्य् अन्येष्व् अपि शीतादिषु श्रोत्रादिविषयेषु । अतः सर्वग्रहणम् ।
 </details>
 
+<details><summary>भारुचिः (En - GPT 6.2 Sol.)</summary>
+
+The reference to the Vedic Agnihotra and the like is a restatement, an illustration serving as explanatory praise. Just as the Vedic Agnihotra and the like, through their performance, are means of the highest excellence, so is the observance of the vows to be taught. This alone is the commendation. Accordingly, “these lead to heaven” was said (4.13). Alternatively, because the remembrance of these rules might be challenged, this observance of vows, as in worldly practice [uncertain], is itself taught in the Veda. On the view that the remembered text of revelation has disappeared, or on the view that the remembrance arises from Vedic indications, adopting the position of inference, its purpose as praise must be explained as before. Even on the view of the independence of Smṛti, its authority from its connection with Vedic indications has been explained previously [conjectural reading]. This is its praise, or an implicit comparison. How? “Taught in the Veda” means like what is taught in the Veda. What is that? The observance of vows that is to be taught, one's own act. Whose? The personal duty of the snātaka. Thus he should perform it constantly and tirelessly. Its injunction of the result is “for by doing it according to his ability he attains the highest state.” Because this is so, those very vows are stated.
+</details>
+
 <details><summary>सर्वज्ञानारायणः (मन्वर्थनिबन्धः)</summary>
 
 स्वकंस्वाश्रमवर्णोक्तं । कुर्याद्यथाशक्ति ।

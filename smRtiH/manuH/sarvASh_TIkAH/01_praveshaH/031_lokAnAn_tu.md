@@ -79,6 +79,11 @@ It is refreshing to find Medhātithi regarding this account of the castes issuin
 **विवृद्धिं** वृष्टिबाहुल्यं वा । एतच् चोभयं कर्मतः । कर्म च दृष्टादृष्टं ब्राह्मणादिसंश्रितम् । यतो ऽयमोतराधर्य्य(मुत्तराधर्य?)विवक्षयोपकारविशेषप्रदर्शनसम्बन्धेन वा मुखादिष्व् अग्न्यादिसम्बन्धापेक्षया वा मुखादिकर्मयोगाद् वा तत्प्रभावो गुणप्रवृत्त्योच्यते । वर्णानां तथा च कृत्वा मिथुनसम्प्रयोगद्वारेणेमां सृष्टिम् आचक्षते ।
 </details>
 
+<details><summary>भारुचिः (En - GPT 6.2 Sol.)</summary>
+
+Prosperity means growth or abundance of rain. Both arise from karma. Karma is of the visible and invisible kinds and is dependent upon Brāhmaṇas and the other varṇas. Therefore their origin from the mouth and the other parts is expressed figuratively, with the intention of showing their relative higher and lower status, or with reference to the particular assistance they render, or with regard to the connection of Agni and the others with the mouth and other parts, or because of the association with the functions of the mouth and the other parts. [The reading concerning the relation between the higher and lower is reconstructed from the proposed variant.] Having described the varṇas in this way, the text states the creation that occurs through the union of a pair.
+</details>
+
 <details><summary>सर्वज्ञानारायणः (मन्वर्थनिबन्धः)</summary>
 
 लोकानामिति । मुखादिना मुखेन होमादिना ब्राह्मणं क्षत्रेण रक्षेयेत्यादिक्रियाभि स्तैस्तैर्वर्णैर्लोकरक्षणसंवर्तनार्थम् ।

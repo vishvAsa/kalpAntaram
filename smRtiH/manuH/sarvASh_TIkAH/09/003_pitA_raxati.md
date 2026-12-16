@@ -130,6 +130,11 @@ widow is without a son, the members of her husband’s family shall be her maste
 एवं च सति [न] राजनि भर्तर्य् एव वासाम् अस्वातन्त्र्यम्, किं तर्हि यथावयः पित्रादिषु । तत्संरक्षणपरे च वाक्ये न पित्रादयो वयोविभागाश्रयेण हित्रादिस्त्रीणां रक्षितारो नियम्यन्ते । एवं च सति सर्वदा सर्वेषां तद्रक्षणोपदेशो ऽयं सामर्थ्याद् विज्ञेयः । सर्वत्र लड् द्रष्टव्यो विध्यर्थे रक्षेद् इत्य् एवं छान्दसत्वाविशेषात् । स्मृतेर् युक्तं तल्लक्षणम् अत्र । यतश् चैतद् एवम् अतः ॥ ९.३ ॥
 </details>
 
+<details><summary>भारुचिः (En - GPT 6.2 Sol.)</summary>
+
+Thus their dependence is not upon the king or the husband alone; rather it is upon the father and the rest according to age. And in a sentence directed towards their protection, the father and the rest are not exclusively assigned as protectors of women according to such distinctions of age. Thus by implication this is to be understood as a teaching that all are to protect them at all times. Everywhere the present tense is to be understood in an injunctive sense, “should protect,” since the language has the same metrical character. The corresponding characterization of Smṛti is proper here. And since this is so—
+</details>
+
 <details><summary>मानवार्यभाष्यम्</summary>
 
 पदा०-(वेदानां,अनभ्यासेन) वेदों का अनभ्यास (आचारस्य, वर्जनात) सदाचार के त्याग (आलस्यात्) सत्कर्मों में आलस्य करने (च) और (अन्नदोषात्) अभक्ष्य पदार्थों के दोष से (मृत्युः) मृत्यु (विप्रान्) ब्राह्मणों को (जिघांसति) मारना चाहता है ॥ भाष्य-मनुजी ने उन ऋषियों को यह उत्तर दिया कि वेदों का पठन पाठन न करने, आचार के छोड़देने, सत्कर्मों के वर्ष पर्य्यन्त जीवित रहते हैं ॥ सं०-अब अभक्ष्य पदार्थों का कथन करते हैं:-

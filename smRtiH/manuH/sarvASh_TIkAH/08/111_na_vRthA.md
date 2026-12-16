@@ -60,3 +60,8 @@ punishment, an ordeal cannot take place. An ordeal shall be administered to liti
 
 इयं च मिथ्याशपथनिन्दा प्रत्यवायदर्शनेन प्रतिषिद्धवर्जनार्थापि सती सत्यशपथप्रशंसार्था सम्पद्यत इत्य् अविपर्ययः । सामर्थ्याद् अस्य मिथ्याशपथस्य सर्वत्र प्रत्यवायहेतुत्वे प्राप्ते; यत्र तन् नेष्यते प्रत्यवायहेतुत्वम् अस्य, तत्रेदं तद् अपवादार्थम् आरभ्यते ॥ ८.११२ ॥
 </details>
+
+<details><summary>भारुचिः (En - GPT 6.2 Sol.)</summary>
+
+And this condemnation of a false oath, though intended to induce abstention from what is prohibited through showing its adverse consequence, also serves as praise of a truthful oath. Thus there is no contradiction. When by implication this false oath is liable to produce an adverse consequence in every case, in the case where its producing such a consequence is not intended, this is begun as an exception to it.
+</details>

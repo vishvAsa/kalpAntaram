@@ -51,6 +51,11 @@ Buhler wrongly attributes to Medhātithi the reading
 न तु देवानाम् अनधिकारात् । तेन तेषां तदानीम् आहवहतानाम् इत्य् अस्यार्थवादो ऽयं प्रतीयते ।
 </details>
 
+<details><summary>भारुचिः (En - GPT 6.2 Sol.)</summary>
+
+Not those of the gods, because the gods are not eligible for such rules. Accordingly this is understood as an explanatory statement regarding those killed at that time in battle and the like.
+</details>
+
 <details><summary>सर्वज्ञानारायणः (मन्वर्थनिबन्धः)</summary>
 
 नास्याशौचमसाधारणलोकेशकर्मणि । शौचाशौचं हि मिलितंमर्त्यानामेव न देवानां तेषां शौचमात्रत्वात् । लोकेशप्रभवोह्ययमतोनास्याशौचमित्यर्थः । लोकेशप्रभवोऽप्ययैतितुकचित्पाठस्तत्र लोकेश प्रभवे नृपेशाऐचाशौचयोरप्ययोऽभ्यपनयोऽतोयस्य शौचमाशौचंवाऽपनेतुमिव्छति तस्य तदपनयोभवतीत्यर्थः ।

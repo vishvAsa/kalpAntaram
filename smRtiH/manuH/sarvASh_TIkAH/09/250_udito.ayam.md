@@ -37,3 +37,8 @@ This verse is quoted in *Vivādaratnākara* (p. 618).
 
 सर्वव्यवहारोपसंहरार्थश्लोकः ॥ ९.२५० ॥
 </details>
+
+<details><summary>भारुचिः (En - GPT 6.2 Sol.)</summary>
+
+The verse is for the sake of concluding all judicial procedure.
+</details>

@@ -109,6 +109,18 @@ supported by rich persons:—father, mother, teacher, wife, children, a poor man
 अतस् तेषाम् उपरोधेन यद् अन्यत् करोत्य् और्ध्वदेहिकम् इष्टं पूर्तं वा युक्तम् अस्यासुखोदर्कत्वं प्रत्यवायोत्पत्त्या च तत्रेह चेति । अपरे तु पूर्वश्लोकपादम् एवं पठन्ति "मध्वास्वदो विषापात" इति, अर्थस् तु यथोक्त एव ॥ ११.९ ॥
 </details>
 
+<details><summary>भारुचिः (En - GPT 6.2 Sol.)</summary>
+
+Mother and father, wife and children are dependants. And accordingly it was said, “Desiring to rescue his elders and dependants.” And thus another Smṛti:
+
+वृद्धौ च मातापितरौ साध्वी भार्या सुतः शिशुः ।  
+अप्य् अकार्यशतं कृत्वा भर्तव्या मनुर् अब्रवीत् ॥
+
+“An aged mother and father, a virtuous wife and a little son must be maintained even by doing a hundred things that should not be done, Manu declared.”
+
+Thus whatever else one does for the hereafter, sacrifice or works of public benefit, by distressing them, its production of unhappiness is appropriate owing to the arising of an evil consequence both there and here. Others read the quarter of the preceding verse as “a taste of honey and an initial effect of poison”; the meaning is as stated.
+</details>
+
 <details><summary>मानवार्यभाष्यम्</summary>
 
 पदा०-(सः) राजा (कार्यं) कार्य (शक्तिं) शक्ति (देशकालौ, च, तत्त्वतः, अवेक्ष्य) देश और काल को यथार्थतया विचारकर (धर्मसिद्ध्यर्थं) धर्मसिद्धि के लिये (पुनः, पुनः, विश्वरूपं, कुरुते) बार २ अनेक प्रकार का रूप धारण करता है ॥

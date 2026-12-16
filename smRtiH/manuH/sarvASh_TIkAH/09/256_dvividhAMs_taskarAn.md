@@ -67,3 +67,8 @@ receive bribes, robbers, gamblers, public prostitutes, those who roam about in d
 
 चारचक्षुर्भिः पार्थिवैः परद्रव्यनिर्हरतां तास्कर्यं विज्ञेयम् । आदरार्थं चायम् उपदेशः आदाव् एषां विज्ञेयः ॥ ९.२५६ ॥
 </details>
+
+<details><summary>भारुचिः (En - GPT 6.2 Sol.)</summary>
+
+The theft of those who take away another's property is to be known by rulers whose eyes are spies. This instruction is to be understood at the outset, to produce diligence concerning them.
+</details>

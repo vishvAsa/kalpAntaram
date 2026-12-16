@@ -177,6 +177,11 @@ years old, the impurity attaches to the parents only.’
 विशेषविधिर् अयम् अस्य विज्ञेयः । एकाह एव न त्र्यहम् । वर्षाभावे सन्निवृत्तच्**औलकानां** त्र्यहविधिर् एव नेतरे दशाहादयः । प्राग् एवोपनयनान्(?) **निर्वृत्तचौलका** गृह्यन्ते । येषां च संस्कारान्तरप्राप्तिर् उपनयनलक्षणा तेषां व्यपदेशान्तरं जायते, "उपनीता" इति ।
 </details>
 
+<details><summary>भारुचिः (En - GPT 6.2 Sol.)</summary>
+
+This is to be understood as a special rule in this connection: one day alone, not three days. For those whose tonsure has been performed [under the circumstances indicated; reading uncertain] the rule is three days alone, not the other periods beginning with ten days. Those whose tonsure has been performed, but who have not yet been initiated, are understood. For those for whom another sacrament, namely initiation, has been attained, another designation arises, “the initiated.”
+</details>
+
 <details><summary>सर्वज्ञानारायणः (मन्वर्थनिबन्धः)</summary>
 
 अकृतचूडानांमरणे नैशिकी निशाव्यापिनीएकाहोरात्रमशुद्धिरित्यर्थः । अत्र चादन्तजातमरणेपि प्रागाशौचमात्रस्योक्तत्वादेकाहापकर्षः । सद्यः शौचमेवाशौचंतच्च स्नानपर्यन्ताशौचम् । निवृत्तचूडानां प्रागुपनयनान्मरणेत्रिरात्रंऊनद्विवार्षिकमित्यग्रे वक्ष्यमाणत्वात् कृतचूडापदंपूर्णाद्विवर्षतोपलक्षणम् ।

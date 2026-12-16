@@ -222,6 +222,11 @@ harm in a man eating with his own wife, or her leavings.’
 यमनियमार्थाः श्लोकाः स्नातकस्य ऋजूत्वान् न व्याख्याताः ।
 </details>
 
+<details><summary>भारुचिः (En - GPT 6.2 Sol.)</summary>
+
+The remainder permitted by the statement नित्यम् आस्यं शुचि स्त्रीणाम्, “the mouth of women is always pure” (5.130), is understood from this prohibition to relate to intercourse. [The subsequent expression is uncertain.] Otherwise, since prohibition of eating together with his wife would already be established by the prohibition of the leavings of women and Śūdras, the repeated prohibition would be unnecessary. Nor does this permit eating together with other women [the example is corrupt], nor the leavings of his wife apart from eating. This being so, from reason and the conduct established by Smṛti [the final statement concerning the three twilights and loss of understanding is corrupt]. And therefore:
+</details>
+
 <details><summary>सर्वज्ञानारायणः (मन्वर्थनिबन्धः)</summary>
 
 सार्धमेकपात्रे क्षुवतींक्षुतंकुर्वतीं आसीनांयथासुखंदेहसंवरणादिशून्याम् ।

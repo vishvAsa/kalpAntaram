@@ -72,6 +72,11 @@ See Comparative notes for [Verse 3.97].
 त्रिभिः श्लोकैर् अतिथिलक्षणम् । भिक्षुलक्षणं चेदं सार्थवादं द्रष्टव्यम् ।
 </details>
 
+<details><summary>भारुचिः (En - GPT 6.2 Sol.)</summary>
+
+The three verses give the characteristics of a guest. They should be understood as also giving the characteristics of the mendicant, together with the explanatory commendation.
+</details>
+
 <details><summary>सर्वज्ञानारायणः (मन्वर्थनिबन्धः)</summary>
 
 विप्रेषु मुखानिविप्रमुख्यानितद्रूपेष्वग्निषु मुखशब्दोयंमुख्यार्थेपि पठ्यते । वक्ष्यार्थंवंतुपपः समृद्धेष्वित्ययोगाद्वेयं । दुर्गात् इहलौकिकदुःखहेतोःपापात् । महतःकिल्बिषात् पारलौकिकदुःखहेतोः ।

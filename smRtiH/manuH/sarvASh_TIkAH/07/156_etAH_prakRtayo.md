@@ -56,3 +56,8 @@ See Comparative notes for [Verse 7.155].
 
 **एताः प्रकृतयो मण्डलस्य** व्याख्याताः । अष्टौ चान्या आसां प्रकृतीनाम् एकैकस्याः प्रकृतेर् मित्रं मित्रमित्रं चेति द्वे द्वे प्रकृती उच्येते । एका अष्टौ चान्याः प्रसंख्याताः । एवम् उभयतो ऽपि द्वादश भवन्ति ॥ ७.१५६ ॥
 </details>
+
+<details><summary>भारुचिः (En - GPT 6.2 Sol.)</summary>
+
+These constituents of the circle have been explained. Eight others: two constituents each are stated for every one of these, a friend and a friend's friend. Thus eight others are enumerated; so altogether there are twelve.
+</details>

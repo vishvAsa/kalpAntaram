@@ -76,6 +76,11 @@ sacrifice-seller.’
 सर्व एते तत्कर्माणस् तच्छब्दैर् ब्राह्मणादय एवं सन्तः प्रतिषिध्यन्ते, प्राप्तप्रतिषेधसामर्थ्यात् । पूर्वत्र रङ्गोपरक्तो ऽपि **शौलूष**कर्मा तच्छब्देनोक्तः । इह पुनर् असौ पुरुषो ऽपि रङ्गावतारकर्मा निन्द्यते यायकश् च । नर्तकः पूर्वम् उक्तः । इह पुनर् नर्तकादिर् गृह्यते ।
 </details>
 
+<details><summary>भारुचिः (En - GPT 6.2 Sol.)</summary>
+
+A śailūṣa is [an actor, from] the observation of usage in this sense in the Bhārata: शैलूष इव राजन्, “like an actor, O king.” Thus even Brāhmaṇas and the rest, when engaged in that occupation, are so spoken of figuratively. Others describe a śailūṣa as a man who makes his wife an object of commerce.
+</details>
+
 <details><summary>सर्वज्ञानारायणः (मन्वर्थनिबन्धः)</summary>
 
 पिशुनः परगुणासहनः । क्रतुविक्रयिकः परगतफलमुद्दिश्य क्रतुकारी । शैलूषोनटवृत्तिः । तुन्नवायः सूचीसीवनवृत्तिः ।

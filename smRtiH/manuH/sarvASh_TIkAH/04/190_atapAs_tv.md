@@ -65,6 +65,11 @@ learning and austerities; if he does accept it, he drags down himself as well as
 एवं च सति तपोविज्ञानसहायम् अत्रोपदेशाद् विज्ञेयम् । पूर्वविधिवद् अध्यनग्रहणं च विज्ञानाधिकारसामर्थ्यात् । तदर्थं विज्ञेयं स्वार्थं वा तपसो विशेषणार्थं वा । अतपस्वी यो **ऽनधीयान** इति प्रकृतार्थोपसंहारम् इदानीं करोति ।
 </details>
 
+<details><summary>भारुचिः (En - GPT 6.2 Sol.)</summary>
+
+Thus austerity and knowledge are to be understood here as cooperating means from the teaching. And the mention of study, as in the previous rule, is from the implication of the topic of knowledge. It is to be understood as having that purpose, or its own purpose, or as a qualification of austerity. “One without austerity who does not study”: now he concludes the subject in hand.
+</details>
+
 <details><summary>सर्वज्ञानारायणः (मन्वर्थनिबन्धः)</summary>
 
 अनधीयानोपि अतिशयिततया न मज्जतीत्येतदर्थमतपस्वीति । प्लवोभेडः तेनदात्रासह मज्जति । दातुरपि तादृक्फलाभावान्मज्जनोक्तिः ।

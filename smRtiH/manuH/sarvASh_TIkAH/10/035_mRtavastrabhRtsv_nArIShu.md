@@ -67,6 +67,11 @@ See Comparative notes for [Verse 10.6].
 त्रिभ्यो यथोपदिष्टेभ्यो वर्णेभ्यो दस्युवैदेहकनिषादेभ्यः श्लोकत्रयाधिकृतेभ्यः । ये तु पुनः "सूतो दस्युर् आयोगवे" (?) इत्य् एवं प्रथमश्लोकस्यान्त्यपादं पठन्ति तेषां तत्र क्षत्रियजातो ब्राह्मण्यां सूत उक्तः । एवं सूतवैदेहकनिषादेभ्यः एवंविधेभ्य आयोगविषु श्लोकत्रयोपदिष्टा नामतो वर्णा जायन्ते ॥ १०.३५ ॥
 </details>
 
+<details><summary>भारुचिः (En - GPT 6.2 Sol.)</summary>
+
+From the three varṇas as taught, the Dasyu, Vaidehaka and Niṣāda, the subjects of the three verses. But for those who read the last quarter of the first verse as “a Sūta begets in an Āyogava woman” [variant corrupt], the Sūta there is the one stated to be born from a Kṣatriya in a Brahmin woman. Thus from Sūtas, Vaidehakas and Niṣādas in Āyogava women of this kind are born the varṇas taught by name in the three verses.
+</details>
+
 <details><summary>मानवार्यभाष्यम्</summary>
 
 सं०-अब तीन ऋणों का वर्णन करते हैं:-

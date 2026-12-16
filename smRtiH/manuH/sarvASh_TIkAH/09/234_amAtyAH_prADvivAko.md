@@ -54,3 +54,8 @@ See Comparative notes for [Verse 9.234]
 
 **अमात्यो** राज्ञा नियुक्तो ब्राह्मणः व्यवहाररक्षणे । तथा चोक्तम्- "तदा नियुञ्ज्याद् विद्वांसं ब्राह्मणं कार्यदर्शने" इति । **प्राङ्विवाकास्** तु पृथग् वेदशास्त्रज्ञातारः । तथा चोक्तम्- "यस्मिन् देसे निषीदन्ति विप्रा वेदविदस् त्रयः" इति । एते यत् कुर्युः कार्यम् अन्यथा रागादिभिः कारणैः, असंनिहिते राजनि, **तत् स्वयं नृपतिः कुर्यात्** । पुनस् **तान् सहस्रं दण्डयेत्** । पणानाम् इत्य् उक्तपरिभाषम् एतत् । समुदाये चैषां दण्डचोदना, यथा "गार्ग्याश् शतं दण्ड्यन्ताम्" इति ॥ ९.२३४ ॥
 </details>
+
+<details><summary>भारुचिः (En - GPT 6.2 Sol.)</summary>
+
+The minister is the Brahmin appointed by the king to protect judicial procedure. Accordingly it was said, “then he should appoint a learned Brahmin to examine cases.” The judges are distinct knowers of the Vedic śāstra. Accordingly it was said, “in the place where three Brahmins knowing the Veda sit.” Whatever case these men decide otherwise than they should, on account of attachment and other causes, when the king is not present, the king himself should decide. Then he should fine them a thousand. “Of paṇas” is understood from the definition already stated. The prescription of the fine is for them collectively, as in “let the Gārgyas be fined a hundred.”
+</details>

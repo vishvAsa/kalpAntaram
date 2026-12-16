@@ -122,3 +122,8 @@ Do. (I7.60-61).—‘The king conversant with the virtues of conciliation, shoul
 
 एतस्मिन् राजमण्डल इमाश् चतस्रो जाजप्रकृतयो मुख्या भवन्ति, **विजिगीषुर् अरिर् मध्य उदासीन** इति । तत्रैतेषाम् एव यो राजप्रकृतिसंपन्नो ऽहम् एवेमां पृथिवीं जेष्य इत्य् अभ्युक्षितः स **विजिगीषुर्** उत्साहशक्तियोगात् । **शत्रुस्** त्रिविधः, सहजः [प्राकृतः कृत्रिमो भूम्यनन्तर इति । मध्यमः, अनयोर् अरिविजिगीष्वोर् असंहतयोर् निग्रहसमर्थः । उदासीनो ऽरिविजिगीषुमध्यमानाम् असंहतानाम् ॥ ७.१५५ ॥
 </details>
+
+<details><summary>भारुचिः (En - GPT 6.2 Sol.)</summary>
+
+In this circle of kings these four royal constituents are principal: the one desiring conquest, the enemy, the middle king and the neutral king. Of these, the one who, endowed with the qualities of a king, is intent upon the thought, “I myself shall conquer this earth,” is the one desiring conquest, through the possession of the power of energy. The enemy is threefold: natural, geographically immediate, and created [the reading is partly restored and uncertain]. The middle king is capable of restraining the enemy and the would-be conqueror when they are not united. The neutral king [is capable of restraining] the enemy, the conqueror and the middle king when they are not united.
+</details>

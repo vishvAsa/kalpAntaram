@@ -83,6 +83,11 @@ for other substances of the same kind, be it for one more valuable or for one wo
 **लवणस्य तिलैर्** विनिमयप्रतिषेधाद् **रसैर्** अन्यैस् तिलानि मातव्याः । **तिला धान्येन** व्रीह्यदिना; **तत्समम्** एव प्रस्थः प्रस्थे[न] निमातव्यः । न त्व् अल्पार्घितया ॥ १०.९४ ॥
 </details>
 
+<details><summary>भारुचिः (En - GPT 6.2 Sol.)</summary>
+
+From the prohibition of exchange of salt for sesame, sesame may be exchanged for other flavouring substances. Sesame for grain, rice and the like; precisely the same quantity, a prastha for a prastha, is to be exchanged, not on the basis of its lower price.
+</details>
+
 <details><summary>मानवार्यभाष्यम्</summary>
 
 पदा०-( धृतिः, क्षमाः, दमः, अस्तेयं) धैर्य, क्षमा, दम, सं०-अब उक्त धर्म के लक्षणों को जानकर अनुष्ठान करने का फल कथन करते हैः—

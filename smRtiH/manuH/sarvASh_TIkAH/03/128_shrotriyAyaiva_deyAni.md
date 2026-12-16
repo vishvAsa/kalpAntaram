@@ -77,6 +77,11 @@ arrives at the right time and place, suffering from hunger, thirst and fatigue.�
 अत्र **श्रोत्रिय**शब्देन न (?) छन्दोमात्राध्यायिनियमः । किं तर्हि । मन्त्रब्राह्मणाध्यापकनियमः । **एव**शब्दश् च अ?श्रोत्रियप्रतिषेधकः । सत्य् अपि ब्राह्मण्ये येन प्रथमम् इदं ब्राह्मणस्य श्राद्धभोजनाधिकारकारणम्, सति श्रोत्रियत्वे **ऽर्हत्तमाय** । **अर्हत्तम**शब्देन च विज्ञातगुणसम्पदम् अस्याचष्ट्ते । तथा चैतद् दर्शयति ।
 </details>
 
+<details><summary>भारुचिः (En - GPT 6.2 Sol.)</summary>
+
+Here the word śrotriya does not prescribe merely one who has studied the metrical portions of the Veda. What then? The prescription is of one who has studied [or can teach] mantra and Brāhmaṇa. And the particle eva excludes one who is not a śrotriya, even though he has Brāhmaṇa status. Thus this is the first cause of the Brāhmaṇa's eligibility for being fed at a śrāddha. Given śrotriya status, it is to the most worthy. And by the word “most worthy” he indicates the man's possession of the qualifications relating to knowledge. Accordingly he shows this:
+</details>
+
 <details><summary>सर्वज्ञानारायणः (मन्वर्थनिबन्धः)</summary>
 
 हव्यं वैश्वदैविकमन्नं । कव्यं पित्र्यं । अर्हत्तमाय वृत्तसंपन्नादपि पूज्याय श्रोत्रियाय ।

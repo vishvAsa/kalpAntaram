@@ -90,6 +90,11 @@ elders, in accordance with the custom of her country, becomes forcibly united wi
 सङ्ख्ययोपदिश्यैतान् स्वरूपत इदानीम् आह ।
 </details>
 
+<details><summary>भारुचिः (En - GPT 6.2 Sol.)</summary>
+
+Having taught their number, he now states their nature:
+</details>
+
 <details><summary>सर्वज्ञानारायणः (मन्वर्थनिबन्धः)</summary>
 
 हिताहितान् हितानहितांश्च । तत्र केचित्सर्वेभ्यो वर्णेभ्योहिताः केचिदहिताः । केचित् कस्मैचिदेव तादृशाइनिवक्ष्यति ।

@@ -90,6 +90,11 @@ shadow, cow, elephant, horse, sun-beams, dust, earth, air, fire and cat are alwa
 न तु लेप एवं च **मक्षिकादीनाम्** अलेपानां शुचिता स्पर्शमात्रे । **विप्रुषस्** तु सत्य् अप्य् अविशेषवचने समाचारान् मूत्रादिविप्रुषः प्रयत्ने (?)
 </details>
 
+<details><summary>भारुचिः (En - GPT 6.2 Sol.)</summary>
+
+Not when they leave adhering matter. Thus the purity of flies and the others, when not leaving adhering matter, applies to mere contact. As for droplets, although the statement does not specify a distinction, by established conduct one should take care concerning droplets of urine and the like [the final word is uncertain].
+</details>
+
 <details><summary>सर्वज्ञानारायणः (मन्वर्थनिबन्धः)</summary>
 
 मक्षिका जीवनकालेऽन्नाद्याक्रमणे । विप्रुषोल्यपजलबकणाउच्छिष्टभूताअपि न स्नानपर्यन्तशोध्यदोषहेतवः यद्वा आचामयतोये तोयबिन्दवः पादावुपस्पृशन्ति तत्परमेतत् । छाया वृक्षादेः । सूर्यरश्मयो गवाश्वौ रजोभूमिर्वायुरग्निश्चाण्डालादिस्पर्शेपि स्वेन स्पर्शने कर्तव्ये मेध्यानीत्यर्थः । अनाकरस्थोयंश्लोकैतिकेचित् ।

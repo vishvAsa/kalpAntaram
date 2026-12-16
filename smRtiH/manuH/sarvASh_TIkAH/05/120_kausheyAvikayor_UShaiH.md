@@ -87,6 +87,11 @@ and mustard; heavy woolens by being rubbed with oil, flour, and
 ऋज्वर्थः श्लोकः ।
 </details>
 
+<details><summary>भारुचिः (En - GPT 6.2 Sol.)</summary>
+
+The verse has a straightforward meaning.
+</details>
+
 <details><summary>सर्वज्ञानारायणः (मन्वर्थनिबन्धः)</summary>
 
 ऊषैरुषरमृद्भिर्जलेन चेत्यर्थात् । कुतपानां नेपालकम्बलानां अरिष्टकैर्बिम्बसदृशैः । अंशूनां नाडीवादिवल्कलजातीनांसूत्राणां । पट्टानां कौशेयविशेषाणांच । क्षौमाणांमतसीत्वग्जनितानाम् ।

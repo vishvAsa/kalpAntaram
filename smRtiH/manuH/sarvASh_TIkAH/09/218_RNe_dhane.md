@@ -53,3 +53,8 @@ concealed with a fraudulent purpose, the King shall recover it from the cheat by
 
 द्रष्ट्रा न तद् ग्राह्यम् इत्य् एवमर्थं पुनर् उपदेशः, ज्येष्ठांशप्रतिषेधार्थो वा, द्व्यंशः पूर्वजः इत्य् एवम् उक्तं ज्येष्ठस्य तद् अत्र न स्यात् ॥ ९.२१८ ॥
 </details>
+
+<details><summary>भारुचिः (En - GPT 6.2 Sol.)</summary>
+
+The teaching is renewed for the purpose that it is not to be taken by the finder; or for the purpose of excluding the preferential share of the eldest. What was stated, “the elder son takes two shares,” concerning the eldest, should not apply here.
+</details>

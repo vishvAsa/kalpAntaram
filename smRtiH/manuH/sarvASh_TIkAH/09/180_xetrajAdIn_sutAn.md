@@ -72,3 +72,8 @@ the Appointed Daughter is there, the *Kṣetraja* and other sons, belonging as t
 
 एकादशानाम् अविशेषेण प्रतिनिधिवचनात् कानीनादयो ऽपि पूर्वैर् अविशिष्टाः प्रतीयन्ते । अतो यद् एषाम् अदायादबान्धवत्वम् उक्तं प्रजीवनविषये पाक्षिकदानार्थं तत् स्याद् इति व्याख्यातम्, किं अयं प्रधानेन विशिष्टकार्यप्रतिनिधिः यथा मीमांसका आहुर् इति । नेत्य् उच्यते, विषमसमीकरणस्यायुक्तत्वात् । तथा चोक्तम् "तादृशं गुणम् आप्नोति कुपुत्रैः संतरंस् तमः" इत्य् एवमादि । तथा चेदम् आहैषाम् निन्दावचनं समानबलत्वप्रतिषेधार्थम् ॥ ९.१८० ॥
 </details>
+
+<details><summary>भारुचिः (En - GPT 6.2 Sol.)</summary>
+
+Because of the statement that the eleven are substitutes without distinction, the sons beginning with the son of an unmarried maiden also appear to be undistinguished from the preceding ones. Therefore what was said concerning their being kinsmen who are not heirs has been explained as applying to optional giving with regard to a livelihood. Is this a substitute which performs a function equal to that of the principal, as the Mīmāṃsakas say? It is said that it is not, because equalizing unequal things is improper. Accordingly it was said, “of such benefit does one partake in crossing darkness by means of bad sons,” and so on. And he states this condemnatory statement concerning them for the purpose of excluding equality of strength.
+</details>

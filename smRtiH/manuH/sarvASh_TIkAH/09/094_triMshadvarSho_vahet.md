@@ -76,3 +76,8 @@ eighteen years of age shall marry her; a maiden eight years old is called *Gaur�
 
 गुरुणानुमत् इयता कालेन यवीयसीम् उद्वहेत् कन्याम् ॥ ९.९४ ॥
 </details>
+
+<details><summary>भारुचिः (En - GPT 6.2 Sol.)</summary>
+
+With the approval of the guru, by such an interval of time he should marry a younger maiden.
+</details>

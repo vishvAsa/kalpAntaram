@@ -81,3 +81,8 @@ is explained as ‘spy.’
 
 येन सह सन्धानं विग्रहो वा चिकीर्ष्यते तत्र **दूतसंप्रेषणं** चिन्त्यम् । आरब्ध**कार्यशेष**त्वं च चिन्तयेत्, आस्थापनाय । कक्ष्यान्तरेष्व् अन्तर्वंशिकसैन्याधिष्ठितो ऽन्तःपुरं प्रविशेत् । तत्र स्थविरस्त्रीपरिशुद्धां देवीं पश्येन् नापरिशुद्धाम् । देव्या गृहनिलीनो हि भ्राता भद्रसेनम् जघान, मातुः शयनान्तर्गतश् च पुत्रः कारूषम्, विषदिग्धेन नूपुरेण वैरन्त्यं [देवी] जघान, मेखलामणिना सौविरम्, वेण्यां निगूढेन शस्त्रेण विदूरथम् । तस्माद् एतान्य् आस्पदस्थानानि यत्नतः परीक्षेत । मुण्डजटिलकुहकपर्तिसंसर्गं बाह्याभिश् च दासीभिर् अन्तःपुरदासीनां प्रतिषेधयेत् । **प्रणिधीनां** च कापटिकादीनां चारपरम्पराभिश् **चेष्टितं** चिन्तयेत् ॥ ७.१५३ ॥
 </details>
+
+<details><summary>भारुचिः (En - GPT 6.2 Sol.)</summary>
+
+Where peace or conflict with someone is intended, the dispatch of an envoy should be considered. He should also consider the unfinished part of an undertaking already begun, for its completion [reading uncertain]. He should enter the inner apartments with the intermediate chambers occupied by the forces of his inner guard. There he should see the queen who has been checked by elderly women, not one who has not been checked. For a brother concealed in the queen’s house slew Bhadrasena; a son concealed in his mother’s bed slew Kārūṣa; a queen slew Vairantya with a poisoned anklet, Sauvīra with a jewel of her girdle, and Vidūratha with a weapon concealed in her braid. Therefore he should examine such places of vulnerability carefully. He should prohibit the association of the female servants of the inner apartments with shaven-headed and matted-haired ascetics, deceivers, and female servants from outside. The activity of observers in disguise and others he should examine through successive reports from observers.
+</details>

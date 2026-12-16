@@ -106,6 +106,11 @@ the rules, without allowing himself to be disturbed, he will gain liberation.’
 **अपि**शब्दात् सर्वे ऽपि त्रयो ऽपि द्वाव् अपि एको ऽपीत्य् अयम् एव विकल्पः प्रदर्शनीयः, समुच्चयवत् तेषाम् । तथा च स्मृत्यन्तरम्- "तस्याश्रमविकल्पम् एके" (ग्ध् ३.१) इति । सर्वसमुच्चयवच् च द्वित्रिसमुच्चयो ऽप्य् **अपि**शब्दसामर्थ्याद् उपदिष्टो मन्तव्यः ॥ ६.८८ ॥
 </details>
 
+<details><summary>भारुचिः (En - GPT 6.2 Sol.)</summary>
+
+By the word api, this alternative is to be shown: all of them, or three of them, or two, or one; as also their combination. Accordingly another Smṛti says, तस्याश्रमविकल्पम् एके, “For him, some declare an option among the stages of life” (Gautama Dharmasūtra 3.1). Just as the combination of all is taught, so also the combination of two or three is to be considered taught by the force of the word api.
+</details>
+
 <details><summary>सर्वज्ञानारायणः (मन्वर्थनिबन्धः)</summary>
 
 सर्वेपि क्रमशोन व्युत्क्रमेण । यथाशास्त्रं नतु स्वेच्छया । आश्रमधर्मपरियहेण यथोक्तकारिणं मोक्षानुगुणत्वेनोक्तानां क्रमान्नैष्ठिकधर्मवेदसंन्यासमहाप्रस्थानध्यानाभ्यासानां कर्तारं । परमागंति मोक्षं नयन्ति नतु यत्याश्रममात्रं । तथाच सर्वप्रभवत्वान्मोक्षहेतुत्वाद्गार्हस्थ्यं प्रशस्ततरमित्यर्थः ।

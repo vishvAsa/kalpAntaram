@@ -61,3 +61,8 @@ esteem by the pious; though induced by vile men, he commits no vile deeds.’
 
 इमान् अपरान् विद्यावृद्धान् ब्राह्मणान् धर्मायैव केवलाय सेवेत । येन **वृद्धसेवी** न केवलं धर्मेण युज्यते, लोके ऽपि च विश्वसनीयतमो भवति । अतश् च **रक्षोभिर् अपि पूज्यते** इत्य् उच्यते ॥ ७.३८ ॥
 </details>
+
+<details><summary>भारुचिः (En - GPT 6.2 Sol.)</summary>
+
+He should serve these other Brāhmaṇas mature in learning solely for the sake of dharma. Since one who serves the elders not only is united with dharma, but also becomes most trustworthy in the world, hence it is said that he is honored even by Rākṣasas.
+</details>

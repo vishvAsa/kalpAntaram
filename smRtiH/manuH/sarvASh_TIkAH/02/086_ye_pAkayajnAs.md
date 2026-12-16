@@ -80,6 +80,11 @@ Manu\].
 श्रौतस्मार्तकर्मनिन्दया समस्तेयम् अपि स्तुतिर् वेदाध्ययनानुष्ठानप्ररोचनार्थत्व अतिस्तुतिश् च वाक्यस्वाभाव्यात् । (३ अक्ष् lacuna) अर्थत्वे (?) सति लोकवेदवद् इहाविरुद्धे स्मृतिशास्त्रे । एवं च सत्यम् उपांशुमानसगुणद्वयसम्बन्धिना —
 </details>
 
+<details><summary>भारुचिः (En - GPT 6.2 Sol.)</summary>
+
+This also is a comprehensive praise through the disparagement of actions taught by Śruti and Smṛti, intended to induce the performance of Vedic study. It is an extraordinary praise, owing to the nature of the sentence. [A lacuna and damaged words follow.] On this interpretation there is no contradiction here in the Smṛti scripture, as in worldly and Vedic language. Thus, in connection with the two qualities of inaudible and mental recitation:
+</details>
+
 <details><summary>सर्वज्ञानारायणः (मन्वर्थनिबन्धः)</summary>
 
 अस्तुतावद्विधियज्ञमात्रमान्यैरपि यज्ञैर्मिलितस्य जपयज्ञस्य साम्यमित्याह । यद्वेति चत्वारोये देवभूतमगुष्यपितृयज्ञरूपाः ब्रह्मयज्ञस्य जपयज्ञप्रवेशादपाकयज्ञत्वाच्च विधियज्ञोम्निष्टोमादिः षोडशींकलांभागंनार्हन्तिमूल्यार्थं न लभन्ते ।

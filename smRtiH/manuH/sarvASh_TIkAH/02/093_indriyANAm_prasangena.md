@@ -83,6 +83,11 @@ his teeth; but longing for life and longing for wealth never fade, even while th
 कस्मात् । अतिमहाप्रयोजनत्वाद् आदरणीय इन्द्रियसंयमः । कस्माद् । तेषां क्षुध एव प्रतीकारेण विषयोपभोगाख्याने (-स्वादे?) निवृत्तिर् नेष्यते, कर्मानुष्ठानसामार्थ्यार्थम् इति यस्मात् ।
 </details>
 
+<details><summary>भारुचिः (En - GPT 6.2 Sol.)</summary>
+
+Why? Restraint of the senses is to be respected because it has an exceedingly great purpose. Why? Because their cessation through enjoyment of objects, as though it were the remedy for hunger, is not admitted; and it is for the sake of capacity to perform action. Hence:
+</details>
+
 <details><summary>सर्वज्ञानारायणः (मन्वर्थनिबन्धः)</summary>
 
 प्रसंगेन विषयेषु संगेन दोषंपापंऋच्छति प्राप्नोति तेषांनियमनात् सिद्धिंमोक्षंनियच्छति लभते ।

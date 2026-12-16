@@ -65,6 +65,13 @@ This verse is quoted in *Aparārka* (p. 942);—and in *Parāśaramādhava* (Āc
 **भौम**शब्दो गोजिह्विकाविषयो पृथगुक्तत्वात् । **कवक**शब्दस् तु प्रसिद्दार्थ एव । अपरे तु कवकविशेषणं **भौम**शब्दम् इच्छन्ति । तेषाम् अभोज्यत्वं प्राप्नोति । पूर्वस्मिन्न् अभक्ष्यप्रकरणे चाविशेषेण प्रतिषेधः सर्वच्छत्राकाण्म्। अथ तु तत्पदार्थविशिष्टप्रतिषेधात् एकजातिविषय एव । **शिग्रुक**शब्दश् च भूस्तृणसाहचर्यान् न सौभञ्जनकविषयः, किं तर्हि तत्स्वरूपतृणजातिविषयः ।
 </details>
 
+<details><summary>भारुचिः (En - GPT 6.2 Sol.)</summary>
+
+The word bhauma refers to gojihvikā, since it is stated separately. The word kavaka has its well-known meaning. Others wish to take the word bhauma as qualifying kavaka. On their view [the distinction in] inedibility would follow [reading uncertain]. In the previous section on prohibited foods, there is an undifferentiated prohibition of all mushrooms; or, because of the specific prohibition of a particular kind, its domain is only one species. And owing to the association with bhūstṛṇa, the word śigruka does not refer to the saubhañjanaka, but to a species of grass of such a form.
+
+Some say that the prohibition is purposeless because the mention of fungi is purposeless. But I say that purposelessness is not to be understood in a treatise, because the seer was attentive to matters already well established. Hence this repetition of the already prohibited things, owing to their association with bhūstṛṇa and the like, is intended to make known an equivalent fault; and the eating of them entails an equivalent expiation. Another says that this is intended to prohibit [a particular kind of food or ascetic practice; the expression śutāpasa is corrupt]. That is to be considered. By the repeated prescription concerning fungi, a question can be raised about garlic and the other things taught together with them [the word vikatthaś is uncertain], in the manner of the repeated mention of established conduct [lacuna].
+</details>
+
 <details><summary>सर्वज्ञानारायणः (मन्वर्थनिबन्धः)</summary>
 
 मधुमांसमिति ब्रह्मचारिवर्जनीयोपलक्षणम् । भौमानि भूमिजानि । कवकानि छत्राकानि । चकारात्काष्ठजानि । भूस्तृणं शाकभेदः । शिग्रु सोभाञ्जनं । श्लेष्मातकोबहुवारः । एतेन गृहस्थानामपि यान्यभक्ष्यत्वेनोक्तानि तानि सर्वाण्युपलक्ष्यन्ते ।

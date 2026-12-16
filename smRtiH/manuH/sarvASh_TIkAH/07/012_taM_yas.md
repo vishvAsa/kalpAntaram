@@ -76,3 +76,14 @@ See Comparative notes for [Verse 7.3](http://www.wisdomlib.org/hinduism/book/man
 
 अनयस् तु द्विष्यमाणः कदाचिद् धर्मापेक्षयाशक्त्या वा सहेत, राज्ञः पुनः सहमानस्य स्वतन्त्रविरोदो यतो ऽशक्तश् चासौ निग्रहणं कर्तुम् इति । अतः सदानुवर्तितव्यो निरुपधैस् सद्भिः ॥ ७.१२ ॥
 </details>
+
+<details><summary>भारुचिः (En - GPT 6.2 Sol.)</summary>
+
+Disregarding the instruction repeatedly stated above. Therefore one should not hate him on account of an offense [done] for some other purpose [reading uncertain], because:
+
+तस्य ह्य् आशु विनाशाय राजा प्रकुरुते मनः ॥ ७.१२ ॥
+
+For the king quickly directs his mind to his destruction.
+
+Another, when hated, might sometimes endure it in consideration of dharma or through inability. But when the king endures it, his own independence is impaired, inasmuch as he is unable to impose restraint. Hence he is always to be obeyed by the good, who are free from deceit.
+</details>

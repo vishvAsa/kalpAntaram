@@ -74,6 +74,11 @@ into the Fire;—in *Vīramitrodaya* (Saṃskāra, p. 448), where ‘*dūrāt*�
 **गुरोः** **कुल**प्रतिषेधः गुरुकुलाद् अप्य् अभियाचनम् अर्थसिद्धम् । अथ वा **गुरुकुलम्** एव **गुरुकुल**शब्देनाभिधीयते । **ज्ञातिकुलं** तु ब्रह्मचारिणः । गुरोर् वा सगोत्रकुलं मातृपितृतुष्यसम्बन्धानाम् (?) **अलाभे ऽयगेहानाम्** इत्य् असम्बन्धश्रोत्रियगेहानां गुर्वादीनां **पूर्वस्य्स् पूर्वस्य** वर्जनम् । शास्त्रप्राप्तस्यायं नियमः । अयं चानुकल्पः पूर्वाभावे ।
 </details>
 
+<details><summary>भारुचिः (En - GPT 6.2 Sol.)</summary>
+
+The prohibition concerning the teacher's family implies that soliciting even from the teacher's own household is prohibited. Alternatively, the expression “teacher's family” designates the teacher's household itself. The family of kinsmen is that of the brahmacārin, or the family of those of the same gotra as the teacher; the relatives are those related through the mother or father [uncertain]. “In the absence of other houses,” that is, houses of unrelated śrotriyas, he is to avoid successively the preceding groups beginning with the teacher. This is a restrictive rule concerning a practice already established by śāstra. In the absence of the former, the following is the secondary procedure:
+</details>
+
 <details><summary>सर्वज्ञानारायणः (मन्वर्थनिबन्धः)</summary>
 
 गुरोराचार्यस्य पितुःकुलस्य मातरंचेत्यत्रानुज्ञानात् अतएव स्वस्रादिभ्योन्वेषामेव बन्धूनांनिवासः ज्ञाति सपिण्डस्तस्य कुले तथा बन्धुषु तदन्यसमानयोनिषु अन्यगेहानांनिषिद्धान्यगृहाणांपूर्वंपूर्वमुक्तेषु त्रिषु ।

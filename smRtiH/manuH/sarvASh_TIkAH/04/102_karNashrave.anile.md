@@ -60,6 +60,11 @@ are fiery, during the twilights, during fogs, and when there is danger.’
 एतेन या (?) यन्निमित्तम् अनध्यायौ वर्षास्व् एव ।
 </details>
 
+<details><summary>भारुचिः (En - GPT 6.2 Sol.)</summary>
+
+The two suspensions caused by these conditions are in the rainy season alone.
+</details>
+
 <details><summary>सर्वज्ञानारायणः (मन्वर्थनिबन्धः)</summary>
 
 रात्रौ श्रवणोद्वेजकशब्दकारिणि दिवा च पांसुसमूहनसमर्थवेगवति वायौ वात्यनध्यायः सच वक्ष्यमाणा ऽकालिकरूपः । एतावेतावेव नतु वक्ष्यमाणानि विद्युत्स्तनितादीनि । अध्यायज्ञाः अध्ययनधर्मज्ञाः ।

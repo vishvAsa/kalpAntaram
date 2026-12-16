@@ -52,6 +52,11 @@ results.—‘*Having seen that virtue is got at*,’—acquired—‘*from Righ
 उत्तरत्राचारस्तुतिस् तद्विध्यनुष्ठान् (?) प्ररोचनार्था । इह तु शास्त्रस्तुत्यर्थत्वेन उक्तानुवादः प्रकरणसामर्थाद् विज्ञेयम्(यः) । एवम् इमां ब्राह्मणस्तुतिद्वारेण व्यवहितां शास्त्रस्तुतिम् उक्त्वा साक्षाच् चेदानीम् अनुक्रमणीस् तत्स्तु(त्य)र्थम् एवारभते —
 </details>
 
+<details><summary>भारुचिः (En - GPT 6.2 Sol.)</summary>
+
+The praise of conduct in the subsequent part of the treatise is intended to encourage the performance of the injunction concerning it. Here, however, this restatement of what has been said is to be understood from the force of the section as serving the praise of the treatise. Thus, having praised the treatise indirectly through praise of the Brāhmaṇa, he now commences its table of contents, likewise for the very purpose of praising it directly.
+</details>
+
 <details><summary>सर्वज्ञानारायणः (मन्वर्थनिबन्धः)</summary>
 
 गतिंप्राप्तिं तपसः प्रधानस्य धर्मसाधनस्य मूलंवृक्षस्येवमूलं प्रधानमङ्गमम् ।

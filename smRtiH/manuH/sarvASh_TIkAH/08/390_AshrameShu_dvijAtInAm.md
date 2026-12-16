@@ -60,3 +60,8 @@ This verse is quoted in *Vyavahāramayūkha* (p. 4);—in *Vīramitrodaya* (Vyav
 
 तपस्विव्ध्यर्थः श्लोकः ॥ ८.३८८ ॥
 </details>
+
+<details><summary>भारुचिः (En - GPT 6.2 Sol.)</summary>
+
+The verse is a rule concerning ascetics.
+</details>

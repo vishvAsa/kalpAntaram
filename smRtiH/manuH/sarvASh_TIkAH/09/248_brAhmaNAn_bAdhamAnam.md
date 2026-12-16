@@ -51,3 +51,8 @@ This verse is quoted in *Parāśaramādhava* (Vyavahāra, p. 396) as prescribing
 
 अत्र चित्रैर् वधोपायैर् वध एव नियमेन प्रायश्चित्तम् अकुर्वतो ऽस्य शुद्धय उपदिश्यते । यथापराधं ताडनबन्धनादिभिः शूद्रस्य । त्रयाणां चैके, यस्मात् ॥ ९.२४८ ॥
 </details>
+
+<details><summary>भारुचिः (En - GPT 6.2 Sol.)</summary>
+
+Here corporal punishment itself by various modes is prescribed as obligatory for the purification of this man who does not perform expiation. According to the offence, for a Śūdra, there are beating, binding and the like. Some say it is so for the three. Because—
+</details>

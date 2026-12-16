@@ -45,6 +45,11 @@ Thus has been declared the common practice, as between husband and wife, which i
 कस्य प्रजा, किं क्षेत्रिणो, बीजिन, उभयोर् वेति ॥ ९.२५ ॥
 </details>
 
+<details><summary>भारुचिः (En - GPT 6.2 Sol.)</summary>
+
+Whose is the offspring? Is it the field-owner's, the seed-giver's or both?
+</details>
+
 <details><summary>मानवार्यभाष्यम्</summary>
 
 पदा०-(दन्तजाते) दांत निकलने पर ही (च) अथवा (अनुजाते) दांत निकलने के अनन्तर (च) और (कृतचूडे) मुण्डनसंस्कार होने पर बालक के (संस्थिते) मरने से (सर्वे, बान्धवाः, अशुद्धाः) सब बान्धवों को अशुद्धि (च) और (तथा, सूतके, उच्यते) इसी प्रकार सूतक लगता है ॥

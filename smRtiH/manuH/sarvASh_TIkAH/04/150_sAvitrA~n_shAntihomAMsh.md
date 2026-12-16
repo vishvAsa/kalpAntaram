@@ -78,6 +78,11 @@ should offer balls of food, which is conducive to endless satisfaction.’
 होमसाधनस्य ।
 </details>
 
+<details><summary>भारुचिः (En - GPT 6.2 Sol.)</summary>
+
+From the statement concerning the offerings with the Sāvitrī and the offerings for pacification, [the rule concerning] another, secondary means of offering as distinguished from the principal means, clarified butter, [is understood; the sentence breaks off].
+</details>
+
 <details><summary>राघवानन्दः (मन्वर्थचन्द्रिका)</summary>
 
 ( ४ ) राघवन्दनः । सावित्रान् सवितृदेवताकान् । शान्त्यर्थंहोमान् शान्तिहोमान् । सूर्योज्योतिर्ज्योतिःसूर्य्यायस्वाहेति मन्त्रलिङ्गादाज्यद्रव्यकान् । सर्वस्मैवातद्यज्ञायगृह्यतेयतध्रुवायामाज्यमिति । अतस्तेषांरूपसमर्पणमात्रमनेन । पर्वस्विति दर्शोदिकालविधिस्तेषां अष्टकान्वष्टकासु च पितृंश्चार्चयेदित्यन्वयः । आग्रहायण्याऊर्द्ध्वंचतसृष्वष्टकासु अष्टकाख्येन कर्मणाअन्वष्टकास्वन्वष्टकाख्येनच ।

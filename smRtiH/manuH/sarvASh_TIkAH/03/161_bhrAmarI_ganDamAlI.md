@@ -74,6 +74,11 @@ See Comparative notes for [Verse 3.150].
 **भ्रामर्य्** अपस्मारी । **गण्डमाल्यादयस्** तु प्रसिद्धा एव ।
 </details>
 
+<details><summary>भारुचिः (En - GPT 6.2 Sol.)</summary>
+
+Bhrāmarin is one suffering from epilepsy. The terms beginning with gaṇḍamālin are well known.
+</details>
+
 <details><summary>सर्वज्ञानारायणः (मन्वर्थनिबन्धः)</summary>
 
 भ्रामरी अपस्मारी । गण्डमालाव्याधिभेदः ।

@@ -147,6 +147,11 @@ perforin the Kṛcchra. But for the sake of the Brāhmaṇas, he may eat as much
 पूर्वोक्तप्रकरणयोर् अयम् उपसंहारोपन्यासार्थः श्लोकः ।
 </details>
 
+<details><summary>भारुचिः (En - GPT 6.2 Sol.)</summary>
+
+This verse concludes the foregoing section and introduces the next.
+</details>
+
 <details><summary>सर्वज्ञानारायणः (मन्वर्थनिबन्धः)</summary>
 
 परस्तात्तु शुद्धविधौ चतुर्णामपि वर्णानामिति तदनर्थकम् । तत्रैव तस्य प्रयोजनं वक्ष्यामः । अथ श्वमांसाद्यपि शूद्रस्य भक्ष्यं प्राप्नोति द्विजातिग्रहणात्पूर्वत्र । किंन्त्वेकादशे विड्वराहखरोष्ट्राणामित्यादिश्लोकत्रयनिर्दिष्टाःशूद्रस्यापि न भक्ष्याइतिज्ञापकंदर्शयिष्यामः ।  

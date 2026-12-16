@@ -76,6 +76,11 @@ prevents him from doing wrong, the sub-teacher, the paternal uncle, the maternal
 दृष्ट्वा **स्वयोनिषु** ज्ञातिषु पित्रादिषु चानित्या **वृत्तिः** स्वाभाविकी विद्याप्रदानम् अन्तरेणापि स्यात् । सन्निकर्षविप्रकर्षपिक्षया (?) च वृत्तिविशेषणस् तेषु परिकल्प्यः । "**हितं चोपदिशत्स्व् अपि**" इति दृष्टार्थविषयसम्बन्धेन वेद्यविषयम् एतत् ।
 </details>
 
+<details><summary>भारुचिः (En - GPT 6.2 Sol.)</summary>
+
+Toward his own kinsmen and elders such as his father, there is a natural form of conduct [without special regulation], even without their imparting knowledge. A difference of conduct toward them is to be determined with reference to the closeness or remoteness of the relationship. “And also those who instruct in what is beneficial”: this relates to instruction concerning matters to be known, connected with an observable purpose.
+</details>
+
 <details><summary>सर्वज्ञानारायणः (मन्वर्थनिबन्धः)</summary>
 
 विद्याग्रहणनिमित्तगुरुष्वेवैतत् अनुप्रतिप्रतीक्षणम् । स्वयोनिषु तु पितृमातुलादिषु गुरुषु नित्या वृत्तिरनुज्ञांविनाप्यभिवादनादिप्रवृत्तिः । तथा अधर्मैष्वेनसि क्रियमाणे अयमधर्मोन कार्य इदंधर्मसाधनंहितंकार्यमित्यादिपारलौकिकोपदेशकारिष्वप्येतत् । एवमेतदनुमत्यैवाभिवादनादीति व्यवहितान्वयः ।

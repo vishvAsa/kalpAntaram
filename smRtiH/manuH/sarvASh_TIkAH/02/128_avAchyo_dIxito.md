@@ -73,6 +73,25 @@ Soma) \[should be addressed as Sir\].’
 पतञ्जलिभाष्ये च पुनः पुनर् इदम् उक्तम् "तत्रभवतः पाणिनेः" इति दीक्षितसम्भाषणे च भोभवच्छब्दो विज्ञेय आमन्त्रणार्थत्वात् । अस्योदाहरणं "भो दीक्षित यजमान सुन्वन् (?) सत्रं नित्येते (?) दीक्षितशब्दस्य प्रतिदर्शनार्थत्वाद् भोशब्दपूर्वाः प्रतीयन्ते सामर्थ्यात् । कथं दीक्षितनामग्रहणं तावद् अत्र प्रतिषिद्धम् । अन्यत्र भोभवच्छब्दयोर् उत्तरपदं नोपदिष्टं "भोभवत्पूर्वकं चैनम्" इति चात्र ब्रवीति, दीक्षितशब्दश् चेह श्रूयते । एतद् एव प्रतीयते यथावोचाम । यतस् तत्सम्भाषणान्य् अत्र तु दीक्षितसन्निधाव् असन्निधौ च तत्रभवतो दीक्षितस्येत्येवमादि । अथ वायं भवच्छब्दो दीक्षितसम्भाषणेनान्यत्र च सामर्थाद् विज्ञेयः । "भवान् दीक्षितः प्राज्ञः श्रद्धालुर् आत्रिकश् च" इत्येवमादि तत्सम्भाषण उक्तम् । समस्तयोर् अपि भोभवच्छब्दयोर् दीक्षितसम्भाषणे प्रयोगो विज्ञेयः । "भो भवान् दीक्षितः प्राज्ञः" इत्यादिप्रकृतिग्रहणं चेदम् । प्रकृतिग्रहणे च प्रत्ययग्रहणम् अर्थसिद्धम् । यत एतद् एवं व्याक्रियते प्रकरणाच् च । अयम् अन्यत्र स्त्रीसम्भाषणविधिः प्रकृतस्य ब्रह्मचारिण उच्यते ।
 </details>
 
+<details><summary>भारुचिः (En - GPT 6.2 Sol.)</summary>
+
+This prohibits what would otherwise be established by implication, on the ground that the person is consecrated. Alternatively, it prohibits what would be established by the immediately preceding rule [uncertain]. From the words “even if younger,” by the principle of the stick and the cake (daṇḍāpūpikā, implication from an associated case), the utterance of the name of a consecrated person who is equal, senior by birth, or a teacher is also prohibited. Some interpret the particle api (“even”) as expressing the inclusion of a more obvious case, in the light of:
+
+श्रेयःसु गुरुवद् वृत्तिं नित्यम् एव समाचरेत् । २.२०७
+
+“He should always conduct himself towards superiors as towards a teacher” (2.207).
+
+Even one who is younger, much more so one who is older. Whether this is a proper interpretation should be considered. A consecrated twice-born man should not be addressed by name by the twice-born, owing to the context; by the principle of implication, not even by a Śūdra. Now that there is no restriction as regards an expression other than his name, the following is begun for the purpose of restriction: “भॊभवत्पूर्वकं त्वेनम्” — “Address him with an expression preceded by bhoḥ or bhavat.” An address preceded by the word bhoḥ or by the word bhavat is called bhobhavatpūrvaka. The two words are remembered by the learned as specifically reserved for showing honour. Thus it was said:
+
+नाम्नां स्वरूपभावो हि भोशब्द ऋषिभिः स्मृतः । २.१२४
+
+“The word bhoḥ has been declared by the sages to have the character of a name” (2.124).
+
+And in Patañjali's Bhāṣya the expression “तत्रभवतः पाणिनेः” — “Of the venerable Pāṇini” — has been used repeatedly. The words bhoḥ and bhavat are to be understood in speaking to a consecrated person in the sense of address. Examples are “भो दीक्षित” (O consecrated one), “यजमान” (sacrificer), “सुन्वन्” (one pressing Soma), and “सत्रम्” (sacrificial session) [the sequence of examples is damaged]. Since the word dīkṣita serves to indicate the others, these expressions with bhoḥ preceding are understood by implication. How? The utterance of a consecrated person's name has been prohibited here. No word to follow bhoḥ or bhavat is prescribed apart from that name; he says here “preceded by bhoḥ or bhavat,” and the word dīkṣita is heard here. The meaning is understood just as we said. Thus, apart from directly addressing him, whether the consecrated person is present or absent, one says, for example, “तत्रभवतो दीक्षितस्य” — “of the venerable consecrated person.”
+
+Alternatively, the word bhavat is to be understood, by implication, in direct address to a consecrated person and elsewhere. For example, “भवान् दीक्षितः प्राज्ञः श्रद्धालुः [आत्रिकः?] च” — “You, the consecrated one, are wise, possessed of faith and [unclear].” The use of both bhoḥ and bhavat together in addressing a consecrated person is also to be understood: “भो भवान् दीक्षितः प्राज्ञः” — “O venerable consecrated one, you are wise,” and so forth. Here the basic forms are mentioned; when the basic form is mentioned, the forms with endings are also understood by implication. Therefore this is explained thus, and also on account of the context. The following is a rule governing the student under consideration when speaking to women in other circumstances.
+</details>
+
 <details><summary>सर्वज्ञानारायणः (मन्वर्थनिबन्धः)</summary>
 
 कुशलप्रश्नादावपि यावद्दीक्षासमाप्तिस्तावन्नाम दीक्षितस्य न ग्राह्यम् । दीक्षितेत्येव संबोधनम् । तस्य तत्रापि भोःशब्दभवच्छब्दान्यतरपूर्वकंमभिभाषेत संबोधयेत् ।

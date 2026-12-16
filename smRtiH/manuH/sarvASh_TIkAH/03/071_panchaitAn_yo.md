@@ -65,6 +65,11 @@ feeding of children, young girls, old persons, the pregnant woman, the sick and 
 उपसंहारार्थम् इदं श्लोकान्ते ऽपि चाहुर् अपुनर्भुवे विगुणा जप्येते (?) शक्तितः प्रत्यहम् अनुष्ठेयेन महासाधनेनैवेति । तथा चात्र शक्तित इति वचनं कस्य पुनर् हेतोः । येन –
 </details>
 
+<details><summary>भारुचिः (En - GPT 6.2 Sol.)</summary>
+
+This verse is intended as a conclusion. [The following phrase concerning recitation and absence of rebirth is corrupt.] “According to his ability,” that is, by such substantial means as are to be employed daily in their performance. Thus for what reason is the expression “according to his ability” used here? Because:
+</details>
+
 <details><summary>सर्वज्ञानारायणः (मन्वर्थनिबन्धः)</summary>
 
 महापयति न त्यजति ।

@@ -56,3 +56,8 @@ absolved either in the aforesaid manner, or by the *Cāndrāyaṇa*, or by the *
 
 एतद् एव गोघातप्रायश्चित्तं सर्वोपपातकेष्व् अतिदिश्यते । तद्विकल्पेन चान्द्रायणम् एव । एवं च सति गोहत्यायाश् चान्द्रायणं न स्यात्, तद्वैकल्पिकसामर्थ्यात्, यथान्येषूपपातकेषु । अत एव पृथङ्निर्देशः । अवकीर्णिवर्ज्यम् इति चानेन प्रतिषेधलिङ्गेन गोवधादौ यद् उक्ता व्रताः स्युर् इति तद् अवकीर्णिनो ग्रहणम् इति विज्ञायते ॥ ११.११६ ॥
 </details>
+
+<details><summary>भारुचिः (En - GPT 6.2 Sol.)</summary>
+
+This very expiation for killing a cow is extended to all subsidiary fall-producing sins. And as an alternative to it there is Cāndrāyaṇa itself. Thus there would not be Cāndrāyaṇa for killing a cow, because of the force of its being an alternative to that [expiation] for other subsidiary fall-producing sins. For this very reason there is the separate designation. And from the indication of the prohibition “excepting one who has violated celibacy,” in what was said in the passage on killing a cow and the like, “those who have fallen from the vow,” inclusion of the one who has violated celibacy is understood.
+</details>

@@ -44,6 +44,11 @@ This verse is quoted in *Prāyaścittaviveka* (p. 405), which has the same note 
 यतश् चैतद् एवम् ।
 </details>
 
+<details><summary>भारुचिः (En - GPT 6.2 Sol.)</summary>
+
+And because this is so:
+</details>
+
 <details><summary>सर्वज्ञानारायणः (मन्वर्थनिबन्धः)</summary>
 
 तस्यैव प्रपञ्चोहिरण्यमायुरित्यादि । उषतोदहतः त्वचोदाहः । कुष्ठाद्युपहत्या ।

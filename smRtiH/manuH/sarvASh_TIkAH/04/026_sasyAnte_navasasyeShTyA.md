@@ -91,6 +91,11 @@ Paśu,—and the Āgrayaṇeṣṭi and the Cāturmāsya also shall be performed
 अग्निहोत्रे यज्ञशब्दो जुहोतिशब्देन पाठः । दर्शपूर्णमासादिषु तु श्रुतो ऽपि यजतिशब्दः शास्त्राद् विज्ञेयः । कथम् । "**द्विजो ऽध्वरैः**" इति सौमिकेषु चातुर्मासेष्व् अयम् अध्वरशब्दो वेदितव्यः, एवं च सत्य् अनधिकृतो ऽप्य् अत्र यथोक्तो वासनया परिप्रापयत्य् एवांस् तया (?) यथोक्तया एवं महायज्ञान् अपि परिप्रापयेद् इति स्तुत्यर्थम् इदम् अनधिकृतं वा प्रत्ययम् उपदेशः । एवं कृतशास्त्रन्यायविरोधसामर्थाइनयस्येष्टिपशुप्रसङ्गेन वेदम् अपरं श्लोकद्वयं प्रकृतार्थानुग्रहाय दृष्टान्तत्वेनोच्यते ।
 </details>
 
+<details><summary>भारुचिः (En - GPT 6.2 Sol.)</summary>
+
+With regard to the Agnihotra, the word for sacrifice is expressed by the verb juhoti, “offers.” For the new- and full-moon sacrifices and the rest, the verb yajati, “sacrifices,” is to be understood from the treatise. How? In “the twice-born man with the adhvaras,” the word adhvara is to be understood with reference to the Cāturmāsya sacrifices [source also has saumikeṣu, uncertain]. Thus even one ineligible here, through the mental disposition already described, brings those rites to accomplishment in the manner stated; likewise he should bring the great sacrifices to accomplishment. This is praise, or a teaching addressed to the ineligible person. In a manner not opposed to the principles of the treatise [damaged expression], the following two verses are given by way of illustration, in connection with the iṣṭi and animal sacrifice, to support the matter under consideration.
+</details>
+
 <details><summary>सर्वज्ञानारायणः (मन्वर्थनिबन्धः)</summary>
 
 सस्यान्ते ब्रीहियवश्यामाकसस्यसमीपकाले शरदादौ नवसस्येष्ट्याग्रयणेष्ट्याऋत्वन्ते शीतोष्णवर्षत्वंन्ते अध्वरैःचातुर्मास्यैः । अयनयोरादावार्दिदनयोः अपरान्तैति क्वचित्पाठः । समान्ते वर्षसमाप्त्यनन्तरंवसन्तेशिशिरान्तत्वाद्वर्षस्य ।

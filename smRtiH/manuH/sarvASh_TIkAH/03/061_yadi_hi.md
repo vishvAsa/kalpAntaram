@@ -57,6 +57,11 @@ Parva.\]
 या **स्त्री न रोचेत** सालङ्कारतया नियतम् असौ भर्तारं न प्रमोदयति । **अप्रमोदाच्** च **प्रजनन**हानिः । अतो ऽपरस्य मनश्चक्षुर्निबन्धनी । कन्यालङ्कारस्तुतिर् एवं दानालङ्कारादिभिर् भवत्य् अपरिहार्योपमार्थः । अनुपकारिष्व् अरुचिर् जायत इति । तस्मात् प्रयत्न आस्थेयस् तया सहाग्निहोत्रादिष्व् अरुचिर् मा भूद् इति । अभिमत(?)विवाहसुतिर् इयं तत्सम्बन्धेनेदम् अधुनोच्यत् ।
 </details>
 
+<details><summary>भारुचिः (En - GPT 6.2 Sol.)</summary>
+
+A woman who is not pleasing through being adorned does not, as a rule, delight her husband. From lack of delight there is impairment of procreation. Hence [she should] attract the other's mind and sight [uncertain]. Thus by gifts, ornaments and the like there is commendation of adorning the girl; [the next expression is damaged]. Disinclination arises toward those who do not confer benefits. Therefore effort should be made so that there may not arise disinclination toward her in Agnihotra and the like which are performed with her. This is praise of the desired form of marriage. In connection with it the following is now stated:
+</details>
+
 <details><summary>सर्वज्ञानारायणः (मन्वर्थनिबन्धः)</summary>
 
 नरोचेत पुरुषस्य नाभिलाषं जनयति । प्रजननं संततिः ।

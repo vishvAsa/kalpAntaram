@@ -40,3 +40,8 @@ See Comparative notes for [Verse 9.279].
 
 देवताघातकत्वात् पूर्वनिवेश उच्यते । इतरथा वा । तत्र यद् उक्तम्- सस्यसकार्यं **यो हरेत्** अनागत एवोदकस्य्[आलादि]न्**आगमं वा भिन्द्यात् स** दण्ड्यः **पूर्वसाहसम्** । एवं च सति यद् उक्तम्, दण्डं दातुम् अशक्ताः क्षत्रियादयः "आनृण्यं कर्मणा" गच्छेयुर् इति, तत्कार्यसामान्याद् अत्र सर्वत्र प्रत्येतव्यम् ॥ ९.२८१ ॥
 </details>
+
+<details><summary>भारुचिः (En - GPT 6.2 Sol.)</summary>
+
+Previous establishment is mentioned because of the character of injuring a deity, or otherwise. What was stated there: one who takes away the means of producing crops, or breaks the channel of the water even before it has come, by a channel and the like, is liable to the first sāhasa fine. Thus what was stated that Kṣatriyas and the others unable to pay a fine should discharge their debt by work is to be understood everywhere here because of the common purpose.
+</details>

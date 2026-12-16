@@ -82,6 +82,11 @@ The *Hāralatā*, which has both lines of (62) explains the meaning as—‘The 
 पितुर् विकल्पार्थम् इदम् उच्यते । यत्र शुक्लनिरसनमात्रेण स्नानं विशिष्टम् उपदिशति । नित्याद् अधिकम् । "स्नानं मैथुनिनः स्मृतम्" (म्ध् ५.१४४) इत्य् अनेन शास्त्रेण तत्रापत्यजन्मानुरोधेन सूतकं त्र्यहं कथं न स्यात् । पितुस् त्र्यहग्रहणं च सर्वविकल्पप्रदर्शनार्थं विकल्पप्रसिद्धये पितुर् इत्य् अनेकेषां चात्र बहवः पाठविकल्पास् तु ग्रन्थगौरवभयान् नोक्ताः ।
 </details>
 
+<details><summary>भारुचिः (En - GPT 6.2 Sol.)</summary>
+
+This is stated to set forth an alternative for the father. Where, on the mere emission of semen, it teaches a special bath, over and above what is ordinarily required by the rule स्नानं मैथुनिनः स्मृतम्, “bathing is prescribed for one who has had intercourse” (5.144), how should there not be a three-day birth impurity owing to the birth of offspring? The mention of three days for the father is intended to show the other alternatives too. In order to establish alternatives for the father, there are many variant readings here according to several authorities; they are not stated for fear of increasing the bulk of the work.
+</details>
+
 <details><summary>सर्वज्ञानारायणः (मन्वर्थनिबन्धः)</summary>
 
 निरस्य स्वस्त्रीव्यतिरिक्तस्त्रीषु प्रक्षिप्य उपस्पृश्यस्नात्वा । एतच्च शुद्धेर्हेतुमात्रम् । प्रायश्चित्तंत्वन्यदेव । एतच्च स्नानं यथोक्तंमृज्जलशौचं कृत्वा कर्तव्यम् । बैजिकादिति स्वस्त्रीव्यतिरिक्तस्त्रीषु जनितानांप्रसवमरणयोर्बीजसंबन्धात्त्र्यहमघमाशौचमनुरुन्ध्यात् । बैजिकादितिदशाहाशौचाभावार्थं बीजमात्रासंबन्धोनतु स्वभार्याद्वारापि संबन्धैतितात्पर्येणोक्तम् ।

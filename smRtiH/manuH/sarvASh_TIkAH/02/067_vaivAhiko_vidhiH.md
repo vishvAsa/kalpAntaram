@@ -84,6 +84,11 @@ also there was Upanayana, also the teaching of the Veda and the pronouncing of t
 वैवाहिक एव विधिः स्त्रीणां [१० अक्ष् lacuna] उपनयनवद् द्रष्टव्य एवं तासाम् अमन्त्रकम् उपनयनं न पतिसेवा गृहसेवा सोपास्याः (?) । गुरुश्रूषाग्निकार्याभ्यां ब्रह्मचारिधर्माभ्यां तुल्यौ विज्ञेयौ । एवं तु समा इति । नैता असंस्तुता (?) न वा मन्त्रकोपनयनसम्बन्धिभ्यः (?) । तथा च कृते (३ अक्ष् lacuna) उपनयनसन्नियोगे शिष्टानां व्रतादीनाम् अपि तदभावः (?) सिद्धो ऽध्यायनाभावश् च । विवाहस्य चोपनयनसाम्याभिधाने (?) इदं परं प्रयोजनं पुरुषवत् । **[६१]** स्त्रीणाम् अपि प्राग् विवाहात् कामचारवादभक्षत्वम् ऊर्ध्वं चास्माद् यमनियमाधिकार् इत्य् उपसंहाराय कर्मयोगोपन्यासार्थं च । ब्रह्मचारिण इदम् अधुनोच्यते ।
 </details>
 
+<details><summary>भारुचिः (En - GPT 6.2 Sol.)</summary>
+
+The marriage rite alone for women [a lacuna of ten syllabic characters] is to be regarded as analogous to initiation. Thus there is no separate initiation for them without mantras. Service to the husband and household service [a short phrase is corrupt] are to be regarded as corresponding to the duties of the Vedic student, namely service to the teacher and attendance on the fire. Thus the similarity is intended [a damaged clause follows concerning their relation to initiation with mantras]. Accordingly [a lacuna of three characters], in connection with the prescribed initiation, the absence of the other prescribed rites such as the observances, and the absence of Vedic study, are likewise established in their case [reading uncertain]. In stating the similarity of marriage to initiation, the further purpose is as follows: just as with a man [before initiation], before marriage a woman is free in her conduct and eating [reading damaged], and after it she becomes eligible for restraints and observances. For the purpose of summing up and of introducing the performance of duties, the following is now said concerning the Vedic student.
+</details>
+
 <details><summary>सर्वज्ञानारायणः (मन्वर्थनिबन्धः)</summary>
 
 उपनयने̍तु न कार्यंतासां विवाहसंस्कारस्य तत्स्थानीयत्वादित्यर्थः । वैदिकोवेदाधिगमार्थौपनयनरूपः धर्मातिदेशार्थं तदङ्गसंपादनोक्तापतिसेवेति यथा गुरुशुश्रूषा व्रतिनस्तेनैव प्रकारेण स्त्रियापतिः शुश्रूष्यः । यथाचाप्रमादेनाग्म्युपचरणंतत्र यथागृहार्थेषु गृहप्रयोजनेषु पाकादिष्वप्रमत्तया भाव्यमित्यर्थः । परिक्रिया परिचर्या शूद्रस्य तु द्विजसेवैव गुरौ वासैति ग्राह्यम् ।

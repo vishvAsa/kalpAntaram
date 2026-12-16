@@ -92,3 +92,8 @@ the debt, through ill-will, he should be compelled by the King to pay, after hav
 
 ऋणव्यवहारे स्वयं प्रतिपन्नो विंश[तिभागम्, प्रतिपादि]तः साक्ष्यादिभिर् दशभागम् । असमर्थो दण्डलेशं यत् किंचिद् इति । तच् चोक्तं पुरस्ताद् "दण्डलेशं च शक्तितः" इति । एते त्रयो ऽधर्मर्णस्य दण्डाः । ये तूत्तमर्णं दशभागं दापयन्ति अधमर्णं चान्यं दण्डं स्मृत्यन्तरात् ते दापयन्ति । इदं तु मानवं दर्शनम् ॥ ८.१३८ ॥
 </details>
+
+<details><summary>भारुचिः (En - GPT 6.2 Sol.)</summary>
+
+In litigation concerning a debt, one who acknowledges it himself pays a twentieth part; one against whom it is established by witnesses and the like, a tenth part. One incapable of paying it pays some small amount of fine. And that has been stated earlier, “and a small fine according to his ability” (8.51). These three are the penalties for the debtor. But those who make the creditor pay a tenth share and make the debtor pay another penalty do so on the basis of another Smṛti. This, however, is Manu's view. [Verse numbering here is that of the supplied transcript; the same verse was cited as 8.139 earlier.]
+</details>

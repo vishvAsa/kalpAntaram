@@ -69,6 +69,11 @@ pigeon, for a month; or he should collect them for a year.’
 । । । समानिचयस्यापवादः ॥ ६.१८ ॥
 </details>
 
+<details><summary>भारुचिः (En - GPT 6.2 Sol.)</summary>
+
+[Lacuna] an exception concerning the one who accumulates for a year.
+</details>
+
 <details><summary>सर्वज्ञानारायणः (मन्वर्थनिबन्धः)</summary>
 
 अथ सञ्चयेविशेषमाह सद्यःप्रक्षालकैति । सद्यएव संचयभाण्डंप्रक्षालयतीति प्रक्षालनेन तद्व्यभिचरिता रिक्तता लक्ष्यते । समानिचयः संवत्सरार्थान्नाद्यसञ्चयकारी संवत्सरोर्ध्वकालार्थसंचयस्तु नास्त्याश्वयुजे त्यागस्योक्तत्वात् । पक्षचतुष्टयंतु पूर्वपूर्वप्रशस्त्यार्थमुक्तम् ।

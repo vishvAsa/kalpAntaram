@@ -59,3 +59,8 @@ This verse is quoted in *Parāśaramādhava* (Ācāra, p. 402);—in
 
 जये धर्मार्थो ऽवरजये विसर्जन इत्य् एवमादिना यथाभूतशास्त्रार्थप्रदर्शनेन **प्रहर्षयेत्** । युद्ध्यतां **चेष्टाः** प्रत्यक्षीकुर्यात् । चलचित्ता हि पुरुषा उपकुर्वाणस्याप्य् अपकुर्वन्ति ॥ ७.१९४ ॥
 </details>
+
+<details><summary>भारुचिः (En - GPT 6.2 Sol.)</summary>
+
+He should encourage them by showing the true import of the treatise, with such statements as that in victory there is the end of dharma, and in defeat relinquishment [reading uncertain]. He should observe the activities of those fighting; for men of fickle mind injure even one who benefits them.
+</details>

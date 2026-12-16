@@ -66,6 +66,11 @@ obtaining gifts, leads one to hell.’
 वृषलसन्निधौ प्रतिषेधाद् उत्तरत्र, इह "**स्त्रीजनसन्निधौ**" इति युक्तः पाठः । अथ वा त्व् अधार्मिकस् तत्र गृह्यते वृषलव्युत्पत्त्या न जातिवृषलः । ततो ऽयम् एव ज्यायान् पाठः ।
 </details>
 
+<details><summary>भारुचिः (En - GPT 6.2 Sol.)</summary>
+
+Because prohibition in the presence of a Vṛṣala is stated below, the reading स्त्रीजनसंनिधौ, “in the presence of women,” is appropriate here. Alternatively, there the term Vṛṣala, by its derivation, denotes a man who does not practice dharma, not a Vṛṣala by birth. Therefore this very reading [in the verse above] is superior.
+</details>
+
 <details><summary>सर्वज्ञानारायणः (मन्वर्थनिबन्धः)</summary>
 
 शूद्रसंनिधौ न च जनानां बहूनांसंनिधौ निशान्ते ब्रह्माधीत्य परिश्रान्तोपि न स्वपेदित्यन्वयः ।

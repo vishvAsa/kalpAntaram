@@ -78,3 +78,8 @@ should have his religious acts, such as the tending of the Sacrificial Fire, don
 
 "इमाः स्युः क्रमशो ऽपराः" इत्य् एतत्क्रमेणैव दारकर्मोक्तम् । इह तूत्सृज्येति क्रमेणाद्यूढानां वर्णक्रमेणैव ज्यैष्ठ्यादि स्यात् । प्रयोजनम् अस्य दायविभागः । पूजा चैतेनैव च सवर्णानाम् अनुक्रमेणैव ज्यैष्ठ्यं विज्ञेयम्, न तु जन्मना ॥ ९.८५ ॥
 </details>
+
+<details><summary>भारुचिः (En - GPT 6.2 Sol.)</summary>
+
+The taking of wives was stated in precisely this order in “these other women should be in order.” But here, for wives married in a different order, seniority and the like should be according to the order of varṇas alone. Its purpose is the partition of inheritance, and honour. Accordingly, among women of the same varṇa seniority is to be understood according to the order of marriage, not by birth.
+</details>

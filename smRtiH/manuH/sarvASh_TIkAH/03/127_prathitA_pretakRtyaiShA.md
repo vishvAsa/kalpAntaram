@@ -75,6 +75,35 @@ with the help of Brāhmaṇas learned in the Veda, his Pitṛs become satisfied 
 **प्रथितेति** । यो ऽयं पित्र्यो नाम विधिः पित्र्यं कर्म **एषा** **प्रेतकृत्या** प्रेतोपकारार्था क्रिया **क्षये** चन्द्रक्षये गृहे वा नाश्रमन्तरे, सर्वगृहिणां ख्याता । **तस्मिन् **कृत्ये पित्र्ये कर्मणि **युक्तस्य **तन्निष्ठस्य लौकिकी स्मार्ता **प्रेतक्रिया** इति प्रेत उपक्रियते गुणवत्पुत्रपौत्रप्रबन्धोपपत्त्या तस्माद् एतद् यत्नतः कार्यम् ॥ ३.१२७ ॥
 </details>
 
+<details><summary>भारुचिः (En - GPT 6.2 Sol.)</summary>
+
+“Well-known” to all householders. This is intended to commend the prescribed rite to be performed for the deceased, known precisely as pitrya. [The remaining words about the waning of the moon and another āśrama are damaged.]
+
+तस्मिन् युक्तस्य
+
+For him who is devoted to it,
+
+that is, at the proper time, out of devotion to his ancestors, precisely those [words are to be understood with what follows]:
+
+एति नित्यम्
+
+it accrues continually.
+
+What is that?
+
+प्रेतकृतैव
+
+The rite for the deceased itself,
+
+for him who has departed to another world, through the śrāddha performed by his many sons and grandsons, by honouring the ancestors, he qualifies that rite for the deceased as:
+
+लौकिकी ॥ ३.१२७ ॥
+
+worldly [laukikī].
+
+Thus the meaning is that it is precisely a Smārta rite. And from the force of this commendation it is understood that those who have died after performing śrāddha, wherever they are subsequently born by the force of their Smārta deeds, abide there in uninterrupted enjoyment of happiness, through the oblation to the ancestors duly provided by sons and grandsons, in the absence of [a cause interrupting it; the wording is uncertain]. Otherwise this praise of the act would be without a ground. [The next phrase about the authoritative śāstra is damaged.] It has been said, “Those who should be fed there” (3.124); these are now stated:
+</details>
+
 <details><summary>सर्वज्ञानारायणः (मन्वर्थनिबन्धः)</summary>
 
 एषा या प्रेतमुद्दिश्य क्रिया प्रेतक्रिया क्षये चन्द्रस्यविधोःविहिता कार्यत्वेनपित्र्यंनाम पितृसंज्ञया प्रसिद्धं तस्मिन्युक्तस्यैव पुंसोनित्यमिह कर्मभूमौ लौकिकी विशिष्टलोकप्राप्तिनिमित्ताप्रेतकृत्यानित्यश्राद्धरूपाएतिआगच्छति तदधिकारे सति तत्कर्तुरेवनित्यश्राद्धेऽधिकारोनान्यस्येत्यर्थः । क्वचित्प्रेतकृत्यैव लौकिकीऽति पाठः । तत्र तस्मिन्युक्तस्यैवेत्यन्वयः । केचिदत्र श्राद्धौद्युक्तस्य लौकिकी प्रेतकृत्या परायांति निवर्ततेतदकरणेऽपि प्रत्यवायाभावैत्यस्यार्थमाहुः ।

@@ -64,6 +64,11 @@ blood, the *Kṛcchrātikṛcchra*; for inflicting such hurt as keeps the blood 
 सर्वो ब्राह्मणादिवर्णः । "ब्राह्मणस्य रुजःकृत्यम्" इति चैतज् जातिभ्रंशकरमध उपदिष्टम् । यतः तदीयेन प्रायश्चित्तेन कृच्छ्रातिकृच्छ्रौ विकल्पितौ स्याताम् ॥ ११.२०७ ॥
 </details>
 
+<details><summary>भारुचिः (En - GPT 6.2 Sol.)</summary>
+
+This applies to all classes beginning with the Brāhmaṇa. “Inflicting injury on a Brāhmaṇa” was taught below [i.e. previously, according to the sequence of this discussion] as an offence causing loss of caste. Therefore the kṛcchra and atikṛcchra may be alternatives to its own expiation.
+</details>
+
 <details><summary>मानवार्यभाष्यम्</summary>
 
 पदा०-(अपि, वा) अथवा (युक्तः) सावधान हुआ राजा (सह, प्रयत्नतः, सन्धिं, कृत्वा) साथ राजा से यत्नपूर्वक सन्धि करके (मित्रं, हिरण्यं, वा, भूमिं) मित्रता, सुवर्ण, भूमि इन (त्रिविधं, फलं, सम्पश्यन्) तीनों को यात्रा का फल देखता हुआ (व्रजेव) वहां से गमन करे अर्थात् मित्रता, धन वा भूमि लेका और उसके साथ यत्न से सन्धि करके चला आवे ॥

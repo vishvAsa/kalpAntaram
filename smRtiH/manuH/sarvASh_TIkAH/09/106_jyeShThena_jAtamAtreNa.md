@@ -47,3 +47,8 @@ See Comparative notes for [Verse 9.105].
 
 यतश् च,
 </details>
+
+<details><summary>भारुचिः (En - GPT 6.2 Sol.)</summary>
+
+And because—
+</details>

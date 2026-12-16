@@ -57,6 +57,11 @@ Such a question should not be raised. Since the right and lawful course in the c
 उपसंहारोपन्यासार्थः श्लोकः ॥ ८.२१४ ॥
 </details>
 
+<details><summary>भारुचिः (En - GPT 6.2 Sol.)</summary>
+
+The verse is intended as a conclusion and an introduction. [The commentary is numbered 8.214 in the transcript.]
+</details>
+
 <details><summary>मानवार्यभाष्यम्</summary>
 
 पदा०-(राजान्नं, तेजः) राजा का तेज को (शूद्रान्नं, ब्रह्मवर्च-

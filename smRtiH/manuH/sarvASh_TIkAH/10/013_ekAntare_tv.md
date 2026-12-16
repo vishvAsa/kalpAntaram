@@ -68,6 +68,11 @@ See Comparative notes for [Verse 10.6].
 एकान्तराव् अनुलोमाव् अम्बष्ठोग्रौ यथा संस्पर्शनादौ व्यवहारे अवर्जीयौ, एवं प्रतिलोमाव् अपि गन्तौ क्षत्तृवैदेहकौ तद्वद् विज्ञेयौ । सूतमागधायोगवानां तु **प्रातिलोम्ये** ऽनन्तरत्वाद् दण्डापूइकया सिद्धः क्षत्तृवैदेहकाभ्याम् उत्कर्ष इति । एवं च चण्डालप्रयुदासो ऽत्र विवक्षितः । तथा चोक्तम् एव "दिवाकीर्त्[इम् उदक्य्]आं च" इत्येवमादिः ॥ १०.१३ ॥
 </details>
 
+<details><summary>भारुचिः (En - GPT 6.2 Sol.)</summary>
+
+As the Ambaṣṭha and Ugra, born in proper order with one intervening varṇa, are not to be avoided in dealings such as contact, so also the Kṣattṛ and Vaidehaka, born in reverse order, are to be understood likewise. But the superiority of the Sūta, Māgadha and Āyogava over the Kṣattṛ and Vaidehaka is established a fortiori because their birth in reverse order is from the immediately following varṇa. Thus exclusion of the Caṇḍāla is intended here. And accordingly it was said, “the day-performer and the menstruating woman,” and the like.
+</details>
+
 <details><summary>मानवार्यभाष्यम्</summary>
 
 पदा०-(स्थलजौदकशाकानि) भूमि वा जल में उत्तत हुए शाक (च) तथा (मेध्यवृक्षोद्भवानि, पुष्पमूलफलानि) पवित्र वृक्षों से उत्पन्न हुए पुष्प, फल, मूल (च) और (फलसम्भवान्, स्नेहान्, अद्यात्) शुद्ध फलों से उत्पन्न हुए स्नेह-घृत, तैल, इन सब पदार्थों का वानप्रस्थ भोजन करे ॥

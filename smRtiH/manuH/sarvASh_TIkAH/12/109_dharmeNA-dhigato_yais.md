@@ -139,3 +139,8 @@ shall regulate his course of action according to the conduct which is unanimousl
 
 **सपरिबृंहणः** साङ्ग इत्य् अर्थः । अथ वा मीमाम्सान्यायविस्तरधर्मशास्त्रपुराणैर् अङ्गैश् च सह वेदः **सपरिबृंहण** उच्यते । एवं च व्याख्यायमाने प्रकरणान् व्यायसंपरिग्रहः कृतो भवति, विद्याबहुत्वस्य च मीमांसादिग्रहणेन । तदभावे ॥ १२.१०९ ॥
 </details>
+
+<details><summary>भारुचिः (En - GPT 6.2 Sol.)</summary>
+
+“Together with its supplementary learning” means together with the Aṅgas. Or the Veda together with Mīmāṃsā, the elaboration of logic, Dharmaśāstra, Purāṇa and the Aṅgas is called the Veda together with its supplementary learning. Thus, when explained in this manner, in accordance with the context, logical reasoning comes to be included, as does the multiplicity of branches of learning through the inclusion of Mīmāṃsā and the rest. In their absence:
+</details>

@@ -54,6 +54,11 @@ nor spill his blood.’
 सर्वप्राणिपीडापरिहारार्थं चेदं ब्राह्मणनिदर्शनाद् द्रष्टव्यम् । तथा च प्रायश्चित्तं वक्ष्यति । राजदण्डं च न सर्वप्राणिहिंसायां न केवलं ब्राह्मणस्यैवेति । प्रकर्षार्थं तु व्यतिक्रमस्य ब्राह्मणग्रहणम् । तथा च लोके दृष्टम् ।
 </details>
 
+<details><summary>भारुचिः (En - GPT 6.2 Sol.)</summary>
+
+From the example of a Brāhmaṇa, this is to be understood as intended for avoiding injury to all living beings. Accordingly he will teach expiation and the king's punishment for injury to beings generally, not merely to a Brāhmaṇa. The mention of a Brāhmaṇa, however, is on account of the gravity of the transgression. And this is observed in the world:
+</details>
+
 <details><summary>सर्वज्ञानारायणः (मन्वर्थनिबन्धः)</summary>
 
 द्विजे विप्रे । अवगुरेद्युद्यच्छेद्पि ।

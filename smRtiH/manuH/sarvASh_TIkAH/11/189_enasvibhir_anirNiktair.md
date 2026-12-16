@@ -55,3 +55,8 @@ man not transact business of any kind. But the man who knows the Law must not bl
 
 "सर्वाणि ज्ञातिकार्याणि" इति महापातकेभ्यो ऽनुज्ञानात् गोवधार्थं प्रकल्प्यते । "न संसर्गं व्रजेत् सद्भिः प्रायस्चित्ते ऽकृते सति" इत्य् उभयत्रापि शक्यः संपर्को ज्ञापयितुम् । बालघ्नाद्यर्थं तु पुनर् अपोद्यते ॥ ११.१८८ ॥
 </details>
+
+<details><summary>भारुचिः (En - GPT 6.2 Sol.)</summary>
+
+Because from “all the duties concerning relatives,” permission has been given for those [purified] from great fall-producing sins, this is intended for cow-killers. From “he should not associate with good people when the expiation has not been performed,” association can be made known in both cases also. But it is again excluded in the case of those who have killed children and the like.
+</details>

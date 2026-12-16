@@ -58,3 +58,8 @@ This verse is quoted in *Vivādaratnākara* (p. 416), which explains ‘*āptak�
 
 अनन्तरश्लोकोतेन चोपायेनैता **आत्मानम् आत्मना** रक्षन्ति तस्मात् तत्स्तुतिपरम् एवेदम् । न तु गृहोपरोधाप्तपुरुषोपग्रहलक्षणयोस् स्त्रीरकषणहेत्वोर् अयं प्रतिषेधः, सामर्थ्यात् प्रकरणाच् चेति । अथ वा नारीसंदूषणपरिवर्जनस्तुतिपरम् एतत्, **आत्मानम् आत्मना यास् तु रक्षेयुस् ताः सुरक्षिता** इति । यतस् तत्परिवर्जनार्थं तानि दर्शयति ॥ ९.१२ ॥
 </details>
+
+<details><summary>भारुचिः (En - GPT 6.2 Sol.)</summary>
+
+By the means stated in the immediately preceding verse these women protect themselves by themselves. Therefore this is directed only towards praising it. It is not a prohibition of the two means of protecting women, characterized by confinement in the house and the assistance of trustworthy men, because of implication and context. Or this is directed towards praising the avoidance of the things which corrupt women: “those who protect themselves by themselves are well protected.” And for the sake of avoiding them, he shows them.
+</details>

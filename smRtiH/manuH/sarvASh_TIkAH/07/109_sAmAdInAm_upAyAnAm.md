@@ -52,6 +52,11 @@ the benefits conferred by the other party, pointing out the mutual bonds of rela
 सामप्रयोगे क्षयव्ययायासा न भवन्ति, दण्डे तु सर्वसिद्धिर् एव तत्प्रतापाद्, अतस् ताव् अत्र प्रशस्तौ ॥ ७.११० ॥
 </details>
 
+<details><summary>भारुचिः (En - GPT 6.2 Sol.)</summary>
+
+In the use of conciliation there is no loss, expenditure or trouble; with punishment, everything is accomplished through its force. Therefore these two are praised here.
+</details>
+
 <details><summary>मानवार्यभाष्यम्</summary>
 
 पहले (दाराग्निहोत्रसंयोगं, कुरुते) विवाह तथा गाईपत्याग्नि को (तु) और (पूर्वजः, परिविइत्तिः) ज्येष्ठ भ्राता को "परिविइत्ति" (विज्ञेयः) जानना चाहिये ॥  

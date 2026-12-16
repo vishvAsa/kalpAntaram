@@ -104,6 +104,11 @@ red-footed birds, meat from the slaughter-house and dry flesh,—on eating these
 प्रतुद्य ये भक्षयन्ति ते **प्रतुदाः** । **जालपाद**ग्रहणाच् च प्लवभासचक्रपादानां सिद्धे प्रतिषेधे नित्यार्थं तद्ग्रहणम् । एवं च (प्रतुदां?) जालपादानां विकल्पः प्रतिषेधस्यानुमीयते । **[२१७]** **कोयष्टिः** शाकनिकेभ्य उपलब्धव्यः । [**विष्किरो**] नखैर् विष्कीर्य भक्षणात् । न च विष्किराः कुक्कुटादयः । एवं च ग्रामकुक्कुटप्रतिषेधाद् आरण्यस्याभ्यनुज्ञा । मयूरलावकादयस् तर्हि कहं भक्ष्यन्ते (?) आपस्तम्बमतेन कुक्कुटो न च विष्किराणाम् इति । एवं च मयूरादीनाम् अभ्यनुज्ञा । कुक्कुटस्यारण्यस्याप्रतिषेधः । तुल्यबलविरोधे विकल्प आश्रयणीयः । **सौनं वल्लूरं** भक्षाणाम् अपि ।
 </details>
 
+<details><summary>भारुचिः (En - GPT 6.2 Sol.)</summary>
+
+Those which eat by pecking are pratudas. Since the prohibition of the plava, bhāsa and cakra birds [reading uncertain] is established through the mention of web-footed birds, their separate mention serves to establish the permanent nature of the prohibition. Thus an alternative in the prohibition of pecking and web-footed birds may be inferred [reading uncertain]. The koyaṣṭi is to be identified from fowlers. A viṣkira is so called from eating after scattering food with its claws. Are fowl and the like not viṣkiras? Accordingly, from the prohibition of village fowl the permission of forest fowl follows. But then how are peacocks, quails and the like eaten? According to Āpastamba's view [there is an exception among] the viṣkiras concerning fowl [the wording is damaged]. Thus peacocks and the like are permitted; forest fowl is not prohibited. When two equally authoritative statements conflict, an option should be adopted. Meat from a slaughterhouse and dried meat [are prohibited] even when belonging to edible creatures.
+</details>
+
 <details><summary>सर्वज्ञानारायणः (मन्वर्थनिबन्धः)</summary>
 
 प्रतुदान् चञ्च्वाप्रतुद्यकृमीन्भक्षयतः । जालपादानुक्तहंसादिव्यतिरिक्तानपि तेषांतु पृथग्वचनंदोषाधिक्यार्थम् । नखविष्किरान् नखैर्भूमिंविकीर्य कृमीनुत्पाट्य भक्षयतः । निमज्जतोनिमज्जनिमज्ज्य मत्स्यादान् मत्स्यान्भक्षयतः । सूना अनेकप्राणिप्राणवियोजनस्थानं ततोगृहीतं सौनं । वल्लूरं शुष्कमांसम् ।

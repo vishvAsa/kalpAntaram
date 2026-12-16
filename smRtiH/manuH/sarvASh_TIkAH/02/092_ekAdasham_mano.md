@@ -59,6 +59,11 @@ See Comparative notes for [Verse 2.89].
 स्वगणो मनसः सङ्कल्पः । केन्**ओभयात्मकम्** । शुभाशुभसङ्कल्पस्य इन्द्रियप्रवृत्तिहेतोः कारणम्, अथ च, इन्द्रियप्रवृत्तिहेतोः सङ्कल्पद्वयस्य कारणम् **उभयात्मकम्** । एवं कृत्वेदम् आदरार्थम् उच्यते । **यस्मिन् जिते जिताव् एतौ भवतः पञ्चकौ गणौ** । इन्द्रियाणां संयमप्रयोजनम् उदितम् । अधुनार्थवादार्थम् उच्यते । तद् उभयथा यस्मात्,
 </details>
 
+<details><summary>भारुचिः (En - GPT 6.2 Sol.)</summary>
+
+The mind's own quality is resolve. In what respect does it have both natures? It is the cause of good and evil resolves, which occasion the activity of the senses, and it is the cause of the two kinds of resolve that occasion the activity of the organs [the text is repetitive and the contrast is uncertain]. In this sense it is of both natures. Thus for the sake of special regard the expression is used, “When it is conquered, both these groups of five are conquered.” The purpose of restraining the senses has been declared. Now it is stated by way of explanatory praise, in both respects, because:
+</details>
+
 <details><summary>सर्वज्ञानारायणः (मन्वर्थनिबन्धः)</summary>
 
 स्वगुणेन बुद्धिकर्मजनकत्वेन उभयात्मकं बुद्धीन्द्रियकर्मेन्द्रियरूपं यस्मिन्नजितैति प्राधान्यकथनंपञ्चकौपञ्चभिःपरिमितौ बुद्धीन्द्रियकर्मेन्द्रियवर्गौ ।

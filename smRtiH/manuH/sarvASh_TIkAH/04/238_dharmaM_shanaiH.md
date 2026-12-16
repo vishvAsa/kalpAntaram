@@ -57,6 +57,11 @@ See Comparative notes for [Verse 4.234].
 कारणं त्व् अत्र प्रसङ्ख्यानं वक्ति ।
 </details>
 
+<details><summary>भारुचिः (En - GPT 6.2 Sol.)</summary>
+
+He states here the reason for discrimination:
+</details>
+
 <details><summary>सर्वज्ञानारायणः (मन्वर्थनिबन्धः)</summary>
 
 वल्मीकमृद्रूपम् । वल्मीकामृत्करकीटः । पुत्त्रिकेतिक चित्पाठः । सहायः सहगामी । भूतान्यपीडयन्नितिहिंसाध्यधर्मेषु नात्यन्तं प्रसज्येतेत्यर्थः ।

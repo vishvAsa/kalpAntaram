@@ -247,3 +247,8 @@ has not been performed, they must be initiated by the other brothers; the expens
 
 अनूढानां भगिनीनां नियमेन दानम् इदम् उच्यते, सान्तानिकादिदानवत् । "पतिताः स्युर् अदित्सवः" इति वचनात् । एतच् च स्वांशतो न समुदायतः । उद्वाहमात्रप्रयोजनं देयं स्वधर्मानुपरोधेन, न चतुर्भागो यथाश्रुतः । एवं हि बहुभ्रातृकाणाम् अल्पत्वाच् च कन्यानां धनं बहुतरम् आपद्येत, द्व्येकयोश् च भ्रात्रोर् बह्वीनां भगिनीनां दाने निर्धनत्वं प्रसज्येत । न चैतद् इष्टम्, "धर्म्या पृथक्रिया" इति वचनात् । अथ वा "प्रदद्युर् भ्रातरः पृथक्" इत्य् अत्र श्लोकपदे **पृथग्**वचनात् भिन्नमातृका एवैते सोदर्याभ्यो भगिनीभ्यः पूर्ववद् दद्युर् इति ॥ ९.११८ ॥
 </details>
+
+<details><summary>भारुचिः (En - GPT 6.2 Sol.)</summary>
+
+This is stated as obligatory giving to unmarried sisters, like the gifts to those requiring support for their offspring and the like, because of the statement “those who do not wish to give would be fallen.” And this is from their individual shares, not from the aggregate. What is to be given has the purpose of marriage alone, without obstructing one's own dharma, not the quarter as literally stated. For thus, when there are many brothers and few maidens, the wealth of the maidens would become much greater, and if two or one brothers give to many sisters, lack of wealth would result. And this is not accepted, because of the statement “separate action is in accordance with dharma.” Or, because of the word “separately” in “the brothers should separately give,” these brothers are of different mothers and should give to their own uterine sisters as before.
+</details>

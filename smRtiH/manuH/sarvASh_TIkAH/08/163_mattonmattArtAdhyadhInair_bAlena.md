@@ -370,3 +370,8 @@ infant, one who has absconded through fear of the King, a bashful person, or one
 
 धर्मव्यवहारा एव मत्तादिभिः कृता न सिध्यन्ति । न केवलं प्रकरणाद् ऋणव्यवहारः । अमत्तादिभिर् अपि प्रयुज्यमानाः सर्वव्यवहारेषु ॥ ८.१६२ ॥
 </details>
+
+<details><summary>भारुचिः (En - GPT 6.2 Sol.)</summary>
+
+Transactions according to dharma themselves, if made by intoxicated persons and the others, are not established, not only the debt transaction owing to the context. [The final expression refers to transactions entered into even by those not intoxicated; the reading is incomplete.]
+</details>

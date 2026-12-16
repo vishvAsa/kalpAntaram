@@ -65,3 +65,8 @@ virility, of noble family, truthful in words, pure, non-procrastinating, with ke
 
 **तस्य** दण्डस्य प्रणेता जात्या क्षत्रियो ऽभिषेकाद् आधिपत्यप्रभावगुणयुक्तः । **सत्यवादि** नानवस्थितं दण्डं प्रीत्या प्रापयति, द्वेषेण वा वर्धयति । **समीक्ष्य कारी** दण्डावधारेण देशाध्यपेक्षया **प्राज्ञो** देशादीनाम् उत्सर्गापवाददर्शने । **धर्मकामार्थेषु** च पण्डितः तेषाम् अवस्थाविशेषज्ञः समचित्तः । तम् एवंविधं दण्डस्य प्रेणेतारम् आहुः ॥ ७.२६ ॥
 </details>
+
+<details><summary>भारुचिः (En - GPT 6.2 Sol.)</summary>
+
+The wielder of this punishment is one who is a Kṣatriya by birth and possesses, through consecration, the qualities of the power of sovereignty. A speaker of truth: he does not through affection give an improper punishment, or through hatred increase it. Acting after examination: he determines punishment in consideration of place and the other factors. Wise: in perceiving general rules and exceptions concerning place and the like. And learned in dharma, desire and wealth: knowing their particular circumstances, of even mind. Such a man they declare to be the wielder of punishment.
+</details>

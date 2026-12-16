@@ -46,3 +46,8 @@ This verse is quoted in *Vīramitrodaya* (Rājanīti, p. 188); and in
 
 यथा बलाधिकृते हस्त्यश्वादिबलम् **आ[यत्तम्** । । । राजसमुद्यमेन राष्ट्रम् अ]भिप्रायेण वर्धते, तद् उपेक्षया च क्षीयते । एवं **दूते** संधिविग्रहाव् आयत्ताव् इत् भूतार्थसंबन्धेनैषा दूतस्तुतिः । यतश् चैतद् एव मतम् ॥ ७.६५ ॥
 </details>
+
+<details><summary>भारुचिः (En - GPT 6.2 Sol.)</summary>
+
+As the force of elephants, horses and the like depends upon the commander of forces [lacuna], the territory increases through the king's efforts and intention and diminishes through his neglect. So peace and war depend on the envoy. This is praise of the envoy in connection with an actual state of affairs. And because it is so:
+</details>

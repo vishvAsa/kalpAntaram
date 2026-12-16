@@ -53,6 +53,11 @@ which is eaten by the twice-born men ‘unfit for company’ goes to the Rākṣ
 अस्य प्रतिषेधस्यायं निन्दार्थवादप्रकरणोपन्यासार्थः श्लोकः ।
 </details>
 
+<details><summary>भारुचिः (En - GPT 6.2 Sol.)</summary>
+
+This verse introduces the section of condemnatory explanatory statements concerning this prohibition.
+</details>
+
 <details><summary>सर्वज्ञानारायणः (मन्वर्थनिबन्धः)</summary>
 
 अपाङ्कदानेअपाङ्केभ्योदानेकृते ।

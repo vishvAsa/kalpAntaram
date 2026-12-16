@@ -55,3 +55,8 @@ or learned in the three Vedas, constitute the *Pariṣad*, Assembly; whatever th
 
 चतुर्दशविद्यास्थानपारगा एवैते पूर्वोक्ताः शिष्टलक्षणप्राप्तास् त्रित्वेनोच्यन्ते । अथ वा तल्लक्षणयुक्तः ॥ १२.११२ ॥
 </details>
+
+<details><summary>भारुचिः (En - GPT 6.2 Sol.)</summary>
+
+These same persons previously described, having mastered the fourteen branches of learning and possessing the characteristic of cultured men, are stated as three. Or one possessing that characteristic [is sufficient].
+</details>

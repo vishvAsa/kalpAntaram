@@ -51,6 +51,11 @@ of his bodily acts; in his speech, those of his vocal acts; and in the mind, tho
 परस्य मनस्तापजनको मानसम् एव कुःखं प्राप्नोति । एवं वागपचारे मौक्यगद्गदादिनिमित्तं दुःखम् । काये ऽपि चैषैव योजना । साधनानुरूप्येणैवम् अनिष्टफलप्रदर्शनं तन्निवृत्त्यर्थम् उत्तरार्थं वा ॥ १२.८ ॥
 </details>
 
+<details><summary>भारुचिः (En - GPT 6.2 Sol.)</summary>
+
+One who causes mental distress to another experiences mental suffering itself. Similarly, in a verbal offence, suffering in the form of muteness, stammering and the like. The same application holds for the body too. Thus the showing of undesirable fruits corresponding to their means is for the sake of desisting from those acts, or for the sake of what follows.
+</details>
+
 <details><summary>मानवार्यभाष्यम्</summary>
 
 पदा०-(एषु, स्थानेषु) इन अठारह व्यवहारों में (भूयिष्ठं, विवादं, चरतां,नृणां) बहुत झगड़ने वाले पुरुषों का (धर्मं,शाश्वतं, आश्रित्य) सनातन मर्यादानुसार (कार्यविनिर्णयं, कुर्यात्) कार्य निर्णय करे ॥

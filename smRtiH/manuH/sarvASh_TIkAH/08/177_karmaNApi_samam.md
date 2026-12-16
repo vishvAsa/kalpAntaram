@@ -79,6 +79,11 @@ pay, the creditor shall make him do work; but an indigent Brāhmaṇa should he 
 श्रेयसो मान्यत्वात् सोढव्यम् एव तस्याप्रदानात् । अक्षान्त्या तु न कदाचिद् अप्य् असौ समहीनवत् कर्मकारयितव्यः । ēणापादानार्थः श्लोकः ॥ ८.१७६ ॥
 </details>
 
+<details><summary>भारुचिः (En - GPT 6.2 Sol.)</summary>
+
+Because one of higher standing is to be honoured, his failure to pay must be endured. Through impatience he must never be made to work as a person of equal or inferior standing would be. The verse is for the purpose of recovering debt. [The source has *ēṇāpādāna*, probably *ṛṇāpādāna*.]
+</details>
+
 <details><summary>मानवार्यभाष्यम्</summary>
 
 पदा०-( दासवर्गः ) सेवकसमूह ( स्वः ) अपनी ( छाया ) परं, कृपणं ) अपनी कन्या परमकृपा का पात्र है ( तस्माव ) इसलिये ( एतैः, अधिक्षिप्तः, असंज्वरः, सदा, सहेत ) इनसे कुछ अनुचित कहागया भी सर्वदा सह लेवे बुरा न माने ॥

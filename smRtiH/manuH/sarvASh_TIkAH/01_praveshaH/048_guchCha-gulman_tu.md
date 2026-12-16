@@ -42,6 +42,11 @@ Burnell represents Medhātithi to explain ‘*guccha-gulma*’ as ‘one root an
 वृक्षादिस्थावरात्मानो हि सर्व एवैते ।
 </details>
 
+<details><summary>भारुचिः (En - GPT 6.2 Sol.)</summary>
+
+All these indeed belong to the category of stationary beings, beginning with trees.
+</details>
+
 <details><summary>राघवानन्दः (मन्वर्थचन्द्रिका)</summary>
 
 गुच्छाः पृथग्जनिपूर्वकं मिलितामल्लिकायाः गुल्माएकमूलाः शरादयः प्रतानाः कूष्माण्डालाबूप्रभृतयः सांकुशाः वल्लयो वासन्त्यादयः एतान्यपि बीजकाण्डरुहाणीत्यनुवादः ।

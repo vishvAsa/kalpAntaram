@@ -56,3 +56,8 @@ See Comparative notes for [Verse 12.27].
 
 अत्रापि पूर्ववद् अर्थसमायोजना ॥ १२.२८ ॥
 </details>
+
+<details><summary>भारुचिः (En - GPT 6.2 Sol.)</summary>
+
+Here too the application of the meaning is as before.
+</details>

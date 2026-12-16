@@ -66,6 +66,11 @@ heretic, the decrier of the Veda, the sophist, the sacrificer for the Śūdra, a
 अत्राङ्गशब्दो दृ[१ अक्ष् उन्च्लेअर्]तो वेदितव्यः, प्रकरणात् । अथ वा पङ्क्तिगतः एवैते अपङ्क्तियोगात् परस्परतः संस्पृष्टा इव भवन्तीति । एतस्मात् सामान्याद् अयं संस्पर्श उच्यते ।
 </details>
 
+<details><summary>भारुचिः (En - GPT 6.2 Sol.)</summary>
+
+Here the word “limb” should be understood [one word unclear] from the context. Or these persons sitting in the same row are, owing to their association in that row, as if in mutual contact. Owing to this resemblance such contact is spoken of here.
+</details>
+
 <details><summary>सर्वज्ञानारायणः (मन्वर्थनिबन्धः)</summary>
 
 तावतस्तावद्ध्योदानस्य फलं पौर्तिकमित्यैष्टिकस्याप्युपलक्षणम् । शूद्रयाजकस्य श्राद्धासनसोमयाजनकन्यादानमतीवनिरस्तमिति ।

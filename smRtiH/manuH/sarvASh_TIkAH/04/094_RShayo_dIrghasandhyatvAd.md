@@ -53,6 +53,11 @@ This verse is quoted in *Nityācārapradīpa* (p. 386), which explains that ‘*
 अग्निहोत्रकामस्य सन्ध्योपासनकालस्योपरोधाशङ्कया पुनर्वचनम् अस्याश् चिरकालविधानार्थं ब्रह्मचारिणो ऽप्य् अन्यः सन्ध्योपासनकालः । स च ऋक्षविभागनाद् (?) इति । उदितहोमपक्षे च नैवं सन्ध्योपरोधो ऽग्निहोत्रकालेनेति ।
 </details>
 
+<details><summary>भारुचिः (En - GPT 6.2 Sol.)</summary>
+
+The repetition of this rule is for the purpose of prescribing a long duration, because of the apprehension that the time of twilight worship would be obstructed by the time of Agnihotra. The time of twilight worship for the Vedic student too is different; it is [determined] by the differentiation of the stars [uncertain]. On the alternative of the offering after sunrise, the twilight worship is not thus obstructed by the time of Agnihotra.
+</details>
+
 <details><summary>सर्वज्ञानारायणः (मन्वर्थनिबन्धः)</summary>
 
 अवाप्नुयुरवाप्नुवन् । यशः परैः स्वगुणानांज्ञानं कीर्तिस्तेषांपरैः कीर्तनम् ।

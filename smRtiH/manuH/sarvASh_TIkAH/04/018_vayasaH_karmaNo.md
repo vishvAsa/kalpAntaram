@@ -86,6 +86,11 @@ manner, in conformity with his age, intelligence, wealth, speech, dress, learnin
 येषां शुश्रूषाकल्पनादिर् वाक्परिहसनं नर्मकथा (?) बुद्धिर् धर्मार्थकामेषु प्रसक्तिः एते वेषवाग्बुद्धयः आचाराविरोधिन्यो लोकप्रसिद्ध्या वयआदीनां पुरुषधर्माणाम् आनुरूप्येणानुष्ठेया इति नियम उच्यते । शास्त्रेण च श्लोकस्य सर्वो ऽयं लोकव्यवहारो विषयः प्रसमीक्ष्य यथा योगं सर्वतः प्रयोक्तव्यः ।
 </details>
 
+<details><summary>भारुचिः (En - GPT 6.2 Sol.)</summary>
+
+Dress includes arrangements for attendance [uncertain]; speech includes joking and humorous conversation; thought includes application to dharma, wealth and desires. Such dress, speech and thought, when not contrary to good conduct, are to be practiced in conformity with age and the other personal characteristics, in accordance with what is known in the world. A restriction is thus stated. The entire sphere of worldly conduct is the subject of this verse of the treatise, and it is to be carefully applied everywhere as appropriate.
+</details>
+
 <details><summary>सर्वज्ञानारायणः (मन्वर्थनिबन्धः)</summary>
 
 वयसोबाल्यादेः । कर्मणोयागादेः । अर्थस्य धनस्य । श्रुतस्य शास्त्रज्ञानस्य । अभिजनस्य कुलस्य । वेषः सारूप्यंतत्प्रकर्षकनिर्षोचितवेषधारणं । वाक्सारूप्यंतदनुरूपभाषणं । बुद्धिसारूप्यं तदनुरूपआत्मन्युत्कर्षप्रत्ययः । विचरेच्चेष्टेत इहलोके वयः कर्माद्यननुरूपं वेषादि न कार्यमित्यत्र तात्पर्यम् ।

@@ -57,3 +57,8 @@ near a highway, or near a village, or in a field adjacent to the pasture-ground;
 
 यदि तु तत्र भूलोपात् समुप्यते न केनचित् परिवृतं च भवेत्, ततस् तद्भक्षणे गोभिर् न दोषः स्यात् पशुरक्षिणाम् ॥ ८.२३७ ॥
 </details>
+
+<details><summary>भारुचिः (En - GPT 6.2 Sol.)</summary>
+
+If, through error, it has been sown there and has not been enclosed by anyone, then, when the cattle eat it, there is no fault of the keepers of cattle.
+</details>

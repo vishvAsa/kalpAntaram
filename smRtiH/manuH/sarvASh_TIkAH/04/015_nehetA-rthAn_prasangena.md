@@ -58,6 +58,11 @@ greatest importance to Dharma.’
 **न कल्पमानेष्व् अर्थेष्व्** इति । गीतादिना अर्थान् नार्जयेत् । नाप्य् अयाज्ययाजनादिना । न चावश्यकर्तव्यसमर्थेषु धनेषु सत्सु । नाप्य् आत्मकुटुम्बधर्मावसादे ऽपि उपायान्तरसम्भवे सति जातिकर्मदुष्टान् उपायान्तराभावे च आपद्य् असत्प्रतिग्रहं वक्ष्यति ॥ ४.१५ ॥
 </details>
 
+<details><summary>भारुचिः (En - GPT 6.2 Sol.)</summary>
+
+Through such causes as cold, even for the sake of dharma. By such acts as officiating for one for whom one should not officiate; the qualification “even for the sake of dharma” continues. Not when the means suffice, even for himself, though not solicited [the words are uncertain]; nor even in distress, when the subject is the performance of rites in the face of danger to wife and children. “Indiscriminately” prohibits acceptance of improper gifts. Thus the acceptance of improper gifts is not to be resorted to rashly. But this is not an absolute prohibition, because he will prescribe it in distress.
+</details>
+
 <details><summary>सर्वज्ञानारायणः (मन्वर्थनिबन्धः)</summary>
 
 प्रसङ्गेन प्रकृष्टप्रसङ्गेनात्यन्ततत्परतया नेहेतोद्यमेन न साधयेत् । अर्थान् धनानि विरुद्धेन धर्मविरुद्धेन कल्पमानेषु सत्सु आर्त्यामापदि यतस्ततःपतितादेः ।

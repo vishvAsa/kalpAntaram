@@ -53,6 +53,23 @@ See Comparative notes for [Verse 5.154].
 येनातो नातिचरेद् भर्तारं दृष्टफललोभेन । तथा च दर्शयति –
 </details>
 
+<details><summary>भारुचिः (En - GPT 6.2 Sol.)</summary>
+
+Not merely:
+
+लोके प्राप्नोति निन्द्यताम् ।
+
+—incurs blame in the world;
+
+After her departure [from life]:
+
+सृगालयोनिं प्राप्नोति पापरोगैश् च पीड्यते ॥ ५.१६४ ॥
+
+—she attains the womb of a jackal and is afflicted by sinful diseases.
+
+Hence she should not transgress against her husband through greed for a visible result. Accordingly he shows:
+</details>
+
 <details><summary>सर्वज्ञानारायणः (मन्वर्थनिबन्धः)</summary>
 
 तत्रपरपूर्वात्वे दोषमाह व्यभिचारादिति । लोके परलोके ।  

@@ -86,6 +86,11 @@ sleeping at sunset, after bad dreams, or touching a wicked man, one shall only b
 **आचामेद् एव भुक्त्वान्नम्** इति । यथा भोजनोत्तरकालम् आचमनाच् छुद्धिर् एवं वान्तविरिक्तयोर् (?) अपि स्नानोत्तरकालं घृतप्राशनाच् छुद्धिस् तथा चेद् उपस्पर्शनम् । दृष्टान्तवादत्वात् परार्थम् उपादीयते न स्वार्थम् उक्तत्वाद् अस्य । निदर्शनं चैतत् सर्वोपस्पर्शनिमित्तानां दृष्टान्तार्थतया सामर्थ्याद् विज्ञेयम् । मैथुनिनश् च न्याय्या (?) मैथुनि तूपगमनेन वा पर्ववर्जं व्रजेत् स्नानम् । इदं गुणाधिक्याद् विशिष्टम् उपदिश्यते नित्याद् अधिकम् । <u>अन्ये</u> तु आवृत्त्यैकम् एवेच्छन्ति ।
 </details>
 
+<details><summary>भारुचिः (En - GPT 6.2 Sol.)</summary>
+
+“Having eaten food he should merely sip water”: just as after a meal purity arises through sipping water, so for those who have vomited or purged themselves, after bathing, purity arises through the consumption of ghee. And there is also sipping of water [the phrase is damaged]. Since this is a statement of illustration, it is introduced for the purpose of the other case, not for its own sake, because its own subject has been stated. And from the purport of the statement, as an illustration it is understood to apply to all occasions requiring the sipping of water. And the rule for one who has had intercourse [the wording is uncertain]: having approached his wife except on the prohibited days of the lunar divisions, he should bathe. This is specially prescribed because of the additional qualification, over and above the ordinary obligatory bath. Others, however, accept only one bath, through repetition [reading uncertain].
+</details>
+
 <details><summary>सर्वज्ञानारायणः (मन्वर्थनिबन्धः)</summary>
 
 वान्तोवमनंकृत्वा विरिक्तः कोष्ठमल्मपसार्य स्नानं घृतप्राशनंच कामतः अकामतः स्नानमात्रम् । आचामेदेव नतु तदुच्छिष्टापगमेपिस्नायात् । मैथुनिनः ऋतुकालेमैथुनकरणे अनृतौ तु मैथुने आचमनमात्रंस्मृत्यन्तरे उक्तम् ।

@@ -85,6 +85,17 @@ bed; he should never teach on the bed whereupon he sleeps.’
 **अध्येष्यमाणम्** इति । प्रत्यासन्नाध्ययनं शिष्यम् अनलसो **गुरुः **सर्वकालम् **अधीष्व भो इति ब्रूयत् । विरामो ऽस्त्व् इति** चोक्त्वा अनन्तरम् अध्यापनान् निवर्तेत ॥ २.७३ ॥
 </details>
 
+<details><summary>भारुचिः (En - GPT 6.2 Sol.)</summary>
+
+[Commentary:] When he has been permitted by him with the words “Study.” [The position of the instruction to recite is uncertain in the transcript.]
+
+विरामो ऽस्त्व् इति चारमेत् ॥ २.७३ ॥
+
+And when he says, “Let there be a cessation,” he should cease.
+
+[Commentary:] When he says so, he should cease studying. Thus, even though [a short phrase is corrupt], one must not question the teacher about the study of the Veda [the negative construction is uncertain]. The student who has himself performed the approach and salutation, saying [to the teacher] “Teach,” and who has been permitted by the teacher [the reference to cessation is damaged], is ready for the utterance of Oṃ.
+</details>
+
 <details><summary>सर्वज्ञानारायणः (मन्वर्थनिबन्धः)</summary>
 
 अध्ययनार्थंशिष्योगुरुमधीष्वेति ब्रूयात् स्वाध्यायान्ते विरामोस्त्विति ब्रूयात् । अत्र पाठे अधीष्वेत्यन्तर्भावितण्यर्थंशिष्येण गुरुंप्रति वाच्यम् । अध्येष्यमाणंतु गुरुरिति कचित्पाठः । तत्र गुरुणात्तद्वाच्यम् ।

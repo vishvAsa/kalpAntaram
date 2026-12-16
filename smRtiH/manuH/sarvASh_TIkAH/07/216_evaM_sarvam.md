@@ -59,3 +59,8 @@ effect of poisons, and having decorated his person with antidotary gems, the Kin
 
 उपसंहारार्थः श्लोकः ॥ ७.२१६ ॥
 </details>
+
+<details><summary>भारुचिः (En - GPT 6.2 Sol.)</summary>
+
+This verse serves as a conclusion.
+</details>

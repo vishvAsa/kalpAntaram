@@ -132,6 +132,11 @@ The term ‘*Kriyāvidhi*,’ ‘*performance*,’ may be taken as standing for 
 वेदाभ्यासस् तावत् कर्मविधाव् अङ्गीभवति शस्त्रस्तोत्रग्रहयाजनादौ । तपश् चोपसद्व्रतादि कर्माङ्गम् । ज्ञानम् उक्तं क्षेत्रज्ञविज्ञानादि । इन्द्रियसंयमः, "न मांसम् अश्नीयान् न मिथुनम् उपेयात्" इत्य् एवमादि । **अहिंसा**- "तस्माद् एतां रात्रिं प्राणभृतः प्राणं न विच्छिन्द्यात्" इत्य् एवमादि । **गुरुसेवा** ऋत्विगनुवृत्तिः । तच् चैतद् वैदिकं कर्म ॥ १२.८७ ॥
 </details>
 
+<details><summary>भारुचिः (En - GPT 6.2 Sol.)</summary>
+
+First, study of the Veda becomes an auxiliary in the procedure of ritual, in the recitation of the Śastras and Stotras, the offering of the cups and so forth. Austerity too, namely the Upasad, vows and the like, is a subsidiary element of ritual. Knowledge has been stated, namely knowledge of the knower of the field and so forth. Restraint of the senses: “He should not eat meat, he should not approach a couple [i.e. engage in sexual intercourse],” and so forth. Non-injury: “Therefore during this night he should not sever the life of a living being,” and so forth. Service to the teacher is attendance upon the officiating priest. Such is this Vedic action.
+</details>
+
 <details><summary>मानवार्यभाष्यम्</summary>
 
 पदा०-(द्यौः, भूमिः, आपः) आकाश, भूमि, जल (हृदयं) हृदय (चन्द्रार्कांग्नियमानिलाः) चन्द्र, सूर्य, अग्नि, यम, वायु

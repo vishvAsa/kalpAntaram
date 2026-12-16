@@ -51,6 +51,11 @@ This verse is quoted in *Vivādaratnākara* (p. 95), which adds the following no
 समुद्रो विमुद्रो वा निक्षेपः । विमुद्र एव तु प्रीतिविमुक्तभोग उपनिधिः । तयोर् अन्वेषणविधिर् अयं विज्ञेयः । अस्वामिविक्रय इदानीम् उच्यते ॥ ८.१९५ ॥
 </details>
 
+<details><summary>भारुचिः (En - GPT 6.2 Sol.)</summary>
+
+A deposit may be sealed or unsealed. But a deposit for use is unsealed, its enjoyment being permitted out of affection. This is to be understood as the rule for investigation of the two. Now sale by a non-owner is stated.
+</details>
+
 <details><summary>मानवार्यभाष्यम्</summary>
 
 सं०-अब भगवान् मनु लिखित यम नियमादिकों का वर्णन करते हैं :—

@@ -52,3 +52,8 @@ one of them has male issue, that son shall offer the Ball of meal to them all.�
 
 इयं न नियोक्तव्येत्य् एतस्माद् गम्यते । न चैतयैकाकिन्या दत्तकादिपुत्रग्रहणं कार्यम् ॥ ९.१८३ ॥
 </details>
+
+<details><summary>भारुचिः (En - GPT 6.2 Sol.)</summary>
+
+From this it is understood that she is not to be appointed. Nor should the taking of a given son and the like be done by her alone.
+</details>

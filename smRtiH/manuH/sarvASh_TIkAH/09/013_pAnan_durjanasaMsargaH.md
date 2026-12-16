@@ -75,3 +75,8 @@ conversing with other men and associating with wicked ascetics and others; shoul
 
 परिवर्जनार्थ एषाम् उपदेशस् तत्पुरुषाणाम् । यतश् च पानादिव्यभिचारकरणेषु वर्तमानाः ॥ ९.१३ ॥
 </details>
+
+<details><summary>भारुचिः (En - GPT 6.2 Sol.)</summary>
+
+The instruction concerning these is for the sake of their avoidance by the men to whom the women belong. And because women who engage in drinking and the other causes of misconduct—
+</details>

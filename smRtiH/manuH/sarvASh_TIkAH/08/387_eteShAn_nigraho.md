@@ -72,3 +72,8 @@ See Comparative notes for [Verse 8.386].
 
 निग्रहस्तुतिः श्लोकद्वयेन । प्रसङ्गाच् चेदम् अपरं साहसप्रकरण एवोच्यते ॥ ८.३८५ ॥
 </details>
+
+<details><summary>भारुचिः (En - GPT 6.2 Sol.)</summary>
+
+There is praise of restraint in these two verses. And in connection with it, the following additional matter is stated in the section on sāhasa itself.
+</details>

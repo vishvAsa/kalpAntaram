@@ -106,6 +106,11 @@ substance remains on the defiled object, so long must earth and water be constan
 सर्वद्रव्याणां शुद्धिवादार्थोपलक्षणार्थम् इदम् उच्यते । सामान्यशौचोपदेशपरं वा शूद्रविषय एवेदं प्रकल्प्यम् । विहितशौचाल्पवादो ऽयं विज्ञेयः । इदानीम् अविज्ञातशुद्धिसम्पर्कद्रव्यहारिणस् तत्सम्बन्धप्रत्यवायप्रतिषेधार्थम् इदम् आरभ्यते ।
 </details>
 
+<details><summary>भारुचिः (En - GPT 6.2 Sol.)</summary>
+
+This is stated as indicative of the manner of purification of all articles. Or, insofar as it teaches ordinary cleanliness, this is to be construed as specifically concerning the Śūdra. It is understood as an explanatory passage concerning the sufficiency of the prescribed purification [reading uncertain]. Now this is undertaken to prohibit the fault arising from the association with a substance, for one taking an object whose state of purity and contact is not known.
+</details>
+
 <details><summary>सर्वज्ञानारायणः (मन्वर्थनिबन्धः)</summary>
 
 यावन्नापैतीत्युक्तमनुक्तशुद्धिकपक्वान्नद्रवद्रव्येतरद्रव्यवद्देहगतलेपतदुपघातविषया शुद्धिः ।

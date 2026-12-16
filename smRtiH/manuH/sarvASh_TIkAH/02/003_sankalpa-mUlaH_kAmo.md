@@ -122,6 +122,11 @@ reflection is the source of Dharma.’
 इन्द्रियार्थोपभोगेच्छालक्षणस्य कामस्य मूलं तत् सङ्कल्पः । कः पुनर् असौ (?) गुणवतो विषयस्याभिधा । न तस्येह ग्रहणम् । किं तर्हि । कर्तव्यपदार्थावधारणम् इह सङ्कल्पः । स मूलं कामस्य कर्तव्येच्छायाः । एवं **यज्ञाः** श्रौतस्मार्ता इज्यादिरूपाः **सङ्कल्पसम्भवास्** तत्कर्तव्येच्छाप्रयत्नद्वारेणोच्यन्त एवं यज्ञा एवंवृत्तादिका नियमानुष्ठानलक्षणाः नियमधर्माश् च निवृत्तिरूपा एवं च क्रियाफलं न सङ्कल्पिष्यते । किं सङ्कल्पाभावाच् च नित्यकर्मानुष्ठानतः कामात्मता न भविष्यति यज्ञादिसङ्कल्पाच् च तदनुष्ठानेच्छाप्रयत्नद्वारेण "काम्यो हि वेदाधिगमः कर्मयोगश् च वैदिकः" (२.२) इत्य् एतत् दृष्टान्तः ।
 </details>
 
+<details><summary>भारुचिः (En - GPT 6.2 Sol.)</summary>
+
+Desire in the sense of a wish to enjoy sense objects has resolve as its root. What is that resolve? It is the conception of an object as possessing attractive qualities [reading uncertain]. That is not what is intended here. What then? Here resolve is the determination of what must be done. That is the root of desire in the sense of wishing to do what is required. Thus sacrifices, those taught by Śruti and Smṛti and consisting in worship and the like, arise from resolve through the wish and effort to perform them. Similarly observances consist in the performance of prescribed disciplines, and the duties of restraint consist in abstention. Thus the fruit of the action is not made the object of resolve. Since there is no resolve concerning the fruit in the performance of obligatory actions, there will be no subjection to desire. Since there is resolve concerning sacrifices and the like, through the wish and effort to perform them, the statement “काम्यो हि वेदाधिगमः कर्मयोगश्च वैदिकः” — “The acquisition of the Veda and the practice of Vedic action are to be desired” (2.2), is illustrated.
+</details>
+
 <details><summary>सर्वज्ञानारायणः (मन्वर्थनिबन्धः)</summary>
 
 तथाऽपरमप्याह संकल्पेति । संकल्पएतत्फलममसंपद्यतामिति फलाभिलाषःतन्मूलः कामःसाक्षात्प्रयत्नहेतुःतत्साधनविषयेच्छा । न चैतावता वैदिककर्मणांकामहेउकता सिध्यतीत्यतौक्तंयज्ञाइति । यज्ञाःपाकयज्ञहविर्यज्ञसोमयज्ञपञ्चयज्ञरूपाः । व्रतानि स्नातकव्रतादीनि । यमानिषिद्धाननुष्ठाननियमाः । सर्वे संकल्पजाःसंकल्पाच्चकामैति । सर्वाणि रागजानि रागश्च तद्विरुद्धविषयद्वेषानुबन्धः । ततःकथंधर्मद्वेषिणांविदुषामरागद्वेषराहित्यंसंभवतीत्याक्षेपात्तात्पर्यम् ।

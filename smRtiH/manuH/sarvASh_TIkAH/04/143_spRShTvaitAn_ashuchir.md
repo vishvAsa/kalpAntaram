@@ -56,6 +56,11 @@ touching a horse, or blood or hairs, or fire or cows or Brāhmaṇas or a woman;
 एवं दृष्ट्वा ज्योतींष्य् अशुचिर् एतद् एव कुर्याद् उभयस्य प्रतिषिद्धत्वात् तुल्यव्यतिक्रमप्रायश्चित्तम् अधिकारसामर्थात् ।
 </details>
 
+<details><summary>भारुचिः (En - GPT 6.2 Sol.)</summary>
+
+Similarly, having looked at the heavenly lights while impure, he should do this very thing. Because both have been prohibited, the same expiation for their transgression follows from the governing topic.
+</details>
+
 <details><summary>राघवानन्दः (मन्वर्थचन्द्रिका)</summary>
 
 दैवाच्चेत्तत्राहस्पृष्ट्वेति । प्राणान्चक्षुरादीन्द्रियाणिजलपूर्वमुपस्पृशेदिति । नाभिंचपाणितलेनकरणेण ।

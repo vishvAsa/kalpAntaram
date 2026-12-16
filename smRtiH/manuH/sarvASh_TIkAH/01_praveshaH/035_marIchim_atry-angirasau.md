@@ -44,6 +44,11 @@ These are quoted in Hemādri-Dāna, p. 242, as describing the ‘munis’, sages
 एते महर्षयो विशेषनामभिर् अभिधीयन्ते । वेशेषप्रक्रियार्थम् ऋषिपूजायाम् एता तन्नामभिर् एते यथो(था) पूज्येरन् । तथा चोक्तं देवर्षिपितृतर्पणम् ।
 </details>
 
+<details><summary>भारुचिः (En - GPT 6.2 Sol.)</summary>
+
+These great seers are designated by their particular names. This is for the purpose of the particular procedure of honouring the seers, so that these may be honoured by their respective names. Accordingly the offering of water to gods, seers and ancestors (devarṣipitṛtarpaṇa) has been taught.
+</details>
+
 <details><summary>सर्वज्ञानारायणः (मन्वर्थनिबन्धः)</summary>
 
 मरीचिमिति दशत्यस्य प्रपञ्चः ।

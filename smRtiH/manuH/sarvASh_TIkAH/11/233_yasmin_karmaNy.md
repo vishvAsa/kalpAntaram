@@ -58,3 +58,8 @@ See Comparative notes for [Verse 11.228](http://www.wisdomlib.org/hinduism/book/
 
 प्रायश्चित्ताभ्यासार्थो निमित्ततो ऽस्यारम्भः । तस्यायम् उभयत्र रहस्ये प्रकाशे च विज्ञेयः । तथा चोक्तं भावप्रसादस्य कु[श]लकर्महेतुत्वम् ॥ ११.२३१ ॥
 </details>
+
+<details><summary>भारुचिः (En - GPT 6.2 Sol.)</summary>
+
+This is begun in order to prescribe repetition of the expiation on account of this occasion. It is to be understood in both cases, secret and public. And it has been said that serenity of mind is a cause of good action.
+</details>

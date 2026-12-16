@@ -79,6 +79,11 @@ See Comparative notes for [Verse 6.1].
 तृतीयस्यायुषो भागस्योपलक्षणं वलीपलितग्रहणं पुत्रनिवृत्त्युपलक्षणार्थम् । पौत्रग्रहणम् ऋणापादानसम्बन्धात् । अवश्यम् अनेन पुत्रनिवृत्तिर् अनुष्ठेया । एतस्मिंश् च तृतीये वानप्रस्थाश्रमे ब्रह्मचर्यविधानात् पुत्रोत्पत्तिविरोधः । तस्मात् तृतीय आयुषो भागे प्राप्ते जातपुत्रः अरण्यम् आश्रयेत् ।
 </details>
 
+<details><summary>भारुचिः (En - GPT 6.2 Sol.)</summary>
+
+The mention of wrinkles and gray hair is indicative of the third portion of his lifetime; the mention of a grandson is indicative of the completion of the duty of begetting a son, because of the relation to discharge of the debt [to the ancestors]. He must necessarily perform the duty of having a son. And in this third stage of life, that of the forest-dweller, because celibacy is prescribed, procreation is incompatible. Therefore, on the arrival of the third portion of life, having begotten a son, he should resort to the forest.
+</details>
+
 <details><summary>सर्वज्ञानारायणः (मन्वर्थनिबन्धः)</summary>
 
 तृतीयायुर्भागे वनगमनंदर्शयित्वा कालान्तरमप्याह गृहस्थैति । वलीपुलितं मिलितं यदा पश्येदिति द्वितीयःकालः । अपत्यस्यापत्यं पौत्रं यदापश्येदिति तृतीयःप्रकारः ।

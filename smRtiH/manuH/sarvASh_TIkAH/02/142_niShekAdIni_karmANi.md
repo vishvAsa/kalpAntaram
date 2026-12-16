@@ -100,6 +100,18 @@ paternal uncle, father-in-law are *gurus*; the elder brother, the Accomplished S
 मातर्य् अपि चैवम् एव शेनरव (?) निर्दिष्टम् अर्थवद् विज्ञेयम् । वक्ष्यति हि- "सहस्रं तु (?) पितुर् माता" (म्ध् २.१४५) इति । अथ वायम् अपि गुरुर् भवति, किं पुनः पूर्वौ ब्रह्मोपकारकौ – इत्य् आचार्योपाध्यायस्तुतिः ।
 </details>
 
+<details><summary>भारुचिः (En - GPT 6.2 Sol.)</summary>
+
+Not on account of initiation and teaching: this is understood from the force of undertaking this injunction and from the mention of the conception rite. This is understood to refer to a father apart from the benefits of initiation and teaching. Thus he indicates only the benefit of conception and the subsequent acts together with nourishment, by the words “and nourishes him with food.” [A connecting expression is corrupt.] The mention of a Brāhmaṇa is illustrative. “He is called a guru.” Some say that this is the general designation itself. Thus the ācārya is the foremost of gurus, whereas this is the particular designation [for the father]. As Vyāsa says:
+
+प्रभुः शरीरप्रभवः प्रियकृद् वृत्तिदो गुरुः ।  
+हितानाम् उपदेष्टा च प्रत्यक्षं दैवतं पिता ॥ इति ।
+
+“The father is the lord, the source of the body, the doer of what is pleasing, the giver of a livelihood, the guru, the instructor in what is beneficial, and the visible deity.”
+
+The statement is also to be understood as meaningful in the case of the mother [an intervening expression is damaged]. For he will say, “सहस्रं तु पितुर्माता” — “The mother [exceeds] the father a thousandfold” (2.145, variant). Alternatively, this person too becomes a guru; how much more so the preceding two, who confer the benefit of Brahman. Thus it is praise of the ācārya and upādhyāya.
+</details>
+
 <details><summary>सर्वज्ञानारायणः (मन्वर्थनिबन्धः)</summary>
 
 गर्भाधानादि कर्मोपनयनान्तंकरोत्यन्नेन च पुष्णाति यःसगुरुरिति पितैवोक्तः । तदेकदेशमात्रकरणे तु पितृत्वमात्रम् ।

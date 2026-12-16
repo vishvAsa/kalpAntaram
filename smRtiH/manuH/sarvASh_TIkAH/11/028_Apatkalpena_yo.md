@@ -53,3 +53,8 @@ alternative method; as it is only when an act is performed with all its accessor
 
 एवं च सति न विद्यमानधनो वैश्वानरीं कुर्यात् पशुसोमवैकल्पिकीम्, प्रायश्चित्तप्रतिनिधिं वेति । येन ॥ ११.२७ ॥
 </details>
+
+<details><summary>भारुचिः (En - GPT 6.2 Sol.)</summary>
+
+Thus one having wealth should not perform the Vaiśvānarī as an alternative to the animal and Soma sacrifices, or as an expiation or substitute. Because—
+</details>

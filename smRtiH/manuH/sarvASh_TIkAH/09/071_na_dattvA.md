@@ -81,3 +81,8 @@ eligible in point of religious merit, fortune and amiability, present himself,�
 
 "सहस्रं पुरुषानृतम्" इति । दत्वान्यस्य कस्यचिद् दानाशङ्कया प्रतिषेधानुवादो ऽयम् ॥ ९.७१ ॥
 </details>
+
+<details><summary>भारुचिः (En - GPT 6.2 Sol.)</summary>
+
+“Falsehood concerning a person is a thousandfold.” This is a restatement of the prohibition because of the apprehension that she might be given to someone else after being given.
+</details>

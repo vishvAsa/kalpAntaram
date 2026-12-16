@@ -68,6 +68,11 @@ commercial traffic, entrenchment of strongholds for soldiers in the capital, con
 यथोक्तेभ्य आयस्थानेभ्य आम्नायप्रामाण्येन षष्ठाष्टमभागग्रहणादिना **बलिम् आहारयेत्** । [करदेष्व् अन्येषु च **पितृवत्**] स्यात् ।
 </details>
 
+<details><summary>भारुचिः (En - GPT 6.2 Sol.)</summary>
+
+From the stated sources of revenue, he should have tribute brought in accordance with the authority of the sacred tradition, by taking a sixth or an eighth share and so forth. He should be like a father toward taxpayers and others. [The final clause is restored in the transcript.]
+</details>
+
 <details><summary>मानवार्यभाष्यम्</summary>
 
 वैश्वदेव कर्म करके (पूर्वं, अतिथि, आशयेत्) प्रथम अतिथि को भोजन करावे (च) और (भिक्षवे, ब्रह्मचारिणे) ब्रह्मचारी को (विधिवत्) विधिपूर्वक (भिक्षां,दद्यात्) भिक्षा दे

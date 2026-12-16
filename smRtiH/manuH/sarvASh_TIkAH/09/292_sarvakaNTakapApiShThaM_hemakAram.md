@@ -67,3 +67,8 @@ bad flesh, should be deprived of three limbs (nose, ears and hands), and be made
 
 सर्ववर्णेभ्यः सुवर्णापहारप्रवृत्ते ब्राह्मणसुवर्णापहरणे वा महापातकाभ्यासशीलस्येदम् उच्यते । तं निकषपरिवर्तनतुलासंचरणादिषु अन्यायेषु प्रवृत्तम् "येन येन यथाङ्गेन" इत्य् अनया परिभाषया जिह्वाहस्तपादशिरश्चक्षुरादिना सुवर्णगुप्तिं कुर्वन्तं **लवशो** घातयेत्, अपराद्धाभ्यासानुबन्धेन । अपरे त्व् आहुः- सर्ववर्णसुवर्णापहरण एतद् उच्यते । हेमकर्तुर् बहुत्वाल्पत्वापेक्षयायं छेदनोपदेशः प्रदर्शनार्थः । अपरे तु सुवर्णकारस्यापीदं न शोधनम् इत्य् उपदिशन्ति, रक्षितापहरणे ऽपि सुराप्रायश्चित्तवत् ॥ ९.२९२ ॥
 </details>
+
+<details><summary>भारुचिः (En - GPT 6.2 Sol.)</summary>
+
+When he has engaged in taking gold from all varṇas, or taking the gold of a Brahmin, this is said of one habitually repeating a grave sin. When he engages in injustices such as changing the touchstone and manipulating the balance, by the general rule “with whatever limb he acts,” hiding gold by the tongue, hand, foot, head, eyes and the like, he should be subjected to corporal punishment in parts, in consequence of repeated offences. Others say that this is stated concerning the taking of gold of all varṇas. In consideration of the greatness or smallness of the goldsmith's offence, this teaching of cutting is illustrative. Others teach that even for the goldsmith this is not purification, even when protected property is taken, as with the expiation for surā.
+</details>

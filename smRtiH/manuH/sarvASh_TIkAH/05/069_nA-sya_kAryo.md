@@ -80,6 +80,11 @@ dies, its parents become impure; the impurity lasts for one or three days. They 
 अस्मिञ्च् छ्लोके च तत्त्र्यहविधिर् आम्नायते अकृतचौलानाम् । एवं च सति प्राक् चूडाकरणाद् एकाहस् त्र्यहो वा । ऊर्ध्वं तु चूडाकरणात् **त्र्यह एव** ।
 </details>
 
+<details><summary>भारुचिः (En - GPT 6.2 Sol.)</summary>
+
+And in this verse the rule of three days is taught for those whose tonsure has not been performed. Thus prior to tonsure there are alternatives of one day and three days, but after tonsure there are three days only.
+</details>
+
 <details><summary>सर्वज्ञानारायणः (मन्वर्थनिबन्धः)</summary>
 
 उदकक्रिया पिण्डमप्युपलक्षयति काष्ठवदिति । यमसूक्तपाठादिस्मृत्यन्तरसिद्धमनुप्रेतस्य कार्यमपि न कर्तव्यमित्यर्थः । आरण्यैतिचारण्यमध्यएव निखनन̍मुख्यं तदभावे बहिर्गामादितिदर्शितम् । क्षपेयुः क्षपयेयुस्त्र्यहमाशौचेन तच्चवनिखननकारिणःसपिण्डाः इतरसपिण्डानांतु यथोक्तमेव ।

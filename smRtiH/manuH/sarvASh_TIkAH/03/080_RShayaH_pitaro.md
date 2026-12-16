@@ -60,6 +60,11 @@ three debts; he repays that to the sages, by means of religious studentship, tha
 किं तद् इदम् उच्यते ।
 </details>
 
+<details><summary>भारुचिः (En - GPT 6.2 Sol.)</summary>
+
+What that is is now stated:
+</details>
+
 <details><summary>सर्वज्ञानारायणः (मन्वर्थनिबन्धः)</summary>
 
 कुटुम्बिभ्योगृहिभ्यःआशासते । तत्र ऋषयः त्वत्दृष्टवेदभागत्वाध्यायैनात्मनः सुखोत्पन्तिकाङ्क्षन्ते । तेभ्यस्तानुद्दिश्य ।

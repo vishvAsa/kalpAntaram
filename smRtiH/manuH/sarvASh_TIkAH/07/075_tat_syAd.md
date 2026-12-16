@@ -60,3 +60,8 @@ This verse is quoted in *Vīramitrodaya* (Rājanīti, p. 204);—in
 
 दुर्गोपरोधकालप्रयोजनवतां प्रदर्शनार्थः श्लोकः । एवं च सत्य् अन्यद् अपि यत् कालप्रयोजनं वधशल्यविषवैद्यमौहूर्तिकादि तद् अपि ग्राह्यम् ॥ ७.७५ ॥
 </details>
+
+<details><summary>भारुचिः (En - GPT 6.2 Sol.)</summary>
+
+The verse shows what is useful at the time of a siege. Accordingly whatever else is useful at such a time is also included, such as physicians concerned with wounds, embedded missiles and poison, and those who know auspicious times.
+</details>

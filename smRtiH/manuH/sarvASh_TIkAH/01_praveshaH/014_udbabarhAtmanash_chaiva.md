@@ -84,6 +84,11 @@ The creation of the Elemental Principles is now described. What forms the consti
 **पञ्च** बुद्धिलक्षणानि मनसा सह । **च**शब्दात् कर्मेन्द्रियाणि चेत्य् अर्थः ॥
 </details>
 
+<details><summary>भारुचिः (En - GPT 6.2 Sol.)</summary>
+
+Udbabarha means “he brought forth.” From where? From himself, from the cause, pradhāna, in due succession. What did he bring forth? The mind. Of what kind? “Whose nature is existent and non-existent”; this has been explained. The expression “and in relation to the mind” [continues the account]. He shows the creation of the elements and sense faculties. Prior to the mind he produced ahaṃkāra and its cause; the construction is understood in this way. What is its characteristic? Hence he says “appropriating” (abhimantāram): the cognition of “I” [reading uncertain] is its operation. “Controller.” Of what? Of its own effects, consisting of the elements and sense faculties. Ahaṃkāra is apprehended as arising earlier [the last phrase is corrupt].
+</details>
+
 <details><summary>सर्वज्ञानारायणः (मन्वर्थनिबन्धः)</summary>
 
 उद्धबर्हेति । आत्मनः स्वस्मादेव कस्मिन् सुसूक्ष्मतया स्थितंमनोमहत्तत्त्वमुद्धबर्ह तत्त्वभूत मुत्पादयामास । अहंकारमनांसि परमार्थतोऽभिन्नान्यप्यध्यवसायाभिमानविकल्पव्यापारभेदमात्रभिन्नानीति कथयितुं तत्र तत्र मुक्तात्मविध्यर्थं ब्रह्मणोमनौक्तं सदसदात्मकं वर्तमानावर्तमानात्मकं तस्मान्मनसो ऽहंकारमीश्वरमीशानादिकर्तृ धर्मवन्तमभिमन्तारं स्वेच्छाभिमननशीलव्यापारधर्मम् ।

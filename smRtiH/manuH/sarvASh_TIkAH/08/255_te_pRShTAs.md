@@ -63,3 +63,8 @@ See Comparative notes for [Verse 8.253].
 
 निबन्धनं लेख्यम् अपि स्मरणार्थं तल् लिखेत् ॥ ८.२५४ ॥
 </details>
+
+<details><summary>भारुचिः (En - GPT 6.2 Sol.)</summary>
+
+A record is also a written document; he should write it down for remembrance.
+</details>

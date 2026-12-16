@@ -73,3 +73,8 @@ See Comparative notes for [Verse 8.16].
 
 यतः सुहृन्मित्राद्य् अपेक्षयापि न धर्मो मोक्तव्यः । अन्यथा हि तदुपेक्षया न केवलम् अपराधिनः प्रत्यवायो ऽन्यथादर्शने, किं तर्हि —
 </details>
+
+<details><summary>भारुचिः (En - GPT 6.2 Sol.)</summary>
+
+Therefore dharma should not be abandoned even out of regard for friends, companions and the like. Otherwise, if it is disregarded, in the case of incorrect judgment the adverse consequence is not merely that of the offender, but:
+</details>

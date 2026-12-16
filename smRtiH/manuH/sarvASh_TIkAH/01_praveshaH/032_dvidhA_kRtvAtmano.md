@@ -49,6 +49,11 @@ The ‘Virāṭ’ whose birth is here described is, according to some, the same
 बहूपकारसम्बन्धा धर्मापत्यधनेषु चा (वा) । विभागं नार्या स्वदेहार्धवादो गुणवाद् इति वृत्तानुकथनं वेदं यद्य् आगमोपपत्तिभ्याम् अविरुद्धवंसोपरं(?) नार्या सह विराजं दीप्तिमन्तम् आत्मविधम् एवासृजत् ।
 </details>
 
+<details><summary>भारुचिः (En - GPT 6.2 Sol.)</summary>
+
+The woman is connected with much assistance in regard to dharma, offspring and property. The account of the division and of the woman being half of his own body is a figurative statement. If this recounting of an event is not contrary to revelation and reasoning [the following wording is corrupt], he created with the woman Virāj, the radiant one, of his own kind.
+</details>
+
 <details><summary>सर्वज्ञानारायणः (मन्वर्थनिबन्धः)</summary>
 
 द्विधेति । एतच्च प्रजानांमनसा सृष्टिमसृजत् । स्वदेहंद्विधा कृत्वा तदर्धेन पुमान्संपन्नः । अपराधेन नारी लोकसृष्टिमुपदेष्टुम् ।

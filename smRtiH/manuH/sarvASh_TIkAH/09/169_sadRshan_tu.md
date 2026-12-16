@@ -76,3 +76,8 @@ the appointer independently of others.’
 
 कृत्रिमो ऽपि सवर्ण एव पितृमातृविहीनश् च ॥ ९.१६९ ॥
 </details>
+
+<details><summary>भारुचिः (En - GPT 6.2 Sol.)</summary>
+
+The son made by choice also is of the same varṇa, and is without father and mother.
+</details>

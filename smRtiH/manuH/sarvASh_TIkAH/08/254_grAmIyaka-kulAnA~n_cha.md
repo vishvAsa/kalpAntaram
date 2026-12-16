@@ -70,3 +70,8 @@ See Comparative notes for [Verse 8.253].
 
 प्रश्नविधिः ॥ ८.२५३ ॥
 </details>
+
+<details><summary>भारुचिः (En - GPT 6.2 Sol.)</summary>
+
+A prescription concerning questioning.
+</details>

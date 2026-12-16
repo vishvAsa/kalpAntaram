@@ -62,6 +62,11 @@ gifts*;—*viz*., of cows, land and Veda; these three bring about the salvation 
 पञ्चभिः श्लोकैः सर्व एते फलार्थवादाः । फलोपदेशो वा अनुमेयत्वात् स्वर्गस्य न्यायशास्त्रविरोधिनो दृष्टवाददृष्टार्थता वेदितव्या । **वार्या**दयश् च सर्वदेयद्रव्याणां श्रद्धाप्रकारार्चितदानप्रदर्शनार्थाः । एवं चोक्तेभ्यो ऽनुक्तानि न परिसङ्ख्यायन्ते । तथा च सति –
 </details>
 
+<details><summary>भारुचिः (En - GPT 6.2 Sol.)</summary>
+
+All these in five verses are explanatory statements concerning fruits, or teachings of the fruits. Because heaven is to be inferred [the following expression concerning contradiction with the principles of the treatise is uncertain], their unseen purpose is to be understood from the statements concerning visible things. The water and the other things are intended to show the giving with honor and faith in the case of all objects that may be given. Thus those not mentioned are not excluded by those mentioned. This being so:
+</details>
+
 <details><summary>सर्वज्ञानारायणः (मन्वर्थनिबन्धः)</summary>
 
 ( २ ) सर्वज्ञानायणः । दीयतैति दानं । वार्यादीनि यानि यानि दानानि तेषांदानानांमध्ये ब्रह्मवेदस्तद्रूपम् ।

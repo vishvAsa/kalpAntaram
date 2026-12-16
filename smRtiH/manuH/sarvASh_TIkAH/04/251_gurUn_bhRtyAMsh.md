@@ -71,6 +71,11 @@ dependants one may accept food from the Śūdra; but he himself shall not partak
 गुरवः पित्रादयः पुत्रदारप्रभृतयो भृत्याः तान् क्षुद्योगपङ्कलग्नान् उद्धर्तुम् इच्छन्न् अर्चिष्यंश् च देवताः तद् अप्य् असाधनयेच्छया देवतानां च क्षुद्योगासम्भवाद् अत्राव्यना(?)शब्दः प्रयुक्तः । येन गुरुवत् कर्ता सम्भरणं नास्त्य् एवम् अतिथिष्व् अपि वक्तव्यम् । यत एते तत्पूजायै सर्वतः प्रतिगृह्णीयाद् अपशस्तद्विजातिशूद्र्भ्यो ऽपीतीत्य् उक्तम् । न त्व् आपत्कल्पविहितेभ्यो ऽत्यन्तासद्भिः प्रकरणभेदाद् गुर्वादिप्रयोजनत्वाच् चास्यावृत्तिकर्शितस्यापत्कल्पोपदेशः । तथा च वक्ष्यति – "अवृत्तिकर्शितः सीदन्न् इमं धर्मं समाचरेत्" (म्ध् १०.१०१) इति । गुर्वाद्यर्थस् तु प्रतिग्रहाच्छादनवृत्तेनावृत्तिकर्शितस्य । "**न तु तृप्येत् स्वयं ततः**" इत्य् एतत् कृतव्याख्यानम् ।
 </details>
 
+<details><summary>भारुचिः (En - GPT 6.2 Sol.)</summary>
+
+The gurus are father and the rest; the dependants are children, wife and the rest. Wishing to raise them out of the mire of hunger, and intending to honor the deities also, when he lacks the means of doing so. Since hunger cannot be connected with deities, the word “honor” is used here [the Sanskrit word in the explanation is corrupt]; because maintenance by the performer, as in the case of a guru, does not exist [in their case]. The same is to be said of guests [uncertain]. Hence for the sake of honoring them he may accept from all, that is, even from uncommendable twice-born men and Śūdras, as stated. But not from the utterly bad, from whom acceptance is prescribed in the rule for distress, because of the difference in context, and because the purpose of this rule is [maintaining] one's gurus and the rest. The teaching of the rule for distress concerns one pressed for a livelihood. Accordingly he will say “Suffering, pressed by lack of livelihood, he should practice this dharma” (10.101). The acceptance of gifts for one's gurus and the rest, however, concerns one not pressed for a livelihood [the intermediate expression is corrupt]. “But he should not satisfy himself from them” has been explained.
+</details>
+
 <details><summary>सर्वज्ञानारायणः (मन्वर्थनिबन्धः)</summary>
 
 गुरून् मातापित्राचार्योपाध्यायादीन् । उज्जिहीर्षन्न्वृत्त्या नश्यतौत्तरिष्यन् । देवताअतिथींश्चार्चिष्यन्निति प्राक्संकल्पिकत्वे सत्यर्चनस्य सर्वतोनिन्दितादपि । तृप्येदुपयुञ्जीत तस्यांशेन ।

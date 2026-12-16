@@ -63,6 +63,11 @@ shall never despise the following three, even though they be very much reduced�
 दृष्टादृष्टसम्बन्धे नेदम् उच्यते ।
 </details>
 
+<details><summary>भारुचिः (En - GPT 6.2 Sol.)</summary>
+
+The mention of the Kṣatriya and the serpent is for the sake of illustration, in respect of [the avoidance of offense to] a Brāhmaṇa possessed of excellent qualities. [The ending is uncertain.]
+</details>
+
 <details><summary>सर्वज्ञानारायणः (मन्वर्थनिबन्धः)</summary>
 
 नावमन्येताधिक्षेपादिनाऽवगतानकुर्यात् भूष्णुर्भूतिशीलैतिभूतिकामिताऽभिप्रेता ।

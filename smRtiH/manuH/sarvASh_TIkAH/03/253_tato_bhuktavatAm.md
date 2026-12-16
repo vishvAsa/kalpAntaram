@@ -61,6 +61,11 @@ ask them ‘*what is to he done with the remnants?*’—On being permitted by t
 ऋज्वर्थाः पञ्चश्लोकाः ।
 </details>
 
+<details><summary>भारुचिः (En - GPT 6.2 Sol.)</summary>
+
+The five verses have a straightforward meaning.
+</details>
+
 <details><summary>सर्वज्ञानारायणः (मन्वर्थनिबन्धः)</summary>
 
 ततोभुक्तवतामित्यादि प्रकृतपार्वणविषयम् ।

@@ -69,6 +69,11 @@ Veda, or enters the bed of a woman (the rest as in Manu).’
 व्यतिक्रमनिन्दा अनतिक्रमस्तुयर्था । वृषली च व्याख्याता ।
 </details>
 
+<details><summary>भारुचिः (En - GPT 6.2 Sol.)</summary>
+
+The condemnation of transgression serves to praise non-transgression. The meaning of vṛṣalī has already been explained.
+</details>
+
 <details><summary>सर्वज्ञानारायणः (मन्वर्थनिबन्धः)</summary>
 
 वृषलीतल्पं शूद्रयाधिष्ठितांशय्यांतदहस्तदहोरात्रे ।

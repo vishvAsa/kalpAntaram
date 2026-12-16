@@ -65,6 +65,11 @@ is to he no impurity, due to birth.’
 **निर्दशे** सद्यःशौचम् उच्यते । पूर्वोक्तं वा त्रिरात्रम् ।
 </details>
 
+<details><summary>भारुचिः (En - GPT 6.2 Sol.)</summary>
+
+Immediate purification is stated when the ten days have elapsed; alternatively, the three nights stated previously.
+</details>
+
 <details><summary>सर्वज्ञानारायणः (मन्वर्थनिबन्धः)</summary>
 
 ऊर्ध्वंत्वाहनिर्दशमिति । निर्दशमतीतदशाशौचकालं । ज्ञातिः समानोदकः । पुत्रस्य स्वपुत्रस्य जन्म निर्दशमेव । शुद्धोऽपगताशौचः । एवमन्येषामपि त्रिरात्रपक्ष्णिण्याद्याशौचिनामूह्यम् । ज्ञातिपदस्यासपिण्डोपलक्षणार्थत्वात् । एवंदशाहव्यतिरिक्ताशौचनिमित्तस्य तन्मध्ये श्रवणे शेषेण शुद्धिर्ध्वंतु श्रवणे स्नानमात्रमिति सिद्धम् ।

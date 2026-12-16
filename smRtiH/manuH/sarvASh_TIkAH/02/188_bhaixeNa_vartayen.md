@@ -109,6 +109,11 @@ times of distress, habitually eat food given by a single person; at a Śrāddha 
 अत्रोच्यते । "भैक्षं चाहर् अहश् चरेत्" (म्ध् २.१८२) इति भैक्षं न वृत्तेः सिद्धत्वात् । नन्व् इदम् अनारभ्यम् । नियमार्थस् त्व् आरम्भः । कथम् । विद्यमानान्नस्यापि ब्रह्मचारिणो भैक्षेणैव वृत्तिर् यथा स्यात् । आरम्भः प्रतिग्रहादिषु इति यः शास्त्रस्यासम्भवे सति नियमस्याविद्यमानत्वाद् अथाभावः अर्थवादार्थं वा पुनः श्रुतिः- "**भैक्षेण व्रतिनो वृत्तिर् उपवाससमा स्मृता**" इति । भैक्षवृत्त्युपसंहारार्थो **[९५]** वायम् अग्नीन्धनाद् वा भैक्षस्य गुरुत्वज्ञापनार्थः पुनर् आरम्भः । प्रतिषिद्धैकान्नादनप्रतिप्रस्वार्थसमं वेदं पुनर् अभिधानम् । तथा च रभे (?) ।
 </details>
 
+<details><summary>भारुचिः (En - GPT 6.2 Sol.)</summary>
+
+It is objected: by “He should go for alms every day” (2.182), alms as a means of subsistence have already been established. Surely this need not be undertaken? But the statement is undertaken for a restrictive purpose. How? So that even the brahmacārin who has food available should subsist only on alms. [The next clause concerning receiving gifts and the absence of a rule in the absence of a śāstra is corrupt.] Alternatively, the repetition is for the explanatory commendation, “Subsistence of an observer of the vow by alms is declared equivalent to fasting.” Or this concludes the subject of subsistence on alms, or is repeated to indicate the greater importance of begging for alms than of tending the fire. The repetition also has the purpose of making an exception to the prohibition on eating the food of one person alone. Accordingly [he begins]:
+</details>
+
 <details><summary>सर्वज्ञानारायणः (मन्वर्थनिबन्धः)</summary>
 
 वर्तयेतजीवेत् । नैकान्नादीएकस्यान्नेनैकदिनक्षणणकृत भैक्षेणेति नित्यत्वेपि भैक्षस्य नित्योपवासफलहेतुरित्यर्थः । प्रेषितस्य प्रवासादागतस्य ।

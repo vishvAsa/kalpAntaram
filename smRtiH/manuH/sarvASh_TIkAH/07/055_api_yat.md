@@ -68,6 +68,11 @@ See Comparative notes for [Verse 7.54].
 एवं च सति मन्त्रिणाम् अविधानाद् अन्यत्रैत एव यथासंभवं राज्ञो मन्त्रिणः स्युः । तथा च कृत्वोक्तम् एवेति ॥ ७.५५
 </details>
 
+<details><summary>भारुचिः (En - GPT 6.2 Sol.)</summary>
+
+Thus, in the absence of a prescription of other counsellors elsewhere, these themselves should, as far as possible, be the king's ministers. Accordingly this has already been stated.
+</details>
+
 <details><summary>मानवार्यभाष्यम्</summary>
 
 पदा०-( तासां, सर्वासां ) इन्हीं पांचो दोषों की ( क्रमेण निष्कृत्यर्थं ) क्रमपूर्वक निवृत्ति के लिये ( महर्षिभिः ) महर्षियों ने ( गृहमेधिनां ) गृहस्थियों को ( प्रत्यहं ) प्रतिदिन ( पंचमहायज्ञा:

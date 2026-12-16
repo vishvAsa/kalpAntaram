@@ -58,6 +58,13 @@ Finally he shall content himself with what has become detached spontaneously. Th
 पुनर् ब्राह्मः एतस्माल् लिङ्गाद् अग्निपरित्यागात् । । । योत्सन्नशाखास्थम् अनुत्सन्नशाखास्थं वा चतुर्थम् आश्रमान्तरं प्रसादयितयं श्रुत्यविरोदेन्ह, यत् कारणं न ह्य् अकस्मात् सर्वकर्मसूत्रकर्तनो ऽस्ति ।
 </details>
 
+<details><summary>भारुचिः (En - GPT 6.2 Sol.)</summary>
+
+[Source editor's note: The commentary and the root verses from 6.21–38 were illegible to Derrett. The editor suggests reconsidering the readings from the original Malayalam manuscript. The remaining readable fragment of commentary is as follows. Verses 6.22–38 are not supplied in the transcript.]
+
+Again, the Brāhmaṇa [lacuna]. From this indication, from the abandonment of fire [lacuna], it is to be established that the fourth, distinct stage of life has its basis in a Vedic branch whether lost or not lost, without opposition to Śruti. For there is no sudden severance of the connection with all acts. [Fragmentary reading.]
+</details>
+
 <details><summary>सर्वज्ञानारायणः (मन्वर्थनिबन्धः)</summary>
 
 केवलैरन्नान्तरासंसृष्टैः कालपक्कैः फलैः स्वयंशीर्णैः फलाङ्कुरादिजननशक्तिहीनतांप्राप्तैः । वैखानसमते वानप्रस्थधर्मे ।

@@ -81,6 +81,11 @@ Do. Do. (1.4.28).—‘One who sleeps after and rises before the teacher is desc
 सुषुप्सोर् अन्यत्र वायं चान्यो व्रतधर्मः ।
 </details>
 
+<details><summary>भारुचिः (En - GPT 6.2 Sol.)</summary>
+
+[Except when the teacher is about to sleep, or in another situation — wording uncertain.] The following is another duty of the vow:
+</details>
+
 <details><summary>सर्वज्ञानारायणः (मन्वर्थनिबन्धः)</summary>
 
 हीनमपकृष्टं गुरुभोग्यान्नवस्त्रः गुरुवेषेभ्यः त्वस्य वस्त्रादेर्हीनत्वम् । उत्तिष्ठेत् शयनात् । संविशेत्तुशयीत ।

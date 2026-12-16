@@ -88,6 +88,11 @@ seated on the seat of judgment, shall investigate the suits quietly.’
 यदा कुतश्चिन् निमित्तान्तरतः स्वयं नृपतिः कार्यं न पश्येत्, तदा नियुञ्ज्याद् **ब्राह्मणं कार्यदर्शने**, नान्यवर्णं धर्मज्ञं व्यवहारज्ञम् अपि सन्तम्, ब्राह्मणम् अपि च विद्वांसं ब्राह्मणज्ञेयेष्व् एव शास्त्रेषु । तद्वर्तिधर्मानतिलङ्घनार्थोच्यते- व्यवहारदर्शनार्था तु विद्वत्तार्थगृहीतत्वाद् अशासनीया (?) ॥ ८.९ ॥
 </details>
 
+<details><summary>भारुचिः (En - GPT 6.2 Sol.)</summary>
+
+When, for some other reason, the king himself does not examine a case, he should appoint a Brāhmaṇa to examine it, not a person of another varṇa, even if the latter knows dharma and judicial affairs. And the Brāhmaṇa must be learned, specifically in the treatises that a Brāhmaṇa is required to know. This is stated so that the duties applicable to him are not transgressed; as for the learning necessary for the examination of cases, it is already understood from the purpose, and hence need not be enjoined. [The final expression is uncertain.]
+</details>
+
 <details><summary>मानवार्यभाष्यम्</summary>
 
 अर्थ-(एषां, एकः, षट्कर्मा, भवति) पूर्वोक्त चार प्रकार के गृहस्थियों में पहला षट्कर्मा हो (त्रिभिः, अन्यः, प्रवर्तते) अन्य=दूसरा तीन कर्मों वाला हो (द्वाभ्यां, एकः) तीसरा दो कर्मों वाला (तु) और (चतुर्थः, ब्रह्मसत्रेण, जीवति) चौथा एक ब्रह्मयज्ञ को ही करता हुआ जीवन व्यतीत करे ॥

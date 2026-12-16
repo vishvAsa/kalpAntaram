@@ -49,6 +49,11 @@ See Comparative notes for [Verse 6.87].
 तत्र तत्र शास्त्रे विक्षेपेणोक्तानां वृत्त्यादीनां समाहृत्येहोपदेशः पुनर् असंमोहार्थः, अथ वा साधारणत्वप्रदर्शनार्थः, विशेषणार्थो वा ॥ ६.९१ ॥
 </details>
 
+<details><summary>भारुचिः (En - GPT 6.2 Sol.)</summary>
+
+The instruction here, collecting the rules of conduct and so forth stated in scattered places throughout the treatise, is made again to prevent confusion, or to demonstrate their common applicability, or for the sake of specification.
+</details>
+
 <details><summary>सर्वज्ञानारायणः (मन्वर्थनिबन्धः)</summary>
 
 वेदसंन्यासिकधर्मंप्रक्रम्य प्रसङ्गादन्येष्वप्युपदिशति चतुर्भिरिति ।

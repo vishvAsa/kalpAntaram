@@ -54,3 +54,8 @@ owner establish his claim to a lost property; if he fails to establish his claim
 
 एवं चागमाद् अशुद्धद्रव्यस्य दशवर्षभोगेनापि न स्वामित्वम् । यतश् चैतद् एवम् अतः — ॥ ८.१९९ ॥
 </details>
+
+<details><summary>भारुचिः (En - GPT 6.2 Sol.)</summary>
+
+Thus there is no ownership of property whose acquisition is impure, even through ten years of enjoyment. Because this is so:
+</details>

@@ -94,6 +94,18 @@ wealth follows.’
 इति । सप्तप्रकारप्रपञ्चनिदर्शनार्थश् च पुरुषस्य पञ्चतयोपदेशः । आचार्यादीनाम् अवमानप्रतिषेधार्थम् इदम् अधुनोच्यते, शुश्रूषाशेषतया स्वतन्त्रं वा ।
 </details>
 
+<details><summary>भारुचिः (En - GPT 6.2 Sol.)</summary>
+
+This is undertaken to permit wealth and happiness. How? When there is no contradiction with dharma, one should not be altogether without happiness; likewise wealth should not be altogether disregarded, because these depend upon one another. Accordingly he will say:
+
+परित्यजेद् अर्थकामौ यौ स्यातां धर्मविवर्जितौ ।  
+धर्मं चाप्य् असुखोदर्कं लोकसङ्क्रुष्टम् एव च ॥ ४.१७६ ॥
+
+He should relinquish wealth and pleasure when devoid of dharma, and also dharma which results in unhappiness or is condemned by the world. (4.176)
+
+The teaching in the fivefold manner is also intended to illustrate the seven possible combinations of the ends of a human being. The following is now stated to prohibit contempt of the ācārya and the others, either as supplementary to the duty of service or independently:
+</details>
+
 <details><summary>सर्वज्ञानारायणः (मन्वर्थनिबन्धः)</summary>
 
 अत्र प्रसंगेन पुरुषार्थंनिरूपयति धर्मार्थाविति । धर्मार्थयोरेव प्रयत्नसंभवात् । धर्मस्याप्यर्थद्वारा कामहेतुत्वेनैवोपायेद्वंत्वं । तेन कामस्ततः साक्षात् न हेतुरर्थश्च हेतुरित्यन्ये धर्मस्य सर्वमूलत्वान् धर्मएवेत्यन्ये । इह लोकेर्थएव कामहेतुतया श्रेयानित्यन्ये स्वमतमाह । त्रिवर्गैति । अन्योन्यवादिकथितयुक्तिभिम्रयाणांपुरुषार्था नांवर्गः समूहः श्रेयः मोक्षार्थिनोविरलप्रचारत्वेनात्रमोक्षोनगणितः ।

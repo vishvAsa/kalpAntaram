@@ -71,3 +71,8 @@ protection, or a child or a woman, or those who are ungrateful,—with these one
 
 संपर्कापवादार्थो ऽस्यारंभः । अथ वा प्रत्यवायातिशयज्ञापनार्थः ॥ ११.१८९ ॥
 </details>
+
+<details><summary>भारुचिः (En - GPT 6.2 Sol.)</summary>
+
+This is begun in order to make an exception to association, or else to make known the extraordinary severity of the fault.
+</details>

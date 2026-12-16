@@ -111,3 +111,8 @@ invalid, even though alive,—or if he has been away from the country for twenty
 
 प्रतीतार्थ एव श्लोकः ॥ ८.१६५ ॥
 </details>
+
+<details><summary>भारुचिः (En - GPT 6.2 Sol.)</summary>
+
+The verse has a readily understood meaning.
+</details>

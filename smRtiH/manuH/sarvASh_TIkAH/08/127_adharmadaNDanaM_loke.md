@@ -82,3 +82,8 @@ and by punishing those who are already submissive, kings and ministers incur sin
 
 देशाद्यपेक्षया दण्डं विदध्याद् यत्नतः । एवं च सति तस्यायं प्रयोगक्रमविधिः शिष्यते ॥ ८.१२८ ॥
 </details>
+
+<details><summary>भारुचिः (En - GPT 6.2 Sol.)</summary>
+
+He should carefully prescribe punishment with reference to place and the rest. This being so, the following order of application of punishment is instructed.
+</details>

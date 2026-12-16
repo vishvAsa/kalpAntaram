@@ -78,3 +78,8 @@ As for the knowledge of the one Supreme Self, which is attained by long-continue
 
 आत्मज्ञानप्रशंसार्थः श्लोकः । अतो [ज्ञायते] पूर्वत्र ज्ञानपाठ एव, न ध्यानपाठः [नापि] दानपाठः । **आत्मज्ञानं** च क्षेत्रज्ञस्य देहेन्द्रियमनोबुद्ध्यादिभ्यो ऽन्यत्रादिज्ञानम् । तस्मिन् हि सत्य् अधिकारपुरुष उपलब्धक्षेत्रक्षेत्रज्ञतत्त्वो मध्यस्थो जितेन्द्रियो निर्हृतदोषो विषयैर् अनभिमन्यमानः श्रुतिनियतम् अधिकारं साकल्येनानुतिष्ठति । यस्मात् अतो युक्तम् अभिहितम्- **प्राप्यते ह्य् अमृतं तत** इति । समस्तस्य व्यस्तस्य वा परमात्मनो वेदान्तोपनिषदो विज्ञानम्, कर्माङ्गदेव्[व्त्]आज्ञानं वा । सर्वं चैतद् आत्मज्ञानग्रहणेन गृह्यते, तस्मात् सामर्थ्याद् अविरोधाच् च ॥ १२.८५ ॥
 </details>
+
+<details><summary>भारुचिः (En - GPT 6.2 Sol.)</summary>
+
+This verse is intended to praise knowledge of the self. Hence it is known that in the preceding verse the reading is indeed knowledge, not meditation or giving. Knowledge of the self is knowledge of the knower of the field as distinct from the body, senses, mind, intellect and the rest. For when that knowledge exists, the qualified person, having understood the true nature of the field and the knower of the field, remaining impartial, having conquered the senses, having removed faults and not identifying himself with sense-objects, completely fulfils the duties determined by Śruti. Therefore it was appropriately stated, “For from it immortality is attained.” Knowledge of the Supreme Self, collectively or separately, from the Vedānta Upaniṣads, or knowledge of the deities of the subsidiary elements of ritual—all this too is included by the mention of knowledge of the self, because of the implication of the statement and the absence of contradiction.
+</details>

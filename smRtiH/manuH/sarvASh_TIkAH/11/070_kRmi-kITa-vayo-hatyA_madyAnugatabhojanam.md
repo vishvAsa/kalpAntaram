@@ -65,3 +65,8 @@ animals, and worms or insects, eating herbs resembling intoxicants,—such are t
 
 जातिभ्रंशकरसंकरीकरणापात्रीकरणमलिनीकरणानां वर्गशस् संज्ञानिर्देशश् चतुर्भिः श्लोकैः । अस्य प्रयोजनम् । वर्गश एव प्रायश्चित्तोपदेशो यथा स्यात् । वक्ष्यति हि "जातिभ्रंशकरं कर्म कृत्वा" इत्य् एवमादि ॥ ११.६६–६९ ॥
 </details>
+
+<details><summary>भारुचिः (En - GPT 6.2 Sol.)</summary>
+
+The designations in classes of acts causing loss of jāti, causing mixture, rendering one unfit to receive gifts and rendering one impure are stated in four verses. Its purpose is that the teaching of expiation should be by classes. For he will say, “Having done an act causing loss of jāti,” and the like.
+</details>

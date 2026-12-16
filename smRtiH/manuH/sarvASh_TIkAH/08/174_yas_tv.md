@@ -59,3 +59,8 @@ worlds; otherwise it makes them discomforted.’
 
 अपरक्तप्रकृतिम्, बहुकृत्यवन्तं वृद्धपर्यवसानादिभिः । पुनर् आहितविज्ञाननिर्णयः सन् राजा — ॥ ८.१७३ ॥
 </details>
+
+<details><summary>भारुचिः (En - GPT 6.2 Sol.)</summary>
+
+His constituent subjects are disaffected; he has many affairs [owing to the condition of the elders and the like; the reading is uncertain]. But the king who has established a determination founded upon knowledge:
+</details>

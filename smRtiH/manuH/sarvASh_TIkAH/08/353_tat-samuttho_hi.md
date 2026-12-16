@@ -60,3 +60,8 @@ See Comparative notes for [Verse 8.352].
 
 परदारिकनिग्रहप्रशंसार्थः श्लोकः ॥ ८.३५२ ॥
 </details>
+
+<details><summary>भारुचिः (En - GPT 6.2 Sol.)</summary>
+
+This verse is to praise the restraint of one who approaches another's wife.
+</details>

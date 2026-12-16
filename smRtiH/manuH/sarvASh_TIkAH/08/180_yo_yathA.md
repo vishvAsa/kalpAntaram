@@ -101,6 +101,11 @@ one going on a long journey, a pledge, something handed over for being delivered
 यस्माद् उभयथा निक्षेपो दृष्टः समुद्रो विमुद्रश् च, असाक्षितस् सुसाक्षितश् च, संख्यातो ऽसंख्यातश् च, तस्माद् इदम् उच्यते- **यथा दायस् तथा ग्रहः** । **मानव**ग्रहणाच् चेह विज्ञायते- पूर्वश्लोके **आर्य**ग्रहणं सर्ववर्णार्थम्, न तु द्विजातिविषयम् । एवं च सति दानप्रतिदानयोस् तुल्यक्रिययोर् निक्षेपधारकस्याभियोगो न जायते ॥ ८.१७९ ॥
 </details>
 
+<details><summary>भारुचिः (En - GPT 6.2 Sol.)</summary>
+
+Because a deposit is observed to be of both kinds, sealed or unsealed, without witnesses or with witnesses, counted or uncounted, this is stated: “as the delivery, so the receipt.” And from the mention of “man” here it is understood that the mention of “honourable” in the preceding verse was intended for all varṇas, not only the twice-born. This being so, when the acts of delivery and return are equal, there does not arise a claim against the custodian of the deposit.
+</details>
+
 <details><summary>मानवार्यभाष्यम्</summary>
 
 पदा०-( अविद्वान् ) वेदादिशास्त्रों को न जानने वाला (हिरण्यं, भूमिं, अश्वं, गां, अन्नं, वासः, तिलान्, घृतम्) सुवर्ण भूमि, घोड़ा, गाय,अन्न, वस्त्र,तिल तथा घृतादि का (प्रतिगृह्णन्) दान लेता हुआ (दारुवत्, भस्मी, भवति) अग्निसंयोग से लकड़ी के समान भस्म होजाता है ॥

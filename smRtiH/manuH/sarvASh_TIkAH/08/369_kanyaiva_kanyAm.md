@@ -62,3 +62,8 @@ It is quoted in *Vyavahāra-Bālambhaṭṭī* (p. 1016);—and in
 
 शुल्कं गोमिथुनं द्विगुणं कन्यापित्रे दद्यात् द्विशतं राजदण्डम् ॥ ८.३६८ ॥
 </details>
+
+<details><summary>भारुचिः (En - GPT 6.2 Sol.)</summary>
+
+She should give the bride-price, a pair of cattle, doubled, to the maiden's father, and two hundred as the royal fine.
+</details>

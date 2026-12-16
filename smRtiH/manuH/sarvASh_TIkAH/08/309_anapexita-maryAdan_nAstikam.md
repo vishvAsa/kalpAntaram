@@ -84,3 +84,8 @@ See Comparative notes for [Verse 8.308].
 
 स्तेनप्रकरणे च रक्षार्थं स्तेननिग्रहानुष्ठानं संस्तुत्य, तन्निग्रहस्वरूपम् अधुनेदम् आह ॥ ८.३०८ ॥
 </details>
+
+<details><summary>भारुचिः (En - GPT 6.2 Sol.)</summary>
+
+In the section concerning thieves, having praised the performance of restraint of thieves for the sake of protection, he now declares the nature of that restraint.
+</details>

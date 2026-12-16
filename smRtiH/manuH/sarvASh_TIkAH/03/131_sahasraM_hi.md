@@ -79,6 +79,11 @@ pure character, learned in the Veda, knowing Brahman, youthful, endowed with lea
 अस्य दृष्टान्तो ऽर्थवादः ।
 </details>
 
+<details><summary>भारुचिः (En - GPT 6.2 Sol.)</summary>
+
+This is another praise of one who knows the meaning. Thus let it not mean [only] those who do not know the Ṛc; it should be understood even in respect of those who know the Ṛgveda [merely the text]. The word mantravit denotes one who knows the meaning of the Veda. Thus:
+</details>
+
 <details><summary>सर्वज्ञानारायणः (मन्वर्थनिबन्धः)</summary>
 
 आनृचाममन्त्राणांयत्र येषु हव्यकव्येषु तान् तानि हव्यकव्यानि लिङ्गव्यत्ययश्छान्दसः । युक्तोनियुक्तः । धर्मत औचित्येन ।

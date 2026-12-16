@@ -52,3 +52,8 @@ or excreta of the dog, the cat, the ass, the camel, the monkey, the jackal or th
 
 अमत्या प्राशनम् एषाम् एतद् अधिकारात् । तथा चोत्तरश्लोके विक्ष्यति- "अज्ञातं चैव सूनास्थम्" इति । मतिपूर्वे तु प्राशन एषां गुरुतरं प्रायश्चित्तं प्रकल्प्यं परिषदा ॥ ११.१५३ ॥
 </details>
+
+<details><summary>भारुचिः (En - GPT 6.2 Sol.)</summary>
+
+Unintentional swallowing of these, because of the context. Accordingly in the following verse he will say, “and unknown meat from a slaughterhouse.” But in conscious swallowing of these a more grave expiation is to be determined by an assembly.
+</details>

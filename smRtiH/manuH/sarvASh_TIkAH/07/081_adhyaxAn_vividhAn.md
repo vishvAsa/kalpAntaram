@@ -64,3 +64,8 @@ one officer without supervisors, according to the importance of the charge. For 
 
 सुवर्णकोष्ठागारप्ण्यकुप्यायुधतुलाशुल्कनौहस्त्यश्वरथपदात्य्**अध्यक्षा**दीन् **विविधान् विपश्चितः** स्थापयेत् । सर्व एते अमात्यगुणसंपद्युक्ता विज्ञेयाः ॥ ७.८१ ॥
 </details>
+
+<details><summary>भारुचिः (En - GPT 6.2 Sol.)</summary>
+
+He should station various discerning superintendents of gold, storehouses, merchandise, raw materials, arms, balances, customs duties, boats, elephants, horses, chariots, infantry and so forth. All these should be understood as possessing the accomplishments of a minister.
+</details>

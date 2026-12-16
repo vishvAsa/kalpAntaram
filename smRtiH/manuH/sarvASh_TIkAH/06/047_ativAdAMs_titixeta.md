@@ -75,6 +75,23 @@ one with contempt. Should one man chop his one arm with an axe, and another spri
 एवं च सति क्षमायोगा
 </details>
 
+<details><summary>भारुचिः (En - GPT 6.2 Sol.)</summary>
+
+This teaches patience.
+
+नावमन्येत कंचन ।
+
+—and should despise no one.
+
+Thus he prohibits contempt for others.
+
+न चेमं देहम् आश्रित्य वैरं कूर्वीत केनचित् ॥ ६.४७ ॥
+
+Nor, relying upon this body, should he make an enemy of anyone.
+
+Thus, by practicing patience [the sentence continues]:
+</details>
+
 <details><summary>सर्वज्ञानारायणः (मन्वर्थनिबन्धः)</summary>
 
 अतिवादानतिक्रमवादाननिष्टभाषणानि तितिक्षेत क्षमेत । इमं देहमाश्रित्य एतद्देहसंवर्धनोत्साहेनात्मानंत्वाश्रित्य दुःखासाधनैरधर्माद्यैः योगविघ्नकारिभिश्चराक्षसाद्यैर्वैरंनविरोधीयनेनदर्शितम् ।

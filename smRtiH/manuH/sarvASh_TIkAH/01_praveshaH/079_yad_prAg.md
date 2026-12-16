@@ -37,6 +37,11 @@ The period of time named ‘*manvantara*’ consists of seventy-one ‘Time-cycl
 मन्वन्त्रकालपरिणामावधारणार्थः श्लोकः । एवम्,
 </details>
 
+<details><summary>भारुचिः (En - GPT 6.2 Sol.)</summary>
+
+The verse serves to determine the measure of the duration of a manvantara. Thus:
+</details>
+
 <details><summary>सर्वज्ञानारायणः (मन्वर्थनिबन्धः)</summary>
 
 यत्प्रागिति । एकसप्ततिगुणंकिंचिदधिकमित्यल्पत्वान्नोक्तम् । मनोरधिकारलाभस्या न्तरमेकमनुपालनावच्छिन्नःकालैत्यर्थः ।

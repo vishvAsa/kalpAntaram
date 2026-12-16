@@ -54,3 +54,8 @@ See Comparative notes for [Verse 10.109].
 
 यतश् चैतद् एवम् अतो यथोपदिष्टः क्रमः प्रतिपादनीयः ॥ १०.११० ॥
 </details>
+
+<details><summary>भारुचिः (En - GPT 6.2 Sol.)</summary>
+
+And since this is so, the order as taught is to be followed.
+</details>

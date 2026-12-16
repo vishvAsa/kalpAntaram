@@ -51,3 +51,8 @@ See Comparative notes for [Verse 7.45](http://www.wisdomlib.org/hinduism/book/ma
 
 अयम् अपि त्रिको गणः पैशुनादिभ्यः पापीयान् इति सुप्रतीतम् ॥ ७.५१ ॥
 </details>
+
+<details><summary>भारुचिः (En - GPT 6.2 Sol.)</summary>
+
+That this group of three is worse than tale-bearing and the rest is quite readily understood.
+</details>

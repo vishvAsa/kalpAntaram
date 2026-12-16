@@ -54,3 +54,8 @@ See Comparative notes for [Verse 7.3](http://www.wisdomlib.org/hinduism/book/man
 
 महाराजलिङ्गेन चामरच्छत्रभृङ्गादिना युक्तो दीप्तिमत्त्वाच् **चक्षूंष्य् आदित्यवत् तापयति**, **मनांसि** दण्डपातनाद् । यस्माद् अतो **न कश्चिद् एनं शक्नोत्य् अभिवीक्षितुम्** अपि, किं पुनर् अपकर्तुम् । पूर्ववद् अयम् अपि स्तुत्यै ॥ ७.६ ॥
 </details>
+
+<details><summary>भारुचिः (En - GPT 6.2 Sol.)</summary>
+
+Endowed with the insignia of a great king, the fly-whisk, parasol and the rest, because of his brilliance, he scorches eyes like the sun, and minds through the infliction of punishment. Since this is so, no one is able even to gaze upon him, how much less to harm him! This too, as before, is for praise.
+</details>

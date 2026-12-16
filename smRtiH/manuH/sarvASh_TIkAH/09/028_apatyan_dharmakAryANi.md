@@ -42,3 +42,8 @@ This verse is quoted in *Vivādaratnākara* (p. 417);—in *Madanapārijāta* (p
 
 अतश् च यथोक्त एवार्थो विज्ञेयः ॥ ९.२८ ॥
 </details>
+
+<details><summary>भारुचिः (En - GPT 6.2 Sol.)</summary>
+
+Hence the meaning is to be understood as stated before.
+</details>

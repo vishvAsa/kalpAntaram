@@ -92,3 +92,8 @@ See Comparative notes for [Verse 8.159].
 
 एवं च सति दानप्रतिभुवः पुत्रस्यास्ति संबन्धः ॥ ८.१५९ ॥
 </details>
+
+<details><summary>भारुचिः (En - GPT 6.2 Sol.)</summary>
+
+This being so, the son of a surety for payment is connected with the obligation.
+</details>

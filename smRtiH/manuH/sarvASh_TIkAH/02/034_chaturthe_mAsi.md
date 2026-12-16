@@ -141,6 +141,11 @@ during the third fortnight.’
 निष्क्रामणान्नप्राशनयोः कृत्स्नस्य विधेर् विशेषशास्त्रे गृह्यस्मृत्या वादिष्टत्वाद् इहाभिधानं सामान्यस्मृतित्वाद् अस्येष्टं मङ्गलम् इत्य् एतत् सर्वस्मिन् संस्कारप्रकरणे ऽधस् चोर्ध्वं च शेषभूतं द्रष्टव्यम् । न केवलम् अत एव हि नामसु दत्तादयः परिग्राह्या (?) अन्यच् च कुलधर्मा हि शास्त्राविरुद्धा सिद्धा भवन्ति ।
 </details>
 
+<details><summary>भारुचिः (En - GPT 6.2 Sol.)</summary>
+
+The complete procedure of the taking out and the feeding of food has been taught in a particular scripture, a Gṛhya or Smṛti text. Their mention here is due to the general character of this Smṛti. The words concerning the approved auspicious practice are to be regarded as supplementary to the entire section on sacraments, both before and after this verse, not only to the present rites. Hence in names too, those containing Datta and the like may be accepted. And other customs of the family, not opposed to scripture, are established.
+</details>
+
 <details><summary>सर्वज्ञानारायणः (मन्वर्थनिबन्धः)</summary>
 
 जन्मदिनाच्चतुर्थे गृहात् प्रसवगृहात् । जन्मदिनादेव षष्ठे मास्यन्नप्राशनंयच्च गृहोक्तविधानवदन्नभक्षणम् । यद्देष्टमिति । अयनमपि यत्कर्णवेधादिष्टमपेक्षितमनिर्दिष्टकालंकर्म यच्च मङ्गलं शुभंकरंशिशूनां कुले तेषु तेषु कुलेष्वसाधारणंकर्म तदपिषष्ठएवेत्यर्थः ।

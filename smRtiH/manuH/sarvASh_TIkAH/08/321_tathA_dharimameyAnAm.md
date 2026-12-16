@@ -131,3 +131,8 @@ shall be of the value of the article stolen, say the followers of Manu,—double
 
 धरिम्णा] तुलया यानि मीयन्ते तानि **धर्ममेयानि** सुवर्णादीनि । सुवर्णादिग्रहणं च घृतादिन्वृत्त्यर्थम् । तथा चानन्तरम् एव घृतादीनां तन्मूल्याद् (?) द्विगुणं दमं वक्ष्यति । [एवं च] "सुवर्णरजतादीनाम्" इत्य् एवमादि ग्रहणं सर्वलोहोपसंग्रहार्थम् । ये पुनः धर्मेभ्यः पृथङ्मेयान्य् आचक्षते धान्यादीनि तेषां "धान्यं दशभ्यः कुम्भेभ्यः" इत्य् अनेनेदं पुनरुक्तम् आपद्यते । घृतादीनां च मेयत्वे कल्प्यमाने वक्ष्यमाणैर् घृतादिभिः पौनरुक्त्यम् । यतस् तथा **धरिममेयानाम्** इत्य् अस्य यथोक्त एव विग्रहः । **उत्तमानां च वाससां** नवादीनाम् ॥ ८.३२० ॥
 </details>
+
+<details><summary>भारुचिः (En - GPT 6.2 Sol.)</summary>
+
+Those things which are measured by weight, by means of a balance, are articles measured by weight, namely gold and the like. The mention of gold and the like is for excluding ghee and the like. Accordingly, immediately afterwards he will prescribe for ghee and the like a fine of twice their value. Thus the mention of gold, silver and the like is for including all metals. But for those who explain articles measured by measure, such as grain, as distinct from articles measured by weight, this would be a repetition of “grain exceeding ten jars.” And if ghee and the like are considered to be things measured by measure, there would be repetition with the forthcoming rule on ghee and the like. Hence the compound “measured by weight” is to be analysed in the manner already stated. And superior garments are new garments and the like.
+</details>

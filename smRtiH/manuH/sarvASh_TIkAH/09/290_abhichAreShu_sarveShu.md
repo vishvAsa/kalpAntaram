@@ -66,3 +66,8 @@ It is quoted in *Aparārka* (p. 821);—and in *Vivādacintāmaṇi* (Calcutta, 
 
 श्रुतिस्मृतिबाह्येष्व् अभिचारेषु खादिरसूचीनिखननपदपांशुग्रहणादिष्व् इदम् उच्यते । अत्राभिचारार्हस्यायं दण्डो न विद्यते । तथायं प्रायश्चित्तं वक्ष्यत्य् अनभिचरणीयस्याभिचारे "अभिचारम् अहीनं च त्रिभिः कृच्छ्रैर् व्यपोहति" इति । **मूलकर्मणि चानाप्तैः** क्रियमाणे । न मातृभगिन्यादिभिः, अधिकारात् तासाम् । **कृत्यासु** च वैताऌआद्यासु भूततन्त्रविहितास्व् असंबन्धकृतास्व् एव । अपरे तु **सर्व**ग्रहणसामर्थ्यात् सर्वाभिचारेष्व् एतद् दण्डम् आहुः ॥ ९.२९० ॥
 </details>
+
+<details><summary>भारुचिः (En - GPT 6.2 Sol.)</summary>
+
+This is stated with respect to acts of sorcery outside Śruti and Smṛti, such as burying needles of khadira and taking dust from footprints. Here for one entitled to perform sorcery, this fine does not exist. And he will state an expiation for performing sorcery against one against whom it should not be performed, अभिचारम् अहीनं च त्रिभिः कृच्छ्रैर् व्यपोहति (he removes the sin of sorcery and the Ahīna rite by three kṛcchras). And when root magic is performed by untrustworthy persons, not by mother, sister and the like, because of their eligibility. And in spells such as those involving Vetālas, prescribed in the treatises on spirits, only when performed without proper connection. Others, however, owing to the force of the mention of “all,” declare this fine for all acts of sorcery.
+</details>

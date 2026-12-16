@@ -109,6 +109,11 @@ in the Śruti and in the Smṛti,—every one of these should be carried out in 
 अथ वा कृतार्थो विरक्तश् च सर्वा एवान्याय्यवृत्तीः परित्यज्य शिलोञ्छाभ्याम् **[१६३]** एव वर्तयेत् । यथा कथञ्चिद् यापयन् वृत्त्यात्मनाग्निहोत्रपरायण एव स्याद् इष्टीश् च कुर्यान् न काम्याः । किं तर्हि । **पार्वायणान्तीयाः** । पर्व चायनं च पर्वायणे । तयोर् अन्तः पर्वायणान्तः । तत्र भवाः **पार्वायणान्तीयाः** दर्शपूर्णमासनवयज्ञाग्रायणाः (?) । एवं च सति सर्वकाम्यप्रतिषेधो ऽस्याम् अवस्थायां (?) न केवलम् इष्टीनाम् एव । तथा च सत्य् अयम् ।
 </details>
 
+<details><summary>भारुचिः (En - GPT 6.2 Sol.)</summary>
+
+Alternatively, having accomplished his duties and become dispassionate, he should abandon all other means of livelihood and subsist by gleaning and picking up grain alone. Maintaining himself somehow by his livelihood, he should be devoted to the Agnihotra and perform the iṣṭis, but not those undertaken for particular desires. Which ones then? The pārvāyaṇāntīya ones. Parvan and ayana form the compound parvāyaṇa. Their end is parvāyaṇānta; those belonging to it are pārvāyaṇāntīya: the new- and full-moon sacrifices and the sacrifices of the new crop, the āgrayaṇas. Thus in this condition there is a prohibition of all desire-motivated rites, not merely of the iṣṭis. This being so:
+</details>
+
 <details><summary>सर्वज्ञानारायणः (मन्वर्थनिबन्धः)</summary>
 
 इष्टीःकेवलाइष्टीरेव दर्शपूर्णमास्योःपर्वणोरन्ते समीपे प्रतिपदि कार्येपर्वान्ते येइष्टी दर्शपूर्णमासाख्ये तथाऽयनान्ताया अयनान्तकार्या आग्रयणेष्टयः । अन्तशब्दोत्र सामीप्यार्थः । आग्रयणेष्टिर्हि यवैरुत्तरायणे श्यामाकैर्ब्रीहिभिश्च दक्षिणायने क्रियतैत्ययनान्तीयाभवन्ति एताएव कुर्यान्नतु चातुर्मास्यपशुसोमादि । अत्राऽग्निहोत्रपरायणैति निर्वपेत्सदेति वचनात् । त्रेताग्निमतएव शिलोञ्छयोरधिकारोगम्यते शिलानप्युञ्छतैत्यत्र तूभयाभिधानंवृत्तिसंकोचधर्मान्तरसंभवयोरुपदर्शनार्थम् ।

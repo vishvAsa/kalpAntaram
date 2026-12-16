@@ -103,6 +103,11 @@ the highest position of Prajāpati.’
 काः पुनस् **तेषु सम्यग्** वृत्तिर् नित्यानां कर्मणां फलाभिसम्बन्धत्यागेनानुष्ठानं काम्यानां च परित्यागेन तं तथा तेषां श्रुतत्वाद् देवाधिगमकर्मयोगौ च काम्यान् एवाप्रतिषेधात् (?) । अन्यथा च तद(नु)पपत्तेः । एवं च **तेषु** यथाशास्त्रं **वर्तमानो** विद्वान् **गच्छत्य् अमरलोकताम्** । क्रियापदार्थस्वाभाव्येन शास्त्रलक्षणाद् उपकर्षप्राप्त्युपायः स्यानिर्दिष्टफलानां (?) च कर्मणां स्वर्गः फलम् इत्य् आहुर् आचार्याः । "**यथासङ्कल्पितांश् चेह सर्वान् कामान् समश्नुते**" इति । अनेन शास्त्रप्रत्यक्षं सर्वकामप्रयोजनत्वं (?) कर्मणो ऽन्तद्यते (?) परा परिभाषा ।
 </details>
 
+<details><summary>भारुचिः (En - GPT 6.2 Sol.)</summary>
+
+What is right conduct in these? It is the performance of obligatory acts by abandoning the association with their fruits and by giving up optional acts undertaken for desire. [The following words about Vedic acquisition and the practice of action are uncertain; the sense appears to be that the necessary wish to perform them is not prohibited.] Otherwise the preceding statement could not be accounted for. Thus a learned man who acts in accordance with the scripture attains the world of the immortals. From the nature of the action and the scriptural definition, it is a means to the attainment of excellence. The teachers say that heaven is the fruit of acts for which no specific fruit is stated [conjectural reading]. “And here he enjoys all desirable things in accordance with his resolve”: by this, the fact that scripturally prescribed action serves all desirable ends is indicated [the concluding words are damaged]. There follows another general rule.
+</details>
+
 <details><summary>सर्वज्ञानारायणः (मन्वर्थनिबन्धः)</summary>
 
 तत्रसमाधिः तेष्विति । तेषु यज्ञादिषु सम्यक्कामपरतांविहायकेषुचिदीश्वरार्पणबुद्ध्या केषुचित्त्त्कालोपनिपतितावश्य संपाद्यफलार्थतयावर्तमानोऽमरलोकतां श्रियते यत्र सोमस्तादृशोलोकोयत्र तद्भावंमोक्षंगच्छति भगवतर्पितैः फलार्थतु कृतैर्यथासंकल्पितान् कामान् काम्यानि फलान्यश्नुते ।

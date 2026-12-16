@@ -72,6 +72,13 @@ Brāhmaṇa.’
 एवं चोपनयनानन्तरम् व्रतादेशे इदम् आरभ्यते ।
 </details>
 
+<details><summary>भारुचिः (En - GPT 6.2 Sol.)</summary>
+
+The mention of initiation is illustrative, or the word ādi is omitted. The expression means initiation and the rites beginning with it [the precise scope of ādi is uncertain]. The word “and the like” is for making that clear. This expression is further qualified in order to delimit its meaning [reading uncertain]. “Which manifests their birth”: it confers capability upon the birth from the mother, or manifests the birth from the Veda. Therefore it is called meritorious. “Learn the performance of duties” means the performance of the duties of the teacher, the student, or both. He will say, “कृतोपनयनस्यास्य व्रतादेशनमिष्यते” — “Instruction in the observances is prescribed for him whose initiation has been performed” (2.173).
+
+Thus, after initiation, in connection with instruction in the observances, the following is introduced.
+</details>
+
 <details><summary>सर्वज्ञानारायणः (मन्वर्थनिबन्धः)</summary>
 
 उपनयनसंबन्धःउत्पत्तेर्द्वितीयस्याद्विजस्वरूपायाव्यञ्जकोजनकः कर्मयोगमुपनेयस्य कर्मणासंबन्धम् ।

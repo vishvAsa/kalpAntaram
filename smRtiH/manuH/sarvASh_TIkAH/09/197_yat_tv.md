@@ -70,3 +70,8 @@ by her kinsmen should go to her husband, in the absence of kinsmen. The sisters 
 
 एतेष्व् आसुरादिषु कल्या[नेषु तयोः] प्रत्यर्पयितव्यं धनम् ॥ ९.१९७ ॥
 </details>
+
+<details><summary>भारुचिः (En - GPT 6.2 Sol.)</summary>
+
+In these marriages beginning with Āsura, the wealth is to be returned to the two.
+</details>

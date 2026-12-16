@@ -71,3 +71,8 @@ eldest son shall carry on the business of the estate, hut never without the fath
 
 एष कारणतः पाक्षिको ऽविभागो विज्ञेयः । [यदि तत् कार]णं न स्यात् तदा ज्येष्ठमध्यमकनिष्ठानां विभागम् अनेकप्रकारं वक्ष्यति । ज्येष्ठग्रहणपक्षे चायम् अर्थवादो भवति ॥ ९.१०५ ॥
 </details>
+
+<details><summary>भारुचिः (En - GPT 6.2 Sol.)</summary>
+
+This is to be understood as optional non-partition for a particular cause. If that cause is absent, he will state partition in many forms for eldest, middle and youngest. And in the case of the eldest taking it there is the following explanatory statement.
+</details>

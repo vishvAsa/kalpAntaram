@@ -77,3 +77,8 @@ See Comparative notes for [Verse 9.235].
 
 एष एव तेषां त्यागो विज्ञेयः । तद् एव दर्शयति ॥ ९.२३८ ॥
 </details>
+
+<details><summary>भारुचिः (En - GPT 6.2 Sol.)</summary>
+
+This alone is to be understood as their abandonment. He shows precisely that.
+</details>

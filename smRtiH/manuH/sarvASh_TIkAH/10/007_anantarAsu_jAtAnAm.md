@@ -54,3 +54,8 @@ See Comparative notes for [Verse 10.6].
 
 अनुलोमाधिकाराद् अयम् अप्य् एकान्तरद्व्यन्तरासु पूर्ववद् धर्म्यो **विधिर्** वचनसामर्थ्याद् विज्ञेयः । सो ऽयम् एकान्तरासूच्यते ॥ १०.७ ॥
 </details>
+
+<details><summary>भारुचिः (En - GPT 6.2 Sol.)</summary>
+
+From the subject of birth in proper order, this too is to be understood as a lawful rule concerning women separated by one or two varṇas, as previously, owing to the implication of the statement. It is now stated for women separated by one.
+</details>

@@ -53,6 +53,15 @@ bridegroom, the hand is to be held.’
 **पाणिग्रहणसंस्कार** इति । हस्तग्रहणात्मकसंस्कारः गृह्योक्तः समानजातिषु गृह्यमाणासु शास्त्रेणोच्यते असजातिषु पुनः उह्यमानासु विवाहकर्मणि अयं वक्ष्यमाणो विधिः पाणिग्रहणस्थाने विज्ञेयः ॥ ३.४३ ॥
 </details>
 
+<details><summary>भारुचिः (En - GPT 6.2 Sol.)</summary>
+
+शरः क्षत्रियया ग्राह्यः प्रतोदो वैश्यकन्यया ।
+
+An arrow is to be taken by a Kṣatriya woman, and a goad by a Vaiśya girl.
+
+[The arrow] held by the hand of the Brāhmaṇa is in the place of taking the hand. Likewise a goad is to be taken by the Vaiśya girl, held by the hand of a Brāhmaṇa or Kṣatriya, in the place of taking the hand.
+</details>
+
 <details><summary>सर्वज्ञानारायणः (मन्वर्थनिबन्धः)</summary>
 
 २ ) सर्वज्ञनारायणः । सवर्णास्विति सामान्योक्त्या शूद्राणामप्यग्निसाक्षिकमन्त्रकंपाणिग्रहणमात्रं कर्तव्यत्वेनाभिमतम् ।

@@ -45,3 +45,8 @@ See Comparative notes for [Verse 12.32].
 
 चतुर्भिः श्लोकैर् अर्थनिर्मलत्वायायं गुणलक्षणः पूर्व[श्लोकार्थः पुनर्] उच्यते । तल्लक्षणम् एवेदं चापरम् अनेन प्रकारेणान्यथोच्यते ॥ १२.३४–३७ ॥
 </details>
+
+<details><summary>भारुचिः (En - GPT 6.2 Sol.)</summary>
+
+In these four verses the meaning of the preceding verses concerning the characteristics of the qualities is restated for clarity of meaning. That very characteristic is further stated differently in this manner.
+</details>

@@ -61,6 +61,11 @@ See Comparative notes for [Verse 10.99].
 कारुककर्माणि वर्धकिलोहकारादि, नानाशिल्पान्यालेख्यादीनि । आपत्काले वृत्त्यर्थम् इदं श्लोकद्वयं प्रकरणसामर्थ्याद् विज्ञेयम् ॥ १०.१०० ॥
 </details>
 
+<details><summary>भारुचिः (En - GPT 6.2 Sol.)</summary>
+
+Occupations of craftsmen are those of carpenters, smiths and the like; various arts are drawing and the like. These two verses are to be understood by the force of the context as for the sake of livelihood in a time of distress.
+</details>
+
 <details><summary>मानवार्यभाष्यम्</summary>
 
 सं०-अब राजधर्म का वर्णन करते हैं :—

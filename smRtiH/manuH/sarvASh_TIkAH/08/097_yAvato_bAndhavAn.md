@@ -80,6 +80,11 @@ This verse is quoted in *Aparārka* (p. 674);—in *Smṛticandrikā* (Vyavahār
 कूटसाक्षिणाम् एतत् तामि (?) कालपरिमाणार्थम् अधुना प्रकरणं आरभ्यते सर्वजातिसाक्ष्यार्थं सामर्थ्यात्, न केवलं प्रकरणाच् छूद्राणाम् एव । अतश् च चित्तप्रणिधानार्थं सर्वेषाम् एवायं श्लोक आरब्धः । कथं नाम । चित्तप्रणिधानाः साक्षिणः श्रुत्वैतन्मित्यावचनप्रत्यवायम् अतिमहन्तं निवर्तेरन् मिथ्यावचनाद् इति ॥ ८.९७ ॥
 </details>
 
+<details><summary>भारुचिः (En - GPT 6.2 Sol.)</summary>
+
+Now the section concerning false witnesses is undertaken for the purpose of [stating] the extent [of the consequence; the reading referring to time is uncertain]. By implication it concerns witnesses of all castes, not only Śūdras on account of the context. Hence the verse is undertaken for all, so that they may direct their attention. In what way? So that witnesses, with their minds attentive, hearing this very great adverse consequence of false speech, might turn away from speaking falsely.
+</details>
+
 <details><summary>मानवार्यभाष्यम्</summary>
 
 पदा०-(अग्निषु, प्रादुष्कृतेषु) होमार्थ अग्नि प्रज्वलित होने पर (विद्युत्स्तनितनिःस्वने) बिजली की गर्ज तथा वर्षा होजाय तो (सज्योतिः) सूर्यास्तपर्यन्त (शेषे, रात्रौ, यथा, दिवा) और रात्रि में जब तक तारागण रहें तब तक (अनध्यायः, स्याद) अनध्याय करे ॥

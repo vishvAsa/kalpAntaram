@@ -74,6 +74,11 @@ This verse is quoted in *Smṛtitattva* (II, p. 138), where it is explained as m
 एवं च प्राग् विवाहात् स्त्रीवाग्दानं सोदकं ब्राह्मणानाम् । इतरेषां निरुदकम् । तथा च वक्ष्यति "यस्या म्रियेत कन्याया वाचा सत्ये कृते पतिः" (म्ध् ९.६९) इति ।
 </details>
 
+<details><summary>भारुचिः (En - GPT 6.2 Sol.)</summary>
+
+Thus, before marriage, the verbal giving of the woman is accompanied by water for Brāhmaṇas; for the others it is without water. He will likewise say, “यस्या म्रियेत कन्याया वाचा सत्ये कृते पतिः” — “A girl whose husband dies after the promise has been solemnly made by word” (9.69).
+</details>
+
 <details><summary>सर्वज्ञानारायणः (मन्वर्थनिबन्धः)</summary>
 
 प्रदानं स्वाम्यकारकमितिवचनात् क्षत्रियादिभ्योपि दानप्रसक्तौविशेषमाह अद्भिरेवेति । अद्भिर्युक्तंकन्यादानंतत् द्विजाग्र्याणांविप्राणामेव तेषामेव प्रतिग्रहसंभवात् इतरेषांत्वप्रतिग्राहकत्वात् । कन्याज्ञातिभिः कन्ययावा सहान्योन्येच्छामात्रेण विनापिदानाद्विवाहसिद्धिरित्यर्थः । काम्या काममा एतच्च लक्षणं यथोक्तविध्यर्थनिष्पत्तिमात्रेणेति तु ग्राह्यम् । राक्षसेऽन्योन्येच्छाभावात् ।

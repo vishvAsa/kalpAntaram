@@ -97,3 +97,8 @@ abandoned: One who has intercourse with her husband’s pupil, one who has inter
 
 निगदव्याख्यातः श्लोकः ॥ ११.१८७ ॥
 </details>
+
+<details><summary>भारुचिः (En - GPT 6.2 Sol.)</summary>
+
+The verse is explained by its very words.
+</details>

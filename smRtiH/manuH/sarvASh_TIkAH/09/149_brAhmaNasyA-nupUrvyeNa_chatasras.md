@@ -80,3 +80,8 @@ the same caste as the father, the other of a wife of the next lower caste,—if 
 
 **आनुपूर्व्य**ग्रहणम् [अनुवादार्थ]म् । **यदि**ग्रहणं चानित्यार्थम् । तथा चोक्तम् "कामतस् तु प्रवृत्तानाम् इमाः स्युः क्रमशो ऽवराः" इति ॥ ९.१४९ ॥
 </details>
+
+<details><summary>भारुचिः (En - GPT 6.2 Sol.)</summary>
+
+The mention of successive order is for restatement. And the mention of “if” is for optionality. And it was said, “for those who proceed out of desire, these lower ones should be in order.”
+</details>

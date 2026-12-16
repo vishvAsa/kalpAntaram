@@ -83,3 +83,8 @@ be formed, which frightens the enemy.’
 
 पुरस्तान् नायकः पश्चात् सेनापतिः स्वामी च मध्ये पार्श्वयोर् हस्तिनः ततो ऽश्वा इत्य् एष साम्ग्रामिको यानविधिः दीर्घः समविन्यासो **दण्डव्यूहः** सर्वतो भये कार्यः । सूचीमुखः पश्चाद् विस्तृतः **शकटव्यूहः** पृष्टततो भये योजयितव्यः । श्लक्ष्णमुखपश्चार्धो बृहन्मध्यो **वराहव्यूहः** पार्श्वतो भये प्रशस्यते । एतेन **गरुडव्यूह** व्याख्यातः । लघुसमुत्थानसैनिकं सूचीव्यूहः दीर्घः प्रवीरपुरुषमुखः, अग्रतो भये च सादिष्ठः । **मकरव्यूहो** मुखजघनयोः पृथुर् उभयतो भये प्रशस्यते ॥ ७.१८७ ॥
 </details>
+
+<details><summary>भारुचिः (En - GPT 6.2 Sol.)</summary>
+
+The leader is in front, the commander in the rear, the lord in the middle, elephants on the sides, and then horses: this is the marching arrangement for battle. The staff is a long, evenly disposed array, used when danger is on every side; the cart has a pointed front and broad rear and is employed against danger from behind; the boar has a narrow front and rear and a broad middle, and is praised against danger from the flank. By this the Garuḍa formation is explained. The needle is long, with foremost valiant men and a lightly equipped body of soldiers, suitable for danger from in front. The Makara is broad at front and rear and is praised when danger comes from both.
+</details>

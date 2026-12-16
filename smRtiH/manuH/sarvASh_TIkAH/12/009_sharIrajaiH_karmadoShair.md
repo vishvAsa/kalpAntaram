@@ -55,6 +55,11 @@ tendencies, so are its forms also, in the various species of animals.’
 शास्त्रन्यायविरोधे नेदं हेतुफलसंबन्धप्रदर्शनम्, किं तर्हि त्रिसाधनस्याधर्मस्यानन्तरश्लोकोक्तस्य गुरुलघुत्वप्रदर्शनम् । विसेषतो गुरोर् अधर्मस्य परिहारार्थण्ं ज्ञेयम् । प्रायस्चित्तशेषं वा प्रकरणात् । **मृग**ग्रहणं च सर्वतिर्यग्जातिप्रदर्शनार्थम् ॥ १२.९ ॥
 </details>
 
+<details><summary>भारुचिः (En - GPT 6.2 Sol.)</summary>
+
+In the event of conflict with the principles of the Śāstra, this is not a demonstration of a particular connection of cause and fruit, but of the relative gravity and lightness of the demerit having three means, stated in the following verse [so the source reads]. It is to be understood as intended especially for avoiding grave demerit, or, because of the context, as subsidiary to expiation. The mention of beasts indicates all animal species.
+</details>
+
 <details><summary>मानवार्यभाष्यम्</summary>
 
 पदा०-(यदा, तु, नृपतिः) जब राजा (कार्यदर्शनं, स्वयं, न, कुर्यात्) स्वयं कार्य निरीक्षण न करसके (तदा) तो (कार्यदर्शने) कार्य निरीक्षण के लिये (विद्वांसं, ब्राह्मणं, नियुञ्ज्यात्) किसी विद्वान् ब्राह्मण को नियत करे, अर्थात् किसी रोगवशात् अथवा

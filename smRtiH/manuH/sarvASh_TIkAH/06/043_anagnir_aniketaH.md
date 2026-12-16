@@ -80,6 +80,11 @@ the village only for collecting alms.’
 **अनग्निः स्यात्** । सो ऽयम् अग्नीन्धनतत्संपरिग्रहप्रतिषेधः । **अनिकेतश्** च **स्यात्** । ग्रामैकरात्रिकन्यायेन **ग्रामम् अन्नार्थम् आश्रयेत्** । अर्थाच् छेषं कालम् अरण्ये तिष्ठेत् । **उपेक्षकः** स्वशरीरादिषु । **असंचयिकः** अप्रतिषिद्धास्व् अपि कमण्डल्वादिमात्रासु । **मुनिर् भावसमाश्रितः** । चित्तसंयमोपदेशपरम् इदं ध्यानात्मानुष्ठानम् ॥ ६.४३ ॥
 </details>
 
+<details><summary>भारुचिः (En - GPT 6.2 Sol.)</summary>
+
+He should be without fire: this is the prohibition of keeping fire, kindling, and the things associated with it. And he should be without a dwelling. According to the rule of remaining only one night in a village, he should resort to a village for food. It follows that the remaining time he should stay in the forest. Indifferent to his own body and the like; not accumulating even such things as water-pots, which are not prohibited, in any quantity beyond what is necessary. “A sage taking refuge in contemplation”: this is the performance consisting in meditation, directed toward the teaching of restraint of the mind.
+</details>
+
 <details><summary>सर्वज्ञानारायणः (मन्वर्थनिबन्धः)</summary>
 
 अनग्निः पाकसाधनाद्यर्थमप्यपरिगृहीता निकेतो गृहं तत्परिग्रहशून्योऽनिकेतः उपेक्षकः प्राप्तस्यापि भोगसाधनस्याऽभोक्ता असंश्चयिकः प्राणयात्रार्थमपिधनसंग्रहमकुर्वन् । क्वचिदशङ्कुकैतिपाठस्तत्रात्मत त्वापवर्गसाधनेषु स्थिरमतिरित्यर्थः । भावसमाहितोमनसा सदा समाधिपरः ।

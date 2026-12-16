@@ -51,3 +51,8 @@ See Comparative notes for [Verse 11.234].
 
 प्रायश्चित्तानुष्ठानार्थतपसा पश्यन्ति । सेयम् एवं प्रायश्चित्ततपः स्तुतिः प्रकरणसामर्थ्याद् विज्ञेया । एवम् उत्तरश्लोकाः ॥ ११.२३४ ॥
 </details>
+
+<details><summary>भारुचिः (En - GPT 6.2 Sol.)</summary>
+
+They behold them through austerity undertaken for the performance of expiation. Thus, because of the context, this is understood to be praise of the austerity of expiation. The following verses are likewise.
+</details>

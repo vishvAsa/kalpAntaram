@@ -56,6 +56,11 @@ See Comparative notes for [Verse 4.190].
 न केवलम् अभतो (?) ऽश्वादिप्रतिग्रहाद् **अल्पके नाप्य् अविद्वान्** इति च । ब्रुवन्न् अधीतवेदश् च विदुषश् च तपस्विनश् च गुरुद्रव्यप्रतिग्रहम् अपि तस्य (?) प्रतिषेधयति । वेदार्थविञाने सत्य् अपि च ।
 </details>
 
+<details><summary>भारुचिः (En - GPT 6.2 Sol.)</summary>
+
+Not merely through accepting a horse and the rest, but even a small one. And in saying “ignorant,” he [the statement is difficult] prohibits acceptance even of an important object in the case of one [not] learned and [not] endowed with austerity, while one who has studied the Veda and knows it and practices austerity [is distinguished]. Even when there is knowledge of the meaning of the Veda:
+</details>
+
 <details><summary>सर्वज्ञानारायणः (मन्वर्थनिबन्धः)</summary>
 
 यस्मात्तस्माद्धिरण्यादिव्यतिरिक्तप्रतिग्रहादपि ।

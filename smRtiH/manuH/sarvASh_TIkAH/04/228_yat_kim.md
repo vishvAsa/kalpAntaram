@@ -54,6 +54,11 @@ some trouble or for the maintenance of his family,—he shall give what is asked
 **याचितेना**नपेक्ष्य (?) पात्रतां स्वल्पम् अपि दातव्यम् । **उत्पत्स्यते हि तत् पात्रम्** इति लिङ्गाद् अपात्रदानम् अप्य् अस्तीति स्त्रयति (?) ददाति साधनदेयद्रव्यस्वरूपम् इदानीं दर्शयति शार्थवादकम् ।
 </details>
 
+<details><summary>भारुचिः (En - GPT 6.2 Sol.)</summary>
+
+When asked, without regard to the worthiness of the recipient [conjectural reading], he should give even a little. From the indication “there will arise a worthy recipient,” it is understood that there is also giving to a person who is not a worthy recipient. [A short intervening expression is corrupt.] Now he shows the nature of the means, the objects to be given, together with the explanatory statement.
+</details>
+
 <details><summary>सर्वज्ञानारायणः (मन्वर्थनिबन्धः)</summary>
 
 अनसूयया अद्वेषेण । सर्वतः पापात् बहुषु दीयमानेषु हि तादृक्पात्रं मिलतीत्यर्थः ।

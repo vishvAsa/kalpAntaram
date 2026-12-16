@@ -50,6 +50,16 @@ Poets are not ashamed of describing the nobility of their own birth, even though
 > पुरुषं तं मनुं विद्धि मानव्या यस्य ताः प्रजाः ॥
 </details>
 
+<details><summary>भारुचिः (En - GPT 6.2 Sol.)</summary>
+
+The venerable Manu, having related to those great seers the origin of the entire world, points to himself as an example in order that it may be more easily understood: “Know that one to be me.” The Purāṇikas accordingly say:
+
+विराजम् असृजत् ब्रह्मा सो ऽसृजत् पुरुषं विराट् ।  
+पुरुषं तं मनुं विद्धि मानव्या यस्य ताः प्रजाः ॥
+
+Brahmā created Virāj, and Virāj created the Person. Know that Person to be Manu, whose descendants are these human beings.
+</details>
+
 <details><summary>सर्वज्ञानारायणः (मन्वर्थनिबन्धः)</summary>
 
 तपस्तप्तेति । स्वयमसृजदित्यन्वयः । पुरुषःपुरुषशब्देन श्रुतौप्रसिद्धः तंमांजानीत अस्य सकलस्य परंपरया च स्रष्टारम् ।

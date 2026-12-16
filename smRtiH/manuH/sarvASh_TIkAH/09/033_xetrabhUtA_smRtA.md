@@ -68,3 +68,8 @@ See Comparative notes for [Verse 9.31].
 
 अत एतस्मात् कारणाद् युक्तेयं विप्रतिपत्तिः ॥ ९.३३ ॥
 </details>
+
+<details><summary>भारुचिः (En - GPT 6.2 Sol.)</summary>
+
+For this reason this disagreement is justified.
+</details>

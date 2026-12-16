@@ -78,6 +78,11 @@ See Comparative notes for [Verse 2.18 (The Practice of Good Men)].
 **ब्रह्मावर्ताद् अनन्तरो ब्रह्मर्षिदेश** इतीयम् अपि देशसञ्ज्ञा देशस्तुत्यर्थैव । **ब्रह्मावर्ताद् अनन्तरः** ईषदूनस्तुत्यर्थः । एतच् चानन्तरग्रहणं सर्वस्मिन् देशे ऽनुवर्तते । पूर्वस्मात् पूर्वस्माद् देशाद् अनन्तर उत्तरोत्तर ईषदूनो भवति । एवं च देशक्रमाभिधानम् अनुगृहीतं भवति ।
 </details>
 
+<details><summary>भारुचिः (En - GPT 6.2 Sol.)</summary>
+
+The designation Brahmarṣideśa, the region next after Brahmāvarta, is likewise for the praise of the region. “Next after Brahmāvarta” is a praise indicating a slightly lesser excellence. This expression “next after” continues to apply to all the regions. Each subsequent region is slightly inferior to the preceding one. Thus the statement of the order of the regions is justified.
+</details>
+
 <details><summary>सर्वज्ञानारायणः (मन्वर्थनिबन्धः)</summary>
 
 सूरसेनकाःसूरसेनाख्यनृपतिना निवासत्वेननिर्मिता नामसुरोपलक्षितदेशाः अनन्तरोनिर्विशेषः ।

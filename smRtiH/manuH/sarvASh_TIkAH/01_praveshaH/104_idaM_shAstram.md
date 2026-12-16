@@ -48,6 +48,23 @@ This verse is quoted in the *Smṛticandrikā* (Saṃskāra, p. 10) which reads 
 नित्यं तत्कारणाभावाद्(?) एवं च शास्त्रस्थो (?) ऽसौ ।
 </details>
 
+<details><summary>भारुचिः (En - GPT 6.2 Sol.)</summary>
+
+Knowing it, as has been said on the basis of the context.
+
+ब्राह्मणः संशितव्रतः ।
+
+—the Brāhmaṇa of strict vows—
+
+One who performs what is prescribed and avoids what is prohibited.
+
+मनोवाग्देहजैर् नित्यं कर्मदोषैर् न लिप्यते ॥ १.१०४ ॥
+
+—is never stained by the faults of actions arising from mind, speech or body.
+
+Always, owing to the absence of their cause [uncertain reading]. Thus he is one who abides by the treatise [uncertain].
+</details>
+
 <details><summary>सर्वज्ञानारायणः (मन्वर्थनिबन्धः)</summary>
 
 शास्त्रप्रशंसांप्रक्रमते इदमिति । शंसितव्रतः चीर्णव्रतः कर्मजन्यैर्दोषैः पापैर्मनोवाक्कायकारणभेदैर्भिन्नेर्न लिप्यते प्रत्यवायज्ञानेन तत्राप्रवृत्तेः ।

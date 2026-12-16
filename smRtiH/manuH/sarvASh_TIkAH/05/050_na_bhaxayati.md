@@ -41,6 +41,11 @@ title = "050 न भक्षयति"
 दृष्टार्थसम्बन्धेनेयम् अविधिमांसभक्षणनिन्दातत्परिवर्जनावर्जनस्तुतिर् इयं चापरार्थमांसभक्षणाद् भवति –
 </details>
 
+<details><summary>भारुचिः (En - GPT 6.2 Sol.)</summary>
+
+This is a censure of eating meat contrary to the rule, and praise inducing abstention from it, in relation to a visible result. The following too arises in connection with eating meat [obtained through the acts of] others.
+</details>
+
 <details><summary>नन्दनः (नन्दिनी)</summary>
 
 पिशाचवद्विधिंहित्वेत्यन्वयः ।

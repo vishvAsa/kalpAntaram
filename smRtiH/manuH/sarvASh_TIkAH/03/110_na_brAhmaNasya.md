@@ -73,6 +73,11 @@ be, out of that he shall make the Vaiśvadeva offerings, and then entertain, to 
 **तु**शब्दो ऽवधारणार्थः । ब्राह्मणस्यानतिथयो राजन्यवैश्यशूद्राः । क्षत्रियादीनां तु सवर्णोत्कृष्टवर्णाभावं (?) ते वातिथयः । सखा चात्र ब्राह्मण एवास्यारम्भसामर्थ्याद् विज्ञेयः । एवं क्षत्रियादिष्व् अपि ज्ञातिगुरूणां च यत्नसिद्धं ब्राह्मण्यं त्व् अनतिथित्ववचनात् । न च तुल्यकारणम् एषाम् अनतिथित्वम्, राजन्यादीनां तावद् धीनजातित्वात्, सखिज्ञात्योर् आप्तत्वात्, पुत्रादिवत् । गुरौ च गृहिणः परसक्तयानतिथित्वम् (?) । तस्य –
 </details>
 
+<details><summary>भारुचिः (En - GPT 6.2 Sol.)</summary>
+
+The particle tu is restrictive. The Rājanya, Vaiśya and Śūdra are not guests of a Brāhmaṇa [in the technical ritual sense]. But for the Kṣatriya and others, those of their own varṇa or a superior varṇa are guests [the word abhāvaṃ in the source is uncertain]. A friend here should be understood to be a Brāhmaṇa himself, from the purpose of undertaking the rule; similarly in the case of the Kṣatriya and others. The status of kinsmen and teachers [of the relevant varṇa] is established, because their non-guest status is stated [construction uncertain]. The ground of their non-guest status is not the same in each case. For the Rājanya and others it is lower birth; for a friend and a kinsman it is their close relationship, like a son and the like. In the case of the teacher it is the householder's subordination to him [uncertain]. With respect to him [the following is stated]:
+</details>
+
 <details><summary>सर्वज्ञानारायणः (मन्वर्थनिबन्धः)</summary>
 
 ( २ ) सर्वज्ञा नारायणः । अतिथिधर्मेण वैश्वदेवान्ते । काममिच्छया न त्ववश्यम् ।

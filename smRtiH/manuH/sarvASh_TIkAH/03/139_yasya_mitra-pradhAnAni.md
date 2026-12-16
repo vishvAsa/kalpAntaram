@@ -99,6 +99,11 @@ reach neither the gods nor the Pitṛs.’ *Mahābhārata* (Anuśāsana, 90.42-4
 अयं च अनयोर् उभयोर् यत्र प्रतिषेधः । तथा च पूर्वश्लोकेन विशेषवचनम् । **[१३५]** "नारिं न मित्रं यं विद्यात् तं श्राद्धे भोजयेद् द्विजम्" (म्ध् ३.१३८) इति तम् तद्ग्रहणं अरिप्रदर्शनार्थम् अत्र प्रकृतत्वाद् अरेः । पूर्वश्लोके निन्दार्थवादोपचयम् अपेक्षेण (?) चेदम् अन्यद् आरभ्यते (?) ।
 </details>
 
+<details><summary>भारुचिः (En - GPT 6.2 Sol.)</summary>
+
+And this prohibition concerns both of the two, in the relevant case. Thus the specific statement of the previous verse, “Whom he knows to be neither an enemy nor a friend, that man he should feed at the śrāddha” (3.138), is intended to indicate the enemy also, because the enemy is included in the subject. With reference to the accumulation of explanatory condemnation in the preceding verse, another statement is undertaken [construction uncertain]:
+</details>
+
 <details><summary>सर्वज्ञानारायणः (मन्वर्थनिबन्धः)</summary>
 
 मित्रप्रधानानि सन्त्युद्देशप्रवृत्तानि । हवींषि यज्ञाः ।

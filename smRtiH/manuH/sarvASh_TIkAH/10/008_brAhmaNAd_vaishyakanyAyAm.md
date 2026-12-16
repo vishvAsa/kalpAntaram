@@ -56,3 +56,8 @@ See Comparative notes for [Verse 10.6].
 
 नामतः न वर्णतः । यः स्मृत्यन्तरे भृज्यकण्ठनामा । द्व्यन्तरायां तु ब्राह्मणाद् एव निषादः शूद्रकन्यायाम् ॥ १०.८ ॥
 </details>
+
+<details><summary>भारुचिः (En - GPT 6.2 Sol.)</summary>
+
+By name, not by varṇa; he who in another Smṛti is named Bhṛjyakaṇṭha. But from a Brahmin in a woman separated by two, a Śūdra maiden, is a Niṣāda.
+</details>

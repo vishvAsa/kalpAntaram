@@ -48,3 +48,8 @@ This verse is quoted in *Vīramitrodaya* (Rājanīti, p. 326), as setting forth 
 
 परस्य व्यसने यदृच्छया, **प्राप्ते आत्ययिके च कार्ये**, **एकाकिन** एव यानं यद्य् असाव् एकाकी शक्नोति तं जेतुम् । **संहतस्य मित्रेण** । । । एवं **द्विविधं यानम्** ॥ ७.१६५ ॥
 </details>
+
+<details><summary>भारुचिः (En - GPT 6.2 Sol.)</summary>
+
+On an unexpected calamity of the other or when an urgent affair has arisen, there is marching alone if he alone is able to conquer him. Marching by one united with a friend [lacuna]. Thus marching is twofold.
+</details>

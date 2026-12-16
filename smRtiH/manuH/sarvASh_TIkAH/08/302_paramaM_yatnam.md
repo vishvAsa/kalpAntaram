@@ -96,3 +96,8 @@ save his people from the ravages of prostitutes, talkers, evil-doers, royal favo
 
 कथम् । जानपदानां हि कर्मणां वृत्त्यर्थानाम् अदृष्टप्रयोजनानां च सुकृतपरिपन्थिनिग्रहणम् । एवं च सति, इति ॥ ८.३०१ ॥
 </details>
+
+<details><summary>भारुचिः (En - GPT 6.2 Sol.)</summary>
+
+How? For there is restraint of those who obstruct the good works of the inhabitants of the countryside, both those acts whose purpose is livelihood and those whose purpose is unseen. This being so [the sentence ends].
+</details>

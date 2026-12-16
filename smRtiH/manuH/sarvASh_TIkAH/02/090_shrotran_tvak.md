@@ -67,6 +67,11 @@ See Comparative notes for [Verse 2.89].
 कार्यभेदाच् च पुनस् तेषाम् अयं वर्गद्वयप्रविभागः शिष्यते ।
 </details>
 
+<details><summary>भारुचिः (En - GPT 6.2 Sol.)</summary>
+
+Because of the difference in their functions, a division of these into two groups is further taught.
+</details>
+
 <details><summary>सर्वज्ञानारायणः (मन्वर्थनिबन्धः)</summary>
 
 जिव्हा रसना वागभिधानशक्तिरास्यगता त्वक्च चक्षुश्च त्वक्चक्षुषी आधारभेदेपीन्द्रियशक्ते रेकत्वात् द्याधारत्वेपि चक्षुराद्येकै कमिन्द्रियम् करौपादावित्याधारापेक्षंद्वित्वम् ।

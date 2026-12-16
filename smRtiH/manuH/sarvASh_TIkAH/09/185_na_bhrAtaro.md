@@ -144,3 +144,8 @@ goes to his brother; failing him to his mother and father, or his eldest wife, o
 
 य एते औरसादयःपुत्राः प्रकृतास् त एव रिक्थहराः स्युः । क्षेत्रजादयो ऽप्य् औरसासंभवे । कुत एतत् । प्रकरणसामर्थ्यात् सत्य् अपि संनिकृष्टतरत्वे पितुर् भ्रातुश् च नैव रिक्थभाजः स्युः । **अपुत्रस्य पिता हरेत्**, तदभावे भ्रातरः । एवं चौरसस्य पितृधनप्राप्तौ सिद्धायां क्षेत्रजादिसुतप्राप्त्यर्थो ऽयम् आरम्भः । यथ्श् चेदम् आह ॥ ९.१८५ ॥
 </details>
+
+<details><summary>भारुचिः (En - GPT 6.2 Sol.)</summary>
+
+These sons beginning with the bodily son, which are the subject, should be the takers of the inheritance, the field-born sons and the rest also in the absence of a bodily son. Whence is this? From the implication of the context, even though the father and brother are more closely connected, they should not share the inheritance. The father should take it of one without a son; in his absence, the brothers. Thus, when the acquisition of the father's property by the bodily son is established, this rule is undertaken for the sake of acquisition by sons beginning with the field-born son. Accordingly he says the following.
+</details>

@@ -55,3 +55,8 @@ The results proceeding from such acts as have been forbidden have been duly desc
 
 प्रायश्चित्तप्रकरणसामर्थ्याद् वक्ष्यमाणो वेदाभ्यासादिको विधिः निःश्रेयसार्थो ऽपि सन्न् आत्मशुद्धये संपद्यत इति विज्ञेयम् । एवं हि प्रकरणम् अनुगृहीतं भवति । अथ वास्मिञ् छास्त्रे पूर्व आभ्युदयिको विधिर् उक्तः, अधुना तु **नैःश्रेयसकरं कर्म विप्रस्येदं निबोधत** ब्रह्मलोकप्राप्त्यर्थं मोक्षार्थं वा । एवं च सति यथा वेदस्यान्ति उपनिषदो रहस्यब्राह्मणोक्ता निःश्रेयसार्थम्, एवं अस्मिन्न् अपि धर्मशास्त्रान्ते निःश्रेयसार्था इमा उपनिषदो ऽभिविधीयन्ते ॥ १२.८२ ॥
 </details>
+
+<details><summary>भारुचिः (En - GPT 6.2 Sol.)</summary>
+
+Of acts rooted in good and evil intentions, characterised by the injunction of the Śāstra, and of those contrary to it, characterised by harm. Now: “Learn this action of a Brāhmaṇa which produces the highest good.” From the force of the context of expiation, the injunction of Vedic study and the like which is to follow, although intended for the highest good, is understood as serving the purification of the self. For thus the context is supported. Or, in this Śāstra the injunction relating to worldly and heavenly prosperity has previously been stated, but now: “Learn this action of a Brāhmaṇa which produces the highest good,” either for the attainment of the world of Brahmā or for liberation. Thus, as at the end of the Veda the Upaniṣads declared in the secret Brāhmaṇas are for the highest good, so at the end of this Dharmaśāstra too these Upaniṣads are taught for the highest good.
+</details>

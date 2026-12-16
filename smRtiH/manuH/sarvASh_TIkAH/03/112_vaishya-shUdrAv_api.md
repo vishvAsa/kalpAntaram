@@ -67,6 +67,11 @@ See Comparative notes for [Verse 3.110].
 अतिथिकर्मणातिथिधर्मेण । स च व्याख्यातः । ऋज्व् अन्यत् । ब्राह्मणस्यैव दातुर् इतरवर्णानां भोजनकालः आनृशंस्यकारणोपदेशत्वाद् अयम् अपि पर्वापवाद एव कारणतः ।
 </details>
 
+<details><summary>भारुचिः (En - GPT 6.2 Sol.)</summary>
+
+“In the manner of guests,” that is, with the duty or character of a guest. This has been explained. The rest is straightforward. The time of feeding persons of other varṇas is stated for a Brāhmaṇa donor alone. Because kindness is taught as its reason, this is also an exception to the preceding rule, on the basis of that reason.
+</details>
+
 <details><summary>राघवानन्दः (मन्वर्थचन्द्रिका)</summary>
 
 कुटुम्बे गृहे । आनृशंस्यं दीयतामिति कार्पण्यं प्रकटयन् ।

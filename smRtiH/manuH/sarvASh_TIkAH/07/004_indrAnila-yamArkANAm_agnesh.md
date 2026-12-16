@@ -118,3 +118,8 @@ Indra, Vāyu, Yama, Surya (Sūrya), Agni, Varuṇa, Chandra, and Kuvera; he is t
 
 "बालो ऽपि नावमन्तव्यः" (म्ध् ७.८) इत्य् अस्य विधेर् वक्ष्यमाणस्येमे दश श्लोकाः शेषतया विज्ञेयाः । एवम् इन्रादीनां स्वविषये येन चेष्टाः करोति तेन तेषां मात्राभ्यो निर्मित इत्य् उच्यते ॥ ७.४ ॥
 </details>
+
+<details><summary>भारुचिः (En - GPT 6.2 Sol.)</summary>
+
+These ten verses are to be understood as subsidiary to the injunction that will be stated, “even a boy should not be despised” (7.8). Thus, since he performs in his own domain the acts performed by Indra and the rest, he is said to be fashioned from portions of them.
+</details>

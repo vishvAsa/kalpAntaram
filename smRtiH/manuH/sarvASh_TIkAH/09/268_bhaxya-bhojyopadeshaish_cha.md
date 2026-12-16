@@ -48,3 +48,20 @@ See Comparative notes for [Verse 9.264-266].
 
 तच्छीलिनां बलातिशयव्यवहारिणाम् । एवं च सति ।
 </details>
+
+<details><summary>भारुचिः (En - GPT 6.2 Sol.)</summary>
+
+Through any occasion, such as worship of Caṇḍikā.
+
+ब्राह्मणानां च दर्शनैः ।
+
+And by showing them Brahmins—
+
+Those conversant with knowledge of the means of coming and going, through the strength of which theft becomes easy and of great fruit, according to desire.
+
+शौर्यकर्मापदेशैश् च तेषां कुर्यात् समागमम् ॥ ९.२६८ ॥
+
+And on the pretext of feats of bravery he should bring about a gathering of them.
+
+Of those accustomed to such deeds and conducting themselves through excellence of strength. Thus—
+</details>

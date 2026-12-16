@@ -97,6 +97,11 @@ gift, he shall not give it if the recipient is found to be unrighteous.’
 स्वनिगदोपवर्णितः श्लोकः ॥ ८.२११ ॥
 </details>
 
+<details><summary>भारुचिः (En - GPT 6.2 Sol.)</summary>
+
+The verse is explained by its own wording.
+</details>
+
 <details><summary>मानवार्यभाष्यम्</summary>
 
 पदा०-( श्ववतां ) हिंसा के निमित्त कुत्ते पालने वा ( शौण्डिकानां ) कलाल ( रजकस्य ) कपड़ा रंगने वा ( चैलनिर्णेजकस्य ) धोबी ( नृशंसस्य ) निर्दयी ( च ) और ( यस्य, गृहे, उपपतिः ) जिसके घर में जार रहता हो, उसके अन्न का भोजन न करे ॥

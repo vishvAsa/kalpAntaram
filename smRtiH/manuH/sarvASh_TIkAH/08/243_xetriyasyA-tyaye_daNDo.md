@@ -61,3 +61,8 @@ cultivation does not exert himself and hence the land bears no crop, he shall, i
 
 यस्मात् सस्यात् क्षेत्रिको यद् अपहरेत् तस्य भागकल्पनया दशगुणो दण्डः प्रकल्प्यः । **अर्धदण्डा** भृत्याः स्युः । **अज्ञानात् क्षेत्रिकस्य तु** प्रयोगाद् एव भृत्यानाम् असाव् एव दण्डः स्यात् । सस्यसम्बन्धप्रसङ्गाच् चायं क्षेत्रिकस्य व्यतिक्रम उच्यते, अस्तेयाभिमतत्वाच् च ॥ ८.२४२ ॥
 </details>
+
+<details><summary>भारुचिः (En - GPT 6.2 Sol.)</summary>
+
+Whatever portion of the crop the owner of a field takes away [from what is due], the penalty is to be fixed at ten times that, reckoning the share. The servants are subject to half the fine. When they act without the owner's knowledge [the preceding qualification applies]; when the servants act at the owner's direction, that very fine is applicable to him. This transgression of the owner of the field is stated here incidentally in connection with crops, and because it is not regarded as theft.
+</details>

@@ -49,3 +49,8 @@ It is quoted in *Mitākṣarā* (3.306), which makes the same remarks as
 
 अर्वाङ् महापातकेभ्यः **एनांसि स्थूलसूक्ष्माणीत्य्** उच्यन्ते, उपपातकादीनि । तेषाम् **अपनोदनं चिकीर्षन् अवेत्य् ऋचं जपेद् अब्दम्**, "अव द्वके अव त्रिका दिवश् चरन्ति" इति । अपरे तु सावित्रीम् अत्र पठन्ति । **यत् किं चेदम् इतीति च** इति यावत्- "यत् किं चेदं वरुणदैव्ये जने" इत्य् एवमादि ॥ ११.२४९ ॥
 </details>
+
+<details><summary>भारुचिः (En - GPT 6.2 Sol.)</summary>
+
+Sins falling short of the great transgressions are called gross and subtle sins, namely secondary transgressions and the like. One wishing to remove them should recite for a year the verse beginning अव द्वके अव त्रिका दिवश् चरन्ति [the transmitted incipit is uncertain]. Others read the Sāvitrī here. “And that beginning with yat kiṃ cedam” refers to यत् किं चेदं वरुणदैव्ये जने (“Whatever [offence] there is here among the people of Varuṇa”), and so forth.
+</details>

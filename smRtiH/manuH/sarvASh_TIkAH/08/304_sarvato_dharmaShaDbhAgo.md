@@ -117,3 +117,8 @@ the sixth part of the virtuous as well as the iniquitous deeds committed by his 
 
 अथ वा रक्षायाम् अधिकृतस्य् स्वयंभुवा, योग्यताशास्त्रेण वा तस्याननुष्ठानाद् युक्तम् अधर्मषड्भागवचनम् इदं शिष्टस्याक्रियायाः, अभिषेककाले वा प्रजासंरक्षणमताक्रियायाः, अन्यार्थप्रतिज्ञाहानिवत् ॥ ८.३०४ ॥
 </details>
+
+<details><summary>भारुचिः (En - GPT 6.2 Sol.)</summary>
+
+“From every source”: even from those possessed of property with occupations from which dues may be taken, how much more from the others, where there is not even a trace of [the king's] livelihood. Or, since this instruction is a Smṛti instruction, when a sixth share would be applicable in respect of acts of Smṛti, the mention of “every source” includes the Vedic acts. Thus he will say in the immediately following verse, “whatever he studies, whatever he sacrifices,” and so forth. If the king's receipt of a sixth share of dharma is due to his protecting, then, because of the reversal of the cause, the second part is stated. Alternatively, because the person appointed to protect by the Self-existent, or by the treatise establishing his qualification, does not perform it, the statement of a sixth share of adharma is appropriate on account of failure to do what is instructed, or on account of not performing the undertaking concerning protection of subjects made at the time of consecration, as with the failure to fulfil a promise concerning some other affair. [The transcript gives 8.304 at the end of this commentary.]
+</details>

@@ -81,3 +81,8 @@ whose family and character are well-known, who is well-instructed in the Veda wi
 
 अमात्यगुणैर् ब्राह्मणगुणैश् च युक्तः पुरो[हितः स्]यात् । ऋत्विजस् तु ब्राह्मणगुणयुक्ता एव ॥ ७.७८ ॥
 </details>
+
+<details><summary>भारुचिः (En - GPT 6.2 Sol.)</summary>
+
+The domestic priest should be endowed with the qualities of a minister and a Brahmin; the officiating priests, however, with the qualities of Brahmins alone.
+</details>

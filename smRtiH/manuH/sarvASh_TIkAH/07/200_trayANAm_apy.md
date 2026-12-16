@@ -68,3 +68,8 @@ reading ‘*saṃyattaḥ*’ (for ‘*sampannaḥ*’), explains it as ‘with 
 
 विजिगीषोः सामादीनां परिक्षये साधकत्वम् । तथा संदिग्धे विजये कामं युध्येत, यस्माज् जये ऽर्थः पराजये स्वर्ग इति । युद्धम् एव तत्र ज्यायः । यदार्थसंदिग्धः पराजयस् तदा निष्पतनं साधीयः- निर्गतो हि पुनः कार्यम् आसादयति ॥ ७.२०० ॥
 </details>
+
+<details><summary>भारुचिः (En - GPT 6.2 Sol.)</summary>
+
+For one wishing to conquer, it is the means of accomplishment when conciliation and the rest have been exhausted. Likewise, even when victory is doubtful he may fight, since in victory there is gain and in defeat heaven. Battle itself is then preferable. But when there is doubtful gain and [prospect of] defeat, escape is better; for one who has escaped again finds the undertaking.
+</details>

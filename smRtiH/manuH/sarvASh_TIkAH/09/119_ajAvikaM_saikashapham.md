@@ -51,3 +51,8 @@ cow, a horse, a goat and a sheep, respectively, for the four castes.’
 
 अजाविकं तु विभागकाले यदि विअमसंख्यया विभक्तुम् अशक्यं तज् जेष्ठस्यैव स्यात् । न तद् अन्यस्य द्रव्यांशपातेन समतां नयेत्, विरीय वा तन्मूल्यं खण्डयेत् ॥ ९.११९ ॥
 </details>
+
+<details><summary>भारुचिः (En - GPT 6.2 Sol.)</summary>
+
+If at the time of partition goats and sheep, owing to an odd number, cannot be divided, that animal should belong to the eldest alone. He should not bring about equality by adding a portion of another article, or sell it and divide its value.
+</details>

@@ -47,6 +47,11 @@ The meaning of this verse is quite clear, its meaning having been already explai
 यथा तथेहापीति ।
 </details>
 
+<details><summary>भारुचिः (En - GPT 6.2 Sol.)</summary>
+
+As in the one case, so also here.
+</details>
+
 <details><summary>सर्वज्ञानारायणः (मन्वर्थनिबन्धः)</summary>
 
 अस्मिन्निति । स्वस्थे स्वमात्रवेदिनि कर्मात्मानःकर्मसहिता आत्मानः नकेवलंकर्माणि कुर्वन्ति मनोपि तेषांवृत्तिशून्यंभवतीत्याह मनश्चेति ।

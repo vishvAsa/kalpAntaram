@@ -69,3 +69,8 @@ It is quoted in *Aparārka* (p. 849);—and in *Vyavahāra-Bālambhaṭṭī* (p
 
 विज्ञाय चोरांस् तत्साहाय्येनाइतानि कुर्वतां चोरवच् छिष्टिस् ताडनबन्धनपरिभाषणादिरूपा । न तु वराङ्गच्छेदो ऽर्थदण्डनं वा शिष्टिः । प्रथमम् एवानुक्तापि चौर्यं वर्णानां चोरवच् छिष्टिर् अल्पेष्व् अपराधेषु चोरस्यापि स्यात् ॥ ९.२७८ ॥
 </details>
+
+<details><summary>भारुचिः (En - GPT 6.2 Sol.)</summary>
+
+For those who knowingly do these things in assisting thieves there is punishment like that of thieves, in the form of beating, binding, rebuking and the like. But cutting off a principal limb or a monetary fine is not the punishment meant. And although not specifically stated at first, punishment like that of a thief for the varṇas would apply, even in the case of the thief, for minor offences. [The last construction is uncertain.]
+</details>

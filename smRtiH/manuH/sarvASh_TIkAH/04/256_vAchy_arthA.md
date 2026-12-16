@@ -54,6 +54,11 @@ This is an *imaginary* statement, deprecatory of *telling a lie*.—(*256*)
 **वाग्** इन्द्रियम् उक्तम् । **अर्थ**शब्दो वाग् उच्यते । गुणतस् तस्यां वाचि तदभिधेयाः सर्वार्था आश्रिताः येन **वाङ्मूला** वाक्प्रतीतयः शब्दा न प्रतीयन्ते । तत्प्रतीतिद्वारेण चार्थसंव्यवहारप्रवृत्तेर् **वाग्विनिःसृताः** । तदर्थ उच्यते गुणतः सस्यपर्जन्यवद् एवं च सति – "**तांस् तु यः स्तेनयेद् वचम्**" आतम्निवेदनार्थम् अनृताभिधानेन **सर्वस्तेयकृद्** उच्यते पुरुषः । सो ऽयम् आत्मनि वेदनार्थाय वाचो ऽनृतनिवृत्त्यर्थस् तन्निन्दार्थवादः । एवं च "यादृशो ऽस्य भवेद् आत्मा" (म्ध् ४.२५४) इत्येवमादि स्थितम् । शूद्रस्य चैतद् आत्मा निवेदनार्थम् उच्यमानं ब्रह्मचर्यादीनाम् अपि कार्यसामान्याद् विज्ञेयम् । तद् एवं सम्यग् अनुशिष्टो गृहस्थः ।
 </details>
 
+<details><summary>भारुचिः (En - GPT 6.2 Sol.)</summary>
+
+Speech is stated as the organ of speech. The expression for the thing [denoted] is called speech figuratively. All the things signified by speech rest upon that speech. Because they have speech as their root, the cognition [of them arises through] speech [the text concerning the cognition of words is corrupt]. Because through their cognition activity in dealings concerning objects occurs, they issue from speech. This is said figuratively in that sense, as in the case of the crop and the rain-cloud. Thus “he who steals that speech”: the man is called one who commits all theft through uttering falsehood for the sake of presenting himself. This explanatory statement censures that, for the sake of abstaining from false speech when making oneself known. Thus the statement “as his self is” (4.254) and so forth stands. This, said with reference to a Śūdra making himself known, is to be understood also of students and others because of the common character of the act. Thus the householder, duly instructed:
+</details>
+
 <details><summary>सर्वज्ञानारायणः (मन्वर्थनिबन्धः)</summary>
 
 वाचि नियताअविनाभूताः । सर्वैःशब्दैनुविद्धतयैव प्रतीतेः । वाङ्मूलावाचा सूक्ष्मशब्द्ब्रह्मणा जनिताः वाग्विनिःसृताः । वाक्संस्कृतैः स्वकारणैर्जन्याः वागधीनत्वात्सर्वव्यवहाराणाम् । स्तेनयेन्मिथ्याभिधानेनान्यथास्कृत्वोपादद्यात् ।

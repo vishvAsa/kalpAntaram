@@ -49,6 +49,11 @@ order—‘*Pitṛvṛttyā imam lokam mātṛvṛttyā tathāparam*.’)
 अयं पुनर् लोके विभागः किञ्चित् सामान्याद् एव स्तुत्यतिशयार्थः ।
 </details>
 
+<details><summary>भारुचिः (En - GPT 6.2 Sol.)</summary>
+
+Again, this apportionment of the worlds is merely on account of some resemblance, to convey emphatic praise:
+</details>
+
 <details><summary>राघवानन्दः (मन्वर्थचन्द्रिका)</summary>
 
 अप्रमाद्यन्निति च्छेदः । दीप्यमानः परानुद्योतयन्निति स्वर्गे ।

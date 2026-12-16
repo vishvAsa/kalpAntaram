@@ -56,6 +56,11 @@ This verse is quoted in *Aparārka* (p. 953), which explains ‘*siddhim na jah�
 सिद्धे शास्त्राग्नित्यागे लौकिकाग्नित्यागार्थम् इदम् उच्यते ॥ ६.४२ ॥
 </details>
 
+<details><summary>भारुचिः (En - GPT 6.2 Sol.)</summary>
+
+When abandonment of the scripturally prescribed fires is established, this is said for the abandonment of ordinary fire [the relation to the next verse is implied].
+</details>
+
 <details><summary>सर्वज्ञानारायणः (मन्वर्थनिबन्धः)</summary>
 
 सिद्ध्यर्थं शमनाथं । एकएवेत्यसहकारिणामेलकेनिषिद्धे असहायवानिति तद्धर्मानुगुण तयाऽपि द्वितीयस्य ग्रहणंनिवर्तयितुमुक्तम् । एकस्यैव सिद्धिरिति सिद्धिमेकस्यासहायस्य पश्यन् हेयस्य द्वितीयस्याग्रहणात्नकिंचित्त्यजति नच त्यज्यतेऽनेनेनियोगदुःखाभावौक्तः ।

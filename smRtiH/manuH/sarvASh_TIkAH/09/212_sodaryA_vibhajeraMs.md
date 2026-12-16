@@ -106,3 +106,8 @@ See Comparative notes for [Verse 9.211].
 
 असंसृष्टाणां सोद]राणांस् तं विभजेरन् न सापत्नाः, सति तु संसर्गे ये संसृष्टास् ते विभजेरन्, न सोदर्या अप्य् असंसृष्टाः ॥ ९.२१२ ॥
 </details>
+
+<details><summary>भारुचिः (En - GPT 6.2 Sol.)</summary>
+
+In the case of those who are not reunited, the uterine brothers should divide it, not the half-brothers of another mother; but where there is reunion, those who have reunited should divide, not even uterine brothers who are not reunited.
+</details>

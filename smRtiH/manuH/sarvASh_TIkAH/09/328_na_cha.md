@@ -85,3 +85,8 @@ See Comparative notes for [Verse 9.326].
 
 राज्ञो ऽयम् उपदेशः, तथान्यमनुष्यस्य ब्राह्मणादेः । इदं चान्यद् वैशेषिकं वैष्यस्य वृत्तिकर्मणा ॥ ९.३२७–२८ ॥
 </details>
+
+<details><summary>भारुचिः (En - GPT 6.2 Sol.)</summary>
+
+This is instruction for the king and likewise for other men, the Brahmin and the rest. And this is another special matter concerning the occupational activity of the Vaiśya.
+</details>

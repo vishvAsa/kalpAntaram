@@ -73,6 +73,11 @@ husband of a woman who has had a previous husband,—the wise called
 आम्नाये अपठितं केचिच् चैतं पठन्ति । **दिधिषूपतिश्** चायम् उक्तेनाग्रेदिधिषुश् चात्र स्मृत्यन्त्रसामर्थ्येन व्याख्यातः । दिधिषूपतिश् चायं यश् चाग्रेदिधिषूपतिर् इत्य् अत्र प्रतिषेधपरे वाक्ये कुण्डगोलकाव् इदानीं निर्दिशति ।
 </details>
 
+<details><summary>भारुचिः (En - GPT 6.2 Sol.)</summary>
+
+Some recite this verse although it is not recited in the received text. The didhiṣūpati has been explained by what has been said, and the agredidhiṣu by implication from another Smṛti. In connection with the prohibition expressed by “this didhiṣūpati and the agredidhiṣūpati,” he now defines the kuṇḍa and the golaka.
+</details>
+
 <details><summary>सर्वज्ञानारायणः (मन्वर्थनिबन्धः)</summary>
 
 धर्मेण प्रथमंनियुक्तायांपश्चाद्योऽनुरज्येत अपिशब्दाद्रागमात्रेणाऽपि दिधिषूपतिरग्रेदिषूपतिः । एवंच तस्या अपि स्त्रिया दिधिषूरग्रेदिधिषूर्वेतिनामोक्तंभवति ।

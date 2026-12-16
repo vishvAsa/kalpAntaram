@@ -94,6 +94,11 @@ perform the sixteen Śrāddhas; and all these should be performed by the unitary
 नवश्राद्धं सपिण्डाः सह कुर्युः । पिण्डम् एकं च निर्वपेत् । इत्य् एकस्यैव श्राद्धकर्म स्यात् सा चेयम् असपिण्डक्रिया संवत्सरात् भवति । दद्याद् एकस्मै पिण्डं चैकवच् च मन्त्रान्तं हेतुत्वात् (?) तं च शास्त्रान्तरप्रसिद्धा तत्रैकता तद् एवं च न कुर्यात् । भुवि चैकम् एव पिण्डं निर्वपेद् यदा तु "सन्नयं **[१५४]** तु त्वा पितरः" इति मन्त्रवर्णात् पिण्डसंसर्गो भवति तदा –
 </details>
 
+<details><summary>भारुचिः (En - GPT 6.2 Sol.)</summary>
+
+The sapiṇḍas should perform the new śrāddha together. From “he should deposit a single ball” it follows that the śrāddha is performed for one alone. This is the rite before union of the balls, which continues until a year. He should give to one person, one ball, and employ the mantras in the singular, on account of that reason. This singularity is established in another treatise. [The following negative is uncertain.] On the ground also he should deposit only one ball. But when, from the wording of the mantra सन्नयं तु त्वा पितरः, “May the ancestors unite you,” the union of the balls takes place, then:
+</details>
+
 <details><summary>सर्वज्ञानारायणः (मन्वर्थनिबन्धः)</summary>
 
 अत्रान्तरेएकोद्दिष्टश्राद्धेविशेषमाह असपिण्डेति । असपिण्डक्रियाकर्मक्रीतसपिण्डीकरणक्रियायांदशायांश्राद्धकर्मद्विजातेः सस्थितस्यानुष्ठेयं तत्र चादैवं वैश्वदेवहीनं विप्रमेकं भोजयेत् । इतराङ्गानष्ठानक्रमः कालश्च स्मृत्यन्तरसिद्धोग्राह्यः ।

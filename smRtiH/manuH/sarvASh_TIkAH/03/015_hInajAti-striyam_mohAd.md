@@ -54,6 +54,11 @@ See Comparative notes for [Verse 3.13].
 अनन्तरप्रतिषेधशेषो (?) ऽयं निन्दार्थवादः । क्रमभेदशेषो वा । शूद्रायाम् अत्यन्तप्रतिषेधः । तथा च गृह्यकारः- "शूद्राम् एके मन्त्रवर्जम्" इत्य् उचाव । द्विजातिग्रहणसामर्थ्यात् **[१११]** सर्वेषाम् एव निवृत्तिर् इष्यते न ब्राह्मणक्षत्रिययोर् एव श्रुतत्वाद् धेतोः । तथा च व्याख्यातम् । एवं च –
 </details>
 
+<details><summary>भारुचिः (En - GPT 6.2 Sol.)</summary>
+
+This condemnation is supplementary to the immediately preceding prohibition, or to the rule concerning violation of the order. In the case of a Śūdra woman there is an absolute prohibition. The Gṛhya author accordingly says, “शूद्राम् एके मन्त्रवर्जम्” — “Some [permit] a Śūdra woman without mantras.” From the force of the mention of the twice-born it is desired that there should be abstention on the part of all of them, not of the Brāhmaṇa and Kṣatriya alone, on the ground of the express mention of those two. This has been explained. Thus:
+</details>
+
 <details><summary>सर्वज्ञानारायणः (मन्वर्थनिबन्धः)</summary>
 
 हीनजातिंशूद्रां । कुलानि पित्रादिरूपाणि ससंतानानि ब्राह्मणीजातस्वपुत्रादीनि वृषलतांनयन्तीति सर्वसाधरणोदोषौक्तः ।

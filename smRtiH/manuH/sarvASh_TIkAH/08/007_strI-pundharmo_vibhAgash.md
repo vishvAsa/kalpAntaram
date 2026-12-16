@@ -123,6 +123,11 @@ they originate in demands regarding wealth or ininjuries. Law-suits regarding we
 विवादास्पदनिर्देशो ऽत्र चतुर्भिः श्लोकैः । **आद्यं** मुख्यम् । ऋणव्यवहारो ह्य् एष वनवासिनो ऽपि स्पृशति, अतो ऽस्य मुख्यतोच्यते ॥ ८.४–७ ॥
 </details>
 
+<details><summary>भारुचिः (En - GPT 6.2 Sol.)</summary>
+
+The grounds of dispute are indicated here in four verses. “First” means principal. For this litigation concerning debt affects even the forest-dweller; hence its primacy is stated.
+</details>
+
 <details><summary>मानवार्यभाष्यम्</summary>
 
 का संचय रखे (उञ्छहैहिकः, वा, अपि, भवेत्) वा तीन निर्वाह मात्र के लिये धन वाला हो (वा) अथवा (अश्वस्तनिक एव) एक दिन का निर्वाह करके दूसरे दिन के लिये पास अन्न शेष न हो ऐसा ब्राह्मण गृहस्थी हो ॥

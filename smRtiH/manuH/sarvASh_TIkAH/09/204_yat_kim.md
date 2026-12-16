@@ -108,3 +108,8 @@ acquire property through learning, valour, or other independent effort of his ow
 
 ज्येष्ठलब्धस्य वैद्याः सन्तो भागिनो यवीयांसः, न तु कनिष्ठलब्धस्य ज्यायान् इत्य् एतद् अर्थाल् [लभ्यते] ॥ ९.२०४ ॥
 </details>
+
+<details><summary>भारुचिः (En - GPT 6.2 Sol.)</summary>
+
+The younger brothers, being learned, have a share in what is acquired by the eldest; but the elder has no share in what is acquired by the youngest: this is obtained by implication.
+</details>

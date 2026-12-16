@@ -59,6 +59,11 @@ towards the village.’
 दिङ्नियमार्थ आरम्भः । अमङ्गलत्वाच् च शवनिर्हरणस्य वर्णविपर्ययेणोपदेशः साधुः विज्ञेयः ।
 </details>
 
+<details><summary>भारुचिः (En - GPT 6.2 Sol.)</summary>
+
+The statement is undertaken to prescribe the direction. And because the removal of the corpse is inauspicious, the teaching in the reverse order of the varṇas is to be understood as appropriate.
+</details>
+
 <details><summary>सर्वज्ञानारायणः (मन्वर्थनिबन्धः)</summary>
 
 यथायोगं यथार्हं वैश्यक्षत्रियविप्रक्रमेणेत्यर्थः ।

@@ -81,3 +81,8 @@ See Comparative notes for [Verse 8.404].
 
 कर्मद्रव्यानुरूप्येण पूर्णानि यानानि दद्युः । अपरिच्छदा अपि यत् किंचिद् दद्युः । रिक्तकस्यैको ऽर्धपादः ॥ ८.४०३ ॥
 </details>
+
+<details><summary>भारुचिः (En - GPT 6.2 Sol.)</summary>
+
+Full vehicles should pay in accordance with the nature of the business and goods. Even those without belongings should pay something. For one unladen man the charge is half a quarter.
+</details>

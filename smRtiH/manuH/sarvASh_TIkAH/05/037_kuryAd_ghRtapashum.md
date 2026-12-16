@@ -126,6 +126,11 @@ one should offer an animal made either of butter or of flour;
 सङ्गे कर्मणः पशुस्थाने छागस्यागेयत्वात् "तेजो वै घृतम्" इति श्रुतेः घृतपशुं कुर्यान् मुख्यपशुस्थाने घृतादानम् । मेदोरूपाणां (?) वा । तत्कारणेन पिष्टेन पिष्टमयं पशुं न तु शास्त्रविरुद्धेन [विधिना]? वृथा पशूनां यस्माद् आह –
 </details>
 
+<details><summary>भारुचिः (En - GPT 6.2 Sol.)</summary>
+
+When there is attachment to the act, in the place of an animal, since a goat is associated with Agni [reading uncertain], and from the Śruti तेजो वै घृतम्, “ghee indeed is brilliance,” he should make an animal of ghee, taking ghee in the place of the principal animal. Or, because of its resemblance to fat [uncertain], he should make an animal of flour with flour. But not [kill] animals contrary to the treatise, in vain. For he says:
+</details>
+
 <details><summary>सर्वज्ञानारायणः (मन्वर्थनिबन्धः)</summary>
 
 यदातु सर्वथात्यन्तोत्कटरागता पशुभक्षणे भवति तदापि प्रकारेण तदाकांक्षा निवर्तनीया नतु पशुहिंसा युक्तेत्याह कुर्यादिति । घृतपशुर्घृतविकारः पशुमांसतुल्यरूपत्वात्पशुः । एवंविष्टपशुः । संगेऽत्यन्तेच्छायां । भूताद्यभिभवः संगैतितु केचित् तन्न लोकप्रसिद्धमितिहेयमेव ।

@@ -82,3 +82,8 @@ away in the Brāhma form of marriage, the son born of her purifies twelve past a
 
 इतीदम् अयुक्तम् । आर्षाद् गुणवत्तरस्यैव सतः पश्चाद् अभिधानम् । एवं दैवाद् अनन्तरं प्राजाप्त्यो वक्तव्यः । तथा च षट्त्वं मनुगृहीतं भवति । सत्यम् एवम् । एतद् एव वक्तव्यम् आसीत् । **[११५]** उत्तरार्थस् एव्म् अस्योपदेशः "पञ्चानां तु त्रयो धर्म्याः" (म्ध् ३.२५) इत्यादिः । क्षत्रियादीनां तदपेकया अस्य प्राजापत्यस्यार्षात् पश्चाद् अभिधानम् । एवम् एतत् प्रत्येकं स्तुत्वापत्यतः समुदायेन पुनः स्तौति –
 </details>
+
+<details><summary>भारुचिः (En - GPT 6.2 Sol.)</summary>
+
+Born here and doing good deeds, he delivers the ancestors from sin, those before and those after. How does he deliver those who are [subsequently] born, just as he delivers those in the past? Whether he delivers them in every respect or does not deliver them, this is praise of the son of a Brāhma marriage. Otherwise for a person taking the text exactly as heard there would follow the obtaining of the fruit of deeds not done and the destruction of the fruit of deeds already done, contrary to the Veda and Smṛtiśāstra.
+</details>

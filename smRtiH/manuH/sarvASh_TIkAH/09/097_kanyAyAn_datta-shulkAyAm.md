@@ -65,3 +65,8 @@ become lost, after betrothal, the girl shall wait for three menstrual periods an
 
 केनचिद् विशेषेणास्य पुनर् आरम्भः । एवं च सति "यस्या म्रियेत कन्याया वाचा सत्ये कृते पतिः" इत्य् उक्तं तद् अदत्तशुल्काया विधानं स्यात् । देवरग्रहणाच् च पुनः सपिण्डनिवृत्तिर् गम्यते । युक्ता च तन्निवृत्तिः । सा हि क्रीतत्वात् तद्द्रव्याभिसंबन्धिन्य् एव देवरे ऽभ्यनुज्ञातुं युक्ता, शुल्कपण्यत्वात् तस्याः ॥ ९.९७ ॥
 </details>
+
+<details><summary>भारुचिः (En - GPT 6.2 Sol.)</summary>
+
+This is undertaken again with a particular qualification. Thus what was stated in “if the husband of a maiden dies after a verbal promise has been made” would be the rule for a maiden for whom the bride-price has not been given. And from the renewed mention of the brother-in-law, exclusion of a sapiṇḍa is understood. And this exclusion is proper: since she has been purchased, it is proper for her, as connected with that property, to consent to the brother-in-law alone, because she is an article obtained by the bride-price.
+</details>

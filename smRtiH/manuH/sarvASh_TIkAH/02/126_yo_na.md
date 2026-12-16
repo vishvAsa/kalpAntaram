@@ -87,6 +87,18 @@ senior, also one of the same age, about his *welfare*; the Kṣatriya about his 
 इति । न चेयता दोषेण श्रेयात् (?) शूद्रवद् अत्यन्तम् अनभिवाद्यो भवितुम् अर्हति, ब्राह्मणजातेर् अत्यन्तमान्यत्वात् । अथ वा स्त्रियाम् अत्यन्तप्रतिषेधः, शूद्रदृष्टान्ताभिधानसामर्थ्यात् । एवं च सति विहितप्रतिषिद्धत्वाद् विकल्पः । स्वनामग्रहणेन वाभिवाद्यः प्रत्यभिवादनासमर्थः यथावोचाम । अत्यन्तं वा । स चायं व्यवस्थितविकल्पः आत्मनः श्रेयान् जात्यादिभिर् इत्थम्भूतो ह्य् अभिवाद्य विना नाम्ना इतरस् तु न कदाचिद् विनापि नाम्नेति प्रतिग्रहणं कृतव्याख्यानम् । प्रत्यभिवादप्रसङ्गेनायम् अन्यः सम्भाषणनियम इदानीं शिष्यते यो यस्याभिवाद्यः स तम् अभिवादयितारम् ।
 </details>
 
+<details><summary>भारुचिः (En - GPT 6.2 Sol.)</summary>
+
+When the person saluting directs the salutation towards him, the return of the salutation is of the form already described [the first clause has a damaged syllable]. If he does not know how to employ it according to the prescribed characteristics, “he is not to be saluted by a learned person.” Is this a prohibition of salutation? No. What then? It is praise of returning salutation. This is evident from the illustration, not [merely] from the force of the expression. An absolute absence of salutation for the person incapable of returning it is not meant. So it was said:
+
+नामधेयस्य ये केचिद् अभिवादं न जानते ।  
+तान् प्राज्ञो ऽहम् इति ब्रूयात् [स्त्रियः सर्वास् तथैव च] ॥
+
+“To any who do not know the salutation relating to the name, the wise man should say ‘I’; [and likewise to all women]” (2.123).
+
+And for this much fault a Brāhmaṇa who is superior cannot be wholly excluded from salutation like a Śūdra, because the Brāhmaṇa class is entitled to great respect. Alternatively, there is an absolute prohibition in the case [under discussion; the source reads striyām, “in the case of a woman”], because of the force of the reference to the Śūdra as an illustration. Thus, since it is both prescribed and prohibited, there is an option. One incapable of returning the salutation may be saluted with the utterance [or omission] of one's own name, as we have said, or may not be saluted at all. This is a regulated option: one who is superior to oneself on account of birth and the other grounds, and who is of this description, is to be saluted without the name; the other is never [to be saluted], even without the name [the last reading is uncertain]. The expression concerning the return has already been explained. On the occasion of discussing the return of salutation, another rule of conversation is now prescribed. Whoever is entitled to be saluted by another should [address] the person saluting him as follows.
+</details>
+
 <details><summary>सर्वज्ञानारायणः (मन्वर्थनिबन्धः)</summary>
 
 अभिवादनस्य कृतस्य यत्प्रत्यभिवादनंअभिवादनप्रतियोगिवाक्यम् ।

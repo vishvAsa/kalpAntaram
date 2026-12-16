@@ -52,3 +52,8 @@ See Comparative notes for [Verse 9.253].
 
 दृष्टार्थसंबन्धेनेयम् अदृष्टफलस्तुतिः ॥ ९.२५४–५५ ॥
 </details>
+
+<details><summary>भारुचिः (En - GPT 6.2 Sol.)</summary>
+
+This praise of unseen fruit is connected with a visible purpose.
+</details>

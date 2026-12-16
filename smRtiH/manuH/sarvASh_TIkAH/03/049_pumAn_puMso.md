@@ -87,6 +87,11 @@ See Comparative notes for [Verse 3.45].
 **पुमान् भवति** कदाचित् स्त्री काले ऽपि यदा पुंसः शुक्लं पुंसः स्त्रीबीजात् । एवं **स्त्री** कदाचित् **भवति** पुरुषकाले ऽपि युग्माच् **चाधिके** स्त्रीबीजं पुरुषबीजात् । कथम् एतद् गम्यते । स्त्रीपुरुषजन्मकालो वायम् आरम्भसामर्थ्ये स्याद् अस्य **समे** **ऽपुमान्**, भिन्ने स्त्रीपुरुषबीजे **[११८]** वायुना यदि युग्मा यद्य् अयुग्मा तिथिः पुंस्त्रियो[र्] वा विषमभेदे युगपत् समबीजभेदे वा स्त्रियौ पुरुषौ वा भवतो दैवनिपातसामर्थ्यात् । **क्षीणे ऽल्प** इत्य् उभयस्मिन् अल्प इत्यर्थः । अयं चेद् ऋशो (?) निर्देशो ऽनुष्टुप्छन्दोऽनुविधानेन **विपर्ययो** नपुंसकजन्मोक्तानुवादः अभावो वा । गर्भस्य विपर्यायो ऽथ वा क्षीणे परिमाणतो ऽल्पसारत इति । इदानीं द्वितीयस्मृत्युपन्यासः "प्रशस्ता दश रात्रयः" (म्ध् ३.४७) इत्य् अस्याः क्रियते ।
 </details>
 
+<details><summary>भारुचिः (En - GPT 6.2 Sol.)</summary>
+
+Sometimes a male is born even at the time for a female, when the man's seed exceeds the woman's seed. Similarly a female sometimes is born even at the time for a male, on an even night, when the woman's seed exceeds the man's seed. How is this understood? From the purpose of undertaking this rule relating to the time of the birth of a female or male. “When equal, one who is not male”: if the male and female seeds are divided by wind, whether the date be even or odd, through an unequal division there are a male and female together, or through an equal division of the seed there may be two females or two males, by the force of an occurrence due to destiny. “Diminished and scanty” means that both are scanty. Such an expression is employed in conformity with the anuṣṭubh metre [uncertain]. “The contrary result” is a restatement of the birth of one who is not male, or it means absence of conception. Alternatively, the reverse condition of the embryo occurs when the seed is diminished in quantity and scanty in essence. Now a second Smṛti is introduced in relation to “The ten nights are commended” (3.47):
+</details>
+
 <details><summary>सर्वज्ञानारायणः (मन्वर्थनिबन्धः)</summary>
 
 अत्र व्यभिचारोदृश्यतेतेन तत्र कारणमाह पुमानिति । स्त्रियाः शुक्रे शोणितांगते । समे ऽपुमान्नपुंसकम् । पुंस्त्रियौ यमौ । एतच्चोभयोरतितिव्रद्वह्वशुक्रत्वेपि तदपेक्षया पुंसोधिकाशुक्रत्वेपुमांसौ । स्त्रियाअधिकशुक्रत्वे स्त्रियावित्यपि ग्राह्यम् । क्षीणेनयोः शुक्ररोगादिना क्षीणे स्वभावतोवाल्पे विपर्ययोऽपत्यानुपत्तिः ।

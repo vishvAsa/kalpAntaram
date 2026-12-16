@@ -62,3 +62,8 @@ district shall report it to the king, if he is himself unable to deal with it; t
 
 आसन्नकार्यज्ञापनार्थं ग्रामादिष्व् अधिपतिक्रियास् त्रिभिः श्लोकैः ॥ ७.११५–१७ ॥
 </details>
+
+<details><summary>भारुचिः (En - GPT 6.2 Sol.)</summary>
+
+In these three verses the appointment of heads of villages and the like is for the communication of urgent affairs [or affairs near at hand].
+</details>

@@ -92,6 +92,11 @@ said in the Bhāṣya on verse 5, to the effect that ‘the process of creation 
 एताम् एवं च यथोपदिष्टाम् अधुना प्रक्रियां नामधेयेन समर्थयति ॥
 </details>
 
+<details><summary>भारुचिः (En - GPT 6.2 Sol.)</summary>
+
+That seed, through the transformation of the waters according to the will of Prajāpati, in due succession became an egg. “Golden” means like gold. A word denoting the quality of a thing used as a comparison conveys the meaning of a secondary suffix even without that suffix. Examples are the yellow, turmeric-like feet of a cock and the reddish-brown ears of an ass. It has the sense of a comparison. Because of association with the waters and the absence of contraction [reading uncertain], it is described as like gold, or because of its purity, for it has the brilliance of the thousand-rayed sun. For this reason also it is called golden. Or the statement is made on the view that [gold] has accumulated [reading uncertain]. “In which Brahmā himself was born” means he was born according to his own intention, not through another's will like other selves. [The clause concerning the prior production of his body is damaged.] Hence the text says “the grandfather of all worlds.” It is this one who, on the authority of revelation and reasoning, has been declared the producer of all worlds, not another. Thus it is he alone who has the capacity of assuming his own body at will, unlike transmigrating selves [conjectural construction]. The process described in this way is now supported by the explanation of his name.
+</details>
+
 <details><summary>सर्वज्ञानारायणः (मन्वर्थनिबन्धः)</summary>
 
 तदण्डमिति । तद्वीजंयदवसृष्टं तेजः तस्य च तेजोधातूत्कटतांवक्तुमुक्तं सहस्रांशुसमप्रभमिति । तस्मिन्नण्डे ब्रह्मशब्दस्य नानार्थत्वात्सर्वलोकपितामहैत्युक्तम् । पितुरपि तज्जन्यत्वात्पितामहः ।

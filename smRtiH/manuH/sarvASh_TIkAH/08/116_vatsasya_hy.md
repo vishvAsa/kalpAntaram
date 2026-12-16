@@ -134,6 +134,11 @@ See Comparative notes for [Verse 8.114].
 परकृतिर् इयम् अधिकृतविध्यर्थवादार्था । "वत्सस्य ह्य् अभिशस्तस्य" इति लिङ्गाद् अभिशस्तस्यायं शपथ इति केचित् । एवं च शूद्रशपथो ऽयं न स्यात् । किं तर्हि अस्माल् लिङ्गात् ब्राह्मणस्यैवायं स्यात्; न चैतद् इष्टम्- तेन यथा ब्राह्मणविषयः श्रुतः शूद्रस्यापीति शास्त्रसामर्थ्यात् । एवम् अभिशंसने श्रुति ऽन्यत्रापि । जगतः स्पशो निश्चर इत्य् अर्थः, "इह नो भवान् स्पशश् चरतु" इति श्रुतेः ॥ ८.११७ ॥
 </details>
 
+<details><summary>भारुचिः (En - GPT 6.2 Sol.)</summary>
+
+This is an account of a deed of another serving as an explanatory passage for the prescription under discussion. Some say, from the indication “when Vatsa had been accused,” that this is an oath of one under accusation. And thus it would not be the oath of a Śūdra; rather, from this indication it would be of a Brāhmaṇa alone. But this is not intended. Just as it is heard with reference to a Brāhmaṇa, it applies also to a Śūdra by implication of the treatise. Likewise revelation concerning an accusation applies elsewhere also. “Observer of the world” means the one who moves forth as a spy, from the Śruti, इह नो भवान् स्पशश् चरतु, “May your venerable self move here as our spy.”
+</details>
+
 <details><summary>मानवार्यभाष्यम्</summary>
 
 पदा०-(एव) निश्चय करके (वैरिणं) शत्रु (वैरि सहायं) उसके सहायक (अचार्मिकं) अधर्मी (तस्करं, च) चोर, डाकू (च) तथा (परस्य, च, योषितं) दूसरे की स्त्री (न, उपसेवेत) मेल न रखे, क्योंकि इनके साथ मेल मिलाप रखने से पुरुष पतित होजाता है ॥

@@ -74,6 +74,11 @@ and the Vaiśya are born from their mother; for the second time, out of the gird
 **मातुर् अग्रे ऽधिजननम्** इतीदं योनिजन्मनः सम्भवेन मातृप्रदर्शनान् न निन्दावचनं ब्रह्मजन्मस्तुत्यर्थं प्रकृतत्वाद् अत्र स्तुतिश् च वेदाध्यय्नहेतुत्वाद् अस्य । अत्र दृष्टान्तम् आह- यथा च यज्ञदीक्षा जन्मोत्कर्षप्रयोजनं न सत्तामात्रम् । एवम् इदम् अपि ब्रह्मजन्म । इत्य् एवं च प्रनाडिकया प्रकृतार्थस्तुतिः । जन्म च मातापितृकहेतुकं दृष्टम् । यतो यत्र ब्रह्मजन्मापि मातापितरौ कल्पयति प्रकृतस्य व्यवहितस्य वा स्तुत्यर्थम् एव । तत्र –
 </details>
 
+<details><summary>भारुचिः (En - GPT 6.2 Sol.)</summary>
+
+“The first birth from his mother”: since the mother is indicated on account of birth from the womb, this is not an expression of blame directed at her. Its purpose is to praise birth through Brahman, since that is the topic, and the praise is because it causes Vedic study. He gives an illustration here: just as the birth at initiation for sacrifice has the attainment of a higher condition as its purpose, and not mere existence, so too does this birth through Brahman. Thus it indirectly commends the subject under consideration. Birth is observed to have a mother and a father as its causes. Hence for this birth through Brahman also he figuratively assigns a mother and father, solely to praise the present or previously discussed matter. Thus:
+</details>
+
 <details><summary>सर्वज्ञानारायणः (मन्वर्थनिबन्धः)</summary>
 
 मातुः अधिमातर्याधारभूतायां मौञ्जीबन्धने सावित्र्याः यज्ञदीक्षायांदीक्षातः द्विजस्य द्विजतांप्राप्तस्य तत्तृतीयंजन्म ।

@@ -49,6 +49,11 @@ to the expression ‘*svapoṣam puṣṭaḥ*,’ ‘reared the rearing by ones
 **तपश्** चान्नयणादि (चान्द्रायणादि?) प्रसिद्धं कर्मेन्द्रियकार्यः (कार्यम्) । **शब्दः** प्रियहितरूपः । नेन्द्रियम् उक्तत्वात् । **रति**(र्) तपसि प्रीतिर् न कामः । तथा च पुनर् वक्ति — **कामं च क्रोधं एव** (च) । एतत् प्रत्यनीकः संसार्यात्मा दर्मसृज्यमानानां स कर्माश्रयनिमित्तो ऽयं सृष्टौ द्रष्टव्यः । **सृष्टिं ससर्ज च** । एवमादिरूपां **सृष्टिम्** **इच्छन् इमाः प्रजाः** ।
 </details>
 
+<details><summary>भारुचिः (En - GPT 6.2 Sol.)</summary>
+
+Austerity means well-known practices such as the Cāndrāyaṇa [adopting the suggested correction]; it is an activity of the organs of action. Speech is utterance which is agreeable and beneficial, not the faculty itself, since that has already been stated. Delight (rati) is satisfaction in austerity, not desire. Thus he further says “and desire and anger.” The transmigrating self is opposed to these [the relation is textually uncertain]. In this creation, that which is the support of karma is to be understood as the cause of the dharmas of the beings being created [the passage is damaged]. “And he created the creation”: a creation of the kind beginning with these, desiring to create these beings.
+</details>
+
 <details><summary>सर्वज्ञानारायणः (मन्वर्थनिबन्धः)</summary>
 
 तपैति । तपोऽशनादि वाचमक्षरादिकां रतिकामसुखं कामंरुच्यभिलाषं क्रोधं द्वेषम् इमांसृष्टितप आदिकामन्यांच पूर्वोक्तांसृष्टिंससर्ज इमावर्तमाना प्रजास्तत्तद्वारास्रष्टुमिच्छन् ।

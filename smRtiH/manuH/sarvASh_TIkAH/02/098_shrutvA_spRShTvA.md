@@ -87,6 +87,11 @@ nor should he become ruffled on coming by unhappiness; he whose mind is firm, ne
 तत्संयमपदार्थप्ररूपणं सर्वेन्द्रियं छवार्थं (?) विज्ञेयम् । न प्रसिद्धेन्द्रियविषयमात्रम् एवेति । तथा च कृत्वेदम् उच्यते ।
 </details>
 
+<details><summary>भारुचिः (En - GPT 6.2 Sol.)</summary>
+
+This is a definition of the nature of that restraint. It is to be understood as concerning all the senses [wording damaged], not merely the familiar objects of the senses stated here. Accordingly the following is said.
+</details>
+
 <details><summary>सर्वज्ञानारायणः (मन्वर्थनिबन्धः)</summary>
 
 ग्लायति दुःखितोभवति ।  

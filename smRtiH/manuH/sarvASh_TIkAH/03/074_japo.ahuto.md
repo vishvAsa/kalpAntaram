@@ -65,6 +65,11 @@ See Comparative notes for [Verse 3.73].
 अस्य प्रयोजनं सर्वजगद्ग्रहणं दर्शयति गृहस्थस्य ।
 </details>
 
+<details><summary>भारुचिः (En - GPT 6.2 Sol.)</summary>
+
+Recitation is Brahmayajña, from the context. [The expression explaining its name is damaged.] Oblation in the fire is huta, the very act called the sacrifice to the gods. The bali offering is prahuta; it has been described as the sacrifice to beings. Giving to a Brāhmaṇa is brāhmya huta; honouring the foremost of the twice-born is what has been called honouring a guest. Prāśita is the satisfying of the ancestors, namely śrāddha, giving water and so on. Thus these very five great sacrifices connected with Vaiśvadeva are designated by the word pākayajña. What is the purpose of this form of designation? Other applicable injunctions would be included under the term pāka [uncertain], so that the injunctions concerning the pākayajñas may apply. Even one lacking the means [the next words about the householder and the three are corrupt] should endeavour [to perform them].
+</details>
+
 <details><summary>सर्वज्ञानारायणः (मन्वर्थनिबन्धः)</summary>
 
 जपोऽहुतोहोमाभावात् । हुतो होआत् प्रहुतःप्रगतहुतःप्रेतिप्रगतार्थे । ब्रह्मणि ब्राह्मणे हुतं ब्राह्मं । प्रकर्षेण विप्रैरश्यतेत्रेति प्राशितम् ।

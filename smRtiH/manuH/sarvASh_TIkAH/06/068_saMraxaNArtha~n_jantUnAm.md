@@ -53,6 +53,11 @@ This verse is quoted in *Parāśaramādhava* (Ācāra, p. 570.)
 अप्रत्ययाद् धर्मोत्पत्तिर् एव यत्नवतो ऽपि, यस्माद् **समीक्ष्य वसुधां चरेद्** इति । तस्य च प्रायश्चित्तम् अप्रकरणे ऽप्य् आदरार्थम् ॥ ६.६८ ॥
 </details>
 
+<details><summary>भारुचिः (En - GPT 6.2 Sol.)</summary>
+
+Even for one who takes care, dharma arises from the absence of [the offending intention; the expression apratyayāt is uncertain], since it is said that he should walk after examining the ground. And the expiation for him is stated, even though it is not strictly within this section, for the sake of emphasis.
+</details>
+
 <details><summary>सर्वज्ञानारायणः (मन्वर्थनिबन्धः)</summary>
 
 संरक्षणार्थ चरणाभिघातेन हिंसायानिवृत्त्यर्थं शरीरस्यात्ययेप्यस्येति अस्य स्वशरीरस्यात्यये पीडायामपीत्यर्थः ।

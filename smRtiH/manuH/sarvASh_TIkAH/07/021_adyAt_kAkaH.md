@@ -51,6 +51,11 @@ reversal of all standards of superiority and inferiority.’
 सर्वा धर्माण् (?) । काकश्वादयः ऋद्धिमद्भिः सर्वोत्तमैर् अपि देवैर् दण्डाद् ऋते न शक्यन्ते प्रतिवारयितुम् । किं पुनर् अन्यः । सुहृन्मित्रस्वजनवचनाद् इति ॥ ७.२१ ॥
 </details>
 
+<details><summary>भारुचिः (En - GPT 6.2 Sol.)</summary>
+
+[The opening phrase is corrupt.] Even by all the most exalted and powerful gods, crows and dogs and the like cannot be restrained apart from punishment, how much less another, through the words of an ally, friend or kinsman [reading uncertain].
+</details>
+
 <details><summary>मानवार्यभाष्यम्</summary>
 
 पदा०-(तु) और (कन्यायाः) कन्या (च) तथा (वरस्य) वर की (इच्छया) इच्छा द्वारा (मैथुन्यः, कामसम्भवः) जानना चाहिये ॥

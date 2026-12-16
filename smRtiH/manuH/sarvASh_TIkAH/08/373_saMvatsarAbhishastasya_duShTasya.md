@@ -136,3 +136,8 @@ woman, a man of the three higher castes shall he branded with the sign of a head
 
 यो यस्याम् अभिगृहीतः स चेत् संवत्सरे ऽतीते पुनस् तस्याम् एवाभिगृह्येत् तस्य यथोपदेशाद् द्विगुणो दण्डः कर्तव्यः । यस् तु संवत्सराद् अर्वाक् पुनर् अपि गृह्यते तस्य प्रथममासे द्वादशगुणो दण्डः एवं मासानुमासं भागह्रासेन तावद् दण्डप्रकॢप्तिः । यावत् संवत्सरे ऽतीते द्विगुणो दण्ड इति । एवं संवत्सराद् ऊर्ध्वं भागद्वादशभागह्रासेन मासानुमास एव दण्डः प्रकल्प्यः । यावद् एक एव भागो ऽवशिष्ट इति । एवं प्रत्यागमने यो दण्डः प्रकल्प्यते तस्याप्य् एषैव प्रकॢप्तिर् अनूद्यते । चण्डालीगमने च दण्डं वक्ष्यति "सहस्रं त्व् अन्त्यजस्त्रियम्" इति ॥ ३.३७२ ॥
 </details>
+
+<details><summary>भारुचिः (En - GPT 6.2 Sol.)</summary>
+
+One who has been caught with a particular woman, if caught again with her after a year has elapsed, should be given twice the fine prescribed. But for one who is caught again before a year, the fine in the first month is twelve times; thus month by month, reducing the portion, the fine is to be fixed until, after a year has elapsed, the fine is doubled. Thus after a year also the fine should be fixed month by month with a reduction of a twelfth of a portion until only one portion remains. Thus the same computation is restated for the fine to be fixed on a return to the offence. And for intercourse with a Caṇḍāla woman he will state the punishment, सहस्रं त्व् अन्त्यजस्त्रियम् (a thousand in the case of a woman of the lowest birth).
+</details>

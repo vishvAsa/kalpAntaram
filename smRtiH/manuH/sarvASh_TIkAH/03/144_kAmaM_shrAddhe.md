@@ -52,6 +52,17 @@ with the Ṛk, the Yajuṣ and the Sāman.’
 "नारिं न मित्रं यं विद्यात्" (म्ध् ३.१३८) इत्य् अरिमित्रयोः सम्प्रतिषिद्धयोर् मित्रवद् अरेर् अपि गुणवतः प्रतिप्रसवो मा भूद् गुणवद्ब्राह्मणाभावे इति तत्प्रतिषेधार्थम् आरभ्यत इति "श्रोत्रियायैव देयानि हव्यकव्यानि" (म्ध् ३.१२८) इत्य् उक्तम् । यतस् तान् विशिनष्टि छन्दोमात्राध्यायिप्रतिषेधार्थम् ।
 </details>
 
+<details><summary>भारुचिः (En - GPT 6.2 Sol.)</summary>
+
+The meaning is “in the absence of a qualified Brāhmaṇa.” The explanatory statement for this is:
+
+द्विषता हि हविर् भुक्तं भवति प्रेत्य निष्फलम् ॥ ३.१४४ ॥
+
+For the oblation eaten by one who hates him becomes fruitless after death.
+
+Both an enemy and a friend have been prohibited by “Whom he knows to be neither an enemy nor a friend” (3.138). So that an exception for a qualified enemy, like that for a friend, should not occur in the absence of a qualified Brāhmaṇa, the rule is undertaken to prohibit it. It has been said “Oblations to gods and ancestors should be given to a śrotriya alone” (3.128). Hence he specifies them in order to exclude one who has studied the metrical text alone:
+</details>
+
 <details><summary>सर्वज्ञानारायणः (मन्वर्थनिबन्धः)</summary>
 
 मित्रंसोपकारं इहैव लाभसंभवात् अकामानुमतोकामं तेनान्यासंभवेपिमित्रस्य कथंचिदनुज्ञोक्ता । अभिरूपमुक्ताभिमत रूपशालिनम् ।

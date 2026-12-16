@@ -112,6 +112,20 @@ land, on seeing the hands of a Brāhmaṇa ignorant of the Veda, decries the giv
 न चायं फलविधिः, फलविधौ हि काम्यदानस्य स्याद् । एवं च यथोक्तार्थसामर्थ्यान् नायं फलविधिः कल्पोपदेशार्थः श्लोकः । अन्यथा हि प्रकरणम् उपरुध्येतेति । अथ वा यथोक्ते दीनानातनिमित्ते अब्राह्मणादिदाने पात्रविशेषात् फलविशेषप्रदर्शनार्थः स्याद् अयं राज्ञां विशेषधर्मः । यत्कारणं न ह्य् अकस्मात् प्रशंसा स्याद् इति ॥ ७.८५ ॥
 </details>
 
+<details><summary>भारुचिः (En - GPT 6.2 Sol.)</summary>
+
+For this reason also he should give to them. From the context of praise of the obligatory gift to qualified Brahmin graduates, this mention of the non-Brahmin and others should be understood as intended to praise the gift to a learned man. How? [The clause about the non-Brahmin and one who calls himself a Brahmin is incomplete.] And it has been stated:
+
+वेदविद्याव्रतस्नाताञ् श्रोत्रियान् गृहम् आगतान् ।  
+पूजयेद् धव्यकव्याभ्यां विपरीतांस् तु वर्जयेत् ॥ इति । ८.६३
+
+“He should honour learned Brahmins who have completed Vedic knowledge and vows and who have come to his house with offerings to the gods and ancestors; but he should avoid those who are the opposite.” [The transcript cites 8.63; the reference appears erroneous.]
+
+Nor is this a prescription of a result, for if it were a prescription of a result it would concern a gift undertaken out of desire for that result. Thus, according to the implication already stated, this verse is not a prescription of a result and a teaching of a procedure. Otherwise the context would be obstructed. Alternatively, with respect to a gift to a non-Brahmin and so on on the stated occasion of the distressed and destitute, this might be a particular duty of kings, intended to show a particular result depending on a particular recipient; for the praise would not be without a cause.
+
+And thus the following verse:
+</details>
+
 <details><summary>मानवार्यभाष्यम्</summary>
 
 पदा०-(तु) और (संप्राप्ताय, अतिथये) स्वयं प्राप्त अतिथि का (विधिपूर्वकं) यथाविधि (आसनोदके) आसन और जल से (सत्कृत्य) सत्कार करके (यथाशक्ति) शक्ति के अनुसार (अन्नं, दद्याद) भोजन देव ॥  

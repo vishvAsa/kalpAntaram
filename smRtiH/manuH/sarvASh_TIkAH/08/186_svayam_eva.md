@@ -63,3 +63,8 @@ the deposit to his next of kin of his own accord, he must not be harassed, eithe
 
 अविदितनिक्षेपं स्वयं प्रयच्छतो नास्त्य् अभियोगः । अथ तूद्भावकः कश्चिद् अत्रार्थं दर्षयेद् (?) अधिकम्, ततः— ॥ ८.१८५ ॥
 </details>
+
+<details><summary>भारुचिः (En - GPT 6.2 Sol.)</summary>
+
+There is no prosecution of one who himself delivers a deposit that was not known [to the heirs]. But if someone raises a claim and shows a greater amount here, then:
+</details>

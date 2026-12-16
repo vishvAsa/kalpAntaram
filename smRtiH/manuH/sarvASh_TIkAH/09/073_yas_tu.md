@@ -40,3 +40,8 @@ See Comparative notes for [Verse 9.72].
 
 छद्मनोपपादिता त्याज्येत्यस्यायम् अनुवादः कारणतस् त्यागे दोशा(?)भावप्रदर्शनार्थम् ॥ ९.७३ ॥
 </details>
+
+<details><summary>भारुचिः (En - GPT 6.2 Sol.)</summary>
+
+This is a restatement of “one given deceitfully is to be abandoned,” for showing the absence of fault in abandonment for a reason.
+</details>

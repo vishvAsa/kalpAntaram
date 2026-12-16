@@ -60,3 +60,8 @@ See Comparative notes for [Verse 11.1-2].
 
 नियमानुवादो ऽयं भोजनविशेषेण । **इतरेभ्यो** ऽतिथिभ्यो **बहिर्वेदि** कृतान्नम् एव देयं नियमतः । तद् इदं पूर्वोक्तम् अतिथ्यन्नदानम् अनूद्यते । दक्षिणास् त्व् एषां न विधिर् न प्रतिषेधः ॥ ११.३ ॥
 </details>
+
+<details><summary>भारुचिः (En - GPT 6.2 Sol.)</summary>
+
+This is a restatement of the restriction with a distinction regarding food. To other guests outside the altar, cooked food alone is necessarily to be given. This is a restatement of the previously stated giving of food to guests. But fees for them are neither enjoined nor forbidden.
+</details>

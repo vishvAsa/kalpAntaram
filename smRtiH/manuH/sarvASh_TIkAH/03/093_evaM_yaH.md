@@ -84,3 +84,8 @@ See Comparative notes for [Verse 3.84].
 
 वैश्वदेवं त्रिभिः श्लोकैर् अविक(वक्र?)विधिप्राप्त्यर्थम् ।
 </details>
+
+<details><summary>भारुचिः (En - GPT 6.2 Sol.)</summary>
+
+[The statement about the Vaiśvadeva and the number of verses is damaged.] The purpose is to establish the procedure without deviation [conjectural reading avakra].
+</details>

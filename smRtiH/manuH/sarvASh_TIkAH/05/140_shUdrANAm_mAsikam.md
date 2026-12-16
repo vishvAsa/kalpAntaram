@@ -71,6 +71,16 @@ sipping water as for their masters; besides the *Śūdra* cooks shall daily have
 इति ।
 </details>
 
+<details><summary>भारुचिः (En - GPT 6.2 Sol.)</summary>
+
+For righteous Śūdras who perform cooked-food sacrifices and the like, because they are dependent upon Brāhmaṇas, shaving is to be performed monthly as for the twice-born. In “the rule of purification is like that of Vaiśyas,” the purity by sipping water belonging to them is included [read ācamanaśaucam in the damaged phrase]. And purification in connection with the dead after half a month. For the other there is purification after a month alone, and with regard to sipping water the present rule is “a woman and a Śūdra, however, once on each occasion” (5.139). As for eating the leavings of the twice-born, this has been explained in detail in the verse न शूद्राय मतिं दद्यान् नोच्छिष्टम्, “one should not give instruction or leavings to a Śūdra” (4.80). Accordingly it has been said in the section on the Śūdra dependent upon a Brāhmaṇa:
+
+यथ यथा हि सद्वृत्तम् आतिष्ठत्य् अनसूयकः ।  
+तथा तथेमं चामुं च लोकं प्राप्नोत्य् अनिन्दितः ॥ १०.१२८ ॥
+
+The more a man free from envy adopts good conduct, the more he attains this world and the other without censure (10.128).
+</details>
+
 <details><summary>सर्वज्ञानारायणः (मन्वर्थनिबन्धः)</summary>
 
 न्यायवर्तिनांस्ववर्णधर्माऽच्युतानांशूद्राणां मासिकंमासिमासिमुण्डनं कार्यम् । भोजनंच द्विजोच्छिष्टं द्विजपाकभाण्डावशिष्टं एवंविधवृत्तवतांशूद्राणांवैश्यवच्छौचकल्पमाशौचादिशुद्धिः तेन पञ्चदशाहान्ते सूतकमृतकशुद्धिः । आचमनंच वैश्यवदेवतंत्र अद्भिः प्राग्थिताभिरित्यादि ग्राह्यम् ।

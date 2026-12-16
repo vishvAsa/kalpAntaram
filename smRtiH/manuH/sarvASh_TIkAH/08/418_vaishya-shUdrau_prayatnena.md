@@ -58,3 +58,8 @@ See Comparative notes for [Verse 8.410].
 
 "वाणिज्यं कारयेद् विश्यम्" इत्य् अस्य श्लोकस्य प्रकरणात् प्रयत्नतः स्वकर्म कारयितव्या [इति] विशेषेणादाव् उक्तस्यायम् उपसंहारार्थः श्लोकः । अथ वा शूद्रो द्वैजातं कर्म कुर्वन् धर्मसंकराज् जगतो महद् भयं विदधाति । वैश्यो ऽपि कृष्यादिष्व् अवर्तमानो ऽन्नादिक्षयात् । तस्माद् इमौ राज्ञा प्रयत्नतः स्वकर्मकारयितव्यौ विशेषेण । न च तयोर् निर्देशाद् ब्राह्मणक्षत्रिययोर् एतद् अनुपदिष्टं भवति । विशेषार्थश् चारम्भो वैश्यशूद्रयोर् विज्ञेयः ॥ ८.४१६ ॥
 </details>
+
+<details><summary>भारुचिः (En - GPT 6.2 Sol.)</summary>
+
+In the context of the verse “he should cause the Vaiśya to engage in trade,” this is a concluding verse to what was stated at the beginning with particular emphasis, that they should be made to perform their own duties diligently. Or, the Śūdra performing the duties of the twice-born brings great fear to the world through the mixture of dharmas. The Vaiśya too, if he does not engage in agriculture and the like, does so through the depletion of food and the like. Therefore the king should especially and diligently cause these two to perform their own occupations. Nor, because these two are expressly mentioned, does this cease to be prescribed for the Brahmin and Kṣatriya. The separate undertaking of the rule for the Vaiśya and Śūdra is to be understood as for the sake of a special purpose.
+</details>

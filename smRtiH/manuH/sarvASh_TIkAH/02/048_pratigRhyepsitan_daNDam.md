@@ -81,6 +81,11 @@ evening.’
 इदं भैक्षकरणम् उपनयनाङ्गं तत्प्रकरणात् भुक्तवतश् चोपनेयत्वान् न वृत्त्यर्थम् । अतः पक्वम् आमं वादायाचार्याय निवेदयेत् यथाविधि । एतद् उक्तं यतस् तद्विधिर् अय्म उच्यते ।
 </details>
 
+<details><summary>भारुचिः (En - GPT 6.2 Sol.)</summary>
+
+This begging of alms is subsidiary to initiation, because that is the context. Since the man who has eaten is to be initiated, it is not for the sake of his livelihood. Hence, having obtained cooked or uncooked food, he should report it to the teacher, according to rule. Since this has been stated, the rule for it is now given.
+</details>
+
 <details><summary>सर्वज्ञानारायणः (मन्वर्थनिबन्धः)</summary>
 
 ईप्सितं उपनयनकालएव नियतत्वेनपरिगृहीतजातीयं मध्ये विजातीयं ग्रहणनिषेधार्थमेतत् उपस्थाय सौरैर्मन्त्रैः परीत्य वेष्टयित्वा त्रयमप्येतद्भिक्षाङ्गंयथाविधिवक्ष्यमाणविधिना ।

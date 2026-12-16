@@ -47,6 +47,11 @@ This verse is quoted in *Vīramitrodaya* (Rājanīti, p. 119).
 उभयतोपदेशो हि विनयाधानादरार्थः ॥ ७.४० ॥
 </details>
 
+<details><summary>भारुचिः (En - GPT 6.2 Sol.)</summary>
+
+The instruction in both ways is for the sake of emphasizing the acquisition of discipline.
+</details>
+
 <details><summary>मानवार्यभाष्यम्</summary>
 
 पदा०-(यासां, शुल्कं) जिन कन्याओं का मूल्य (ज्ञातयः (केवलं, आनृशंस्यं, कुमारीणां) केवल दयापूर्वक कन्याओं का  

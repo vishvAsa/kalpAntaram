@@ -96,6 +96,11 @@ following.\]—‘At the Śrāddha one shall feed the Sāmavedin; at the Vaiśva
 सर्वे एवैते परिसमाप्तवेदाध्ययना नानाप्रकारैः शब्दैर् अभिधीयन्ते । एवं च सति यथा **बह्वृचो वेदपाठगः** एवम् **अध्वर्युः** **शाखान्तर**ग्रहणेन तथैवोच्यते । **छन्दोगं** च **समाप्तिकम्** । त्रिसहस्रविद्यां जानीयाद् यज्ञे ऽपि साध्यात्मविद्यालक्षणविद्ये ते ताः सहस्रवर्त्मना सहस्रेणोपलक्ष्यन्ते सहस्रवर्त्मनः । सामवेदस्य सहस्रस्येमाः साहस्रस् त्रिस्रः सहस्रो विद्या यस्य स त्रिसहस्रविद्यः ।
 </details>
 
+<details><summary>भारुचिः (En - GPT 6.2 Sol.)</summary>
+
+All these are persons whose study of the Veda has been completed, designated by different kinds of words. Thus just as the Bahvṛca has mastered the Vedic recitation, so is the Adhvaryu described by mention of the end of his branch; and likewise the Chandoga by completion. [The following explanation concerns a person called trisahasravidya:] He should be understood as having the threefold knowledge relating to the thousand [branches or paths of the Sāmaveda], including the knowledge relating to sacrifice and the inner self. These are indicated by “the thousand,” with reference to the Sāmaveda of a thousand paths. These three forms of knowledge of the thousand-branched Sāmaveda belong to him, and he is a trisahasravidya. [The transmitted explanation is difficult and appears to presuppose an alternative reading of the verse.]
+</details>
+
 <details><summary>सर्वज्ञानारायणः (मन्वर्थनिबन्धः)</summary>
 
 वेदपारगमेकवेदसंबन्धिपूर्वोक्तशाखाध्यायिनम् । शाखान्तगमित्यस्याप्ययमर्थः । अध्वर्युयजुर्वेदिनं समाप्तिगं शाखापारगं । समाप्तिगमिति क्वचित्पाठः ।

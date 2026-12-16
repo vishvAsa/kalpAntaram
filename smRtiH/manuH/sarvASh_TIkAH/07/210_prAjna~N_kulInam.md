@@ -22,3 +22,8 @@ title = "210 प्राज्ञङ् कुलीनम्"
 
 उपदेशप्रयोजनम्- ईदृशम् अरिं सर्वयत्नैर् विजिगीषुः संदध्यात् । येन सत्य् एवंगुण उच्छेतुं शक्यते, कर्शयितुं पीडयितुं वा । अत एवंविधं शत्रुं प्रयत्नतो मित्रीकुर्यात् ॥ ७.२१० ॥
 </details>
+
+<details><summary>भारुचिः (En - GPT 6.2 Sol.)</summary>
+
+The purpose of the instruction is that the would-be conqueror should make peace with such an enemy with every effort. [The following clause apparently lacks a negative:] for one possessed of such qualities cannot easily be uprooted, weakened or distressed. Hence he should carefully make such an enemy a friend.
+</details>

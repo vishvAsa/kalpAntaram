@@ -80,3 +80,8 @@ See Comparative notes for [Verse 8.253].
 
 नयनविधिः ॥ ८.२५५ ॥
 </details>
+
+<details><summary>भारुचिः (En - GPT 6.2 Sol.)</summary>
+
+The prescription for tracing [the boundary].
+</details>

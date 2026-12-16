@@ -65,3 +65,8 @@ receiving bribes, decide a case unjustly, those who injure the King’s property
 
 अपराधानुरूपतः स्वतन्त्रपीडापेक्षया एषां निग्रहः स्यात् ॥ ९.२७५ ॥
 </details>
+
+<details><summary>भारुचिः (En - GPT 6.2 Sol.)</summary>
+
+Their restraint should be in accordance with the offence, with regard to the injury to his own administration.
+</details>

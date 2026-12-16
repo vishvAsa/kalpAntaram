@@ -54,6 +54,13 @@ See Comparative notes for [Verse 1.94 (Brahmā created the Brāhmaṇas)].
 यतश् चैतद् एवम् अतः ।
 </details>
 
+<details><summary>भारुचिः (En - GPT 6.2 Sol.)</summary>
+
+**Bhāruci's commentary on 1.96–97**
+
+And this praise of the Brāhmaṇa does not have regard to his birth alone. Rather, he undergoes the sacraments; born for the sake of dharma, he is an embodiment of sacramental qualification [the final construction is uncertain].
+</details>
+
 <details><summary>सर्वज्ञानारायणः (मन्वर्थनिबन्धः)</summary>
 
 विद्वांसःकर्मकाण्डदण्डनीत्यादिवेदितारः । कृतबुद्धयः कुशलाः सम्यक्तत्त्वज्ञाः । कर्तारोविदि त्वनुष्ठातारः । ब्रह्मवादिनोब्रह्मकाण्डार्थ तत्त्वविदः । ब्रह्मवेदिनैति क्वचित्पाठः । अत्र च सर्वत्रपूर्वपूर्वविशेषणवतामेवोत्तर उत्तरविशेषणसंबन्धाद्वैशिष्ट्यमन्यथा ब्राह्मणत्वस्याप्युत्तरेष्वननुवृत्त्यापत्तेः ।

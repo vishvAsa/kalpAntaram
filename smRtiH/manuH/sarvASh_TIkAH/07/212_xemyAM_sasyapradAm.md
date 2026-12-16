@@ -54,3 +54,8 @@ This verse is quoted in *Vīramitrodaya* (Rājanīti, p. 412).
 
 यदा तु विजिगीषुर् यद् ईदृशपराभियोगाद् आपद्यात् उदासीनसंश्रयेणारेस् तदा **क्षेम्यां सस्यप्रदाम्** अपि **नित्यं पशुवृद्धिकरीम् अपि परित्यजेन् नृपो भूमिम्** इत्तंभूताम् अपि सतीम्, येन राजधर्मेष्व् एवं स्मर्यते ॥ ७.२१२ ॥
 </details>
+
+<details><summary>भारुचिः (En - GPT 6.2 Sol.)</summary>
+
+But when the would-be conqueror comes to calamity through the attack of an enemy of such a kind, [the clause concerning refuge with the neutral king is corrupt], then the king should abandon even secure land, yielding crops constantly and increasing cattle, although it is of such a nature; for in the duties of kings it is remembered thus:
+</details>

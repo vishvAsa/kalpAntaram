@@ -200,6 +200,11 @@ _इदानीं यादृशं नाम कर्तव्यं तन
 > पुरुषाणां नामोक्त्वेदम् उच्यते ।
 </details>
 
+<details><summary>भारुचिः (En - GPT 6.2 Sol.)</summary>
+
+Maṅgala is dharma; a name having it as its purpose is auspicious. Such should be the name of a Brāhmaṇa. Examples of the form [or name] are Śatāyu, Nandana, Dharma, Deva, Yajña, Satya, Śānti and the like. That of a Kṣatriya should be endowed with strength: Śatruṃtapa, Dviṣantapa, Paraṃtapa, Bhīṣma, Yudhiṣṭhira, Vijaya, Duryodhana and the like. That of a Vaiśya should be connected with wealth: Aśvapati, Dhanapati, Gopati, Paśupati and the like. That of a Śūdra should be something disapproved of: Karmakāra, Śabaraka, Lubdhaka, Dhīvaraka, Niṣāda, Kaivartika and the like. The names of the groups born in inverse order (pratiloma) are likewise inauspicious names.
+</details>
+
 <details><summary>सर्वज्ञानारायणः (मन्वर्थनिबन्धः)</summary>
 
 मङ्गलवन् भद्रमित्यादि राज्ञः क्षत्रस्य बलसमन्वितं उदयवीरैत्यादि धनसंयुक्तं धन करंत्यादि जुगुप्सितं पाण्डुरित्यादि ।

@@ -76,3 +76,8 @@ See Comparative notes for [Verse 10.85].
 
 अत्र च रसप्रधानं द्रव्यं गुऌआदि सामर्थ्याद् रस उच्यते । यथा तगरोशीरचन्दनसमुदायो गन्धप्रधानो गन्धशब्देन । **कृतान्नं** च तण्डुलादि, पक्वम् अपरे । **अश्मानः** सर्वपाशाणाः । **लवणस्या**पाषाणार्थे आरम्भः । न तु सैन्धवार्थः, तस्य पाषाणशब्देन ग्रहणात् । रसपक्षे च लवणस्य नित्यार्थ आरम्भः । **पशवो ये च मानुषाः**- पशवश् च ग्राम्यारण्या मानुषाश् च पशवो ऽपि ॥ १०.८६ ॥
 </details>
+
+<details><summary>भारुचिः (En - GPT 6.2 Sol.)</summary>
+
+Here a substance in which flavour is predominant, molasses and the like, is by implication called flavour, as a collection of tagara, vetiver and sandalwood in which scent is predominant is called scent. Prepared food is rice grains and the like; others say cooked food. Stones are all kinds of stones. The undertaking of the mention of salt is for that which is not a stone, not for rock salt, because that is included by the word stone. And if included under flavour, the undertaking of the mention of salt is for making the rule absolute. “Animals including human beings”: domestic and wild animals, and human beings too are included as animals.
+</details>

@@ -101,6 +101,11 @@ See Comparative notes for [Verse 2.200].
 मा भूद् अस्य चित्तसङ्क्षोभः ।
 </details>
 
+<details><summary>भारुचिः (En - GPT 6.2 Sol.)</summary>
+
+It is listening to disparagement of the teacher that was prohibited. Here another act, doing it oneself, is indicated by the meaning of the words “Through disparagement one becomes an ass.” How is this stated? To sustain the subject under consideration, it should be explained by supplying a word: “Through disparagement that is heard one becomes an ass,” and so on, on the basis of the contextual meaning. Alternatively, the statement about hearing disparagement and the like of the teacher is to be explained as including performance of these acts [the source is corrupt]. How, then, is this condemnation uttered concerning improper use and envy, which have not previously been prohibited? Just as praise does not occur without a cause, and from praise an injunction is inferred, both in ordinary life and in śāstra, so condemnation does not occur without a cause. Here also a prohibition is to be inferred from the condemnation. Or the mention of improper use and envy [with regard to other persons] is for the sake of an illustration: just as one engaging in improper use and envy is born among animals, so he who disparages and censures his teacher obtains the birth of an ass [and so forth]. Thus this is another explanatory statement concerning fruit. If it is not contrary to the other two [scriptural grounds; reading uncertain], it is to be understood as an injunction specifying the fruit. And further:
+</details>
+
 <details><summary>सर्वज्ञानारायणः (मन्वर्थनिबन्धः)</summary>
 
 परिवादोवास्तबदोषोक्तिः । निन्दा त्व सदोषोक्तिः ।  

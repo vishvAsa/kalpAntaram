@@ -62,3 +62,8 @@ See Comparative notes for [Verse 8.354].
 
 संव्यवहारार्थं प्रकाशसंभाषणम् अनाशङ्क्यमानस्याभ्यनुज्ञाते (?) ॥ ८.३५४ ॥
 </details>
+
+<details><summary>भारुचिः (En - GPT 6.2 Sol.)</summary>
+
+Public conversation for the purpose of a transaction is permitted for one who is not suspected. [Reading slightly uncertain.]
+</details>

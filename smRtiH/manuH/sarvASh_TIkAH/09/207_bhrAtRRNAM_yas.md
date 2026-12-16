@@ -65,3 +65,8 @@ See Comparative notes for [Verse 9.204].
 
 अददताम् अपि तु नैव विरोधो ऽस्ति ॥ ९.२०७ ॥
 </details>
+
+<details><summary>भारुचिः (En - GPT 6.2 Sol.)</summary>
+
+Yet there is no conflict even for those who do not give.
+</details>

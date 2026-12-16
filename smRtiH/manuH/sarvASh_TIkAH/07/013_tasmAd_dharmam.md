@@ -86,3 +86,8 @@ See Comparative notes for [Verse 7.3](http://www.wisdomlib.org/hinduism/book/man
 लौकिक-धर्मापेक्षया वेद-विज्ञेयं शास्त्रम् ।  
 समाप्ता राजोत्पत्तिः ॥ ७.१३ ॥
 </details>
+
+<details><summary>भारुचिः (En - GPT 6.2 Sol.)</summary>
+
+For the king is not the cause of the observance of the dharmas of varṇa and stage of life, because dharma and adharma are defined by the treatise. Otherwise there would be lack of determination; and the treatise must be what effects determination. Accordingly that has been said many times, and contradiction of that is improper. Hence from the context this is to be understood as directed toward praise of the king. The rule is to be understood in relation to worldly dharma. The account of the origin of the king is concluded.
+</details>

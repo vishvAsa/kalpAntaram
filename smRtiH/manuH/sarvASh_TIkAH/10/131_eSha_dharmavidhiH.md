@@ -64,3 +64,12 @@ End of Discourse X.
 
 **इति भारुचिकृते दषमो ऽध्यायः ।**
 </details>
+
+<details><summary>भारुचिः (En - GPT 6.2 Sol.)</summary>
+
+The first half of the verse here is for concluding all the dharmas and the latter for accomplishing the introduction of expiation.
+
+इति भारुचिकृते दशमो ऽध्यायः
+
+Thus ends the tenth chapter composed by Bhāruci. [Colophon spelling normalized.]
+</details>

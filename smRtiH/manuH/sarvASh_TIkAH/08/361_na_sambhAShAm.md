@@ -62,3 +62,8 @@ player,—if these enter the residence of women, after being forbidden, they sha
 
 परस्त्रिया सह संभाषणं शास्त्रेण प्रतिषिद्धम् । व्यतिक्रमे दण्डम् अर्हति ॥ ८.३६० ॥
 </details>
+
+<details><summary>भारुचिः (En - GPT 6.2 Sol.)</summary>
+
+Conversation with another's wife is prohibited by the śāstra. On transgressing, he deserves punishment.
+</details>

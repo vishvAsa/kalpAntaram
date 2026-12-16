@@ -94,6 +94,11 @@ tanks and wells, milk in the cow-pen,—these may he accepted even from one whos
 अजीवतः प्रतिग्रहो येभ्यो ऽसत्कारिभ्यः शूद्रश् (?) चेष्यते तेभ्य एवम् **एधोदकादीन्य्** अनापद्य् अप्य् अभ्यनुज्ञायान्त अनापत्प्रकरणोपदेशसामर्थ्याद् अस्य कृतान्नस्य चाभ्युद्यतस्य नियमाद् **एधोदकानि** याचित्वा विप्रतिगृह्णीयाद् इत्य् एतद् अर्थाद् आपद्यते । अन्यथा ह्य् अन्नसम्बन्धो ऽभ्युदितशब्दः प्रयोजनाभावाद् अवक्तव्यः स्यात् । दण्डœउपिकया चैधोदकादीनाम् अयाचितोपपन्नानाम् अप्रणोदः (?) सिद्धः । अयाचितलाभस्य लघुतरसामर्थात् । अथ वायम् **अभ्युद्यत**शब्दः सर्वेषाम् एवैधोदकादीनां विशेषणमात्रः स्यात् । ततो ऽयम् अयाचितलाभः सर्वद्रव्यविषय एव, नान्नमात्रस्य । तथा च गौतमः प्रशस्तं द्विजातिभ्यः प्रतिग्रहम् उक्त्वा "एधोदकादीन्य् अप्राणोद्यानि सर्वेभ्यः" (ग्ध् १७.२–३) इत्य् आह । अस्यार्थवादः ।
 </details>
 
+<details><summary>भारुचिः (En - GPT 6.2 Sol.)</summary>
+
+From those unrighteous persons, including a Śūdra, from whom acceptance of gifts is permitted for one who cannot subsist, fuel, water and the rest are thus permitted even in the absence of distress, because of the force of teaching this in the section concerning absence of distress. And because cooked food is restricted by the qualification of being offered, it follows by implication that fuel, water and the rest may be accepted even after asking. Otherwise the word “offered,” connected with food, would have no purpose and would not have to be stated. By the principle of the stick and the cakes, the non-rejection of fuel, water and the rest when obtained without asking is established, because of the lesser gravity of obtaining what is unsolicited. Alternatively the word “offered” may qualify all of the objects, fuel, water and the rest. Then obtaining what is unsolicited concerns all the objects, not food alone. Accordingly Gautama, having spoken of proper gifts from twice-born men, says एधोदकादीन्य् अप्राणोद्यानि सर्वेभ्यः, “fuel, water and the rest are not to be rejected, from anyone” (17.2–3). The following is an explanatory statement concerning this.
+</details>
+
 <details><summary>सर्वज्ञानारायणः (मन्वर्थनिबन्धः)</summary>
 
 अत्राभयदक्षिणाव्यतिरिक्तेष्वभ्युद्यतमिति सर्वत्र संबध्यते । अभ्युद्यतमभ्यर्थ्य दत्तम् । सर्वतोप्रतिग्राह्यवित्तादपि प्रतिगृह्णीयात् प्रतिग्रहीतृवृत्तौ नतु तन्निवृत्तोपि याचित्वा ग्रहणेतु दोषः । अभयरूपांदक्षिणाम् ।

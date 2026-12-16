@@ -65,6 +65,11 @@ food-begging to any single house.’
 सायं भोजनस्य प्रतिषेधः, गार्हस्थ्ये द्विभोजनस्य प्राप्तस्य ॥ ६.५५ ॥
 </details>
 
+<details><summary>भारुचिः (En - GPT 6.2 Sol.)</summary>
+
+This prohibits the evening meal, since two meals would otherwise be applicable from the rules of household life.
+</details>
+
 <details><summary>सर्वज्ञानारायणः (मन्वर्थनिबन्धः)</summary>
 
 विस्तरे विस्तारे भिक्षाबहुत्वे न मसज्येतैककालं चरन्नपि । प्रसक्तिनिषेधादैवाद्विप्राप्तौ दोषाभावः । विषयेषु रूयादिषु आकाङ्क्षाया अवकाशलाभेन प्रसारात् ।

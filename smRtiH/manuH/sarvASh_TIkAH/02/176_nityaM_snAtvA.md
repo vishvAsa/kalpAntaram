@@ -146,6 +146,11 @@ self under control, he shall avoid sleeping and sitting on the couch, and the cl
 **नित्य**ग्रहणम् आदरानुवादार्थं जातिधर्मार्थं वा । क्रमार्थं च **समिदाधानस्य** ग्रहणं नापूर्वविध्यर्थम् । नियमास् तु –
 </details>
 
+<details><summary>भारुचिः (En - GPT 6.2 Sol.)</summary>
+
+The mention of “daily” is to restate the rule with emphasis, or to establish it as a duty of the jāti. The mention of putting fuel on the fire is for the sake of the order of performance, not to prescribe a new act. Now the restraints are:
+</details>
+
 <details><summary>सर्वज्ञानारायणः (मन्वर्थनिबन्धः)</summary>
 
 अवगाहनेन स्नात्वा मार्जनादिना वा शुचिर्भूत्वा । आदिश्रीनोदकं कुर्यादिति तु प्रेततर्पणपरम् । देवतानामर्चनं पुष्पाद्यैः ।

@@ -60,6 +60,11 @@ This verse is quoted in *Aparārka* (p. 58), which explains ‘*vrateṣu*’ as
 एवं च व्रतादेशने पूर्वेषाम् उत्सर्गं कृत्वा तान्य् अस्या [१ अक्ष् उन्च्लेअर्]पादेयानि । न तु तान्य् एव धार्याणि । प्रतिपत्तिनियमश् च तेषां कृत एव – शास्त्रमेखला अजिनं दण्डम् इत्येवमादि च । प्रकरणाच् च **[९२]** ब्रह्मचारिण इदम् अन्यद् उच्यते यमनियमोपदेशन्यायार्थम् ।
 </details>
 
+<details><summary>भारुचिः (En - GPT 6.2 Sol.)</summary>
+
+Thus at the instruction in the vows, having discarded the former articles, he should take up those [appropriate to him], not continue to wear those very same articles. The rule for taking them up has already been given, beginning with the girdle, hide and staff prescribed by śāstra. From the context another matter is stated concerning the brahmacārin, in order to teach restraints and observances.
+</details>
+
 <details><summary>नन्दनः (नन्दिनी)</summary>
 
 अथ कानिचिद्व्रतानि व्रतप्रसङ्गादाह यद्यस्येति । यस्य ब्राह्मणस्य क्षत्रियस्य वैश्यस्य वा यच्चर्मकाष्णरौरवबास्तादि । एतेनयतसूत्रमित्यादिव्याख्यातम् । पुराणानि चर्मादीनि समुत्सृज्यान्यानि नवानि चर्मादीनि व्रतेषु धार्याणीत्यर्थः ।

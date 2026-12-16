@@ -55,3 +55,8 @@ See Comparative notes for [Verse 12.32].
 
 गुणाना[म् एव] ।
 </details>
+
+<details><summary>भारुचिः (En - GPT 6.2 Sol.)</summary>
+
+Of the qualities themselves.
+</details>

@@ -51,3 +51,8 @@ See Comparative notes for [Verse 9.149].
 
 धर्म्यवचनाद् अत्र सर्वेषु यथोक्तकारिष्व् अयं विभागः । सो ऽयम् उच्यते ॥ ९.१५२ ॥
 </details>
+
+<details><summary>भारुचिः (En - GPT 6.2 Sol.)</summary>
+
+Because of the expression “lawful,” this division here applies when all act as stated. It is stated as follows.
+</details>

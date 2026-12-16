@@ -72,3 +72,8 @@ evidence.’
 
 न केवलं धर्मानुत्पत्त्या स्वर्गाद् धीयत इत्य् उक्तम् । अयं च पूर्वश्लोकशेष एवार्थवादः, तथा च संबन्धेन दर्शित एवायम् अर्थः । यतश् च दर्शनश्रवणाभ्यां साक्षित्वसिद्धिः, न निबन्धात् ॥ ८.७५ ॥
 </details>
+
+<details><summary>भारुचिः (En - GPT 6.2 Sol.)</summary>
+
+It is stated not only that he falls away from heaven through the non-arising of dharma. This is explanatory praise supplementary to the previous verse; thus this very meaning has been shown by its connection. And because the status of a witness is established by seeing and hearing, not by appointment:
+</details>

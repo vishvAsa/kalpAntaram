@@ -54,6 +54,11 @@ jāyate*’ for ‘*kālasūtramavākśirāḥ*.’\]
 विशेषप्रतिषेधो ऽयम् ।
 </details>
 
+<details><summary>भारुचिः (En - GPT 6.2 Sol.)</summary>
+
+This is a particular prohibition.
+</details>
+
 <details><summary>सर्वज्ञानारायणः (मन्वर्थनिबन्धः)</summary>
 
 श्राद्धंभुक्तेत्यादिश्लोकद्वयं सर्व श्राद्धसङ्गतेर्निषेधविधिः । उच्छिष्टं पात्रस्थम् ।

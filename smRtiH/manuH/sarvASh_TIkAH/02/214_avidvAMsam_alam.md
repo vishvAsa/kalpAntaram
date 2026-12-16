@@ -62,6 +62,11 @@ See Comparative notes for [Verse 2.213].
 एतस्मात् कारणात् –
 </details>
 
+<details><summary>भारुचिः (En - GPT 6.2 Sol.)</summary>
+
+For this reason:
+</details>
+
 <details><summary>सर्वज्ञानारायणः (मन्वर्थनिबन्धः)</summary>
 
 अलंसमर्थाः । उत्पथनयने तु अविद्वांसंविद्वांसंतु कामक्रोधवशानुगमेव नान्यम् ।

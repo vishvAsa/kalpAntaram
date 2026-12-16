@@ -76,3 +76,8 @@ punishment ordained for the judge who takes bribes.’
 
 धनोष्मणा कस्यचिद् व्यवहारतः साहाय्यं कुर्वन्ति । ते निःस्वाः कार्याः । अथ वा अधिकृताः सन्तो धनं गृहीत्वा ये ऽन्यथा कार्याणि कुर्युः ते निःस्वाः कार्या इति ॥ ९.२३१ ॥
 </details>
+
+<details><summary>भारुचिः (En - GPT 6.2 Sol.)</summary>
+
+Through the heat of wealth they render assistance to someone in a legal transaction. They are to be rendered destitute. Or those holding office who, having taken wealth, conduct affairs otherwise than they should, are to be rendered destitute.
+</details>

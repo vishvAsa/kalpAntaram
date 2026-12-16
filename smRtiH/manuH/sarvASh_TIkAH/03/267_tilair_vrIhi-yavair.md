@@ -55,6 +55,11 @@ See Comparative notes for [Verse 3.266].
 यावत् किञ्चिद् अप्रतिषिद्धम् आद्यं तत्सर्वं श्रवणात्, ज्ञापकात् गृह्यते ।
 </details>
 
+<details><summary>भारुचिः (En - GPT 6.2 Sol.)</summary>
+
+Whatever edible substance is not prohibited is all included, by the indication furnished by the wording.
+</details>
+
 <details><summary>सर्वज्ञानारायणः (मन्वर्थनिबन्धः)</summary>
 
 मूलफलेन स्मृत्यन्तरे श्राद्धीयत्वेनोक्तेन ।

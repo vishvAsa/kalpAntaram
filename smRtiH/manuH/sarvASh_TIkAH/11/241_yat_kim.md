@@ -50,3 +50,8 @@ See Comparative notes for [Verse 11.234].
 
 यतश् च,
 </details>
+
+<details><summary>भारुचिः (En - GPT 6.2 Sol.)</summary>
+
+And because:
+</details>

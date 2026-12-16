@@ -83,6 +83,11 @@ shall protect his property.’
 रिक्थ] इति नित्यं धनम्, समासार्थः । एवं च सत्य् अमातृपितृको ऽयम् अनाथः सामर्थ्याद् विज्ञायते । यतस् तद्धनं तावद् राज्ञा रक्ष्यमाणं तिष्ठेत् यावद् अयं **समावृत्तः** । समावृत्तिस् त्व् अस्य संव्यवहारक्षमत्वोपलक्षणार्थः । एवं च सति समावृत्तम् अपि शिशुं सन्तं न प्रतिपादयेद् असमर्थम् अववित्तसं[व्यवहारे । यावद् वातीतशैशवः], असमावृत्तो ऽपि । सामर्थ्यापेक्षत्वात् प्रतिपादयेद् इत्य् उक्तम् । अनाथवित्तसंरक्षणोपदेशप्रकरणाद् इदम् अन्यम् उच्यते तद्रूपम् ॥ ८.२७ ॥
 </details>
 
+<details><summary>भारुचिः (En - GPT 6.2 Sol.)</summary>
+
+Riktha means property; this is the meaning of the compound. Thus it is understood by implication that he is without father and mother, unprotected. Therefore his property should remain under the protection of the king until he has completed his studentship. The completion of studentship indicates his capacity to conduct transactions. Consequently, even if he has completed his studentship, if he is still a child and incapable of dealing with property, the king should not hand it over. “Or until he has passed beyond childhood”: even one who has not completed his studentship should be given his property if capable, because capacity is what is relevant. In the context of the instruction on protecting the property of the unprotected, the following other matter of the same kind is stated:
+</details>
+
 <details><summary>मानवार्यभाष्यम्</summary>
 
 पदा०-( आसनाशनशय्याभिः, अद्भिः, मूलफलेन, वा, न, अस्य, कश्चित्, अपि, देहे, शक्तितः, अनर्चितः, अतिथिः ) आसन, भोजन, शय्या, जल और फलमूल इनेस (शक्तितः) यथाशक्ति (अनर्चितः, कश्चित्, अतिथिः) नहीं पूजा हुआ कोई अतिथि (अस्य, गेहे, न, वसेत्) गृहस्थी के घर में न रहना चाहिये अर्थात उक्त पदार्थों से गृहस्थ अतिथि का अवश्य सत्कार करे ॥  

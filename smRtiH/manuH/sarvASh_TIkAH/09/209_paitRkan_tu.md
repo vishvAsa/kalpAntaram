@@ -131,3 +131,8 @@ father through his own effort,—all that the father cannot he forced to share w
 
 पितामहधनस्येतरे ऽपीशत इत्य् अनया शङ्कया प्रतिषेधः । अनेन च दर्शनेन सत्यां विभागप्रतिपत्तौ वित्तं सर्वं विभजनीयम् । पित्रा पुत्रविभागस्यैतद् दर्शनम् । जीवपितृकाणाम् अस्ति विभाग इत्य् एतद् दर्शयति ॥ ९.२०९ ॥
 </details>
+
+<details><summary>भारुचिः (En - GPT 6.2 Sol.)</summary>
+
+This prohibition is on account of the apprehension that the others too are masters of the grandfather's wealth. And by this indication, when the decision to divide has been made, all the wealth must be divided. This is an indication of division of the sons by the father. It shows that there is partition among those whose father lives.
+</details>

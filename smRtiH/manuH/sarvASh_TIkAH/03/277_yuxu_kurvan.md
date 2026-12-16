@@ -71,6 +71,11 @@ suitable substances, place and Brāhmaṇas.’
 कृष्णदशमीप्रभृतिषु युक्षु नक्षत्रेषु चाहुः । अर्चन् (?) प्रजाम् अवाप्नोतीत्य् अभिप्रेतम् । काम्यो ऽयं विधिः । अथ वा स्तुत्यर्थत्वाद् एतयोर् अभ्युदयविशेषार्थ आरम्भः । केचित् त्व् एतस्माच् छ्राधात् कृष्णपक्षप्रभृतियुगायुग्मोपदेशं दिनर्क्षयोश् च नयन्ति काम्यम् । तद् अयुक्तम् । दशम्यादाव् इत्य् अधिकृतत्वात् । इत्य् अनुपदृष्टार्थम् इदम् । श्राद्धाङ्गम् अधुनोच्यते ।
 </details>
 
+<details><summary>भारुचिः (En - GPT 6.2 Sol.)</summary>
+
+The even-numbered days and constellations beginning with the tenth day of the dark fortnight are meant. The intended sense is that by worshipping [on the odd days] he obtains offspring. This is an injunction concerning an optional rite for a desired result. Or, since these two statements are intended as praise, the instruction serves for a distinction in merit. Some, however, infer from this śrāddha rule that the teaching concerning the even and odd days and constellations beginning with the dark fortnight is itself optional and motivated by desire. That is not correct, because the days beginning with the tenth are the subject under discussion. This is stated regarding what was not previously taught. Now an auxiliary of the śrāddha is stated.
+</details>
+
 <details><summary>सर्वज्ञानारायणः (मन्वर्थनिबन्धः)</summary>
 
 युक्षु युग्मेषु दिनेषु तिथिषु द्वितीयाचतुर्थ्यादिषु ऋक्षेषु युग्मरोहिण्यार्यादिषु अयुक्षु प्रतिपदादिषु कृत्तिकादिषुच ।

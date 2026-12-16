@@ -74,6 +74,11 @@ treated as the plaintiff whose hurt or complaint is more serious,—and not nece
 राष्ट्रसंप्रसादकोपाव् **अर्थानर्थौ** राज्यतन्त्रानुकूलप्रतिकूलौ, परत्र च **धर्माधर्मौ** दृष्टानपेक्षौ संपश्येत्, कार्यदर्शनम् आचरेत् । यद् वा अर्थानर्थौ वैरानुबन्धेतरनिमित्तौ **बुद्ध्वेति** । संनिपाते च व्यवहाराणां वर्णक्रमेणाश्रयेत् । **पश्येत् कार्याणि कार्यिणाम्** इत्य् उक्तम्- तत् पुनर् व्यवहारदर्शनम् अनुमानतो विशेषेण, यतस् तदर्थम् अभिधीयते —
 </details>
 
+<details><summary>भारुचिः (En - GPT 6.2 Sol.)</summary>
+
+Benefit and harm are the contentment and discontent of the kingdom, favourable and unfavourable to the administration of the kingdom. He should also consider dharma and adharma in the other world independently of visible results, and conduct the examination of cases. Alternatively, he should discern benefit and harm as the causes of continued hostility and its opposite. When several lawsuits come together, he should resort to the order of the varṇas. It has been said that he should examine the cases of litigants; now the particular manner of examination through inference is stated for that purpose:
+</details>
+
 <details><summary>मानवार्यभाष्यम्</summary>
 
 पदा०-(एके, प्राणे, वाचं) कोई एक प्राण में वाणी (ज देखते हैं ॥  

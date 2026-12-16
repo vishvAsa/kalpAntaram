@@ -84,3 +84,8 @@ or uterine brothers, have come to a division with their father, brothers born af
 
 ये ऽन्योन्योपार्जितधनाः पित्रा स्नेहेन गुणापेक्षया वा तेषां विषमो विभागो न कर्तव्यः । इदं च दर्शनं पितुर् अभिप्राये न सति । अपि तु पित्रभिप्रायेण विभागे वैकल्पिकं ग्रहणं तदभिप्रायेण स्यात्, नान्यथा ॥ ९.२१६ ॥
 </details>
+
+<details><summary>भारुचिः (En - GPT 6.2 Sol.)</summary>
+
+Of those whose wealth is mutually acquired, unequal division is not to be made by the father out of affection or in consideration of qualities. And this is an indication concerning the absence of the father's wish. But in a division according to the father's wish, the alternative taking would be in accordance with his wish, not otherwise. [The connection of the last sentence with the second verse is not entirely clear.]
+</details>

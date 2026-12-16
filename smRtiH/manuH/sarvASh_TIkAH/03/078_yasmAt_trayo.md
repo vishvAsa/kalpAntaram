@@ -89,6 +89,11 @@ the others being unproductive.’
 अधिकृतकर्मानुष्ठानस्तुतिप्रकरणसामर्थाद् वेदितव्या यतश् चैतद् एव महाप्रयोजनो गृहस्थाश्रमः सर्वलोकानुग्राहितया । अतः –
 </details>
 
+<details><summary>भारुचिः (En - GPT 6.2 Sol.)</summary>
+
+It should be understood from the force of the context, which is praise of performance of the acts for which one is eligible. And because this householder's āśrama has so great a purpose by benefiting the entire world, therefore:
+</details>
+
 <details><summary>सर्वज्ञानारायणः (मन्वर्थनिबन्धः)</summary>
 
 एतदेव व्युत्पादयति यस्मादिति । गृहस्थस्यैवाध्यापनाधिकारात्त्रयोप्यज्ञानेन । वनस्थस्यापि भिक्षाभ्रमणोपदेशात् । त्रयोप्यन्नेनच धार्यन्तैत्यर्थः । ज्येष्ठोगुरुतया पोषकतयाच ।

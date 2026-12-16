@@ -81,6 +81,11 @@ carefully offer into vessels, such as may be available; but specially in those o
 उपन्यासार्थः श्लोकः ।
 </details>
 
+<details><summary>भारुचिः (En - GPT 6.2 Sol.)</summary>
+
+This verse introduces the following topic.
+</details>
+
 <details><summary>सर्वज्ञानारायणः (मन्वर्थनिबन्धः)</summary>
 
 अक्रोधनाइत्यादिना यादशाःपितरस्तादृशैर्ब्राह्मणैर्दात्रा च भवितव्यमिति दर्शितम् । पूर्वदेवताः देवताभ्योपि पूर्वभूताः ।

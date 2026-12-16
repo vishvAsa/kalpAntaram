@@ -94,6 +94,11 @@ approached a river, he suspends his breath sixteen times and takes only one meal
 ब्रह्महत्यायाम् अभिधाय, रहस्यं सुरापस्येदानीम् आह ॥ ११.२४५ ॥
 </details>
 
+<details><summary>भारुचिः (En - GPT 6.2 Sol.)</summary>
+
+Having stated the secret expiation for killing a Brāhmaṇa, he now states that for drinking liquor.
+</details>
+
 <details><summary>गोविन्दराजः</summary>
 
 **सव्याहृतिका** इति ।  

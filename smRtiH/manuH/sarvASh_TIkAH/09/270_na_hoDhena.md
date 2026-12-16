@@ -44,3 +44,8 @@ seized, the King should examine, when they have been arrested on suspicion; thei
 
 होढो [लोप्त्रम् । सह] तेन ग्रस्तः स्यात्, नान्यथा । यदि तावल् लोप्त्रं दर्शनविचार्यमानं प्रमाणतः शुद्धं भवति । एवम् उपकरणं विवरसाधनादि विज्ञेयम् ॥ ९.२७० ॥
 </details>
+
+<details><summary>भारुचिः (En - GPT 6.2 Sol.)</summary>
+
+Hoḍha is the stolen article; he should have been caught with it, not otherwise. Provided that, when the stolen article is examined on its being shown, it is established by evidence. Likewise implements are to be understood as the means of making an opening and the like.
+</details>

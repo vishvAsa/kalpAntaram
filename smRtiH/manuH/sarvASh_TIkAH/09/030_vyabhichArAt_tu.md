@@ -64,3 +64,8 @@ reside after death in the same regions with their husbands; those that are unfai
 
 यस्मात् तस्माद् आभिः भर्तृपारतन्त्र्यं न मोक्तव्यम् ॥ ९.२९–३० ॥
 </details>
+
+<details><summary>भारुचिः (En - GPT 6.2 Sol.)</summary>
+
+Therefore these women should not abandon dependence on their husbands.
+</details>

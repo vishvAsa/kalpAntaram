@@ -55,3 +55,8 @@ implements at the time of cultivation, 108 *Paṇas*.’
 
 **सीताद्रव्याणि** कलयुग, प्रतोदादीनि । **शस्त्राणि** फलदात्रादीनि तत्साहचर्यात् । **औषधं** तद्गतं लशुनादि । अथ वा [ओ]षधयो सामान्येन ग्रहणं युक्तम्, समानत्वाद् अपराधस्य । **कालम् आसाद्य कार्यं** च तेषां **दण्डं राजा** यथेष्टं कुर्यात् । तद् अपराधनिवृत्तिहेतुम् अन्येषाम् अपि ॥ ९.२९३ ॥
 </details>
+
+<details><summary>भारुचिः (En - GPT 6.2 Sol.)</summary>
+
+Agricultural property means the plough, yoke, goad and the like. Implements mean sickles for fruit and the like, because of their association. Medicine means such as garlic connected with it. Or inclusion of plants generally is appropriate, owing to the common character of the offence. Having regard to time and purpose, the king should impose such punishment upon them as he sees fit. That should be a cause of preventing that offence also in others.
+</details>

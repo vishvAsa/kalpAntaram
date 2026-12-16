@@ -94,6 +94,11 @@ See Comparative notes for [Verse 11.176].
 ऋज्वर्थः श्लोकः । एतावांस् तु विशेषः । यत् पुंसः स्त्रीसंपर्के तद् एव तस्या अपि स्त्रियाः पुरुषसंपर्के । तद् यथा यच् छूद्रस्य ब्राह्मणीगमने, तद् एव ब्राह्मण्या अपि शूद्रसंपर्के । एवं सर्वसंपर्के व्याख्येयम् ॥ ११.१७५–१७६ ॥
 </details>
 
+<details><summary>भारुचिः (En - GPT 6.2 Sol.)</summary>
+
+The verse has a straightforward meaning. But there is this distinction: that which applies to a man in contact with a woman applies likewise to her as a woman in contact with a man. For example, what applies to a Śūdra in approaching a Brahmin woman applies also to a Brahmin woman in contact with a Śūdra. It is to be explained thus in all cases of contact.
+</details>
+
 <details><summary>मानवार्यभाष्यम्</summary>
 
 पदा०-(यः) जो (प्रकृतीनां, अरिबलस्य, च, निग्रहं, कुर्याव) प्रकृति=मन्त्री आदिकों का और अपने शत्रुओं के बल का निग्रह करे (तं) उसको (सर्वयत्नैः) सम्पूर्ण यत्नों से (यथा, गुरुं, नित्यं, उपसेवेत) गुरु के समान सेवन करे अर्थात् निर्बल राजा उसका गुरुत्व सत्कार करे ॥

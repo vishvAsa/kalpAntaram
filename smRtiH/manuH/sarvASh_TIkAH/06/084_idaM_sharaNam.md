@@ -64,6 +64,11 @@ For all these the Veda is the only ‘*refuge*’, and there is no other path. S
 आनन्तर्याद् ब्रह्मणो जपकर्मेदम् उच्यते यथा सांख्येन । अथ वा परिव्रज्याप्रशंसेयम्, तदुपसंहारदर्शनात् चातुराश्रमिधर्मक्रमेण शास्त्रस्यानुपसंहारात् तस्य । तथा च शास्त्रोपसंहारशास्त्रस्तुतिर् वक्ष्यते ॥ ६.८४ ॥
 </details>
 
+<details><summary>भारुचिः (En - GPT 6.2 Sol.)</summary>
+
+Because of its immediate proximity, the act of reciting the Veda is meant here, as [declared] by the Sāṃkhya [reading uncertain]. Or this is praise of renunciation, since its conclusion is seen, because the conclusion of the treatise in the order of the duties of the four stages has not yet been made. Accordingly he will state praise of the treatise at the conclusion of the treatise.
+</details>
+
 <details><summary>सर्वज्ञानारायणः (मन्वर्थनिबन्धः)</summary>
 
 ब्रह्मशरणं रक्षकं । अज्ञानां ध्यानाएचितज्ञानशून्यानां । विजानतां तादृग्ज्ञानवतां । आनन्त्यं मोक्षम् ।

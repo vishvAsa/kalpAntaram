@@ -82,6 +82,11 @@ Teacher,—be he a child or of the same age as oneself,—as towards the Guru.�
 न च जन्मतः (?) पिता । किं तर्हि । ब्रह्मदः पितेत्य् अस्मिन्न् अर्थे पुराकृतिर् उदाह्रियते ।
 </details>
 
+<details><summary>भारुचिः (En - GPT 6.2 Sol.)</summary>
+
+A father is not [merely] one who begets. Rather, the following ancient account is cited to establish that one who gives Brahman is a father.
+</details>
+
 <details><summary>सर्वज्ञानारायणः (मन्वर्थनिबन्धः)</summary>
 
 ब्रह्म वेदस्तस्याध्ययनेन यस्तद्विशिष्टस्वरूपलाभः सब्राह्मंजन्म तस्य यःकर्ता । न त्वेते नोपनेतृत्वमिष्टं बालोपीत्यनेन विरोधात् कथायामध्यापयामासेत्यभिधानाच्च । योवास्वधर्मशासिता बालोल्पवयाः । वृद्धस्याधिकवयसः ।

@@ -71,3 +71,8 @@ sacred law, have been committed, the King, after having reflected upon the matte
 
 **यस्येति** । यस्य राज्ञो राष्ट्रे चौरपारदारिकवाक्पारुष्यकृद्दण्डपारुष्याग्निदाहादिसाहसकारिणः न सन्ति स राजा स्वर्गं व्रजेत् ॥ ८.३८६ ॥
 </details>
+
+<details><summary>भारुचिः (En - GPT 6.2 Sol.)</summary>
+
+And since this is so—
+</details>

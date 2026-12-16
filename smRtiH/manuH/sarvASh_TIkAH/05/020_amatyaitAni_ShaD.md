@@ -70,6 +70,11 @@ eating mushrooms, one should perform the *Sāntapana*; on eating substances cook
 मतिपूर्वभक्षणं पातकं सुरापानप्रायश्चित्तं तत् सामान्याद् वक्ष्यति – "गर्हितान्नादयोर् जग्धिः सुरापानसमानि षट्" (म्ध् ११.५७) इति । भोज्यान्नं शूद्राद् भुञ्जतश् च ब्राह्मणस्याविज्ञातसंसर्गदोषशुद्ध्यर्थम् इदम् आह –
 </details>
 
+<details><summary>भारुचिः (En - GPT 6.2 Sol.)</summary>
+
+Eating knowingly is a sin causing a fall, for which the expiation applicable to drinking liquor will be stated on the basis of its similarity thereto: गर्हितान्नादयोर् जग्धिः सुरापानसमानि षट्, “consumption of condemned food and the other [offences]: six are equivalent to drinking liquor” (11.57; quotation damaged). For cleansing the Brāhmaṇa eating otherwise edible food from a Śūdra of the fault of an unknown association, he states the following.
+</details>
+
 <details><summary>सर्वज्ञानारायणः (मन्वर्थनिबन्धः)</summary>
 
 जग्ध्वा एकैकं प्रत्येकमेव स्मृत्यन्तरे निषेधात् । पतेत् द्विजातिकर्मभ्योहानिः पतनमितिगौतमोक्तपातित्यवान्भवति । तेन प्रायश्चित्तचरणात्प्राक् संध्यादावनधिकारौक्तः । एवंयत्रयत्रान्यदोषे पातोक्तिस्तत्र द्रष्टव्यम् ।

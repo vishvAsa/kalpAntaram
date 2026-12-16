@@ -89,3 +89,8 @@ water, it is one *māṣa*; it is to be one and a half times these in the case o
 
 रिक्तं **यानं** रथादि पणं दद्यात् । पुरुषवाह्यो भारो ऽर्धपणम् । प्रकृतस्य पणस्य **पादं पशुश् च** रिक्तका **योषिच् च** । **पादार्धं रिक्तकः पुमान्** ॥ ८.४०२ ॥
 </details>
+
+<details><summary>भारुचिः (En - GPT 6.2 Sol.)</summary>
+
+An empty conveyance, chariot and the like, should pay one paṇa. A load carried by a man, half a paṇa. An animal and a woman without a load, a quarter of the paṇa in question; an unladen man, half a quarter.
+</details>

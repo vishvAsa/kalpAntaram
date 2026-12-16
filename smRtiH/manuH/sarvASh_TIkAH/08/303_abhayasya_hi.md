@@ -68,3 +68,8 @@ See Comparative notes for [Verse 8.302].
 
 येन सत्त्रं हि वर्धते तस्य तस्य न निग्रहरूपं सदैव यावज्जीवम् इत्य् अर्थः । न तु यथा वैताने नियतकालम् । तच् आस्य भवति अभयदक्षिणम्- सत्त्रे दक्षिणा[भावात् तद्वैलक्ष्यण्यम् अस्य सत्त्रस्य ॥ ८.३०२ ॥
 </details>
+
+<details><summary>भारुचिः (En - GPT 6.2 Sol.)</summary>
+
+For his sacrificial session continually increases. Its form is [the protection resulting from] restraint [uncertain reading]; “continually” means throughout life, not for a fixed period as with a Vedic sacrificial session. Its fee is freedom from fear. Because of the absence of a fee in an ordinary sacrificial session, this session of his is distinct from it.
+</details>

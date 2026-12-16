@@ -64,3 +64,8 @@ See Comparative notes for [Verse 7.3](http://www.wisdomlib.org/hinduism/book/man
 
 यस्माद् अकार्यकारिणां तत्सहायानां तदपराधसंबन्धानां च **कुलं दहति** । अतो ऽप्य् असौ नावमन्तव्यः ॥ ७.९॥
 </details>
+
+<details><summary>भारुचिः (En - GPT 6.2 Sol.)</summary>
+
+Because he burns the family of wrongdoers, their accomplices and those connected with their offense, for this reason too he is not to be despised.
+</details>

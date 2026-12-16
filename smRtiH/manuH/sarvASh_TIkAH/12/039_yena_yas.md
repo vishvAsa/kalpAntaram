@@ -54,3 +54,8 @@ See Comparative notes for [Verse 12.32].
 
 उपक्षेपो वक्ष्यमाणस्यायम् । सो ऽयम् उच्यते ॥ १२.३९ ॥
 </details>
+
+<details><summary>भारुचिः (En - GPT 6.2 Sol.)</summary>
+
+This introduces what is to be stated. It is now declared:
+</details>

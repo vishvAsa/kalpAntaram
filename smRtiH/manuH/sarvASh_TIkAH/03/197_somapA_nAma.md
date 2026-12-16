@@ -59,6 +59,11 @@ This verse is quoted in *Hemādri* (Śrāddha, p. 55); — and in
 अनेनैषां ब्राह्मणादिपितॄणां पितर उच्यन्ते ।
 </details>
 
+<details><summary>भारुचिः (En - GPT 6.2 Sol.)</summary>
+
+By this statement the ancestors of the ancestors of Brāhmaṇas and the other classes are declared.
+</details>
+
 <details><summary>सर्वज्ञानारायणः (मन्वर्थनिबन्धः)</summary>
 
 विप्राणांपितरैत्यन्वयः ।

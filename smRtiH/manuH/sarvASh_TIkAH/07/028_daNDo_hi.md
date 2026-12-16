@@ -44,3 +44,8 @@ This verse is quoted in *Vivādaratnākara* (p. 647) which adds that punishment 
 
 येषां स्वाभाविको विद्योपनीतश् च विनयस् ते कृतात्मानः । तैर् अयम् शको धारयितुम् । व्परीतं तस्माच् **चलितं दण्द एव सबान्धवं हन्ति** ॥ ७.२८ ॥
 </details>
+
+<details><summary>भारुचिः (En - GPT 6.2 Sol.)</summary>
+
+Those who possess natural discipline as well as that acquired through learning are those who have disciplined themselves. By them it can be wielded. Punishment itself destroys, together with his kinsmen, the one who has departed from dharma in the contrary manner.
+</details>

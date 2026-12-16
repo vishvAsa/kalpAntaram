@@ -72,3 +72,8 @@ shall not adorn herself, nor unbind her hair.’
 
 कार्यार्थं नियमेन ग्रासाच्छादनप्रविधानं कुर्याद् भार्यायाः । अस्य नियमविधेर् अर्थवाद उत्तरः श्लोकार्धः । कार्यवतश् च मनुष्यस्य प्रवासोपदेशाद् विना कार्येण भार्यां मुक्त्वान्यत्र गमनं प्रतिषेधति ॥ ९.७४ ॥
 </details>
+
+<details><summary>भारुचिः (En - GPT 6.2 Sol.)</summary>
+
+For the purpose of his business he should invariably make provision for the food and clothing of his wife. The latter half of the verse is an explanatory statement of this restrictive rule. And since residence abroad is taught for a man who has business, it prohibits going elsewhere leaving his wife in the absence of business.
+</details>

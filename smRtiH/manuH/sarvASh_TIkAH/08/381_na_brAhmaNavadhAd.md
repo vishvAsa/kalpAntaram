@@ -54,3 +54,8 @@ See Comparative notes for [Verse 8.379].
 
 प्रतिषिद्धस्य निन्दार्थवादो निवृत्त्यर्थः ॥ ८.३८० ॥
 </details>
+
+<details><summary>भारुचिः (En - GPT 6.2 Sol.)</summary>
+
+This is a condemnatory explanatory statement concerning what is prohibited, for the sake of abstention from it.
+</details>

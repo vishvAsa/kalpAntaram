@@ -55,3 +55,8 @@ See Comparative notes for [Verse 9.105].
 
 स शिष्टः स्यात् । अविभागपक्षे चेयं ज्येष्ठस्य कनीयस्सु वृत्तिर् उच्यते ॥ ९.१०७ ॥
 </details>
+
+<details><summary>भारुचिः (En - GPT 6.2 Sol.)</summary>
+
+He would be the one enjoined. And in the case of non-partition, this conduct of the eldest towards the younger is stated.
+</details>

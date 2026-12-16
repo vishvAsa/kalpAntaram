@@ -68,6 +68,11 @@ applying of collyrium, dressing of hair, or touching the feet and such like acts
 चशब्दात् तदुच्छिष्टभोजनं च पादावनेजनं तद् अस्यां पादस्पर्शनप्रतिषेधाद् एवाभिवादनकाले <u>सो ऽपूपियोचार्यते</u> (दण्डापूपिकयोच्यते??) ।
 </details>
 
+<details><summary>भारुचिः (En - GPT 6.2 Sol.)</summary>
+
+From the word “and,” eating the remains of her food and washing her feet are also [excluded]. This latter is stated a fortiori from the very prohibition of touching her feet at the time of salutation [conjecturally restore daṇḍāpūpikayocyate in the damaged ending].
+</details>
+
 <details><summary>सर्वज्ञानारायणः (मन्वर्थनिबन्धः)</summary>
 
 अभ्यञ्जनंस्नेहम्रक्षणम् ।

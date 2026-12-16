@@ -135,3 +135,8 @@ caste, the fine is eight *Purāṇas* (Purāṇa being equal to 32 silver
 
 अवचनीयाद् आक्रोशाद् ऋते अन्यस्मिन्न् आक्रोशे एते यथार्हं दण्डवि[धयः ब्राःमणाक्रोशने यो] वैश्यस्य दण्ड उक्तः ततो ऽर्धं क्षत्रियम् आक्रुश्य वैश्यस्य न्यायाद् आप्नोति दण्डम् । शूद्रस्य त्व् एकजातिदण्डः "एकजातिर् द्विजातिम्" इति द्विजातिमात्र्[आक्रोशने तद्विधानात् ॥ ८.२६६ ॥
 </details>
+
+<details><summary>भारुचिः (En - GPT 6.2 Sol.)</summary>
+
+Except for abuse of a kind that must not be uttered, these are the rules of penalties in other abuse, according to the appropriate circumstances. The Vaiśya who abuses a Kṣatriya incurs by reasoning half the fine stated for a Vaiśya in abusing a Brāhmaṇa. For a Śūdra the penalty applicable to one birth is stated: “one of a single birth [abusing] a twice-born man”; for the rule is stated in the case of abuse of a twice-born man in general.
+</details>

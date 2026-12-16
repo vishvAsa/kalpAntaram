@@ -78,6 +78,11 @@ throw into his begging vessel, gold, silver and gems.’\]
 प्रत्याख्यानावमानभिया च ब्रह्मचारिण्ō मात्रादि सकाशात् **प्रथमं** भिक्षनोपदेशो ऽभ्युदयाय वेदलिङ्गात् तां भिक्षेतेत्य् आहुः तल्लौक्यम् (?) इत्य् एतस्माद् एव (एवं?) च प्रथमभिक्षणे प्रत्याख्यातव्यः प्रत्यवायो ऽनुमीयते ।
 </details>
 
+<details><summary>भारुचिः (En - GPT 6.2 Sol.)</summary>
+
+For fear of rejection and contempt, the instruction that the Vedic student should first beg from his mother and the others is conducive to prosperity. They say that he should beg from her on the basis of a Vedic indication. [A short expression concerning ordinary usage is corrupt.] Thus from this very statement an adverse consequence is inferred when his request is rejected in the first begging of alms.
+</details>
+
 <details><summary>सर्वज्ञानारायणः (मन्वर्थनिबन्धः)</summary>
 
 एवंच गुरोःकुले नभिक्षेतेत्यादेर्वक्ष्यमाणनिषेधस्यापवादः अतस्तत्रापि गुरुपदमाचार्य परमेव तेन पितुराचार्यपरत्वेपि तद्गृहभिक्षणं न निषिद्धं निजांसोदरीं भिक्षेत याचेत प्रथमतोभिक्षारम्भे नित्यं याचैनमित्यवशिष्टेपि स्त्रीलिङ्गनिर्देशात् स्त्रीष्वेव भैक्षचरणम् ।

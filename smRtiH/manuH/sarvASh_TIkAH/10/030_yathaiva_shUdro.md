@@ -53,3 +53,8 @@ See Comparative notes for [Verse 10.6].
 
 तद् इदानीम् उच्यते-
 </details>
+
+<details><summary>भारुचिः (En - GPT 6.2 Sol.)</summary>
+
+That is now stated.
+</details>

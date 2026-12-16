@@ -108,6 +108,11 @@ am*.’
 **ज्यायांसम् अभ्यिवादयन्** तस्मात् परं स्वनामोच्चारयेत् "**असौ नामाहम् अस्मि**" इति । सर्वेषां नाम्नां स्थाने स्वर्वनाम "**असाव् अहम्**" इति । विशेषनाम प्रदर्शयति । अभिवादनार्थ नाम्नो ऽयम् उपदेशविकीर्(?) अभिवादने । इदानीं सर्वाभिवाद्यसन्निधौ तस्य स्वनामोच्चारणम् अवेशेषेण प्राप्तः तत्कारणान्तरतो ऽपोद्यते (?) ।
 </details>
 
+<details><summary>भारुचिः (En - GPT 6.2 Sol.)</summary>
+
+When saluting a senior he should pronounce his own name after that salutation: “असौ नामाहमस्मि” — “I am so-and-so by name.” The pronoun in the place of all names, “असावहम्” — “I am so-and-so” — indicates the particular name. This is a prescription concerning the name to be uttered in salutation. Now the pronouncing of his own name would be applicable indiscriminately in the presence of all persons to be saluted. It is excepted on another ground.
+</details>
+
 <details><summary>राघवानन्दः (मन्वर्थचन्द्रिका)</summary>
 
 अभिवादने पदनियममाह अभीति । येन शब्देन परःसंबोध्यतेआशिषंप्रतिमयोज्यते कुशलप्रश्नां कार्यते सोभिवादःएतदर्थकानभिवादानभिवादयैत्यस्मात्परमसौ देवदत्तनामाहमस्मीति ज्यायांसंअभिवादयन्मस्कुर्वन्ब्रूयात् । गौतमोप्याह स्वनामप्रयुत्त्याभिवादयेदिति ।

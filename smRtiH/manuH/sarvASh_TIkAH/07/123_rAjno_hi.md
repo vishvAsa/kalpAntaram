@@ -61,3 +61,8 @@ the king are generally cruel and wicked and inclined to misappropriate the prope
 
 शुचयो ऽप्य् अधिकृता भक्षयन्ति वित्तानीत्य् अर्थत्वान् मनुष्याणाम् । अतो न शुच्यनुमानोपेक्षणीयास् त इति ॥ ७.१२३ ॥
 </details>
+
+<details><summary>भारुचिः (En - GPT 6.2 Sol.)</summary>
+
+Even pure officials consume wealth, owing to men's desire for wealth. Thus they should not be neglected on the inference of their purity.
+</details>

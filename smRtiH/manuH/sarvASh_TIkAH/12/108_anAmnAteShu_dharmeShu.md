@@ -120,3 +120,8 @@ should he followed which is approved of by at least ten such Brāhmaṇas as are
 
 **अनाम्नातेष्व्** अनुपदिष्टेषु प्रायश्चित्तलक्षणेषु धर्मेष्व् अन्येषु च सामर्थ्याद् अनाम्नातं चोभयथा स्मरणं सग्रन्थकम् अग्रन्थकं च । अथ वादर्शनम् एवोभयथा स्मरणस्यानाम्नातत्वम् । अनाम्नातेष्व् अज्ञातेषु धर्मेषु किं कर्तव्यम् इति संदेहे सतीदम् आह **यं शिष्टा ब्रूयुः स धर्मः स्याद् अशङ्कितः** । येनाम्नातत्वम् अनाम्नातत्वं वा प्रति न कश्चिद् द्वेषो ऽस्ति तेषाम् । एवं च कृत्वोक्तम् "आचारश् चैव साधूनाम्" इति । शिष्टब्राह्मणलक्षणम् अधुना वक्ति ॥ १२.१०८ ॥
 </details>
+
+<details><summary>भारुचिः (En - GPT 6.2 Sol.)</summary>
+
+“In the case of duties not handed down” means those not taught, namely expiations, and implicitly other duties too. What has not been handed down is recollection of either kind, recorded in a text or not recorded in a text. Or the absence of knowledge of recollection of either kind itself constitutes its not having been handed down. When there is uncertainty, “What should be done in the case of duties not handed down or unknown?”, he says, “What the cultured persons declare is to be dharma without doubt.” For they have no prejudice with respect to its having been handed down or not. Accordingly it was said, “And the conduct of good men.” Now he states the characteristic of a cultured Brāhmaṇa:
+</details>

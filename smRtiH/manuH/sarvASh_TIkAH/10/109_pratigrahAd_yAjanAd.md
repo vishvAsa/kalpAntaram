@@ -59,3 +59,8 @@ give up; be shall say—“I and sin do not dwell together.” Clothing himself 
 
 प्रकरणाद् असत्प्रतिग्रहनिन्दा । ईषद्गर्हितयाजनाध्यापनवृत्तिसंस्तुत्यर्था सामर्थ्यात् । एवं च सति ईषद्गर्हिते याजने ऽध्यापने वा सति वृत्त्यर्थे नासत्परिग्रहे प्रवर्तेत इत्य् अर्थात् विज्ञायते । इतरथा, आपत्कल्पविहितासत्प्रतिग्रहनिन्दा पूर्वशास्त्रविरोधिनी (?) प्रसज्येत । न चैतद् इष्टम् । अतस् तन्निन्दयेत्रवृत्तिस्तुतिर् विज्ञेया । सा च क्रमार्थेत्य् उक्तम् । अत्र कारणम् आह ॥ १०.१०९ ॥
 </details>
+
+<details><summary>भारुचिः (En - GPT 6.2 Sol.)</summary>
+
+From the context, this is censure of acceptance from the unworthy, by implication for the praise of livelihood by slightly censured officiating and teaching. Thus it is understood by implication that when slightly censured officiating or teaching is available for livelihood, he should not proceed to acceptance from the unworthy. Otherwise the censure of acceptance from the unworthy prescribed in the rules of distress would contradict the earlier śāstra. And this is not intended. Therefore by censuring that, the praise of the other livelihood is to be understood. And it was said that it is for establishing the order. He states a reason for this.
+</details>

@@ -56,6 +56,18 @@ shall not arouse a sleeping man.’
 **नैकः स्वप्याद्** इति । उद्वसितगृहे **एको** न शयीत वित्ताद्यभ्यधिकं सुप्तं च **न प्रोबोधयेत् **। रजस्वलया सह सम्भाषणं न कुर्यात् । **यज्ञं** चाकृतवरणं ऋत्विक् **न गच्छेत्** । “दर्शनार्थं तु कामम्” इति गौतमः ॥ ४.५७ ॥
 </details>
 
+<details><summary>भारुचिः (En - GPT 6.2 Sol.)</summary>
+
+**Additional verse preserved in Bhāruci's recension**
+
+नमस्कर्तुं व्रजेत् कामं दिदृक्षुर् यज्ञकर्म च ।  
+कुलात् कुलं रजस्यार्थी संचरेन् नानिमित्ततः ॥
+
+He may go in order to pay homage or to see a sacrificial rite; desiring alms [rajas, uncertain], he may go from household to household, but not without a reason.
+
+[The editor states that this verse is found only in the recension commented upon by Bhāruci.]
+</details>
+
 <details><summary>सर्वज्ञानारायणः (मन्वर्थनिबन्धः)</summary>
 
 श्रेयांसंस्वतो ज्येष्ठंनिद्राणंन बोधयेत् । शयानमितिकचित्पाठः । तत्र यंकंचिन्निद्राणमित्यर्थः । अवृतोयजमानेनानामन्त्रितः प्रसर्पकदक्षिणादिलोभेन न गच्छेत् अत्र धर्मदर्शनाय तु कामंगच्छेदिति गौतमः ।

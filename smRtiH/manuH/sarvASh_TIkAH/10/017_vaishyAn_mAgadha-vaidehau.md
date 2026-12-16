@@ -43,6 +43,11 @@ title = "017 वैश्यान् मागध-वैदेहौ"
 तथा च निदर्शनार्थम् अन्यान् अपि दर्शयति-
 </details>
 
+<details><summary>भारुचिः (En - GPT 6.2 Sol.)</summary>
+
+[On the first clause:] In the two superior varṇas, respectively, the two are born in reverse order. [After the second clause:] And thus [the last clause follows]. And for illustration he also shows others.
+</details>
+
 <details><summary>मानवार्यभाष्यम्</summary>
 
 पदा०-(अग्निपक्वाशनः) वानप्रस्थ द्विज अग्नि से पका हुआ अन्न खावे (वा) अथवा (कालपक्वमुक्, एव, स्यात्) समय पर पके हुए फल (वा) वा (अश्मकुट्टः, अपि) पत्थर से पिसा हुआ (अपि, वा) अथवा (दन्तोलूखलिकः, भवेत्) उखली मूसल से कुटा हुआ वा दांतों से पीस कर खाय, जिससे उसके पेट में कोई विकार उत्पन्न न हो ॥

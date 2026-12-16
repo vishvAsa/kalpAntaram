@@ -196,3 +196,8 @@ unwilling woman; if he has illicit intercourse with a willing woman, he shall be
 
 संयतया अनिच्छन्त्या ब्राह्मण्या सह संग्रहणे **अब्राह्मणः** शूद्रः **प्राणान्तं दण्डम् अर्हति** । क्षत्रियवैश्याभ्यां तु वर्णवत् तदूना दण्डपरिकल्पना । एवं क्षत्रियवैश्ययोः ब्राह्मणीसंग्रहणे ऽनयाइवापेक्षया दण्डः कल्पयितव्यः, वैश्यस्य च क्षत्रियया । इच्छन्तीषु च ब्राह्मणक्षत्रियावैश्यासु असंयतासु च पूर्ववद् दण्डः कल्पनीयः । संभाषणप्रतिषेधप्रतिप्रसवार्थ्[अम् इदम् उच्यते], किंचिद् विशेषेण ॥ ८.३५८ ॥
 </details>
+
+<details><summary>भारुचिः (En - GPT 6.2 Sol.)</summary>
+
+In misconduct with a guarded and unwilling Brahmin woman, a non-Brahmin, i.e. a Śūdra, deserves capital punishment. For a Kṣatriya and a Vaiśya, however, lesser punishments should be determined according to varṇa. Thus the punishment for Kṣatriyas and Vaiśyas in misconduct with a Brahmin woman must be determined with this very consideration, and likewise for a Vaiśya with a Kṣatriya woman. And in the case of willing or unguarded Brahmin, Kṣatriya and Vaiśya women, the punishment must be determined as before. The following is stated to provide an exception, with a particular qualification, to the prohibition of conversation.
+</details>

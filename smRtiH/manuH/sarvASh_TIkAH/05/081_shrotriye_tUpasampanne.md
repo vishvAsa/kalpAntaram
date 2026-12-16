@@ -94,6 +94,11 @@ officiates,—purification is obtained in three days.’
 **उपसम्पन्न** आश्रितः । केनचित् कारणेन **मातुले पक्षिणीम् रात्रिम्** उभयत अभोक्ष्यत् । अहोभ्यां सम्बन्धाद् रात्रिः पक्षिणीत्य् एतद् औपमिकं शिष्यो ग्रन्थार्थाभ्याम् ऋत्विक् स्मृतिकर्मसम्बन्धेनापि बान्धवाश् चैवाभ्यादयः (?) ।
 </details>
 
+<details><summary>भारुचिः (En - GPT 6.2 Sol.)</summary>
+
+Upasaṃpanna means one who has resorted to him for some reason. For a maternal uncle the night is pakṣiṇī: one should not eat on either side of it [the wording is uncertain]. The night is figuratively called winged because of its connection with the two days. The pupil is related through text and meaning, the officiating priest through the connection with a rite taught in Smṛti, and relatives are also those of the two kinds [reading uncertain].
+</details>
+
 <details><summary>सर्वज्ञानारायणः (मन्वर्थनिबन्धः)</summary>
 
 उपसंपन्ने प्रातिवेश्ये श्रोत्रिये मृते । पक्षिणीं पक्षाविव दिनद्वयेनोभयतोयुक्तांरात्रिम् । शिष्ये मृते आचार्यस्य पक्षिणी । आगामिवर्तमानाहर्युक्तायान्निशि पक्षिणीति मालाकारः । एवमृत्विजि याज्यस्य तथा बान्धवेष्वात्मबन्धुषु मातुलपितृष्वसृमातृष्वसृसुतेषु ।

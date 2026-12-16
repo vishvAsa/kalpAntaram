@@ -46,3 +46,8 @@ See Comparative notes for [Verse 9.333].
 
 शूद्रो विशेषतः इत्थंभूतगुणवतां ब्राह्मणानां [शुश्रूषया निःश्रेयसं लभते] ॥ ९.३३४ ॥
 </details>
+
+<details><summary>भारुचिः (En - GPT 6.2 Sol.)</summary>
+
+The Śūdra attains the highest good particularly by the service of Brahmins endowed with such qualities. [The ending is restored in the transcript.]
+</details>

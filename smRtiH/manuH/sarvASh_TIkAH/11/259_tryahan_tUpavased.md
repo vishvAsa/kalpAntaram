@@ -67,3 +67,8 @@ three days and having recited, in water, the *Agha* *marṣaṇa* hymn, and givi
 
 अल्पत्वाच् चास्य प्रायश्चित्तस्याश्रद्दधानानां प्रवृत्त्यर्थम् इदम् आह ।
 </details>
+
+<details><summary>भारुचिः (En - GPT 6.2 Sol.)</summary>
+
+Because of the smallness of this expiation, in order to encourage those who have no faith in it, he says:
+</details>

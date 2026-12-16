@@ -59,6 +59,11 @@ should grasp his right foot with the right hand and the left foot with the left.
 श्रेयोनिमित्तस्य स्थाविर्यस्य स्तुतिर् अथ वा सत्स्व् अपि श्रेयोनिमित्तेष्व् अस्यातिथविरेणाभिवाद्य इति गम्यते । "प्रत्युत्थायाभिवादयेत्" (म्ध् २.११९) इत्य् उक्तम् । यतस् तद्विधिर् अयम् एवं वक्तव्यताम् आपन्नः शिष्यते ।
 </details>
 
+<details><summary>भारुचिः (En - GPT 6.2 Sol.)</summary>
+
+This is a commendation of old age as a ground of superiority. Alternatively, it is understood that, even where other grounds of superiority exist, one of very advanced age is to be saluted. It was said, “प्रत्युत्थायाभिवादयेत्” — “He should rise and salute” (2.119). That injunction, having thus come to require further specification, is prescribed as follows.
+</details>
+
 <details><summary>सर्वज्ञानारायणः (मन्वर्थनिबन्धः)</summary>
 
 नित्यंवृद्धोपसेविनोवृद्धानांसमीपे स्थित्वा माननाद्यांतत्सेवांकुर्वतः ।

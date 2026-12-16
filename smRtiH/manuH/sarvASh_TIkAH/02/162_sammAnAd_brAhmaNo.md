@@ -59,6 +59,11 @@ when arrogant, he transgresses Dharma; and transgression of Dharma leads to hell
 कस्य हेतोः येन (?)
 </details>
 
+<details><summary>भारुचिः (En - GPT 6.2 Sol.)</summary>
+
+For what reason? Because:
+</details>
+
 <details><summary>सर्वज्ञानारायणः (मन्वर्थनिबन्धः)</summary>
 
 एतच्च सर्वमत्यन्तावमतेनापि न कार्यमित्याह संमानादिति । अवमानस्यअमृतस्येवाल्पमप्यंशमित्यर्थः ।

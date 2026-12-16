@@ -66,6 +66,11 @@ them, long life, offspring, wealth, learning, heaven, final deliverance and plea
 गुणवद्ब्राह्मणाभावे इत्यर्थः (?) । अस्यार्थवादः ।
 </details>
 
+<details><summary>भारुचिः (En - GPT 6.2 Sol.)</summary>
+
+From the context it is to a learned friend himself, because another learned man has already been prescribed and would not come under the present rule. Thus, in the absence of one possessing the qualifications beginning with śrotriya status, a qualified [friend may be honoured]:
+</details>
+
 <details><summary>सर्वज्ञानारायणः (मन्वर्थनिबन्धः)</summary>
 
 दातॄन्प्रेत्य फलभागिनः । इह प्रतिग्रहीतॄन् । अनृचांतु इह भोगसंभावेपि प्रत्यवायोदर्कत्वात्फलंसद्प्यसंदेवेति तात्पर्यम् ।

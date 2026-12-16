@@ -62,3 +62,8 @@ evidence according to truth. After putting off his shoes and his turban, he shou
 
 यथा च ते प्रष्टव्यास् तथेदं ब्राहणादि(?)जात्याश्रयनियमकारि शास्त्रम् उच्यते ॥ ८.८७ ॥
 </details>
+
+<details><summary>भारुचिः (En - GPT 6.2 Sol.)</summary>
+
+And the manner in which they are to be questioned is stated in the following rule of the treatise, which establishes a restriction with reference to the caste of a Brāhmaṇa and the rest.
+</details>

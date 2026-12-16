@@ -88,3 +88,8 @@ straightforward and unexceptionable as to their descent, their actions and their
 
 धनव्यवहारे च साक्षिणां लक्षणम् उच्यमानम्, अन्येष्व् अपि व्यवहारेषु कार्यसामान्याद् अविरोधाच् चेत्थंभूता एव प्रतीयेरन् ॥ ८.६१ ॥
 </details>
+
+<details><summary>भारुचिः (En - GPT 6.2 Sol.)</summary>
+
+Although the qualifications of witnesses are being stated with respect to monetary litigation, the same sort of persons are to be understood in other lawsuits also, because of the common nature of the purpose and the absence of contradiction.
+</details>

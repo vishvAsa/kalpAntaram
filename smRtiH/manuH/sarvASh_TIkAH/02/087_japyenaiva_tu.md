@@ -116,6 +116,11 @@ Manu\].
 व्रतधर्मस् त्व् अयं तस्य ।
 </details>
 
+<details><summary>भारुचिः (En - GPT 6.2 Sol.)</summary>
+
+“May attain perfection by recitation alone”: never by [other] actions [the negation is part of the commentarial discussion of praise]. This is praise of recitation by the abandonment of acts taught by Śruti and Smṛti, because of the context. This being so, he may, at his wish, do another act. Other than what? Recitation. What is it? An [ordinary ritual] act. Or he may not perform that act. For what reason? Because it is he who is called a maitra Brāhmaṇa by cultivated men, not the other. Maitra means arising from friendliness, or [performing an act] for the sake of non-injury [a gap of five characters follows]. One who is engaged in ritual action, however, is an injurer, because the action is a means of injury to others in both ways [wording uncertain]. Therefore, considering the defect of ritual action in this manner, he may not perform it, but should perform recitation alone because it is free from such a fault. This too is a praise, for the sake of Vedic practice, of the praṇava and the others through the abandonment of the performance of Vedic action [a lacuna occurs]. Otherwise there would be impropriety and contradiction in scripture, according to the principle already stated. And in this section praising the praṇava and the others, the praise of the recitation under consideration in each verse is to be understood, by implication, as extending to the entire sphere of Brāhmaṇa recitation [reading uncertain], not as having solely the purpose of praise of the particular injunction. Thus the duties of the Vedic student's study of the Veda have been stated. The following is his duty pertaining to his observance.
+</details>
+
 <details><summary>सर्वज्ञानारायणः (मन्वर्थनिबन्धः)</summary>
 
 संसिद्ध्येन्मोक्षंलभेत । तद्विरोधेनान्यन्नकुर्यादित्यपक्रम्य स्वसिद्धान्तमाह न कुर्यादिति । मैत्रोहिंस्रोविधियज्ञानांबीजपश्वादिहिंसयैवावृत्तितिरित्यर्थः ।

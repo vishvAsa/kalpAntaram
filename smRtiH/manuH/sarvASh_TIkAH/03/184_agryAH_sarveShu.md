@@ -106,6 +106,11 @@ the *Jyeṣṭhasāman*, one who is free from avarice, one who is devoted to the
 पूर्वोक्ता यथामी ब्राह्मणा अभिजातादिगुणसम्पदा प्रथमकल्पानुकल्पजा पङ्क्तिपावना भवन्ति, एवम् अमी वक्ष्यमाणास् त्रिणाचिकेतादयो ऽपि । कस्मात् पुनर् अयं श्लोकः दृष्टान्तार्थ एवम् उच्यते । परार्थं न स्वार्थम् उक्तत्वात् । एतेषां पुनर्वचनम् इहानर्थकं स्याद् दृष्टान्तत्वे त्रिणाचिकेतादयस् (?) त्व् अनुक्ता अयथोक्तगुणत्वाद् अतस् तेषां स्तुत्यर्थपूर्वोक्तानाम् अयम् उपदेशो ऽनेन श्लोके (१ अक्ष् lacuna) न द्रव्यनानार्थो वर्ण्यते ।
 </details>
 
+<details><summary>भारुचिः (En - GPT 6.2 Sol.)</summary>
+
+Just as the previously described Brāhmaṇas, who possess the excellences of good birth and the like, in the primary and alternative arrangements, become purifiers of the row, so also do the persons about to be mentioned, such as the Triṇāciketa. Why is this verse expressed as an illustration? It serves another purpose, not its own, since the persons in question have already been mentioned. Their repetition would be purposeless; but persons such as the Triṇāciketa, not possessing the previously stated qualifications in the same way, have not been mentioned. Hence the previously stated persons are taught here for purposes of praise of those others. [The last words are damaged; the sense is that a distinct material requirement is not meant.]
+</details>
+
 <details><summary>सर्वज्ञानारायणः (मन्वर्थनिबन्धः)</summary>
 
 अग्र्याः मुख्याः अध्यापकानां मध्ये सर्वेषु वेदेषु नयत्र क्वचिदेकस्मिन्वेदैत्यर्थः । एवंसर्वप्रवचनेषु । सर्ववेदार्थनिर्वचनेषु श्रोत्रियान्वयजावेदाध्येतृकुलजाः ।

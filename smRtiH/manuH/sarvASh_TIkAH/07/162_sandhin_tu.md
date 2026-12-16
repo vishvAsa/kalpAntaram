@@ -27,3 +27,8 @@ title = "162 सन्धिन् तु"
 
 षड् अप्य् एते गुणाः समासतो द्विधा भिद्यन्ते । यतो ऽयम् उत्तरविवक्षार्थ उपन्यासः ॥ ७.१६२ ॥
 </details>
+
+<details><summary>भारुचिः (En - GPT 6.2 Sol.)</summary>
+
+All these six policies are briefly divided in two. Therefore this introduction is made with a view to the following statement.
+</details>

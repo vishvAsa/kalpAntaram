@@ -76,6 +76,11 @@ shall take the sixth part of it; if he has not reported it to the King and is fo
 **अर्धभाग्** अंशभाक्, अर्धशब्दो ह्य् अंशे ऽपि दृश्यते । "अर्धिकः कुलमित्रश् च" इति । एवं च सत्य् अंशप्र्कॢप्तिर् द्रष्टृगुणापेक्षया राजाभिप्रायेण वा कल्पयितव्या । तथा च समप्रविभागार्थो ऽप्य् अर्धशब्दः ॥ ८.३९ ॥
 </details>
 
+<details><summary>भारुचिः (En - GPT 6.2 Sol.)</summary>
+
+*Ardhabhāk* means one who receives a share; the word *ardha* is seen used even in the sense of a share: अर्धिकः कुलमित्रश् च, “a sharecropper and a friend of the family.” Thus the determination of the share is to be made with reference to the qualities of the finder or according to the king's judgment. The word *ardha* also has the sense of an equal division.
+</details>
+
 <details><summary>मानवार्यभाष्यम्</summary>
 
 पदा०-(प्रमत्तः, अपि) कामातुर हुआ भी गृहस्थ (आर्तव-दर्शने, स्त्रियं) ऋतुदर्शन के समय स्त्री के समीप (न, उपगच्छेत्) गमन न करे (च) और (तया, सह) उस ऋतुमती स्त्री के साथ (समानशयने, अपि, न, शयीत) एक शय्या पर शयन भी न करे ॥

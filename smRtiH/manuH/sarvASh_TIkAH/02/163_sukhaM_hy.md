@@ -53,6 +53,11 @@ See Comparative notes for [Verse 2.162].
 अध्यापयितुश् चित्तसङ्क्षोभहेतूपगमनार्थं श्लोकद्वयम् । जातिधर्मो वायम् अन्यप्रकरणोपदिष्त इहाध्यापयितुर् अध्याप्यब्रह्मचारिप्रशंसयाभिहितो (?) विज्ञेयो नापूर्वविध्यर्थः । किमर्थो ऽयं ब्रह्मचारिण इयान् यमनियमकथादेश उच्यते । कथम् । नामधेयम् ।
 </details>
 
+<details><summary>भारुचिः (En - GPT 6.2 Sol.)</summary>
+
+These two verses serve to remove the causes of agitation in the mind of the teacher. Alternatively, this is a duty pertaining to one's jāti taught in another section, mentioned here in connection with the teacher and the brahmacārin being taught, by way of commendation [text uncertain], not as a new injunction. For what purpose is this extensive account of restraints and observances given for the brahmacārin? In what way? [The final expression “designation” is obscure.]
+</details>
+
 <details><summary>सर्वज्ञानारायणः (मन्वर्थनिबन्धः)</summary>
 
 सुखंशेते तत्कृतसंमानज्ञानाहितप्रत्युपकारचिन्ताविधुरत्वाभावात् । नत्वेवंस्वयमपि परस्याभ्युदयातिसंबन्धिना अवमानं कुर्यादित्याह अवमन्तेति ।

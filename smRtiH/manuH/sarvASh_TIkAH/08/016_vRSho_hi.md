@@ -61,3 +61,8 @@ Do. (Anuśāsana, 173.14.16).—‘When one abandons his body, Dharma alone goes
 
 न जातिवृषल एव वृषलः, किं तर्हि विकर्मणात्र वृषलो भवति । तथा च सति किं ब्राह्मणजातिस् ते करिष्यति व्यतिक्रमाद् अधर्मेण ग्रस्यमानस्य । यत्कारणाद् राजनियुक्तब्राह्मणोपालम्भ एवायम् ॥ ८.१६ ॥
 </details>
+
+<details><summary>भारुचिः (En - GPT 6.2 Sol.)</summary>
+
+Not only is one a vṛṣala by birth; rather, one becomes a vṛṣala here through improper action. This being so, what will your Brāhmaṇa birth do for you when, on account of transgression, you are being swallowed by adharma? Thus this is a reproach specifically addressed to the Brāhmaṇa appointed by the king.
+</details>

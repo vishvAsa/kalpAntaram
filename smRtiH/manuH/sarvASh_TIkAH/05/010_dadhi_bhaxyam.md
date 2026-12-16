@@ -108,6 +108,11 @@ preparations of curd; drinks made of fruits and roots and flowers may be eaten, 
 अत्र **शुक्त**प्रतिषेधे पिष्टाक्तशुक्तप्रतिषेधः । **पुष्पमूलफलैः शुभैर्** इति । तथाजातीयस्य प्रतिप्रसवाद् अतो यानि स्वभावतः शुक्तानि पुष्पमूलफलानि तानि न प्रतिषिध्यन्ते । प्रायेण च पुष्पफलैर् अभिषेचनादिकाय पुष्पादिग्रहणं विज्ञेयम् । न त्व् अनेनेक्षुगुडादीनां प्रतिषेधः । एवं च सत्य् आचारविरोधी स्मृत्यर्थः कल्पयितव्यः । शुभानां चाभ्यनुज्ञानाद् अशुभादिषु शीधुशुभस (?) प्रतिषेधः ।
 </details>
 
+<details><summary>भारुचिः (En - GPT 6.2 Sol.)</summary>
+
+In the prohibition of fermented things, the prohibition concerns fermentation with flour [uncertain reading]. “With wholesome flowers, roots and fruits”: through the permission of that kind of substance, flowers, roots and fruits which are naturally sour are not prohibited. The mention of flowers and the like is understood because fermentation or steeping is generally effected with flowers and fruits. By this, sugarcane juice, jaggery and the like are not prohibited. Accordingly, the meaning of the Smṛti should be determined so that it is not contrary to established conduct. From the permission of wholesome substances, the prohibition extends to unwholesome ones, including certain forms of intoxicating drink [reading uncertain].
+</details>
+
 <details><summary>सर्वज्ञानारायणः (मन्वर्थनिबन्धः)</summary>
 
 दधिसंभवं तक्रनवनीतादि । यानि काञ्जिकादीनि अभिषूयन्ते मिश्रीक्रियन्ते । शुभैरनिषिद्धैः ।

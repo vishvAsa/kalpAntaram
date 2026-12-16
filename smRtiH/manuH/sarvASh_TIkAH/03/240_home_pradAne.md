@@ -72,6 +72,11 @@ See Comparative notes for [Verse 3.239].
 एते ऽपि विधयो दैवे पित्र्ये वचनात् स्युः । विशेषात् त्व् इदं ब्रवीति –
 </details>
 
+<details><summary>भारुचिः (En - GPT 6.2 Sol.)</summary>
+
+These rules too apply to both divine and ancestral rites, because both are mentioned. He states this particular distinction:
+</details>
+
 <details><summary>सर्वज्ञानारायणः (मन्वर्थनिबन्धः)</summary>
 
 प्रदाने सुवर्णादिदाने । दैवे हविषि पित्र्ये च हविषि । यदभिवीक्ष्यते अयथातथ्येभ्योऽदंतेभ्योन्यत्र गच्छति ।

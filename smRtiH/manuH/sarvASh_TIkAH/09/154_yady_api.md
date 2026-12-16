@@ -118,3 +118,8 @@ See Comparative notes for [Verse 9.149](http://www.wisdomlib.org/hinduism/book/m
 
 सन्तः पुत्रा [द्विजात]यो यस्य सो ऽयं सत्पुत्रः । यद्य् अपुत्रो ऽपि वा भवेत् तद् अभावे केवलः शूद्रापुत्रः । एवम् अपि नाधिकं दशभागात् तस्मै देयम्, अन्यत् सपिण्डा हरेयुः । तदभावे तद्धनस्य [त एवाधिकारिणः स्युः] । एतस्माद् एव लिङ्गत् क्षत्रियस्याताम् । इतरथा हि शूद्रप्रतिषेधो ऽनर्थकः स्यात् ॥ ९.१५४ ॥
 </details>
+
+<details><summary>भारुचिः (En - GPT 6.2 Sol.)</summary>
+
+One whose sons are good, twice-born, is one who has good sons. “Or if he is without sons”: in their absence there is only a son of a Śūdra woman. Even so, more than a tenth is not to be given to him; the sapiṇḍas should take the remainder. In their absence those entitled to that wealth should take it [the passage is restored incompletely]. From this very indication it would apply to a Kṣatriya also. Otherwise the exclusion concerning the Śūdra would be purposeless.
+</details>

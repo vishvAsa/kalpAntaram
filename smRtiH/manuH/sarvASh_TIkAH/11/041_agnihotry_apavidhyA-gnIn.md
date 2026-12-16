@@ -75,3 +75,8 @@ Veda improperly, shall beg alms for one year from Brāhmaṇa households.’
 
 प्रायश्चित्तम् इदं कामकारेणाग्निहोत्रपरित्यागे ब्राह्मणस्य विधीयते चान्द्रायणम् । अकामतस् तु सामान्यप्रायश्चित्तम् इदम् । इदं चाप्रकरणे ऽपि प्रायश्चित्तविधानं विग्णानाम् अपि नित्यानां कर्मणाम् अनुष्ठानस्तुत्यर्थम् ॥ ११ ४० ॥
 </details>
+
+<details><summary>भारुचिः (En - GPT 6.2 Sol.)</summary>
+
+This expiation, the Cāndrāyaṇa, is prescribed for a Brahmin when the Agnihotra is abandoned at will. But when not wilful this [would be] the general expiation [reading uncertain]. And although not in its proper section, this injunction of expiation is for praise of the performance of obligatory rites even when defective.
+</details>

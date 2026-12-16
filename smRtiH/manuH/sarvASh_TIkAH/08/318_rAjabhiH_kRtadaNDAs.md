@@ -125,3 +125,8 @@ from Kings the punishment due to them, go purified to heaven and are as holy as 
 
 प्रकरणात् स्तेयपापनिर्हरणविषयम् एव निर्मलवचनं, येन स्तेयनिमित्तम् एवेदं अस्य प्रायश्चित्तम् । अतो युक्तम् इदम् । यत् ते **निर्मलाः स्वर्गम्** आगच्छेयुः, पूर्वोपात्तेन स्वर्गारोहणिकेन कुशलकर्मणा । एवं च सत्य् उभयोर् अप्य् अनया शिष्टक्रियया तत्कालोपकारसंबन्धापेक्षायाम् इदं राजाभिगमनपक्षे प्रशंसावचनं, न निर्बीजम् इति ॥ ८.३१७ ॥
 </details>
+
+<details><summary>भारुचिः (En - GPT 6.2 Sol.)</summary>
+
+From the context the expression “stainless” refers to the removal of the sin of theft, for this expiation of his is occasioned by theft alone. Thus it is fitting that they should go stainless to heaven by their previously acquired good deeds which lead to heaven. Thus, considering the benefit accruing at that time to both of them through this prescribed act, this is a statement praising the alternative of approaching the king, not without a basis.
+</details>

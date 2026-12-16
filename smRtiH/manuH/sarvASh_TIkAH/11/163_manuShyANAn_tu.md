@@ -73,6 +73,11 @@ a field,—the *Cāndrāyaṇa* penance should be performed.’
 जलाहरणम् आत्मोपभोगार्थं प्रतिषिद्धम् । कूपवाप्यादेस् त्व् आहरणं परोपभोगार्थम् अपि । अतस् तयोः स्वकाभिसंबन्धमत्रत्वाद् एवापहरणदोष इत्य् एतस्माद् वैलक्षण्यात् पृथग्ग्रहणम् । अन्यो वा समाधिर् वक्तव्यः ॥ ११.१६२ ॥
 </details>
 
+<details><summary>भारुचिः (En - GPT 6.2 Sol.)</summary>
+
+Taking water for the sake of one's own enjoyment is prohibited. But taking wells, reservoirs and the like is prohibited even for the sake of another's enjoyment. Therefore owing to the distinction that in these two the fault of taking away arises from mere connection with one's own use, there is separate mention. Or another resolution is to be stated.
+</details>
+
 <details><summary>मानवार्यभाष्यम्</summary>
 
 पदा०-(आसनं, चैव, यानं, च) आसन, यान (सन्धि, विग्रहमेत्र, च) सन्धि, विग्रह (द्वैधं, संश्रय, एव, च) द्वैधीभाव और सश्रय इन छः गुणों का (कार्यं, वीक्ष्य, प्रयुञ्जीत) अवसर

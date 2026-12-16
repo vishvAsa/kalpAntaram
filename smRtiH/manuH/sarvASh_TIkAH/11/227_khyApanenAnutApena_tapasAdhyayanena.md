@@ -71,6 +71,11 @@ Proclaiming the deed, Devotion to Learning, and Bath,—these are the seven fact
 ख्यापनानुतापनयोः प्रायश्चित्तयोर् अयं विध्यर्थः श्लोकः । तथा च सति तपःप्रभृतीनाम् अत्र दृष्टान्तार्थम् उपादानम्, न स्वार्थम् । तथा **दानेन चापदी**ति वृद्धस्त्रीबालव्याधितादयो दीर्घकालप्रायश्चित्तानुष्ठाने ऽसमर्थास् तपसा दानेन शुध्यन्ते यथा एवं ख्यापनानुतापाभ्याम् । तथा च सति ख्यापनं प्रकाशप्रायश्चित्तेन सह समुच्चीयते सामर्थ्यात्, न केवलम् । अनुतापस् तूभाभ्याम् । तत्र ख्यापनार्थवादः ॥ ११.२२६ ॥
 </details>
 
+<details><summary>भारुचिः (En - GPT 6.2 Sol.)</summary>
+
+The purpose of this verse is to enjoin confession and repentance as expiations. Therefore the mention of austerity and the rest is here illustrative, not for their own sake. “And also by gifts in distress”: just as the aged, women, children, the sick and the like, who cannot perform prolonged expiations, are purified by austerity and gifts, so they are purified by confession and repentance. Therefore confession is combined with a public expiation, owing to the implication of the passage, not performed alone. Repentance, however, is combined with both kinds. Now comes a eulogy of confession.
+</details>
+
 <details><summary>मानवार्यभाष्यम्</summary>
 
 पदा०-(तत्र, भुक्त्वा) वहां भोजन करके (पुनः) फिर किञ्चित, तूर्यघोषैः, प्रहर्षितः) कुछ गाना, बजाना सुन प्रसन्न हो (यथाकालं, तु, संविशेत्) ठीक समय पर शयन करे (च) और (गतक्रमः, उत्तिष्ठेत्) परिश्रम से रहित हो चारघड़ी के तड़के ब्राह्ममुहूर्त्त में उठे ॥

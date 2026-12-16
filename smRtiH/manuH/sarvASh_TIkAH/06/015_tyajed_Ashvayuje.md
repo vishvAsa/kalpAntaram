@@ -73,6 +73,11 @@ day, or for a month, or for six months, or for a year; and give it up in the mon
 "षण्मासनिचयः" (म्ध् ६.१८) इति वैकल्पिकानि वक्ष्यति ॥ ६.१५ ॥
 </details>
 
+<details><summary>भारुचिः (En - GPT 6.2 Sol.)</summary>
+
+He will teach alternatives in the words “accumulating food for six months” (6.18).
+</details>
+
 <details><summary>सर्वज्ञानारायणः (मन्वर्थनिबन्धः)</summary>
 
 पूर्वसंचितं पूर्ववर्षे शरदि वसन्तेवा परिगृहीतम् । वासांस्यजिनानि चीराणिवा जीर्णानीति यदिजीर्णानि तदैवाश्वयुजेमासित्याज्यानीत्यर्थः । शाकेति शाकादीन्यप्याहारार्थंशोषयित्वा स्थापितान्याश्वयुजे त्याज्यानीत्यर्थः ।

@@ -116,6 +116,11 @@ heap by sprinkling water; liquids by straining.’
 **उत्पवन**वचनं वेदोक्तम् । कुशाभ्याम् उदकादीनां सर्वेषां द्रव्याणां प्रायोगिकं कर्तव्यम् । न ह्य् उपघाते स्वल्पे ऽपि पिपीलिकादीनाम् **उत्पवनेन शुद्धिम्** इच्छन्ति शिष्टाः । एवं **[२४१]** **संहतानाम्** आसनशयनादीनां **प्रोक्षणं** प्रायोगिकम् । अत्यन्तोपहतानां तु तक्षणं प्रक्षालनादि च ।
 </details>
 
+<details><summary>भारुचिः (En - GPT 6.2 Sol.)</summary>
+
+The statement concerning utpavana is taught in the Veda. With two blades of kuśa grass, this is to be performed in connection with the ritual use of all substances beginning with water. For the cultured do not admit purification merely by utpavana when there is even a slight defilement involving ants and the like. Likewise sprinkling of compact objects, seats, beds and the like, is for ordinary ritual use. But for those severely defiled, there is scraping, washing and so forth.
+</details>
+
 <details><summary>सर्वज्ञानारायणः (मन्वर्थनिबन्धः)</summary>
 
 उत्पवनं वस्त्रेण पावनं कठिने चोपघाते संहतानामेकत्र स्यूतानामनेकेषांपटवर्मादीनाम् । दारवाणां तक्षणं मल्लाद्युपघाते ।

@@ -62,3 +62,8 @@ See Comparative notes for [Verse 8.267].
 
 गदव्याख्यातः श्लोकः । अत्रापि न्यायप्रकॢप्त्या क्षत्रियो वैश्यम् आक्रु[श्य ब्राह्मणदण्डाद् द्विगुणं] दण्ड्यः स्यात्, वैश्यस् तु शूद्रम् आक्रुश्य ब्राह्मणदण्डात् त्रिगुणं दद्यात् ॥ ८.२६७ ॥
 </details>
+
+<details><summary>भारुचिः (En - GPT 6.2 Sol.)</summary>
+
+The verse is explained by its words. Here too, through the arrangement according to reasoning, a Kṣatriya who abuses a Vaiśya is liable to double the fine imposed on a Brāhmaṇa [for the same offence], and a Vaiśya who abuses a Śūdra should pay three times the fine imposed on a Brāhmaṇa.
+</details>

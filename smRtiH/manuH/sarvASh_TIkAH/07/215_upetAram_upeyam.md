@@ -90,3 +90,8 @@ methods, either singly or severally or collectively and win over the subjects.�
 
 आनन्त्याद् अवस्थानाम् इदं समासेन सर्वोपायप्रदर्शनम् आ[त्मरक्षार्थ्]अम् ॥ ७.२१५ ॥
 </details>
+
+<details><summary>भारुचिः (En - GPT 6.2 Sol.)</summary>
+
+Because conditions are infinite, this is a brief indication of all means for the sake of protecting himself.
+</details>

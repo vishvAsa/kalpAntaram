@@ -76,3 +76,8 @@ obtained a treasure-trove, the King shall keep half of it in his Treasury; and t
 
 राजानाधिगतम् अध्गतं वा यो निधिं प्रवादयेद् आत्मीयं कारणतः तस्य श्रोत्रियत्वाद्यपेक्षया भागविकल्प आश्रयितव्यः प्रतिपत्तिकारणविसंवादे च —
 </details>
+
+<details><summary>भारुचिः (En - GPT 6.2 Sol.)</summary>
+
+Whether it has been found by the king or not, when a man declares a treasure to be his own on a valid ground, the option regarding the share should be adopted with reference to whether he is a Śrotriya and the like. When there is a discrepancy in the grounds for establishing the claim:
+</details>

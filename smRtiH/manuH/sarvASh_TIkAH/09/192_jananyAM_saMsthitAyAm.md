@@ -79,3 +79,8 @@ inherit.’
 
 समवचनान् नास्त्य् अत्र ज्येष्ठांशः । भगिन्यश् च सनाभय ऊढा अनूढाश् च गृह्यन्ते । अनूढा एवेति केचित् । बगिन्यभावे तु ॥ ९.१९२ ॥
 </details>
+
+<details><summary>भारुचिः (En - GPT 6.2 Sol.)</summary>
+
+Because of the expression “equally,” there is no preferential share of the eldest here. “Sisters of the same womb” includes married and unmarried sisters. Some say unmarried only. But in the absence of sisters—
+</details>

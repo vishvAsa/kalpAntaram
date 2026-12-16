@@ -51,6 +51,11 @@ What is meant is the^(‘)renunciation’ of only ordinary voluntary acts done f
 ऋष्यादीनाम् अध्ययनात् प्रेत्य पितृकर्मज्योतिष्टोमदियज्ञानुष्ठानेनानृण्यं **गत्वा** कृतकरणीयः स द्वितीयम् आयुर्भागं परिपक्वविज्ञानतया पुत्रासक्तव्यापारो गृहस्थः कश्चित् कालं **माध्यस्थ्यम् आश्रित्य** ग्रामे एव **वसेत्** । आश्रयम् असमुच्चयपक्ष्ये चैतद् एवं विज्ञेयम् । न त्व् अन्ययोः पक्षयोर् इति । एवं च परमविभागापन्नः सन् ।
 </details>
 
+<details><summary>भारुचिः (En - GPT 6.2 Sol.)</summary>
+
+Having discharged the debts to the seers and the rest through study, the rites for ancestors, and performance of the Jyotiṣṭoma and other sacrifices, he has accomplished what is to be done. In the second quarter of his life, through maturity of knowledge, with his activities entrusted to his son, the householder should for some time dwell in the village itself, resorting to impartiality. This is to be understood on the view that the stages of life are not successively combined, not on the other two views. And thus, having reached the highest state of separation:
+</details>
+
 <details><summary>सर्वज्ञानारायणः (मन्वर्थनिबन्धः)</summary>
 
 महर्षीणामध्ययनेन पितॄणांशुद्धसंतानोत्पादनेन देवानांयज्ञेन माध्यस्थंप्रवत्यौदासीन्यमास्थितोवेदसन्यासिकोभूत्वेत्यर्थः ।

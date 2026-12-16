@@ -72,6 +72,15 @@ sake; if he cooks it for the sake of gods and Brāhmaṇas, he incurs no sin,’
 श्रुतिचोदिता **मृगपक्षिणो यज्ञे वध्या** इति । श्रुतिसिद्धम् अपीदाहृत्य [अनीमाहृत्य?] हरणस्यैतेन साम्योपदेशनार्थम् इदम् उच्यते । एवं च दृष्टान्तो ऽयं यथा **यज्ञार्थम्** एते **वध्यास्** तथा **भृत्या**हरणार्थम् अपीत्य् अत्र कारणोपचारम् आहागस्त्यो **ह्य् आचरत् तथा** प्रोक्षणम् अन्तरेणागस्त्यस् तान् उपकल्प्य यथा भृत्येभ्यो दैवम् अन्यत् स्याद् ध्याचारवतो न दोषः स्यात् । **ब्राह्मण**ग्रहणं चात्र प्रदर्शणार्थम् । तथा युधिष्ठिरादयः (?) अतिथ्यादिपूजायै धनायां प्रतिपेदिरे । एवं च सति युधिष्ठिरादिदर्शनेन स्वार्थम् अपीदम् "**यज्ञार्थं ब्राह्मणैर् वध्याः प्रशस्ता मृगपक्षिणः**" इति ग्रषुचन्न(?) भृत्यभरणदृष्टान्तायैव । तथा च ब्राह्मणम् – "तथैवादो मनुष्यस्य राजक आगते ऽयस्मिन्न्या (?) अभत्युक्षाणि **[२१९]** (अहस्त्यृक्षाणि?)तं वा वेहतं वा क्षदन्तम् एवम् एवास्मा एतत् क्षदन्ते यद् अग्निं मथन्याग्निविद् देवानां पशु" इत्याषट्त्रिशत्संवत्सरे मृगपक्षिवधो ऽत्र द्यतिग्येष्टिब्राह्मणम् इदं बह्वृचां द्रष्टव्यम् । भवति च तन्मासे न देवतायागः श्रुतिदर्शनाद् इत्य् एतद् आह –
 </details>
 
+<details><summary>भारुचिः (En - GPT 6.2 Sol.)</summary>
+
+Beasts and birds enjoined by Śruti are to be killed at a sacrifice. Even though this is established by Śruti, it is stated here in order to teach the similarity of procuring food [for dependants] to that. The example is this: just as these creatures may be killed for sacrifice, so also for procuring food for dependants. Here he figuratively states the ground, “for Agastya acted thus.” Having prepared those creatures even without sprinkling, Agastya [provided them] for his dependants. For one observing conduct, another [divine or prescribed] purpose would make the act faultless [reading uncertain]. The mention of the Brāhmaṇa here is illustrative. Accordingly, Yudhiṣṭhira and others resorted to hunting for the honoring of guests and the like [reading uncertain]. Thus from the example of Yudhiṣṭhira and the rest, this may be understood even for one's own benefit, while the statement “approved beasts and birds may be killed by Brāhmaṇas for sacrifice” is primarily intended as an example for maintaining dependants [the text is damaged]. Accordingly the Brāhmaṇa says:
+
+तथैवादो मनुष्यस्य राजक आगते ... उक्षाणं वा वेहतं वा क्षदन्तम् एवम् एवास्मा एतत् क्षदन्ते यद् अग्निं मथन्याग्निविद् देवानां पशु.
+
+“Just as, when a king arrives at a man's house, they prepare for him [a bull or a barren cow], so indeed they prepare this for him, when [the fire is churned ...] the animal of the gods.” [The Vedic citation is extensively corrupt, and this rendering is conjectural.] This is to be recognized as a Brāhmaṇa of the Bahvṛcas concerning an iṣṭi and the killing of beasts and birds at a thirty-six-year rite [uncertain]. In such a case there is no offering to a deity in the flesh itself, as is shown by the Śruti. This he states.
+</details>
+
 <details><summary>राघवानन्दः (मन्वर्थचन्द्रिका)</summary>
 
 किंच भक्ष्यप्रसङ्गेन हिंसांकुर्वन्नत्यनुजानाति यज्ञार्थमिति । भृत्यानां भरणीयां । सदाचारंप्रमाणयति अगस्त्यैति ।

@@ -54,6 +54,13 @@ See Comparative notes for [Verse 4.234].
 [हेरे वेर्से ओर्देर् इस् छन्गेद्]
 </details>
 
+<details><summary>भारुचिः (En - GPT 6.2 Sol.)</summary>
+
+Therefore, with regard to this, he should not accumulate wealth [for himself; uncertain]. What then? He should give something every day, little by little. And because:
+
+[The transcript notes a change in the order of the verses.]
+</details>
+
 <details><summary>सर्वज्ञानारायणः (मन्वर्थनिबन्धः)</summary>
 
 धर्मस्तिष्ठतिकेवलः कृतस्न् ।

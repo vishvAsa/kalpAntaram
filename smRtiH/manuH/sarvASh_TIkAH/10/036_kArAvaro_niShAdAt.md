@@ -71,3 +71,8 @@ See Comparative notes for [Verse 10.6].
 
 वैदेह्याम् एव जायते इति, वक्ष्यमाणश्लोकलिङ्गान् । निषादात् कारावरनामा वर्णश् चर्मकरणवृत्तिर् वैदेह्यां जायते । वैदेहकाद् अन्ध्रमेदौ कारावरनिषादवर्णयोः स्त्रियोः, अन्ययोर् असंभवाद्, एतच्छ्लोकोपदिष्टयोश् च वर्णयोः संनिहितत्वाद्, वैदेहकाच् च वैदेह्याम् अन्ध्रमेदयोर् वर्णयोर् असंभवात् परिशेषात् कारावरनिषादस्त्रियाव् एव गृहेते । एवं हि स्त्रीवर्णभेदे वैदेहकाद् अन्ध्रमेदौ भिन्नवर्णौ युक्तौ न तु वैदेह्याम् ॥ १०.३६ ॥
 </details>
+
+<details><summary>भारुचिः (En - GPT 6.2 Sol.)</summary>
+
+He is born in a Vaidehī alone, because of the indication in the following verse. From a Niṣāda a varṇa named Kārāvara, having leatherwork as his livelihood, is born in a Vaidehī. From a Vaidehaka, the Andhra and Meda are born in women of the Kārāvara and Niṣāda varṇas, because the other possibilities do not occur, because the two varṇas taught in this verse are close at hand, and because the two varṇas Andhra and Meda cannot arise from a Vaidehaka in a Vaidehī. By elimination, the Kārāvara and Niṣāda women alone are taken. For thus, with a difference of varṇa of the woman, the two distinct varṇas Andhra and Meda from the Vaidehaka are proper, not in a Vaidehī.
+</details>

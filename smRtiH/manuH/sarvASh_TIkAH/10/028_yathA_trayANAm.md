@@ -69,6 +69,11 @@ See Comparative notes for [Verse 10.6].
 यथा ब्राह्मणक्षत्रियाभ्यां जनयितृभ्यां क्षत्रियावैश्ययोर् **आत्मास्य** द्विजत्वं **जायते** जातः सन्न् अधिकारसामर्थ्याद् द्विजो भवति, एवम् एव बाह्येष्व् अपि प्रातिलोम्येन वर्तमानेषु द्वाभ्याम् एव वैश्यक्षत्रियाभ्यां क्षत्रियाब्राह्मणयोर् **आत्मा** द्विजत्वं भवति । सति च द्विजत्व उपनयनादेः संस्कारस्य्[आनि]षेधं वक्ष्यति, "षड् एते द्विजधर्माणो भवन्ति" इति । एतावांस् तु विशेषः । यथैवानुलोमजाताः मातृदोषान् मातृहान्या न मातृजातीयाः, एवं प्रतिलोमजाताः पितृहान्या न पितृजातीयाः । [एवं च वैश्यक्षत्रियाभ्यां] प्रातिलोम्येन क्षत्रियाब्राह्मण्योर् यौ मागधसूतौ तयोर् अनुलोमजाताभ्यां सामान्यापादनं स्तुत्यर्थम्, स्तुतिश् च व्यवहारार्थ । अथ वा चण्डालादिप्रतिलोमपर्युदासार्था स्तुतिः ॥ १०.२८ ॥
 </details>
 
+<details><summary>भारुचिः (En - GPT 6.2 Sol.)</summary>
+
+Just as from the two parents, Brahmin and Kṣatriya, in Kṣatriya and Vaiśya women, the self is born with twice-born status, and on being born becomes twice-born by the force of eligibility, so also among those outside the varṇas proceeding in reverse order, from the two alone, Vaiśya and Kṣatriya, in Kṣatriya and Brahmin women, the self becomes twice-born. Even with twice-born status, he will state the prohibition of consecration of initiation and the like, “These six have the duties of the twice-born” [reading uncertain]. There is however this difference: just as those born in proper order, due to the mother's defect, through the deficiency of the mother do not belong to her jāti, so those born in reverse order through the father's deficiency do not belong to his jāti. Thus the assimilation of the Māgadha and Sūta, born in reverse order from a Vaiśya and Kṣatriya in Kṣatriya and Brahmin women, to the two born in proper order is praise, and the praise is for the purpose of dealings. Or the praise is to exclude those born in reverse order such as the Caṇḍāla.
+</details>
+
 <details><summary>मानवार्यभाष्यम्</summary>
 
 पदा०-(वा) अथवा (वने, वसन्, ग्रामात, अष्टौ, ग्रासान्, आहृत्य) वानप्रस्थ वन में बसता हुआ ग्राम से भोजन के आठ ग्रास लाकर (पुटेन, शकलेन, एव, पाणिना, प्रतिगृह्य, अश्नीयात) पत्ते, सकोरे वा हाथ पर रखकर भोजन करे ॥

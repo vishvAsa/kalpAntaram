@@ -53,3 +53,8 @@ This verse is quoted in *Parāśaramādhava* (Ācāra, p. 402);—and in
 
 सर्वथा प्रदर्शनम् एतत्- **यतो भयं** प्रपश्येत् तु **ततो विस्तारेयेद् बलम्** । सर्वत उदितेन **पद्मव्यूहेन सदा निविशेत** ॥ ७.१८८ ॥
 </details>
+
+<details><summary>भारुचिः (En - GPT 6.2 Sol.)</summary>
+
+This is a comprehensive indication: from whatever side he perceives danger, on that side he should extend his force. He should always encamp in the lotus formation extending on all sides.
+</details>

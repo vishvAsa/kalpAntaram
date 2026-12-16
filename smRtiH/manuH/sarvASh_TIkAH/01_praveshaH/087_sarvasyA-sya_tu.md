@@ -36,6 +36,11 @@ The divisions of time have been described. The qualifications of the Brāhmaṇa
 सर्गसृष्टिः सहचरितं जगत्साहचर्यवद् उच्यते । गुप्तिर् अनुच्छितिः । स्थितिश् च तदर्थं ब्राह्मणादीनां वक्ष्यमाणानि पृथक् कर्माण्य् अकल्पयत् धर्मवृत्त्यर्थानि । तानि च,
 </details>
 
+<details><summary>भारुचिः (En - GPT 6.2 Sol.)</summary>
+
+The term sarga, creation, denotes what is associated with the act of creation, just as an expression denoting association with the world does [uncertain construction]. Protection is non-destruction and continued existence. For that purpose he assigned separate duties to the Brāhmaṇas and the others, to be stated below, serving dharma and livelihood. These are:
+</details>
+
 <details><summary>सर्वज्ञानारायणः (मन्वर्थनिबन्धः)</summary>
 
 येषांतु यादशमिति प्राक्प्रतिज्ञातंप्रक्रमते सर्वस्येति । गुप्त्यर्थंब्राह्मणैर्यज्ञादिद्वारा अन्यैरक्षणादिद्वारा गुप्तिंरक्षांकर्तुं ।

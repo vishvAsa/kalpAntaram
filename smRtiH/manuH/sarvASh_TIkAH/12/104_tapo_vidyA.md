@@ -57,3 +57,14 @@ This verse is quoted in *Vīramitrodaya* (Saṃskāra, p. 512);—and in
 
 **तपसा कल्मषं हन्ति** । तपःशब्देन नित्यानि कर्माणि श्रौतस्मार्थान्य् उच्यन्त इत्य् उक्तं पुरस्तात् । तेषां नित्यानां कर्मणाम् अनुष्ठानेन कल्मषं हन्ति । तथा चोक्तं प्रायश्चित्तप्रकरणे "वेदाभ्यासो ऽन्वहं शक्त्या महायज्ञक्रिया क्षमा, शोधयन्त्य् आशु पापानि महापातकजान्य् अपि" इति । विद्यया परमात्मादिविज्ञानेनेत्य् उक्तं पुरस्तात् प्रकरणात् । **अमृतम् अश्नुते** । स एव ज्ञानकर्मणोर् अविरोधात् समुच्चयः पूर्वोपदिष्ट उपसंह्रियते । **अमृतम् अश्नुते** मोक्षम् ब्रह्मत्वं वा प्रापोनोतीत्य् अर्थः ॥ १२.१०४ ॥
 </details>
+
+<details><summary>भारुचिः (En - GPT 6.2 Sol.)</summary>
+
+He states the purpose of their combination. “Through austerity he destroys impurity”: it was stated earlier that the obligatory acts of Śruti and Smṛti are designated by the word austerity. By performing those obligatory acts he destroys impurity. And it was said in the section on expiation:
+
+वेदाभ्यासो ऽन्वहं शक्त्या महायज्ञक्रिया क्षमा । शोधयन्त्य् आशु पापानि महापातकजान्य् अपि ॥
+
+Daily study of the Veda according to one's capacity, performance of the great sacrifices and patience quickly purify sins, even those arising from great transgressions.
+
+“Through knowledge,” meaning knowledge of the Supreme Self and the rest, as stated earlier according to the context, “he attains immortality.” That very combination of knowledge and action, taught earlier because of their mutual non-contradiction, is here concluded. “He attains immortality” means that he attains liberation or the state of Brahman.
+</details>

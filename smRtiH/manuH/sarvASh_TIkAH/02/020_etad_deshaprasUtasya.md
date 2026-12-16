@@ -54,6 +54,11 @@ See Comparative notes for [Verse 2.18 (The Practice of Good Men)].
 अयम् अपि ब्रह्मर्षिदेशार्थवादः । एवं च नान्यत्राग्रजन्मनः **सकाशाच्** चरित्रशिक्षणप्रतिषेधः ।
 </details>
 
+<details><summary>भारुचिः (En - GPT 6.2 Sol.)</summary>
+
+This also is an explanatory statement in praise of the region of the Brahmarṣis. There is thus no prohibition on learning one's conduct from a man of the foremost birth in another region.
+</details>
+
 <details><summary>सर्वज्ञानारायणः (मन्वर्थनिबन्धः)</summary>
 
 एतत्पदेन ब्रह्मावर्तस्यापि ग्रहणं चरित्रं चरणीयम् ।

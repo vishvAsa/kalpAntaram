@@ -63,3 +63,8 @@ the expiating of the sin of killing the elephant and such animals, he shall perf
 
 अनेन च गम्यते प्रायश्चित्तेषु दानं प्रथमकल्पिकम्, येन तदभावे कृच्छ्रम् इह शास्ति ॥ ११.१३८ ॥
 </details>
+
+<details><summary>भारुचिः (En - GPT 6.2 Sol.)</summary>
+
+And from this it is understood that in expiations giving is the primary alternative, because in its absence he prescribes the Kṛcchra here.
+</details>

@@ -71,6 +71,13 @@ See Comparative notes for [Verse 1.75 (Ākāśa produced out of ‘Mind’)].
 एभिः श्लोकैर् इमां महाभूतसृष्टिं सामान्यत उक्त्वा विशेषतो व्याचष्टे । एकप्रकरणार्थं च त्वन्यन् (?)महदादि तत् सर्वं पुनस् तथैवोत्पद्यत इति द्रष्टव्यम् एवमाद्यं न त्व् असृष्टिप्रक्रियाशेषम् अभिधायेदं प्रक्रिय्[आ]म् अधिकृत्योच्यते ।
 </details>
 
+<details><summary>भारुचिः (En - GPT 6.2 Sol.)</summary>
+
+**Bhāruci's commentary on 1.75–78**
+
+Having spoken in general terms of the creation of the great elements, he explains it in detail by these verses. For the sake of treating the subject as a single section, it is to be understood that everything else, beginning with mahat, arises again in the same way. This is said with reference to the present process of creation, not as an account of the remainder of another process of creation [uncertain closing construction].
+</details>
+
 <details><summary>सर्वज्ञानारायणः (मन्वर्थनिबन्धः)</summary>
 
 ज्योतिषस्त्विति । रसगुणत्वमात्मा स्वभावोवा यासांतारसगुणात्मिकाः । आदितोवा न्तरसृष्ट्यादौ । जलबूम्योरर्थक्रियायाःप्रसिद्धत्वेनानभिधानम् ।

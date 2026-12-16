@@ -56,3 +56,8 @@ See Comparative notes for [Verse 12.60].
 
 **स्तोकको वारि** पेयं **जलं प्लव** इत्य् अत्र सेकर्थम् ॥ १२.५३–६७ ॥
 </details>
+
+<details><summary>भारुचिः (En - GPT 6.2 Sol.)</summary>
+
+“Water, a Stokaka” refers to drinking water; in the statement “water, a Plava,” water intended for sprinkling or irrigation is meant.
+</details>

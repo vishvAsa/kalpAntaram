@@ -52,6 +52,11 @@ See Comparative notes for [Verse 9.90].
 यं वरं स्वयं कन्याधिगच्छति तस्यादोषार्थं कन्याया अदोषवचनम् ॥ ९.९१ ॥
 </details>
 
+<details><summary>भारुचिः (En - GPT 6.2 Sol.)</summary>
+
+The statement of absence of fault of the maiden is for the sake of absence of fault in the suitor whom she herself obtains.
+</details>
+
 <details><summary>मानवार्यभाष्यम्</summary>
 
 पदा०-(अमेध्याक्तानां) अमेध्य पदार्थ के लेप मे (मनां, द्रव्यशुद्धिषु) सब द्रव्य शुद्धियों में (यावत्) जब तक (तत्कृतः, गन्धः, च, लेपः) उसका गन्ध और लेप रहे (तावत्) तब तक (मृद्वारि, च, आदेयः) मिट्टी तथा पानी से उसको धोवे ।

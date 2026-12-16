@@ -70,3 +70,8 @@ form of Reprimand and (3) in the form of Fine,—shall be inflicted either sever
 
 अपराधापेक्षैषा दण्डप्रकॢप्तिः क्रमेण स्यात् । वधश् चात्र ताडने न तु मारणे, सामर्थ्यात् । तथा च दर्शयति — ॥ ८.१२९ ॥
 </details>
+
+<details><summary>भारुचिः (En - GPT 6.2 Sol.)</summary>
+
+This arrangement of punishment should be applied successively with reference to the offence. And *vadha* here means striking, not killing, by implication. Accordingly he shows:
+</details>

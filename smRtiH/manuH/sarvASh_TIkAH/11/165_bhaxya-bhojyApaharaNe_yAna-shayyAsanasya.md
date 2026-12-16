@@ -61,6 +61,11 @@ flowers, roots or fruits, the drinking of the five bovine products has been orda
 अत्र च संख्या भक्ष्यभोज्यादीनाम् आवृत्त्यपेक्षया सप्रत्ययाप्रत्ययतो वा ॥ ११.१६४ ॥
 </details>
 
+<details><summary>भारुचिः (En - GPT 6.2 Sol.)</summary>
+
+And here the enumeration is with regard to repetition of acts concerning things to chew and eat and the rest, or with regard to conscious and unconscious action.
+</details>
+
 <details><summary>मानवार्यभाष्यम्</summary>
 
 पदा०-(समानयानकर्मा) समानयानकर्मा (च) और (तथा, एव, विपरीतः) उसी प्रकार विपरीत=असमानयानकर्मा (सन्धिः, द्विलक्षणः) यह "सन्धि" के दो भेद (तदा, तु, आयति, संयुक्तः, ज्ञेयः) उसी समय अथवा भविष्यत काल के निमित्त जाने ॥

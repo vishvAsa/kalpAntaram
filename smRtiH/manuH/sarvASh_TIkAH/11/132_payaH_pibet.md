@@ -84,3 +84,8 @@ See Comparative notes for [Verse 11.131].
 
 समुद्रगामिन्यां विशिष्टायां स्नायाद् इत्य् अर्थः । सपरिष्करस्नानोपदेशपरतश् चैतत् सामर्थ्याद् विशिष्टम् उपदिश्यते । **सूक्तं वाब्दैवतं जपेत्** । सर्वेषु च पयःपानं सामर्थ्याद् उपवासो वा त्रिरात्रं सप्रत्ययाप्रत्ययवधोपेक्षया ॥ ११.१३१ ॥
 </details>
+
+<details><summary>भारुचिः (En - GPT 6.2 Sol.)</summary>
+
+[On travelling:] One incapable of travelling the road is understood as being extremely aged [the sentence appears defective]. [On bathing:] He should bathe in a particular river flowing to the sea, is the meaning. And because this is intended to teach bathing with its requisites, a particular one is taught by implication. Or he should recite a hymn to the waters. And in all cases, drinking milk or fasting for three nights is understood according to ability and with reference to conscious or unconscious killing.
+</details>

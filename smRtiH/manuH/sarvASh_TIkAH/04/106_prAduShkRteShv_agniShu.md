@@ -89,6 +89,11 @@ not study during the night: if it thunders in the morning they shall not study d
 अपरस् तु कल्पः । उद्यतेष्व् अग्निषु जुहुयाद् अपि विद्युत्स्तनितशब्दयोर् अन्यतरनिमित्तोपनिपाते ऽपि **सज्योतिः स्याद् अनध्यायः** । दिवैवेत्य् अर्थः । शेषं त्रयस्य प्रकृतस्य **[१८४]** विद्युत्स्तनितवर्षेषु । अत्र श्लोके विद्युत्स्तनितयोर् वर्षं तस्मिन् उपजाते **रात्राव्** अपि **दिवा**नध्यायः स्याद् अथ वा शेषे दृश्यमाने रात्राव् अपीति पूर्वसन्ध्यातो वा पश्चिमसन्ध्याशेषं तत्र भवत्वाद् विद्युत्स्तनितयोर् अपि शेषशब्द एवं च कृत्वा तच्छेषम् अपि गृह्यमाणं रात्राव् अनध्यायं करोति यथा दिवा पूर्वसन्ध्याभवं विद्युत्स्तनितम् इदं च विध्यन्तरक्रमाणाम् इत्य् अयं विकल्पः सर्वस्मिन् अध्यायप्रकरणे ऽनधिकृतो वेदितव्यः । विकल्पलिङ्गानि चात्रैव प्रतिश्लोकं दर्शयिष्यामः ।
 </details>
 
+<details><summary>भारुचिः (En - GPT 6.2 Sol.)</summary>
+
+This is another alternative. When the fires have been raised up, even though he may offer the sacrifice, upon the occurrence of either lightning or the sound of thunder as the occasion, there is suspension of study during the period of light, that is, by day. “The remainder” of the three under consideration, lightning, thunder and rain, in this verse apart from lightning and thunder is rain. When it occurs even at night, there is suspension as by day. Or “the remainder being observed, even at night”; or it is the remainder of the morning twilight or the evening twilight, and because they occur at that time the word “remainder” refers also to lightning and thunder. Thus even when the remainder of them is perceived, it causes suspension of study by night, just as lightning and thunder occurring in the morning twilight cause it by day. This option, concerning the order of the alternative rules [uncertain], is to be understood as applying throughout the section on suspension of study. We shall show the indications of optionality in this very section, in the respective verses.
+</details>
+
 <details><summary>सर्वज्ञानारायणः (मन्वर्थनिबन्धः)</summary>
 
 प्रादुष्कृताग्निकाले च विद्युत्सहिते स्तनितनिःस्वने वृष्टिशून्ये सज्योतिर्यदि प्रातस्तदायावदादित्यदर्शनं । यदि सायंतदा यावन्नक्षत्रस्थितिः शेषे प्रागुक्ते वक्ष्यमाणे चानध्यायनिमित्ते सति यथा दिवाकालिकोदिनियतोऽनध्यायस्तथा रात्रावपिनिमित्तपाते ग्राह्यः । एतच्च दिवसस्यवाध्ययनमुख्यकालत्वात् रात्रौनिमित्तपातेऽपि नाध्ययनशङ्कानिरासार्थमुक्तं शेषमिति क्वचित्पाठः । तत्राप्येवज्ञेयम् ।

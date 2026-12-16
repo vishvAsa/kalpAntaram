@@ -102,6 +102,13 @@ remain firm in their own duties.’
 > एवं च स्मृतिप्रामाण्ये तत्स्तुत्यर्थम् इदम् उच्यते ।
 </details>
 
+<details><summary>भारुचिः (En - GPT 6.2 Sol.)</summary>
+
+“Having examined all this in its entirety” means all action taught by Smṛti. The word nikhila, entire, shows that the word sarva is used in its primary sense, since its purpose is seen in both ways [wording damaged]. One should examine it with the eye of knowledge, that is, with the Veda. How? In the manner stated in the preceding verse. This being so, the learned man, the knower of the Vedic scripture, should devote himself to his own particular dharma on the authority of Śruti, not on human authority. For, after its connection with the Veda has been declared, its authority cannot properly come from some other source. Accordingly it was said, “विद्वद्भिः सेवितः सद्भिः” — “Practised by learned and good men” (2.1).
+
+Thus, the authority of Smṛti having been established, the following is said in its praise.
+</details>
+
 <details><summary>सर्वज्ञानारायणः (मन्वर्थनिबन्धः)</summary>
 
 सर्वैत्विति । सम्यग्वेक्ष्यालोच्य इदंमानवशास्त्रं एतच्छास्त्रोक्तेन ज्ञानरूपचक्षुषाऽनुपलभ्यमानवेदमूलेष्वधर्मसु उपलभ्यमानानन्तमूलेनच श्रुतेरपि प्रामाण्यतः प्रमाणत्वेन सिद्धेः तदुक्ते स्वधर्मे स्वसंपाद्येधर्मे निविशेत नितान्तमन्तःभवेत् । वैप्रसिद्धौ ।

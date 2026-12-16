@@ -80,6 +80,11 @@ should be addressed as *sister*, or *daughter*, or *mother*.’
 **परपत्नी तु या स्त्री स्यात्** । कीदृशी । तां विवृणोति । **असम्बन्धा च योनितः** । मातापित्रोः परपत्नी सेह विज्ञेया । **तां ब्रूयाद्** इत्य् एवं सम्भाषणनियमः तताक्षिस्समतिष्यते (?) ब्रह्मचारी कथंलक्षणो भवतीत्य् एवंरूपः । **सुभगे भगिनीति वा** । भवतीति यो ऽयम् अत्र इतिकरणः प्रश्लिष्टनिर्दिष्टः असौ शब्दः पदार्थको विज्ञेयः प्रतिपदोपस्थायी चेति । भगिनीत्य् अयं पुनर् उत्तरः प्रकारावरोधार्थः मातरं चेत्य् एवमादीनाम् । तथा च लोकप्रसिद्धिः । अयं च सम्भाष्य स्त्रीणाम् आत्मनश् च वयआनुरूप्येण सम्भाषणनियमो विज्ञेयः । अपरे तु व्यपदेशाद् (?) विकल्पम् अत्र वर्णयन्ति (?) । परपरिगृहीता स्त्री सुभगेति वाच्या । स्वपत्नी कुलजा भगिनी सन्दिग्धा भवतीति । तत् त्व् इदं स्यार्य्यं (स्यादार्थं?) प्रकरणात् । अयम् अन्यो ब्रह्मचारिधर्मः ।
 </details>
 
+<details><summary>भारुचिः (En - GPT 6.2 Sol.)</summary>
+
+“A woman who is another man's wife”: of what description? He explains this, “and not related by birth.” Here another man's wife who is unrelated through the mother or father is to be understood. “He should address her thus” is a rule of conversation, to be observed [damaged wording] by the Vedic student, in the form of the word bhavatī, or subhage or bhaginī. The particle iti occurring here joined to bhavatī is to be understood as indicating the word itself, and as accompanying the expression in question. The latter alternative, bhaginī, is intended to include further forms of address, such as “mother.” Such is the usage current in the world. This rule of conversation is to be understood in accordance with the respective ages of the women addressed and of oneself. Others, because of the specification [uncertain], describe an alternative here: a woman taken in marriage by another should be addressed as subhagā; a woman of one's own family as bhaginī; one whose relation is doubtful as bhavatī [the wording concerning one's wife is uncertain]. But this is to be considered in light of the context [damaged]. Here is another duty of the Vedic student.
+</details>
+
 <details><summary>सर्वज्ञानारायणः (मन्वर्थनिबन्धः)</summary>
 
 असंबद्धयोनितः स्वोत्पत्तिस्थानेन मात्रापित्रा च समंब्रूयात् । अभिवाद्याय तु भगिनी

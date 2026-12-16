@@ -50,3 +50,8 @@ See Comparative notes for [Verse 9.243].
 
 तस्मात् तद् धनं राज्ञा न ग्राह्यम् । किं चान्यत् ॥ ९.२४५ ॥
 </details>
+
+<details><summary>भारुचिः (En - GPT 6.2 Sol.)</summary>
+
+Therefore that wealth is not to be taken by the king. And there is another thing.
+</details>

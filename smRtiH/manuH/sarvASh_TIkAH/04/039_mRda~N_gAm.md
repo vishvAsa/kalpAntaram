@@ -76,6 +76,11 @@ trees he shall salute; and he shall pass by all auspicious objects in such a way
 शास्त्रे लोके वा देवताधिष्ठानेन ।
 </details>
 
+<details><summary>भारुचिः (En - GPT 6.2 Sol.)</summary>
+
+Because a deity presides over them, according to the treatise or worldly practice.
+</details>
+
 <details><summary>सर्वज्ञानारायणः (मन्वर्थनिबन्धः)</summary>
 
 मृदमुद्धृत्य स्थापितां दैवतंदेवतार्चनं । प्रदक्षिणानि कुर्वीत तान् दक्षिणपाश्र्वे कृत्वा गच्छेत् । प्रज्ञातान्प्रसिद्धान् । ग्रामादिषु प्रधानवृक्षान् ।

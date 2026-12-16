@@ -126,3 +126,8 @@ months, through sacrificing, teaching and the like, or though occupying the same
 
 इदम् अपि च प्रायश्चित्तं महापातकिभिर् एव संबन्धे स्यात्, गोघातादिसंबन्धे तु सामान्यविहितं कल्प्यम् ॥ ११.१८० ॥
 </details>
+
+<details><summary>भारुचिः (En - GPT 6.2 Sol.)</summary>
+
+And this expiation should be in connection with those guilty of great fall-producing sins alone; in connection with cow-killers and the others the generally prescribed one is to be determined.
+</details>

@@ -102,6 +102,11 @@ Pāṭhīna, the Rohita, the Rājīva, Siṃhatuṇḍa and Śakula, one should 
 **बकबलाककाकोल**निमज्ज**मत्स्यादानां** प्रतिषेधे सिद्धे मत्स्याग्रहणात् तदन्येषां विकल्पः प्रतिषेधस्यानुमीयते । मत्स्यादा अपक्षिणो ऽपि । मत्स्यादग्रहणेनाभक्ष्या विज्ञेया मेनकादत्तः (मौकल्यादयः?) क्रियानिमित्तत्वात् मत्स्यादशब्दस्य । **काकोल**श्येनः देशान्तरसिद्धः । अयं साब्धीकेष्व् एवम् उच्यत इति ल(?) सिद्धं **विड्वरह**प्रतिषेधाच् चारण्यभवाभ्यनुज्ञा (?) । ग्रामभवादिप्रतिषेधश् (?) च पूर्वत्र प्रकरणाच् छकुनिविशेषार्थो विज्ञेयः । एवं चेह **विड्वराह**ग्रहणम् अर्थवद् भवति । "**मत्स्यान् एव च सर्वशः**" इत्य् अयम् उत्सर्गः सामान्यविषयः मत्स्यनिन्दार्थवादः ।
 </details>
 
+<details><summary>भारुचिः (En - GPT 6.2 Sol.)</summary>
+
+Since the prohibition of the baka, balākā and kākola, as diving fish-eaters, is established, from the separate mention of fish-eaters an option with regard to the prohibition of the others is inferred. Fish-eaters other than birds too are understood to be inedible from the mention of fish-eaters, such as [the animal name is corrupt], because the expression “fish-eater” is based on the activity. The kākola is a hawk, known by that name in another region; this is the designation employed by grammarians [uncertain reading]. From the prohibition of the village pig, the permission of one found in the forest is established. The previous prohibition of village-dwelling creatures and so on is to be understood from the context as referring specifically to birds. Thus the mention of the village pig here is meaningful. “And fish of every kind”: this is a general rule, and the following explanatory statement censures fish.
+</details>
+
 <details><summary>सर्वज्ञानारायणः (मन्वर्थनिबन्धः)</summary>
 
 बलाका बिसकण्ठी । काकोलोद्रोणकाकः तेन काकमाचोपलक्षणम । मत्स्यादान् मत्स्यभक्षिणोन्यानपि वराहान् तथा विड्राहान विष्ठाभक्षकान् । मत्स्यानेवच सर्वशः सर्वे मत्स्यानभक्ष्याइत्यर्थः ।

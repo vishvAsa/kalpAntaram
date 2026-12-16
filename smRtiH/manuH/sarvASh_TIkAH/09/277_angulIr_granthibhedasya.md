@@ -81,3 +81,8 @@ second, the remaining fingers shall be cut off; and for the third, he shall be p
 
 कृतनिग्रहस्यापि निग्रहोपदेशश् छिन्नहस्तचरणो ऽपि पुनः केनचिद् उपायान्तरेण चौर्यम् आसेवतः ॥ ९.२७७ ॥
 </details>
+
+<details><summary>भारुचिः (En - GPT 6.2 Sol.)</summary>
+
+This teaching of restraint even of one already punished concerns one who, even though his hand and foot have been cut off, again resorts to theft by some other means.
+</details>

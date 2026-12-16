@@ -89,6 +89,11 @@ along with his servants, sons and relations, and accompanied by guests, he shall
 श्राद्धं (द्धे?) परिषिच्य नियमनम् इदम् उच्यते । **ज्ञात्यादिभ्यो** दारञ्च (?) (दातव्यं?)
 </details>
 
+<details><summary>भारुचिः (En - GPT 6.2 Sol.)</summary>
+
+The rule is stated after sprinkling water at the śrāddha. Food is to be given to the relatives and others. [The last words of the commentary are uncertain; read as dātavyam, 'to be given'.]
+</details>
+
 <details><summary>सर्वज्ञानारायणः (मन्वर्थनिबन्धः)</summary>
 
 ज्ञातिप्रायं ज्ञातिभिः सपिण्डैर्बहुभिर्भुक्तमन्नंयथा भवति तथा प्रकल्पयेत् कुर्यात् । बान्धवान्मातुलादीन् संबन्धिनः ।

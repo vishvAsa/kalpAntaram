@@ -62,3 +62,8 @@ their unmixed form, or food kept overnight, or the leaves of the *Ṛcīka* plan
 
 **मेध्यानि** यानि प्रतिषिद्धानि । अत्र चापकरणम् एव प्रायश्चित्तं नायत् ॥ ११.१५२ ॥
 </details>
+
+<details><summary>भारुचिः (En - GPT 6.2 Sol.)</summary>
+
+Those pure ones which are forbidden. And here removal itself is expiation, not another thing.
+</details>

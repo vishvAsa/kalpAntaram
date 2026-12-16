@@ -25,3 +25,8 @@ title = "206 सह वापि"
 
 मित्रीकरणं त्व् इदं यातव्यस्य यात्राफलम्, जित्वा च तम् एव स्थापयेत् । सहकृतम् अभिरक्षन् मित्रीभूतो मित्रकार्यं काले करिष्यतीति भूमिहिरण्याभ्यां वा संधाय प्रतिनिवर्तेत ॥ ७.२०६ ॥
 </details>
+
+<details><summary>भारुचिः (En - GPT 6.2 Sol.)</summary>
+
+Here making the person against whom the expedition is undertaken a friend is the result of the expedition. Having conquered him, he should establish him himself. Protecting the alliance made, he thinks, “Having become a friend, he will do a friend's work at the proper time”; or having made peace on the basis of land or gold, he should return.
+</details>

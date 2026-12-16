@@ -40,6 +40,18 @@ title = "016 तथाऐव सप्तमे"
 एवं च सति पूर्वस्याप्य् अयम् एव क्रमो विज्ञेयः । तथा च गौतमः- "द्रव्यादानं विहाहसिद्ध्यर्थं धर्मतन्त्रसंयोगे च शूद्राद्, अन्यत्रापि शूद्रात्" इति ॥ ११.१५ ॥
 </details>
 
+<details><summary>भारुचिः (En - GPT 6.2 Sol.)</summary>
+
+Taking from others is prescribed as previously even when there is the occasion of oneself and one's family being overcome by hunger. “Particularly a Brahmin” continues in force. From the statement “without storing it for the morrow,” he permits a quantity to be taken sufficient for a day and night, not more. And the statement “from one deficient in rites” is for establishing the order. Accordingly another Smṛti:
+
+हीनाद् आदेयम् आदौ स्यात् तद् अलाभे सामाद् अपि ।  
+असंभवे त्व् आददीत विशिष्टाद् अपि धार्मिकात् ॥
+
+“First it should be taken from an inferior person; failing him, also from an equal. When that is impossible, he may take even from a distinguished righteous person.”
+
+Thus this same order is to be understood for the preceding rule also. Accordingly Gautama: “Taking property for the accomplishment of marriage and in the matter of the continuity of dharma from a Śūdra, and also elsewhere than from a Śūdra.”
+</details>
+
 <details><summary>मानवार्यभाष्यम्</summary>
 
 कर (अन्यायवर्त्तिषु, नरेषु) अन्याय में प्रवृत्त अपराधियों को (तं, यथार्हतः, संप्रणयेत्) राजा यथायोग्य दण्ड देवे ॥

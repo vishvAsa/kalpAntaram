@@ -116,3 +116,8 @@ property.
 
 यथैवौरसाभावे क्षेत्रजाद्यभिधानं दायविभागप्रकरणे ऽंशप्राप्त्यर्थं तथैव पुत्रिकापुत्रविधानं विज्ञेयम् । अपुत्रस्यैवैतत् स्यात् पुत्रिकापुत्रविधानम् । अनया संविदा "यद् अपत्यं भवेद् अस्यां तन् मम स्यात् स्वधाकरम्" पिण्डोदकप्रदम् इत्य् अर्थः । अस्यार्थवादः परकृतिरूप उदाह्रियते ॥ ९.१२७ ॥
 </details>
+
+<details><summary>भारुचिः (En - GPT 6.2 Sol.)</summary>
+
+Just as the statement of field-born sons and the like in the absence of the bodily son is in the section on division of inheritance for the purpose of acquiring a share, so the prescription of the son of an appointed daughter is to be understood. This prescription of the son of an appointed daughter is for a man without a son alone. By this agreement, “whatever offspring is born in her shall be mine, to perform the svadhā offering,” means to give the ball of food and water. An explanatory statement in the form of the deed of another is cited.
+</details>

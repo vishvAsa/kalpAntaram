@@ -53,3 +53,8 @@ is in consonance with spiritual and material welfare; he shall not deprive himse
 
 धर्मार्थकामानां वृद्धिं **चिन्तयेत्** । परस्परविरोधिनां राज्ञाम् अन्यतमविवृद्धौ तेषाम् उच्छित्तिर् जायते ॥ ७.१५०–५१ ॥
 </details>
+
+<details><summary>भारुचिः (En - GPT 6.2 Sol.)</summary>
+
+He should consider the increase of dharma, wealth and desire. For kings, with these in mutual conflict, their destruction occurs through the excessive increase of one of them.
+</details>

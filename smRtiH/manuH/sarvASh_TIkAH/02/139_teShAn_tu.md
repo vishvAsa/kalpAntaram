@@ -63,6 +63,18 @@ See Comparative notes for [Verse 2.138].
 इत्य् अतो राज्ञः सकाशात् स्नातकस्य मान्यस्थानतोपदेशो (?) युक्तः "उत्तमाङ्गोद्भवाज् ज्यैष्ठ्यात्" (म्ध् १.९६) इत्येवमादिनोक्तः (?) ।
 </details>
 
+<details><summary>भारुचिः (En - GPT 6.2 Sol.)</summary>
+
+Of those assembled together who are entitled to the same honour, the Snātaka and the king are necessarily to be honoured by the giving of the way now under discussion. In the case of persons other than these two, an alternative should be adopted in accordance with the grounds of honour belonging to the persons in vehicles and the others [uncertain]. But when the king and the Snātaka meet, “the Snātaka is entitled to the king's respect.” For he will say:
+
+वैशेषात् प्रकृतिश्रैष्ठ्यात् नियमस्य च धारणात् ।  
+संस्कारस्य विशेषाच् च वर्णानां ब्राह्मणः प्रभुः ॥ १०.३ ॥
+
+“On account of distinction, excellence of origin, the observance of restrictions, and the distinction of his sacraments, the Brāhmaṇa is lord of the varṇas” (10.3).
+
+Consequently the prescription that the Snātaka is entitled to respect from the king is fitting. It has been stated [also] by “उत्तमाङ्गोद्भवाज्ज्यैष्ठ्यात्” — “On account of his origin from the highest limb and his seniority” (1.96), and so on.
+</details>
+
 <details><summary>सर्वज्ञानारायणः (मन्वर्थनिबन्धः)</summary>
 
 तयोरप्यन्यापेक्षया स्नातकोमान्यैत्याह तेषांत्विति । स्नातकएवेत्यन्वयः । तथाच वर्त्मदानसामर्थ्ये यस्य योमान्यस्तेन न तस्य वर्त्मदेय मिति लभ्यते ।

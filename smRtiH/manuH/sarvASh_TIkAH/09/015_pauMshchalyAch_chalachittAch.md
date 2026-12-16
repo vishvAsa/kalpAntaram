@@ -62,3 +62,8 @@ See Comparative notes for [Verse 9.14].
 
 आसु पानाद्यवस्थासु । अतो न पूर्वविश्वासात् पानादिषुपेक्ष्याः (?) ॥ ९.१५ ॥
 </details>
+
+<details><summary>भारुचिः (En - GPT 6.2 Sol.)</summary>
+
+When they are in these conditions of drinking and the like. Therefore they should not be neglected in respect of drinking and the like because of previous trust.
+</details>

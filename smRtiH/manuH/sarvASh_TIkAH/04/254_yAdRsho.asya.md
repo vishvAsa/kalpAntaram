@@ -61,6 +61,11 @@ This verse is quoted in *Vīramitrodaya* (Āhnika, p. 492), which explains ‘*�
 **यादृशो ऽस्य भवेद् आत्मा** नववृत्तादिभिर् **यादृशं च चिकीर्षितम्** आत्मनो वा रक्षादिप्रयोजनं दृष्टार्थम् अदृष्टार्थं वा ब्राह्मणारिराधयिषया गुणप्रधानभावेन चोभयं **यथोपचरेद् एनं** शिल्पकृषिवाणिज्यादिभिर् न दासः पुनर् उक्तदोषप्रसङ्गात् । उक्तं हि "गोपालो दासनापितौ" (म्ध् ४.२५३) इति । तथात्मानं निवृत्तं कृत्वा सत्येन निवेदयेन् नान्यथा येन –
 </details>
 
+<details><summary>भारुचिः (En - GPT 6.2 Sol.)</summary>
+
+“As his self is”: by his new [or former] conduct and the rest. “As his intention is”: for the sake of his own protection or the like, for a visible or unseen purpose, with the desire to honor a Brāhmaṇa, and both in the relation of subordinate and principal. “As he would render service to him”: by craft, agriculture, commerce and the rest. It does not refer to a servant [alone], because of the resulting fault of repetition; for it has been said “a cowherd, servant and barber” (4.253). Thus having set forth his own condition, he should make himself known truthfully, not otherwise. Because:
+</details>
+
 <details><summary>सर्वज्ञानारायणः (मन्वर्थनिबन्धः)</summary>
 
 आत्मनिवेदनप्रकारमाह यादृशैति । आत्मदे होजनितः कुलतः धर्मतश्च । चिकीर्षितं तदीयं कर्म । यथायावृत् तिलाभेन निवेदयेन्मां परिगृहाणेति ।

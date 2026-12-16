@@ -65,6 +65,11 @@ See Comparative notes for [Verse 8.181-182].
 पूर्वेणास्य संबन्धः । तथा चोक्तं "यो निक्षेपं याच्यमानः" इत्य् एवमादि ॥ ८.१८३ ॥
 </details>
 
+<details><summary>भारुचिः (En - GPT 6.2 Sol.)</summary>
+
+If he does not return that which is known to the presiding judge and was subsequently entrusted to him, then, having restrained him, he should be made to pay both, the first and the second.
+</details>
+
 <details><summary>मानवार्यभाष्यम्</summary>
 
 पदा०-(धर्मवित्) धर्म का जानने वाला गृहस्थ (वैडाल-व्रतिके, द्विजे) वैडालवृत्ति द्विज (बकव्रतिके, विप्रे) बकवृत्ति विप्र (तु) और (नावेदविदि) वेद के न जानने वाले को (न, वार्यपि, प्रयच्छेत्) जल भी न देवे अर्थात द्विज वा विप्र नामधारी का जल से भी सत्कार न करे ॥

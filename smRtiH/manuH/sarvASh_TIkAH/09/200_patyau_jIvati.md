@@ -60,3 +60,8 @@ presents made to the mother, the daughter shall take.’
 
 दायादानाम् अयं प्रतिषेधः । आत्मीयानां त्व् औरसपुत्राणाम् अनुज्ञातो विभागः ॥ ९.२०० ॥
 </details>
+
+<details><summary>भारुचिः (En - GPT 6.2 Sol.)</summary>
+
+This is a prohibition for the heirs. But division by their own bodily sons is permitted.
+</details>

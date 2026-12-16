@@ -52,3 +52,8 @@ p. 72b).
 
 यात्रोपन्यासश् चित्तप्रणिधानार्थः ॥ ७.१८१ ॥
 </details>
+
+<details><summary>भारुचिः (En - GPT 6.2 Sol.)</summary>
+
+The introduction of the expedition is for the concentration of the mind upon it.
+</details>

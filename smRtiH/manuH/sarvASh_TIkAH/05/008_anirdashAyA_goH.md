@@ -122,6 +122,11 @@ milk of the cow in heat;—nor of the cow whose calf is absent or dead, of the c
 उष्ट्रैकशब्दाविकानां वचसो नित्यप्रतिषेधः प्रायश्चित्तस्मृत्यन्तरसमाचाराद् विज्ञेयः । **सन्धिनीक्षीरं** या सायम् अदुग्धा प्रातस् तद् उच्यते । गर्भिणी या सन्धिनी । ये (?) गर्भसम्बन्धाद् धेतोः (?) सन्धिनीक्षीरं पठन्ति तेषाम् अतिशयो विवक्षितः । यद्य् अयम् अस्ति पाठः सवत्साया अपि (?) । **विवत्सायाश् च** विनाकृतवत्साया (?) मृतवत्साया वा । गोग्रहणाच् चाजामहिष्योर् अप्रतिषेधः ।
 </details>
 
+<details><summary>भारुचिः (En - GPT 6.2 Sol.)</summary>
+
+The prohibition of the milk of a camel, a single-hoofed animal and a ewe is to be understood as permanent, from the expiations taught in other Smṛtis and from established conduct. Saṃdhinī milk is what is so called when a cow has not been milked in the evening and is milked in the morning. A pregnant cow is a saṃdhinī [another explanation]. Those who read the expression saṃdhinī milk with reference to pregnancy intend a special circumstance [uncertain]. If this reading exists, it concerns even a cow with a calf. “Of one without a calf”: deprived of her calf, or one whose calf has died. Since the cow is mentioned, the milk of goats and buffaloes is not prohibited on this ground.
+</details>
+
 <details><summary>सर्वज्ञानारायणः (मन्वर्थनिबन्धः)</summary>
 
 अनिर्दशायाइति पेयूपान्तराद्दोषाधिक्यप्रदर्शनार्थम् । गोरित्यजामहिष्योरप्युपलक्षणम् । उष्ट्रैकशफाबिकपदैरुष्ट्रादिपयांम्युच्यन्ते । सन्धिनी वृषाक्रान्ता गौः ।

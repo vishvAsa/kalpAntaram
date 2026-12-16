@@ -47,3 +47,8 @@ See Comparative notes for [Verse 9.313].
 
 न चाविद्वान् इति परिभवनीयो ऽसौ, यस्मात् ।
 </details>
+
+<details><summary>भारुचिः (En - GPT 6.2 Sol.)</summary>
+
+And he is not to be despised on the ground that he is unlearned, because—
+</details>

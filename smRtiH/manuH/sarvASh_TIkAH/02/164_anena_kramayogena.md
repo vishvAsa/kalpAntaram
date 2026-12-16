@@ -63,6 +63,11 @@ Students.’
 प्रकृतार्थोप्संहारार्थः श्लोकः । एवं च सत्य् अनेन ब्रह्मचारिणैवं संस्कृतात्मना –
 </details>
 
+<details><summary>भारुचिः (En - GPT 6.2 Sol.)</summary>
+
+The verse concludes the matter under consideration. This being so, the brahmacārin, whose self has thus been refined:
+</details>
+
 <details><summary>सर्वज्ञानारायणः (मन्वर्थनिबन्धः)</summary>
 
 धर्मानुक्त्वोपसंहरति अनेनेति । क्रमयोगेन क्रमिकेणयोगेन यत्नेन संस्कृतात्मा शोधितात्मा शनैरत्वरितः संचिनुयात्वेदाधिगमरूपंतपः ।

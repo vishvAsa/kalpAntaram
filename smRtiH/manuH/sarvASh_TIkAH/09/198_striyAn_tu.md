@@ -57,3 +57,8 @@ It is quoted in *Aparārka* (p. 721), which adds the following notes:—‘*Pitr
 
 षड्विधस्या[पि स्त्रीधन]स्यापुत्रायाम् [अतीतायां ग्रहणे न्याय्ये] सति **पित्रा दत्तम्** इत्य् एतद् अत्र निदर्शनार्थं सर्वस्त्रीधनानां विज्ञेयम् । [मृत]पुत्रायाश् च विभागं वक्ष्यति । **ब्राह्मणी तद् धरेत् कन्या** इति नियमात् क्षत्रियादिकन्यानाम् [अयं निय]मः । एतद् ब्राह्मणादीनाम् । ब्राह्मणीक्षत्रियावैश्यासूढास्व् असवर्णस्त्र्युपरमे ब्राह्मणादिकन्याभ्यो धनदानं विज्ञेयम् ॥ ९.१९८ ॥
 </details>
+
+<details><summary>भारुचिः (En - GPT 6.2 Sol.)</summary>
+
+Even when the taking of the sixfold strīdhana upon the death of a woman without a son is proper, the expression “given by the father” is to be understood here as illustrative of all kinds of women's wealth. And he will state the partition in the case of a woman whose son has died. From the restriction “a Brahmin maiden should take that,” there is this restriction concerning Kṣatriya maidens and the rest. This is for Brahmins and the rest. When Brahmin, Kṣatriya and Vaiśya women are married, at the death of a woman of another varṇa the giving of wealth to the Brahmin and other maidens is to be understood. [The passage is partly damaged and its precise application is uncertain.]
+</details>

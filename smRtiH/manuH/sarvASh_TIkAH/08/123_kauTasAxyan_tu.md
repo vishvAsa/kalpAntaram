@@ -91,6 +91,11 @@ See Comparative notes for [Verse 8.118].
 [एकदानृतवादिनां दण्डाः पूर्वोक्ताः], अभ्यसतां तु कौटसाक्ष्यं त्रयाणां वर्णानां दण्डश् चायं यथाशास्त्रम् । प्रवासनं च मारणं शास्त्रान्तरे परिभाषितत्वाद्, इह च तदभ्यासान् निर्वासनम् एव [प्रतिपद्यते **ब्राह्मण]म् एव विवासयेत्** इति । गृहभङ्गेन चायोजयेद् इत्य् अर्थः । पूर्वस्मिंश् चार्थे प्रवासनशब्दस्य निर्वासनं ब्राह्मणस्यैव ॥ ९.१२४ ॥
 </details>
 
+<details><summary>भारुचिः (En - GPT 6.2 Sol.)</summary>
+
+The penalties for those speaking falsely on one occasion have already been stated. For those who repeatedly give false testimony, this is the penalty according to the treatise for three varṇas. *Pravāsana* means killing, because it is technically defined in another treatise; and here, owing to the repetition [of the offence], mere expulsion is prescribed for the Brāhmaṇa alone: “he should drive him from his residence.” It means that he should cause him the loss of his home. On the former interpretation of the word *pravāsana*, mere expulsion applies to the Brāhmaṇa alone. [The source gives 9.124 at the end of this commentary.]
+</details>
+
 <details><summary>मानवार्यभाष्यम्</summary>
 
 पदा०-(अतिकल्पं) मातः उषःकाल (अतिमायं) सायं काल=सन्ध्या समय अन्धकार होजाने पर(अतिमध्यन्दिने, स्थिते) ठीक दोपहर के समय (अज्ञातेन, समं) अनजान के साथ (एको, वृषलैः, सह) अकेला और दुष्ट के साथ (न, गच्छेत्) मार्ग न चले ॥

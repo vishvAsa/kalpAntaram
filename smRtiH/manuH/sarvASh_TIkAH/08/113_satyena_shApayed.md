@@ -65,3 +65,8 @@ Kṣatriya by his conveyance and by his weapons, the Vaiśya by his gold, grains
 
 असाक्षिके तत्त्वाभिगमार्थं ब्राह्मणादीन् वर्णान् अभियुक्तान् यथोपदेशं शपथैर् एभिः शापयेत् ॥ ८.११४ ॥
 </details>
+
+<details><summary>भारुचिः (En - GPT 6.2 Sol.)</summary>
+
+In a matter without witnesses, for the sake of discovering the truth, he should cause the persons accused, of the varṇas beginning with Brāhmaṇa, to swear by these oaths in accordance with the instruction.
+</details>

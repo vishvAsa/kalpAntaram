@@ -102,6 +102,11 @@ at the root-end of the kuśa.’
 द्वौ च लेपभागिनौ परतेः (?) । अपरे तु त्रीन् आहुः ।
 </details>
 
+<details><summary>भारुचिः (En - GPT 6.2 Sol.)</summary>
+
+There are two ancestors beyond those [receiving the balls] whose portion is what adheres to the hand [the reading of the last word is uncertain]. Others say there are three.
+</details>
+
 <details><summary>सर्वज्ञानारायणः (मन्वर्थनिबन्धः)</summary>
 
 लेपभागिनां लेपभागिनोवृद्धप्रपितामहादीनुद्दिश्येत्यर्थः ।

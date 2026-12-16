@@ -76,3 +76,8 @@ oblations of clarified butter, with the *Kūṣmāṇḍa Mantras*,—and reciti
 
 **कौत्सं** सूक्तम् "अप नः शोशुचद् अघम्" इत्य् अष्टर्चलक्षीतम् । वाग्दैविकं **वासिष्ठम्** "प्रतिस्तोमेभिर् उषसं वसिष्ठाः" इत्य् एतत् । **माहेन्द्रम्** "महाम् इन्द्रो य ओजसा" इत्य् एतद् अष्टाचत्वारिंशद् अर्चम् । अन्ये तु "माहित्रम्" पठन्ति । मन्त्रं चेमम् आहुः- "माहित्रीणामवो ऽस्तु" इत्य् एवम् । **शुद्धवत्य** ऋचः प्रसिद्धाः ॥ ११.२४६ ॥
 </details>
+
+<details><summary>भारुचिः (En - GPT 6.2 Sol.)</summary>
+
+The Kautsa hymn is the one comprising eight verses, beginning अप नः शोशुचद् अघम् (“May our sin burn away”). The Vāsiṣṭha sacred to Speech is the one beginning प्रतिस्तोमेभिर् उषसं वसिष्ठाः (“The Vasiṣṭhas, with responsive praises, [approach] Dawn”). The Māhendra is the hymn of forty-eight verses beginning महाम् इन्द्रो य ओजसा (“Great is Indra, who by his might”). Others read māhitram, and give the mantra beginning माहित्रीणाम् अवो ऽस्तु [reading uncertain]. The Śuddhavatī verses are well known.
+</details>

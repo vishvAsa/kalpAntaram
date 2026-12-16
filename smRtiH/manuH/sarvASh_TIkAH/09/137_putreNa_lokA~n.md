@@ -66,3 +66,8 @@ Sacrifices with hundreds of sacrificial fees,—these are not equal even to the 
 
 दौहित्रप्रशंसार्थः श्लोकः । कथम् । पौत्र एवायं दौहित्र इति कृत्वा स्तूयते मृतस्योपकारविशेषसंबन्धेन । कथम् । पुत्रिणो हि प्रमीताः पितृगणापन्नाः पितृवत् पूजार्हाः पुत्रपौत्रप्रपौत्रैर् विधिसामर्थ्याद् उपहृतस्य कव्यस्य प्रतिग्रहमात्रभोगाद् आ चतुर्थात् पुरुषात् संसारम् आपन्नाः तत्रासत इति । शास्त्रसामर्थ्याद् एतद् गम्यते । एवं हि पुत्रादिभिर् लोकादीञ् जयतीत्य् अयं संस्तव उपपद्यते । तथा च नामधेयनिर्वचनम् अत्र दर्शयति ॥ ९.१३७ ॥
 </details>
+
+<details><summary>भारुचिः (En - GPT 6.2 Sol.)</summary>
+
+The verse is for praising the daughter's son. How? This daughter's son is indeed a grandson; thus he is praised in connection with the special benefit to the deceased. How? Men possessed of sons, when dead, having attained the group of ancestors, are worthy of worship like the ancestors. Through the mere enjoyment of receiving the ancestral food brought by sons, grandsons and great-grandsons according to the implication of the rule, they remain there, up to the fourth person, subject to transmigration. This is understood from the implication of the śāstra. For thus this praise that one conquers the worlds and the like through sons and the rest is justified. Accordingly he shows the derivation of the designation.
+</details>

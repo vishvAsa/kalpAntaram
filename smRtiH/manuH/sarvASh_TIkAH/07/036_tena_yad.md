@@ -43,3 +43,8 @@ By the King and his ‘servants’—*i.e*., his assistants—whatever has to be
 
 श्रोतॄणाम् अवधानार्थः श्लोकः ॥ ७.३६ ॥
 </details>
+
+<details><summary>भारुचिः (En - GPT 6.2 Sol.)</summary>
+
+The verse is intended to draw the attention of the hearers.
+</details>

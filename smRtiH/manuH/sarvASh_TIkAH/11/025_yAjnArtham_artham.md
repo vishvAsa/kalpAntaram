@@ -55,6 +55,11 @@ See Comparative notes for [Verse 11.24].
 शूद्राद् अन्येभ्यो द्विजातिभ्यो नित्यार्थं भिक्षितस्य काम्यार्थं वा नियमतः सर्वस्योपयोगार्थम् इदम् आरब्धं वाक्यम् । अधुना विहितधर्मस्तुत्यर्थम् इदम् आरभ्यते ॥ ११.२४ ॥
 </details>
 
+<details><summary>भारुचिः (En - GPT 6.2 Sol.)</summary>
+
+This statement is undertaken for the obligatory application of all that has been begged from twice-born persons other than a Śūdra, for an obligatory or optional rite. Now this is undertaken for the praise of the prescribed dharma.
+</details>
+
 <details><summary>मानवार्यभाष्यम्</summary>
 
 पदा०-(यत्र, श्यामः, लोहिताक्षः, पापहा, दण्डः, चरति)

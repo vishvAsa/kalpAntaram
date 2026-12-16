@@ -116,3 +116,8 @@ Or, the whole of the present verse, as also the next, is meant to be illustrativ
 
 यस्मात् परस्यार्थं कुर्वन्ति दृष्टानि साक्षिप्रतिभूकुलानि, अतो नानिच्छातस् तानि कारयेत् साक्ष्यादीनि । **चत्वारस् तूपचीयन्ते** विप्रादयः परार्थम् एव कुर्वन्तः, **विप्रस्** तावन् नादित्सन्तं दापयेत् दातारम्, **आढ्यश्** च वृद्ध्यर्थम् अजिघृक्षन्तं न ग्राहयेत्, **वणिक्** च नाचिकीर्षन्तं कारयेत् लाभार्थी । एवं नृपो ऽपि नाव्यवजिहीर्षन्तं व्यवहारयेत् । एवं च सत्य् अयं श्लोको ऽर्थस्य बलात् कृतस्य पदार्थस्य निवृत्तिप्रदर्शनार्थो ऽपि विज्ञेयः । यतश् चैतद् एवम् अतो बलवान् अपि सन् राजा, व्यवहाराद् अन्यत्र — ॥ ८.१६८ ॥
 </details>
+
+<details><summary>भारुचिः (En - GPT 6.2 Sol.)</summary>
+
+Because it is observed that witnesses, sureties and families accomplish another's interest, those acts of testimony and the rest should not be imposed upon the unwilling. Four, the Brāhmaṇa and the others, are increased in wealth while accomplishing the interest of another. A Brāhmaṇa should not make a donor give if he does not wish to give; a wealthy man should not make one who does not wish to borrow take a loan for the sake of interest; nor should a merchant cause one who does not wish to transact to do so for the sake of gain. Likewise the king should not cause one who does not wish to litigate to litigate. Thus this verse also is to be understood as showing the reversal of what has been done by force. Since this is so, even the powerful king, outside litigation:
+</details>

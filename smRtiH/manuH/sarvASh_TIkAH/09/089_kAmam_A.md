@@ -52,3 +52,8 @@ See Comparative notes for [Verse 9.88].
 
 अनेन चाप्राप्तकालदानेन परस्याप्राप्तकालस्य कन्याप्रतिग्रहो ऽनुमीयते । येन प्राप्नोत्य् अप्राप्तां न प्रतिग्रहीष्यति । अर्थगृहीतत्वाच् च प्राप्तकालसंयोगस्याप्राप्ते काले दानकीर्तनं नार्थवादिक्रियते ॥ ९.८९ ॥
 </details>
+
+<details><summary>भारुचिः (En - GPT 6.2 Sol.)</summary>
+
+And by this gift before the proper age, the acceptance of a maiden before the proper age by the other is inferred, for otherwise it follows that he would not accept one who has not attained the age. And because union at the proper time is implicitly included, the mention of giving before the proper time is not treated merely as an explanatory statement.
+</details>

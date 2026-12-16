@@ -56,3 +56,8 @@ during twelve days, that is called the *Parākakṛcchra*, which destroys all si
 
 स चायं कृच्छ्रातिकृच्छ्रो गौतमीयो ऽभिहितः ॥ ११.२१२–२१४ ॥
 </details>
+
+<details><summary>भारुचिः (En - GPT 6.2 Sol.)</summary>
+
+This is the kṛcchrātikṛcchra stated in the Gautama text.
+</details>

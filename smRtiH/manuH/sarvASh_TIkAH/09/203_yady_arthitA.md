@@ -131,3 +131,8 @@ entitled to inheritance when he belongs to the same caste as his father; so also
 
 **क्लीबादीनाम्** इति चात्र सामर्थ्यान् न बहुव्रीहौ तद्गुणसंविज्ञानं भवति । एवं च क्लीबाद् अपरे तु गृह्यन्ते । येन धर्मप्रजार्थं दाराणां संग्रहः यतस् तद् अभावात् क्लीबस्य नास्ति संग्रहः । अपुत्रस्यानधिकाराद् आधाने । अथ स्मार्तकर्मापेक्षो दारसंग्रहः । ततः क्लीबस्याप्य् अत्र ग्रहणं युक्तं तद्गुणसंविज्ञानबहुव्रीहिणा ॥ ९.२०३ ॥
 </details>
+
+<details><summary>भारुचिः (En - GPT 6.2 Sol.)</summary>
+
+In the expression “the impotent and the rest,” by implication the compound does not convey inclusion of the quality denoted by its first member [tadguṇasaṃvijñāna]. Thus those other than the impotent are understood. For taking wives is for dharma and offspring; hence because of the absence of that, there is no taking of a wife by an impotent man, because one without a son is ineligible for establishing the sacred fires. But if taking a wife is with reference to Smārta rites, then inclusion of the impotent also here is proper, by a bahuvrīhi compound which conveys inclusion of the quality denoted by its first member.
+</details>

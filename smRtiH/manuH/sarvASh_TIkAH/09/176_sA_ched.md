@@ -66,3 +66,8 @@ It is quoted in the *Nṛsiṃhaprasāda* (Vyavahāra 38a.)
 
 पाणिग्रहणमात्रेण दूषिता यद्य् अपि भर्तृगृहाद् गतप्रत्यागता भवेत् अक्षतयोनि[ः] पुनः संस्कार्या ॥ ९.१७६ ॥
 </details>
+
+<details><summary>भारुचिः (En - GPT 6.2 Sol.)</summary>
+
+Though she has been defiled by the mere taking of the hand, if she has gone away from her husband's house and returned, a woman who has not had intercourse is to undergo the sacrament again.
+</details>

@@ -135,6 +135,13 @@ for the study of the Subsidiary Sciences, or of Itihāsas and Purāṇas, or of 
 **पय**आदीनि । सो ऽयं फलविधिः फलार्थवादो बाधितविधिस्तुत्यर्थः । <u>अपरे</u> तु "पयो धर्म न्यन्ते (?) शुद्धिसामान्योत्मेदोर्थं (?) पुष्टिहेतुसामान्यात् । कामम् (?) **घृतं** स्नेहसारूप्यात् । मध्य (मधु?) एव गोऽन्नरसैतात्" इति । ब्रह्मचारिप्रकरणोपदिष्टास् तद्धर्माः प्रकरणसामर्थाद् अन्यत्र न प्राप्नुवन्तीष्यते च (?) । अन्यत्र तेषां कतिचिच् (?) चान्तरेण शास्त्रारम्भयत्नं न सिद्ध्यतीति यत एवमर्थम् इदम् आरभ्यते ।
 </details>
 
+<details><summary>भारुचिः (En - GPT 6.2 Sol.)</summary>
+
+In the injunction “वेदः कृत्स्नोऽधिगन्तव्यः” — “The whole Veda is to be acquired” (2.165), the study of the auxiliaries is taught together with study of the Veda. Consequently the omission of study during a suspension of Vedic study would apply to these also. To counter this, in the present section, on the occasion of discussing Brahmayajña, the prohibition against omitting study during such a suspension applies to the Kalpa and the other auxiliaries [the wording is uncertain]. Alternatively, this is an explanatory illustration for the Brahmayajña, and has its own application by inference. Others interpret the words “in the auxiliaries of the Veda” as referring to an act relating to a fault [uncertain]. He will prescribe a suspension of study in “उपाकर्मणि चोत्सर्गे त्रिरात्रं क्षपणं स्मृतम्” — “At the commencement and the cessation of study, a suspension of three nights is prescribed” (4.119). Even on that occasion, they say, one should study. This is not correct, because it would be established by the latter part of the verse alone.
+
+“And in the daily recitation”: the daily (naityaka) is simply that which is obligatory, the Brahmayajña. There is no observance of a suspension of study. The rule applicable to other study for acquiring and retaining the text does not already apply in this way to study of the auxiliaries and the Brahmayajña; therefore this is prescribed [the exact construction is uncertain]. “And in the mantras for oblations”: the mention of oblation-mantras serves to illustrate all the particular mantras for oblations, bali, the sacrificer's recitation, observances of studentship, sprinkling and the like. Why is this stated again? Because the prohibition of study during a suspension would apply in particular to all study, and an exception is made for Brahmayajña and the others within the scope of that prohibition.
+</details>
+
 <details><summary>सर्वज्ञानारायणः (मन्वर्थनिबन्धः)</summary>
 
 वेदोपाकरणे व्याकरणायङ्गे नैत्यके स्वाध्याये ब्रह्मयज्ञे होममन्त्रेषु काम्यकर्माङ्गेष्वपि अनध्यायेनाध्ययनदिनेनानध्ययनानुरोधः । अन्यत्र भवत्वनध्यायाभावः ।

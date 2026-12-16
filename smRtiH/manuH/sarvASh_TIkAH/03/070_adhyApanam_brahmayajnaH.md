@@ -147,6 +147,11 @@ first is accomplished by the water-libation; the Sacrifice to Gods is accomplish
 **अध्यापन**शब्देनाध्ययनं **ब्रह्मयज्ञो** गृह्यते गुणवृत्त्यापि । पितृभ्यो दानं **तर्पणं** **पितृयज्ञः** । अन्नहोमो देवयज्ञस् ततो ऽन्यत्र बलिहरणं भूतयज्ञः । अतिथिभ्यो ऽन्नदानं मनुष्ययज्ञः । एते ब्रह्मयज्ञादयः प्रकरणात् तद् वैश्वदेविकाः ।
 </details>
 
+<details><summary>भारुचिः (En - GPT 6.2 Sol.)</summary>
+
+By the word “teaching,” study or recitation is included, namely Brahmayajña, by a secondary use of the word also. Giving to the ancestors is the tarpaṇa, the sacrifice to the ancestors. Offering food in the fire is the sacrifice to the gods; making the bali offering apart from that is the sacrifice to beings. Giving food to guests is the sacrifice to human beings. From the context, these beginning with Brahmayajña belong to the Vaiśvadeva observance.
+</details>
+
 <details><summary>सर्वज्ञानारायणः (मन्वर्थनिबन्धः)</summary>
 
 अध्ययनस्य ब्रह्मचारिप्रकरणे विहितत्वादध्यापनमपि ब्रह्मयज्ञस्तत्रापि त्वध्ययनस्य संभवादिति दर्शयितुमुक्तम् । तर्पणंपितृणांजलेनान्नेनवा । होमोदैवोज्यः ।

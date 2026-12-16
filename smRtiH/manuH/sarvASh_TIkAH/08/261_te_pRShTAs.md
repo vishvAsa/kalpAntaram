@@ -54,3 +54,8 @@ See Comparative notes for [Verse 8.253].
 
 उपसंहारार्थः श्लोकः ॥ ८.२६० ॥
 </details>
+
+<details><summary>भारुचिः (En - GPT 6.2 Sol.)</summary>
+
+The latter verse is for the purpose of conclusion.
+</details>

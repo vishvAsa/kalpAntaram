@@ -56,3 +56,8 @@ See Comparative notes for [Verse 9.127].
 
 सत्कारवचनं च सर्वार्थं लिङ्गम् अपरेषां पुत्रिकाकर्मणि ॥ ९.१२९ ॥
 </details>
+
+<details><summary>भारुचिः (En - GPT 6.2 Sol.)</summary>
+
+And the statement of honouring is a general indication for others in the act of making appointed daughters.
+</details>

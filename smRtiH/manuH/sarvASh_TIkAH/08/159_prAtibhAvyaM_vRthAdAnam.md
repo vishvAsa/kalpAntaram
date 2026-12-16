@@ -162,3 +162,8 @@ which he has vouched for, the debtor shall pay him twice as much, after the laps
 
 एतेषु पुत्रस्यासंबन्धः शास्त्रसामर्थ्याद् विज्ञेयः । शुल्कावशेषम् इति वचनात् कृत्स्ने शुल्के ऽस्ति पुत्रस्य संबन्धः । दण्डावशेषस्याप्य् एनं विधिम् इच्छन्ति केचित् । प्रातिभाव्यसंबन्धेन च समानविधित्वात् वृथादानादिषु पित्र्येषु न पुत्राः संबध्यन्ते । इदानीं द्विप्रकारस्य प्रतिभुवो न **पुत्रो दातुम् अर्हती**त्य् एतस्मिन् प्राप्त इदम् आरभ्यते — ॥ ८.१५८ ॥
 </details>
+
+<details><summary>भारुचिः (En - GPT 6.2 Sol.)</summary>
+
+In these cases the absence of an obligation of the son is to be understood by implication of the treatise. From the expression “the remainder of tolls,” the son is connected with the entire toll [when unpaid]. Some wish this rule to apply to the remainder of a fine also. And in connection with suretyship, because the rule is the same, sons are not connected with the gratuitous gifts and the rest of their father. Now, when the statement that the son is not obliged to pay would apply to both kinds of surety, this is begun:
+</details>

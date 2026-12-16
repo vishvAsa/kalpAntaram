@@ -47,3 +47,8 @@ gleaning, the fame is far spread in the world, like a drop of oil in water.’
 
 **एवंवृत्तस्य** राज्ञो ऽन्तरेणापि कोशं केवलेनैव सम्यग्दण्डप्रणयनेन **विस्तीर्यते** राजयशः, येन शक्नोति परराष्ट्राण्य् अप्य् आत्मीकर्तुं परिपालयितुं च ॥ ७.३३ ॥
 </details>
+
+<details><summary>भारुचिः (En - GPT 6.2 Sol.)</summary>
+
+Even without a treasury, solely through properly wielding punishment, the fame of a king conducting himself thus spreads, inasmuch as he is able to make even the kingdoms of others his own and protect them.
+</details>

@@ -61,3 +61,8 @@ parts, of which two shall go to the father, two to the body-born son, three betw
 
 क्षेत्रजस्य तृतीयो ऽयं विकल्पो नियुक्तासुतस्य मुख्यत्वात् । षष्टपञ्चमभागविकल्पश् च गुणापेक्षः ॥ ९.१६४ ॥
 </details>
+
+<details><summary>भारुचिः (En - GPT 6.2 Sol.)</summary>
+
+This is a third alternative for a field-born son, because of the principal character of the son of a woman appointed. And the alternative between a sixth and fifth share depends upon qualities.
+</details>

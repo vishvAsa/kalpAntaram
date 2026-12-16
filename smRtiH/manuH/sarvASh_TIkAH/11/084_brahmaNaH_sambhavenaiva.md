@@ -53,6 +53,11 @@ See Comparative notes for [Verse 11.72].
 उपदिष्टस्यानन्तरविधेः स्तुत्यर्थम् इदम् उक्तम् ॥ ११.८३ ॥
 </details>
 
+<details><summary>भारुचिः (En - GPT 6.2 Sol.)</summary>
+
+This is stated for praise of the immediately preceding injunction taught.
+</details>
+
 <details><summary>मानवार्यभाष्यम्</summary>
 
 पदा०-(तत्र,तत्र) अनेक कार्यों के निरीक्षणार्थ (विपश्चितः, विविधान्, अध्यक्षान्, कुर्यात्) बुद्धिमान् अनेक अध्यक्षों को नियत करे (ते) वह अध्यक्ष (अस्य) इस राजा के (सर्वाणि, कार्याणि, नृणां, कुर्वतां, अवेक्षेरन्) सब कार्यकर्त्ताओं के काम को देखें ॥

@@ -174,6 +174,11 @@ Relationship, etc., and Wealth, in order, does a man become respected.’
 <u>पूजा भा मान्यस् त्रिषु त्यस्मिन्न् इति</u> (??) मान्यस्थानम् । एषां तानीमानि **मान्यस्थानानि** । एवं च **वित्ता**दीनां मान्यत्वम् अर्थाद् उक्तम् । बलाबलं वैषाम् उच्यते । गरीयो गुरुतरं द्वये द्वयोः सामान्याद् वेदितव्यम् । किं तन्मान्यस्थानम् । यद् यद् उत्तरं पूर्वस्मात् पूर्वस्मात् अर्थसिद्धम् । वीप्सा सामर्थ्याद् श्रुतापि ।
 </details>
 
+<details><summary>भारुचिः (En - GPT 6.2 Sol.)</summary>
+
+[The opening explanation of the word mānasthāna is corrupt.] These are their grounds of honour. Thus the character of wealth and the other things as grounds of honour is established by implication. Their relative strength is stated: garīyas means weightier. It is to be understood between the members of each successive pair, on the ground of the general character of the expression. Which ground of honour? Each that is later than the preceding one; this is established by implication. The distributive repetition is understood from the force of the words and is also expressed.
+</details>
+
 <details><summary>सर्वज्ञानारायणः (मन्वर्थनिबन्धः)</summary>
 
 मान्यस्थानानि यदपेक्षया यत्र वित्ताद्युत्कर्षस्तत्र मान्यताकारणमिति यथाशतवित्तापेक्षया सहस्रवित्तोमान्यः । न तु देहदीर्घत्वादेरिवाधिक्येपि न मान्यत्वनिमित्तता । अर्थेषु पञ्चसु पूर्वापेक्षया उत्तरोत्तरंगरीयोमाननाहेतुः । बन्धवःज्ञातयः । कर्म यागादिविधावेतदर्थज्ञानम् । एतच्च सवर्णेष्वन्योन्यम् । न तु वर्णापकर्षेष्टूत्कर्षहेतुत्वमेषाम् ।

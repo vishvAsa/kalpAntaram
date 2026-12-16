@@ -54,3 +54,8 @@ their hands cut off.’
 
 सभिका अपि कारयतो द्यूतं ताडयितव्याः न केवलं कर्तारः । प्रतिषेधपरत्वाच् च वधोपदेशस्यान्येनाप्य् उपायेन तेषां प्रतिषेधः कर्तव्यो राजतन्त्रविरोधिनाम् । येन न ह्य् अत्र धर्मातिक्रमः कश्चिद् अस्ति । एवं च सत्य् अत्र वधिस् ताडनार्थः एव विज्ञेयः । धर्मव्यवस्थाभेदिनस् तु शूद्रान् द्विजलिङ्गिनो घातयेद् एव । द्विजलिङ्गिनश् च शूद्रा यज्ञो[पवी]तपात्रधारिणो भोशब्दवादिनः परिव्राजकादिवेषधारिणश् च । व्याकरणाध्ययनम् अपि च द्विजलिङ्गम् इति शक्यं वक्तुम् ॥ ९.२२४ ॥
 </details>
+
+<details><summary>भारुचिः (En - GPT 6.2 Sol.)</summary>
+
+The keepers of gaming assemblies, too, when causing gambling, are to be beaten, not merely the participants. And since the instruction of corporal punishment is directed towards prohibition, they, who obstruct the administration of the kingdom, are to be prevented also by other means; for in that there is no transgression of dharma whatsoever. Thus vadha here is to be understood in the sense of beating alone. But the Śūdras bearing the marks of the twice-born, who disrupt the arrangement of dharma, he should indeed subject to corporal punishment. Śūdras bearing the marks of the twice-born are those who wear the sacred thread and carry the vessel, those who use the address bhoḥ and those who wear the dress of renunciants and the like. It can also be said that study of grammar is a mark of the twice-born.
+</details>

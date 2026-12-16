@@ -81,6 +81,17 @@ Buhler has misunderstood Kullūka, who does not explain ‘*adhiyajñam*’ as �
 आत्मनि तद् इत्य् अध्यात्मं बुद्ध्यादि तद् वेत्तीत्य् **अध्यात्मविच्** च । पुनर् यथाविषयं व्याकरणीयम् । अस्य निदर्शनार्थम् इदं रहस्यब्राह्मणं भवति "यो वा एतद् अक्षरं गार्ग्य् अविदित्वा ऽस्मिंल् लोके जुहोति यजते तपस् तप्यते बहूनि वर्षसहस्राण्य् अन्तवद् एवास्य तद् भवति" इति श्रुतेः । तथा च समुच्चये प्रशस्यते- "तद् य इत्तम् एतद् विदुर् ये चेमे ऽरण्ये श्रद्धा तप इत्य् उपासते, ते ऽर्चिषम् अभिसंभवन्ति" इत्य् एवमादिः । अधुना षडङ्गवेदाध्ययनोपदेशात् पूर्वत्र ब्रह्मचारिप्रकरणे नियमार्थं प्रव्रजितस्येदम् आरभ्यते, विशेषार्थं वा ॥ ६.८२ ॥
 </details>
 
+<details><summary>भारुचिः (En - GPT 6.2 Sol.)</summary>
+
+From the context, the activity designated renunciation; or the acts of all stages of life, because of the commonality of their result. And by the word meditation is denoted all the vision of ultimate truth that is taught here in the section on renunciation or in the treatise generally. The act which pertains to that meditation, the vision of ultimate truth, is dhyānika. Thus this is praise of the vision of ultimate truth or of the combination of knowledge and action. Accordingly it has been said, “one endowed with right vision is not bound by acts” (6.74). Or this is to be understood as the reason for that. Why is this so? Because:
+
+न ह्य् अनध्यात्मवित् कश्चित् क्रियाफलम् उपाश्नुते ॥ ६.८२ ॥
+
+—for no one who does not know the Self enjoys the fruit of the act.
+
+What pertains to the self is called adhyātma, the intellect and so forth; one who knows it is a knower of the self. Again it should be explained in accordance with its domain. As an illustration of this there is the secret Brāhmaṇa: यो वा एतद् अक्षरं गार्ग्य् अविदित्वा ऽस्मिंल् लोके जुहोति यजते तपस् तप्यते बहूनि वर्षसहस्राण्य् अन्तवद् एवास्य तद् भवति, “Gārgī, he who, without knowing this Imperishable, offers oblations, sacrifices and performs austerities in this world for many thousands of years, all that of his is indeed finite.” [Read gārgi.] Accordingly the combination is praised in the Śruti: तद् य इत्थम् एतद् विदुर् ये चेमे ऽरण्ये श्रद्धा तप इत्य् उपासते ते ऽर्चिषम् अभिसंभवन्ति, “Those who know this thus, and those who in the forest worship with faith and austerity, proceed to the flame,” and so forth. Now, because the study of the Veda with its six auxiliaries has already been prescribed in the section on the Vedic student, this is undertaken to impose a restriction on the renouncer, or for a particular purpose. Or, since devotion to the Self has been prescribed, this is said for the continuance [of recitation], because cessation of it might be suspected.
+</details>
+
 <details><summary>सर्वज्ञानारायणः (मन्वर्थनिबन्धः)</summary>
 
 यदेतदभिशब्दितमुक्तंपूर्वाध्यायेषु कर्मकाण्डफलं तदपि सर्वं ध्यानिकं ध्यानजम् । अनध्यात्मविदात्मविषयज्ञानशून्यः । क्रियाफलं संपूर्णं तथाच श्रुतिः योवाएतदक्षरंगार्ग्यविदित्वाऽस्मिल्लोके जुहोति यजते तपस्तप्यते बहूनिवर्षसहस्राण्यन्वदेवास्यतद्भवतीति ।

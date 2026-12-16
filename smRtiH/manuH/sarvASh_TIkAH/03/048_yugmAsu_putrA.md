@@ -66,6 +66,11 @@ See Comparative notes for [Verse 3.45].
 जातपुत्रः श्रौतधर्माधिकारार्थम् आत्मसंस्कारार्थं चायं तावत् सर्गः (?) । परस्य त्व् अपवादार्थः ।
 </details>
 
+<details><summary>भारुचिः (En - GPT 6.2 Sol.)</summary>
+
+This provision [concerning the birth of a son] is first for eligibility in the duties of Śruti and for the consecration of oneself [the expression sarga is uncertain]. The following is meant as an exception to it:
+</details>
+
 <details><summary>सर्वज्ञानारायणः (मन्वर्थनिबन्धः)</summary>
 
 युग्मासु षष्ठ्यादिरात्रिषु पुत्राजायन्ते । संविशेद्रुपगच्छेत् ।

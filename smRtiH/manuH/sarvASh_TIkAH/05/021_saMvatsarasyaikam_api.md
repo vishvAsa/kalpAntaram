@@ -77,6 +77,11 @@ See Comparative notes for [Verse 5.20].
 सर्वाभोज्यस्य परिग्रहस्वभावसंसर्गकालपरिणामस् तस्माच् छ्रेयस्कामेनात्मनः । अभक्ष्यभोज्यपेयानि प्रयत्नतः परिहरणीयानि । हिंसा शास्त्रे लक्षणा । यस्माद् अयम् आह –
 </details>
 
+<details><summary>भारुचिः (En - GPT 6.2 Sol.)</summary>
+
+Unsuitability of food may be due to its acquisition, inherent nature, association, time or alteration [the compound is uncertain]. Therefore, one desiring his own welfare should carefully avoid what is forbidden to eat, consume or drink. Injury too is subject to the determination of the treatise. For he says the following.
+</details>
+
 <details><summary>सर्वज्ञानारायणः (मन्वर्थनिबन्धः)</summary>
 
 संवत्सरस्येतिषष्ठ्या तन्मध्यैतिविवक्षितम् । कृच्छ्रं प्राजापत्यं । द्विजोत्तमोविप्रः । अपिशब्देन शक्तस्याधिककरणमुक्तम् । अज्ञातभुक्तशुद्ध्यर्थं अज्ञायमानदुष्टसंसर्गभुकतान्दोषनिवृत्त्यर्थम् । ज्ञातस्यतु विशेषतोयत्र यथोक्तंतदेव ।

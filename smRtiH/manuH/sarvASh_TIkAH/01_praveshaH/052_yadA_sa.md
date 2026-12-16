@@ -39,6 +39,11 @@ When that divine being is awake, then this world is active; when he slumbers, wi
 दृष्टो हि लोके व्यापारो परमः स्वापकाले पुरुषस्य । एवं च,
 </details>
 
+<details><summary>भारुचिः (En - GPT 6.2 Sol.)</summary>
+
+In ordinary experience, the cessation of a person's activity at the time of sleep is indeed seen [uparamaḥ conjectured for paramaḥ]. And so:
+</details>
+
 <details><summary>सर्वज्ञानारायणः (मन्वर्थनिबन्धः)</summary>
 
 तत्प्रपञ्चयति यदेति । जागर्ति सृष्ट्यर्थंचेष्टते स्वपिति ततोविरमति शान्तात्मानिवृत्त प्रयत्नः ।

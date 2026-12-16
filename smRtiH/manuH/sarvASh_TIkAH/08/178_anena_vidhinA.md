@@ -78,3 +78,8 @@ learned Brāhmaṇas, both the suits preferred by litigants and those instituted
 
 **प्रत्ययसिद्धानि** हेतुसिद्धानीत्य् अर्थः । ऋणव्यवहारोपसंहारार्थः श्लोकः । निक्षेपविध्यर्थम् इदम् अधुनोच्यते ॥ ८.१७७ ॥
 </details>
+
+<details><summary>भारुचिः (En - GPT 6.2 Sol.)</summary>
+
+“Established by evidence” means established by grounds of proof. This verse is intended as the conclusion of litigation concerning debt. The following is now stated for the rule governing deposits.
+</details>

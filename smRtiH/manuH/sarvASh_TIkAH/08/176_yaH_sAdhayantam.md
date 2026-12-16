@@ -94,6 +94,11 @@ recovered from him by the expedients of friendly expostulation and the rest, by 
 राजवाल्लभ्याद् अबिभ्यन् यो राजपुरुषस् तस्मै धनिकम् आवेदये तस्य तथोपदेशं दण्डनं धनदानं च राजा कुर्यात् । अपरः पाऋहः- "यो ऽसाध्यं मन्यमानस् तु वेदयेद् धनिकं नरः, स राज्ञर्णचतुर्भागं दाप्यस् तस्य च तद्धनम्" । अत्रापि स एवार्थः । ईषद् अन्यथा भिन्नः। अशक्तस्य धनदान एतत् । धनदानायेदम् उपायान्तरम् अभिधीयते धनाभावतो वैकल्पिकः ॥ ८.१७५ ॥
 </details>
 
+<details><summary>भारुचिः (En - GPT 6.2 Sol.)</summary>
+
+When an officer of the king, being fearless because of the king's favour, reports a creditor to him, the king should inflict on him the punishment and cause the payment of wealth as thus instructed. There is another reading: यो ऽसाध्यं मन्यमानस् तु वेदयेद् धनिकं नरः, स राज्ञर्णचतुर्भागं दाप्यस् तस्य च तद्धनम्, “A man who, considering [the debt] impossible to recover, reports the creditor should be made by the king to pay a quarter of the debt and his wealth.” Here also the meaning is the same, differing slightly. This concerns one incapable of paying money. Another means for paying wealth is stated as an alternative when there is no wealth.
+</details>
+
 <details><summary>मानवार्यभाष्यम्</summary>
 
 पदा०-( जामयः, अप्सरसां, लोके ) भगिनी तथा पुत्रवधू बान्धव वैश्वदेव लोक के (सम्बन्धिनः, हि, अपां, लोके) निश्चय करके जललोक के सम्बन्धि लोग और ( पृथिव्यां, मातृमातुलौ ) आतुराः) बालक, वृद्ध, कृश तथा आतुर इन्हें ( आकाशेशाः ) (ज्येष्ठः, भ्राता ) बड़ा भाई ( पित्रा, समः ) पिता के समान, और ( भार्या, पुत्रः, स्वका, तनुः ) स्त्री तथा पुत्र .अपना शरीर जानो, इसलिये इनसे कदापि विवाद करना उचित नहीं ॥

@@ -56,6 +56,17 @@ See Comparative notes for [Verse 9.127](http://www.wisdomlib.org/hinduism/book/m
 पुत्रिकापुत्रस्तुतिः पूर्वविध्यर्था ॥ ९.१३३ ॥
 </details>
 
+<details><summary>भारुचिः (En - GPT 6.2 Sol.)</summary>
+
+He states the reason here, since—
+
+तयोर् हि मातापितरौ संभूतौ तस्य देहतः ॥ ९.१३३ ॥
+
+For the mother and father of those two arose from his body.
+
+Praise of the son of the appointed daughter, for the purpose of the preceding rule.
+</details>
+
 <details><summary>मानवार्यभाष्यम्</summary>
 
 पदा०-(पूर्तमारिण्यै,भार्यायै)पूर्व मृत स्त्री की (अन्त्यकर्मणि, अग्नीन्, दत्त्वा) अन्त्येष्टि में अग्नि देकर (पुनः, दारक्रियां कुर्यात) गृहस्थाश्रम के निमित्त पुनः विवाह करे तो (पुनः आधानं, एवंच) अग्निहोत्र भी पुनः स्थापन करे ॥

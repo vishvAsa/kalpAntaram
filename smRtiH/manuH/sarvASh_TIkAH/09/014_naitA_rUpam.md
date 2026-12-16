@@ -59,3 +59,8 @@ or hated; they betake themselves to all men; just as creepers growing in a thick
 
 एतास्व् अवस्थासु वर्तमाना विसंज्ञाः सत्यः । यतः पानादीन् वर्जयेयुः ॥ ९.१४ ॥
 </details>
+
+<details><summary>भारुचिः (En - GPT 6.2 Sol.)</summary>
+
+When in these conditions, they are deprived of discernment. Therefore they should avoid drinking and the like.
+</details>

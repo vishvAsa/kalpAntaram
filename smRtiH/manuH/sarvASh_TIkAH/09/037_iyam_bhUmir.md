@@ -72,3 +72,10 @@ See Comparative notes for [Verse 9.31].
 
 अतश् च तद्धर्माननुवृत्तेर् बीजस्य क्षेत्रम् अप्रधानम् ॥ ९.३७ ॥
 </details>
+
+<details><summary>भारुचिः (En - GPT 6.2 Sol.)</summary>
+
+Thus, because the seed does not follow the characteristics of the field, the field is secondary.
+
+And because—
+</details>

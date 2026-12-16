@@ -119,3 +119,8 @@ creditor’s house, where he is compelled by beating and other forcible means, t
 
 **धर्मेण** साम्नानुद्वेजयन् शनैर् दापयेत्, शपथेन वा संप्रतिपत्तौ । तावद् एवम् अप्रतिपत्तौ व्यवहारेण वक्ष्यति; छलेन वानेकप्रकारेणापि विश्वास्य; आचरितेन वाभोजनगृहद्वारोपवेशनादिना लोकसमाचरितेन; बलेन वा स्वगृहबन्धनादिना मा भूद् अस्यार्थक्षयो राजसमावेशनेन । एवं च सत्य् अत्र नास्ति कश्चिद् धर्मातिक्रमो, यस्माद् अतः —
 </details>
+
+<details><summary>भारुचिः (En - GPT 6.2 Sol.)</summary>
+
+By dharma: without disturbing him, he should make him pay gradually by conciliation, or by an oath when there is acknowledgment. When there is no acknowledgment in this manner, by judicial proceedings, as he will state; or by a device of various kinds, having gained his trust; or by the customary practice of abstaining from food, sitting at the door of his house and the like; or by force, such as confinement in one's house, so that he may not suffer loss of wealth through resort to the king. Thus there is no transgression of dharma here; therefore:
+</details>

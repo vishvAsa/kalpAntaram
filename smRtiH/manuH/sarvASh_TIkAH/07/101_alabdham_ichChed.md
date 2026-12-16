@@ -59,3 +59,8 @@ See Comparative notes for [Verse 7.99].
 
 अत्र वृद्ध्यर्थम् उपायो वृद्धिशब्देनोच्यते, प्रकरणसामर्थ्यात् । **[चतुर्विध]निर्देशः ** दानेन **पात्रेषु निक्षिपेत्** । [**चतुर्विध**]निर्देशः **पुरुषार्थ**सिद्धये राज्ञः ॥ ७.१००–०१ ॥
 </details>
+
+<details><summary>भारुचिः (En - GPT 6.2 Sol.)</summary>
+
+Here the means of increase is called “increase,” through the implication of the context. [Repeated words in the transcript.] He should deposit it among worthy recipients through giving. The fourfold enumeration is for the accomplishment of the ends of man by the king.
+</details>

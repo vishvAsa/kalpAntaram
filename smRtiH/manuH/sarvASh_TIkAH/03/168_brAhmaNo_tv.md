@@ -80,6 +80,11 @@ extinguished fire reaches neither the Gods nor the Pitṛs, so also what is give
 **अनधीयानो हि** यत् **ब्राह्मणस्** त्यागम् अर्हतीत्य् उक्तं शास्त्रात् । अधीयानो ऽपि दुराचारः **[१४२]** यस् तु काणश्लीपद्यादिः तस्य युक्तो भोजनावकाशो दैवे एवं काणादीनां दुराचारपाठे कव्यभोजनप्रतिषेधश् चार्थवान् भवति । काणत्वादिना निमित्तेन दुराचारश्रोत्रियत्वाभ्यां चैषां हव्यभोजनावकाशः सिद्धो भवति, विपर्याससामर्थ्याद् इति ।
 </details>
 
+<details><summary>भारुचिः (En - GPT 6.2 Sol.)</summary>
+
+It has been said, in accordance with the śāstra, that because he does not study the Brāhmaṇa deserves to be excluded; likewise one whose conduct is bad even if he studies. But for one who is one-eyed or suffers from elephantiasis and the like, there is properly opportunity for eating at the divine rite. Thus the prohibition of those with one eye and the others from eating the ancestral offering, although enumerated together with persons of bad conduct, is meaningful. If their conduct is not bad and they possess śrotriya status, opportunity to eat the divine offering is established for them notwithstanding the circumstance of being one-eyed and the like, by the force of the contrary implication. [The final compound is compressed; the contrast with the previous paragraph governs the translation.]
+</details>
+
 <details><summary>सर्वज्ञानारायणः (मन्वर्थनिबन्धः)</summary>
 
 तृणाग्नि रिवेत्यल्पफलहेतुतोक्ता । भस्म नितृणाग्निभस्मनि ।

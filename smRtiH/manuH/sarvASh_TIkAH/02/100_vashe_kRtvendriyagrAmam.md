@@ -92,6 +92,11 @@ Buddhi under control, having his heart fixed upon Liberation, with all his desir
 इन्द्रियसंयमप्रयोजनोपसंहारः ब्रह्मचारिधर्मप्रकरणे चायम् अन्यस् तद्धर्मः ।
 </details>
 
+<details><summary>भारुचिः (En - GPT 6.2 Sol.)</summary>
+
+This sums up the purpose of restraint of the senses. In the section on the duties of the Vedic student, the following is another of his duties.
+</details>
+
 <details><summary>सर्वज्ञानारायणः (मन्वर्थनिबन्धः)</summary>
 
 इन्द्रियग्रामंबाह्यंसर्वानर्थान्स्वर्गादीनपि योगतोपेक्षितदेवतादि ध्यानतोन चेन्द्रिय संयममात्रात्तनुंदेहमक्षिण्वन्नपीडयन्नपि ।

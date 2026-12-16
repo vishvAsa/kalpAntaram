@@ -37,3 +37,8 @@ The purpose of the two halves of the verse is as is clearly stated here.—(98)
 
 उपसंहारोपन्यासार्थः स्लोकः ॥ ११.९७ ॥
 </details>
+
+<details><summary>भारुचिः (En - GPT 6.2 Sol.)</summary>
+
+The verse is for conclusion and introduction.
+</details>

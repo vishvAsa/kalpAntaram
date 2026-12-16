@@ -51,3 +51,8 @@ See Comparative notes for [Verse 10.57].
 
 यथा[श्वतरो] रासभजातः, तस्माद् अव्यभिचार्ये तदनुमानं विज्ञेयम् । यथा भद्रे ऽन्यमृगसंकीर्णानां जातिविशेषाणां शास्त्रलक्षणाद् अनुमानात् तद्विशेषप्रतिपत्तिः, एवम् इहापीति । अस्य चोपदेशप्रयोजनम् । यथैवागमतो विज्ञातैः वर्णापशदैः सह व्यवहारो न क्रियते, एवम् अनुमानतो विज्ञतैः सहेति । यतश् चैतद् एवम् । अतो वर्णसंकरो राज्ञो ऽपि प्रयत्नतो रक्षणीयः । यस्माद् आह ॥ १०.६० ॥
 </details>
+
+<details><summary>भारुचिः (En - GPT 6.2 Sol.)</summary>
+
+[After the first line:] Not known owing to its being concealed. [After the second:] As a mule born of an ass. Hence this inference is to be understood as invariable. Just as the distinction of the jātis of elephants of the Bhadra kind mixed with others is understood by inference from the characteristics taught in the śāstra, so here too. And the purpose of teaching this is that, just as dealings are not undertaken with inferior offspring of varṇas known from received information, so also with those known by inference. And because this is so, mixture of varṇas is also to be carefully guarded against by the king. For he says—
+</details>

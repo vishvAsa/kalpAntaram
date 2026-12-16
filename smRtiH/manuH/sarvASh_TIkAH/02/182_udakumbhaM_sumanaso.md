@@ -82,6 +82,11 @@ carrying of the staff, fetching of fuel, bathing in water, and morning-salutatio
 आचार्यार्थम् आत्मार्थम् उभयार्थं च वा भैक्षस्य प्रत्यहं ग्रहणोपदेशः । कालान्तरावस्थायिनो भैक्षभोजनस्य प्रतिषेधार्थम् उत्तरविवक्षार्थं च । तेभ्यः पुनस् तद् भक्षम् –
 </details>
 
+<details><summary>भारुचिः (En - GPT 6.2 Sol.)</summary>
+
+The instruction to collect alms every day is for the sake of the ācārya, for his own sake, or for both. Its purpose is to prohibit eating alms kept over to another time, and to introduce the matter to be stated next. From these persons, then, [he should obtain] those alms:
+</details>
+
 <details><summary>सर्वज्ञानारायणः (मन्वर्थनिबन्धः)</summary>
 
 गोशकृद्गोमयम् । यावदर्थानि यावता तद्दिनासाध्यसिद्धिः । अहरहर्नदिनद्वयार्थम् ।

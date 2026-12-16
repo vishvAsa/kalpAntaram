@@ -92,3 +92,8 @@ should recite a hundred *Ṛk* verses.’
 
 एतच् चायज्ञीये छेदन एषां प्रायश्चित्तम् । तथा च वक्ष्यति "वृथालम्भे ऽनुगच्छेद् गाम्" इत्य् एवमादिः ॥ ११.१४१ ॥
 </details>
+
+<details><summary>भारुचिः (En - GPT 6.2 Sol.)</summary>
+
+And this is the expiation for their cutting other than for sacrifice. And accordingly he will say, “In uselessly cutting he should follow a cow,” and the like.
+</details>

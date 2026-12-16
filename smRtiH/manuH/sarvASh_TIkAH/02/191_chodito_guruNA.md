@@ -71,6 +71,11 @@ teacher.’
 विषयार्थं पुनर् आरम्भः ।
 </details>
 
+<details><summary>भारुचिः (En - GPT 6.2 Sol.)</summary>
+
+The repetition is intended to specify its scope.
+</details>
+
 <details><summary>सर्वज्ञानारायणः (मन्वर्थनिबन्धः)</summary>
 
 योगमुद्यमम् । यत्नमिति क्वचित्पाठः । अचोदितोपि गृहीतवेदभागाभ्यासंकर्तुंस्वतएव शक्तो तीति न तत्र गुर्वपेक्षा ।

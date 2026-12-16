@@ -52,3 +52,8 @@ See Comparative notes for [Verse 8.174].
 
 यथा हि सिन्धवो गम्यं समुद्रं गत्वा न निवर्तन्ते किं तर्हि तन्मय्यो भवन्ति, एवम् इत्थंभूतस्य राज्ञो नापराध्यन्ते प्रकृतयो ऽमात्यादयः, किं तर्हि तन्मय्यो भवन्तीत्य् अयम् उपमार्थः ॥ ८.१७४ ॥
 </details>
+
+<details><summary>भारुचिः (En - GPT 6.2 Sol.)</summary>
+
+Just as rivers, having reached the ocean which is their destination, do not turn back, but become one with it, so the constituent parts of the government, ministers and the rest, do not offend against a king of this kind, but become devoted to him. This is the meaning of the comparison.
+</details>

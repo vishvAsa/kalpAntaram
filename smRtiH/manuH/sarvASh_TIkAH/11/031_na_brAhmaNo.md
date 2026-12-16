@@ -88,3 +88,8 @@ have befallen him by the strength of his arms; the Vaiśya and the Śūdra by th
 
 येन,
 </details>
+
+<details><summary>भारुचिः (En - GPT 6.2 Sol.)</summary>
+
+[Between the lines:] What then [should he do]? Because—
+</details>

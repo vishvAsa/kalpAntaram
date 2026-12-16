@@ -107,3 +107,8 @@ or ears or any limb of a person of the higher castes, he shall be fined 200 *Pur
 
 यस् त्वचो विकारं दर्शयत्य् अलोहितं स विज्ञेयस् त्वग्भेदकः । ऋज्व् अन्यत् । अस्य तु विशेषः । मनुष्यानां पशूनां चेति ॥ ८.२८३ ॥
 </details>
+
+<details><summary>भारुचिः (En - GPT 6.2 Sol.)</summary>
+
+One who produces a visible change in the skin without blood is to be understood as one who breaks the skin. The rest is straightforward. There is a particular rule in regard to this, in the words “of men and animals.”
+</details>

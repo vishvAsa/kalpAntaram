@@ -60,6 +60,11 @@ fire; those not offered into the fire are the*Prahuta*; and the feeding of Brāh
 एषाम् एव महायज्ञानां पुनर्वचनं सञ्ज्ञान्तरप्रदर्शनार्थं शेषविध्यर्थं चास्य श्लोकस्य विवरणार्थमयम् उत्तरः श्लोकः ।
 </details>
 
+<details><summary>भारुचिः (En - GPT 6.2 Sol.)</summary>
+
+The repetition of these very great sacrifices is to show their alternative designations, and for the sake of prescribing supplementary matters. The next verse is intended to elucidate this verse:
+</details>
+
 <details><summary>सर्वज्ञानारायणः (मन्वर्थनिबन्धः)</summary>
 
 अहुतंचेत्यादि पञ्चयज्ञानाश्रौतं संज्ञान्तरम् ।

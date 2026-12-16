@@ -74,3 +74,8 @@ commodity, one shall have his limbs cut off.’
 
 यद् यत्र प्रचुरं यत्र च दुर्लभं तत् तस्य राज्ञः **प्रख्यातं** भवति । तथोदीच्येष्व् आजानेया अश्वाः, कुंकुमं काश्मीरेषु, प्राच्येष्व् अगरुकर्पूरादि तदन्यत्र न निर्हार्यम् । अनिर्हृतं हि दुर्लभत्वात् । इतरेतरं राज्ञां कार्यप्रतिबन्धाद् उपायनं भवति । यस्य च धर्मार्थोपायनस्य धर्मजनकस्यार्थजनकस्य च क्रयविक्रयप्रतिषेधो राज्ञा कृतो भवति । यथा माक्षिकस्य मधुनः । तच् च न निर्हर्यम् । वणिग्भिर् निर्हरतो नृपः सर्वभागं हरेत् ॥ ८.३९७ ॥
 </details>
+
+<details><summary>भारुचिः (En - GPT 6.2 Sol.)</summary>
+
+What is abundant in one place and scarce in another becomes a designated article of that king. Thus thoroughbred horses in the northern countries, saffron in Kashmir, and aloeswood, camphor and the like in the eastern countries should not be exported elsewhere. For if not exported, owing to their scarcity they become presents which kings exchange on account of the dependence of their affairs on one another. And an article whose gift serves the purpose of dharma and worldly advantage, and whose sale and purchase the king has prohibited, for instance bee-honey, should not be exported. From the merchant who exports it the king should take the entire amount.
+</details>

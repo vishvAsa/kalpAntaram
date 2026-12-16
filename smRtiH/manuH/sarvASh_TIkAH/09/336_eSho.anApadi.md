@@ -54,3 +54,12 @@ See Comparative notes for [Verse 9.333].
 
 **इति भारुचिकृते मनुशास्त्रविवरणे नवमो ऽध्यायः ॥**
 </details>
+
+<details><summary>भारुचिः (En - GPT 6.2 Sol.)</summary>
+
+The twofold expression is for establishing livelihood and dharma.
+
+इति भारुचिकृते मनुशास्त्रविवरणे नवमो ऽध्यायः
+
+Thus ends the ninth chapter in the Manuśāstravivaraṇa composed by Bhāruci.
+</details>

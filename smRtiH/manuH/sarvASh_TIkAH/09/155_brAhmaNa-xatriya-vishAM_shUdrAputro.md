@@ -107,3 +107,8 @@ See Comparative notes for [Verse 9.149](http://www.wisdomlib.org/hinduism/book/m
 
 पित्रधीनो ऽस्यांश इत्य् अयम् अपरः कल्पो गुणसंबन्धापेक्षः पूर्वविधेः । एवं च सति पूर्वोत्तरयोर् विरोधाद् अनयोर् विकल्पो गुण[संबन्धापे]क्षः । अथ वा अनूढाशूद्रापुत्रस्यायं विधिर् ज्ञेयः । पूर्वस् तूढापुत्रस्य । तथा च गौतमः शूद्रप्रकरण आहापरिगृहीतास्व् अपि "शुश्रूषुश् चेल् लभेत वृत्तिमूलम् अन्तेवासिविधिना" ॥ ९.१५५ ॥
 </details>
+
+<details><summary>भारुचिः (En - GPT 6.2 Sol.)</summary>
+
+His share depends upon the father: this is another procedure, dependent on the connection with qualities, distinct from the preceding rule. Thus owing to the conflict of the preceding and following rules, the alternative between these two depends upon connection with qualities. Or this rule is to be understood in the case of a son by a Śūdra woman who is not married, the previous one concerning a son of a married woman. Accordingly Gautama says in the section on the Śūdra, even regarding women not taken in marriage, “if he is desirous of serving, he should obtain the basis of a livelihood according to the rule of the pupil residing with the teacher.”
+</details>

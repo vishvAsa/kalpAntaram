@@ -66,6 +66,11 @@ See Comparative notes for [Verse 3.150].
 **दूतश्** च् राजप्रेष्यो ऽपि कदाचिद् भवति, राजाधीनो ऽपि मध्यस्थतया जानपदो ऽपि । **वृक्षारोपकस्** तु मूल्येन रोपयिता प्रतिषिध्यते इतरस्योपदेशसामर्थ्यात् ।
 </details>
 
+<details><summary>भारुचिः (En - GPT 6.2 Sol.)</summary>
+
+A messenger is sometimes also a royal servant; even when under the king he may be a neutral intermediary, or a person of the countryside. One who plants trees is prohibited when he causes them to be planted for a payment, because of the force of the instruction concerning the other case [planting for dharma].
+</details>
+
 <details><summary>सर्वज्ञानारायणः (मन्वर्थनिबन्धः)</summary>
 
 स्रोतसांभेदकः स्रोतोविरोधकः । सेतुभेदकृत् देशिकैतिपाठे जलशिरायाः स्रोतसौपदेष्टेत्यर्थः । तेषांस्रोतसांप्रवर्तमानानां । गृहसंवेशको वृत्यर्थंगृहनिर्माता । दूतोदृत्यवृत्तिः । वृक्षारोपकोवृत्यर्थम ।

@@ -55,6 +55,11 @@ See Comparative notes for [Verse 5.42].
 पूर्ववद् अयं च । अपरस् (?) तु मानार्थ एवम् –
 </details>
 
+<details><summary>भारुचिः (En - GPT 6.2 Sol.)</summary>
+
+This too is like the preceding one. The following is likewise for [praising non-injury; the wording is uncertain].
+</details>
+
 <details><summary>सर्वज्ञानारायणः (मन्वर्थनिबन्धः)</summary>
 
 नचिकीर्षःयेतादृक्संकल्पोत्पादनेन ।

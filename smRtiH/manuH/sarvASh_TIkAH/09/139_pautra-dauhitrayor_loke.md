@@ -55,3 +55,8 @@ son and the daughter’s son: for even a daughter’s son works the salvation of
 
 उक्तार्थोपसंहारार्थः श्लोकः ॥ ९.१३९ ॥
 </details>
+
+<details><summary>भारुचिः (En - GPT 6.2 Sol.)</summary>
+
+The verse concludes the meaning stated.
+</details>

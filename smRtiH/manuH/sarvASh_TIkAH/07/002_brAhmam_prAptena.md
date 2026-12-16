@@ -81,3 +81,12 @@ of the people is the highest duty of kings. The king is the protector of all cas
 एके तु दृष्टार्थत्वाद् उपदेशं वृत्त्यर्थं मन्यन्ते । तथा च सति पित्र्ये धने निध्यधिगमे ऽन्यथा प्राप्तौ न नियोगतः क्षत्रियो राज्यम् आतिष्ठेद् इति ।   
 तद् अयुक्तम्, "वेदाभ्यासो ब्राह्मणस्य क्षत्रियस्य तु रक्षणम्, वार्ताकर्मैव वैश्यस्य विशिष्टानि स्वकर्मसु" इत्य् उक्तत्वाद् विशिष्टत्वं चैषां दृष्टादृष्टसंबन्धेन युक्तम् । नियमाश्रयश् चादृष्टसंबन्धः । वृत्तिदाश् चानाथा दीनाश् च राज्ञा रक्ष्यन्ते, यतो न दृष्टार्थम् एव रक्षणम् ॥ ७.२ ॥
 </details>
+
+<details><summary>भारुचिः (En - GPT 6.2 Sol.)</summary>
+
+The sacrament for Brahman or of Brahman, brāhma, is the initiation and the rest, ending with the bath. The Kṣatriya who has received it, not one of another varṇa, should act as prescribed, in accordance with the treatise. By indicating “all this” he designates the varṇas and stages of life. “Protection is to be effected in accordance with justice”: this is an exhaustive specification excluding other means of livelihood, or a restriction.
+
+Some consider that, since it has a visible purpose, the instruction is for the purpose of livelihood. Accordingly, on obtaining ancestral wealth, or finding a treasure, or obtaining wealth in another manner, a Kṣatriya would not necessarily undertake kingship.
+
+That is inappropriate, because it has been said: वेदाभ्यासो ब्राह्मणस्य क्षत्रियस्य तु रक्षणम् । वार्ताकर्मैव वैश्यस्य विशिष्टानि स्वकर्मसु, “Practice of the Veda for the Brāhmaṇa, protection for the Kṣatriya, and the pursuit of economic occupations for the Vaiśya are the distinctive acts among their own respective acts.” Their distinctiveness is appropriately connected with visible and unseen results. And the connection with the unseen is the basis of the restriction. And those furnishing means of livelihood, those without protectors and the distressed are protected by the king; hence protection is not solely for a visible purpose.
+</details>

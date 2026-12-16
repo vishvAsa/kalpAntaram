@@ -80,6 +80,11 @@ life, in due accordance with his age, intelligence, wealth, dress, learning and 
 लोकवृत्तं नाम विचित्रकथापरिहासादिभिः श्लोकावर्जनम् । तत् नानुतिष्ठेत् कदाचिद् अपि वृत्तिहेतोः । न तु परानुग्रहार्थं करुणया । कथं तर्हि । **अजिह्माम्** अकुटिलां केनचिद् व्याजेनाशठां श्रद्दधानस् तथा **शुद्धां** सर्वोपधापरित्यागेनाथ वा अजिह्मार्थविवरणम् इदम् । **अशठाम्** इत्य् एवं **शुद्धां जीवेद् ब्राह्मणजीविकाम्** । जीवनार्था वृत्तिर् जीविकाशब्देनोच्यते, गुणतस् तत्प्रकरणात् । एवं च सत्य् आङ्गम् **अशठां शुद्धाम्** । इत्य् एतानि तद्वेशेषणानि द्रष्टव्यानि । सर्वस्यैवास्य वृत्तिप्रकर्षस्य वैराग्यावस्थानस्य कारणम् अधुनोच्यते ।
 </details>
 
+<details><summary>भारुचिः (En - GPT 6.2 Sol.)</summary>
+
+The ways of the world are ingratiating oneself with people by various stories, jokes and the like. He should never engage in that for the sake of his livelihood. This does not prohibit doing so out of compassion for the benefit of others. How then? Straightforward, not crooked under any pretext; undeceitful, possessing faith; and pure, by abandoning every fraud. Alternatively, this explains straightforwardness by “undeceitful.” Thus he should live by a pure Brāhmaṇa livelihood. Livelihood (jīvikā) denotes the occupation for the sake of subsistence, in a secondary sense, because that is the subject. These terms—straightforward, undeceitful and pure—are to be understood as its qualifications. The reason for all this excellence of livelihood and the state of detachment is now stated.
+</details>
+
 <details><summary>सर्वज्ञानारायणः (मन्वर्थनिबन्धः)</summary>
 
 लोकवृत्तंवृत्त्यर्थितया प्रायशौयदाचरति स्वगुणानुख्यापनानुरूपवेषधारणादिकंलोकस्तत्र वर्तेत न वर्तयेत् । अजिह्मामवक्राशयतायालभ्यां । अशठांपरवञ्चनरहितां शुद्धांपतितादिसंबन्धशून्यां ब्राह्मणजीविकां क्षत्रियवैश्यजीविकाम् ।

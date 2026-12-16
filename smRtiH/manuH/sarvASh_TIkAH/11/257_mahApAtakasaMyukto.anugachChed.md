@@ -54,3 +54,8 @@ repeated acts;—and in *Prāyaścittaviveka* (p. 501).
 
 **पावमान्यः** "उपास्मै गायता नर" इत्य् आरभ्य यावद् "यः पावमानीर् अध्येति" इत्य् एषा ऋक् । गवां च सेवनं गोघातप्रायश्चित्तम् उक्तम् । इहापि तच्छेषं द्रष्टव्यम् ॥ ११.२५४ ॥
 </details>
+
+<details><summary>भारुचिः (En - GPT 6.2 Sol.)</summary>
+
+The Pāvamānī verses begin with उपास्मै गायता नरः (“Sing to him, men”), and extend to the verse यः पावमानीर् अध्येति (“Whoever studies the Pāvamānīs”). Attendance upon the cows has been stated in the expiation for killing a cow. Its subsidiary rules should be understood here too.
+</details>

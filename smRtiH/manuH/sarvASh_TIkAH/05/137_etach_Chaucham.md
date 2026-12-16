@@ -54,3 +54,8 @@ is double for students, treble for hermits and quadruple for ascetics.’
 
 लेपगन्धयोर् अमेध्यद्रव्यस्यापनीतयोर् अपि सङ्ख्या पूरयितव्या । पूर्णायां च सङ्ख्यायां (?) लेपगन्धापकर्षणम् परतः कर्तव्यम् एव, "यावन् नापैत्य् अमेध्याक्तात्" (म्ध् ५.१२६) इति वचनात् । एवम् उभयोर् अपि विध्योर् अर्थवादत्वम् अविरुद्धं भवति ।
 </details>
+
+<details><summary>भारुचिः (En - GPT 6.2 Sol.)</summary>
+
+Even when the adhering matter and the smell of the impure substance have been removed, the prescribed number is to be completed. And when the prescribed number has been completed, the further removal of adhering matter and smell must indeed be performed if they remain, because of the statement “as long as there does not depart from an object smeared with impurity” (5.126). Thus the respective meanings of both rules are not contradictory.
+</details>

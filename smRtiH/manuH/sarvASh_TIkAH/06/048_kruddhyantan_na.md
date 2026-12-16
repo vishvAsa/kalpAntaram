@@ -71,6 +71,17 @@ anger, to obey the teacher, to avoid rashness, to observe cleanliness and to obs
 **वाचस् सप्तद्वाराणि** धर्मो ऽर्थः कामो धर्मार्थाव् अर्थकामौ धर्मकामौ धर्मार्थकामा इति । तत्र मोक्षाश्रिताम् एव **वाचं** वदेन्, न **सप्तद्वाराश्रिताम् अनृतां** त्रिवर्गाश्रयाम् ।
 </details>
 
+<details><summary>भारुचिः (En - GPT 6.2 Sol.)</summary>
+
+With a benevolent mind he should contemplate the person who reviles him, not merely refrain from becoming angry.
+
+सप्तद्वारावकीर्णां च न वाचम् अनृतां वदेत् ॥ ६.४८ ॥
+
+And he should not utter false speech issuing through the seven doors.
+
+The seven doors of speech are dharma, wealth, desire, dharma and wealth, wealth and desire, dharma and desire, and dharma, wealth and desire together. In that case he should utter only speech concerned with liberation, not false speech related to the seven doors, which depend upon the three goals. Others say that the seven vital breaths are in the head; speech dependent upon them is meant. Others say that it is speech dependent upon the seven grammatical case endings.
+</details>
+
 <details><summary>सर्वज्ञानारायणः (मन्वर्थनिबन्धः)</summary>
 
 सप्तसु द्वारेषु करणेषु चक्षुस्त्वक्श्रोत्रघ्राणरसनामनोऽहंकारेषु अवकीर्णां विक्षिप्तां वाचं तद्विषयेषु विक्षिप्तत्वात् । एतेनचक्षुरादिगृहीतेषु विषयेषु वाचमुच्चारयन्नानृतांवदेदित्यर्थः । बुद्धेस्त्वध्यवसायव्यापारायाहंकाराद्भेद विवक्षयासेतेत्युक्तम् ।

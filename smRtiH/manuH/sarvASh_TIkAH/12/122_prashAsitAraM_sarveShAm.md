@@ -74,6 +74,18 @@ The ruler of all, who is minuter than the minutest atom, bright like gold, amena
 **प्रशासितारं** सर्वास्व् अवस्थास्व् अधिकृतानां **सर्वेषां** ब्रह्मादीनाम् अपि । तथा ब्राह्मणम्, "एतस्य वा अक्षरस्य प्रशासने, गार्गि " इत्य् एवमाद्य् उदाहरणीयम् । **अणीयांसम् अणोर् अपीति** सौक्ष्म्यातिशयप्रदर्शनम् एतत् परमात्मन इतरेभ्यः संसार्यात्मभ्यः । **रुक्माभम्** इत्य् अनेन शुद्धतास्योच्यते । तथा च रहस्यब्राह्मणम् वाजसनेयिनाम् उपनिषदि- "यो [ऽश्नायापिप्]आसे शोकं मोहं जरां मृत्युम् अत्येति; एतं वै तम् आत्मानं विदित्वा" इत्य् एवमादि । **स्वप्नधीगम्यम्** इति तद्रूपप्रतिपदनपरम् इदम् । यथा हि सुप्तावस्थायां प्रत्यस्तमितकर्मक्लेशसुखदुःखविशेषं शान्तं संसार्यात्मतत्त्वस्य रूपम्, एवम् इदं परमात्मनस् तत्त्वं मनसा स्वप्नधिया शक्यते सदैवंरूपम् अधिगन्तुम् । यत इदम् उच्यते, "स्वप्नधीगम्यं विद्यात् तु पुरुषं परम्" इतरपुरुषापेक्षयेदम् अस्य परत्वम् उच्यते । तथा चोक्तम् अस्यासकृद् अध्यासोदाहरणम्, कर्माङ्गदेवताभेदाधिकारव्यवस्थितं च परमात्मानं सन्तम्  ॥ १२.१२२ ॥
 </details>
 
+<details><summary>भारुचिः (En - GPT 6.2 Sol.)</summary>
+
+Not the transmigrating self, the knower of the field. Accordingly are the Upaniṣads of all the Vedic Śāstras and the Yogaśāstras. Vyāsa too says thus:
+
+उत्तमः पुरुषस् त्व् अन्यः परमात्मेत्य् उदाहृतः ।  
+यो लोकत्रयम् आविश्य बिभर्त्य् अव्यय ईश्वरः ॥ इति ।
+
+But another is the highest Person, declared to be the Supreme Self, the imperishable Lord who, entering the three worlds, sustains them. (Bhagavadgītā 15.17.)
+
+“The ruler of all”: of all who are qualified in all conditions, even Brahmā and the rest. Likewise the Brāhmaṇa is to be cited, एतस्य वा अक्षरस्य प्रशासने गार्गि (“Under the governance of this imperishable, O Gārgī”), and so forth. “Smaller than even the minute”: this shows the surpassing subtlety of the Supreme Self in comparison with the other, transmigrating selves. By the expression “lustrous as gold” his purity is stated. Thus the secret Brāhmaṇa in the Upaniṣad of the Vājasaneyins says: यो ऽशनायापिपासे शोकं मोहं जरां मृत्युम् अत्येति । एतं वै तम् आत्मानं विदित्वा (“He who passes beyond hunger and thirst, grief, delusion, old age and death; having known that self”), and so forth. “Apprehensible by the understanding of the state of sleep”: this is directed to the apprehension of his nature. Just as in the state of sleep the nature of the transmigrating self is peaceful, the distinctions of action, affliction, pleasure and pain having subsided, so the reality of the Supreme Self can be apprehended by the mind through the understanding of sleep as always having such a nature. Hence it is said, “One should know the Supreme Person, apprehensible by the understanding of the state of sleep.” His supremacy is stated in comparison with the other persons. Accordingly an example of superimposition upon him has been given repeatedly, and it has been stated that the Supreme Self is established in the respective spheres of the differentiated deities that are subsidiary elements of ritual.
+</details>
+
 <details><summary>मानवार्यभाष्यम्</summary>
 
 सं०-अब "पण" आदि का परिमाण कथन करते हैं:-

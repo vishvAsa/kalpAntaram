@@ -107,6 +107,11 @@ Do. (p. 19, l. 11) ‘*Dohanañchādhyāpanam*’—In this case *ravibhyaḥ* w
 ब्राह्मवादे आग्नेयः ऋग्वेदो, वायव्ये यजुर्वेदः, सौरः सामवेदः इति । केनचिद् वृत्तिसामान्येन एष्व् अवस्थितानां वेदानां तेभ्यो दोहनम् इत्य् उच्यते ।
 </details>
 
+<details><summary>भारुचिः (En - GPT 6.2 Sol.)</summary>
+
+In a Brāhmaṇa account it is said: the Ṛgveda pertains to Agni, the Yajurveda to Vāyu, and the Sāmaveda to the Sun. The Vedas, existing in these deities through some common mode of operation, are said to have been milked from them.
+</details>
+
 <details><summary>सर्वज्ञानारायणः (मन्वर्थनिबन्धः)</summary>
 
 अग्निवाय्विति । अयंब्रह्म वेदत्रयंदुदोहान्तर्धृतमाकृष्टवान् ।

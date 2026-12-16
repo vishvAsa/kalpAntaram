@@ -27,3 +27,8 @@ title = "022 झल्लो मल्लश्"
 
 एते च पूर्ववद् व्याकरणीयआः ॥ १०.२२ ॥
 </details>
+
+<details><summary>भारुचिः (En - GPT 6.2 Sol.)</summary>
+
+These are to be explained as previously.
+</details>

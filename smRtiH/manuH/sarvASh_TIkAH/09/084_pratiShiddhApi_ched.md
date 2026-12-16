@@ -75,3 +75,8 @@ See Comparative notes for [Verse 9.77].
 
 प्रतिषेधो मद्यपानस्य न प्रेक्षासमाजगमने । अथ वा प्रसङ्गनिवृत्त्यर्थम् । एवं च सति दण्डस्याल्पत्वाद् अप्रतिषेधे ऽस्त्य् अनुज्ञालेशो ऽभ्युदयादिना निमित्तेन । तच् च मद्यम् असुरा द्विजातिस्त्रीणां विज्ञेयम् । तथा च सति पूर्वत्राप्य् अधिवेदननिमित्तेन मद्यपान एषैव व्याख्या "मद्यपासत्यवृत्ता च" इत्य् अत्र । इतरवर्णविषयं चैतत्प्रतिषेधरूपं विज्ञेयम् ॥ ९.८४ ॥
 </details>
+
+<details><summary>भारुचिः (En - GPT 6.2 Sol.)</summary>
+
+The prohibition is of drinking intoxicants, not of going to spectacles and gatherings. Or it is for preventing attachment. Thus, because of the smallness of the fine, when there is no prohibition there is a slight permission on the occasion of festivities and the like. And that intoxicant, for twice-born women, is to be understood as other than surā. Thus in the former statement also, concerning drinking as a reason for supersession, the same explanation applies in “one who drinks intoxicants and is of bad conduct.” And the prohibitory form is to be understood in relation to the other varṇas.
+</details>

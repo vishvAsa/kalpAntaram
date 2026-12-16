@@ -39,3 +39,8 @@ Now listen to the method by which one could remove the sin involved in the eatin
 
 उपसंहारोपन्यासार्थः श्लोकः ॥ ११.१४४ ॥
 </details>
+
+<details><summary>भारुचिः (En - GPT 6.2 Sol.)</summary>
+
+The verse is for conclusion and introduction.
+</details>

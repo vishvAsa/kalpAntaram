@@ -66,3 +66,8 @@ See Comparative notes for [Verse 9.31].
 
 अतश् च बीजानां तत्प्राधान्यम् ॥ ९.३६ ॥
 </details>
+
+<details><summary>भारुचिः (En - GPT 6.2 Sol.)</summary>
+
+Hence the primacy of seeds.
+</details>

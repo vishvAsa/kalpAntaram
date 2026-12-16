@@ -44,3 +44,10 @@ This verse is quoted in *Vyavahāra-Bālambhaṭṭī* (p. 522).
 
 इदानीम् आपद् उच्यते ।
 </details>
+
+<details><summary>भारुचिः (En - GPT 6.2 Sol.)</summary>
+
+The two verses are for praising intercourse in a case of distress. By the expression “even if appointed, when there is no distress,” it follows that even in distress they become fallen if not appointed. Thus intercourse is to be undertaken in distress by the elder or younger when appointed by the elders.
+
+Now distress is explained.
+</details>

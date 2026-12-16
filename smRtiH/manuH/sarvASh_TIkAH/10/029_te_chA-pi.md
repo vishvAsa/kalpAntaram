@@ -58,6 +58,11 @@ See Comparative notes for [Verse 10.6].
 ते चायोगवादयः षड् अपि बाह्यान् **सुबहून्** परस्परस्य दारेषु, तद् यथा आयोगवः क्षत्त्र्यां क्षत्त्रायोग[वम् इ]त्य् एवं जनयन्तस् **ततो ऽभ्यधिकदूषितान्** अनन्तरान् जनयन्ति । तद् यथा आयोगवः क्षत्त्र्याम् आत्मनो बह्यं हीनतरं जनयति । ततो ऽपि बाह्यतरं चण्डाल्याम् । तथा क्षत्ता आयोगव्याम् आत्मनो बाह्यतरं जनयति, ततो ऽपि चण्डाल्याम् । एवं चण्डालः क्षत्त्र्याम् आत्मनो बाह्यतरम् । [एवम्] आयोगव्याम् । अनेनैव न्यायेन मागधो वैदेह्याम् आत्मनो बाह्यतरं जनयति । ततो ऽपि बाह्यतरं सूतायाम् । तथा वैदेहको मागध्याम् [आत्मनो] बाह्यतरं जनयति । ततो बाह्यतरं सूतायाम् । तथा च सूत आत्मनो बाह्यतरं मागध्याम्, ततो ऽपि वैदेह्याम् । एवम् अनेन क्रमेण पुनः पुनर् अभ्यावृत्तिं जनयन्तः परस्परदारेषु **सुबहून्** पञ्चदशविधान् जनयन्ति । एवं च परस्परस्य दारेषु व्याख्याय "चातुर्वर्ण्ये" त्व् आचष्टे ॥ १०.२९ ॥
 </details>
 
+<details><summary>भारुचिः (En - GPT 6.2 Sol.)</summary>
+
+These six also, the Āyogava and the others, beget many outsiders in one another's wives, for instance, the Āyogava in a Kṣattṛ woman begets a Kṣattrāyogava, and thus begetting, they beget those of the next order still more tainted. Thus the Āyogava begets in a Kṣattṛ woman one more outside and inferior than himself, and in a Caṇḍāla woman one still more outside. Likewise the Kṣattṛ in an Āyogava woman begets one more outside than himself, and in a Caṇḍāla woman one still more so. Thus a Caṇḍāla in a Kṣattṛ woman begets one more outside than himself; likewise in an Āyogava woman. By the same reasoning the Māgadha in a Vaidehaka woman begets one more outside than himself and in a Sūta woman one still more outside. Similarly a Vaidehaka in a Māgadha woman begets one more outside than himself and in a Sūta woman one more outside. And a Sūta begets one more outside than himself in a Māgadha woman and one still more so in a Vaidehaka woman. Thus, by this order, repeatedly begetting in one another's wives, they beget very many, of fifteen kinds. And having thus explained “in one another's wives,” he speaks of “in the four varṇas.”
+</details>
+
 <details><summary>मानवार्यभाष्यम्</summary>
 
 पदा०-(यात्रिकं) अपनी प्राणयात्रार्थ (तापसेषु, एव,विप्रेषु) तपस्वी ब्राह्मणों (अन्येषु, वनवासिषु) अन्य वनवासियों (च) और (गृहमेधिषु, द्विजेषु) गृहस्थ द्विजों से (भैक्षं, आहरेत) भिक्षा मांगले ॥

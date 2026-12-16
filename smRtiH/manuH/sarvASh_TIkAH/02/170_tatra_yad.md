@@ -72,6 +72,11 @@ whereat the Sāvitrī is the *mother*, and the Teacher the *father*
 सावित्रीं च साधनसंस्कारभूतां ब्रह्मचारिणो मातरम् एवं च ।
 </details>
 
+<details><summary>भारुचिः (En - GPT 6.2 Sol.)</summary>
+
+First he states the reason:
+</details>
+
 <details><summary>सर्वज्ञानारायणः (मन्वर्थनिबन्धः)</summary>
 
 यद्ब्राह्मणे वेदात्सावित्रीरूपाज्जन्म मौञ्जीबन्धनेनोपनयनकर्मणा चिन्हितमुन्नेयम् ।

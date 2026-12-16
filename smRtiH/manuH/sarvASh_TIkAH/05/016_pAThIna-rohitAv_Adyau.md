@@ -66,6 +66,11 @@ See Comparative notes for [Verse 5.15].
 **पाठीनरोहितौ हव्यकव्ययोर्** अनेनानुज्ञातौ । **राजीवाः सिंहतुणाश् च** । **च**कारकरणेन समुच्च्ययार्थेन नियोगत एवेति विज्ञायते । **सशल्कास्** तु **सर्वश एवेति** (?) वचनाद् अनियोगेत् ऽपि च **रोहित**ग्रहणेन च **सशल्कानां** विकल्पेन भक्षणम् अनुमीयते ।
 </details>
 
+<details><summary>भारुचिः (En - GPT 6.2 Sol.)</summary>
+
+The pāṭhīna and rohita are hereby permitted for offerings to gods and ancestors. The rājīvas and siṃhatuṇḍas, by the use of the conjunction denoting combination, are understood to be likewise permitted only when appointed. As for fish with scales, from the expression “of every kind” they are permitted even when not appointed; and from the separate mention of the rohita, an alternative restriction in the consumption of scaled fish is inferred.
+</details>
+
 <details><summary>सर्वज्ञानारायणः (मन्वर्थनिबन्धः)</summary>
 
 अत्रापवादमाह पाठीनेति । पाठीनोववालः । आद्यावदनाहौꣳ । हव्यकव्ययोः श्राद्धस्य देवपित्र्यभागयोर्नियुक्तौ । नियोगेसति तेन श्राद्धे पाठीनरौहितयोराजीवादीनांच वक्ष्यमाणानांचभक्षणे न मत्स्यभक्षणदोषः । ततोन्यत्रतुभक्षणे मत्स्यांश्च कामतोजग्ध्वा सोपवासस्र्यहंवसेदिति स्मृत्यन्तरोक्तंप्रायश्चित्तमित्यर्थः । एतेनैतएव मत्स्याः श्राद्धेयाइत्यपिदर्शितम् । नियुक्तैरितिकच्चित्पाठः । राजीवोराजग्रीवाख्योमत्स्यः । सिंहतुण्डाः सिंहसदृशवक्त्रामत्स्यभेदाद्मदुरादयोशलकाअपि । सशल्कानखण्डत्वग्युक्तान् रौहितादिभ्योन्यानपि सर्वान् । सर्वत्र चात्र नियुक्तावित्यनुवर्तते पूर्वमत्स्यानेवचससर्वशैति सर्वमत्स्यानांरागप्राप्तभक्षणनिषेधात् ।

@@ -81,6 +81,11 @@ See Comparative notes for [Verse 3.150].
 **चिकित्सकदेवलकयोः** पृथक्प्रतिषेधस्यार्थवत्त्वाय जीविकासम्बन्धेन (?) प्रतिषेधः सामर्थ्याद् विज्ञायते । **मांसविक्रयिणश्** च सकृद् अपि ये भवन्ति "सद्यः पतन्ति मांसेन" (म्ध् १०.९२) इति वचनात् । तस्माद् अन्येन पण्येन लघुनाप्य् अभ्यस्तविक्रयेण जीवन्तो वर्ज्याः स्युर् उभयत्र ।
 </details>
 
+<details><summary>भारुचिः (En - GPT 6.2 Sol.)</summary>
+
+For the separate prohibition of the physician and temple priest to be meaningful, it is understood from the force of the words that the prohibition is in connection with their livelihood. Sellers of meat are prohibited even if they engage in it once, because of the statement “सद्यः पतन्ति मांसेन” — “They fall immediately through meat” (10.92). Therefore those who live by habitual sale of even another, less objectionable commodity should be avoided in both cases.
+</details>
+
 <details><summary>सर्वज्ञानारायणः (मन्वर्थनिबन्धः)</summary>
 
 चिकित्सकान्भिषग्वृत्तीन् । देवलकान्धनार्थेदेवार्चकान् । विपणेन पण्यवीथ्यां विक्रेयप्रसारणेन जीवन्तः ।

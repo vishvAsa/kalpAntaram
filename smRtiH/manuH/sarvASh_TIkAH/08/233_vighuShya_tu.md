@@ -75,3 +75,8 @@ away, when the cowherd has been captured, or during an attack on the village, or
 
 हरण**देशे** हरण**काले** च विघुष्य अनन्तरं **स्वामिन** आख्याते **पालो** न दद्यात् । स्वयं मृत्युनापि च मृतेषु प्रयत्नवतो गोपस्य स इदं कुर्यात् ॥ ८.२३२ ॥
 </details>
+
+<details><summary>भारुचिः (En - GPT 6.2 Sol.)</summary>
+
+When he raises an outcry at the place and time of the taking, and immediately reports it to the owner, the keeper need not make good the loss. In the case of animals dying a natural death, too, the diligent cowherd should do the following:
+</details>

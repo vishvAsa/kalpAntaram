@@ -45,6 +45,11 @@ See Comparative notes for [Verse 4.195].
 परातिसन्धानफलार्थेन पातश् चैतद् एवम् अतस् तत्समम् अन्यद् अपि सोपधं कर्म परिहारार्थं निद्यते ।
 </details>
 
+<details><summary>भारुचिः (En - GPT 6.2 Sol.)</summary>
+
+Their fall is owing to the fruit of deceiving others. Thus another act of the same kind involving deception is censured for the sake of avoiding it.
+</details>
+
 <details><summary>राघवानन्दः (मन्वर्थचन्द्रिका)</summary>
 
 ( ४ ) राघवन्दनः । तेन बकादिवृत्त्या पापकर्मणा ।

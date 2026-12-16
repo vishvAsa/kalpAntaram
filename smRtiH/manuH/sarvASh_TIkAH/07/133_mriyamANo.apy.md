@@ -61,3 +61,8 @@ taken from Brāhmaṇas.’
 
 अस्य निन्दार्थवादः ॥ ७.१३३ ॥
 </details>
+
+<details><summary>भारुचिः (En - GPT 6.2 Sol.)</summary>
+
+An explanatory statement condemning this [neglect follows].
+</details>

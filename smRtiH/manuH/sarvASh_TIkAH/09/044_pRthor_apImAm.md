@@ -65,3 +65,8 @@ See Comparative notes for [Verse 9.31].
 
 अतश् च पूर्वपरिगृहीतुः क्षेत्रिणः क्षेत्रम् । यस्य तत् क्षेत्रं तस्य च क्षेत्रफलं विज्ञेयम्, न बीजिनः । तथा चागमः ॥ ९.४४ ॥
 </details>
+
+<details><summary>भारुचिः (En - GPT 6.2 Sol.)</summary>
+
+Thus the field belongs to the field-owner who first took possession. The fruit of the field is to be understood to belong to him whose field it is, not to the seed-giver. And accordingly the sacred tradition—
+</details>

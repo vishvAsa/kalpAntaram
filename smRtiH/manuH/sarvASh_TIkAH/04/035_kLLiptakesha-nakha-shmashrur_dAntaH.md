@@ -66,6 +66,11 @@ colouring; also what is naturally black. He shall wear only such cloth as may no
 **नखश्मश्रु**प्रभृतीनां कल्पनेन शुचिस्नानाद् एवं च नाकस्मात् श्मश्रुप्रभृतीनि धारयेद् अशुद्धित्वात् तद्धारणस्य लिङ्गोपदेशो वायम् । तथा चेदम् अपरलिङ्गधारणम् आह स्नातकस्य ।
 </details>
 
+<details><summary>भारुचिः (En - GPT 6.2 Sol.)</summary>
+
+Through trimming the nails, beard and the rest, and through cleansing and bathing [he is pure]. Thus he should not maintain a beard and the rest without reason, because keeping them is impure. Or this is a teaching concerning the marks of a snātaka. Accordingly he says the following concerning the wearing of other marks of the snātaka.
+</details>
+
 <details><summary>सर्वज्ञानारायणः (मन्वर्थनिबन्धः)</summary>
 
 क्लृप्तं कर्तर्यादिकर्तनेन ह्रस्वतांनीतं तेन स्नातकस्य क्षुरेण मुण्डनमवैधमित्युक्तम् । अत एवापस्तम्बः । न समावृत्तावपरन्मन्यत्र विहारादिति । विहारश्चेताग्निविहारसंपाद्योदर्शादिः उपलक्षणं चैतत् । पितृमरणादेरिति । केशाशिरोरुहाः । दान्तस्तपःक्लेशसहिष्णुः नित्यंयुक्तोनित्योयुक्तः । आत्महितेष्वाहारलाघवादिषु ।

@@ -68,3 +68,8 @@ himself, should support him, even if he becomes unable to work.’
 
 अथ वा **यद् अतो ऽन्यत्** प्रकुरुते पाकयज्ञादि **तद् भवत्य् अस्य निष्फलम्** इति । एवं च सतीयं विहितकर्मनिन्दा विप्रसेवास्तुत्यर्थम् उपदेशसामर्थ्याद् विज्ञायते ॥ १०.१२३ ॥
 </details>
+
+<details><summary>भारुचिः (En - GPT 6.2 Sol.)</summary>
+
+[On “whatever else”:] Service to Kṣatriya and Vaiśya. Or whatever else he performs besides this, the domestic sacrifices and the like, becomes fruitless for him. Thus this censure of a prescribed act is understood by the force of the teaching as for the praise of service to a Brahmin.
+</details>

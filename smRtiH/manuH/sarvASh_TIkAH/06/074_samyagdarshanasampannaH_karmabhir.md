@@ -75,6 +75,11 @@ the unanimous opinion of all living beings. Therefore with feelings of kindness 
 **सम्यग्दर्शनं** नाम परमात्मदर्शनम् । संसार्यात्मनो ऽसंसार्यात्मनो वा देहेन्द्रियमनोबुद्ध्यादिव्यतिरिक्तस्य संसार्यात्मनो ऽधिकारीपुरुषस्य वा प्रधानपुरुषयोर् वा नानात्वकस्य कर्माङ्गदेवताया वा संसारस्वभावस्य च वा "अवेक्षेत गतीर् नॄणाम्" (म्ध् ६.६१) इत्य् एवमाद्य् उक्तं प्रसंख्यानविज्ञानं वा शरीरगतं शुक्लशोणिताद्युत्पन्नम् इति विषयगतं च **संयग्दर्शन**शब्देनोच्यते । तथा च वक्ष्यत्य् "अस्थिस्थूणम्" (म्ध् ६.७६) इत्य् एवमादि । सर्वं चैतद् यथाविषयं **संयग्दर्शन**शब्देनोच्यते । सामर्थ्याद् एवं ज्ञानकर्मसमुच्चयम् उपदेक्ष्यत्य् अनन्तरश्लोक एवम् । अतश् चैतद् एवम् अतः, **दर्शनेन विहीनस् तु** केवलकर्मकृत् **संसारम्** आवृत्तिम् **प्रतिपद्यते** पितृलोकद्वारेण । सैषा ज्ञानकर्मसमुच्च्यस्तुतिर् विज्ञानमात्रस्तुतिर् वा ॥ ६.७४ ॥
 </details>
 
+<details><summary>भारुचिः (En - GPT 6.2 Sol.)</summary>
+
+Right vision is the vision of the Supreme Self. Or it is [the vision] of the transmigrating self or the non-transmigrating Self as distinct from body, senses, mind, intellect and the like; of the person eligible for action; of the distinctness of Pradhāna and Puruṣa; of the deities constituting parts of acts; or of the nature of transmigration, in the discriminative knowledge stated in “he should contemplate the courses of men” (6.61) and so forth. Or it is the knowledge pertaining to the body as arising from semen, blood and the like, or to the objects of the senses. All this is denoted by the term “right vision.” Accordingly he will say “having bones as its pillars” (6.76) and so forth. All this is denoted, according to its respective domain, by the term right vision. Thus, by the purport of the statement, he will teach the combination of knowledge and action in the very next verse. And because this is so, one deprived of vision, performing mere acts, enters transmigration, returning by way of the world of the ancestors. This is praise of the combination of knowledge and action, or of knowledge alone.
+</details>
+
 <details><summary>सर्वज्ञानारायणः (मन्वर्थनिबन्धः)</summary>
 
 ज्ञानी कर्मभिर्धर्माधर्मरूपैरुत्पन्नैर्ननिबध्यते न फलानुभवेन संबद्धः क्रियते । दर्शनेन सम्यगात्मदर्शनेन ।

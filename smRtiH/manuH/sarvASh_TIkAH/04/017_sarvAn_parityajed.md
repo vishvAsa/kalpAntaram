@@ -54,6 +54,11 @@ Those things that are likely to obstruct Vedic study should all be relinquished;
 यं (?) नित्यस्वाध्यायत्वम् । तथा च ब्राह्मणम् "यं यं क्रतुम् अधीते तेन तेन हास्य क्रतुनेष्टं भवति" इति ।
 </details>
 
+<details><summary>भारुचिः (En - GPT 6.2 Sol.)</summary>
+
+These objects are attachments to sense-objects. Maintaining himself somehow, content with mere subsistence, he should be devoted to Vedic study. “This” [means] constant study. Accordingly the Brāhmaṇa says: यं यं क्रतुम् अधीते तेन तेन हास्य क्रतुनेष्टं भवति, “Whatever sacrifice he studies, he thereby has sacrificed with that sacrifice.”
+</details>
+
 <details><summary>सर्वज्ञानारायणः (मन्वर्थनिबन्धः)</summary>
 
 यापयन् क्षपयन् स्वाध्यायं कुर्यादिति शेषः । सास्वाध्यायक्रिया कृतान्यन्यानि कृत्यान्यनुभवन्तीति कृतकृत्यता ।

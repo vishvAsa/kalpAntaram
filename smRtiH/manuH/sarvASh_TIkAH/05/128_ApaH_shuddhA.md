@@ -80,6 +80,11 @@ purified in ten nights.’
 स्वभाव**शुद्धा** एव ह्य् **आपः** । न यथा भूमिर् उभयथैवं च तासाम् इन्द्रियपतितानां **भूमि**संस्पृष्टानाम् अशुच्याशङ्कायां यावतीनां शुचित्वं दर्शयति **वैतृष्ण्यं यासु गोर् भवेत्** न त्व् अल्पानां सास्नाल्पवने च सति वैतृष्ण्यं गवाम् भवेद् गोः स्नानम् अभिप्लाव्य विन्यस्यतीति गतेर् एवं च तद् उदकं जानुदघ्नम् ऊरुदघ्नं वाश्रितं भवति तथा च तासां भूयस्त्वोपलक्षणम् इदम् । अस्यापवादः । **अव्याप्तास् चेद् अमेध्येन** । एवं च सत्य् अपि भूयस्त्वे अमेध्यव्याप्तास् ता अशुचयो भवन्ति । अमेध्यप्राप्तिः पुनस् तासां कथं विज्ञेया । ये भवन्त्य् अमेध्यद्रव्यस्य "**गन्धवर्णरसान्विताः**" तदभावाद् अव्याप्ताः शुचयो भवन्ति । एवं च सति नेदम् अपां विशेषणम् । किं तर्हि । अमेध्यद्रव्यस्येति ।
 </details>
 
+<details><summary>भारुचिः (En - GPT 6.2 Sol.)</summary>
+
+Water is pure by its very nature, not like the ground which can be either [pure or impure]. Thus, concerning waters that have come within the range of the senses and are in contact with the ground, where impurity is suspected, he shows the purity of waters of a certain quantity. “In which a cow could quench her thirst”: not a very small quantity. [The next phrase about the dewlap and bathing is corrupt.] Thus the water will reach to the knee or thigh; this is indicative of its considerable quantity. The exception to this is “if they are not pervaded by an impure substance.” Thus even if considerable in quantity, if pervaded by an impure substance they are impure. But how is the presence of impurity in them to be understood? Those which have the smell, color and taste of the impure substance [are so pervaded]. In the absence of these, they are not pervaded and are pure. Thus “possessed of smell, color and taste” is not a qualification of the water itself; rather it refers to the impure substance.
+</details>
+
 <details><summary>सर्वज्ञानारायणः (मन्वर्थनिबन्धः)</summary>
 
 भूमिगताः नतु शिलाकाष्ठादिस्थाः तासांदिनान्तरवस्थानेनाशुद्धत्वात् गोरेकस्याः पाने वैतृष्ण्यं जलेच्छाविगमः । अव्याप्ता अवेष्टिताः सर्वतोबहिर्गन्धादयोयत्र देशे जलस्य यादशास्तैरन्विताः ।

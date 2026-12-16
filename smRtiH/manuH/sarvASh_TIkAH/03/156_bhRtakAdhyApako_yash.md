@@ -76,6 +76,11 @@ See Comparative notes for [Verse 3.150].
 उत्पाद्याध्यापकः **भृतकाध्यापकः** गुरुर् यदि यतेति (?) भृतैः प्रसिद्धत्वात् । **[१३९]** यदि वै तद् एवं भवति ततः "अध्याप्या दश धर्मतः"(म्ध् २.१०९), "धर्मर्थौ यत्र न स्यातां" (म्ध् २.११२), "स्नास्यंस्तु गुरुणाज्ञाप्तः शक्त्या गुर्वर्थम् आहरेत्" (म्ध् २.२४५), "त्रीणि कर्माणि जीविका" (म्ध् १०.७६) इत्येवमादीनि शास्त्राण्य् अर्थवन्ति नान्यथा । कुण्डगोलकौ वक्ष्यमाणौ ।
 </details>
 
+<details><summary>भारुचिः (En - GPT 6.2 Sol.)</summary>
+
+A teacher who teaches after having first arranged payment is a bhṛtakādhyāpaka, because the word bhṛta is established in the sense of one hired for wages [the expression concerning the teacher is damaged]. If this is so, then the śāstras such as “Ten may be taught according to dharma” (2.109), “Where neither dharma nor wealth [would accrue]” (2.112), “When about to take the ritual bath, at the teacher's command he should procure the teacher's fee according to his ability” (2.245), and “Three acts are for livelihood” (10.76), have meaning, not otherwise. The kuṇḍa and golaka will be stated subsequently.
+</details>
+
 <details><summary>सर्वज्ञानारायणः (मन्वर्थनिबन्धः)</summary>
 
 भृतकोभृत्यापरिक्रीतः । सएवाध्यापकोयस्य सभृतकाध्यापकः । एवमध्यापितोपि । गुरुश्चैव शूद्रस्येत्यनुषङ्गः । वाग्दुष्टः परुषवादी ।

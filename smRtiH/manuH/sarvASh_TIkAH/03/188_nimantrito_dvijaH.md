@@ -81,6 +81,11 @@ Brāhmaṇa accept a gift, or if he eat at the Śrāddha after having taken his 
 अतश् च युक्तम् अनागतनिमन्त्रणं श्राद्धभुजां तदहोरात्रं ब्रह्मचर्योपदेशार्थम् इदं **पित्र्ये** नियमो ब्रह्मचर्यस्य । दैवत्ववचनाच् छन्दोऽनध्ययनं च पित्र्यर्थं निमन्त्रितस्य प्रकरणात् तदवस्थानलिङ्गाच् च छन्दोग्रहणं ब्राह्मणार्थम् अपि सदा दातर्य् अपि चैतत् समानस्यार्थवादः ।
 </details>
 
+<details><summary>भारुचिः (En - GPT 6.2 Sol.)</summary>
+
+Hence the prior invitation of those who are to eat at the śrāddha is appropriate. This instruction is for observance of celibacy throughout that day and night. In the ancestral rite the restraint is celibacy. The invited man is also forbidden to recite the Vedas because he is spoken of as a deity. From the context concerning the ancestors and the indication of his remaining in that condition, the mention of the Veda also serves the purpose concerning the Brāhmaṇa. “Always” applies equally to the giver. This is an explanatory statement for the same purpose.
+</details>
+
 <details><summary>सर्वज्ञानारायणः (मन्वर्थनिबन्धः)</summary>
 
 पित्र्यैत्युपलक्षणं दैवेपि । नियतात्मा क्रोधकामाशुचित्वशून्यः । छन्दांसि वेदान् । यस्य कर्तुः श्राद्धकार्यं ।

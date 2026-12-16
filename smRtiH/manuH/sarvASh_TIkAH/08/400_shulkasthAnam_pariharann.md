@@ -86,3 +86,8 @@ weights and measures incurs the penalty of having his limbs cut off, or some cor
 
 कः शक्ष्यति काले दिवा शुल्कस्थानं परिहर्तुम् इति स्वभावसिद्धं कालम् अनुवदति । न त्व् एतेन ततो ऽन्यकालो ऽभ्यनुज्ञायते, दिवाकाले परिहरतो न दोष इति । शुल्कम् अष्टगुणं दाप्यम् । तथा यावती संख्या तावतीम् अप्य् अष्टगुणां दापयेत् मिथावचनेन । आगमोपयोगौ द्रव्यस्यानियताव् इतीदम् उच्यते ॥ ८.३९८ ॥
 </details>
+
+<details><summary>भारुचिः (En - GPT 6.2 Sol.)</summary>
+
+Who would be able to avoid the toll station at the proper time, during the day? Thus he restates a time established by the nature of things; but by this another time is not permitted, nor does it mean that one who avoids it by day incurs no fault. He is to be made to pay eight times the toll. Likewise, whatever the number is, he should be made to pay eight times that for making a false statement. Since the arrival and consumption of goods are not fixed, the following is stated.
+</details>

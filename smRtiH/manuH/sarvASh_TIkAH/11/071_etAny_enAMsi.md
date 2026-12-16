@@ -46,3 +46,8 @@ This verse puts in brief what is going to be expounded.—(71)
 
 वक्ष्यमाणप्रायश्चित्तोपन्यासार्थः श्लोकः ॥ ११.७० ॥
 </details>
+
+<details><summary>भारुचिः (En - GPT 6.2 Sol.)</summary>
+
+The verse is for introducing the expiations to be stated.
+</details>

@@ -106,6 +106,11 @@ dam-piercer, keeper of musical time, professional actor, teacher of false religi
 सुवर्नाद्यस्यापहर्ता **स्तेनः** पृथगुपदेशात् । प्रतीतानां **क्लीबः** अपुमान् अपहतशुक्लो वा । सति पुंस्त्वे नास्ति तेभ्यो वृत्तिर् यस्य अनास्तिकस्य सतः नास्तिकत्वेन वा नास्तिकत्वं वा वृत्तिधर्मो यस्य स नास्तिकवृत्तिर् अश्रद्दधानः । एते तावद् उभयत्र प्रतिषिद्धाः । शास्त्रप्रोक्तानां प्रतिषेधः । एवम् उत्तरेषाम् अपि ।
 </details>
 
+<details><summary>भारुचिः (En - GPT 6.2 Sol.)</summary>
+
+A thief is one who steals gold or the like, because of its separate mention [uncertain]. Among the familiar terms, klība denotes one who is not male or whose semen is impaired. One who, though male, has no [proper] livelihood from these [text uncertain]; one whose conduct, though he might otherwise not be an unbeliever, is characterized by unbelief, or whose way of life is unbelief, is a nāstikavṛtti, one who lacks faith. These first are prohibited at both rites. This is a prohibition of those who would otherwise be included by the śāstra. So also for those that follow:
+</details>
+
 <details><summary>सर्वज्ञानारायणः (मन्वर्थनिबन्धः)</summary>
 
 स्तेनाअल्पस्तेयवृत्तयः । पतितास्त्यक्तस्ववर्णधर्मतया पतिततुल्याः । क्लीबाःषण्ढाः । नास्तिकवृत्तयोनास्तिकर्मफलमित्यभिमानिनः ।

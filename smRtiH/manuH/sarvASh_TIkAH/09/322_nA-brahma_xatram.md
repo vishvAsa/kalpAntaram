@@ -59,3 +59,8 @@ See Comparative notes for [Verse 9.313].
 
 दशभिः श्लोकैर् दण्ड्यनिग्रहप्रकरणे ब्राह्मणाः प्रशस्यन्ते । सत्य् अपि शास्त्रे तदपेक्षयाइषां क्षान्तिम् आश्रित्य मृदूपक्रमो निग्रहो यथा स्यात् स्ववृत्तस्थापनार्थम् इत्य् एवमर्थम् इदम् ॥ ९.३१३–२२ ॥
 </details>
+
+<details><summary>भारुचिः (En - GPT 6.2 Sol.)</summary>
+
+In ten verses Brahmins are praised in the section on restraining those liable to punishment. This is for the purpose that, even when there is a scriptural rule, with regard to them, resorting to forbearance, the commencement of restraint should be mild, for the purpose of establishing them in their own conduct.
+</details>

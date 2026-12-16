@@ -54,6 +54,11 @@ See Comparative notes for [Verse 4.234].
 यतश् चैतद् एवम् अतः प्रतिषिद्धं न समाचरेत् । दानपरिकीर्तिनादिप्रकरणाच् च दानधर्मविशेषविषयान्यद्भक्तिश्रद्दधानतया स्नातकः प्रत्यहं स्वल्पम् अपि यत् किञ्चिद् अर्थिभ्यः प्रयच्छन् –
 </details>
 
+<details><summary>भारुचिः (En - GPT 6.2 Sol.)</summary>
+
+Because this is so, therefore one should not practice what is forbidden. From the section concerning proclamation of gifts and the rest, the following is another particular matter of the dharma of giving: a snātaka, possessed of devotion and faith, giving daily to supplicants something, even a little:
+</details>
+
 <details><summary>सर्वज्ञानारायणः (मन्वर्थनिबन्धः)</summary>
 
 क्षरति तादृशफलशून्योभवति ।

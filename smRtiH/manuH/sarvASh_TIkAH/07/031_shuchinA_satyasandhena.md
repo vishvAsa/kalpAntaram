@@ -71,3 +71,8 @@ king frightens his people; and inflicting light ones, he ceases to be feared. Th
 
 **शुचिना** जितेन्द्रियेण, **सत्यसंधेन** प्रकरणाद् अलुब्धेन, **यथाशस्त्रानुसारिणा** अमूढेन, **सुसहायेन** नासहायेन मूर्खसहायेन वा, **धीमता** कृतशास्त्रप्रज्ञेन स्मृतिमता वा ॥ ७.३१ ॥
 </details>
+
+<details><summary>भारुचिः (En - GPT 6.2 Sol.)</summary>
+
+Pure: one whose senses are conquered. True to his word: from the context, not greedy. Conforming to the treatise: not foolish. Possessed of good helpers: not without helpers or with foolish helpers. Intelligent: having cultivated understanding through the treatise, or possessed of memory.
+</details>

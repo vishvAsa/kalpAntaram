@@ -98,6 +98,11 @@ the performance of their duties, devoted to austerities, and devoted to parents,
 हव्यकव्यतयोर् (?) दानविभागार्थम् । तथा चाह ।
 </details>
 
+<details><summary>भारुचिः (En - GPT 6.2 Sol.)</summary>
+
+This is intended to distinguish the giving of oblations to gods and ancestors. Accordingly he says:
+</details>
+
 <details><summary>सर्वज्ञानारायणः (मन्वर्थनिबन्धः)</summary>
 
 ज्ञानमात्मज्ञानं तन्निष्ठा यतयः । तपश्चान्द्रायणादि तन्निष्ठा वनस्थाः । तपोगुरुशुश्रूषादि स्वाध्यायोवेदाध्ययनं तन्निष्ठाब्रह्मचारिणः । कर्म यज्ञादि तन्निष्ठा गृहस्थाः । अत्राश्रमिवाचि यतयैतिपदत्यागेन ज्ञाननिष्ठादिपदेन तदभिधानमाश्रमान्तरवर्तिनां ज्ञाननिष्ठत्वादिगुणवतांप्राप्त्यर्थम् । एतेन वानप्रस्थानांश्राद्धभोजनं गम्यते ।

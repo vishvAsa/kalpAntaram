@@ -54,6 +54,11 @@ See Comparative notes for [Verse 4.179].
 यतस् तत इमे उच्यते ।
 </details>
 
+<details><summary>भारुचिः (En - GPT 6.2 Sol.)</summary>
+
+Hence the following are stated.
+</details>
+
 <details><summary>सर्वज्ञानारायणः (मन्वर्थनिबन्धः)</summary>
 
 जितोविवादे तैरधिकक्षमः सहमानः एतान्जित्वा जयतीतिक्वचित्पाठः ।

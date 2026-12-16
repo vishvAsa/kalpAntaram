@@ -56,6 +56,23 @@ windward of the Teacher;—or to the leeward,’
 **प्रतिवात** इति । **प्रतिवातो **मुखीभूतः पुरोवर्ती गुरुदेशाच् छिष्यदेशं प्रति वायुः यस्मिन् प्रदेशे, यत्र चानुगतशिष्यः गुरुदेशं **प्रतिवातः** । तत्र पश्चाद् **गुरुणा सह नासीत** । तथा गुरुसन्निधाने यस्मिन् देशे गुरोः संश्रवः आकर्णनं नास्ति तत्रान्यस्य तत्रान्यस्य कस्यचित् **न किञ्चिद् अपि **कथयेत् ॥ २.२०३ ॥
 </details>
 
+<details><summary>भारुचिः (En - GPT 6.2 Sol.)</summary>
+
+Because in this way the one may cause harm to the other [uncertain].
+
+असंश्रवे चैव गुरोर्
+
+And when beyond the teacher's hearing,
+
+That is, situated in a distant place,
+
+न किंचिद् अपि कीर्तयेत् ॥ २.२०३ ॥
+
+he should not speak of anything whatsoever [concerning him].
+
+So that there may not be agitation in his mind.
+</details>
+
 <details><summary>सर्वज्ञानारायणः (मन्वर्थनिबन्धः)</summary>
 
 गुरुणा सहासीनोगुरोरभिमुखवातवहनस्थाने नासीत्तद्रूपादित्निर्गमसंभवात् । नानुवाते तत्पृष्ठभागगतवातवहनस्थानेएतदुदीरितशब्दस्य तेनाश्रवणात् । एवमन्यत्राप्येतादृशि देशे न किंचिद्वाच्यमित्याह असंश्रवैति । संश्रवस्तदुक्तश्रवणार्हो देशः ।

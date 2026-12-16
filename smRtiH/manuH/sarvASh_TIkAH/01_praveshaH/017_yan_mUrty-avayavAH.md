@@ -65,6 +65,11 @@ forward *another* construction by which *sūkṣmāḥ* is the nominative and
 भूतसूक्ष्माश्रयणाच् **छरीरम्** इति शरीरनिर्वचनं पूर्वप्रक्रियासिद्ध्यर्थम् ।
 </details>
 
+<details><summary>भारुचिः (En - GPT 6.2 Sol.)</summary>
+
+The etymological explanation of śarīra, as that which is so called because it is the abode of the subtle elements, is intended to establish the process previously described.
+</details>
+
 <details><summary>सर्वज्ञानारायणः (मन्वर्थनिबन्धः)</summary>
 
 यन्मूर्त्यवयवाइति । यद्यस्मान्मूर्तिभूतालिङ्गदेहभूतास्ते ऽवयवाः षट् तस्यात्मनैमानि स्थूलशरीराणि आश्रयन्तः श्रयणात् स्थूलशरीरमिति ।

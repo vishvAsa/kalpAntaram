@@ -46,3 +46,8 @@ This verse is quoted in *Vivādaratnākara* (p. 416).
 
 अतश् चात्मसंयमे यत्नः कर्तव्यः, स्त्रीरक्षणार्थतः तस्येति ॥ ९.२४ ॥
 </details>
+
+<details><summary>भारुचिः (En - GPT 6.2 Sol.)</summary>
+
+Thus effort is to be made towards restraint of himself for the purpose of protecting women.
+</details>

@@ -115,6 +115,13 @@ specially good rewards.’
 स्त्रीशुद्रमन्त्राप्रैबद्धम् अपि (?) सच् छ्रेयो धर्माख्यं यदि किञ्चित् समाचरेत् कुतस्चिद् आगमय्य अग्रन्थकं (?) तत्सर्वम् आचरेत् आचरितुम् अस्य युक्तो ऽसौ धर्मश्रद्धया किं पुनः श्रुतसकाशात् इत्य् अधिकारविरोधे सति स्त्रीशूद्राद् अप्य् आगमय्य युक्तः स्वधर्मो ऽनुष्ठातुम् । किं पुनर् गुरोर् ग्रन्थकः शिष्टाचाराद् अन्यस्माद् वा इति । स्मृतिपरम् एतत्, ब्रह्मचारिधर्माणाम् अनुक्तधर्मसङ्ग्रहपरं वा । "**यत्र वास्य रमेन् मनः**" । तद् अभ्यसेद् विहितं स्वाध्यायशुश्रूषेन्द्रियजयादिना विहितम् । विशेषार्थः पुनर् अयम् उपदेशः । अन्यथाविहितविधानाद् अकौशलप्रसङ्गः स्यात् । **[१०२]** धर्मशास्त्रप्रयोक्ता । "**यदि स्त्री यद्य् अवरजः श्रेयः किञ्चित् समाचरेत्**" इत्य् अत्र धर्मः श्रेयान् इत्य् उक्तम् । तत् किम् एष एव पुरुषार्थ इति । नेति । उभे (?) । किं तर्हि ।
 </details>
 
+<details><summary>भारुचिः (En - GPT 6.2 Sol.)</summary>
+
+If a woman or Śūdra practises any good thing designated as dharma, though it is not connected with a mantra [reading uncertain], he should learn it from whatever source and practise all of it, even if it has not been put into a text. Through his faith in dharma he is fit to practise it; how much more so if it comes from the Śruti? Thus, provided there is no contradiction regarding eligibility [conjectural reading avirodhe for virodhe in context], he is entitled to learn and perform his own dharma even from a woman or Śūdra. How much more so from a teacher, a text, the conduct of the disciplined, or another source? This concerns Smṛti, or is intended to collect the duties of a brahmacārin not expressly mentioned.
+
+“Or that in which his mind takes delight”: he should practise that which is prescribed, whether the recitation of his Veda, service, conquest of the senses, or the like. This instruction is intended for a specific purpose. Otherwise, by prescribing what is not prescribed elsewhere, the propounder of the Dharmaśāstra would incur the fault of lack of skill. In “If a woman or one of a lower birth practises anything conducive to the highest good,” dharma has been called the highest good. Is it then the only human end? No, it is not so. What then?
+</details>
+
 <details><summary>सर्वज्ञानारायणः (मन्वर्थनिबन्धः)</summary>
 
 अवरजःशूद्रः । श्रेयः साधनं श्रुतिस्मृत्यविरुद्धंयदाचरेत् तत्स्वयं प्रयत्नवानाचरेत् । तथा धर्मसाधनत्वेन पौरुषेयवाक्यादवगते यत्राविरुद्धस्य कर्तुमनोरतिः ।

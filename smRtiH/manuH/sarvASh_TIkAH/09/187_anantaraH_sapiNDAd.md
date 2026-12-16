@@ -49,3 +49,8 @@ See Comparative notes for [Verse 9.186].
 
 सकुल्यग्रहणेन समानोदका गृह्यन्ते । **आचार्यः शिष्यो वा** । तदभावे ॥ ९.१८७ ॥
 </details>
+
+<details><summary>भारुचिः (En - GPT 6.2 Sol.)</summary>
+
+By the mention of sakulyas, those connected by common offerings of water are meant. The teacher or pupil, in their absence.
+</details>

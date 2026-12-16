@@ -63,3 +63,8 @@ See Comparative notes for [Verse 8.253].
 
 तदभावे तु वनगोचराः प्रमाणं स्युः ॥ ८.२५८ ॥
 </details>
+
+<details><summary>भारुचिः (En - GPT 6.2 Sol.)</summary>
+
+In their absence, those who frequent the forest are authoritative.
+</details>

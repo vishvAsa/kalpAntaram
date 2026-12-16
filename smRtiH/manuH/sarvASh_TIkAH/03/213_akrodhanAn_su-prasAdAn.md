@@ -82,6 +82,11 @@ persons as are free from anger, not fickle, tolerant, self-controlled, with sens
 तस्माद् एते चाकुद्धाः (?) परिचरणीयाः । यस्माद् एते सुप्रसन्नाः ।
 </details>
 
+<details><summary>भारुचिः (En - GPT 6.2 Sol.)</summary>
+
+Therefore these persons must be attended to without anger, since they are very gracious.
+</details>
+
 <details><summary>सर्वज्ञानारायणः (मन्वर्थनिबन्धः)</summary>
 
 अक्रोधनत्वादियुक्तवत्वे सत्ये ते श्राद्धे देवताभवन्तीत्यर्थः । सुप्रसादानल्पायासेन प्रसाद्यान् पुरातनान् सर्वैभ्योयजान् । यज्ञादिना लोकाप्यायने युक्तान् । श्राद्धदेवान् श्राद्धसंबन्धिनोन्नस्य पितॄन्प्रति नेतॄन् अतोऽग्निर्यथाहव्यंवहति तथा ब्राह्मणाअपीत्यर्थः । गत्यर्थाद्धीयतेर्ण्यन्तात् देव शब्दव्युत्पत्तिरत्र ।

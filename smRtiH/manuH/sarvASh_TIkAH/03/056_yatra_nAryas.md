@@ -63,6 +63,11 @@ and fondled; where women are honoured, there the gods rejoice; where they are no
 श्वशुरज्ञातिभिः ।
 </details>
 
+<details><summary>भारुचिः (En - GPT 6.2 Sol.)</summary>
+
+And this is another condemnation of transgressing the prescribed means.
+</details>
+
 <details><summary>सर्वज्ञानारायणः (मन्वर्थनिबन्धः)</summary>
 
 अफलाः मन्दफलाः ।

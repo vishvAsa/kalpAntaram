@@ -62,3 +62,8 @@ debtor must not be checked by the King, both for secular and religious reasons.�
 
 स्वगृहसंरोधनादि च कुर्वन्न् अकार्यकारीति कृत्वा **राज्ञा नाभियोक्तव्यः** । उत्तमर्णप्रतिपन्नस् तावद् एवं यथासंभवम् उपायैर् दाप्यः । यः पुनर् इतरः तम् —
 </details>
+
+<details><summary>भारुचिः (En - GPT 6.2 Sol.)</summary>
+
+Even when he does such things as confinement in his own house, he should not be prosecuted by the king on the ground that he is committing an improper act. Thus one who acknowledges the creditor's claim should be made to pay by the means possible. As for one who is otherwise:
+</details>

@@ -63,6 +63,11 @@ he shall maintain, with things obtained without ploughing, the fires, Pitṛs, g
 मुन्यन्नम् आरण्यं वक्ष्यति ।
 </details>
 
+<details><summary>भारुचिः (En - GPT 6.2 Sol.)</summary>
+
+He will describe the food of ascetics as that which grows in the forest.
+</details>
+
 <details><summary>सर्वज्ञानारायणः (मन्वर्थनिबन्धः)</summary>
 
 मुन्यन्नैरकृष्टपच्यैः । विविधैस्तत्तत्कालोपपन्नैः मेध्यैर्यज्ञस्तदर्हैर्मेध्यैर्यज्ञियैः शाकादिनापि मेध्येनैव । एतानेव गृहस्थकार्यान् चतुरोमहायज्ञान् ब्रह्मयज्ञस्तु नान्नसामध्यः ।

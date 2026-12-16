@@ -94,6 +94,11 @@ the body, Yava, Nīvāra, Mudga, while flowers, clarified butter,—these are ve
 **व्रतस्थम् अपि दौहित्रं** पित्र्य एव प्रकरणात् **यत्न**वचनम् । तद् एवं तु तृचा नियम (?) एव **व्रतस्थ**ग्रहणम् । **दौहित्र**स्तुत्यर्थम् । "व्रतवद् देवदैवत्ये" (म्ध् २.१८९) इत्यादि । यतस् तद् अदोषः (?) "मासिकार्थं तु यो ऽश्नीयात्" (म्ध् ११.१५८) इत्यत्र तत्रैव परिहारं वक्ष्यामः । दौहित्रस्य चानुक्तप्रोक्तत्वाद् (?) आनुकल्पिकेभ्य एव मातामहादिभ्यः तस्य ज्यायस्त्वम् उच्यते । **कुतपस्य** च । दौहित्रसन्नियोगे विधानम् अथ वा आसनदानप्रकरणे **[१५२]** अपरिमितत्वात् कुतपस्यानुकल्पिके तद्दौहित्रेण सहोपदेशाद् अस्यानुकल्पिक एतामहम्यतेति (?) । कस्मात् पुनर् एतद् एवम् । यस्मात् –
 </details>
 
+<details><summary>भारुचिः (En - GPT 6.2 Sol.)</summary>
+
+The statement about carefully feeding the daughter's son even when observing a vow concerns only the ancestral rite, from the context. [The following expression concerning three verses and restriction is uncertain.] The mention of one observing a vow praises the daughter's son. There are statements such as व्रतवद् देवदैवत्ये (2.189), “one observing a vow, in a rite whose deities are the gods.” We shall explain there itself why there is no fault, in connection with मासिकार्थं तु यो ऽश्नीयात् (11.158), “one who eats at a monthly ancestral rite.” Since the daughter's son is [not previously specified; reading uncertain], his superiority is stated only in relation to the alternative recipients, such as the maternal grandfather. So also with the kutapa. It is prescribed when a daughter's son is appointed; or because the rule about providing seats is not restricted [in material], the kutapa is an alternative, and its dignity as an alternative is stated by its being taught together with the daughter's son. [The last compound is damaged.] Why is this so? Because:
+</details>
+
 <details><summary>सर्वज्ञानारायणः (मन्वर्थनिबन्धः)</summary>
 
 व्रतस्थं ब्रह्मचारिणं । एतेनानुकल्पमध्ये दौहित्रस्य श्रेष्ठतोक्ता । अपीत्यरुचौ । तेन गृहस्थसंभवे ब्रह्मचारिणाममुख्यता दर्शिता । कुतपोनेपालकम्बलः ।

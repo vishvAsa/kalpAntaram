@@ -87,3 +87,8 @@ See Comparative notes for [Verse 8.190].
 
 औपरिष्टश्लोकार्धस्योपनिध्यर्थ आरम्भः । चोरवच्छिष्टिर् अधिकाराद् उपनिधाव् अपि स्याद् ब्राह्मणवर्जम् ॥ ८.१९१ ॥
 </details>
+
+<details><summary>भारुचिः (En - GPT 6.2 Sol.)</summary>
+
+The repetition concerning making him pay wealth, for a Brāhmaṇa, is for the purpose of excluding punishment as a thief. The undertaking of the latter half of the verse serves the case of the deposit for use. By the context the punishment as a thief applies also to a deposit for use, except in the case of a Brāhmaṇa.
+</details>

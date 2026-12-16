@@ -97,3 +97,8 @@ seeking for a wife and is endowed with good family and character, handsome, lear
 
 आत्मनो विद्यादिभिर् उत्कृष्टकारणैर् **उत्कृष्टायाभिरूपाय वराय** तदभावे **सदृशाय वा** । ऋज्व् अन्यत् । "उत्तमैर् उत्तमैर् नित्यं संबन्धान् आचरेत्" इत्य् अत्रोक्तम् अप्य् एतत् सदृशदानार्थं पुनर् आरभ्यते । एवं च गुणहीने ददतः प्रत्यवायः । तथा चेदम् अनूद्यते ॥ ९.८८ ॥
 </details>
+
+<details><summary>भारुचिः (En - GPT 6.2 Sol.)</summary>
+
+To a handsome suitor superior to oneself by learning and other causes of excellence, or in the absence of such a man, to one of equal status. The remainder is straightforward. Although this was stated in “he should always form relations with the best of the best,” it is undertaken again for the sake of giving to an equal. Thus there is an adverse consequence for one who gives her to a man deficient in qualities. And this is restated—
+</details>

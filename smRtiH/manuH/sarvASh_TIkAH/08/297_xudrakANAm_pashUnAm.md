@@ -89,3 +89,8 @@ See Comparative notes for [Verse 8.295].
 
 अजाविकस्य पृथग्ग्रहणात् क्षुद्रपशुग्रहणम् अत्रान्यार्थम् । एवं चात्राल्पप्रयोजनानां गवादीनां दृष्टात् कारणात् ग्रहणम् । विकल्पार्थं वा स्यात् पुनर् अजाविकादीनाम् उत्तरश्लोके ग्रहणम् । **शुभाश्** च **मृगपक्षिणो** देवतायतनभूषणा रुरुमयूरप्रभृतयः अन्यपरिग्रहा वा ॥ ८.२९६ ॥
 </details>
+
+<details><summary>भारुचिः (En - GPT 6.2 Sol.)</summary>
+
+Because goats and sheep are separately mentioned, the mention of small animals here has another purpose. Thus cows and the like of little usefulness are included, on the basis of a visible reason. Or the further mention of goats and sheep in the following verse may be intended as an alternative. Beautiful wild animals and birds, such as ruru deer and peacocks, are those that adorn the shrines of gods, or belong to other persons.
+</details>

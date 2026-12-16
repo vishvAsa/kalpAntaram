@@ -67,3 +67,8 @@ appointed:—gold, granary, trade, forestry, armoury, weights and measures, meas
 
 मन्त्रिगुणयुक्तान् एतान् अपि कुर्यात् सर्वोपधाभिदृष्टतया च **सुपरीक्षितान्** । **अर्थसअमाहर्तॄन्** संनिधातॄन् [सप्ताष्टौ] वा संख्यानियमापवादो ऽयं राजसहायानाम् उच्यते ॥ ७.६० ॥
 </details>
+
+<details><summary>भारुचिः (En - GPT 6.2 Sol.)</summary>
+
+These too should be endowed with the qualities of ministers and be thoroughly tested through observation under all the tests; collectors of revenue and custodians of the treasury. This is an exception to the restriction of seven or eight royal assistants.
+</details>

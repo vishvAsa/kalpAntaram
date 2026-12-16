@@ -56,3 +56,8 @@ caste, the King shall cause him to be tied up in *Vīraṇa* grass and thrown in
 
 अनयैव संगृहीतस्यायं विधिः । अन्यस्य तु यथोक्त एव दण्डः स्यात् ॥ ८.३७१ ॥
 </details>
+
+<details><summary>भारुचिः (En - GPT 6.2 Sol.)</summary>
+
+This rule is for one who has misconduct with this very woman. For another the punishment should be as stated previously.
+</details>

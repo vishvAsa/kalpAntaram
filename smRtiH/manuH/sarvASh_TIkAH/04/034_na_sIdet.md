@@ -62,6 +62,11 @@ nor with a woman in her courses.’
 अनेनात्मादीनां (?) क्षुदवसादः प्रतिषिद्धो न पूर्वेण यस् तत्प्रतिकारार्थम् इमाम् अवस्थाम् आपन्नस्य स्नातकस्यापद्धर्मान् वक्ष्यति ।
 </details>
 
+<details><summary>भारुचिः (En - GPT 6.2 Sol.)</summary>
+
+By this, suffering from hunger of oneself and the others is prohibited, not by the preceding verse. For in order to remedy it he will teach the dharmas in distress for a snātaka who has reached this condition.
+</details>
+
 <details><summary>सर्वज्ञानारायणः (मन्वर्थनिबन्धः)</summary>
 
 क्षुधा न सीदेत् । शक्तोर्जनसमर्थः । जीर्णंत्रुटितम् ।

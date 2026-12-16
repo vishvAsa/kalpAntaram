@@ -68,3 +68,8 @@ rivalry, (2) caused by dispute about lands, (3) caused by women, (4) caused by i
 
 यदायम् उत्सहते स्वशक्त्या परं जेतुं तदा **स्वयंक्र्तो विग्रहः** । **अकाले** ऽप्य् उच्चयापेक्षया । यस्य परस्यामित्रस् तद्विजिगीषोर् मित्रम् । तेन यदा परस्यापक्रियते तद्विजिगिषोर् **मित्रेणापकृते** व्यसनिनि परे विपरीतो विग्रहः । सत्सु विग्रहकारणेषु तत्र यद्य् आसनं यदि यानं सर्वदा **द्विविधो विग्रहः** ॥ ७.१६४ ॥
 </details>
+
+<details><summary>भारुचिः (En - GPT 6.2 Sol.)</summary>
+
+When he is capable by his own power of conquering the other, then war is undertaken by himself, even at an unsuitable time in view of his superiority. The enemy of the other is the friend of the would-be conqueror. When injury is done to the other by him, that is, when action involving his friend occurs and the other is in calamity, there is the opposite kind of war [the construction is difficult]. When the causes of war exist, whether there is remaining in place or marching, war is always twofold.
+</details>

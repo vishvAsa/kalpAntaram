@@ -59,3 +59,8 @@ castes are born in the next higher one, if they have fulfilled their duties. In 
 
 अयं च श्लोको ब्राह्मणादिजातानां क्षत्रियाद्यासु पूर्वश्लोकविहितस्य संस्कारस्य स्तुत्यर्थो विज्ञेयः । तथा वक्ष्यति "शूद्रायां ब्राह्मणाज् जातः" इत्येवमादि । एवं च सत्य् एष वर्णविभाग उत्कर्षापकर्षसंबन्धो मनुष्यविषय एव द्रष्टव्यः । न गवादिषु । अतश् च गवादीनां मतरि स्वसरि वा जातस्यापरिहारः (?) ॥ १०.४२ ॥
 </details>
+
+<details><summary>भारुचिः (En - GPT 6.2 Sol.)</summary>
+
+This verse is to be understood as praise of the consecration prescribed in the preceding verse for those born from Brahmins and the others in Kṣatriya women and the others. He will accordingly say, “One born from a Brahmin in a Śūdra woman,” etc. Thus this division of varṇas and connection with elevation and degradation is to be regarded as pertaining to men alone, not among cows and the like. Hence there is no avoidance among cows and the like of a mating with the mother or sister [uncertain reading].
+</details>

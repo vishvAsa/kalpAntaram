@@ -54,3 +54,8 @@ See Comparative notes for [Verse 10.109].
 
 प्रकरणाद् अयं प्रतिग्रहो ऽसत्प्रतिग्रहो विज्ञेयः । छन्दोभङ्गभयात् असच् छब्दो ऽत्र न पठितः प्रतिग्रहोपपदम् । जपहोमत्यागतपसां च प्रायश्चित्तप्रकरणोपदिष्टानाम् इहोपदेशः स्तुत्यर्थः, न विध्यर्थः ॥ १०.१११ ॥
 </details>
+
+<details><summary>भारुचिः (En - GPT 6.2 Sol.)</summary>
+
+From the context this acceptance of gifts is to be understood as acceptance from the unworthy. For fear of breaking the metre the word asat, qualifying acceptance, has not been read here. And the teaching here of recitation, oblations, giving up and austerity, taught in the section on expiation, is for praise, not for injunction.
+</details>

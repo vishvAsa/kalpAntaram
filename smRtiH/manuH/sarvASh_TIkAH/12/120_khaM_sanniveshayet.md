@@ -56,3 +56,8 @@ Such is the withdrawal of the Great Elemental Substances. Next follows the metho
 
 **खं संनिवेशयेत् खेषु**, खं बाह्यम् अधिदैवाधिभूताख्यं संनिवेशयेद्, उपासनया खेष्व् आध्यात्मिकेषु देवतैक्यप्रदर्शनेन । एवं **चेष्टनस्पर्शन** आध्यात्मिके बाह्यानिलं संनिवेशयेद् इति विज्ञेयम् । एवं **पक्तिदृष्ट्योः** शारिरयोः **परं तेजः**, कस्य परम्, वायोर् निर्देशतः, **संनिवेशयेद्** इति सर्वत्रानुवर्तते । **स्नेहे** आध्यात्मिके **ऽपः**, संनिवेश्यमानानाम् अपां कर्मत्वाद् अयं द्वितीयानिर्देशो ऽप इति । **गां च मूर्तिषु**, एवं सर्वत्र ॥ १२.१२० ॥
 </details>
+
+<details><summary>भारुचिः (En - GPT 6.2 Sol.)</summary>
+
+“One should place ether in the cavities”: one should place the external ether, designated as belonging to the spheres of deities and physical beings, by meditation in the cavities belonging to the sphere of the individual self, through showing the unity of their deity. Likewise one should understand that one should place the external air in motion and touch belonging to the sphere of the individual self. Likewise in digestion and sight, both pertaining to the body, the higher fire. Higher than what? Than air, from its mention. “One should place” continues to apply throughout. In moisture pertaining to the individual self, the waters; because the waters being placed are the object of the action, this is the accusative expression apaḥ. “And earth in solid forms”: likewise in all cases.
+</details>

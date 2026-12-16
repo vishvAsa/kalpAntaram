@@ -54,6 +54,11 @@ etc. (see under 109). According to some only on eating at Śrāddha.’
 एकानुद्दिष्टस्य त्र्यहं वानध्यायः । स्नेहावगमो वा तावत् ।
 </details>
 
+<details><summary>भारुचिः (En - GPT 6.2 Sol.)</summary>
+
+For the ekoddiṣṭa, either suspension of study for three days, or until the disappearance of the oiliness.
+</details>
+
 <details><summary>सर्वज्ञानारायणः (मन्वर्थनिबन्धः)</summary>
 
 एकानुद्दिष्टस्यैकोद्दिष्टगन्धोलेपश्च तत्र दत्तस्यचन्दनादेस्तिष्ठति ततस्त्र्यहादूर्ध्वमपि विदुषैतिज्ञानेन काममभिप्रेति अकामेत्वदोषैत्यर्थः ।

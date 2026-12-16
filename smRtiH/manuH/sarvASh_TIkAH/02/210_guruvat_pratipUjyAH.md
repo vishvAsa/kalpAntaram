@@ -61,6 +61,11 @@ avoid hair-dressing, dressing, bathing and eating of the leavings.’
 यथान्यायं व्यस्तसमस्तैः कनीयस्यो ऽपि सत्या आत्मनः प्रतिवयस्यस्त्रिय इति स्वना(?) **गुरुवत् प्रतिपूज्यास्** त्व् इत्य् अस्मात् सर्वम् उपदिष्टं गुरुवृत्तम् आसुप्राप्तं (?) सत् प्रतिषिध्यते ।
 </details>
 
+<details><summary>भारुचिः (En - GPT 6.2 Sol.)</summary>
+
+With the appropriate acts separately or in combination, even if they are younger, women of his own age [wording uncertain]. From the expression “should be honoured like the teacher” all the prescribed conduct toward the teacher would apply to these women; the following prohibits it in part.
+</details>
+
 <details><summary>सर्वज्ञानारायणः (मन्वर्थनिबन्धः)</summary>
 
 सवर्णाः शिष्यस्य गुरुयोषितआचार्योपाध्यायपितृपितृव्यादिपत्न्यः । अभिवादनमसावहमित्युक्त्वा ।

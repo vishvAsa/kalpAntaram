@@ -69,3 +69,8 @@ greedy and sinful; for this reason the weaned over troops of the enemy are bette
 
 एते हि पृथुवक्षस आजानुबाहवो द्विस्पृशो महावर्ष्माणश् च सेनामुखेष्व् ईषन्मनोघातं परेषां कुर्वन्ति ॥ ७.१९३ ॥
 </details>
+
+<details><summary>भारुचिः (En - GPT 6.2 Sol.)</summary>
+
+For these, broad-chested, having arms reaching their knees, [having a further bodily characteristic expressed by the uncertain *dvispṛśaḥ*], and of great stature, cause a slight weakening of the courage of the enemy when in the front of the army.
+</details>

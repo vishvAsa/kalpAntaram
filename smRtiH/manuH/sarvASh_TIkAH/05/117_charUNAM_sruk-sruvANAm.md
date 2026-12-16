@@ -114,6 +114,11 @@ which has been defiled, and the rest should be threshed and washed.’
 निगदव्याख्यातः श्लोकः ।
 </details>
 
+<details><summary>भारुचिः (En - GPT 6.2 Sol.)</summary>
+
+The verse is explained by its wording itself.
+</details>
+
 <details><summary>सर्वज्ञानारायणः (मन्वर्थनिबन्धः)</summary>
 
 चरूणामित्यादि सलेपयज्ञभाण्डपरम् । स्फ्यादीनां प्रोक्षणं मलोपघाते ।

@@ -60,3 +60,8 @@ See Comparative notes for [Verse 7.3](http://www.wisdomlib.org/hinduism/book/man
 
 अतश् चासौ वाल्लभ्यान् मैत्र्यात् स्वाजन्यद्वारेण वा नावमन्तव्यः ॥ ७.१० ॥
 </details>
+
+<details><summary>भारुचिः (En - GPT 6.2 Sol.)</summary>
+
+Therefore he should not be despised on account of his favor, friendship, or a relation of kinship.
+</details>

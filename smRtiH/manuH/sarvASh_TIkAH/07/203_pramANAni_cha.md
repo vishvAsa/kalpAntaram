@@ -65,3 +65,8 @@ according to their usages and knowing their duties, becomes worthy of place in I
 
 लब्द्यप्रशमनार्थास् तरयः श्लोकाः ॥ ७.२०१–०३ ॥
 </details>
+
+<details><summary>भारुचिः (En - GPT 6.2 Sol.)</summary>
+
+These three verses are for the pacification of acquisitions.
+</details>

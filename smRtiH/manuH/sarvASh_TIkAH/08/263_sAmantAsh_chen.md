@@ -57,3 +57,8 @@ See Comparative notes for [Verse 8.253].
 
 सीम्साक्षिणाम् अयं विशेषदण्डः ॥ ८.२६२ ॥
 </details>
+
+<details><summary>भारुचिः (En - GPT 6.2 Sol.)</summary>
+
+This is a special fine for witnesses to a boundary.
+</details>

@@ -327,6 +327,11 @@ king or by the learned Brāhmaṇa appointed as Judge.’
 **अष्टादशसु मार्गेषु** व्यवहारस्थानेष्व् ऋणादानादिषु वक्ष्यमाणेषु **पृथक् पृथङ् निबद्धानि**, देशाचारव्यवस्थया कर्षकवणिक्पशुपालादिषु धर्मेण, शास्त्रव्यवस्थया च शास्त्रोक्तैर् **हेतुभिः** साक्षिशपथादिभिः **प्रत्यहम्** अग्लायमानो राजा **पश्येत् कार्याणि कार्यिणाम्** । यद्य् अपि लौकिकान्य् अपि शास्त्रोक्तानि लिङ्गानि "बाह्यैर् विभावयेल् लिङ्गैः," "तथानुमाने[न] नयेद् धर्मस्य नृपतिः पदम्" इत्य् एवमादीनि, तथापीदं लौकिकप्रमाणानुवादि । शास्त्रलक्षणम् तु प्रमाणं शाक्षिशपथादि । यद्य् अपि च लौकिकप्रमाणानुवाद इह शास्त्रे ऽस्ति कुतश्चित् कारणात्, तथापि शास्त्रं लोकम् एव प्रमाणीकरोति केषुचित् कार्येषु । तथा च वक्ष्यति "समुद्रयानकुशला देशहालार्थदर्शिणः" इत्य् एवमादि । अतः पृथग्**देश**ग्रहणं न्याय्यम् ॥ ८.३ ॥
 </details>
 
+<details><summary>भारुचिः (En - GPT 6.2 Sol.)</summary>
+
+The affairs separately classified under the eighteen heads, the grounds of litigation beginning with non-payment of debt to be stated, should be examined by the king day by day without weariness, by the rules of local custom in regard to the dharma of cultivators, merchants, cattle-keepers and the like, and by the rules of the treatise, by means stated in the treatise, such as witnesses and oaths. Though ordinary indications also are stated in the treatise, as in बाह्यैर् विभावयेल् लिङ्गैः — “He should ascertain through external signs,” and तथानुमानेन नयेद् धर्मस्य नृपतिः पदम् — “Likewise by inference the king should follow the track of dharma,” and so forth, nevertheless this is a repetition of ordinary means of knowledge. The means of knowledge characterized by the treatise are witnesses, oaths and so forth. Although for some reason there is a repetition of ordinary means of knowledge in this treatise, the treatise makes the world itself authoritative in certain affairs. Accordingly he will say, समुद्रयानकुशला देशकालार्थदर्शिनः — “Those skilled in sea voyages, discerning place, time and purpose,” and so forth. [Read *deśakāla* for *deśahāla* in the transcript.] Therefore separate mention of locality is appropriate.
+</details>
+
 <details><summary>मानवार्यभाष्यम्</summary>
 
 पदा०-( अगर्हितैः, स्वैः, कर्मभिः ) गृहस्थ ब्राह्मण अपने अनिन्दित कर्मों से (यात्रामात्रप्रसिद्ध्यर्थं) भोजन वस्त्रादि साधारण निर्वाह के लिये ( शरीरस्य, अक्लेशेन ) शरीर को अधिक क्लेश न देकर (धनसञ्चयं, कुर्वीत) धनादि पदार्थों का सञ्चय करे ॥  

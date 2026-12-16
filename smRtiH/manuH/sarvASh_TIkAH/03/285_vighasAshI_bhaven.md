@@ -90,6 +90,11 @@ Manu\].—‘The remnant of sacrifices is *amṛta*; and the eating of this is e
 अधिकृतकर्मानुष्ठानस्तुतिपरम् एतन् नापूर्वविध्यर्थम् ।
 </details>
 
+<details><summary>भारुचिः (En - GPT 6.2 Sol.)</summary>
+
+This is intended to praise the performance of the prescribed rite, not to prescribe a new act.
+</details>
+
 <details><summary>सर्वज्ञानारायणः (मन्वर्थनिबन्धः)</summary>
 
 भुक्तशेषमतिथ्यादिभुक्तशेषं । यज्ञशेषं वैश्वदेवाख्ययज्ञशिष्टम् ।

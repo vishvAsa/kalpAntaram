@@ -96,6 +96,11 @@ sprinkling water;—so also grain, skins, ropes, woven cloth, things made of bam
 **अब्**ग्रहणम् अनुवादार्थम् अल्पमहत्त्वे आपेक्षिके देशकालाभ्यां विज्ञेये । अयम् अपि प्रायोगिक एव विधिः ।
 </details>
 
+<details><summary>भारुचिः (En - GPT 6.2 Sol.)</summary>
+
+The mention of water is a repetition. Smallness and largeness are to be understood as relative to place and time. This too is a rule for ordinary ritual use.
+</details>
+
 <details><summary>सर्वज्ञानारायणः (मन्वर्थनिबन्धः)</summary>
 
 बहूनां द्रोणाधिकधान्यानाम् । तत्समभिव्याहाराच्च वाससामपि तावद्गुरुत्वयोग्ये बहुत्वे प्रोक्षणम् । अल्पानां धान्यवाससामेव । अत्र सर्वत्राद्भिरितिपदं द्रव्यानंतरण गोमूत्रादिना क्षालनादि निवृत्त्यर्थम् ।

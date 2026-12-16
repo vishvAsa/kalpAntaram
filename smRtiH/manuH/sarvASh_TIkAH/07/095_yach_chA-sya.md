@@ -54,6 +54,11 @@ See Comparative notes for [Verse 7.94].
 राज्ञो ऽन्यस्यापि दण्डपुरुषस्य परावृत्तस्य् निन्दा श्लोकद्वयेनोक्ता, युक्ता च तन्निन्दा । यदर्थम् असौ ह्रियते तद् अकुर्वन् प्रत्यवेत्य् एव ॥ ७.९४–९५ ॥
 </details>
 
+<details><summary>भारुचिः (En - GPT 6.2 Sol.)</summary>
+
+In two verses condemnation is stated of a king or another man belonging to the army who turns away. And that condemnation is appropriate: not doing that for which he is maintained, he indeed incurs fault.
+</details>
+
 <details><summary>मानवार्यभाष्यम्</summary>
 
 पदा०-(विप्रः, भोजनार्थ) ब्राह्मण भोजन के निमित्त (स्वे, कुलगोत्रे) अपने कुलगोत्र को (न, निवेदयेत) न करे (हि) क्योंकि (भोजनार्थी, ते, शंसन्) भोजन के निमित्त कुलगोत्र उच्चारण करने वाले को (बुधैः) विद्वानों ने (वान्ताशी) (इति, उच्यते) कहा है ॥  

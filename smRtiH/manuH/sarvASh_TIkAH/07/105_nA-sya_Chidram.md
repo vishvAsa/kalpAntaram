@@ -58,3 +58,8 @@ Do. (12.140.24).—(Same as Manu, ‘*nāsya*’ being read as ‘*nātma*.’)
 
 अभियोगातिशयेन स्वछिद्रगूहनं परछिद्रदर्शनं च शक्यते कर्तुम् । तच् च स्वविषये गूढपुरुषाणां कापटिकादीनां संचारेण विजानीयात् परविषये चेति ॥ ७.१०५ ॥
 </details>
+
+<details><summary>भारुचिः (En - GPT 6.2 Sol.)</summary>
+
+Through a great degree of application, concealment of his own weakness and observation of another's weakness can be accomplished. He should ascertain it through the movements of concealed observers, such as those in disguise, in his own and another's territory.
+</details>

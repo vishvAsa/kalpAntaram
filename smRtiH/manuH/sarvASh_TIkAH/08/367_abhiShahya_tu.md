@@ -69,3 +69,8 @@ See Comparative notes for [Verse 8.364](http://www.wisdomlib.org/hinduism/book/m
 
 अकामां सेवमानस्याङ्गुलिच्छेदेनं दण्डं च **षट्शतम्** । अन्येषां तु पाठः- "अविषह्यां तु यः कन्यां कुर्याद् दर्पेण मानवः" इति ॥ ८.३६६ ॥
 </details>
+
+<details><summary>भारुचिः (En - GPT 6.2 Sol.)</summary>
+
+For one who approaches an unwilling maiden there is cutting off of the fingers and a fine of six hundred. The reading of others is अविषह्यां तु यः कन्यां कुर्याद् दर्पेण मानवः (a man who out of arrogance violates a maiden whom he should not violate).
+</details>

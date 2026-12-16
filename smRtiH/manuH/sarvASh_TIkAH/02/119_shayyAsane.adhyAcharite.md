@@ -83,6 +83,11 @@ seat before the Teacher.’
 व्रताविरोध्नि **शय्यासना**धिष्ठिते **श्रेयसा** गुरुणा तत्समौ वान्येन । कुतः । आत्मनः अवचनाद् अन्यस्येति विज्ञायते येनोपविशेत् तत्र स्वयं च शय्यासन एवम् आयान्तं स्थितं वा दृष्टं(ष्ट्वा?) **[७४]** **प्रत्युत्थायाभिवादयेत्** । एवं विधिद्वयम् अत्र श्रेयोनिमित्तं हि बलाबलं च वक्ष्यति । अस्य विधेर् अर्थवादः ।
 </details>
 
+<details><summary>भारुचिः (En - GPT 6.2 Sol.)</summary>
+
+The bed or seat must be consistent with his vow. It is occupied by a superior, a teacher or another who is equal to him [in respect due]. Why is it understood as a person other than himself? Because no mention is made of himself [the wording is damaged]. He should not sit there. And when himself on a bed or seat, on seeing such a person approaching or standing, he should rise and salute him. Thus there are two injunctions here, based on superiority. He will also state the comparative strength of the grounds of superiority. The following is an explanatory statement concerning this injunction.
+</details>
+
 <details><summary>सर्वज्ञानारायणः (मन्वर्थनिबन्धः)</summary>
 
 शय्यासनंयद्गुर्वादिनाध्याचरितंउपभुक्तं तत्र न समाविशेत् नोपवेशनादिकुर्यादित्यर्थः । एतंश्रेयांसंप्रत्युत्थाय तत्संमुखं उत्थाय ।

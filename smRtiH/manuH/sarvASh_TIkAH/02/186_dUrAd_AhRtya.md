@@ -98,6 +98,11 @@ in the absence of that, Khadira or Śamī or Rohitaka or Aśvattha; and in the a
 दूरशब्दः (?) परिगृहीतार्थः सामर्थ्यात् । **सन्निदध्यात् विहायसीति** भूसंसर्गप्रतिषेधार्थः । **समिधः** बहुसूक्ष्मप्राण्याश्रयत्वात् । भुवः प्राणिसङ्क्रान्तिसमत्स (?) मा भूद् इति ।
 </details>
 
+<details><summary>भारुचिः (En - GPT 6.2 Sol.)</summary>
+
+The meaning of the word “distance” is understood from the context [uncertain]. “He should put them above the ground” is meant to prohibit contact with the earth. Because the fuel-sticks are a resort of many minute living beings, there should not be a passage [of creatures] from the ground onto them [wording uncertain].
+</details>
+
 <details><summary>सर्वज्ञानारायणः (मन्वर्थनिबन्धः)</summary>
 
 दूरातग्राम्याशुचिशङ्काशून्याद्देशात् । विहायसि मठादौ ।

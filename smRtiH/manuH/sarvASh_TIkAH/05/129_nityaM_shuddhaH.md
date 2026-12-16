@@ -86,6 +86,11 @@ exposed for sale, alms and woman’s mouth.’ *Śaṅkha* (Aparārka, p. 263).�
 शुद्ध्या (?) **कारुहस्तः शुद्धः** न तूपघाते सति । तस्य शुद्धिर् उच्यते । शावाद्याशौचसम्बन्धे चेतीदं निवृत्त्य ग्रहणम् एवम् । प्रण्यस्यापि सक्तुतण्डुलादेर् विक्रेतुर् हस्तस्पर्शाद् अदोषः । **ब्रह्मचारिगतं भैक्षं** मूत्रपुरीषाशुचिदेशापक्रमणोपघाते ऽपि सति शुचि ज्ञेयम् ।
 </details>
 
+<details><summary>भारुचिः (En - GPT 6.2 Sol.)</summary>
+
+The artisan's hand is pure in the ordinary state, not when actually defiled; its purification is prescribed. This mention is to exclude [the effect of] impurity on account of death and the like when associated with it [reading uncertain]. And in the case of merchandise, such as flour and grains of rice, there is no fault from the touch of the seller's hand. Alms in the possession of a Vedic student are to be understood as pure even where [there may be] defilement from passing through an impure place, urine or feces [the precise qualification is uncertain].
+</details>
+
 <details><summary>सर्वज्ञानारायणः (मन्वर्थनिबन्धः)</summary>
 
 शुद्धः संभाव्यमानदोषतया न दुष्टः किंतु निश्चितदोषतयैव । पण्यं विक्रेयं प्रसारितमापणे नतु तद्गृहस्थम् । ब्रह्मचारिपदं भिक्षावृत्तिपरं तद्गतं भैक्ष्यं रथ्याक्रमणकालसंभावितदोषेणादुष्टम् ।

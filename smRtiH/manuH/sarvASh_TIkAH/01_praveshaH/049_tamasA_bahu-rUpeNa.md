@@ -53,6 +53,17 @@ animate beings in the state of sleep, intoxication or swoon. \[Which shows that 
 **तमसा** धर्मेण **बहुरूपेणा**नेकप्रकारेण **वेष्टिताः** सम्बन्धाः शिष्टाकरणप्रतिषिद्धसेवनारूपेनासत्**कर्महेतुना** **अन्तःसञ्ज्ञा भवन्त्य् एते** सर्व एव स्थावरात्मानः यथा जले बालेव (?) पुरुषे विद्यमानाव् इन्द्रियवृत्तिदोषप्रसङ्गाद् अन्यतो वा कारणान् नाविर्भवति एवं वृक्षादिषु विद्यमानापीन्द्रियवृत्तिः प्राणादिवृत्तिश् च जातिप्रबन्धान् नाविर्भवति । कर्मतः उभाभ्यां सुखदुःकाभ्यां श[१ अक्ष् उन्च्लेअर्]नितास् तु चैतन्यावभवति (?) । तथा च श्रुतिः "स यां शाखो(खां) जीवो जहाति अथ सा सुष्यति" इति । न्यायश् च तद्विरुद्धो न प्रमाणम् इत्य् उक्तम् । एवं च सति,
 </details>
 
+<details><summary>भारुचिः (En - GPT 6.2 Sol.)</summary>
+
+They are enveloped, that is, connected with darkness of manifold kinds, consisting in unrighteousness [the transcript reads dharmeṇa; adharmeṇa is conjectured], arising from evil action in the form of failure to perform what is prescribed and performance of what is prohibited. All these stationary beings possess internal consciousness. Just as, in a person, though the functions of the senses are present, they do not become manifest owing to some defect or other cause [the example involving water is corrupt], so also in trees and the like, although the functions of the senses and of the vital breaths are present, they do not become manifest because of the constraint of their species. By reason of karma they are affected by both pleasure and pain and possess consciousness [uncertain reading]. Thus the Śruti says:
+
+स यां शाखां जीवो जहाति अथ सा शुष्यति ।
+
+“When the living self leaves a branch, that branch dries up.”
+
+It has already been said that reasoning contrary to that testimony is not a valid means of knowledge. This being so:
+</details>
+
 <details><summary>सर्वज्ञानारायणः (मन्वर्थनिबन्धः)</summary>
 
 तमसेति । तमसा गुणेन बहुरूपेण नानाविधेनाल्पबहुत्वाद्विना कर्महेतुना अधर्मसं भवेन वेष्टिताव्याप्ताः अन्तः संज्ञामानसज्ञानमात्रवन्तः । तदेवोक्तंसुखेनेति । उपलक्षणंज्ञानादेरप्येतत् ।

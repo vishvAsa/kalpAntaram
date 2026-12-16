@@ -50,3 +50,8 @@ See Comparative notes for [Verse 8.290].
 
 अकुशले प्राजके स्वामिनो ऽपराधः, तत्प्रयुक्तत्वात् प्राजकस्य । द्विशतग्रहणं चात्र न विवक्षितम् । येन दण्डहेतोर् अपराधस्य प्रकरणम् इदम् । मनुष्यादिहिंसादण्डस्य वक्ष्यमाणस्य तं हि प्राणविशेषाश्रयं तधिंसायां वक्ष्यति, "मनुष्यमारणे क्षिप्रं चोरवत् किल्बिषं भवेत्" इति । तथा चेदं क्षुद्रपश्वाश्रयं तत्रैव प्रकरणे विशेषदण्डं वक्ष्यति "क्षुद्रकाणां पशूनां तु हिंसायां द्विशतो दमः" इति । यत एवम् अविवक्षित्वैतद् उक्तं द्विशतग्रहणम् ॥ ८.२९२ ॥
 </details>
+
+<details><summary>भारुचिः (En - GPT 6.2 Sol.)</summary>
+
+When the driver is unskilled, the fault is the owner's, because the driver is employed by him. And the mention of two hundred here is not intended restrictively, because the context concerns an offence that is the cause of punishment. He will specify the penalty for injuring men and the like with reference to the particular living being injured: “In killing a man, he incurs guilt like a thief” (8.295). Likewise in the same section he will state the particular penalty concerning small animals: “In injuring small animals the fine is two hundred” (8.296). Therefore the mention of two hundred is made without intending that amount restrictively.
+</details>

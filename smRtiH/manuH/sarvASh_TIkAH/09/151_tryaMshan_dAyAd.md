@@ -53,3 +53,8 @@ See Comparative notes for [Verse 9.149].
 
 निगदव्याख्यातांशप्रकॢप्तिः । द्विबहुष्व् अपि समसंख्येष्व् एवं विभज्य पश्चात् सजातयो विभजेरन् पूर्ववत् । विषमसंख्येषु तु शास्त्रलिङ्गाद् उत्प्रेक्ष्यांशकल्पनाः ॥ ९.१५१ ॥
 </details>
+
+<details><summary>भारुचिः (En - GPT 6.2 Sol.)</summary>
+
+The determination of shares is explained by the wording itself. Even when there are two or many, in equal numbers, after dividing thus, afterwards the sons of the same birth should divide as before. In unequal numbers, determinations of shares are to be inferred from the indications of the śāstra.
+</details>

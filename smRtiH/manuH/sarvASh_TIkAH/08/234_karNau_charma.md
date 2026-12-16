@@ -63,3 +63,8 @@ care, the herdsman is free from blame, if he can produce the tail, the horns and
 
 विधिर् अयं] चाविशेषः ॥ ८.२३३ ॥
 </details>
+
+<details><summary>भारुचिः (En - GPT 6.2 Sol.)</summary>
+
+This prescription applies without distinction.
+</details>

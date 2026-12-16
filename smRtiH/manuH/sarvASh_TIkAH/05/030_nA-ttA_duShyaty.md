@@ -67,6 +67,11 @@ sacrifice... hence killing at sacrifice is no killing.’
 तस्यायम् अर्थवादः मधुपर्कातिथ्यश्राद्धयोर् मांसभक्षणनियमप्ररोचनार्थेयं स्मृतिः अथ वा दृष्टान्तार्थवादो ऽयम् । कथम् । यथा हि यागतन्त्रे ऋत्विजा तदङ्गम् अवश्यम्मांसभक्षणम् अनुष्ठीयते ब्राह्मणकाम्यया श्राद्धे मांसभक्षणम् अवश्यानुष्ठेयम् अप्रत्यवायाय । तथा च वक्ष्यति "न्युक्तस् तु यथान्यायम्" (म्ध् ५.३५) इति । येषां च प्रोक्षितभक्षणम् अपि नियमतस् तेषाम् अयं विशेषणं त्रयाणाम् अप्य् अर्थवादः ।
 </details>
 
+<details><summary>भारुचिः (En - GPT 6.2 Sol.)</summary>
+
+This explanatory passage praises the restriction of eating meat when life is in danger. It is to be understood as intended to promote the performance of that act. What is the ground for saying that it is not simply a statement to be accepted literally? Because of the instruction prohibiting the injuring of living creatures generally, and the teaching concerning the violation of that prohibition, there is no option between the two. If it were itself a ground for conduct rather than an explanatory statement, it would lead to the destruction of the determinations of the treatise, on account of the similarity of the ground [the text has a damaged phrase]. This is not admitted. Its meaning, in my view, is as stated.
+</details>
+
 <details><summary>सर्वज्ञानारायणः (मन्वर्थनिबन्धः)</summary>
 
 अहन्यहन्याहारबुद्ध्याऽदन्नपि न दुष्यति न पापंलभते । इति तन्मतोपसंहारः ।

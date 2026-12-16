@@ -51,3 +51,8 @@ The term ‘thorn’ is applied to robbers and others who are a source of suffer
 
 अस्य प्रशंसार्थवादः फलविधिरूपः ॥ ९.२५२ ॥
 </details>
+
+<details><summary>भारुचिः (En - GPT 6.2 Sol.)</summary>
+
+The following is an explanatory statement praising this, in the form of a prescription of its fruit.
+</details>

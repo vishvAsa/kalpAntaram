@@ -36,3 +36,8 @@ This verse is quoted in *Vivādaratnākara* (p. 630), which explains ‘*bandhan
 
 पृथग्जनस्य पापनिवृत्त्युपायोपदेशः ॥ ९.२८८ ॥
 </details>
+
+<details><summary>भारुचिः (En - GPT 6.2 Sol.)</summary>
+
+An instruction concerning a means of preventing the wicked acts of ordinary people.
+</details>

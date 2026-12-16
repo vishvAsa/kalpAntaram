@@ -60,3 +60,8 @@ the year the sun draws out moisture, gently through his rays,—so should the ki
 
 **यथेति** । **यथा** राज्ञो वणिक्कर्षणादेश् च कर्मकर्तुः फलसम्बन्धो भवति तथा पर्यालोच्य **राजा** सर्वदा **राष्ट्रे करान् कल्पयेत्** ॥ ७.१२८ ॥
 </details>
+
+<details><summary>भारुचिः (En - GPT 6.2 Sol.)</summary>
+
+An illustration of this:
+</details>

@@ -87,3 +87,8 @@ be taken by re-united co-parceners; those of brothers living separately by those
 
 प्रोषितस्य मृतस्य वा भागम् उद्धृत्य ॥ ९.२११ ॥
 </details>
+
+<details><summary>भारुचिः (En - GPT 6.2 Sol.)</summary>
+
+Having taken out the share of the one who is abroad or dead—
+</details>

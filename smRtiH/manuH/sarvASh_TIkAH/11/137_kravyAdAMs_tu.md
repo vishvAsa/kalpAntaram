@@ -57,3 +57,8 @@ milch cow; if a non-carnivorous wild animal, he must give a heifer.’
 
 **क्रव्यादान्** इति । आममांसभक्ष्यान् मृगान् व्याघ्रादीन् हत्वा प्रत्यग्रप्रसूतां प्रचुरक्षीरां गां दद्यात् । अमांसभक्षान् मृगान् सारङ्गादीन् हत्वोत्तीर्णवत्सभावां गां दद्यात् । उष्ट्रं हत्वा सुवर्णरक्तिकां दद्यात् ॥ ११.१३६ ॥
 </details>
+
+<details><summary>भारुचिः (En - GPT 6.2 Sol.)</summary>
+
+[On carnivorous animals:] Tigers and the like. [On a milk-yielding cow:] Milk is established by the very teaching of a cow. Thus the teaching of what is established is to be understood as for excellence [in milk yield].
+</details>

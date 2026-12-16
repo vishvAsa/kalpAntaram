@@ -52,6 +52,17 @@ towards the east or the north............ one should study the Veda.’
 एवं च महायज्ञैकदेशानुष्ठानाद् अपि सर्वलोकानुग्रहो यस्मात् ।
 </details>
 
+<details><summary>भारुचिः (En - GPT 6.2 Sol.)</summary>
+
+He shows the purpose of this on the part of the householder as the support of the entire world:
+
+दैवकर्मणि युक्तो हि बिभर्तीदं चराचरम् ॥ ३.७५ ॥
+
+For one devoted to the divine rite sustains all this, moving and unmoving.
+
+Thus even by performing one portion of the great sacrifices the whole world is benefited, because:
+</details>
+
 <details><summary>सर्वज्ञानारायणः (मन्वर्थनिबन्धः)</summary>
 
 पंचयज्ञाशक्तावाह स्वाध्यायैति । दैवे होमकर्मणि बिभर्ति ।

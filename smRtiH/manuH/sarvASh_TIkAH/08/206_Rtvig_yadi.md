@@ -100,3 +100,8 @@ should happen to die, what should be done is that his work should be completed b
 
 प्रधानर्त्विक् प्रक्रान्तकर्मा यदि **परिहापयेत् स्वकर्म** देशान्तरगमनापाटवादिभिर् अर्थलक्षणैः **तस्य कर्मानुरूप्येण** दक्षिणांशः स्यात् । कथम् । कर्मण[श् चतुर्थे कृते दक्षिणा]या अपि चतुर्भागः । एवं त्रिभागादिष्व् अपि योज्यम् । सह कर्तृभिर् इति [प्रति]प्रस्थातृप्रभृतींस् तत्पुतुषान् आह । अस्यापवादः — ॥ ८.२०५ ॥
 </details>
+
+<details><summary>भारुचिः (En - GPT 6.2 Sol.)</summary>
+
+If a principal priest, having begun his work, abandons his task on account of going to another country, bodily incapacity and other such actual circumstances, his share of the sacrificial fee should correspond to his work. How? If one quarter of the work has been done, one quarter of the fee also; similarly in the case of three shares and the like. “Along with the performers” refers to the Pratiprasthātṛ and the rest, his assistants. There is an exception to this:
+</details>

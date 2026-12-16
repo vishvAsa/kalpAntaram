@@ -72,3 +72,8 @@ See Comparative notes for [Verse 9.149].
 
 **कीनाशः** कर्षकः । तथा च मन्त्रः "इन्द्र आसीत् सीरपतिः शतक्रतुः, कीनाशा आसन् मरुतस् सुदानवः" इति । **गोवृषस्** सेक्ता गवाम् । **यानं** गन्त्र्यादि । **अलंकारश् च** पित्र्याङ्गुलीयकादि । एवं **वेश्म** । एकश् चांशो यः प्राधान्येन लक्ष्यते । एतद् **विप्रस्योद्धारिकम्** । एतद् उद्धृत्य मध्यकात् शिष्टस्यांशविभागो येन न्यायेन सो ऽयम् उच्यते ॥ ९.१५० ॥
 </details>
+
+<details><summary>भारुचिः (En - GPT 6.2 Sol.)</summary>
+
+Kīnāśa is a ploughman. Accordingly the mantra says, इन्द्र आसीत् सीरपतिः शतक्रतुः । कीनाशा आसन् मरुतः सुदानवः (Indra of a hundred powers was lord of the plough; the generous Maruts were ploughmen). The bull is the impregnator of cows. The conveyance is a carriage and the like. The ornament is the father's ring and the like. So too the house. And one share which is distinguished as the principal. This is the preferential portion of the Brahmin son. Having taken this out of the common property, he now states the rule according to which the remainder is divided into shares.
+</details>

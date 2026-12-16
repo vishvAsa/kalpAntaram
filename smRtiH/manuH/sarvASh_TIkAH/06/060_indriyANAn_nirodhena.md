@@ -68,6 +68,11 @@ go forth from his house as a Renunciate, after he has wiped off the three debts 
 संसारस्वभावावलोकनेन च नित्यम् इन्द्रियजयम् आतिष्ठेत् । तच् च पुनर् इदम् ॥ ६.६० ॥
 </details>
 
+<details><summary>भारुचिः (En - GPT 6.2 Sol.)</summary>
+
+And through contemplation of the nature of transmigration he should constantly apply himself to conquering the senses. This is as follows.
+</details>
+
 <details><summary>सर्वज्ञानारायणः (मन्वर्थनिबन्धः)</summary>
 
 इन्द्रियाणांनिरोधेन यःकृतोरागद्वेषक्षयस्तेन ।

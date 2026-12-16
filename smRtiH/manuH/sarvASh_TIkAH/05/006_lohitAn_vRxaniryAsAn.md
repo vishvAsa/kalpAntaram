@@ -89,6 +89,11 @@ which solidifies at the slightest contact with fire;—in *Hemādri* (Śrāddha,
 **लोहितान् वृक्षनिर्यासान्** सल्लकीप्रभृतीनां (?) **वृश्चनप्रभवांश्** चालोहितानाम् अपि कपित्थादीनां **सेलुः** श्रीत(शृत)क्षीरस्य सानानिकाद् **पीयूष**साहचर्याद् विज्ञायते । **गव्यं** च **पीयूषम्** अनिर्दशायाः गोः क्षीरम् इति वक्ष्यति । निर्गतदशाहाया अपि पीयूषप्रतिषेधार्थो ऽयम् आरम्भः । यदि कदाचित् सम्भवत्य् असौ कस्यचिद् अपि पीयूषम् अस्य वा निर्गतदशाहस्य तत्र प्रतिषेधो विज्ञेयः । अन्ये त्व् आहुः **सेलुः** श्लेष्मान्तकः ।
 </details>
 
+<details><summary>भारुचिः (En - GPT 6.2 Sol.)</summary>
+
+Red exudations of trees such as sallakī [uncertain]; and also those arising from cuts, even of trees whose exudations are not red, such as the kapittha. Selu, because of its association with colostrum, is to be understood as a preparation of boiled milk [the precise gloss is damaged]. Cow's colostrum: he will prohibit the milk of a cow whose ten days after calving have not elapsed. The present statement is intended to prohibit colostrum even when ten days have elapsed. If it should occur in the case of any cow even after the ten days have elapsed, the prohibition is to be understood there. Others say that selu is śleṣmātaka.
+</details>
+
 <details><summary>सर्वज्ञानारायणः (मन्वर्थनिबन्धः)</summary>
 
 लोहितान् व्रश्चनजानपि क्रथनादिना रुष्टान् । व्रश्चनप्रभवान् वृक्षतज्ञानलोहितानपि निर्यासान् । शेलुः श्लेष्मातकफलं । गव्यं गोसम्बन्धिपेयुषंनवप्रसूताया गोर्मासपर्यन्तंपयः । महिष्यादिक्षीराणांतु दशाहोर्ध्वमेव भक्ष्यत्वम् ।

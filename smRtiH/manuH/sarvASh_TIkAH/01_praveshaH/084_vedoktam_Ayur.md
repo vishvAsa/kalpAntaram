@@ -84,6 +84,19 @@ See Comparative notes for [Verse 1.81 (Dharma in the Kṛta-yuga)].
 तत्र **वेदोक्तं** नामायुषः सहस्रसंवत्सरादिषु तदनुष्ठतॄणां यदर्थं गृहीतं तन् न । "शतायुर् वै पुरुषः" इत्येवमादिशास्त्रविरोधाद् अयम् अप्य् [१ अक्ष् उन्च्लेअर्]अद् अह्नां वा तदशक्यत्वात्" (?) इति सूत्रकारैः कल्प्यान्त(कल्प्यते?) । तद् अपि प्रधानकल्पनायाम् असम्भवत्यां(न्त्यां) गुणाद्य् (?) आश्रयितुं युक्तं स्याद् यथा च प्रधानकल्पनोपरोधन्यायोन्त(?) न कल्प्यते । तथा च वक्ष्यामः । अथायुर्वेदे यद् उक्तं तत् परिभक्तं (?) सहस्रसंवत्सरप्रापकं कर्म तत्संविवक्षिते इदम् उच्यते । तथा च शिष्टमूर्तिः (शिष्टैर् उक्तम्?) "दशवर्ष्सहस्राणि रामो राज्यम् अकारयत्" । अस्मिन् सहस्रसंवत्सरादिषु प्रभावन्तस् तेन कर्मणाधिक्रियन्ते अश्वमेधाधिकारवत् । न चैकदा श्रुत्यर्थादर्शनाद् असामर्थ्यं वेदशास्त्राख्या(त्राण्य)नुमातुं शक्यम् अश्वमेधवद् अ(य)म् एव **आशिषः** श्रौत**कर्मणां** कार्याणां प्रवर्तिताः(तिकाः) पुत्रादिप्रयोजनाः **फलन्त्य् अनुयुगं लोके** कृतादियुगस्वभावानुविधानेन कर्मवैगुण्ये सति । सत्यं तस्य फलप्रधानप्रतिबन्धाभावात् । **प्रभावश् च शरीरिणाम्** । न श्रौतस्मार्तकर्माधिकारपुरुषाणाम् अन्तर्धानावेशाकाशम् अनभिचाराभिशापादि । "**फलन्त्य् अनुयुगं लोके**" इति वर्तते । एवं च सत्य् उक्तसम्बन्धार्थापेक्षयेदम् उच्यते ।
 </details>
 
+<details><summary>भारुचिः (En - GPT 6.2 Sol.)</summary>
+
+As to the lifespan stated in the Veda, in rites lasting a thousand years and the like, the purpose for which the lifespan of those who perform them has been accepted [the construction is uncertain] is not to be understood in that way. On account of the conflict with such scriptural statements as “शतायुर् वै पुरुषः — Man indeed has a lifespan of a hundred years,” and because a performance lasting [so many] days is impossible [damaged], the authors of sūtras interpret it otherwise. But it would be appropriate to resort to a secondary interpretation only when a primary interpretation was impossible; and when the principle of preserving the primary interpretation applies, such a construction is not made. We shall explain this.
+
+Or what is stated in Āyurveda is distinguished: the present statement is made with reference to an act that produces a lifespan of a thousand years. Thus it is stated by the learned [conjectural reading]:
+
+दशवर्षसहस्राणि रामो राज्यम् अकारयत् ।
+
+“Rāma ruled the kingdom for ten thousand years.”
+
+In the rites of a thousand years and the like, those possessing the necessary capacity are entitled to perform the act, as in the case of entitlement to the Aśvamedha. It is not possible to infer the incapacity of Vedic scripture merely from the fact that a scriptural result is not seen at a given time, just as with the Aśvamedha. The blessings arising from Śrauta acts, directed towards such results as sons, bear fruit in the world according to the nature of the successive ages beginning with Kṛta, in the absence of defect in the acts [avaiguṇye conjectured]; for there is no obstruction to the production of their fruit. Also the powers of embodied beings: those of persons entitled to Śrauta and Smārta acts, such as becoming invisible, entering another body, moving through the sky, magical operations and curses [uncertain negative in transcript]. The words “bear fruit in the world according to the age” continue to apply. This being so, with reference to the connection of meaning already stated, he says:
+</details>
+
 <details><summary>सर्वज्ञानारायणः (मन्वर्थनिबन्धः)</summary>
 
 वेदोक्तमिति । यद्यपि शतायुःपुरुषैति वेदे पठ्यते तदेव चतुर्वर्षशतमेव शतवर्षत्वेनोक्तम् । भवति हि वर्षादेः परिमाणोत्कर्षाद्देवादिषु तद्विशिष्टमनुष्येष्वपीति ग्राह्यम् । तथा कर्मणामनुष्ठितानामाशिषोपि यथाकारीयांदिभिःफलान्यर्थतानि अनुयुगयुगानुरूपेण फलन्ति । यथाश्रुते कारीर्यादिभिःशीघ्रमहतीव वृष्टिः न तथा त्रेतादावित्यर्थः । तथा परमतप आदिजाशक्तिरनुयुगंफलति । कृते तदैव फलत्यन्यदा विलम्बेनेत्यर्थः ।

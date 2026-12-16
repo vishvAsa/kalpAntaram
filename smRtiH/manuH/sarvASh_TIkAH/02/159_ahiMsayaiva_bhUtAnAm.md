@@ -74,6 +74,21 @@ some fault, the Teacher should admonish him; and until the pupil desists, the fo
 एवं चानुशासननियमाद् अस्माद् अस्ति धर्मः यथा – यो ऽस्माद् एव सर्वनियमः सर्वेभ्यः । एवं चेयं प्रकृतार्थस्तुतिः ।
 </details>
 
+<details><summary>भारुचिः (En - GPT 6.2 Sol.)</summary>
+
+कार्यं श्रेयो ऽनुशासनम् ।
+
+Instruction for their highest good should be given.
+
+This is connected with teaching the Veda and the śāstras [wording damaged]. It prohibits injury and the other forms of adharma which might otherwise occur in the course of the activity.
+
+वाक् चैव मधुरा श्लक्ष्णा प्रयोज्या धर्मम् इच्छता ॥ २.१५९ ॥
+
+He who desires dharma should employ speech that is sweet and gentle.
+
+From this regulation of instruction there is dharma, just as there is from the other rules [the latter expression is damaged]. Thus the following is praise of the matter under consideration:
+</details>
+
 <details><summary>सर्वज्ञानारायणः (मन्वर्थनिबन्धः)</summary>
 
 अहिंसयाताडनाद्यकुर्वतः उपदेशत्वेन मधुरार्थतः श्लक्ष्णामृदुः शब्दतः अतः शिष्योपि । नाकस्मात्ताड्योनाप्रियंवाच्यैत्यर्थः । रज्स्वा वेणुदलेन वेति त्ववश्यानुशासनीयपुत्रादिविषयम् ।

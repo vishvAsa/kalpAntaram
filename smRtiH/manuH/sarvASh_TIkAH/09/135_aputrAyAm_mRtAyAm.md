@@ -275,3 +275,8 @@ her husband, if they were married in the first four forms of marriage; it shall 
 
 पुत्रिकायाः पितर्य् अपुत्रे उपरते, तद्धने च सर्वस्मिन् पुत्रिकया गृहीते, यद्य् अपुत्र्[आ पुत्रिका म्रियेत तदा तद्धनं] भर्तुः स्यात् । नासौ श्वशुरसपिण्डैर् ज्ञातिभिर् वानुयोज्यः ॥ ९.१३५ ॥
 </details>
+
+<details><summary>भारुचिः (En - GPT 6.2 Sol.)</summary>
+
+When the father of the appointed daughter has died without a son, and all his wealth has been taken by the appointed daughter, if the appointed daughter dies without a son, then that wealth belongs to her husband. He is not to be called to account by the sapiṇḍas or relatives of his father-in-law.
+</details>

@@ -59,6 +59,11 @@ This verse is quoted in *Vīramitrodaya* (Āhnika, p. 507);—and in
 इत्य् अत्र तद् अमतिपानेन सम्बध्यते तेनाव्यवहितेन मतिपानेन स्मृत्यन्तरसामर्थ्यात् । एवं हि गौतमः- "सुराया अमत्या पाने पयोघृतम् उदकं वायुं प्रत्यहं तप्तानि सकृच्छ्रः, ततो ऽस्य संस्कारः" (ग्ध् २३.२) इत्य् उक्त्वा इदम् आह "मूत्रपुरीषकुणपरेतसां च प्राशने" एतद् एवं तप्तकृच्छ्रकं संस्कारं यतो ऽयम् एव शास्त्रार्थः । मनुर् अपि च वक्ष्यति- "अज्ञानाद् वारुणीं पीत्वा संस्करेणैव शुध्यति" (म्ध् ११.१४७) । तप्तकृच्छ्रसहितेनेत्य् अतः व्यक्तं तत् स्मृत्यन्तरसामार्थ्याद् एवं व्यक्तीकरणीयम्, न तु यथाश्रुतम् । उभयत्रास्मिन् शास्त्रे अप्रकरणोपदिष्टम् अपि चैतत् प्रायश्चित्तम् अर्थवादार्थम् इह प्रत्यवगन्तव्यम्, प्रधानतो न स्वार्थम् । अधुना साधोः शूद्रस्य गृहिणो भोजनप्रतिप्रसवार्थम् इदम् आरभ्यते, सामान्येन शूद्रप्रतिषेधे सति ।
 </details>
 
+<details><summary>भारुचिः (En - GPT 6.2 Sol.)</summary>
+
+Because of transgression of dharma [the expression concerning animal birth or impurity is damaged]. This explanatory statement concerning various results is for the sake of abstention: “a king's food takes away vigor,” and the like. In what manner does this [relate to] “he should not practice what is censured”? The food of those whose food might be eaten becomes food that may not be eaten by these causes. This being so, those causes, the selling of a sacrifice and the rest, are shown to be things that ought not to be done, by censuring things not [otherwise expressly] prohibited. Surely this transgression is stated because the selling of dharma is impossible? Whether the selling of dharma is possible or not, because its transfer is impossible, since it is immaterial, in every way it is not to be done: this is the meaning of the treatise. And the general wording in this passage is to be explained by the principle of the cow and the bull.
+</details>
+
 <details><summary>सर्वज्ञानारायणः (मन्वर्थनिबन्धः)</summary>
 
 यएतेक्रमशः कीर्तिताः येचान्येस्मृत्यन्तरसिद्धाः । अत्र पूयत्वाद्यभिधानं तद्भक्षणे कृच्छ्रप्रायश्चित्तार्थम् । तथाच वक्ष्यमाणप्रायश्चित्तेन तस्य विकल्पः ।

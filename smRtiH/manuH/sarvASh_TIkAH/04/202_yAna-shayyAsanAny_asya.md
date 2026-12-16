@@ -60,6 +60,11 @@ conveyances belonging to others, unless they are offered to him.’
 यथा हि स्वभोगार्थं कॢप्तानि **यानशय्यासनादीन्य् अदत्तान्य्** **उपयुञ्जानः** परं प्रत्यवाय एवं (?) परकीयनिपानान्य् **अदत्तानीति** वचनान् निपानेषु सर्वार्थतयोत्सृष्टेषु एकदा(तद्?) अनुजानाति स्नानम् अनुत्सृष्टेष्व् अपि चानुज्ञातेषु तथापि (?) शुर्या(?)दिवत् तथा च परशब्दसामर्थ्यमात्रेष्व् अनुत्सृष्टेष्व् अपि कल्पितं भवत्य् एवं च पुष्करिणीदानानि सर्वत्र लोकप्रसिद्धानि युज्यन्ते । एतस्मिन् स्मृत्यर्थे सति । इतरथा प्य् असास्त्रलक्षणान्य् एतानि स्युः । न चैतद् इष्टम् । तस्माद् यथोक्त एव स्मृत्यर्थः । इदं त्व् अधुनान्यत् तद्विशेषणार्थं स्नानसाधनम् उच्यते ।
 </details>
 
+<details><summary>भारुचिः (En - GPT 6.2 Sol.)</summary>
+
+Just as for one who uses vehicles, beds, seats and the rest arranged for another's enjoyment when they have not been given there is fault, so [it holds here]. From the statement “reservoirs belonging to another” and “not given,” bathing is permitted in reservoirs dedicated for the use of all, and in those not dedicated but in which permission has been granted, [the intervening comparison is corrupt]. Thus from the force of the word “another,” it is established even with regard to undedicated reservoirs [when permission is absent]. And thus the gifts of ponds that are everywhere well known in the world are appropriate, if this is the meaning of Smṛti. Otherwise, these would be devoid of scriptural sanction. This is not desired. Therefore the meaning of Smṛti is as stated. Now another specification of the means of bathing is stated.
+</details>
+
 <details><summary>सर्वज्ञानारायणः (मन्वर्थनिबन्धः)</summary>
 
 एवं परयानाद्युपभोगेपि दोषैत्याह यानशय्येति । अस्य परस्य ।

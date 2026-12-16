@@ -55,6 +55,11 @@ See Comparative notes for [Verse 3.236].
 विध्यर्था स्तुतिर् ऊष्मादीनाम् ।
 </details>
 
+<details><summary>भारुचिः (En - GPT 6.2 Sol.)</summary>
+
+This is praise of the heat and the other requirements, for the sake of the injunction.
+</details>
+
 <details><summary>राघवानन्दः (मन्वर्थचन्द्रिका)</summary>
 
 ( ४ ) राघवन्दनः । किंच अत्युष्णमिति । सर्वमन्नमुपकरणंचेति न ब्रूयुः । अभिनयेनापि न ज्ञापयेयुः वाग्यताइति मौनस्य प्राप्तत्वात् ।

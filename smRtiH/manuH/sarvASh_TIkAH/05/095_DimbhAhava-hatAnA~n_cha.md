@@ -87,6 +87,13 @@ lightning, or by entering fire or water, by fall from a precipice, or in battle,
 **डिम्बो** महाजनो निपातसपिण्डाकुलो जनसमूहः अशस्त्रकलहो वा । **आहवस्** तु शस्त्रकलहः । **विद्युद्** अशनिः । **पार्थिवो** राजा । तेन चायुद्धे च । तथा च गौतमः- "राजक्रोधाच् युद्धे" सद्यः शौचम् आह । गवार्थे ब्राह्मणार्थे चानाहवे ऽपि सद्यःशौचम् । "**यस्य वेच्छति पार्थिवः**" अमात्यादेः स्वकार्याविघातार्थम् अन्यस्य वा यस्माद् अस्य देवतात्वात् पश्वालम्भश्रवणात् । तथा च दर्शयति "पुरुतजा यमर्क्[आ अध्वरं विदुः]" इति । यस्माच् च –
 </details>
 
+<details><summary>भारुचिः (En - GPT 6.2 Sol.)</summary>
+
+[Source editor's note: In the fourth quarter cited in the commentary the alternative reading vecchati pārthivaḥ occurs instead of cecchati bhūmipaḥ.]
+
+A ḍimba is a great crowd, a multitude of people thrown into confusion by an outbreak of violence [reading uncertain], or a quarrel without weapons. Āhava is a quarrel with weapons. Vidyut means a thunderbolt. Pārthiva means king; [death] caused by him even apart from battle. Accordingly Gautama teaches immediate purification in cases of the king's anger and in battle. For the sake of cows or Brāhmaṇas, immediate purification applies even apart from battle. “Or one for whom the king desires it”: a minister or the like, in order that the king's own affairs should not be interrupted, or any other person. Since the king has the status of a deity, a reference to the immolation of an animal is heard [reading uncertain]. Accordingly he shows this in the words पुरुतजा यम् अर्का अध्वरं विदुः [Vedic quotation partially restored from the bracketed supplement: the sense concerns the sacrifice and the king; the reading is uncertain]. And because:
+</details>
+
 <details><summary>सर्वज्ञानारायणः (मन्वर्थनिबन्धः)</summary>
 
 डिम्बाहवहतानां ये बान्धवास्तेषांसद्यःशौचमित्यर्थः । एवमुत्तरेष्वपि ! अत्रच कानि चिन्मरणान्यतिनिन्दितत्वेनाशौचाभावकारणानिकानिचिदतिशस्तत्वेनेतिविवेचनीयम् । डिम्बाहवोऽराजकंयुद्धं । विद्युता हतानां पार्थिवैः क्षुद्रापराधेन हतानां द्विजैरभिचारादिना तदभिचारनिमित्तंतद्विप्रियकरणएव । गोब्राह्मणस्येति गवां ब्राह्मणस्य वा प्राणरक्षार्थं हतानां । यस्य च स्वपरिचारकस्यानान्यसाध्यव्यापारेष्वाशौचाभावंराजेच्छेति ।

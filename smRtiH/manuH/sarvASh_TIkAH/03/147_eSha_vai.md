@@ -60,6 +60,17 @@ not available;—in *Madanapārijāta* (p. 558), along with the next verse;—in
 **अनुकल्पो** वक्ष्यमाणः । अनुकल्पे विचारयन् प्रशस्त एव यस्मात् **सदा सद्भिर् अनुष्ठितः** । सो ऽयम् उच्यते ।
 </details>
 
+<details><summary>भारुचिः (En - GPT 6.2 Sol.)</summary>
+
+This is an expression of praise of the Brāhmaṇas eligible [the word ākṣepa in the source is uncertain]. In their absence:
+
+अनुकल्पस् त्व् अयं ज्ञेयः सदा सद्भिर् अनुष्ठितः ॥ ३.१४७ ॥
+
+But this secondary procedure should be known, always practised by the good.
+
+The secondary procedure is to be stated. When considering the secondary procedure, it is indeed commended because it is always practised by the good. It is stated as follows:
+</details>
+
 <details><summary>सर्वज्ञानारायणः (मन्वर्थनिबन्धः)</summary>
 
 प्रथमः कल्पोमुख्यःपक्षः ।

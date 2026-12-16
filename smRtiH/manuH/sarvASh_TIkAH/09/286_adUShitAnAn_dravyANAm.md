@@ -83,3 +83,8 @@ Do. (Vivādaratnākara, p. 297).—‘If one sells commodities adulterated with 
 
 कुंकुमादिद्रव्याणां तत् सदृशेन मायाकुसुम्भादिना दूषणम् । भेदनं तु मणिभिः संबध्यते । मणीनां भेदने विनाशे ऽवेधे ऽस्थानवेधे च मणीनाम् एव सारानुरूपो दण्डः । एवं च सति प्रथमसाहसग्रहणं प्रदर्शनार्थं विज्ञेयम् । येन मणयो हि काकणिकमूल्या अपि सन्ति अनेकसाहस्राश् च । अतो नाविशेषेण युक्तो ऽत्र दण्ड इति । एतस्मात् कारणात् प्रथमसाहसग्रहणस्य प्रदर्शनार्थता कल्प्यते ॥ ९.२८६ ॥
 </details>
+
+<details><summary>भारुचिः (En - GPT 6.2 Sol.)</summary>
+
+Adulteration of articles such as saffron is with something resembling it, such as counterfeit safflower. But breaking is connected with gems. In breaking gems, destroying them, improperly piercing or piercing in the wrong place, the fine is in accordance with the value of the gems themselves. Thus the mention of the first sāhasa is to be understood as illustrative. For there are gems worth a kākaṇikā and others worth many thousands. Therefore a fine without distinction is not appropriate here. For this reason the mention of the first sāhasa is construed as illustrative.
+</details>

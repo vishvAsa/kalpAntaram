@@ -50,3 +50,8 @@ herself not a maiden;—in *Aparārka* (p. 859), which says *strī* meant here i
 
 मौण्ड्या]ङ्गुलिच्छेदयोर् विकल्पः ॥ ८.३६९ ॥
 </details>
+
+<details><summary>भारुचिः (En - GPT 6.2 Sol.)</summary>
+
+There is an alternative between shaving the head and cutting off the fingers.
+</details>

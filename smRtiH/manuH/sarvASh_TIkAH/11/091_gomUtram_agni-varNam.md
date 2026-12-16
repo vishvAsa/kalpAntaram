@@ -66,3 +66,8 @@ See Comparative notes for [Verse 11.90].
 
 द्रव्यमात्रविकल्पार्थं चेदम् आरब्धम् । तथा चौष्ण्यगुणस् समानो ऽत्र पूर्वद्रव्येण । अग्निवर्णत्वं च सर्वशेषः । तथा **वामरणाद्** इत्य् उक्तम्, एतच् अ मुख्यसुरापाने कामतः प्राणान्तिकं प्रायश्चित्तम् ॥ ११.९० ॥
 </details>
+
+<details><summary>भारुचिः (En - GPT 6.2 Sol.)</summary>
+
+And this is undertaken for the sake of option merely in the substance. Thus the quality of heat here is the same as with the previous substance. “Hot as fire” is supplementary to all, and so it was said “until death.” And this is a fatal expiation for wilful drinking of primary Surā.
+</details>

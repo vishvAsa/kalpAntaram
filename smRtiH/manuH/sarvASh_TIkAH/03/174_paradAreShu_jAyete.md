@@ -98,6 +98,11 @@ the other being excluded on the ground of his being a non-Brāhmaṇa;—in
 एवं च **कुण्डः** स्यान् न मन्नत् (?) कुण्डाशीति प्रसिद्धः । **कुण्ड**ग्रहणं **गोलका**र्थम् अपि स्यात्, प्रतिषेधे साहचर्योपदेशात् । तत्र
 </details>
 
+<details><summary>भारुचिः (En - GPT 6.2 Sol.)</summary>
+
+Thus the designation kuṇḍa is established, not [an unclear expression in the source], as in the familiar designation kuṇḍāśin, one who eats the food of a kuṇḍa. The mention of kuṇḍa may include the golaka also, since they are taught together in the prohibition. As regards them:
+</details>
+
 <details><summary>राघवानन्दः (मन्वर्थचन्द्रिका)</summary>
 
 कुण्डगोलकौ लक्षयति परदारेष्विति । परजातत्वेन व्यक्तः गर्भः कुण्डः । अनियुक्तयोःस्त्रियोः अयमेव गूढोत्पन्नैति वा ।

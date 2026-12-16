@@ -61,6 +61,11 @@ he dies, alone by himself does he pass through difficulties, and by himself alon
 **एक** इति । **एक **एव सन् प्राणी उत्पद्यते न बान्धवैः सहैव । **एक एव **म्रियते । सुकृतदुष्कृतफले च **एक एव भूक्क्ते** । अतो मात्रादीनां जननमरणदुष्कृतपीडांशभोक्तृत्वाभावात् न तदपेक्षया धर्मं जह्यात् ॥ ४.२४० ॥
 </details>
 
+<details><summary>भारुचिः (En - GPT 6.2 Sol.)</summary>
+
+Therefore he should not lay up wealth for the sake of his mother and the rest [alone], because in the other world they are not his companions. [The transcript notes a repetition of 4.240–241.] And because:
+</details>
+
 <details><summary>सर्वज्ञानारायणः (मन्वर्थनिबन्धः)</summary>
 
 प्रसूयते जायते । प्रलीयतेम्रियते ।

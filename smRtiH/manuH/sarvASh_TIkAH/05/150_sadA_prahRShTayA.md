@@ -76,6 +76,11 @@ the means of realising the three ends of Merit, Wealth and Pleasure.’
 किं चान्यत् ।
 </details>
 
+<details><summary>भारुचिः (En - GPT 6.2 Sol.)</summary>
+
+And further:
+</details>
+
 <details><summary>सर्वज्ञानारायणः (मन्वर्थनिबन्धः)</summary>
 
 उपस्करोगृहोपकरणंतत्सुसंस्कृतं निर्णिंक्तंकार्यम् । अमुक्तहस्तया संयतहस्तया ।

@@ -102,6 +102,13 @@ contain an even number of letters, and of females odd number of letters.’
 > इदानीं दारकस्य सामत्थ्यपिक्षया [सामर्थ्यापेक्षया?] मातापित्रोर् वाभिप्रायेण निष्क्रमणान्नप्राशन्योर् अनियमेन प्राप्तयोर् नियमकारि शास्त्रम् आरभ्यते ।
 </details>
 
+<details><summary>भारुचिः (En - GPT 6.2 Sol.)</summary>
+
+Sukhodya means fit to be uttered easily. Examples are Sunāthā, Vasunāthā, Vasudā, Vasumatī, Yaśodā and the like. The opposite examples are Kṣmā, Kṣoṇī and Vṛṣākapāyī [the latter group is juxtaposed without an explicit negative in the transcript]. Akrūra means of non-harsh meaning. The examples given in connection with harshness are Sumālinī, Gandhamālinī and Pāpabhayaṅkarī [the reading and grouping are uncertain]. Vispaṣṭārtha means whose meaning can be understood without explanation. [Rākā, Sinīvālī and Kuhū are given; they appear to be examples of the contrary.] Pleasing to the mind means agreeable to the ear, for example Cārumatī, Candralekhā and the like. [A short clause concerning manohara is corrupt.] Auspicious means expressing an auspicious meaning, for example [a corrupt name], Svastimatī and Puṇyodayā. The contrary, known from the scripture, will be stated in “नक्षत्रवृक्षनदीनाम्नी” — “Bearing the name of a constellation, tree or river” (3.9), or names such as Dāsī or Gaṇikā. A name whose final sound is a long vowel is called dīrghavarṇānta. Examples have been given. The contrary includes Medyam [uncertain reading], Cāru, Prakṛti, Śānti and the like. [A short clause is corrupt.] An expression of blessing is that which occurs in some appellation; a name in which such an expression is present contains an expression of blessing. Examples are Dhanadā, Yaśodā and Dharmadā. The contrary includes Kṛṣṇā, Hrasvā and Dīrghā. These seven qualifications of a woman's name have thus been stated, in accordance with their applicability [the final wording is uncertain].
+
+Now a scriptural restriction is introduced in respect of the taking out of the child and the first feeding of food, which otherwise could occur without a fixed time in consideration of the child's capacity or the intention of the parents.
+</details>
+
 <details><summary>सर्वज्ञानारायणः (मन्वर्थनिबन्धः)</summary>
 
 सुखोद्यंदुरुच्चाराक्षररहितं अक्रूरंहिंसादितीक्ष्णार्थशून्यं विस्पष्टार्थंशीघ्रेणार्थप्रत्यायकं मनोहरंप्रीतिजनकार्थवत् मङ्गल्यंशुभहेतुत्वसूचकं दीर्घवर्णान्तमीकारायन्तं आशीर्वादाभिधानवत् । आशीर्वादाभिधाञ्छि प्रत्ययादियुक्तं यशोदेत्यादि स्त्रीणां अत्रचनरूपसमुच्चये तात्पर्यं किंचैकद्विरूपवत्त्वे ।

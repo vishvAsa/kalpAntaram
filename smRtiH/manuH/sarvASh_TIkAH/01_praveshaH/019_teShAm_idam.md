@@ -85,6 +85,11 @@ The name ‘*puruṣa*’ has been applied to the Tattvas, Principles,—because
 **सप्तानाम्** इति । महान् अत्र सप्तमः परिगृह्यते । तदर्थं च तन्मात्राहङ्काराणाम् अपि पुनर् ग्रहण** *** तत्त्वानां सूक्ष्माभ्यां(भ्यो) मात्राभ्यः सामान्यानवस्थिताभ्यः सर्वम् इदं व्यक्तं सम्भवत्य् अव्ययाद् व्यययं (?) नित्याद् अनित्यं सम्भवति पुरुषशब्दः चैषां पुरुषार्थत्वाद् वेदितव्यः । अथ वा मनः षष्ठानाम् इन्द्रियाणां भूतसप्तनाम् अनिर्देशः पुरुषशब्दश् च पुरुषार्थत्वाद् इत्य् उक्तम् ।
 </details>
 
+<details><summary>भारुचिः (En - GPT 6.2 Sol.)</summary>
+
+“Of the seven”: mahat is included here as the seventh. For that purpose the tanmātras and ahaṃkāra are also mentioned again. [Lacuna.] From the subtle portions of those principles, which are not fixed in [particular forms] and are general, all this manifested world comes into existence. From the imperishable comes the perishable, that is, from the eternal comes the non-eternal. The term puruṣa is to be understood as applied to them because they serve the purpose of the person. Or the seven elements are mentioned in connection with the sense faculties of which mind is the sixth [reading uncertain]; the application of puruṣa on account of their serving the person's purpose has been explained.
+</details>
+
 <details><summary>सर्वज्ञानारायणः (मन्वर्थनिबन्धः)</summary>
 
 तेषामिति । अन्तःकरणंपञ्चेन्द्रियाण्यात्ममात्रा च तदवच्छिन्नेति सप्त । तेषांपुरुषाणांपुरुषदेहे सीदतां कार्योत्पादने महाबलानां सूक्ष्माभ्यो लिङ्गमूर्तिरूपाभ्यो मात्राभ्योऽव्ययाच्च प्रकृतेर्व्ययंविनाशि स्थूलदेहरूपंकार्यं संभवत्युत्पद्यते ।

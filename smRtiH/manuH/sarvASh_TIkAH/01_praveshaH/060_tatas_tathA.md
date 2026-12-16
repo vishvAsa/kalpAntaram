@@ -51,3 +51,10 @@ With this verse ends the *Introductory Section* of the work, describing the Orig
 
 प्रीतात्मत्वं च प्रवचनशक्तिसम्भावनया गुरुनियोगाद् युक्तम् अनेकशिष्यसन्निधौ भृगुनियोगार्थः श्लोकः । स्वगोत्रप्रीत्या च भृगुः कल्पितो ग्रन्थकारेण यथा । भूतानुकथां वा इदानीं स्थितिकालं मन्वन्ताख्यं जगतो वक्ष्यामीत्य् अनेनाभिप्रायेणेदम् आह ।
 </details>
+
+<details><summary>भारुचिः (En - GPT 6.2 Sol.)</summary>
+
+“Thus addressed”: in meaning, not necessarily in those very words.
+
+The description of him as pleased in mind is appropriate, since his teacher's appointment showed esteem for his ability to teach. The purpose of the verse is to indicate the appointment of Bhṛgu in the presence of many pupils. The author of the text may have introduced Bhṛgu out of affection for his own gotra [the following expression is uncertain], or it may be an account of what actually happened. With the intention, “I shall now state the period of the world's subsistence known as a manvantara,” he says the following.
+</details>

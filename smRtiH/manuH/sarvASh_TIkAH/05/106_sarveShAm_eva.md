@@ -57,6 +57,11 @@ This verse is quoted in *Hemādri* (Śrāddha, p. 792);—in
 अलोभार्थव्यवहारिणां शुचिर् लोकसंव्यवहारेष्व् आगतेष्व् अदृष्टशुद्ध्यपेक्षया चेदम् अभिधीयमानं दृष्टान्तार्थतयापि सङ्गच्छते ।
 </details>
 
+<details><summary>भारुचिः (En - GPT 6.2 Sol.)</summary>
+
+The purity of those conducting their affairs without greed in worldly transactions, when stated here in relation to unseen purification, is also appropriate as an illustration.
+</details>
+
 <details><summary>सर्वज्ञानारायणः (मन्वर्थनिबन्धः)</summary>
 
 अर्थशौचं शुद्धोपायागतार्थत्वम् ।

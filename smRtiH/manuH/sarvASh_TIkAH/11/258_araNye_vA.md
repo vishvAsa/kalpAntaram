@@ -48,3 +48,8 @@ slaying of the learned Brāhmaṇa, or to the *unintentional repeated* slaying o
 
 अविशेषवचनाद् यां कांचिद् वेदसंहिताम् इति ॥ ११.२५५ ॥
 </details>
+
+<details><summary>भारुचिः (En - GPT 6.2 Sol.)</summary>
+
+Because there is no specification, any Vedic Saṃhitā is intended.
+</details>

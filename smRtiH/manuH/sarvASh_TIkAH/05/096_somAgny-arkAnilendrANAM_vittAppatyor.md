@@ -43,6 +43,11 @@ To the same end we have also a second laudatory declaration in the next verse.�
 एवं च सति ।
 </details>
 
+<details><summary>भारुचिः (En - GPT 6.2 Sol.)</summary>
+
+Accordingly:
+</details>
+
 <details><summary>सर्वज्ञानारायणः (मन्वर्थनिबन्धः)</summary>
 
 सोमादीनामष्टानांलोकरक्षकाणाम् । वपुस्तेजोऽशं । सोमौत्तरस्याअधिपतिः । अर्कस्त्वैशान्यारुद्रमूर्त्तित्वात्तस्य । वित्तपतिः कुबेरोनैरृत्याः । कालपतित्वात् । अप्पतिर्वरुणः । अन्येषांतु लोकपालानां दिशः प्रसिद्धाः । राजधर्मेषु चैतदुपपादयिष्यति ।

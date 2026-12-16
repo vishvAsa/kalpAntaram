@@ -89,6 +89,11 @@ See Comparative notes for [Verse 8.64].
 **नृपतेः** साक्षित्वप्रतिषेधः सत्यविभावने ऽपि तस्य पक्षपरिग्रहाशङ्कया अवचनेन च परिक्षयो जानपदानाम् । अथ वा समानदेशस्य राज्ञः अवश्यत्वात् प्रतिषेधः । अथ वा व्यवहारद्रष्टू राज्ञः साक्षित्वम् अयुक्तम् । **कारुका** नित्यव्यापृताः **कुशीलवा** नित्यप्रोषिताः । सर्वजनपदसंबन्धेन वा, तेषाम् अनृताशङ्कया तत्प्रत्यवायाद् [असाक्षित्वम्] । श्रोत्रियस्य धर्मोपरोधाशङ्कया तदानयनपीडाशङ्कया च । एतेन **लिङ्गस्थो** व्याख्यातः । अथ तु सोपधः सुतरां तस्य प्रतिषेधो युक्तो । नृ । । । त्रियत्वान् अन् यायापराभिः (?)  ॥ ८.६५ ॥
 </details>
 
+<details><summary>भारुचिः (En - GPT 6.2 Sol.)</summary>
+
+The prohibition of the king as a witness is because, even when the truth is established, there is suspicion that he has taken a side, and because the inhabitants of the countryside suffer ruin through his not speaking. Or it is prohibited because the king of the same territory is not subject to compulsion. Alternatively, the king who examines litigation cannot appropriately be a witness. Artisans are constantly occupied, performers constantly away from home. Or, because of their connection with all the people of the countryside, they are not witnesses owing to the suspicion of falsehood and its adverse consequences. In the case of the Śrotriya, it is because of the apprehension of interference with his dharma and the apprehension of distress in bringing him. By this the bearer of ascetic insignia has been explained. If he is deceitful, the prohibition is all the more appropriate. [The concluding words are corrupt and cannot be recovered with certainty.]
+</details>
+
 <details><summary>मानवार्यभाष्यम्</summary>
 
 पदा०-(न,नृत्येत्) स्नातक द्विज नृत्सकर्म न करे (न,गायेत्) अश्लील तथा व्यर्थ राग न गावे (वादित्राणि, न वादयेत्) बाजा बजाने आदि का कर्म न करे (न, आस्फोटयेत्) तालियां न पीटे (न, क्ष्वेडेत्, च) तुतली बाणी बनाकर न बोले (च) और (रक्तः, न, विरावयेत्) किसी राग में आकर अपशब्द उच्चारण न करे ॥

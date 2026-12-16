@@ -88,3 +88,8 @@ See Comparative notes for [Verse 8.374].
 
 क्षत्रियस्य दण्डाधिक्यप्रयोजनम् उक्तम् "विदुषो ऽतिक्रमे दण्डभूयस्त्वम्" इति । अत्रापराधाभ्यासानुबन्धाद् वैतद् अस्य स्यात् ॥ ८.३७५ ॥
 </details>
+
+<details><summary>भारुचिः (En - GPT 6.2 Sol.)</summary>
+
+The reason for the greater punishment of a Kṣatriya has been stated: there is greater punishment for the transgression of one who knows. Or it is due to the consequence of repeated offences on his part.
+</details>

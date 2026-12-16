@@ -105,6 +105,17 @@ suffering from shooting pains, then she gives him birth, being rendered unconsci
 इत्य् एतद् अपि व्याख्यातम् । एवं च कृत्वा गुणवद्भाम् एव मातापितृभ्याम् आ (३ अक्ष् मिस्सिन्ग्) चार्यसंस्तवो युक्तः । निर्गुणः पिता उत्पादकत्वेनोपनयनादिसंस्कारहेतुः (??) । तत्र
 </details>
 
+<details><summary>भारुचिः (En - GPT 6.2 Sol.)</summary>
+
+[This applies to the parent] possessed of every quality, as the cause of the sacraments such as initiation and of teaching.
+
+सहस्रं तु पितुर् माता गौरवेणातिरिच्यते ।
+
+“The mother exceeds the father a thousandfold in honour” (variant reading of 2.145).
+
+This too has been explained. In this manner the praise of the ācārya in comparison with a mother and father possessed of qualities is fitting [a few syllables are missing]. A father devoid of qualities, being the begetter [the clause concerning the cause of initiation and other sacraments is corrupt]. In that case:
+</details>
+
 <details><summary>सर्वज्ञानारायणः (मन्वर्थनिबन्धः)</summary>
 
 दशोपाध्यायानतिरिच्य तत्तद्दशकापेक्षयाउत्कृष्येत गौरवेण धर्मेण तत्तद्विषये कर्तव्ये

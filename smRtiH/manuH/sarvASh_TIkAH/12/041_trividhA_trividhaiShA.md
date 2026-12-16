@@ -58,3 +58,8 @@ See Comparative notes for [Verse 12.32].
 
 त्रिविधा सती पुनः कर्मविद्याभियोगात् त्रिधा भिद्यते । एतास्व् अपि नवसु वृत्तिषु कर्मविद्ययोगाद् एव वृत्तय आनन्त्येन कल्प्यन्ते ॥ १२.४१ ॥
 </details>
+
+<details><summary>भारुचिः (En - GPT 6.2 Sol.)</summary>
+
+Though threefold, it is again divided in three through the pursuit of action and knowledge. Even within these nine conditions, further conditions are conceived in endless number on account of association with action and knowledge.
+</details>

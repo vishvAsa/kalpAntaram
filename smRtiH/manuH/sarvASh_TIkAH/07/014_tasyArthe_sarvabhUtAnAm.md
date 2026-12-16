@@ -72,3 +72,8 @@ Punishment.’
 
 इदम् आरभ्य द्वादशश्लोकाः दण्डोत्पत्त्यर्थाः । दण्डनामानं **तेजोमयं सर्वभूतगोप्तारं धर्मम् आत्मजम् असृजत् पूर्वं** राजोत्पत्तेः । एतद् उक्तं भवति "दण्डाद् ऋते राजसत्वं नाभिवर्तते तस्मान् नैव दण्डोत्सर्जनेन राजा प्रजा रक्षिष्यति" इति ॥ ७.१४ ॥
 </details>
+
+<details><summary>भारुचिः (En - GPT 6.2 Sol.)</summary>
+
+Beginning with this, twelve verses concern the origin of punishment. Before the creation of the king he created dharma, his own son, called punishment, composed of splendor, protector of all beings. This is what is said: apart from punishment, kingship does not subsist. Therefore a king who has abandoned punishment will not protect his people.
+</details>

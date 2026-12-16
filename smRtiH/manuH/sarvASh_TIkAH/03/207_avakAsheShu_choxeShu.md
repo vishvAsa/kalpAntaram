@@ -67,6 +67,11 @@ buildings, on river-banks, in Tīrthas, and on one’s own land, in groves near 
 अगोमयेना(ओ?)पलिप्तेष्व् अपि स्वभावशुचिषु । तत्र च –
 </details>
 
+<details><summary>भारुचिः (En - GPT 6.2 Sol.)</summary>
+
+Even in places not smeared with cow dung, when they are naturally clean. And there:
+</details>
+
 <details><summary>सर्वज्ञानारायणः (मन्वर्थनिबन्धः)</summary>
 
 अवकाशेषु स्तम्भाद्यसंकीर्णदेशेषु चोक्षेषु शुद्धेषु ।

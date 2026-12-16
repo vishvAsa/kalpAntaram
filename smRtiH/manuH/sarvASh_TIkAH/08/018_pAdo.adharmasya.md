@@ -66,6 +66,11 @@ perpetrator, one quarter on the witness, one quarter on all the members of the C
 यतो नैवम् उपेक्षा कर्तव्या, "कर्ता साक्षिणो वा दोषेण संबध्यन्ते, किम् अस्माकम् उदासीनानां भविष्यति" इति । असम्यग्व्यवहारदर्शने हि सर्वत्रैनो विभज्यते । यद्य् अपि चैनसो ऽन्येन कृतस्य विभागो नास्ति, दोषसंबन्धार्थवादस् त्व् अनेन न्यायेन प्रदर्श्यते असम्यग्दर्शननिवृत्त्यर्थम् ॥ ८.१८ ॥
 </details>
 
+<details><summary>भारुचिः (En - GPT 6.2 Sol.)</summary>
+
+Therefore one must not remain indifferent, thinking, “The doer or the witnesses are connected with the fault; what will happen to us who remain indifferent?” For when judicial matters are improperly examined, guilt is apportioned everywhere. Although there is no actual division of the guilt committed by another, by this means a passage explaining the association with fault is presented in order to prevent improper judgment.
+</details>
+
 <details><summary>मानवार्यभाष्यम्</summary>
 
 पदा०-( वयसः ) आयु ( कर्मणः ) कर्म ( अर्थस्य ) धन ( श्रुतस्य ) वेद ( च ) और ( अभिजनस्य ) कुल के अनुसार ( वेषवाग्बुद्धिसारूप्यं, आचरन् ) वेष, वाणी तथा बुद्धि को समान  

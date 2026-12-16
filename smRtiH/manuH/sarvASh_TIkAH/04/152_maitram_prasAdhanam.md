@@ -75,6 +75,11 @@ Do. (Do., 161.25).—(Same as Manu.)
 नियमार्थः शास्त्रारम्भः ।
 </details>
 
+<details><summary>भारुचिः (En - GPT 6.2 Sol.)</summary>
+
+The undertaking of this rule is for the sake of restriction.
+</details>
+
 <details><summary>सर्वज्ञानारायणः (मन्वर्थनिबन्धः)</summary>
 
 मैत्रं विष्ठोत्सर्गं मित्रदैवततया प्रसाध्यत्वात् । वक्ष्यतिच मित्रमुत्सर्गत्विति । प्रसाधनपदेनैव चक्षूरंजनस्य प्राप्तत्वात् । अञ्जनं तैलाभ्यङ्गम् । पूर्वाह्णएव संभवे असं भवेत्वन्यदापि ।

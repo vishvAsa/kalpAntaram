@@ -75,3 +75,8 @@ Do. (1.166).—‘If a witness dies or goes abroad after having been appointed, 
 
 उपसंहारार्थः श्लोकः ॥ ८.७६ ॥
 </details>
+
+<details><summary>भारुचिः (En - GPT 6.2 Sol.)</summary>
+
+The verse is intended as a conclusion.
+</details>

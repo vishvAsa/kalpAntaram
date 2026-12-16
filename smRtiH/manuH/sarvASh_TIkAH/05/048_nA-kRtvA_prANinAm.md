@@ -60,6 +60,29 @@ Verse 48 only is quoted in *Prāyaścittaviveka* (p. 279).
 एवं मांसभक्षणप्रसङ्गेन गुणदोषानभिधायाधुना प्रकृतम् अनुसर्तुम् आह **नाकृत्वेति **। प्राणिहिंसाम् अन्तरेण **न** **क्वचिन् मांसम् उत्पद्यते** । **प्राणिवधश्** च स्वर्गनिमित्तं न भवति, प्रत्युत नरकादिहेतुः **तस्माद् **अविधिना मांसभक्षणं वर्जयेत् ॥ ५.४८ ॥
 </details>
 
+<details><summary>भारुचिः (En - GPT 6.2 Sol.)</summary>
+
+Thus by this relation between the cause and its effect, the introduction of the prohibition of injury in a section otherwise dealing with a distinct matter should be understood to serve the present purpose too.
+
+न च प्राणिवधः
+
+And the killing of living creatures—
+
+Because it constitutes injury [uncertain].
+
+स्वर्ग्यस्
+
+—is not conducive to heaven,
+
+when contrary to the rule, for this reason:
+
+तस्मान् मांसं विवर्जयेत् ॥ ५.४८ ॥
+
+Therefore one should avoid meat.
+
+Now a further enumeration in the form of an explanatory passage, for inducing avoidance of eating contrary to the rule, is stated.
+</details>
+
 <details><summary>राघवानन्दः (मन्वर्थचन्द्रिका)</summary>
 
 प्राणिप्रसूतस्यैव मांसत्वमित्याह नेति । मांसमविधिसंपादितं वर्जयेत् न भक्षयेत् ।

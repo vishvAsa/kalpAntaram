@@ -171,6 +171,11 @@ are impure for ten days.’
 **सपिण्डेषु** संस्थितेषु अयं चतुःप्रकारो विधिः समानोदकेष्व् अन्यं विधिं वक्ष्यति । व्यवस्थितविकल्पश् चायम् । वृत्तं स्वाध्यायापेक्षया । तथा च वक्ष्यति "न वर्धयेद् अघानि" (म्ध् ५.८४) इत्येवमादि । गौतमो ऽप्य् आह- "सद्यः शौचम्," "राज्ञां च कार्याविघातार्थम् (विरोधात्?)," "ब्राह्मणस्य च स्वाध्यायानिवृत्त्यर्थम्" (ग्ध् १४.४४–४६) इति । बाल्याद् इव यो व्यवस्थाविशेषापेक्षया नाब्राह्मणविषय एव क्षत्रियादीनाम् उत्तरत्रोपदेशाद् वा "**सञ्चयनाद् अस्थ्नाम्**" इत्य् एतच् चास्थ्य्पलक्षणम् (?) "**सञ्चयनाद् अस्थ्नाम्**" इति वचनात् आहिताग्निविषयम् एव चैतद् विज्ञेयम् । सपिण्डताम् इदानीं दर्शयति –
 </details>
 
+<details><summary>भारुचिः (En - GPT 6.2 Sol.)</summary>
+
+When sapiṇḍas have died, this fourfold rule applies. In the case of samānodakas he will state another rule. This is a regulated alternative, dependent upon conduct and Vedic study. Accordingly he will say, “one should not prolong periods of impurity” (5.84), and so forth. Gautama also says, सद्यः शौचम्, “immediate purification”; राज्ञां च कार्याविघातार्थम्, “for kings, to prevent interruption of their duties”; and ब्राह्मणस्य च स्वाध्यायानिवृत्त्यर्थम्, “and for a Brāhmaṇa, to prevent interruption of his Vedic study” (Gautama Dharmasūtra 14.44–46). Or the alternative depends upon particular circumstances, such as the young age of the deceased. [The qualification of the varṇa is damaged.] The case of Kṣatriyas and others is treated subsequently. And “until the collecting of the bones” is indicative of [a period relating to the funerary rite; reading uncertain]. From the wording “until the collecting of the bones,” this is to be understood as concerning one who has established the sacred fires. Now he shows the extent of sapiṇḍa relationship.
+</details>
+
 <details><summary>सर्वज्ञानारायणः (मन्वर्थनिबन्धः)</summary>
 
 दशाहमितिगुणरहितब्राह्मणविषयम् । सपिण्डेषु मृतेषु । अर्वाक्संचयनादिति विप्राणांचतुर्थेन्हि संचयनस्य प्राथिकत्वाच्चतुरहोपलक्षणं एतदेकशाखीयमन्त्रमात्रमधीतवतोदशाहस्थाने । त्र्यहः संपूर्णैकशाखाध्येतुः । एकाहोवेदश्रोताभिमतः ।

@@ -92,3 +92,8 @@ See Comparative notes for [Verse 8.290].
 
 छिन्ननास्य बलीवर्दे युग्ये भग्नयुगे च तस्मिन्न् एव तिर्यगागते प्रतिमुखागते च याने अक्षभङ्गचक्रभङ्गयोश् च । एवं योक्त्ररश्म्योः, आक्रन्दे चाप्य् अपैहीति, एषु दशसु निमित्तेषु न दण्डः कार्यो राज्ञा यानस्वामिप्रभृतीनाम् । एभ्यस् त्व् अन्यत्रैषाम् अपराधहेतुर् उच्यते, मनुष्यादिहिंसायां वक्ष्यमाणदण्डार्थः ॥ ८.२९०–९१ ॥
 </details>
+
+<details><summary>भारुचिः (En - GPT 6.2 Sol.)</summary>
+
+When the nose-string of the bull drawing the vehicle is broken; when the yoke of that same vehicle breaks; when another vehicle comes across or directly towards it; when the axle or wheel breaks; likewise in respect of the yoke-cord and reins, and when the warning “Get away!” has been cried: in these ten circumstances the king is not to punish the owner of the vehicle and the rest. In cases other than these, the cause of their fault is stated, for the penalty to be stated concerning injury to men and the like.
+</details>

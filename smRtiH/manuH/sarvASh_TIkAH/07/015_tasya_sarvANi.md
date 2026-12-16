@@ -70,3 +70,8 @@ fear of punishment that wicked men abstain from committing offences.’
 
 जातश् चासौ युक्तो राजसाहाय्ये यस्य भयात् **स्थावराणि** फलच्छायादिभिर् **भोगाय कल्पन्ते**, किं पुनर् अन्ये । यो हि स्थावरो वृक्षो न **भोगाय** कल्पते नियतं तस्य परिशोधनाद्य् आरभते, यतश् च न परिशुद्ध्यते हित्वासाव् अङ्गारीक्रियते, यश् च प्रतिकूलं वर्तते तस्य छेदनमूलोत्पाटनादिभिर् दण्डः प्रणीयते एव । यथा राजमार्गादिजातस्य बीरणस्तंबादेः॥ ७.१५ ॥
 </details>
+
+<details><summary>भारुचिः (En - GPT 6.2 Sol.)</summary>
+
+And thus it is appropriate for this created power to assist the king: through fear of it even stationary things, by means of fruit, shade and the like, become fit for use, how much more the others! For when a stationary thing, a tree, does not become fit for use, the operation of cleaning and so forth is necessarily undertaken for it; if it cannot be made fit, it is discarded and made into charcoal. And for what is obstructive punishment is indeed applied in the form of cutting, uprooting and so forth, as in the case of a clump of bīraṇa grass growing on the royal highway and the like.
+</details>

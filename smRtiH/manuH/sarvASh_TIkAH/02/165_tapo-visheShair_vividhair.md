@@ -299,6 +299,26 @@ study of the Veda, to the best of his ability; one should recite it, teach it to
 इति । स्मृत्यन्तरं चैवम् एव- "वेदस्यैकां शाखाम् अधीत्य श्रोत्रियो भवति" इति । प्रयत्नविशेषात् फलविशेषेण फलितुं युक्तं च । त्रिवेदाध्येतुस् त्व् अयं नियमः । त्रिवेदाध्येतैव श्रोत्रियो नैकवेदाध्येतेत्य् एवं च । यत् कैश्चित् **कृत्स्न**ग्रहणात् वेदयोर् अध्ययनं शब्दार्थो येन कल्प्यते, तद् अन्याय्यम् इति, यच् चेदम् उच्यते वाक्यार्थरूपः (अम्?) । कैश्चिद् **वेद**ग्रहणेन किल मन्त्रो गृह्यते, **कृत्स्न**ग्रहणेन सह कर्म, ब्राह्मणेन मन्त्रसमूहः, **रहस्य**ग्रहणेन चोपनिषदः – एतद् अप्य् अवधानम् एव वेदितव्यम् इति । एवं च क्र्त्वा –
 </details>
 
+<details><summary>भारुचिः (En - GPT 6.2 Sol.)</summary>
+
+“Through particular austerities”: by tending the fire, going for alms and the like, through the duties of the brahmacārin already stated and yet to be stated, called restraints and observances, as follows from their being taught in that section. “Various,” that is, of many forms, qualifies the particular austerities. “And vows”: those prescribed for each Veda in the Gṛhyaśāstra. The Veda, consisting of mantras and Brāhmaṇas, is to be acquired by the brahmacārin whose self has thus been refined. “To be acquired” is synonymous with making the Veda one's own. Its qualification is “entire,” meaning with its auxiliaries. How is this understood? The completeness referred to is that of the Veda, not that of the mantras as distinct from the Brāhmaṇa. Since the term Veda designates both mantra and Brāhmaṇa, it would be improper to denote just one portion by the word Veda in the absence of a contextual reason. It is the collection of mantras and Brāhmaṇas called Veda together with its auxiliaries, not by itself, that is capable of effecting an act serving human ends. Thus it is understood that the Veda with its auxiliaries is called entire because it requires nothing further.
+
+Accordingly, the Padabhāṣya has the following statement based on Smṛti: “ब्राह्मणेन निष्कारणं षडङ्गो वेदो ऽध्येतव्यः” — “A Brāhmaṇa should study the Veda with its six auxiliaries without a special motive.”
+
+“Together with its secret teaching” is another qualification of it. What is that secret teaching? Knowledge of the actions taught by the Veda and their meanings. How is this knowledge understood to be the meaning of the word Upaniṣad? From the force of the context, and because the esoteric Brāhmaṇa is already included by the word Veda, to mention it again is inappropriate. Since the auxiliaries are included by the mention of the whole Veda, there is no inconsistency. Since another meaning is possible, taking the secret teaching as the mere textual subject matter is inappropriate [the intermediate wording is uncertain]. Hence the meaning is as stated.
+
+An objection: Would not the meaning “together with its secret teaching” be established merely by the instruction to acquire the auxiliaries? Since the acquisition of knowledge of the meaning is distinct from study itself, it is not thereby established. Consequently the instruction requires a separate effort. Alternatively, the instruction employing the expression “with its secret teaching” may be a permission with reference to a further subject, or an injunction expressing particular care, because of the requirements of eligibility for ritual on the part of one who has studied and learned the Veda. There are also the indications in Śruti, “विद्वान् यजते, विद्वान् याजयति” — “A knowledgeable man sacrifices; a knowledgeable man officiates at a sacrifice.”
+
+This Smṛti prescribing study of the entire Veda has fulfilled its purpose in the case of the student by the study of one Veda itself. Hence the singular “Veda.” And he will say:
+
+वेदान् अधीत्य वेदा वा वेदं वापि यथाक्रमम् ।  
+अविप्लुतब्रह्मचर्यो गृहस्थाश्रमम् आविशेत् ॥
+
+Having studied the Vedas, or two Vedas, or one Veda in the proper order, one whose brahmacarya has remained unbroken should enter the householder's āśrama. (3.2)
+
+Another Smṛti likewise says: “वेदस्यैकां शाखाम् अधीत्य श्रोत्रियो भवति” — “Having studied one branch of the Veda, he becomes a śrotriya.” It is proper that a greater effort should bear a correspondingly greater fruit. But the rule [as understood by some] is for one who studies the three Vedas: only one who studies three Vedas is a śrotriya, not one who studies one. Thus what some infer from the mention of completeness — that study of [multiple] Vedas is the meaning of the words — is improper. And as for what some say is the meaning of the sentence, namely that the mention of Veda refers to mantra, the mention of completeness to ritual together with it, the Brāhmaṇa to the collection of mantras, and the secret teaching to the Upaniṣads, this too should be regarded merely as their own construction [last expression uncertain]. This being so:
+</details>
+
 <details><summary>सर्वज्ञानारायणः (मन्वर्थनिबन्धः)</summary>
 
 तपोविशेषैः प्राणायामादिभिर्व्रतैःसावित्र्यादिभिः तत्तच्छाखाभागाध्ययनाङ्गभूतैः वेदएकशाखासूत्रभूतमन्त्रब्राह्मणसमुदायः सकृत्स्नः षडङ्गसहितोध्येतव्यैत्यर्थः । सरहस्योनिगूढवेदार्थसहितः ।

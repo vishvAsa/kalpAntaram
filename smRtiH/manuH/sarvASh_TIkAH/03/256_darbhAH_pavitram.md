@@ -65,6 +65,11 @@ Kuśa-Grass, the sanctificatory texts, the forenoon, all kinds of sacrificial fo
 अग्रदर्भादया एव कर्म सम्पदं ते दैवे कर्मणि कार्याः । सम्पच्छब्दाच् च विकल्पो ऽनुमीयते ।
 </details>
 
+<details><summary>भारुचिः (En - GPT 6.2 Sol.)</summary>
+
+Grass with its tips and the other things are the excellences of the rite; they are to be employed in a divine rite. From the word “excellences” alternatives are inferred.
+</details>
+
 <details><summary>सर्वज्ञानारायणः (मन्वर्थनिबन्धः)</summary>
 
 पवित्रं पावनान्तरं यवजलादि । पूर्वाह्नोऽह्नोद्विभागस्य प्रथमभागः । हविष्याणि मुन्यन्नादीनि । यच्च पूर्वोक्तं पित्र्यकर्मण्युक्तं । पवित्रं पावनं । सृष्टिमृष्टिज्नाद्याश्च । हव्यं वैश्वदेविकं कर्मलक्षणया । एवं च श्राद्धे दैवकर्मणोनुरोधार्थं कुतपे प्रारम्भः । पित्र्यस्य च प्रधानत्वात् । अपराह्नेनुष्ठानसमाप्तिरितिगम्यते । तदादायेवच श्राद्धेकुतप प्रशंसा । तत्रापि पितृयज्ञंतुनिर्वर्त्येत्यभिधानादपराह्नप्राप्तौ श्राद्धप्रयोगमध्यएव प्रधानकर्मणः प्राक्पिण्डपितृयज्ञा नुष्ठानम् ।

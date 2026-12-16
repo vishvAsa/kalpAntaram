@@ -95,3 +95,8 @@ another man, through fear of the King, robbers or other dangers, or for the purp
 
 निक्षेपिलक्षणविध्यर्थः श्लोकः । **कुलजे** प्रकृष्टाभिजने । [**वृत्तसंपन्ने**] आचारवति । प्रकरणाद् अर्थव्यवहारे, इतरत्र वा । एवं चार्थव्यवहारे शुचिर् भवति यदि धर्मज्ञतया **सत्यवादी** भवति । तथा च सति वृत्तविशेषणम् इदं विज्ञेयम् । एवंवृत्तो यदि भवति ततो ऽयं निक्षेपयोग्यः संपद्यते । **महापक्षश्** चागम्यश् चाटविकादीनां भवति, स्वपक्षपराभवभयाच् च न विकारं याति । एवं च धनित्वोपदेशो व्याख्येयः । **आर्यश्** चैवंवृत्तः शूद्रो ऽपि विज्ञेयः, अविक्रियात्मकत्वाद् इति । अन्ये तु द्विजातिम् आचक्षते, तस्य चादृष्टार्थं ग्रहणम् आहुर् इति ॥ ८.१७८ ॥
 </details>
+
+<details><summary>भारुचिः (En - GPT 6.2 Sol.)</summary>
+
+The verse prescribes the qualifications of one with whom a deposit is made. “Born of a good family” means of distinguished lineage. “Endowed with conduct” means possessing good conduct, in monetary transactions from the context, or elsewhere. Thus he is pure in monetary transactions if he speaks the truth through knowing dharma. Thus this is to be understood as a qualification of his conduct. If he is of such conduct, he becomes fit to receive a deposit. And having powerful connections, he is not accessible to forest tribes and the like, and does not undergo an alteration [of conduct] for fear of bringing disgrace on his own party. The instruction that he should be wealthy is to be explained likewise. And a Śūdra of such conduct too is to be understood by “honourable,” because he is of unchanging character. Others say it refers to a twice-born man, and that the mention of him is for an unseen purpose.
+</details>

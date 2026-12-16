@@ -95,6 +95,11 @@ See Comparative notes for [Verse 8.219].
 **चतुः सुवर्णादि** च दण्डं च दाप्यः, ततो निर्वास्यः । "निगृह्य दापयेद् वैनम्" इत्य् अपरो दण्डविकल्पपाठः । एवं च सति निर्वासनं दण्डो वा ॥ ८.२१९ ॥
 </details>
 
+<details><summary>भारुचिः (En - GPT 6.2 Sol.)</summary>
+
+He is to be made to pay the fine of four suvarṇas and the rest, and then expelled. Another reading concerning an alternative of punishment is निगृह्य दापयेद् वैनम्, “or having restrained him he should cause him to pay.” Thus there is expulsion or a fine.
+</details>
+
 <details><summary>मानवार्यभाष्यम्</summary>
 
 (उभयं, अन्नं) इन दोनों के अन्न को (मीमांसित्वा) विचारकर (देवाः) विद्वान् लोग (समं, अकल्पयन्) समान कहते थे ॥

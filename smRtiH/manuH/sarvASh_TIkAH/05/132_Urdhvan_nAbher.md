@@ -90,6 +90,11 @@ impure below the navel,—so declares the Veda.’
 **यान्य् अधस्तान् नाभेः खानि** तेषाम् अशुचित्वात् तत्संस्पर्शपरिहारः । **देहाच् चैव मलाश् च्युताः** । द्वौ परिशिष्टेभ्यो ऽप्य् एवामेध्या विज्ञेयाः श्लेष्मादयः ।
 </details>
 
+<details><summary>भारुचिः (En - GPT 6.2 Sol.)</summary>
+
+Because of the impurity of those orifices which are below the navel, contact with them should be avoided. “And the excretions that have fallen from the body”: the two [sorts of excretion] and the others remaining, such as phlegm, also should be understood as impure [reading uncertain].
+</details>
+
 <details><summary>सर्वज्ञानारायणः (मन्वर्थनिबन्धः)</summary>
 
 खानि चक्षुरादिरन्ध्राणि । यान्यधः पायुलिङ्गमिवि अतस्तत्संस्पर्शे प्रायश्चित्ताधिक्यमित्यर्थः । बहुवचनंव्यक्त्यपेक्षया । देहात् यत्रेदेहदेशे श्लेष्मादिमलानांक्यावस्थानं तस्माच्च्युताअतएवामेध्याः । तत्रस्थास्तु तेनैवाङ्गेन स्पृश्यमानान दोषाय अङ्गान्तरेणाकर्षे देहाच्च्युतेरप्यावश्यकत्वात् ।

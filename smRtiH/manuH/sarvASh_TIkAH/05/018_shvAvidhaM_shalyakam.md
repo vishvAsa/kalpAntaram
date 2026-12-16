@@ -68,6 +68,13 @@ See Comparative notes for [Verse 5.17].
 [हेरे एद्. इन्सेर्त्स् अफ़्तेर् गोऽव्यजस्य- गोः अवेः अजस्य चेत्य् अर्थः प्रतीयते । समस्तपदस्यास्य प्रयोगे प्राय एकवचनं प्रयुक्तं भारुचिना । २७तमस्य श्लोकस्य व्याख्यायाम् एकत्र बहुवचनप्रयोगो ऽपि दृष्टः । समाहारद्वन्द्व इति परिगणय्य एकवचनप्रयोगः निर्वाह्यो वेत्य् अत्र दोषज्ञाः प्रमाणम्]
 </details>
 
+<details><summary>भारुचिः (En - GPT 6.2 Sol.)</summary>
+
+He will teach a restriction concerning cows, sheep, goats and wild animals by two scriptural statements. Now, though not strictly within the present section, the following expiation is taught for avoiding the prohibited things just stated, including [the prohibited flesh of] cows, sheep, goats and wild animals. Or he states an explanatory passage.
+
+[Source editor's note: go'vyaja appears to mean cow, sheep and goat. Bhāruci generally uses this compound in the singular, though a plural use is found in the commentary on verse 27. The learned may judge whether the singular can be justified by treating it as a collective coordinative compound.]
+</details>
+
 <details><summary>सर्वज्ञानारायणः (मन्वर्थनिबन्धः)</summary>
 
 श्वावित् कण्टकी प्राणिभेदः यः श्वानंस्वगात्रकण्टकैर्विध्यति । शल्यकस्तत्सदृशोपरः । एकतोदतः एकदन्तपङ्क्तियुक्तान ।  

@@ -79,3 +79,8 @@ deprived of inheritance and funeral offerings and libations.’
 
 ये कुटुम्बकार्य ऽव्युत्पन्नास् ते द्यूतादिना विकर्मस्थाः प्रकरणसामर्थ्याद् विज्ञायते । पतिताना[म् अ]नंशार्हतोक्ता ॥ ९.२१४ ॥
 </details>
+
+<details><summary>भारुचिः (En - GPT 6.2 Sol.)</summary>
+
+Those who are not competent in the business of the family and who engage in improper activities, gambling and the like, are to be understood by the force of the context. Lack of entitlement to a share of the fallen has been stated.
+</details>

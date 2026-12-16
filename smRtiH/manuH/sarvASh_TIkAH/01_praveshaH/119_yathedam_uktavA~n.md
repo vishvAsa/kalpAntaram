@@ -62,3 +62,12 @@ In the *Bhāṣya* by Bhatta Medhātithi.
 मनुशास्त्रविवरणस्मृतिमीमांसायां प्रथमो ऽध्यायः  
 श्रीः ।**
 </details>
+
+<details><summary>भारुचिः (En - GPT 6.2 Sol.)</summary>
+
+The verse serves to establish the connection with the second chapter. Śrīḥ, Śrīḥ, Śrīḥ.
+
+Thus ends the first chapter of the Manuśāstravivaraṇa, an inquiry into Smṛti, in the clear and straightforward composition of the revered teacher [the titles and name in the colophon are damaged and cannot be securely resolved].
+
+May there be auspiciousness.
+</details>

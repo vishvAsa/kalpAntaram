@@ -71,6 +71,17 @@ giving a promise of safety from injury to all living beings. They quote the foll
 परमात्मज्ञस्य न केवलं प्रव्रजितस्येति ॥ ६.३९ ॥
 </details>
 
+<details><summary>भारुचिः (En - GPT 6.2 Sol.)</summary>
+
+Luminous worlds, which are particular stations in the world of Brahman from which there is no return; or characterized by eternal illumination, or by the attainment of the Supreme Self.
+
+भवन्ति ब्रह्मवादिनः ॥ ६.३९ ॥
+
+—of the expounder of Brahman.
+
+Of the one who knows the Supreme Self, not merely of one who has renounced.
+</details>
+
 <details><summary>सर्वज्ञानारायणः (मन्वर्थनिबन्धः)</summary>
 
 गृहादिति ग्रामस्थितादरण्यस्थिताद्वेत्यर्थः । तेजोमयालोकाब्रह्मलोकगतास्तदेकदेशाः । संन्यासाद्ब्रह्मणः स्थानमितिपुराणेष्वभिधानात् । ब्रह्मवादिनोब्रह्मविषयश्रौतज्ञानवतः । तेनात्मन्यसाक्षात्कृतेऽपि संन्यासमात्राद्ब्रह्मलोकप्राप्तिरुक्ता ।

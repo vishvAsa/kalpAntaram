@@ -96,6 +96,11 @@ arrive, he shall not proceed with his study; but he may go on, on being permitte
 **विवादकलहयोर्** आत्मगतयोर् अनध्यायः । असैनिको ऽपि **सेनायाम्** अलक्षितो (?) नाधीयीत । तथा **सङ्गरे** । कः पुनर् अनयोर् विशेषः । अप्रवृत्तयुद्धा **सेना** । प्रवृत्तयुद्धाह् **सङ्गरः** । गोबलीवर्दन्यायेन व्याख्येयौ ।
 </details>
 
+<details><summary>भारुचिः (En - GPT 6.2 Sol.)</summary>
+
+The dispute and quarrel are occasions of suspension of study when they concern oneself. Even one who is not a soldier should not study in an army [a qualification in the source is unclear]. So also in battle. What is the distinction between the two? An army is one in which battle has not begun; battle is one in which fighting has begun. They are to be explained by the principle of the cow and the bull [the specific case is distinguished from the general].
+</details>
+
 <details><summary>सर्वज्ञानारायणः (मन्वर्थनिबन्धः)</summary>
 
 विवादे ऋणदानादिविप्रतिपत्तिशब्दश्रवणे । कलहेऽन्योन्यापेक्षशब्दश्रवणे । सेनायां मध्ये । सङ्गरेयुद्धमध्ये । भुक्तमात्रे यावदार्द्रपाणिः । अजीर्णेजीर्णताकालेप्यन्नस्याजीर्तो शुक्तके जीर्णेप्यन्नेर्चितादिनाम्लो द्वारे ।

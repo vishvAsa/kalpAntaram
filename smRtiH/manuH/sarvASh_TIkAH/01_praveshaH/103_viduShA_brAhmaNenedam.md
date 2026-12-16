@@ -72,6 +72,30 @@ This verse is quoted in the *Mitākṣarā* (on I, 3)—along with another verse
 शिष्टानुष्ठानतो प्रतिषिद्धवर्जकश् च
 </details>
 
+<details><summary>भारुचिः (En - GPT 6.2 Sol.)</summary>
+
+In either way, learning in one's own and other treatises and their relationships [uncertain reading] is a reason in connection with study of the Smṛti treatise; otherwise there would be contradiction in meaning, and it is not seen elsewhere. Nor is it right to suppose that this treatise itself is intended [by the designation 'learned'], because no distinction has been taught, and because knowledge of the Vedic treatise is required. Nor, since this is in a context of praise, is the study of it by a learned Brāhmaṇa to be understood simply as a restriction (niyama) or exclusion (parisaṃkhyā), as we shall explain. From the force of the context this injunction of study is to be regarded as intended for hearing the treatise. How? By supplying the qualification: “It is to be studied by a Brāhmaṇa versed in the treatises concerning words, sentences and valid means of knowledge.” It is to be heard: that is the meaning.
+
+For here injunction, prohibition, counter-injunction, restriction, exclusion, repetition and arthavāda [the construction concerning the learned hearer is corrupt] are reasons that determine the true meaning. Hence, because it is extremely difficult to understand, this Smṛti treatise is to be approached through learned persons. Knowing this, the venerable author gave the qualification, “This is to be studied by a learned Brāhmaṇa”; that is, it is to be heard. The words “with care” and “properly,” in the injunction of study and of expounding it to pupils, express due regard and are appropriately understood as qualifications of both. Thus he will say:
+
+यं वदन्ति तमोभूता मूर्खा धर्मांश् च तद्विदुः ।  
+तत् पापं शतधा भूत्वा तान् वक्तॄन् अधिगच्छति ॥
+
+“The sin of that dharma which deluded fools, enveloped in darkness, declare [as if they knew it], becomes a hundredfold and falls upon those who declare it” (12.115). [The first half is damaged.]
+
+In other treatises the rule concerning speaking otherwise is of this kind [uncertain], because they too are treatises. Hence if one does not act carefully the human purpose is not accomplished, since this has a direct role in assisting it [uncertain reading]. Or, because it is not a treatise whose study is itself the object of an independent entitlement, its study is subordinate; this being so, it is indicated for the purpose of expounding it [corrupt wording]. The reference without further distinction is to be explained, as before, as praise of the treatise.
+
+Therefore it is said by some that in the words:
+
+शिष्येभ्यश् च प्रवक्तव्यं सम्यङ् नान्येन केनचित् ।
+
+“It is to be properly expounded to pupils, by no other person,”
+
+the prohibition is connected with expounding it, not with studying it. But this is an ill-considered statement, for under both interpretations there is no independent injunction of study here. Thus it has been stated. This is the verse stating the purpose of the praise of the Brāhmaṇa, together with “For the discrimination of his duties” (1.102). Or, alternatively, this mention of the qualified Brāhmaṇa, with regard to the two acts of study and exposition, is not for the purpose of imposing a restriction, since the three varṇas have entitlement to the study of this treatise, and the function of expounding is established by “प्रब्रूयाद् ब्राह्मणस्तेषाम् — The Brāhmaṇa should expound it to them” (10.1).
+
+For what purpose then? To praise the Smṛti treatise. Just as in ordinary speech, “This pair of garments, possessing such qualities, is to be worn by kings, by no other person”: the mention of the king is for the praise of the pair of garments. The mention of the king does restrict it to the king by virtue of the prescription [the precise construction is uncertain]; so likewise here. Other examples are to be mentioned here, such as “This horse, this elephant, is fit to be ridden by a king.” Having thus again praised the treatise through its connection with the learned Brāhmaṇa, for the purpose of study and the like, he praises it directly.
+</details>
+
 <details><summary>सर्वज्ञानारायणः (मन्वर्थनिबन्धः)</summary>
 
 ( २ ) सर्वज्ञानान्तः । विदुषेति । प्रयत्नतोवश्यमध्येतव्यम् । अन्ययोस्त्वनियमः । शिष्येभ्यस्तु प्रवचनमन्येन न कर्तव्यं किंतु विप्रेणैव । सम्यक्यथाविधि ।

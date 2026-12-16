@@ -84,3 +84,8 @@ This verse is quoted in *Rājanītiratnākara* (p. 40a).
 
 प्रायणं च राज्ञः प्रथमकल्पः । अतस् तदभाव इतरे कल्पा यथा स्युः स्वकामप्रायणाविरोधश् चास्य व्याख्यातः ॥ ९.३२३ ॥
 </details>
+
+<details><summary>भारुचिः (En - GPT 6.2 Sol.)</summary>
+
+Departure in this manner is the first alternative for a king, so that in its absence the other alternatives may apply. And the absence of conflict with his departure of his own will has been explained.
+</details>

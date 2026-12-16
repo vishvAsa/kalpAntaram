@@ -58,6 +58,11 @@ only raw food, that also just enough for one night.’
 **सर्व**शब्दाद् अहिनुस्तु (?) प्रतिषेधाच् चतुर्भ्यो ऽपि वर्णेभ्यो भैक्षग्रहणम् उपदिष्टम् । तथा च गौतमः- "सार्ववर्णिकं भैक्षचरणम् (?) अभिशस्तपतितवर्जम्" (ग्ध् २.३५) इति । अभिशंसनं चोपपातकं तदुक्तप्रतिषेधे स्व(?)महापातकिभ्यो दण्डापूपिकया भवति नेतरेभ्यो लघुपुत्वा (?) वायव्यमरु (?) ।
 </details>
 
+<details><summary>भारुचिः (En - GPT 6.2 Sol.)</summary>
+
+From the word “all” and from the prohibition [the adjacent wording is corrupt], collection of alms from all four varṇas is taught. Gautama accordingly says, “सार्ववर्णिकं भैक्षचरणम् अभिशस्तपतितवर्जम्” — “Going for alms is among all the varṇas, excluding the accused and the fallen” (2.35, as cited). Being accused [in the technical sense] involves a secondary transgression; the stated prohibition applies a fortiori to those guilty of major transgressions, not to others on account of the relative lightness [of their fault; the remaining words are corrupt].
+</details>
+
 <details><summary>सर्वज्ञानारायणः (मन्वर्थनिबन्धः)</summary>
 
 पूर्वोक्तानांवेद्यज्ञादीनांसंपूर्णाभिक्षादातृत्वासंभवे नियम्य वाग्यमपरांतदर्थभाषां प्रयतोऽ शुच्याद्यस्पर्शी । अभिशस्तानिति पतितशूद्रयोरप्युपलक्षणम् ।

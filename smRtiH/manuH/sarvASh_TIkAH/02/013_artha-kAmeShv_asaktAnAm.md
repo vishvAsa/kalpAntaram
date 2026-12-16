@@ -172,6 +172,32 @@ Also see the Comparative notes for [Verse 2.6 (Sources of Knowledge of Dharma)].
 इति । एवं च, यथैव न सर्वस्मात् पुरुषकर्मणां धर्माः । किं तर्हि । शास्त्रोपदिष्टाद् एव । एवं न सर्वस्य शास्त्रानुष्ठातुर् धर्मः तथा शास्त्रं निरुपधस्य (?) । एवं च क्रिया पदार्थसम्बन्धस्वाभाव्यं धर्मोत्पत्तौ सर्वावस्थस्य (?) शास्त्रानुष्ठातुः परित्यक्तं भवति । अनया परिभाषया विरोधाद् इदं वापरं शक्यसमुच्चयक्रियानिवृत्त्यर्थं परिभाषान्तरम् आरभते ।
 </details>
 
+<details><summary>भारुचिः (En - GPT 6.2 Sol.)</summary>
+
+For a man who performs the scripture, a sequence of worldly benefits naturally accompanying the performance of the act is directly perceived. He will accordingly say, “स्वानि कर्माणि कुर्वाणा दूरे सन्तोऽपि मानवाः” — “Men performing their own duties, even when they are far away” (8.42). Similarly the Vājasaneyin Brāhmaṇa, after mentioning a perceptible benefit in the world from the practice of Vedic recitation, says, “लोकः पच्यमानश्चतुर्भिर्धर्मैर्ब्राह्मणं भुनक्त्यर्चया दानेन ज्ञानेन तथा चावध्यतया च” — “The world, being matured [wording uncertain], supports the Brāhmaṇa by four dharmas: honour, gifts, knowledge and inviolability.” Another Smṛti likewise says:
+
+यथेक्षुहेतोर् इह सेचितं पयस् तृणानि वल्लीर् अपि च प्रसिञ्चति ।  
+तथा नरो धर्मपथेषु संचरन् यशश् च कामानि वसूनि चाश्नुते ॥ इति ।
+
+Just as water poured here for the sake of sugarcane also waters grasses and creepers, so a man proceeding along the paths of dharma also enjoys fame, desirable things and wealth.
+
+This is a restatement of an existing fact. For men who perform the subject of the scripture without making wealth and pleasure their aim, knowledge of dharma is prescribed. Knowledge of dharma means the scripture. How? It is known by it: the sentence of instruction is the source of knowledge. Knowledge of dharma may mean cognition of dharma, or the application directed toward it, or that in which it is known, with the word knowledge denoting a locus. Figuratively the scripture's function is denoted by the expression “knowledge of dharma.” Thus that scripture, or knowledge of dharma, is prescribed, that is, taught. By whom? By cultivated men or by the scripture. For what reason? Because for one wishing to know dharma and asking, “By what means does dharma arise?” the highest authority is Śruti. Higher than what? Than inference, as has been stated. And that Śruti, even if not observed in this matter, is to be sought from cultivated men, by means of Smṛti arising from indications [the concluding negative is uncertain].
+
+यस्येहार्थं कर्म विद्या तपो वा नामुत्रार्थं तस्य मफलं वदन्ति ।  
+यत् तत् फलं दिव्यम् अनन्तकल्पं तत् तस्य लोभाद् इतरेषु नष्टम् ।
+
+They say that the man whose action, knowledge or austerity is directed to a purpose here and not hereafter [has no fruit hereafter; reading corrupt]. The heavenly fruit which lasts for endless ages is lost to him through his greed for the other things.
+
+There is also a statement of Bhṛgu [introductory wording uncertain]:
+
+सर्वकर्मानुष्ठानप्रयोगनियमशास्त्रानुवादाद् इदं भवति ।  
+दृष्टहानाद् दृष्टप्रयोजनानां दृष्टाभावे प्रयोगे ऽभ्युदयाय ॥
+
+This follows from the restatement of the scripture regulating the performance and application of all actions: through abandoning perceptible ends in acts with perceptible purposes, their performance without the perceptible purpose conduces to prosperity [wording damaged].
+
+Thus, just as dharma does not arise from every human act but only from an act taught by scripture, so it does not arise for every person who performs the scripture, but for the man who is free from a concealed motive [reading conjectural]. Accordingly the view that dharma arises naturally from the mere connection of the action with its object in every condition of the performer is abandoned. The following general rule is introduced because of conflict with this general rule [reading uncertain], or for the purpose of preventing the accumulation of actions that could both be performed.
+</details>
+
 <details><summary>सर्वज्ञानारायणः (मन्वर्थनिबन्धः)</summary>
 
 तत्रापि श्रुतेः प्राधान्यमाह अर्थेति । धर्मविरोधिनोरर्थकामयोः प्रबन्धेन प्रवृत्तिःसङ्गस्तद्रहितानामेव धर्मज्ञानंविधेयम् । तदीयस्यैव धर्मज्ञानस्य प्रवृत्तिपर्यन्तत्वानेषांच परमंप्रमाणं श्रुतिरेव । अतः श्रुतिरेकवाक्यतयैव स्मृतेरप्यादरणीयतेत्यर्थः ।

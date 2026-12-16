@@ -81,3 +81,8 @@ See Comparative notes for [Verses 9.122-123].
 
 एककालनिषिक्तयोर् अपि सतोः । अत्र कश्चित् "सदृशस्त्री" वचनात् पूर्वविधिम् असदृशस्त्रीविषयं मन्यते । तद् अयुक्तम्, येन विषमसमीकरणम् अन्याय्यम् । "सदृशस्त्री"ग्रहणं चात्र विध्यन्तरसंबन्धेनोच्यमानं न पूर्वविधेर् असदृशस्त्रीविषयत्वं दर्शयितुं समर्थम् । यतश् च वक्ष्यति, "एतद् विधानं विज्ञेयं विभागस्यैकयोनिषु, बह्वीषु चैकजातानां न्नास्त्रीषु नोबोधत" इति । अतश् चेद् असमञ्जसं पौनरुक्त्याद् आपद्यते ॥ ९.१२६ ॥
 </details>
+
+<details><summary>भारुचिः (En - GPT 6.2 Sol.)</summary>
+
+Even though the two were conceived at one time. Here someone, owing to the expression “women of equal status,” considers the preceding rule to concern women of unequal status. That is improper, because equalizing unequal cases is improper. And the mention of “women of equal status” here, being stated in connection with a different rule, is not capable of showing that the previous rule concerns women of unequal status. For he will say, “this procedure of division is to be understood for those of one female source; learn concerning those born of one man to many different women.” Thus inconsistency would arise from repetition.
+</details>

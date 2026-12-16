@@ -108,3 +108,8 @@ a *Vṛṣalī* for one night, he becomes pure by living on alms and repeating t
 
 चण्डालान्त्यस्त्रीगमने प्रायश्चित्तस्याविधानात्, शूद्रायाः वृषल्याः पक्षे गम्यत्वाद् अनधिकृतत्वाच् च, चण्डालान्त्यस्त्रीगमन इदं प्रायश्चित्तं द्रष्टव्यम्, अधिकृतत्वात् तस्या इति । अपरे त्व् अक्रोधां शूद्रां वृषलीम् आहुः । पाठान्तरं च कुर्वन्ति "त्रिभिर् मासैः" इति । तत् पुनर् न न्याय्यम् अनधिकृतत्वात् तस्या इत्य् अपरे ॥ ११.१७७ ॥
 </details>
+
+<details><summary>भारुचिः (En - GPT 6.2 Sol.)</summary>
+
+Because of the absence of a prescription of expiation for approaching women of those having the Caṇḍāla as the last, because in an alternative a Śūdra woman called Vṛṣalī may be approached, and because she is not the subject here, this expiation is to be regarded as for approaching women of those having the Caṇḍāla as the last, because that is the subject. Others, however, call a Śūdra woman without anger a Vṛṣalī [reading uncertain]. And they make a variant reading “in three months.” Others say that is not reasonable because she is not the subject.
+</details>

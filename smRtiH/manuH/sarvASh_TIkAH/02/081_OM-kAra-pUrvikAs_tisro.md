@@ -108,6 +108,18 @@ Sāvitrī verse,—these constitute the *Sāvitra*, whereby one becomes absolved
 अथ वा मुख्यं प्राणानयनम् (?) । मुखम् इव मुखं लुप्तोपमा । क उपमार्थः । पवित्रत्वम् उत्तमत्वं प्रधानत्वं वा । अयं चान्यो ऽधिकृत जपानुष्ठानस्य महिमा (?) ।
 </details>
 
+<details><summary>भारुचिः (En - GPT 6.2 Sol.)</summary>
+
+This too, in another manner, is subsidiary to the preceding prescription, and not [a prescription] of worship at the twilights [reading uncertain]. “The mouth of the Veda” means the entrance to the acquisition of the Veda. Accordingly he will say:
+
+एतद् विदन्तो विद्वाम्सस् त्रयीनिष्कर्षम् अन्वहम् ।  
+क्रमशः पूर्वम् अभ्यस्य पश्चाद् वेदम् अधीयते ॥ ४.१२५ ॥
+
+The learned, who know this essence of the threefold Veda, having first recited it every day in due order, afterwards study the Veda. (4.125)
+
+Or it means the foremost part [the following expression relating to the vital breath is corrupt]. It is the mouth as if it were a mouth, an implicit simile. What is the point of the comparison? Purity, superiority or predominance. The following is another statement of the greatness of the performance of recitation under consideration [reading uncertain].
+</details>
+
 <details><summary>सर्वज्ञानारायणः (मन्वर्थनिबन्धः)</summary>
 
 ब्रह्मणोवेदस्य मुखं ततस्तदारभ्य एतत्रयजपःकार्यैत्यर्थः ।

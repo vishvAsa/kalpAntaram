@@ -77,6 +77,11 @@ not touch any one in his vitals.’
 आत्मा नावमन्तव्य इत्य् अदृष्टार्थो ऽयं नियमः । आत्मावमानाच् च कदाचिद् अप्य् अयं विषभक्षणादिष्व् अप्य् आकार्येषु प्रवर्तते ।
 </details>
 
+<details><summary>भारुचिः (En - GPT 6.2 Sol.)</summary>
+
+The self should not be despised: this is a restriction having an unseen purpose. For from despising himself a man may on occasion proceed even to things that should not be done, such as taking poison.
+</details>
+
 <details><summary>सर्वज्ञानारायणः (मन्वर्थनिबन्धः)</summary>
 
 पूर्वाभिः पित्रादिक्रमागताभिः । अन्विच्छेत् प्रयत्नेनानुसंदध्यात् ।  

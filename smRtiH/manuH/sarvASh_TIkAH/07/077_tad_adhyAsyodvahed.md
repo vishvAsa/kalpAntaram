@@ -56,3 +56,8 @@ This verse is quoted in *Parāśaramādhava* (Ācāra, p. 407).
 
 राज्यतन्त्रसहायार्थं महतः कुलाद् इत्य् एतत्संबन्धेन सवर्णादीनाम् उक्तानाम् अनुवादः ॥ ७.७७ ॥
 </details>
+
+<details><summary>भारुचिः (En - GPT 6.2 Sol.)</summary>
+
+“Of a great family” is for assistance in the government of the kingdom; in this connection there is a repetition of the previously stated qualifications beginning with belonging to the same varṇa.
+</details>

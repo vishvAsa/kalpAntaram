@@ -34,6 +34,13 @@ By means of his own ‘*waking and sleeping*,’ he produces and destroys the wo
 प्रकृतार्थोपसंहारार्थः श्लोकः उत्पत्तिप्रलयाव् अस्य जगतो ऽभिधायेदानीं स्थितिकालप्रदर्शनप्रकरणार्थोपन्यासार्थम् इदं प्रस्तौति ।
 </details>
 
+<details><summary>भारुचिः (En - GPT 6.2 Sol.)</summary>
+
+**Bhāruci's commentary on 1.55–57**
+
+The verse serves to conclude the subject under consideration. Having stated the origin and dissolution of this world, he now introduces the matter in order to set forth the section demonstrating its period of subsistence.
+</details>
+
 <details><summary>सर्वज्ञानारायणः (मन्वर्थनिबन्धः)</summary>
 
 एवमिति । स्वेन जाग्रता सञ्जीवयति स्वीयेन स्वप्नेनाव्ययोऽविनाशी प्रमापयति मारयति चरमचरंच अजस्रंसर्वदा ।

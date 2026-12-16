@@ -54,6 +54,11 @@ that is why they are called the *sanctifiers of company*.’
 नन्व् अपाङ्क्त्यानां प्रतिषेधाच् छ्राद्धनियोगासम्भवे पङ्क्तिपावनोपन्यासवचनम् अनर्थकम् इत्य् एवं तर्ह्य् अभिजनाध्ययनविज्ञानवताम् अप्य् अविज्ञातदोषाणां यदृच्छया नियोगपदे ऽर्थाद् भवति । कथं पङ्क्तिपावनाभिप्रयत्नतः परीक्ष्य नियुक्ताः "पित्र्ये कर्मणि तु प्राप्ते परीक्षेत प्रयत्नतः" (म्ध् ३.१४९) इत्य् अनेन तत्रापङ्क्त्यभोजनदोषं पाठयन्ति स्वमहिम्ना, श्राद्धस्य वा वैगुण्यं च कल्पयन्ति, कुत एतत् । पङ्क्तिपावननियोगोपदेशसामर्थ्यात् । इतरथा हि तदुपदेशो ऽनर्थकः स्यात् । अथ वा वक्ष्यमाणब्राह्मणस्तुत्यर्थम् इदं पङ्क्तिपावनम् । कथम् ।
 </details>
 
+<details><summary>भारुचिः (En - GPT 6.2 Sol.)</summary>
+
+Objection: since the unqualified are forbidden and therefore cannot be appointed at a śrāddha, the introduction of persons who purify the row is meaningless. The answer is that even persons possessing good family, study and understanding may happen to be appointed while their faults remain unknown. How is the row purified? Those appointed after careful examination with the intention of obtaining a purifier of the row, as taught by पित्र्ये कर्मणि तु प्राप्ते परीक्षेत प्रयत्नतः (3.149), “When an ancestral rite is at hand, one should examine carefully,” remove, by their own greatness, the fault of feeding a person unfit for the row, or [make good] the defect in the śrāddha. How is this known? From the force of the instruction to appoint purifiers of the row; otherwise that instruction would be purposeless. Or the statement about purification of the row is intended to praise the Brāhmaṇas mentioned next. How?
+</details>
+
 <details><summary>सर्वज्ञानारायणः (मन्वर्थनिबन्धः)</summary>
 
 अपाङ्क्त्योपहता अज्ञायमानदोषाऽपाङ्क्त्योपहता द्विजोत्तमैर्ब्राह्मणैः द्विजान्यान्विनप्रमुख्यान्पङ्क्तिपावनसंज्ञान् ।

@@ -157,3 +157,8 @@ when engaged in a rite enjoined by the secred texts, one may take money from a �
 
 हीनक्रतुश् च बहुपशुः स्यात् । हीनकर्मा । अहीनक्रतुर् अपि यद्य् असोमपो भवति, ततः कुटुम्बात् तस्य तद् द्रव्यम् आहरेत् । तद् असंभवे च ॥ ११.११ ॥
 </details>
+
+<details><summary>भारुचिः (En - GPT 6.2 Sol.)</summary>
+
+And he may be one deficient in rites and having many cattle. Even if not deficient in rites, if he is not a Soma drinker, then he should take that property from his household. And when that is unavailable—
+</details>

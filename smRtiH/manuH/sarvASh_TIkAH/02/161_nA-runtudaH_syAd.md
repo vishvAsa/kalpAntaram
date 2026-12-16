@@ -98,6 +98,11 @@ disrespect towards any one.’
 अथान्यैश् च यो गर्वेण दर्पेणाचार्यं न पूजयेद् अवमानयेद् (?) वा तथाप्य् आचार्यश् चित्तसङ्क्षोभम् आत्मना अनेन प्रसङ्ख्यानेनोपायेन परिहरेत् ।
 </details>
 
+<details><summary>भारुचिः (En - GPT 6.2 Sol.)</summary>
+
+Now, if another, through pride and arrogance, does not honour the ācārya or treats him with contempt, the ācārya should nevertheless remove the agitation of his own mind by the following means of reflection.
+</details>
+
 <details><summary>सर्वज्ञानारायणः (मन्वर्थनिबन्धः)</summary>
 
 वाङ्मनसयोः शुद्धतांविवृणोति नारुन्तुदैति । अरुंतुदोदोषरूपव्रणस्य वाचा प्रकाशनेन तोदकः । परद्रोहोहिंसातत्कर्ममनसाध्यायतीति परद्रोहकर्मधीः । दोषप्रकाशकत्वाभावेपि यत् श्रुत्वा परस्योद्वेगो यथावर्ष शतान्ते अवश्यंभवतोमृत्युरित्यादितालोक्याम ऽलोकहितां तांवाचंनोदीरयेत् ।

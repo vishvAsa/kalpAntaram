@@ -55,3 +55,8 @@ See Comparative notes for [Verse 8.345].
 
 साहसिकनिन्दैषा तन्निग्रहादरार्था विज्ञेया । अन्याय्यशस्त्रग्रहणस्य वर्णस्य शस्त्रग्रहणं साहसम् । तेन यो वर्तते स साहसिकः । एवं च सति तद्दोषप्रतिषेधार्थं निमित्ततः शस्त्रग्रहणं द्विजातेर् इदं तदपवादभूतम् आरभ्यते ॥ ८.३४६ ॥
 </details>
+
+<details><summary>भारुचिः (En - GPT 6.2 Sol.)</summary>
+
+This condemnation of the perpetrator of sāhasa is to be understood as intended to instil diligence in restraining him. The taking up of a weapon by a varṇa whose taking up of weapons is improper is sāhasa. He who proceeds in that manner is a perpetrator of sāhasa. Thus, to exclude that fault, the following rule is undertaken as an exception, concerning the taking up of a weapon by a twice-born person on a particular occasion.
+</details>

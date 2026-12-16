@@ -66,6 +66,11 @@ See Comparative notes for [Verse 2.165].
 "वेदः कृत्स्नो ऽधिगन्तव्यः" (म्ध् २.१६५) इति श्रुतस्य विधेः स्तुत्यर्थवादः । प्रकरणाच् च ब्रह्मचारिणो ऽयम् उपदेशः **सदा**ग्रहणाद् द्विजातिधर्म एव विज्ञेयः । नित्यप्रायश्चित्तार्थं वा **सदा**ग्रहणम् । तथा च वाजसनेयकं ब्राह्मणम् इमम् एवार्थम् अनुवदति ।
 </details>
 
+<details><summary>भारुचिः (En - GPT 6.2 Sol.)</summary>
+
+This is a commendatory statement concerning the injunction previously heard, “वेदः कृत्स्नो ऽधिगन्तव्यः” — “The entire Veda must be acquired” (2.165). From the context, the instruction concerns the brahmacārin; from the word “always,” it should be understood also as a duty of the twice-born jāti. Alternatively, the word “always” is meant for expiation concerning obligatory duties [uncertain]. The Vājasaneyaka Brāhmaṇa accordingly restates this very meaning:
+</details>
+
 <details><summary>सर्वज्ञानारायणः (मन्वर्थनिबन्धः)</summary>
 
 सदा आश्रमान्तरेपि वेदमेव तपःस्थानेभ्यस्येद्ब्राह्मणः न तु तद्विरोधि तपोपि कुर्यात् । पुनर्विप्रस्येति पदंद्विजोत्तमपदस्योपलक्षणार्थं शङ्गानिवृत्यर्थम् ।

@@ -61,6 +61,11 @@ This verse is quoted in *Vīramitrodaya* (Āhnika, p. 538).
 न केवलं हिंसादोषकार्याभावाद् एवम् उच्यते, किं तर्हि । तदनुग्रहक्रियाकश् च । तथा च दर्शयति –
 </details>
 
+<details><summary>भारुचिः (En - GPT 6.2 Sol.)</summary>
+
+This is said not only because of the absence of the harmful consequence of injury. What then? Also because the act confers a benefit upon it. Accordingly he shows this.
+</details>
+
 <details><summary>सर्वज्ञानारायणः (मन्वर्थनिबन्धः)</summary>
 
 अत्र यज्ञार्थहनने कथंतदग्दोषोभावैत्याशंकामपनयति यज्ञार्थमिति । लोकस्य भूत्यै जन्मने आहुत्या सूर्याप्यायनवृष्टिबीजपरंपरया शुक्नोत्पत्तौ प्राण्युत्पादात् । एतेनैकपशुहिंसयाऽनेकप्राणिनिस्तारात्तादृशदोषाभावौक्तः ।

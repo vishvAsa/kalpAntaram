@@ -78,6 +78,11 @@ Heaven; therefore when going to read the Veda, one should begin with it.’
 ब्रह्मचर्योत्तरकालम् अपीति **सर्वदा**ग्रहणम् अपि विहितस्याध्यायधर्मविधानाय । ओङ्कारस्य कालविधानार्थम् इदम् आरभ्यते ।
 </details>
 
+<details><summary>भारुचिः (En - GPT 6.2 Sol.)</summary>
+
+The word “always” means even after the period of Vedic studentship. It is for teaching the duty of recitation prescribed also then. The following is introduced for prescribing the time of the utterance of Oṃ.
+</details>
+
 <details><summary>सर्वज्ञानारायणः (मन्वर्थनिबन्धः)</summary>
 
 आदावन्ते च प्रणवंकुर्यादुपाद्यान् सर्वदा ब्रह्मयज्ञादावपि पूर्वंप्राग्गृहीतं स्रवतिनश्यतिपरस्तात्गृहीष्यमाणंविशीर्यते ग्रहणकालेएव सम्यक्नगृह्यते ।

@@ -59,3 +59,8 @@ Do. (Theft: 13-14).—‘Those who give food to thieves, as well as those who su
 
 विचार्य प्रत्यक्षागमानुमानैः प्रमाणैः । येनाविज्ञानाद् अपि ह्य् एतत् सर्वं भवति ॥ ९.२७१ ॥
 </details>
+
+<details><summary>भारुचिः (En - GPT 6.2 Sol.)</summary>
+
+Having examined by the means of knowledge, perception, testimony and inference, for all this can occur even through ignorance.
+</details>

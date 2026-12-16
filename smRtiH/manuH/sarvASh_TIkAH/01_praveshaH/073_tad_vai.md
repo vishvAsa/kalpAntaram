@@ -44,6 +44,13 @@ If it be asked—what happens to the people who know this?—it is added that �
 **तद्** इति । युगसहस्रेणान्तो यस्य तत् प्राजापत्यम् अहः तद्वेदनस्य पुण्यहेतुत्वात् **पुण्यं रात्रिं** च तत् परिमाणतो ये विजानन्ति ते **अहोरात्र**ज्ञनिनः, न तु मनुष्याद्यहोरात्रवेदनेनेति । ब्रह्माहर्विज्ञानप्रशंसा तद्वेदनाप्ररोचनार्थम् ॥ १.७३ ॥
 </details>
 
+<details><summary>भारुचिः (En - GPT 6.2 Sol.)</summary>
+
+**Bhāruci's commentary on 1.64–73**
+
+There is praise of those whose purpose is knowledge; for it is understood that praise does not occur without a reason [the transcript appears to omit a negative].
+</details>
+
 <details><summary>सर्वज्ञानारायणः (मन्वर्थनिबन्धः)</summary>
 
 नन्वस्तु ब्रह्मणोदिनव्यवस्था रात्रिव्यवस्थातुकथंसूर्यगत्यादेस्तदवच्छेदकस्याभावादत आह तयतैति । ये ब्रह्मलोकनिवासिनः स्वलोकस्थोपाध्यवच्छेदेन ब्राह्ममहर्युगसहस्रपरिसमाप्तंविदुस्ते रात्रिमपि तावतीमेव तथा च तल्लोकस्थोपाधिरेवावच्छेदैत्यर्थः । पूर्वंचतुर्मुखापवर्गानन्तरकल्पभाविचतुर्मुखतासृष्टिरुक्ता ।

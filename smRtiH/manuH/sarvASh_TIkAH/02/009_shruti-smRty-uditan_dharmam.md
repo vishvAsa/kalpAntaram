@@ -74,6 +74,11 @@ and in the Smṛti,—all this should be done by the Housoholder; otherwise, he 
 <u>ग्रहम् अत्राधिकृता स्मृत्ये</u> (?) स्तुत्यर्थम् । कथम् । यथैव श्रुत्युदितधर्मम् अनुतिष्ठन् कीर्त्या युज्यते एवं स्मृत्युदितम् अपीति भूतार्थवादेन प्रकृतार्थस्तुतिप्रकरणसामर्थात् द्रष्टव्या । एवं च न श्रुतेः स्वार्थ उपदेशः । किं तर्हि । स्मृतिस्तुत्यर्थः ।
 </details>
 
+<details><summary>भारुचिः (En - GPT 6.2 Sol.)</summary>
+
+The mention here is for the praise of the Smṛti which is under consideration [the opening expression is damaged]. How? Just as he who performs the dharma declared in Śruti is endowed with fame, so too is he who performs that declared in Smṛti. This is to be understood as a statement of fact in praise of the subject under discussion, by the force of the context. Thus there is no independent instruction here concerning Śruti; the purpose is to praise Smṛti.
+</details>
+
 <details><summary>सर्वज्ञानारायणः (मन्वर्थनिबन्धः)</summary>
 
 अत्रफलमाह श्रुतीति । श्रुतिस्तत्कालोपलभ्या अनुत्तमंसुखंस्वर्गाख्यंमोक्षाख्यंच । अत्र चशीलादीनामनुक्तिरपकृष्टत्वकथनार्थम् अतएव वक्ष्यमाणस्य श्रुतिस्मृत्यमीमांस्यत्वस्य शीलादावपि प्रसङ्गंनिवारयितुं श्रुतिस्मृतिपदार्थौ व्याकर्तव्यौ ।

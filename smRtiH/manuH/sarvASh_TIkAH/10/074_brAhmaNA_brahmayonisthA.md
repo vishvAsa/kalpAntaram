@@ -88,3 +88,8 @@ teach, to sacrifice for himself, to sacrifice for others, to give gifts and to r
 
 **ब्राह्मयोनिस्था** इत्य् एतत् स्वयम् एव विवृणोति- ये स्वकर्मस्व् अवस्थिताह् न वर्णान्तरकर्मसु, **ते सम्यग् उपजीवेयुः षट् कर्माणि** । तथा च वक्ष्यति "वैश्यवृत्तिम् अनातिष्ठन्" इत्य् एवमादि । **यथाक्रमम्** इति शास्त्रविहितेन क्रमेणानुपरिपाट्या आचारोपक्रमः । तेन तथा चैतिहासिकान् प्रवरान् श्रुतिक्रमाद् अधीत इत्य् एवमादिकर्ममात्रानुष्ठाने चोपजीवनशब्दो विज्ञेयः, आजीवनकर्मसंबन्धेन वा । तानि पुनः॥ १०.७४ ॥
 </details>
+
+<details><summary>भारुचिः (En - GPT 6.2 Sol.)</summary>
+
+He himself explains “established in Brahmin origin”: those who are established in their own duties, not in the duties of another varṇa, should properly subsist by six acts. And he will say, “not taking to the livelihood of a Vaiśya,” and the like. “In their order” means in the sequence prescribed by the śāstra; the commencement of observance is in succession. Thus the word subsisting is to be understood even with regard to merely performing acts, such as studying the traditional Pravara declarations in the order of the Śruti, or through connection with acts of livelihood. And these are—
+</details>

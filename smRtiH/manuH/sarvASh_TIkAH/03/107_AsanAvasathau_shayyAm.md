@@ -82,6 +82,11 @@ warm welcome and honour him with the offering of water and seat and also with wa
 प्रकरणाद् अतिथीनाम् एव हीनोत्तमानाम् आत्मनः स्याद् अनुवृत्तिगुणानुरूपम् उच्यते भोजनातिरेकिणः ।
 </details>
 
+<details><summary>भारुचिः (En - GPT 6.2 Sol.)</summary>
+
+From the context, the matter concerns guests alone, inferior or superior in relation to oneself. These observances in addition to feeding are stated in conformity with the qualities of the persons concerned.
+</details>
+
 <details><summary>राघवानन्दः (मन्वर्थचन्द्रिका)</summary>
 
 आतिथ्यस्य फलवादमनुवदंस्तत्कर्तुन्नियमंसार्थवादमाह नेति । तन्मधुरादि । धन्यं धनाय हितं । एवमुत्तरत्र धन्यादि चतुष्टयस्य महाफलत्वेनाव्याजेनातिथ्यंकार्यमिति भावः ।

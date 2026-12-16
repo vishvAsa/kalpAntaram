@@ -66,6 +66,11 @@ one shall welcome the Ascetic and the Religious Student.’
 अन्यम् आमन्त्रितेभ्यस् तत्काल आगतम् अतिथिं **भिक्षुकं** वा तैर् **अभ्यनुज्ञात** इति युक्तम् इदं तदर्थत्वात् प्रोक्तस्य ।
 </details>
 
+<details><summary>भारुचिः (En - GPT 6.2 Sol.)</summary>
+
+This concerns a guest or mendicant other than the invited persons who arrives at that time. It is fitting that their permission is to be obtained, because what has been prepared is intended for them.
+</details>
+
 <details><summary>सर्वज्ञानारायणः (मन्वर्थनिबन्धः)</summary>
 
 ब्राह्मणं गृहिणं । भिक्षुकं यतिं व्रतिनंवा । अन्नार्थमुपस्थितम् ।

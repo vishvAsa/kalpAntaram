@@ -60,3 +60,8 @@ substance, a tank or a garden or a watering place, he should be made to remove t
 
 कार्षापणपरिमाणं व्याख्यातम् ॥ ९.२८२ ॥
 </details>
+
+<details><summary>भारुचिः (En - GPT 6.2 Sol.)</summary>
+
+The measure of a kārṣāpaṇa has been explained.
+</details>

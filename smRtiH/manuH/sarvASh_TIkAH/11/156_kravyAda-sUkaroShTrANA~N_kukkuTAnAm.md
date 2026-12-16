@@ -79,3 +79,8 @@ eaten garlic or onions, or other things having the same flavour, or the meat of 
 
 **क्रव्यादा** गृध्रादयः, **सूकरो** विड्वराहः, **खरा**दिसाहचर्याद् गम्यते । एवं कुक्क्टो ग्रामकुक्कुटो विज्ञेयः । तस्य प्रतिषेधात् पूर्वत्र, खरादिसाहचर्याद् वा । एवं च मांसभक्षणप्रतिषेधो विज्ञेयः । तत्र मूत्रपुरीषं प्रतिषिद्धम् विड्वराहश्लोके । येषाम् अपि क्रव्यादप्रभृतीनां तत्र मूत्रपुरीषम् अप्रतिषिद्धम्, तेषाम् अपीह खरादिसाहचर्यात् प्रतिषिद्धं तद् विज्ञेयम् ॥ ११.१५५ ॥
 </details>
+
+<details><summary>भारुचिः (En - GPT 6.2 Sol.)</summary>
+
+Carnivorous creatures are vultures and the like. A pig is the village pig, as understood from association with the ass and the others. Similarly a chicken is to be understood as a domestic chicken because of its prohibition previously or because of association with the ass and the others. And thus the prohibition of eating flesh is to be understood. There urine and excrement were forbidden in the verse on the village pig. Even for those, carnivorous creatures and the like, whose urine and excrement are not forbidden there, that is understood as forbidden here from association with the ass and the others.
+</details>

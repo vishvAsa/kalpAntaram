@@ -76,6 +76,11 @@ learned man, father-in-law, husband, and the mother’s sister.’
 ब्रह्मचारिप्रकरणोपदिष्टा अपि सन्त एते यावज्जीवं प्रत्येतव्याः ।
 </details>
 
+<details><summary>भारुचिः (En - GPT 6.2 Sol.)</summary>
+
+Although these are taught in the section concerning the brahmacārin, they are to be understood as applying throughout life.
+</details>
+
 <details><summary>सर्वज्ञानारायणः (मन्वर्थनिबन्धः)</summary>
 
 नोदाहरेत् परोक्षमपि प्रत्यक्षं तुतद्युक्तमपि नोदाहरेदित्यर्थः । गतिभाषिते चेष्टितंच हस्तचालनादिना नानु कुर्वीत परिहासबुद्ध्या तत्सदृशंगत्यादि न कुर्यात् ।

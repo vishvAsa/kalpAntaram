@@ -38,6 +38,11 @@ This verse is quoted in *Vīramitrodaya* (Rājanīti, p. 202).
 दृष्टानत्श्लोकाव् आदरप्रतिपत्त्यर्थौ ॥ ७.७२–७३ ॥
 </details>
 
+<details><summary>भारुचिः (En - GPT 6.2 Sol.)</summary>
+
+These two illustrative verses are for the understanding of the care to be taken.
+</details>
+
 <details><summary>मानवार्यभाष्यम्</summary>
 
 पदा०-( एवं, सम्यक्, हविः, हुत्वा ) एवं क्रमपूर्वक भले प्रकार होम करके ( सर्वदिक्षु, प्रदक्षिणं ) सब दिशाओं में प्रदक्षिणा करने के क्रम से ( सानुगेभ्यः, इन्द्रान्तकाप्पतीन्दुभ्यः ) सहचारियों सहित इन्द्र, यम, वरुण और सोम इनके लिये ( बलिं, हरेत् ) बलि नाम ग्रासों का विभाग करके,तदनन्तरः—

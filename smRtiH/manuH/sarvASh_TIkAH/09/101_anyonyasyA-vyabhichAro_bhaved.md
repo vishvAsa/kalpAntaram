@@ -59,3 +59,8 @@ This verse is quoted in *Aparārka* (p. 110), which adds that fidelity to each o
 
 अव्यभिचारो ऽन्योपगमपरित्यागः स्त्रियाः । न तु पुरुषस्य स्त्रीवद् अन्योपगमप्रतिषेधः । "तस्माद् एकस्य बह्व्यो जाया भवन्ति नैकस्या बहवः सह पतयः" इति स्रुतिः । स्त्रियास् तु पुरुषान्तरसंकल्पेनापि व्यभिचार इत्य् उतं च । एवं सति ॥ ९.१०१ ॥
 </details>
+
+<details><summary>भारुचिः (En - GPT 6.2 Sol.)</summary>
+
+Fidelity is the abandonment of intercourse with another on the part of the woman. But there is no prohibition of intercourse with another wife on the part of the man like that on the part of the woman, owing to the Śruti, तस्माद् एकस्य बह्व्यो जाया भवन्ति नैकस्या बहवः सह पतयः (therefore one man has many wives, not one woman many husbands together). And it has been stated that for the woman there is transgression even through thought of another man. Thus—
+</details>

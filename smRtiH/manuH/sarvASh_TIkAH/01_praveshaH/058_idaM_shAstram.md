@@ -64,6 +64,11 @@ Parāśara-mādhava (Ācāra—p. 106) quotes this verse in support of the view 
 अर्थतो न तु शब्दतः ।
 </details>
 
+<details><summary>भारुचिः (En - GPT 6.2 Sol.)</summary>
+
+From the indication that he made the treatise, it is understood that he made the treatise, not dharma itself. For Manu also would have knowledge of dharma from another authoritative tradition [uncertain]. Thus he explains the beginninglessness of this dharma in order to establish the excellence of the treatise, mentioning Marīci and others as examples. Having thus shown this treatise to be derived from Svayambhū, the venerable Manu says the following as a further part of the subject.
+</details>
+
 <details><summary>सर्वज्ञानारायणः (मन्वर्थनिबन्धः)</summary>
 
 इदमिति । इदंस्मार्तंधर्माधर्मोपादानहानात्मकं न ग्रन्थशास्त्रं सर्वज्ञोहिरण्यगर्भात् प्राप्यमांभृगुनामानमेव कृपयाऽध्यापयामास । पुनरहंमरीच्यादिग्दशमुनीन् बहुविशिष्टेभ्यःशिष्येभ्यः आदितःसर्वेभ्यः पूर्वम् ।

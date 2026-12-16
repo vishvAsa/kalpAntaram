@@ -87,6 +87,11 @@ Do. (2.10.10).—‘Distribution of food has been laid down for such seekers for
 तच् चैतद् (?) अत्यन्तप्रतिषेधे विरुध्येत यस्माद् इहापचमानाः पाषण्डिन एव प्रकृताः । भूतग्रहणं च सम्मानलिङ्गं तेन च विज्ञायते । वेदविद्याव्रतस्नातकेभ्यो ऽन्यत्रायं दानचोदनहव्यकव्याभ्यां चेतरथा ह्य् अनारम्भसमं प्रसज्येतोक्तत्वात् तदन्नदानस्येति । "**संविभागश् च भूतेभ्यः**" इत्य् एतच् चान्नदानव्यतिरेकेणान्यद् दिव्यदानं गम्यते । इतरथा ह्य् अनारम्भसमं प्रसज्येत । तत् पूर्वेणैव सिद्धत्वाद् इति ।
 </details>
 
+<details><summary>भारुचिः (En - GPT 6.2 Sol.)</summary>
+
+This would be contradictory on the view of an absolute prohibition, because the non-cooking persons here are the pāṣaṇḍins under discussion. The mention of beings is an indication of respect. From this it is understood that this injunction to give is outside the case of the snātakas who have completed Vedic learning and vows, and outside the offerings to gods and ancestors; otherwise, since giving food to them is already stated, the undertaking would be unnecessary. From “and a distribution to beings should be made,” giving other things in addition to food in the daytime is understood. Otherwise the undertaking would be unnecessary, because that is established by the preceding rule alone.
+</details>
+
 <details><summary>सर्वज्ञानारायणः (मन्वर्थनिबन्धः)</summary>
 
 अपचमानेभ्योब्रह्मचार्यादिभ्यः प्राण्यन्तरेभ्यः एवेत्यर्थः । षष्ठ्यर्थे चतुर्थी । अनुपरोधतःकुटुम्बोपरोधंविना ।

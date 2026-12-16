@@ -74,6 +74,15 @@ without wings, so is the Brāhmaṇa devoid of *Mantras*.’
 वेदशास्त्राध्यापनानुपवहेन (पनेनानुपदेन?) सम्बध्यते । अर्थप्राप्तानां हिंसादीनाम् अधर्माणाम् अयं प्रतिषेधः ।
 </details>
 
+<details><summary>भारुचिः (En - GPT 6.2 Sol.)</summary>
+
+[The transcript's editor notes that the following commentary may belong to 2.149, or possibly 2.145. It is retained here in the order of the supplied transcript.]
+
+From the force of the context, even the revealed passages [of a different immediate purport] are meant to praise the ācārya. The greater dignity of the ācārya than of the mother and father, on account of the exceptional benefit he confers, and the illustration, are to be understood as the emphatic praise conveyed by the account of an actual occurrence. Since both instructions have a purpose, when the sacrificial teacher, father and mother are present together, there is an option concerning the ācārya together with the father and mother in salutations and acts of respect [construction uncertain].
+
+Now, concerning the student's study, the following rule for the teacher who is well disposed is stated:
+</details>
+
 <details><summary>सर्वज्ञानारायणः (मन्वर्थनिबन्धः)</summary>
 
 षण्ढोनपुंसकं । गौरिति गवीतिच स्त्रीलिंगेपदे । अज्ञेस्थावरादौ अफलंदानं प्रत्युपकाराद्यभावात् । अनृचोअवेदः ऋक्पदंवेदोपलक्षणं अफलोदातुः फलाहेतुः ।

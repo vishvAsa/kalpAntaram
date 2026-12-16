@@ -81,6 +81,11 @@ Also see the Comparative notes for [Verse 2.6 (Sources of Knowledge of Dharma)].
 श्रुतिग्रहणम् अत्राधिकृतायाः स्मृतेः (?) विरोधे सति विकल्पप्रसिद्ध्यर्था । न स्वार्थम्, अप्रकरणात् । अत्र रूपो (?) दाहरणस्यार्थं श्लोको भवति ।
 </details>
 
+<details><summary>भारुचिः (En - GPT 6.2 Sol.)</summary>
+
+Śruti is mentioned here for the purpose of establishing an option when there is conflict in Smṛti, which is the subject under consideration; not for its own independent sake, because that is not the context. The next verse serves as an illustration.
+</details>
+
 <details><summary>सर्वज्ञानारायणः (मन्वर्थनिबन्धः)</summary>
 
 श्रुतिद्वैधमिति । द्वैधंविरुद्धार्थद्वयदर्शकत्वं तस्मिन्व्व्यवस्था उभौ धर्मौ तत्तच्छाखीयपरतया विकल्पेनवा । सम्यगित्स्यव्ययम् । समीचीनौ मनीषिभिरुक्तौ यतैत्यर्थः ।

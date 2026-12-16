@@ -41,3 +41,8 @@ maintenance, ‘*out of their,family*’;—that is, he should be looked after l
 
 सत्याम् अपि धर्मार्थायां विप्रसेवायां प्रकल्प्या तस्य तैर् वृत्तिः । अर्थाच् चैतद् आपद्यते वृत्तितो ऽप्य् आश्रितस्य, किं पुनर् अवृत्तेः शूद्रस्य । पुत्रवच् चास्य शुश्रूषा न वृत्तिपरिक्रयेण, येनासौ धर्मोपनतः । एवंविधस्यापि च शूद्रस्य ॥ १०.१२४ ॥
 </details>
+
+<details><summary>भारुचिः (En - GPT 6.2 Sol.)</summary>
+
+Even when his service to Brahmins is for dharma, his livelihood should be arranged by them. And this follows by implication for one resorting to them also for livelihood, how much more for a Śūdra having no livelihood. His service is like that of a son, not purchased by providing a livelihood, since he has come for dharma. And even to a Śūdra of such a kind—
+</details>

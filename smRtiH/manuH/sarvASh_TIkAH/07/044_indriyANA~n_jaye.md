@@ -64,6 +64,11 @@ injustice, having subdued his mind already powerless through the subjugation of 
 श्रोत्रादीनां शब्दादिषु यथाशास्त्रं प्रवृत्तिर् इन्द्रियजयः । स च वर्णधर्मेषूक्तो [मुख्यो विनय इति पुनर् इहोपदिष्टः] ॥ ७.४४ ॥
 </details>
 
+<details><summary>भारुचिः (En - GPT 6.2 Sol.)</summary>
+
+The activity of the senses beginning with hearing, with regard to their objects beginning with sound, in accordance with the treatise, is conquest of the senses. And that has been stated in the duties of varṇa; it is again taught here as the principal discipline [the last clause is supplied in brackets in the source].
+</details>
+
 <details><summary>मानवार्यभाष्यम्</summary>
 
 पदा०-(जामयः) स्त्रियां (अप्रतिपूजिताः) तिरस्कृत हुईं दुःखी होकर (यानि, गेहानि) जिन घरों को (शपन्ति)

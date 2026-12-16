@@ -73,3 +73,8 @@ See Comparative notes for [Verse 9.294].
 
 अस्योपदेशप्रयोजनं **स्वाम्य्**आदीनां **पूर्वस्मिन् पूर्वस्मिन् व्यसनं गुरुतरं** राज्यतन्त्रविनाशकरणं परिज्ञाय परिहरेन् **नृप** इति ॥ ९.२९४–९५ ॥
 </details>
+
+<details><summary>भारुचिः (En - GPT 6.2 Sol.)</summary>
+
+The purpose of this instruction is that the king, having ascertained that a calamity in each preceding one of the sovereign and the rest is more serious and causes destruction of the administration of the kingdom, should avert it.
+</details>

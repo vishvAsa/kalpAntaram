@@ -69,6 +69,11 @@ See Comparative notes for [Verse 5.152].
 अयं पूर्वविधिस्तुत्यर्थवादः । तथा च –
 </details>
 
+<details><summary>भारुचिः (En - GPT 6.2 Sol.)</summary>
+
+This is an explanatory statement praising the earlier injunction. Accordingly:
+</details>
+
 <details><summary>सर्वज्ञानारायणः (मन्वर्थनिबन्धः)</summary>
 
 पृथक् भर्त्रा विना । न यज्ञः तथा व्रतं चान्द्रायणादि । उपोषणं देवताप्रीत्यर्थमुपवासः । पृथक् स्वातन्त्र्येण पत्यौ जीवति नास्ति । येन कर्मणा पतिंशुश्रूषते सेवते तेन कर्मणा ।

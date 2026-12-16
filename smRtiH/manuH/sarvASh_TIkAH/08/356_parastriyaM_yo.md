@@ -81,3 +81,8 @@ confluence of two rivers, at a bathing place, in a garden, or in a park,—this 
 
 तीर्थादिषु विजनेषु कारणाद् अप्य् अभिभाषमाणः **संग्रहणम् आप्नुयाद्** अनाक्षारितो ऽपि पूर्वम् ॥ ८.३५५ ॥
 </details>
+
+<details><summary>भारुचिः (En - GPT 6.2 Sol.)</summary>
+
+One who converses with her even for a reason in secluded places such as a bathing place incurs misconduct with women, even if not previously accused.
+</details>

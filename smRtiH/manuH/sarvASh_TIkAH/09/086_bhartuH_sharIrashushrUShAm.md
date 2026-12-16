@@ -59,3 +59,8 @@ See Comparative notes for [Verse 9.85].
 
 अग्निशरणोपलेपनादि**धर्मकार्यं** यत् स्त्रिया कर्तव्यं तद् गृह्यते । पुरुषस्यापि धर्मकार्यप्रवृत्तस्यैवोपस्पर्शनदानादिलक्षणा **शरीरशुश्रूषा** धर्मकार्यसाहचर्याद् गृह्यते । न तु पादनिर्णेजनादिस्वरूपा, धर्मकार्येणासरूपत्वात् ॥ ९.८६ ॥
 </details>
+
+<details><summary>भारुचिः (En - GPT 6.2 Sol.)</summary>
+
+Religious work which is to be done by the wife, such as plastering the fire-house, is meant. And the personal attendance on the man, only when engaged in religious work, characterized by giving water for touching and the like, is meant because of the association with religious work, not such as washing the feet, because of dissimilarity with religious work.
+</details>

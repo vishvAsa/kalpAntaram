@@ -121,6 +121,11 @@ defects, or asks for her hand, he shall not obtain her, even though she may have
 प्रतिगृ]हीतापि सत्य् एव निमित्ते त्याजा (?) नान्यत्र "निष्क्रयविसर्गाभ्याम्" इति वचनात् । अतो ऽस्याः त्यागनिमित्तैर् विना यथाकामं न त्यागो ऽस्ति, यथोच्छिष्टद्रव्याणाम् ॥ ९.७२ ॥
 </details>
 
+<details><summary>भारुचिः (En - GPT 6.2 Sol.)</summary>
+
+Even if accepted, she may be abandoned only when there is such a cause, not otherwise, owing to the statement concerning sale and abandonment. Thus, in the absence of the causes of abandonment, she cannot be abandoned at will, like the remnants of articles. [Last comparison somewhat uncertain.]
+</details>
+
 <details><summary>मानवार्यभाष्यम्</summary>
 
 पदा०-( विद्वांसः, क्षान्त्या ) विद्वान् क्षमा से (अकार्य-  

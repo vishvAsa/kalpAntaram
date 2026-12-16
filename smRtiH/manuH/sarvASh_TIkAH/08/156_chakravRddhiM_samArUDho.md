@@ -87,3 +87,8 @@ dealers on the seas, 20 per cent.; or men may pay to all castes whatever interes
 
 उत्तमर्णो ऽधर्मर्णाद् देशकालातिक्रमेण स्वदोषाद् एव । इदानीं कारिता विऋद्धिविषयो ऽयम् अपर उच्यते ॥ ८.१५५ ॥
 </details>
+
+<details><summary>भारुचिः (En - GPT 6.2 Sol.)</summary>
+
+The creditor does not receive it from the debtor, on account of his own fault through transgression of place and time. Now the following other matter pertaining to agreed interest is stated.
+</details>

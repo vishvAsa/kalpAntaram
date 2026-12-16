@@ -77,6 +77,11 @@ shall honour Gods, Pitṛs, Sages, Guests and other strangers who come to him.�
 पञ्चयज्ञार्थवादार्थम् (?) इदं श्लोकद्वयम् । **सूना**वचनं च स्तुत्यर्थम् । गार्हस्थ्यकर्मणां स्तुत्य एतत् । तुरीयं न पुनर् **निष्कृतिर्** एव यथा तथा श्रुतेर् इति सामर्थ्यात् कर्मोपदेशपरम् इदं नित्यत्वाच् च न **निष्कृत्यर्थः** । **पञ्च महायज्ञास्** तेषां स्वरूपनिर्देशः ।
 </details>
 
+<details><summary>भारुचिः (En - GPT 6.2 Sol.)</summary>
+
+These two verses are explanatory statements concerning the five sacrifices. The description as places of slaughter is for commendation [of the sacrifices]. This is for praise of the acts of the householder. They are not, however, merely expiation as the words might appear to say. From the force of the context the passage is intended to prescribe the acts, and because they are obligatory it is not solely for the sake of expiation. There are five great sacrifices; the specification of their nature follows:
+</details>
+
 <details><summary>सर्वज्ञानारायणः (मन्वर्थनिबन्धः)</summary>
 
 ( २ ) सर्वज्ञांनारायणः । क्रमेण चुल्ल्यादिसूनानामध्यापनादीनि निष्कृत्यर्थानि ।

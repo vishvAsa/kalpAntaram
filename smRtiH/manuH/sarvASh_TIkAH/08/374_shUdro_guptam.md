@@ -116,3 +116,8 @@ Brāhmaṇa woman, the King shall put him to death on a heated iron-bed, burning
 
 **एकाङ्गं** च प्रधानम् अत्र यद् अपराधसाधनं तत् प्रगृह्यते । तेनास्य हानिः कर्तव्या । गुप्ते तूभयेन हीयते । सत्य् अपि चाविशेषवचने वर्णानाम् औत्तमाधर्यवद् दण्डो ऽपि तथा स्यात्, यथान्यत्र । विषमसमीकरणं तु दण्डसामान्याद् अन्याय्यं स्यात् ॥ ३.३७३ ॥
 </details>
+
+<details><summary>भारुचिः (En - GPT 6.2 Sol.)</summary>
+
+Here the principal limb which is the instrument of the offence is understood by “one limb.” He should be deprived of that. In the case of a guarded woman he is deprived of both. Although the varṇas are stated without distinction, the punishment should also vary according to their relative superiority and inferiority, as elsewhere. Equating unequal cases would be improper on account of equality of punishment.
+</details>

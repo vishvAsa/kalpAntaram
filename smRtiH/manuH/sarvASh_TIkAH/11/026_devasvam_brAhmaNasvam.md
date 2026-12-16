@@ -67,6 +67,11 @@ This verse is quoted in *Hemādri* (Śrāddha p. 1035).
 देवतार्थं यत् प्रकल्प्य स्थाप्यते तद् **देवस्वम्** । प्रकरणसामर्थ्याद् यज्ञार्थं भिक्षितम् । नान्यत् । **ब्राह्मणस्वम्** अप्य् एवम् एव विज्ञेयम्, यद् ब्राह्मणभोजनाथं प्रतिगृहीतं श्राद्धादिषु । समानवादार्थं च देवस्वेनास्य ग्रहणम् । एवं च सति यद् इदं (?) लोके प्रसिद्धं देवस्वं तन् नेहाभिधीयते, प्रकरणविरोधात् । देवतानां च ममता नास्त्य् अनधिकारात् । शास्त्रदृष्टं च यद् देवस्वं तत्संप्रदानकाल एवोद्देशसामर्थ्याद् देवस्वम् इति शक्यते वक्तुम् । क्षणिकश् चासौ देवतोपभोगकालः, निवृत्ते च तस्मिन् देवतोपभोगे देवस्वं तद् इत्य् अशक्यं व्यपदेष्टुम् । एवं च सति यज्ञार्थं भिक्षितं सर्वं यज्ञ एवोपयोज्यम् । न किंचिद् आत्मोपभोगाय स्थापनीयम् । यस् तु मोहान् न सर्वम् उपयुङ्क्ते, तस्य नियमव्यतिक्रमे ऽयं निन्दार्थवादः । दृष्टान्तार्थं वा प्रसिद्धस्य ब्राह्मण[स्व]स्य ग्रहणम् ॥ ११.२५ ॥
 </details>
 
+<details><summary>भारुचिः (En - GPT 6.2 Sol.)</summary>
+
+What is set apart and deposited for the sake of a deity is the deity's property. By force of the context it is what has been begged for the sake of sacrifice, not something else. The property of Brahmins too is to be understood in the same manner, what has been accepted for feeding Brahmins in śrāddha and the like. And its mention along with the deity's property is for speaking of them alike. Thus what is well known in the world as the property of the gods is not spoken of here, owing to contradiction with the context. And the deities have no sense of ownership, since they have no eligibility. And what the śāstra recognizes as the property of a deity can be spoken of as the deity's property only at the very time of offering it to that deity, owing to the force of the designation. And that time of enjoyment by the deity is momentary; when that enjoyment by the deity has ceased, it cannot be designated as the deity's property. Thus everything begged for the sake of sacrifice should be employed in sacrifice alone. Nothing should be set aside for one's own enjoyment. But for one who through delusion does not employ everything, this is explanatory censure of his transgression of the restriction. Or the mention of the well-known property of a Brahmin is for an illustration.
+</details>
+
 <details><summary>मानवार्यभाष्यम्</summary>
 
 पदा०-(सत्यवादिनं) सत्यवादी (प्राज्ञं, समीक्ष्यकारिणं)

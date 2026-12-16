@@ -98,6 +98,11 @@ Medhātithi himself offers a second explanation.
 भूतसूक्ष्मपरिवेष्टितं लिङ्गं तद् **आविशति भूतानि महान्ति** स्थूलानि **सह कर्मभिः** सह कर्मेन्द्रियैः स्मृतिसङ्ग्रह वक्ति (?) भु(म)हावकाशदा[ने]नैव स्वधर्मैर् **मनश् चावयवैः सूक्ष्मैर्** मनसः सङ्कल्पाभि (?) मनो ऽध्यवसायैर् अवयवाः शुभाशुभसङ्कल्पा वा अनन्ताः **सर्वभूतकृच्** च मनो येन तच् छुभाशुभसङ्कल्पप्रभवं कर्म सर्वजगद्बीजम् ।
 </details>
 
+<details><summary>भारुचिः (En - GPT 6.2 Sol.)</summary>
+
+The great, gross elements enter the subtle body (liṅga) enveloped by the subtle elements, together with the karmas, that is, with the organs of action. [The words concerning a Smṛti collection and the giving of space are uncertain.] They enter by their own characteristics, including the provision of space. “And the mind with its subtle components”: the components of the mind are its determinations or resolves, or its good and evil intentions, which are innumerable. The mind is also the maker of all beings, since karma arising from its good and evil resolves is the seed of the entire world.
+</details>
+
 <details><summary>सर्वज्ञानारायणः (मन्वर्थनिबन्धः)</summary>
 
 तदाविशन्तीति । तदिति लिङ्गशरीरं महान्ति भूतानि स्थूलदेहारम्भकाण्याविशन्ति सहकर्मभिर्धर्मैरधर्मैश्च धर्माधर्मौ चापि तत्रैव सूक्ष्मलया स्थितौकार्योत्पादार्थमभिव्यक्तौ तदाश्रयतैत्यर्थः । मनश्च अव्ययाभिव्यक्तिं प्राप्तम् । अवयवैरिवावयवैर्ज्ञानेच्छाद्वेषप्रयत्नधर्माधर्मभावनासंस्कारैः सूक्ष्मैर्दुर्विषेकभेदैः सहितंसर्वभूतकृत्सर्वप्राण्युपादानीभूतशरीरमव्ययं प्रलयेप्यात्यन्तिकनाशशून्यमाश्रयन्ते ।

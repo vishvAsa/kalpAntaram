@@ -61,6 +61,11 @@ It is in view of this fact that the author has added the qualifying term ‘*as 
 कृतयुगादिस्वभावः इदानीं निर्दिश्यते प्रकरणप्राप्तः ।
 </details>
 
+<details><summary>भारुचिः (En - GPT 6.2 Sol.)</summary>
+
+The nature of the Kṛta age and the others, now called for by the context, is stated.
+</details>
+
 <details><summary>सर्वज्ञानारायणः (मन्वर्थनिबन्धः)</summary>
 
 मन्वन्तराणीति । असङ्ख्यान्येकस्मिन्ब्रह्मायुषि क्रीडन्निवेति किमर्थं करोतीतिप्रयोजनप्रश्नेनिरासार्थम् ।

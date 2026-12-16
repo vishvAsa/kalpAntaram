@@ -52,6 +52,11 @@ This verse is quoted in *Madanapārijāta* (p. 14);—and in *Aparārka* (p. 224
 उपर्य् एव स्वविषयोपभोगार्थं द्रव्यादानं प्रतिग्रहादिभिर् आत्मवशम् इन्द्रियसंयमः (?) सन्तोषपरतया सो ऽयम् अपरेण प्रकारेणेन्द्रियसंयम उक्तो ऽपि पुनः श्लोकद्वयेनानूद्यते । अधिकृताचारानुष्ठानसुतिसम्बन्धेनाचारबहुत्वे ऽपि सति –
 </details>
 
+<details><summary>भारुचिः (En - GPT 6.2 Sol.)</summary>
+
+The taking of objects for the enjoyment of one's sense-objects by means of accepting gifts and the like has been dealt with above; dependence on oneself is restraint of the senses through contentment. Thus this restraint of the senses, although stated, is reiterated in two verses in another manner. In connection with the commendation of the conduct prescribed for the eligible man, even when conduct is manifold:
+</details>
+
 <details><summary>सर्वज्ञानारायणः (मन्वर्थनिबन्धः)</summary>
 
 लक्षणंकारणम् ।

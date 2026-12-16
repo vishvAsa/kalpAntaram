@@ -62,3 +62,8 @@ of conquest, in accordance with his own capacity; with those equal, or superior,
 
 दुर्गाश्रितस्याप्रतियुध्यत उपरोधविधिस् त्रिभिः शोकैः ॥ ७.१९५–९७ ॥
 </details>
+
+<details><summary>भारुचिः (En - GPT 6.2 Sol.)</summary>
+
+In three verses is prescribed the siege of one who has taken refuge in a fort and does not fight back.
+</details>

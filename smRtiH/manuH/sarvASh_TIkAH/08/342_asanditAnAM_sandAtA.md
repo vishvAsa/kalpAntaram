@@ -104,3 +104,8 @@ above.]
 
 अश्वरथग्रहणं च वाहनसामान्याद् उष्ट्रादिप्रदर्शनार्थम् इदं द्रष्टव्यम् ॥ ८.३४१ ॥
 </details>
+
+<details><summary>भारुचिः (En - GPT 6.2 Sol.)</summary>
+
+The mention of horse and chariot should be understood as illustrative of camels and the like, because of their common character as conveyances.
+</details>

@@ -70,3 +70,8 @@ sentiments by conjecture and by external gestures, accurate of memory, polite an
 
 अयम् अधिपतीन् सदा परिक्रामेत् परिरक्षणाय, तेषां च वृत्तं राज[चरैः] कापटिकादिभ्या आगमयेत् ॥ ७.१२२ ॥
 </details>
+
+<details><summary>भारुचिः (En - GPT 6.2 Sol.)</summary>
+
+He should always go about among these heads for protection and ascertain their conduct from the royal observers, those in disguise and the like.
+</details>

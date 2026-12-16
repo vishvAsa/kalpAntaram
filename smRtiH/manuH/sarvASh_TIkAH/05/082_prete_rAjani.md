@@ -92,6 +92,11 @@ of the death of the king in whose realm one lives.’
 यस्य राज्ञो विषये वासीत स्थितः ज्योतिर् आशौचम् । रात्रौ तु तन् न कार्यम् । अश्रोत्रिये त्व् अनूचाने (?) कृत्स्नम् अहः । श्रोत्रिये तु त्रिरात्रम् उक्तम् । <u>केचित्</u> तु राजविशेषणं एतत् कल्पयन्ति । तत् पुनर् विचर्यम् । गुरौ च पूज्ये अयं चापरो ऽसपिण्डानाम् एकाहकल्पः ।
 </details>
 
+<details><summary>भारुचिः (En - GPT 6.2 Sol.)</summary>
+
+One resides or is situated in the territory of that king. The impurity lasts for the period of light; at night it is not to be observed. For one not a Śrotriya, or for an anūcāna [the construction is uncertain], a whole day; for a Śrotriya, three nights were stated. Some construe this as a qualification of the king; that must be considered. And for a guru, one worthy of honor. This is another one-day alternative in the case of non-sapiṇḍas.
+</details>
+
 <details><summary>सर्वज्ञानारायणः (मन्वर्थनिबन्धः)</summary>
 
 राजन्ये क्षत्रिये स्वनिवासदेशाधिपतौ मृते सज्योतिः सूर्यनक्षत्रयोरन्यतरेण येनोप-

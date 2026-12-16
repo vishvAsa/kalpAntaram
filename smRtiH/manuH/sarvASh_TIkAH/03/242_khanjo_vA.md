@@ -57,6 +57,11 @@ not look at the Śrāddha.’
 **खञ्जादयः** शूद्रा वेदितव्याः शास्त्रारम्भसामर्थ्यात् । प्रेष्याश् चाप्रेष्याश् च ।
 </details>
 
+<details><summary>भारुचिः (En - GPT 6.2 Sol.)</summary>
+
+The lame and the others are to be understood as Śūdras, from the force of the introduction of this rule; both servants and those who are not servants are included.
+</details>
+
 <details><summary>सर्वज्ञानारायणः (मन्वर्थनिबन्धः)</summary>
 
 पूर्वश्लोके च श्ववराहकुकुटानांदृष्टिपातादिभिरपिदूषकत्वमुक्तं प्रेष्योपि श्राद्धार्थप्रेषणकार्यपि । हीनातिरिक्तगात्रश्चक्षुःपादाभ्यामन्यत्रापि ।

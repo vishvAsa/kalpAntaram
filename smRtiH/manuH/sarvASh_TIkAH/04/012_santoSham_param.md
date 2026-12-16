@@ -53,6 +53,11 @@ This verse is quoted in *Aparārka* (p. 170), which remarks that in connection w
 निरतिशयादृष्टसुखार्थी दृष्टशमसुखार्थी चैवं संयतो भवेत् यथावोचाम । यस्माद् इह लोके दृष्टं "**सन्तोषमूलं हि सुखं दुःखमूलं विपर्ययः**" इति । दृष्टाच् च दृष्टम् अपि अनुमेयम् एवं च न सुखार्थम् असत्प्रतिग्रहेष्टे प्रसज्येत सत्प्रतिग्रहादिषु यावतातिरेकेण ।
 </details>
 
+<details><summary>भारुचिः (En - GPT 6.2 Sol.)</summary>
+
+One who desires unsurpassed, unseen happiness and the visible happiness of tranquility should be restrained in the manner we have stated. For in this world it is observed that contentment is the root of happiness and the contrary is the root of suffering. From the visible also the unseen [read adṛṣṭam] can be inferred. Thus, for the sake of happiness he should not become attached to accepting improper gifts, nor excessively to receiving proper gifts and the like.
+</details>
+
 <details><summary>सर्वज्ञानारायणः (मन्वर्थनिबन्धः)</summary>
 
 संयतोऽसद्वृत्तिनिवृत्तः । सुखं संतोषोमूलंयस्य सतथा दुःखस्यमूलं विपर्ययोऽसंतोषः । शिलोञ्छादावसंतुष्टस्य तद्वृत्तित्यागसंभवादत्र वृत्तिनियमनिर्वाहहेतुः संतोषः कार्यतया दर्शितः ।

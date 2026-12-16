@@ -54,3 +54,8 @@ seq*.\]]
 
 उपदेशसामर्थ्याच् छ्रौतं स्मार्तं च । कः पुनर् असौ । स्वजातिजो ऽनन्तरजश् च शूद्रवर्जम् । पारशवादिस् त्व् अनुलोमो ऽपि स्मार्तम् एव पाकयज्ञादिकं, न श्रौतं "मातृदोषविगर्हणाद्" इत्य् उक्तम् । प्रतिलोमाः पुनर् आयोगवादयः पुरुषधर्मैर् अप्य् अहिंसादिभिर् अधिरियन्ते, ब्राह्मणादित्राने च देहत्यागेन । एवं च सत्य् एकान्तपरिग्रहेण सर्वत्र यत्,
 </details>
+
+<details><summary>भारुचिः (En - GPT 6.2 Sol.)</summary>
+
+[After the first line:] Thus the worldly illustration. [After the second:] By the force of the teaching, both Vedic and Smṛti consecrations. Who then is this? One born in his own jāti or in the following jāti, excluding a Śūdra woman. But the Pāraśava and the others, although born in proper order, are eligible only for Smṛti rites such as domestic sacrifices, not Vedic rites; it was said “because of censure on account of the mother's defect.” But those born in reverse order, the Āyogava and others, are entitled even to personal duties such as non-injury and to giving up their body in protecting Brahmins and others. Thus, that which [is held] in every case through an absolute assumption—
+</details>

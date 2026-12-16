@@ -74,6 +74,11 @@ whatever circumstances, of that he obtains the reward under the same circumstanc
 **मनोवाग्देह**कारणं च संकल्पोक्तिक्रियारूपं कर्मद्विप्रकारं कुशलाकुशलतया भिन्नानां गतीनां निमित्तम् । एवं च सति **शुभ**ग्रहणाद् अत्र धर्मनिर्देशो ऽपि प्रायश्चित्तप्रकरणशेष एव प्रणाडिकया विज्ञेयः ॥ १२.३ ॥
 </details>
 
+<details><summary>भारुचिः (En - GPT 6.2 Sol.)</summary>
+
+Action having mind, speech and body as its cause, in the form of intention, utterance and physical activity, is of two kinds and is the cause of courses of existence differentiated according to good and evil. Thus, from the mention of good here, the declaration of merit too is to be understood indirectly as subsidiary to the section on expiation.
+</details>
+
 <details><summary>मानवार्यभाष्यम्</summary>
 
 पदा०-(अष्टादशसु, मार्गेषु) आगे कहे हुए अठारह प्रकार के व्यवहारों में (पृथक्, पृथक्, निबद्धानि) पृथक् २ बन्धे हुए कार्यों को राजा (देशदृष्टैः, चैव, शास्त्रदृष्टैः) देशव्यवहार तथा शास्त्र द्वारा जाने हुए (हेतुभिः) हेतुओं से (प्रसहं) प्रतिदिन विचारे ॥  

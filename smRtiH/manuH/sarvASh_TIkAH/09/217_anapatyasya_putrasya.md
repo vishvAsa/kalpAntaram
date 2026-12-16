@@ -71,3 +71,8 @@ his property goes to his brother; in the absence of the brother, his mother and 
 
 जीवत्यां मातरि पितामह्यां च न सोदरा ईशन्ते ऽनपत्यस्य स्वधनस्य, नापि तत्पितासोदर्या वा भ्रातरः ॥ ९.२१७ ॥
 </details>
+
+<details><summary>भारुचिः (En - GPT 6.2 Sol.)</summary>
+
+When the mother or paternal grandmother is living, the uterine brothers are not masters of the own property of one without offspring, nor is his father or are his brothers of another mother.
+</details>

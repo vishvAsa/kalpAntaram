@@ -61,6 +61,11 @@ Evening one, seated; the former while stars are visible, the latter before the s
 प्रकरणान् नियमगौरवार्थ एवायं सन्ध्योपासनस्य पुनर् उपदेशः उपसंहारो वायं प्रकरणान्ते स्तुतिरूपः सन्ध्य्पासननियमस्यानुष्ठानादरार्थः । बहिर्ग्रामदेशगणविधिसम्बन्धेन वा इदम् अस्य पुनर् अभिधानम् आश्रमब्रह्मचर्यार्थम् । तथा चोक्तम् अत्र- "**शुचौ देशे जपञ् जप्यम् उपासीत यथाविधि**" इति । वेदग्रहणं ब्रह्मचारिण एव वा वयोविभागेन सामथ्यपिक्षया (सामर्थ्यापेक्षया?) तपोविशेषार्थं सन्ध्योपासनोपदेशः ।
 </details>
 
+<details><summary>भारुचिः (En - GPT 6.2 Sol.)</summary>
+
+From the context this repeated instruction in twilight worship is merely to indicate the gravity of the observance. Or it is a conclusion in the form of praise at the end of the section, intended to produce care in carrying out the rule of twilight worship. Or the repetition refers to the injunction of the qualifying place outside the village, in relation to the brahmacarya āśrama. Accordingly it has been said here, “In a clean place, reciting what is to be recited, he should worship according to rule.” Alternatively, with regard to acquisition of the Veda, the instruction in twilight worship is given for the brahmacārin himself as a particular austerity, with reference to his different ages and capacity.
+</details>
+
 <details><summary>सर्वज्ञानारायणः (मन्वर्थनिबन्धः)</summary>
 
 प्रयत: शुचिः सन्ध्येउपासीत सेवेत । प्रयतत्वंशुचिदेशवित्त्व्यर्थ विहितसन्ध्योपासना नुवादः ।

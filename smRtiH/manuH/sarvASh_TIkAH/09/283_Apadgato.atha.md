@@ -68,3 +68,8 @@ See Comparative notes for [Verse 9.282](http://www.wisdomlib.org/hinduism/book/m
 
 **आप्**[**अद्गत** इति सहोप]देशाद् अत्यन्त**वृद्धो**, **गर्भिणी**, **बालो** वेदितव्यः ॥ ९.२८३ ॥
 </details>
+
+<details><summary>भारुचिः (En - GPT 6.2 Sol.)</summary>
+
+Because of the mention together with a person in distress, one extremely aged, a pregnant woman and a child are to be understood.
+</details>

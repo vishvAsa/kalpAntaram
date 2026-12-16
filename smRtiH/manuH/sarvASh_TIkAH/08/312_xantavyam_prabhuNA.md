@@ -74,3 +74,8 @@ assemblage of persons learned in the Vedas.’
 
 अर्थवाद]म् आह, उपदिष्टार्थानुष्ठानप्ररोचनार्थम् ॥ ८.३११ ॥
 </details>
+
+<details><summary>भारुचिः (En - GPT 6.2 Sol.)</summary>
+
+He states an explanatory praise to encourage the performance of what has been instructed.
+</details>

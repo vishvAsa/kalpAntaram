@@ -86,6 +86,11 @@ See Comparative notes for [Verse 2.206].
 किमर्थं पुनर् इदम् असम्बन्धेषु **श्रेयःसु गुरुवद् वृत्तिना** प्राप्तो ऽपि शास्त्राभावाद् इष्यते चान्यस्यापीत्य् आरम्भः । श्रेयोनिमित्तानि चाध्ययनाभिजनसंस्कारविज्ञानाचारकर्माणि ।
 </details>
 
+<details><summary>भारुचिः (En - GPT 6.2 Sol.)</summary>
+
+Why is this again stated concerning superiors who have no relationship to him? Conduct as toward a teacher is not already established in the absence of a rule [the source construction is uncertain], but it is desired that it should apply to others as well; hence the undertaking. The grounds of superiority are learning, family descent, consecrations, knowledge, conduct and works.
+</details>
+
 <details><summary>सर्वज्ञानारायणः (मन्वर्थनिबन्धः)</summary>
 
 अतिशयविद्यादिप्रकर्षवत्स्वगुरुष्वपि गुरुवद्वृत्तिम्भिवावनादि गुरुपुत्रेषु ज्येष्ठेषु आर्येषु अपापेषु । आरात्पापेभ्योगता आर्याः । एतच्च सवर्णाधिकवर्णेष्वेव । गुरोः स्वेषुजातिषु बन्धुषु चैवंवृत्तिः । सयोनिषु चैवंवृत्तिः ।

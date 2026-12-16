@@ -51,3 +51,8 @@ See Comparative notes for [Verse 7.110].
 
 राष्ट्रं हि तस्य शरीरम् इति । यतश् चैतद् एवम् अतस् तद्दोषपर्युदासाय ॥ ७.११२ ॥
 </details>
+
+<details><summary>भारुचिः (En - GPT 6.2 Sol.)</summary>
+
+For the territory is his body. And because it is so, for the avoidance of that fault:
+</details>

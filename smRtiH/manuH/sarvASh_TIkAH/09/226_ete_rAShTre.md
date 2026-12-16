@@ -45,3 +45,8 @@ See Comparative notes for [Verse 9.225].
 
 यस्माद् एते राजधान्याम् अवस्थिताः महतो ऽनर्थाय राज्ञः । अतश् चैषां राष्ट्राद् अपि निर्वासनम् उच्यते ॥ ९.२२६ ॥
 </details>
+
+<details><summary>भारुचिः (En - GPT 6.2 Sol.)</summary>
+
+Since these, when staying in the royal city, are a cause of great harm to the king, their banishment also from the kingdom is stated.
+</details>

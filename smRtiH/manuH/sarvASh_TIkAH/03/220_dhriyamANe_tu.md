@@ -115,6 +115,17 @@ he shall offer it to those whom his father offers it.’
 परतश् च द्वाभ्याम् एव प्रेताभ्यां दद्यात् । तथा च जातूकर्णिः- "न जीवन्तम् अतिददातीति श्रुतेः" इत्य् आह । "चतुर्थं पिण्डो न गच्छति" इति । एवं च सत्यां पितृप्रीतौ कर्तव्यतायां को जीवति पितरि भवेद् यतः । साक्षाद् एवासौ आशयितव्यः । अपरः पक्षो जीवत्पितृकस्य होमान्तं कर्मनाग्रम्भो (?) वा कर्मणः ।
 </details>
 
+<details><summary>भारुचिः (En - GPT 6.2 Sol.)</summary>
+
+Although the injunction to give is expressed without distinction, because of the indication established by usage, when the sacrificer's father lives, the offering is appropriately made to the three deceased ancestors above the father. Thus an occasion [the text reads 'higher world'; the reading is uncertain] will have been provided for the obligatory rite. And the relationship of sharing the same balls up to the seventh generation becomes meaningful. Otherwise, even if the ball does not reach the fourth, the rule concerning impurity alone would have the character of a conventional rule. Yet here the ball is not to be given to a fourth above the father. Thus he will say, त्रयाणाम् उदकं कार्यं त्रिषु पिण्डः प्रवर्तते (9.186), “Water is to be offered to three; the ball extends to three.” Another treatise accordingly says: पितापुत्रौ चेदानीं साग्नी स्यायाम् । येभ्य एव पिता दद्यात् तेभ्यः पुत्रो ददाति हि, “If father and son both possess the fires, to those very persons to whom the father gives, the son gives.”
+
+विप्रवद् वापि तं श्राद्धं स्वकं पितरम् आश्रयेत् ॥ ३.२२० ॥
+
+Or he may serve his own father at that śrāddha as he would a Brāhmaṇa. [The transcript's final verb is uncertain; construed in the sense of feeding, as in the commentary.]
+
+And he should give to only two deceased ancestors beyond him. Thus Jātūkarṇi says, on the authority of the revelation, न जीवन्तम् अतिददाति, “He does not give beyond a living man”; and चतुर्थं पिण्डो न गच्छति, “The ball does not go to a fourth.” This being so, since the satisfaction of the ancestors is to be accomplished, what is to be done when the father is living? He himself is to be fed directly. Another view is that for one whose father is alive the rite ends with the fire offering, or that he does not undertake the rite at all. [The latter reading is conjectural.]
+</details>
+
 <details><summary>सर्वज्ञानारायणः (मन्वर्थनिबन्धः)</summary>
 
 विप्रवदिति । अत्र पक्षे पितृस्थाने पितृपितरमुपवेश्येतरयोर्थे द्वौ विप्रावुपवेशयेत् । तयोरेव पित्र्यर्थपि सर्वमर्घ्यादि विदध्यादित्यर्थः ।

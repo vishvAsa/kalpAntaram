@@ -60,3 +60,8 @@ See Comparative notes for [Verse 9.112].
 
 बहुपुत्रस्य ज्येष्ठकनिष्ठयोर् गुणवतोर् यथोक्तम् उद्धृत्य निर्गुणानां बहूनाम् अपि मध्यमानां गुणवतो मध्यमस्य यश् चत्वारिंशद्भाग उक्तो ऽनन्तरश्लोके स बहुभिर् अपि च मध्यमैर् विभजनीयः । समगुणानां तु मध्यमानां सर्वेषाम् एकैकस्य पूर्ववच् च[त्वा]रिंशद् भाग उद्धार्यः ॥ ९.११३ ॥
 </details>
+
+<details><summary>भारुचिः (En - GPT 6.2 Sol.)</summary>
+
+Of one with many sons, when the eldest and youngest possess good qualities, after taking their preferential portions as stated, even the many middle sons devoid of qualities must divide the fortieth portion that was stated in the immediately preceding verse for the middle son endowed with qualities. But when all the middle sons are equal in qualities, for each of them the fortieth portion is to be taken out as before.
+</details>

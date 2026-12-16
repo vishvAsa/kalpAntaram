@@ -56,3 +56,8 @@ Medhātithi does not explain ‘*Śūdra*’ here as ‘unbelievers’; he has b
 
 **शूद्रभूयिष्ठम्** इति धर्मानुशासितृशूद्रभूयिष्ठम् इत्य् अर्थः । एतत्साम्[अर्थ्यात् तद्]राष्ट्रं **नास्तिकाक्रान्तं** भवति । अत्र कारणं वक्ति । यस्माद् अद्विजप्रायं धर्मानुशासितृब्राह्मणरहितम् । युक्तं चैतद् । ईदृग् राष्ट्रं **विनश्यति** । अयम् अपि श्लोकः पूर्ववत् क्षत्रियवैश्यनियोगस्तुत्यर्थः । न तु जातिमात्रनियोगसुत्यर्थ इत्य् उक्तम् । यदा निराकुलो राजा स्वयं व्यवहारं द्रष्टुम् इच्छति, तदा —
 </details>
+
+<details><summary>भारुचिः (En - GPT 6.2 Sol.)</summary>
+
+“Predominantly composed of Śūdras” means predominantly having Śūdras as instructors in dharma. By implication from this, that kingdom becomes overrun by unbelievers. He gives the reason for it: because it is predominantly without the twice-born, lacking Brāhmaṇas as instructors in dharma. It is reasonable that a kingdom of this sort perishes. This verse too, like the previous one, is intended to praise the appointment of Kṣatriyas and Vaiśyas, not to praise appointment merely on the basis of birth, as has been said. When the king is free from other occupations and wishes to examine lawsuits himself, then:
+</details>

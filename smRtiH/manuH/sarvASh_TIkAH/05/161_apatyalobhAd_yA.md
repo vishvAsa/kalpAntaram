@@ -54,6 +54,11 @@ See Comparative notes for [Verse 5.154].
 यतश् च –
 </details>
 
+<details><summary>भारुचिः (En - GPT 6.2 Sol.)</summary>
+
+And because:
+</details>
+
 <details><summary>सर्वज्ञानारायणः (मन्वर्थनिबन्धः)</summary>
 
 अतिवर्तते व्यभिचरति । पतिलोकात् पतिशुश्रूषालभ्यलोकात् ।

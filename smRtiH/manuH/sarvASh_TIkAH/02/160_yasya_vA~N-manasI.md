@@ -81,6 +81,11 @@ over his mind, his speech, his nose, his ears, his eyes, his tactile organ, his 
 एवं च सति –
 </details>
 
+<details><summary>भारुचिः (En - GPT 6.2 Sol.)</summary>
+
+This being so:
+</details>
+
 <details><summary>सर्वज्ञानारायणः (मन्वर्थनिबन्धः)</summary>
 
 वक्ष्यमाणपूर्वोक्तवाङ्मधुर्यादिस्तुतिः यस्येति । वाक्शुद्धिर्माधुर्यादि । मनः शुद्धिरक्रोधादि । वाचोगुप्तारक्षा अनृतादिनिवर्तनात् मनसोनिष्ठ्यूयानादिनिवर्तनात् । वेदान्तादुपगतं अधिगतंमोक्षाख्यम् ।

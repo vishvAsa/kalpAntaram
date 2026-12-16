@@ -70,3 +70,8 @@ there is no other means save punishment for the subjugating of living beings. Su
 
 अदृष्टम् उत्सृज्य दृष्टेन चैनं प्रगुणीकरोति । येन **सम्यक्** प्रणीत एष त्रिवर्गेण प्रणेतारं वर्धयति । कामादिदिषैश् च **दण्डेनैव निहन्यते** ॥ ७.२७ ॥
 </details>
+
+<details><summary>भारुचिः (En - GPT 6.2 Sol.)</summary>
+
+Leaving aside the unseen, he also establishes it through the visible: when applied properly, it increases its wielder through the three goals; but one with the faults of desire and the like is destroyed by punishment itself.
+</details>

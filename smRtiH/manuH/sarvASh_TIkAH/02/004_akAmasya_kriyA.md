@@ -50,6 +50,11 @@ actions, one should perform that which he wishes.’
 कामार्थः सङ्कल्पः कामशब्देनोच्यते । तत्प्रकरणसामर्थाद् एवं चाकामस्य सङ्कपस्येच्छा कार्या क्रिया काचिन् न दृश्यते तद् उपपन्नम् । तदा देवो वाम (?) "यद् यद् धि कुरुते किञ्चित् तत् तत् कामस्य चेष्टितम्" इत्य् उपसंहारः प्रकृतस्य । एवं च ।
 </details>
 
+<details><summary>भारुचिः (En - GPT 6.2 Sol.)</summary>
+
+Resolve, which is the ground of desire, is referred to by the word desire. This follows from the context. Thus it is fitting to say that no action arising from the wish to act is seen in one who has no resolve [wording damaged]. The expression “यद्यद्धि कुरुते किञ्चित्तत्तत्कामस्य चेष्टितम्” — “Whatever a person does is an activity of desire,” sums up the matter under consideration. Thus:
+</details>
+
 <details><summary>सर्वज्ञानारायणः (मन्वर्थनिबन्धः)</summary>
 
 किंचाद्यापि या काचित्क्रिया काममूलैवेत्याह अकामस्येति । कारणप्रोषितंव्यतिरेकमुक्तान्वयमाह यद्यदिति ।

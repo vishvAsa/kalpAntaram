@@ -62,6 +62,11 @@ See Comparative notes for [Verse 4.135].
 <u>अन्ये</u> ऽप्य् आहुः । त्रयाणाम् अप्य् अदृष्टार्थं सति क्षत्रियसर्पयोः सामर्थ्याद् व्यवस्थितानाम् अबहुश्रुतानाम् अप्य् अयं प्रतिषेधो गम्यते । हीनाङ्गादीनाम् आक्षेपप्रतिषेधाद् उत्तरत्र दण्डापूपिकया क्षत्रियादीनाम् अनाक्षेपः सिद्धः । उत्कृष्टत्वात् तु विशेषप्रतिषेधो ऽयं प्रायश्चित्तविशेषनार्थो वा क्षत्रियादीनां प्रतिषेधः ।
 </details>
 
+<details><summary>भारुचिः (En - GPT 6.2 Sol.)</summary>
+
+This is stated in connection with visible and unseen consequences. Others too say: even if the unseen purpose applies to all three, by implication of the Kṣatriya and serpent this prohibition is understood to apply even to Brāhmaṇas who have not much learning. From the prohibition below of reproaching those deficient in limbs and the rest, by the principle of the stick and the cakes [inference of the stronger case from the weaker], the avoidance of reproaching Kṣatriyas and the rest is established. But because of their excellence, this particular prohibition is for the sake of a particular expiation, or for the particular prohibition concerning Kṣatriyas and the rest.
+</details>
+
 <details><summary>राघवानन्दः (मन्वर्थचन्द्रिका)</summary>
 
 तत्काले अनपकारित्वेपि उदकेंऽनर्थावहमित्याह एतदिति । त्रयंक्षत्रियादि । अवमानितंसत्पुरुषमवमन्तारंदृष्टादृष्टाभ्यांदहति ।

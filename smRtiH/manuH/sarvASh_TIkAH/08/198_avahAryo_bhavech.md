@@ -85,6 +85,11 @@ which is made at an unreasonably low price, or in the interior of a house, or ou
 **अवहार्यो** दण्ड्यः **सान्वयः** सनिःसरः षट्शतं दमम् । **निरन्वयस्** तद् **अनपसरः प्राप्तः स्याच् चोरकिल्बिषम्** इत्य् अनेनापराधमहत्त्वाद् दण्डमहत्त्वं दर्शयति पूर्वस्मात् । अन्यस् त्व् आह- **अपसरः** क्रयाद् अन्यो धनागमः । एवं च सति — ॥ ८.१९७ ॥
 </details>
 
+<details><summary>भारुचिः (En - GPT 6.2 Sol.)</summary>
+
+“Liable” means liable to punishment; one having a traceable source, one who has recourse, is to be fined six hundred. In stating that one without a traceable source, without recourse, incurs the guilt of a thief, he shows the greater severity of the punishment because of the greater gravity of the offence. Another says that *apasara* is an acquisition of wealth other than by purchase. This being so:
+</details>
+
 <details><summary>मानवार्यभाष्यम्</summary>
 
 सं०-अब ब्राह्मण के लिये त्याज्य अन्नों का वर्णन करते  

@@ -69,6 +69,13 @@ Father-in-law, the friend, the *Guru* and the Guru’s wife, and the maternal gr
 अयं चासपिण्डसामर्थ्याद् विज्ञायते । यथा शवस्पृशः पूर्वश्लोके यस् त्व् अपितृमेधकृच् छिष्यस् तस्य "त्रिरात्रम् आहुर् आशौचम् आचार्ये संस्थिते सति" (म्ध् ५.८०) इति वक्ष्यति ।
 </details>
 
+<details><summary>भारुचिः (En - GPT 6.2 Sol.)</summary>
+
+[Source editor's note: This verse is quoted in the commentary on 11.197, there with samācaret in place of samācaran.]
+
+From the purport of the statement, this applies to one who is not a sapiṇḍa, just as in the preceding verse those who touch the corpse do. But for the pupil who does not perform the funeral rites, he will say, “they declare three nights of impurity when the ācārya has died” (5.80).
+</details>
+
 <details><summary>सर्वज्ञानारायणः (मन्वर्थनिबन्धः)</summary>
 
 गुरोराचार्यस्य सपिण्डपुत्राद्यभावे पितृमेधंस्वयं कुर्वन् दशाहमाशौचं कुर्यात् । ईदृशे चासपिण्डशिष्यकर्तृके संस्कारे ये प्रेतहारात प्रेतवाहकास्तेपि धनाद्यभिसंधिशून्यत्वेपि तावदाशौचिनैति प्रेतहारैः सममित्यनेनोक्तम् ।

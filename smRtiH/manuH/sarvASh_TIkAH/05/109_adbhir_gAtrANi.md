@@ -86,6 +86,11 @@ This verse is quoted in *Smṛtisāroddhāra* (p. 249);—and in
 अयं च **ज्ञानादि**शुद्धिप्रपञ्चः पूर्वशौचप्रसङ्गेनार्थवादार्थम् अनुगृह्यते । यथेमानि ज्ञानादीनिस्वयम् एव शुद्धेः कर्तॄणि एवम् इदम् अपि शावाशौचं विज्ञेयं सामर्थ्यात् ह्य् एवैषां शुद्धिः प्रकरणेन प्रसङ्गेन यथासम्बन्धनिर्देशं कल्पनीया (?) ।
 </details>
 
+<details><summary>भारुचिः (En - GPT 6.2 Sol.)</summary>
+
+And this elaboration on purification by knowledge and the like is included in connection with the preceding purification for the purpose of an explanatory statement. Just as these things, knowledge and so on, are themselves means of purification, so is this purification in connection with the dead to be understood. By the purport of the statement, the purity produced by each is to be construed in accordance with the relation indicated in the context [reading uncertain].
+</details>
+
 <details><summary>सर्वज्ञानारायणः (मन्वर्थनिबन्धः)</summary>
 
 अद्भिः स्नानेन शुद्ध्यन्ति कर्माधिकारंलभन्ते । मनः शुध्यति मनसा यत्पापंकृतंतत्सत्याभिधानेननश्यति । विद्या वैश्वानराद्युपासना तपोऽनाशकं भूतात्मा स्थूलः सूक्ष्मश्चदेहः बुद्धिः क्षेत्रईश्वरज्ञानेन ।

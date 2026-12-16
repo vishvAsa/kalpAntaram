@@ -86,6 +86,11 @@ accomplishment of the Śrāddha:—Those that are devoted to the Vedic duties, t
 अपराह्णादीनां स्तुत्यर्थं पुनर् ग्रहणम् । ततो ऽन्येषां वा विकल्पार्थम् ।
 </details>
 
+<details><summary>भारुचिः (En - GPT 6.2 Sol.)</summary>
+
+The afternoon and the others are mentioned again in order to praise them, or to permit alternatives other than these.
+</details>
+
 <details><summary>सर्वज्ञानारायणः (मन्वर्थनिबन्धः)</summary>
 
 अपराण्होन्होद्विभागस्य द्वितीयोभागः । वास्तुसंपादनं दक्षिणाप्रवणत्वादिना । सृष्टिः स्वादुबहुतरान्नोत्पादनं । मृष्टिरन्नादीनांशुद्धत्वं । संपदः फलोत्कर्षहेतवः ।

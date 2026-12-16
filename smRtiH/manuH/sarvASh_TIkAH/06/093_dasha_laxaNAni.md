@@ -40,6 +40,11 @@ See Comparative notes for [Verse 6.87].
 **दश लक्षणानीति **। ये ब्राह्मणाः एतानि **दश लक्षणानि** पठन्ति पठित्वा चानुतिष्ठन्ति ते उत्कृष्टं स्थानं ब्रह्मलोकं वा ज्ञाने सति मोक्षं प्राप्नुवन्ति ॥ ६.९३ ॥
 </details>
 
+<details><summary>भारुचिः (En - GPT 6.2 Sol.)</summary>
+
+The following is now stated for the order of renunciation.
+</details>
+
 <details><summary>सर्वज्ञानारायणः (मन्वर्थनिबन्धः)</summary>
 
 समधीयते जानन्ति । अनुवर्तन्ते अनुतिष्ठन्ति । अज्ञात्वाऽनुष्ठानस्याफलत्वात् ज्ञानेऽपि फलोक्तिः ।

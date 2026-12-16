@@ -62,3 +62,8 @@ shall arrange the gambling and pay the dues; and the interest he shall receive f
 
 येन,
 </details>
+
+<details><summary>भारुचिः (En - GPT 6.2 Sol.)</summary>
+
+Because—
+</details>

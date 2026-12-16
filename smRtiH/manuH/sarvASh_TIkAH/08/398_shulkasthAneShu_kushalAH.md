@@ -113,3 +113,8 @@ in the country itself, the King shall levy a duty in the shape of the tenth part
 
 द्रव्यस्यागमनिर्गमे देशकालापेक्षया अर्घनिपातेन विंशभागः शुल्कः ॥ ८.३९६ ॥
 </details>
+
+<details><summary>भारुचिः (En - GPT 6.2 Sol.)</summary>
+
+Having regard to place and time in the import and export of an article, with the fixing of its price, the toll is a twentieth part.
+</details>

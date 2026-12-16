@@ -56,6 +56,11 @@ See Comparative notes for [Verse 4.195].
 तस्मान् न धर्मचरणापदेशेन प्रायश्चित्तं चरितव्यम् इतीदं चान्यत् तत्समम् ।
 </details>
 
+<details><summary>भारुचिः (En - GPT 6.2 Sol.)</summary>
+
+Therefore one should not perform expiation under the pretext of performing dharma. And this is another thing of the same kind:
+</details>
+
 <details><summary>सर्वज्ञानारायणः (मन्वर्थनिबन्धः)</summary>
 
 प्रेत्य पारलौकिककर्मणि । इहैव लौकिककर्मणि । तच्च व्रतंधर्मध्वजिनाम ।

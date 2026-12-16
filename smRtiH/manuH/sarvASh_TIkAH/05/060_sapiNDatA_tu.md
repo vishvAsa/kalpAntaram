@@ -236,6 +236,11 @@ seventh degree, in the case of their being all of the same caste; in the ease of
 **सपिण्डता** षट्पुरुषान् अतीत्य **सप्तमे** प्राप्ते **निवर्तते** । येन त्रिषु पित्रादिषु जीवत्सु परेभ्यस् त्रिभ्यः पिण्डदानम् इष्यते । एवं च सति "षाट्पुरुषी सपिण्डता" इति समानोदकता तु **जन्मनाम्नोर्** अपोदने (अवेदने?) । यदा तु पूर्वपुरुषस्य नाम विज्ञायते ऽमुष्यान्वयस् तावद् ध्यामह इति जन्मा चायम् अस्मत्कुकुलीन इति । तद् अनिष्टोदकं देयम् इति समानोदकानाम् एषा शावम् आशौचसूतकं च वक्ष्यते ।
 </details>
 
+<details><summary>भारुचिः (En - GPT 6.2 Sol.)</summary>
+
+Sapiṇḍa relationship ceases on passing beyond six persons and reaching the seventh. For, when the three beginning with the father are alive, the giving of piṇḍas is accepted for the three beyond them. Thus there is sapiṇḍa relationship extending over six persons. As for samānodaka relationship, it extends until birth and name are no longer known. When the name of the ancestor is known, as when one knows, “we belong to the line of so-and-so,” and birth is known as “this man belongs to our family,” then the appropriate water offering is to be given [the adjective is uncertain]. He will state the impurity on account of death and birth for these samānodakas.
+</details>
+
 <details><summary>सर्वज्ञानारायणः (मन्वर्थनिबन्धः)</summary>
 
 सप्तमे त्वंविहाय स्वापेक्षया त्वष्टमे निवर्तते । अत्रच सप्तमे पुरुषैतिसामान्याभिधानस्य स्वापेक्षयार्वाचीनेषु षट्सु पराचीनेष्वपि षट्सु तेषामपिच सन्ततौ सप्तसङ्ख्यावच्छिन्नायांसपिण्डतानुवर्तते । तत्रैतदुक्तमाशौचमितितात्पर्यम् । सप्तमे देयपिण्डेपि पिण्डभोजितया त्रयाणांलेपभागितया च त्रयाणांसमानपिण्डसंबन्धात्सापिण्ड्यमितितुमत्स्यपुराणादिषूपलक्षणमात्रमुक्तम् । जन्मत्वार्वाचीनपराचीनधारामध्यौत्पत्तिः । नामामुकशर्मेति । एतयोरुभयोरवेदनेज्ञानाभावे निवर्तते । एतत्संज्ञाकरणमाशौचविष्यर्थम् ।

@@ -113,3 +113,8 @@ forcibly, in the presence of watchmen, it is *sāhasa*, Robbery; if it is done s
 
 यत् सारक्षं **प्रसभम्** अविसङ्कितेन क्रियते तत् साहसम् । **निरन्वयं** तु यद् अनधिष्ठितम् आरक्षे तन् न स्तेयम् । यच् च **सान्वयम्** अपि कृत्वापव्ययते तद् अपि स्तेयम् एव ॥ ८.३३१ ॥
 </details>
+
+<details><summary>भारुचिः (En - GPT 6.2 Sol.)</summary>
+
+What is done openly, without fear, where there is a guard, is sāhasa. But what has no connection, i.e. is not under the charge of a guard, is not theft [the transmitted negative appears inconsistent with the verse]. And even when there is a connection, if one denies it after doing it, that too is theft.
+</details>

@@ -82,6 +82,11 @@ See Comparative notes for [Verse 11.31].
 राज्ञो ऽयम् उपदेशः । एवं धर्माचरणाभिमुखो ब्राह्मणस् तत्प्रत्यनीकोपघाते वर्तमानो राज्ञा क्वचिद् अपि न किंचिद् वक्तव्य इति । ब्राह्मणापकर्तृपुरुषाणां वायम् उपदेशः । न राजबलम् आस्रित्य बाधितव्यः । समर्थो ह्य् असौ पश्यतः क्रोशतश् च राज्ञो ऽभिचारेण शत्रून् निहन्तुम् इति । अतस् **तस्मै नाकुशलं कुर्यान् न शुष्कां गिरम् ईरयेद्** इति ॥ ११.३४ ॥
 </details>
 
+<details><summary>भारुचिः (En - GPT 6.2 Sol.)</summary>
+
+This teaching is for the king. Thus when a Brahmin intent on practising dharma proceeds to remove the opposition to it, nothing at all should ever be said to him by the king. Or this teaching is for the men who harm the Brahmin: he should not be hindered relying on the strength of the king, for he is capable of destroying his enemies by imprecation while the king looks on and cries out. Therefore one should not do him harm nor utter harsh speech to him.
+</details>
+
 <details><summary>मानवार्यभाष्यम्</summary>
 
 पदा०-(स्वे, स्वे, धर्मे, निविष्टानां) अपने २ धर्म में चले वाले (सर्वेषां, अनुपूर्वशः) क्रमानुसार सब (वर्णानां, आश्रमाणां च) वर्णों तथा आश्रमों का (अभिरक्षिता, राजा, सृष्टः) ईश्वर ने राजा बनाया है ॥

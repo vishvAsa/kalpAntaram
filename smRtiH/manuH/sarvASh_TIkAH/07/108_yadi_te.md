@@ -42,3 +42,8 @@ This verse is quoted in *Vīramitrodaya* (Rājanīti, p. 404), to the effect tha
 
 सामाध्युपायत्रयपरिक्षये दण्डस्य प्रयोगनियमः ॥ ७.१०८ ॥
 </details>
+
+<details><summary>भारुचिः (En - GPT 6.2 Sol.)</summary>
+
+This is a restriction of the employment of punishment to the exhaustion of the three means beginning with conciliation.
+</details>

@@ -120,6 +120,13 @@ See Comparative notes for [Verse 6.74].
 एवं च सत्य् अयम् अनेन सम्यग्विज्ञानसमानभावनाकरमेण प्रसन्नतत्त्वज्ञानो वैराग्यप्रकर्षात् प्रसंख्यायेमं कायम् एव,
 </details>
 
+<details><summary>भारुचिः (En - GPT 6.2 Sol.)</summary>
+
+“Through non-injury”: although this is common, it is a specific means for a renouncer, illustrative of his other specific duties. Similarly through non-attachment to the senses, for the Vedic student; through Vedic acts beginning with the Agnihotra, for the householder; through the performance of austerities, for the ascetic of the forest. Thus in all the stages this combination of knowledge and action is to be understood as the cause of attaining the state of Brahman, under the interpretations of combination and optionality of the stages, but not under the interpretation of their supersession [by the household stage]. Or, from the context, this is the combination of knowledge and action of the renouncer. Thus, in “and also through Vedic acts,” the worship of the Supreme Self taught in Vedānta is understood, not the acts beginning with Agnihotra. In “through the performance of austerities” too, his own duties are restated. Accordingly in the Upaniṣads themselves it says: तस्माद् एवंविच् छान्तो दान्त उपरतस् तितिक्षुः समाहितो भूत्वात्मन्य् एवात्मानं पश्यति, “Therefore one who knows thus, having become calm, restrained, withdrawn, patient and composed, sees the Self in the self.” Not the particular duties of the forest-dweller.
+
+Thus, with this means of cultivating right knowledge, his knowledge of the truth having become clear and his detachment having reached excellence, having contemplated, he [comes to regard] this very body as follows.
+</details>
+
 <details><summary>सर्वज्ञानारायणः (मन्वर्थनिबन्धः)</summary>
 
 इन्द्रियासंगैरिन्र्द्रियार्थेषु रागहान्या वैदिकैःकर्मभिर्नित्यनैमित्तिकैः । तपसश्चान्द्रायणादेश्चरणैःप्रतिबन्धकपापक्षयार्थंकृतैः । तत्परं ब्रह्म साधयन्ति जानन्ति ।

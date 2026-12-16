@@ -71,3 +71,8 @@ See Comparative notes for [Verse 8.374].
 
 **बलाद्** इत्य् अविवक्षितम् । यो हि गुप्तां व्रजति बलाद् एवासौ गतो भवति । एवं सकामाम् अकामाम् इत्य् अन्यत्र गुप्तागुप्तव्यपदेशो विवक्षितः । ऋज्व् अन्यत् ॥ ८.३७७ ॥
 </details>
+
+<details><summary>भारुचिः (En - GPT 6.2 Sol.)</summary>
+
+The word “forcibly” is not intended to restrict the rule, for he who approaches a guarded woman has indeed approached her forcibly. Thus, elsewhere, the expression guarded or unguarded has the sense of willing or unwilling. The remainder is straightforward.
+</details>

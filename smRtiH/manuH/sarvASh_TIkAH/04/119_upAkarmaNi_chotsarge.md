@@ -68,6 +68,11 @@ and Āṣāḍha.’
 अष्टकास् तु चतस्रश् "चतुरष्टको हेमन्तः" इति वचनात् । यत्यष्टक इत्य् <u>अपरे</u> । **ऋत्वन्त्यासु च रात्रिष्व्** अनध्यायः ।
 </details>
 
+<details><summary>भारुचिः (En - GPT 6.2 Sol.)</summary>
+
+There are four aṣṭakās, from the statement चतुरष्टको हेमन्तः, “the cold season has four aṣṭakās.” Others [give another number; reading corrupt]. On the nights that mark the end of the seasons too there is suspension of study.
+</details>
+
 <details><summary>सर्वज्ञानारायणः (मन्वर्थनिबन्धः)</summary>
 
 त्रिरात्रंक्षेपणमिति मुख्यः कल्पः । तावद्विलम्बेनाध्ययनविरोधासंभवे चोत्सर्गेविरमेत्पक्षि-

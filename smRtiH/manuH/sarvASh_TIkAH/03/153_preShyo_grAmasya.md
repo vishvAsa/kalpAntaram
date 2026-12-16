@@ -60,6 +60,11 @@ See Comparative notes for [Verse 3.150].
 **ग्रामराजप्रेष्ययोः** कर्मसम्बन्धमात्रात् प्रतिषेधः । **कुनखीश्यावदतोः** पूर्वकर्मावशेषेण । **प्रतिरोद्धा गुरोर्** यत्र तद् राजसं प्रतिकुलम् । **प्रतिरद्धेति** पाठान्तरम् । गुरोर् आभिमुख्येन हिंसकः । **त्यक्ताग्निर्** अविशेषात् । **वार्धुषिश्** च प्रतिषिद्धवृद्धिजीवनः ।
 </details>
 
+<details><summary>भारुचिः (En - GPT 6.2 Sol.)</summary>
+
+The prohibition of a servant of the village and of a king follows from the mere connection with that occupation. In the case of one with diseased nails or dark teeth it is on account of the residue of earlier karma. One who obstructs his teacher is one who acts contrary to him [the next expression is damaged]. A variant is pratiraddhā [uncertain]. He is one who injures his teacher directly. One who has abandoned the fire is included without distinction. A vārdhuṣi is one who lives by prohibited interest.
+</details>
+
 <details><summary>सर्वज्ञानारायणः (मन्वर्थनिबन्धः)</summary>
 
 प्रेष्योधनार्थमादिष्टकारी । श्यावदन्तकःकपिशवर्णदन्तः । प्रतिरोद्धा विरोधी । त्यक्ताग्निस्त्यक्ताहितत्रेताग्निः । वार्धुषिवृद्धिजीवी ।

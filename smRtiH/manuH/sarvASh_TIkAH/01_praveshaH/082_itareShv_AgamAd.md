@@ -74,6 +74,11 @@ See Comparative notes for [Verse 1.81 (Dharma in the Kṛta-yuga)].
 **इतरेषु** त्रेतादिषु **आगमाच्** छास्त्राद् धर्मव्यवस्थारूपो यः असौ **पादशो ऽवरोपितः** प्रतियुगं तस्य पादः पादशः । केन । **चौरिकानृतमायाभिः** । नात्र यथासङ्ख्यं चौरिकादीनां त्रेतादिषु दृष्टि(ष्ट?)विरोधात् । किं तर्हि । सर्वान्य् एवैतानि त्रेतादिषु विद्यमानानि धर्मसङ्कोचहेतुत्वेनोपदिश्यन्ते विकल्पितानि बह्वल्पतया तारतम्यम् आश्रित्य । एवं च सति "**धर्मश् चापैति पादशः**" इति यद् इदं द्वितीयं धर्मग्रहणम् एतन्मुख्यस्याभ्युदयहेतोर् व्यवस्थाकार्यस्य धर्मस्याभावं दर्शयति कारणाभावात् । यतश् चैतद् एवम् अतः,
 </details>
 
+<details><summary>भारुचिः (En - GPT 6.2 Sol.)</summary>
+
+In the other ages, Tretā and the rest, the dharma which consists in a prescribed order derived from authoritative teaching, namely the śāstra, is lowered foot by foot: one foot in each successive age. By what? By theft, falsehood and deception. Here theft and the other two are not to be assigned in corresponding order to the Tretā and the subsequent ages, because that would contradict experience. Rather, all of them exist in the Tretā and the other ages and are taught as the causes of the contraction of dharma, differing in greater or lesser degree according to a gradation. This being so, the second mention of dharma, in “and dharma departs foot by foot,” indicates the absence of dharma in its primary sense, which causes prosperity and is the effect of the prescribed order, because of the absence of its cause. And since this is so:
+</details>
+
 <details><summary>सर्वज्ञानारायणः (मन्वर्थनिबन्धः)</summary>
 
 इतरेष्विति । त्रेतादिष्वर्थागमाधैतान् निषिद्धात्पादशः तपआद्येकैकपदार्थापचयेनधर्मो वरोपितः तानेव निषिद्धागमान् धर्मस्य त्रीन्पदार्थान् । चौरिकेति । चौरिकापरस्वापन्हवः । अनृतंमिथ्योक्तिः । माया परविप्रलम्भसाधनाचरणम् ।

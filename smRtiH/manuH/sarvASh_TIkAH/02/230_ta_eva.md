@@ -68,6 +68,13 @@ This verse is quoted in *Smṛticandrikā* (Saṃskāra, P. 95).
 एवं च सति ।
 </details>
 
+<details><summary>भारुचिः (En - GPT 6.2 Sol.)</summary>
+
+This assignment of the fires is on account of some resemblance. [The following transition, “to prohibit that,” is uncertain.]
+
+[Editorial note: Verses 2.231–241 occur after verse 2.125 in the manuscript; the transcript supplies them here in their numbered sequence.]
+</details>
+
 <details><summary>सर्वज्ञानारायणः (मन्वर्थनिबन्धः)</summary>
 
 त्रयोलोकाः पृथिव्यंतरिक्षब्रह्मलोकाः आश्रमाः ब्रह्मचर्यगार्हस्थ्यवानप्रस्थाख्याः । तत्पालनतुल्यफलत्वात् तच्छुश्रूषायाः एवंवेदत्वामित्वोपचारस्तदध्ययन तदाधानलभ्यकर्मफलस्यैतच्छुश्रूषयासिद्धेः ।

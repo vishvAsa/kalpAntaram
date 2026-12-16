@@ -60,3 +60,8 @@ councillors, he shall act upon that counsel which is proposed by the highly inte
 
 अधिकतरप्रज्ञो हि ब्राह्मणो धार्मिकत्वाच् च निर्दोषतया विश्वसनीयः ॥ ७.५८ ॥
 </details>
+
+<details><summary>भारुचिः (En - GPT 6.2 Sol.)</summary>
+
+For a Brahmin of superior understanding, owing also to righteousness, is trustworthy through freedom from fault.
+</details>

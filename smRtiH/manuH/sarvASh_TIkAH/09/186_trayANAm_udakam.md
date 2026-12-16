@@ -70,3 +70,8 @@ goes to the Assembly, *not to* the King.’
 
 प्रकृतस्य संनिकर्षस्य विभवनार्थो ऽयं श्लोकः ॥ ९.१८६ ॥
 </details>
+
+<details><summary>भारुचिः (En - GPT 6.2 Sol.)</summary>
+
+This verse is for elucidating the proximity which is the subject under discussion.
+</details>

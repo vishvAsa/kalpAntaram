@@ -101,6 +101,11 @@ approach the Brāhmaṇas after they have taken their evening meal and invite th
 **पूर्वेद्युः** श्राद्धात् पूर्वस्मिन् अहनि मैथुनशङ्कयेदम् अनागतकालोपनिमन्त्रणम् । पर्वप्रतीतौ च मैथुनस्य मासिकश्राद्धम् अदिन्यतैतत् (?) कृतार्थं दुर्लभत्वाद् वा तद् अहर् एव ब्राह्मणानाम् **अपरेद्युर्** अप्य् एकस्मिन्न् अहनि । एतत्कारणद्वयाभावे सति **त्र्यवरान्** इत्य् एतत् कृतविचारम् । ऋज्व् अन्यत् ।
 </details>
 
+<details><summary>भारुचिः (En - GPT 6.2 Sol.)</summary>
+
+“The preceding day” means the day before the śrāddha. This invitation in advance is because of the possibility of sexual intercourse. [The clause concerning knowledge of the lunar occasion and the monthly śrāddha is uncertain.] Or because suitable Brāhmaṇas are difficult to obtain, the invitation may be made on that very day, the subsequent day, within one day. In the absence of these two reasons, the matter of “at least three” has already been considered. The rest is straightforward.
+</details>
+
 <details><summary>सर्वज्ञानारायणः (मन्वर्थनिबन्धः)</summary>
 
 अपरेद्युरपरस्मिन्नहनि पूर्वेद्युरनिमन्त्रणे निश्चितपूर्वदिनब्रह्मचर्यस्य निमन्त्रणं एकोदेवएकःपित्र्यएकोमातामहस्थानैति पक्षस्त्रिपक्षः सोवरोनुचानोयेषांते त्र्यवराः अशक्तावयं कल्पः । शक्तौ त्वतोधिकाग्राह्याइत्यर्थः । सम्यग्विधिना ।

@@ -106,3 +106,8 @@ as consisting of the *maula*, the *bhṛtaka* and so forth,’—and ‘*Sāmpar
 
 जाङ्गलातपाटविक**त्रिविधं मार्गं **पन्थानं यवसेन्धनोद[को]पादानवीरुध्[अविच्छेद्]आदिभिः **संशोध्य, बलं च षड्विधं** हस्त्यश्वरथपदातिविष्टिकरकोशाख्यं **संशोध्य** किम् अग्रहृतम् इत्य् एवमादिना संपरायिककल्पेन युयुत्सुकल्पेन यायात् ॥ ७.१८५ ॥
 </details>
+
+<details><summary>भारुचिः (En - GPT 6.2 Sol.)</summary>
+
+Having cleared the road, the threefold route through dry land, open land and forest, by providing fodder, fuel and water, cutting creepers and the like, and having examined the sixfold force, called elephants, horses, chariots, infantry, labourers and treasury, with questions such as what has not been acquired, he should proceed in the manner of warfare, that is, in the manner of one wishing to fight. [Restorations occur in this passage.]
+</details>

@@ -122,6 +122,11 @@ fried-barley flour, vegetables, meat, curries, rice-sesamum, barley-meal, milk-v
 पर्युषितस्य भक्ष्यभोज्यस्य प्रतिषिद्धत्वाद् अयं प्रतिप्रसवो घृतादिस्नेहसम्बन्धे तस्य क्रियते । **अगर्हितं** च यद् अन्येनोपघातसम्बन्धेन भवति हविःशेषं चास्नेहसंयुक्तम् अप्य् आरम्भसामर्थाद् विज्ञायते ।
 </details>
 
+<details><summary>भारुचिः (En - GPT 6.2 Sol.)</summary>
+
+Since food that has stood overnight is prohibited, an exception is made here when it is associated with ghee or another fatty substance. “Blameless” means what is not associated with another cause of defilement. And the remainder of an oblation is understood to be permitted even without the addition of fat, from the purpose of making the statement.
+</details>
+
 <details><summary>सर्वज्ञानारायणः (मन्वर्थनिबन्धः)</summary>
 
 पर्युषितेविशेषमाह यत्किंचिदिति । यत्किंचित्स्नेहसंयुक्तं येनकेनचित्स्नेहेन संयुक्तं सर्वतोव्याप्तंनत्वेकदेशस्नेहसंबंधादपि हविः शेषस्य पर्युषितस्य पृथग्भक्ष्यत्वाभिधानात् । एवंहि हविषोभिधारणादावश्यंस्नेहेनैकदेशसंबंधोभ्यामिस्तन्नास्तीतितस्यपृथगभिधानंयुज्यते । भक्ष्यंलड्डुकादि । भोज्यमोदनादि ।

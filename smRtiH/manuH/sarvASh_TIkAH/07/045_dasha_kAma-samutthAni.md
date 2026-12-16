@@ -94,3 +94,8 @@ shall acquire sense-control; by associating with elders, he shall acquire wisdom
 
 कामक्रोधसमुत्थयोर् दुःखयोर् उपन्यासस् त्यागार्थः, कामक्रोधपरित्यागेन । तत्त्यागश् चेन्द्रियजयेनेत्य् उक्तम् । बलाबलम् अधुना व्यसनवर्गस्योच्यते, आदरार्थम् । कथं नामायं गुरुतरं व्यसनवर्गम् आदरेण जह्यात् ॥ ७.४५ ॥
 </details>
+
+<details><summary>भारुचिः (En - GPT 6.2 Sol.)</summary>
+
+The introduction of the two groups of suffering originating in desire and anger is for their abandonment, through the abandonment of desire and anger. And their abandonment is through conquering the senses, as has been said. Now the relative strength and weakness of the groups of vices is stated, for emphasis, so that he may carefully abandon the more serious group of vices.
+</details>

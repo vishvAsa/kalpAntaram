@@ -61,6 +61,11 @@ See Comparative notes for [Verse 2.225].
 न केवलं नावमन्तव्या प्रियं तेषाम् अपरं कर्तव्यम् । प्रियग्रहणं च हितदर्शनार्थम् अस्य स्तुतिर् उत्तरत्र श्लोकार्थः ।
 </details>
 
+<details><summary>भारुचिः (En - GPT 6.2 Sol.)</summary>
+
+In the act of bringing into being, and in preservation and growth [the following construction is corrupt], these occur through the suffering of the mother and father. Likewise, because of the suffering undergone by the ācārya in instructing the pupil, even though he is not mentioned here he is included because of the similarity of the act, and because he is under consideration. [The last expression concerning the brother is damaged.] And because this is so:
+</details>
+
 <details><summary>सर्वज्ञानारायणः (मन्वर्थनिबन्धः)</summary>
 
 प्रत्युपकारार्थबुद्ध्यापि मातापित्रोरतिशयेन हितंकार्यमित्याह यमिति । संभवे जन्मनिसति । तत्पोषणादिना निष्कृतिः कृतप्रकृतिः ।

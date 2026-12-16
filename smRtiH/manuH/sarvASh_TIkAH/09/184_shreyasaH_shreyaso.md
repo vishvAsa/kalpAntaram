@@ -57,3 +57,8 @@ bought are all as had as the Śūdra-born.’
 
 सर्वस्मिन् रिक्थविभाए बीजभूतो ऽयं श्लोकः । एवं च सत्य् अस्यानुरोधेन रिक्थविभागे ऽनागतो ऽतिक्रान्तश् च वर्णनीयः ॥ ९.१८४ ॥
 </details>
+
+<details><summary>भारुचिः (En - GPT 6.2 Sol.)</summary>
+
+This verse is the basis of every division of inheritance. Thus in conformity with it the subsequent and preceding matters concerning division of inheritance should be explained.
+</details>

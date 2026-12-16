@@ -99,6 +99,11 @@ right band; hands should be joined in saluting a Vedic scholar; in the case of t
 यदा (?) ब्रूयात् तदा विरमेद् अध्ययनात् । एवं च त्वद्धावतापि (?) वेदाध्ययनात् स गुर्वनुयोगो न कर्तव्यः (?) । अध्यापयेति विरादो ऽस्त्व् इति च स्वयं कृतोपसदनाभिवादनश् चायम् अनुज्ञातो गुरुणाविष्ट ओङ्कारकरणाय ।
 </details>
 
+<details><summary>भारुचिः (En - GPT 6.2 Sol.)</summary>
+
+Here the word “always” indicates a duty of varṇa. The prescribed gesture of acknowledging the teacher as teacher, when one is about to study and is in his presence, is declared to be subsidiary to the study of the Veda [the compound is damaged].
+</details>
+
 <details><summary>सर्वज्ञानारायणः (मन्वर्थनिबन्धः)</summary>
 
 उपसंग्रहणप्रकारमाह व्यत्यस्तेति । व्यत्यस्तौ दक्षिणोत्तरौ स्वस्तिकाकारेण संहतौ पाणी यस्यएवं चार्थादाभिमुख्येनाभिवादने सव्येन हस्तेन सव्यस्य पादस्य स्पर्शःप्राप्तः तथापि यत्र पर्यङ्कबन्धादिवशात् व्यत्यस्त पादएवास्ते गुरुः तत्र पाणि व्यत्यासो न कार्यः तथा सन्ध्यायामात्माभिवादने सव्येन हस्तेन सव्यस्य पादस्य स्पर्शः स्पर्शार्थत्वात् व्यत्यासस्येत्येतदर्थंसव्येन सव्यैत्युक्तम् ।

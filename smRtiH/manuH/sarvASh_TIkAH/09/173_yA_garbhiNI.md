@@ -57,3 +57,8 @@ called *Sahoḍha*.’
 
 अयम् अपि सहोढो मातृजातीयः ॥ ९.१७३ ॥
 </details>
+
+<details><summary>भारुचिः (En - GPT 6.2 Sol.)</summary>
+
+This son taken together with her in marriage also is of the birth of the mother.
+</details>

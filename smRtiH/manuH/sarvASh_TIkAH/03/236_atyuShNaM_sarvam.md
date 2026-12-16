@@ -105,6 +105,11 @@ praise or decry the food. They should say nothing except by the gesture of the h
 अभिनयेनापि । नियमविध्यर्थः श्लोकः । कारणं वक्ति ।
 </details>
 
+<details><summary>भारुचिः (En - GPT 6.2 Sol.)</summary>
+
+Not even by gestures. This verse prescribes restraints. He states the reason:
+</details>
+
 <details><summary>सर्वज्ञानारायणः (मन्वर्थनिबन्धः)</summary>
 
 अत्युष्णमभिमतोष्णं हविषोगुणान् मिष्टत्वादीन् दात्रापृष्टाअपि ।

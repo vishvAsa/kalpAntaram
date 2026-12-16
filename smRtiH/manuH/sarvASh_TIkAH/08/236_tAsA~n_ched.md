@@ -50,3 +50,8 @@ This verse is quoted in *Vivādaratnākara* (p. 175), which explains ‘*mitha�
 
 अशक्यत्वाद् अटव्यां बहुवृक्षक्षुपगर्तायां तत्संरक्षणस्य मिथश् चरन्तीनां न पालापराधः । एतेन गोमहिष्यादि व्याख्यातम् । उक्तो गोसंरक्षणविधिः । पशुपीडापशुसंहारार्थम् इदम् उच्य[ते] ॥ ८.२३५ ॥
 </details>
+
+<details><summary>भारुचिः (En - GPT 6.2 Sol.)</summary>
+
+Because it is impossible to protect them when grazing together in a forest containing many trees, bushes and pits, there is no fault of the keeper. By this, cows, buffaloes and the like have been explained. The rule for the protection of cattle has been stated. The following is stated concerning injury and destruction caused by cattle.
+</details>

@@ -45,3 +45,8 @@ For this reason also the King should be always exerting himself:—Want of exert
 
 तथा च कलियुगम् इति कृत्वा नोदासीनः स्यात् । येन च राजवृत्तेनायं कलियुगादिभिर् व्यपदिश्यते राजा। तद् दर्शयति ॥ ९.३०१ ॥
 </details>
+
+<details><summary>भारुचिः (En - GPT 6.2 Sol.)</summary>
+
+Thus he should not remain indifferent on the ground that it is the Kali age. And by what conduct of the king is the king designated by the terms Kali age and the rest? He shows it.
+</details>

@@ -70,6 +70,13 @@ and at the end the word *bhoḥ*.’
 समाप्तो ऽभिवादनविधिः । प्रत्यभिवादनविध्यर्थस् त्व् अधुनोच्यते ।
 </details>
 
+<details><summary>भारुचिः (En - GPT 6.2 Sol.)</summary>
+
+The utterance of the names of persons entitled to salutation is improper according to scripture. Yet without the utterance of the name, the person being saluted is not directed towards the salutation as the person addressed; and without this there is no occasion for him to return the salutation. Hence this is stated. By “He should utter the word bhoḥ,” the fault of pronouncing the name of the person being saluted will also be removed and the orientation of that person towards the address will be established. The latter half of the verse is to be explained as a commendation of the preceding injunction.
+
+The injunction of salutation is finished. Now the injunction of returning a salutation is stated.
+</details>
+
 <details><summary>सर्वज्ञानारायणः (मन्वर्थनिबन्धः)</summary>
 
 अभिवादनवाक्यशेषमाह भोःशब्दमिति । स्वस्य नाम्नःस्वनामवद्वाक्यस्याभिवादये असौनामाहमस्मीत्यस्यान्ते भोःशब्दोनाम्नांस्त्रीयानां स्वरूपभावः स्वरूपस्य संबोध्यंप्रति प्राप्तिहेतुः भोः शब्देन हि बोधितोसावस्य नामबुध्यतैत्यर्थः । भूधातुः प्राप्त्यर्थः । भो भावैति पाठे भोःशब्दस्य भावःसत्तेत्यर्थः ।

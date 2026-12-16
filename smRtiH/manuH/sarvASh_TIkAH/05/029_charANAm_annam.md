@@ -55,6 +55,11 @@ This verse is quoted in *Vīramitrodaya* (Āhnika, p. 527), which adds—the ‘
 आपेक्षिकम् एतद् एवं च लोके दृषृटम् । **चराणां** वेगवत्तराणां श्येनादीनाम् ईषद्वेगा **अचराः** कपोतादय उच्यन्ते, **दंष्ट्रिणां** च व्याघ्रादीनां गृगादयो **ऽदंष्ट्रिणः**, एवम् एव **अहस्ताः** सर्पादयः **सहस्तानां** पाणिपादवतां नकुलादीनाम् अभिसरणापसरणक्रियाक्षमाणां निदर्शणार्थत्वाद् एवं **शूराणां च भीरवः** सर्वदा शक्तिसम्बन्धव्यापारविशेषवताम् **अन्नम्** । एवम् अन्ये ऽपि तद्विपरीता विज्ञेयाः । एवं च प्रजापतिव्यवस्थायां सत्याम् ।
 </details>
 
+<details><summary>भारुचिः (En - GPT 6.2 Sol.)</summary>
+
+This is relative, and is observed in ordinary life. The slower creatures such as pigeons are called stationary in relation to the swifter moving ones such as hawks. The deer and the like are fangless in relation to tigers and others having fangs. Similarly, those without hands such as serpents are food for those having limbs, such as mongooses, capable of the actions of advancing and withdrawing. Because the statement serves as an illustration, likewise the timid are food for the brave, those whose activities are distinguished by strength. Other contrary pairs should be understood in the same manner. Given this arrangement of Prajāpati, he says:
+</details>
+
 <details><summary>सर्वज्ञानारायणः (मन्वर्थनिबन्धः)</summary>
 
 शूराणां सिंहादीनां भीरवोष्ट्रगाद्याः ।

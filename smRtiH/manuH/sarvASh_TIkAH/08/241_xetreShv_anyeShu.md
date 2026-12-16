@@ -139,6 +139,11 @@ that of the she-buffalo; sixteen in that of asses and camels; and four, in that 
 अन्यक्षेत्राणि पूर्वोक्ताद् अवधेर् यानि बहिः तान्य् उच्यन्ते । गोश् च सपादस्य पणस्योपदेशाद्, उपघातानुरूपेण महिष्यादीनां स्याद् राजभाव्यो दण्डः । **शदः क्षेत्रिकस्य सर्वत्र**शब्दाच् च विपाले ऽपि शदो देयत् इति ॥ ८.२४० ॥
 </details>
 
+<details><summary>भारुचिः (En - GPT 6.2 Sol.)</summary>
+
+“Other fields” means those outside the previously stated limit. And because a paṇa and a quarter is prescribed for a cow, the penalty due to the king for a buffalo and the like should be in proportion to the damage. The compensation for the crop belongs to the owner of the field; and from the word “all,” compensation must be paid even in the case of animals without a keeper.
+</details>
+
 <details><summary>मानवार्यभाष्यम्</summary>
 
 पदा०-( तपसा, हतकिल्बिषं ) तप से नष्ट होगया है पाप जिसका ऐसे (धर्मप्रधानं) धर्मपरायण (भास्वन्तं) तेजस्वी (खशरीरिणं) मुक्तस्वरूप (पुरुषं) पुरुष को धर्म (आशु) शीघ्र ही (परलोकं) मोक्षधाम को (नयति) ले जाता है ॥ सं०-अब विवाह आदि सम्बन्धों का वर्णन करते हैं कि:—

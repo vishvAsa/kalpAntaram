@@ -266,6 +266,11 @@ Upāvṛt, Sindhu, Sauvīra, these countries are of *mixed origin*.’
 देशविदेशविशेषोपवर्णनात् पूर्वस्मिन् पूर्वस्मिन् नियमेन वसेत् । प्रयत्नविशेषात् फलविशेषो दर्शितो यथा स्यात्, अशिष्टदेशत्यागश् च । शूद्रस्यापि द्विजातिशुश्रूषोर् एतद् देशं च निवासनियमः तत्साहचर्याद् अर्थसिद्धः, सत्य् अपि द्विजातिग्रहणे । अयं चास्य तेभ्यो विशेषः । **शूद्रो** **वृत्त्य्**असम्भव**कर्शितो** **यस्मिन् कस्मिन् वा निवसेज्** जीवतश् च शिल्पैर् द्विजातयश् च क्षीणवृत्तयो ऽपि नान्यत्र निवसेयुर् असत्याम् आपदि निवासप्रतिषेधाच् च । वृत्त्यर्थं तेषाम् अन्यदेशगमनं कदाचित् तन् न प्रतिषिध्यते । निवासस् तु नास्ति ।
 </details>
 
+<details><summary>भारुचिः (En - GPT 6.2 Sol.)</summary>
+
+Because of the description of the distinctions between regions and foreign regions, one should reside by rule in each of the earlier regions in preference to the later, so that a distinction of fruit according to the distinction of effort may be shown, and so that uncultivated regions may be abandoned. For a Śūdra who serves the twice-born, the restriction of residence to these regions follows by implication from his association with them, in spite of the explicit mention of the twice-born. The following is his distinction from them: a Śūdra oppressed by the impossibility of obtaining a livelihood may reside in any place and live by crafts. But twice-born men, even when their means of livelihood have failed, should not reside elsewhere when there is no emergency, because residence there is prohibited. Their going to another region at some time for the sake of livelihood is not prohibited. Residence, however, is not permitted.
+</details>
+
 <details><summary>सर्वज्ञानारायणः (मन्वर्थनिबन्धः)</summary>
 
 सर्वे चैते निवासयोग्याइत्याह । एतानिति । म्लेच्छ्रदेशादन्यान् प्रयत्नतोमहताप्यायासेन यस्मिन्कस्मिन्म्लेच्छदेशेपि वृत्तिकर्शितोनतु स्वस्थः सोपि जीवनसंभवे सदेशेष्वेव निवसेत् द्विजातिषु वृत्तिकर्शितोन म्लेच्छदेशे संवसेदित्यर्थः ।
