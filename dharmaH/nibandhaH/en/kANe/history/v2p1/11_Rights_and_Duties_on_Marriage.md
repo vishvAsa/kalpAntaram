@@ -341,7 +341,7 @@ The following propositions can be deduced from the texts cited above. (1) There 
     व्यभिचारे स्त्रिया मौण्ड्यमधः शयनमेव च । कदन्नं वा कुवासश्च कर्म चावस्करोज्झनम् ॥ नारद (स्त्रीपुंस v. 91).
 
 [^1330]:
-    व्यभिचारेण दुष्टां तां पत्नीमा दर्शनादृतोः । हतत्रिवर्गकरणां धिक्कृतां च वसेत्पतिः ॥ पुनस्तामार्तवस्नातां पूर्ववद् व्यवहारयेत् ॥ वेदव्यास II. 49–50.
+    व्यभिचारेण दुष्टां तां पत्नीमा दर्शनादृतोः । हृतत्रिवर्गकरणां धिक्कृतां च वसेत्पतिः ॥ पुनस्तामार्तवस्नातां पूर्ववद् व्यवहारयेत् ॥ वेदव्यास II. 49–50.
 
 [^1331]:
     Penance will be lighter or heavier according to the caste of the adulterer. According to मनु XI. 60 adultery is an उपपातक and the ordinary penance for it is गोव्रत or चान्द्रायण (मनु XI. 118).

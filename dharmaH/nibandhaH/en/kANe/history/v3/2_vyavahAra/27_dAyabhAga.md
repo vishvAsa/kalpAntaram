@@ -480,9 +480,9 @@ The grounds of disqualification apply to males and females alike, as stated by t
 
 [^1164]: यथाह वृद्धबृहस्पतिः—एकशय्यासनं पङ्क्तिर्भाण्डपक्वान्नमिश्रणम्। याजनाध्यापने योनिरस्तथा च सहभोजनम्। नवधा सङ्करः प्रोक्तो न कर्तव्योऽधमैः सह। मिता. on या. III. 261 ( printed text reads पंक्त्यन्न for पक्वान्न, but this seems to be wrong if we look at the explanation ), अपरार्क p. 1086, गृह. र. p. 587 ( both ascribe to बृह.). These verses are ascribed to देवल in दीपकलिका p. 99.
 
-[^1165]: संलापस्पर्शनिश्वाससहयानासनाशनात्। याजनाध्यापनाद्यौनात्पापं संक्रामते नृणाम्॥ याजने योनिसम्बन्धे स्वाध्याये सहभोजने। कृत्वा सद्यः पतत्येव पतितेन न संशयः॥ देवल q. by मिता. on या. III. 261, अपरार्क p. 1087.
+[^1165]: संलापस्पर्शनिश्वाससहयानासनाशनात्। याजनाध्यापनाद्यौनात्पापं संक्रामते नृणाम्॥ याजने योनिसम्बन्धं स्वाध्यायं सहभोजनम्। कृत्वा सद्यः पतत्येव पतितेन न संशयः॥ देवल q. by मिता. on या. III. 261, अपरार्क p. 1087.
 
-[^1166]: यथाह शौनकः। पुरुषस्य यानि पतननिमित्तानि स्त्रीणामपि तान्येव। ब्राह्मणी हीनवर्णासेवायामधिकं पततीति। मिता. on या. III. 261.
+[^1166]: यथाह शौनकः। पुरुषस्य यानि पतननिमित्तानि स्त्रीणामपि तान्येव। ब्राह्मणी [[हीनवर्णासेवायामधिकं|हीनवर्णसेवायामधिकं]] पततीति। मिता. on या. III. 261.
 
 How far unchastity will debar a female from inheritance will be discussed a little later on. Adultery in general was an *upapātaka* only according to Manu XI. 59 and the ordinary penance for it was *cāndrāyaṇa* or *govrata* ( Manu XI. 117 ). But if the adultery was with a person of low caste, the woman became *[[palita|patita]]* and would not have been entitled to a share on partition ( as a wife or mother ) under the old Hindu Law.
 

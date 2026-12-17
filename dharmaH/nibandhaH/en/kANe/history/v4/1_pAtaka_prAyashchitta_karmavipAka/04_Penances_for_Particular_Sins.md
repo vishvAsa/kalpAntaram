@@ -198,7 +198,7 @@ It is now necessary to turn to the penance for association with those that are g
     यो येन संवसेद्वर्षं सोऽपि तत्समतामियात् । पादहीनं चरेत्सोऽपि तस्य तस्य व्रतं द्विजः ॥ व्यास q. by the मिता. on या. III 261, कुल्लूक on मनु XI. 181.
 
 [^242]:
-    अतः संसर्गिणि ब्राह्मणे शूद्रे च न प्रायश्चित्ते विशेषः । तथा निरन्तरसंवत्सरसंसर्गे यत् प्रायश्चित्तमुक्तं तस्य च संवत्सरासम्पूर्तौ भागहारः कार्यः। तथा च बृहस्पतिः। षाण्मासिके तु संयोगे याजनाध्यापनादिना । एकत्रासनशय्याभिः प्रायश्चित्तार्धमाचरेत् । प्राय. वि. pp. 171-172.
+    अतः संसर्गिणि ब्राह्मणे शूद्रे च न प्रायश्चित्ते विशेषः । तथा निरन्तरसंवत्सरसंसर्गे यत् प्रायश्चित्तमुक्तं तस्य च संवत्सरासम्पूर्तौ भागहारः कार्यः। तथा च बृहस्पतिः। षाण्मासिके तु संयोगे याजनाध्यापनादिना । एकत्रासनशय्याभिः प्रायश्चित्तार्धमाचरेत् । [[प्राय.|प्राय. वि.]] pp. 171-172.
 
 Viṣṇu Dh. S. (chap. 36) speaks of certain sins as anupātakas which are declared by Manu (XI. 55–58) and Yāj. (III. 228–233) to be equal to or like one or other of the mahāpātakas and provides that those guilty of them become pure by Aśvamedha sacrifice or by resorting to pilgrimages. It has also been seen that such sins are removed by the penances that are slightly less (i. e. by ¼th) than those for the mahāpātakas themselves.
 
