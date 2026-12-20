@@ -3,11 +3,15 @@ title = "సకలదేవతా పూజావిధానమ్ (Prof. S. B.
 +++
 > **Source**: `vv-pdfs:AgamaH/raghunAthAchAryaH_sakala-devatA-pUjA-vidhAnam_te.pdf`
 
-> **TODO: Pending details** — paid-LLM proofreading pending (do not treat as fully proofread).
->
-> - Done: Google Drive OCR + deterministic cleanup only (unhyphenated; no proofreader stamp).
-> - Pending (paid/human): Telugu+Sanskrit proofread and section headings.
-> Remove this block only when the pending pass is completed.
+<details><summary>TODO: Pending</summary>
+
+Paid-LLM proofreading pending (do not treat as fully proofread).
+
+- Done: Google Drive OCR + deterministic cleanup only (unhyphenated; no proofreader stamp).
+- Pending (paid/human): Telugu+Sanskrit proofread and section headings.
+
+Remove this block only when the pending pass is completed.
+</details>
 
 సకలదేవతా పూజావిధానమ్
 తెలుగు వివరణము)
