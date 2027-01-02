@@ -41,7 +41,7 @@ Scope: Validation of this advice for any *dvija* about to perform a *vaidika* / 
   * *Manusmṛti* (2.103): `न तिष्ठति तु यः पूर्वां नोपास्ते यश् च पश्चिमाम् । स शूद्रवद् बहिष्कार्यः सर्वस्माद् द्विजकर्मणः ॥` — [*Manu* 2.7](/kalpAntaram/dharmaH/smRtiH/manuH/sarva-prastutiH/02/07_sandhyAvandanam/)
   * *Baudhāyana-dharmasūtra* (2.4.7.15): Prajāpati declares that those who neglect morning and evening *sandhyā* lose their Brāhmaṇa status; *Gobhila* and *Dakṣa* (2.18) echo `स जीवन्न् एव शूद्रः स्यात्`.
   * *Kūrma-purāṇa* (1.2.18.31): `यो ऽन्यत् तु कुरुते यत्नं धर्मकार्ये द्विजोत्तमः । विहाय सन्ध्याप्रणतिं स याति नरकायुतम् ॥` — [*Smṛticandrikā*](/kalpAntaram/dharmaH/nibandhaH/devaNaH_smRti-chandrikA/Text/Ahnikam/sandhyA/24_saMdhyAprayogaH/)
-  * *Yājñavalkya* (cited in *Smṛtimuktāphala* and [*Sad-anuṣṭhāna-darpaṇam*](/rAmAnujIyam/kriyA/lokAchArya-shAkhA/varadarAja-sad-anuShThAna-darpaNam/mUlam/17_vaishvadevAkaraNam/)): `द्वादशाहम् अनग्निस् तु सन्ध्याहीनो दिनत्रयम् । चतुर्वेदधरो विप्रः शूद्र एव न संशयः ॥`
+  * *Yājñavalkya* (cited in *Smṛtimuktāphala* and [*Sad-anuṣṭhāna-darpaṇam*](/lokAchAryAdi/kriyA/varadarAja-sad-anuShThAna-darpaNam/mUlam/17_vaishvadevAkaraNam/)): `द्वादशाहम् अनग्निस् तु सन्ध्याहीनो दिनत्रयम् । चतुर्वेदधरो विप्रः शूद्र एव न संशयः ॥`
 
 ### B. Why Efficacy Depends on *Sandhyā* (Mīmāṃsā & Ācārya View)
 
